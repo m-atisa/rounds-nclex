@@ -6,21 +6,22 @@ Rounds is a static study site (study guides, flashcards, practice, and timed exa
 
 ## What's on the site
 
-The **21 modules** are grouped into three units. Grouping is defined in `UNITS` in `src/data/index.ts`.
+The **24 modules** are grouped into five units. Grouping is defined in `UNITS` in `src/data/index.ts`.
 
 | Unit | Modules | Route |
 | --- | --- | --- |
-| **Ethics & Law** (Unit 7) *(new, highlighted)* | 42 Accountability (42.A Competence) · 44 Ethics (44.A Morality, 44.B Ethical Dilemmas, 44.C Patient Rights) · 49 Legal Issues (49.A Nurse Practice Acts, 49.B Advance Directives, 49.C HIPAA, 49.D Mandatory Reporting) | `#/learn/unit-7` |
-| **Leadership & Quality** (Professional Nursing Concepts) *(new, highlighted)* | 37 Collaboration · 39 Managing Care · 43 Advocacy · 45 Evidence-Based Practice · 46 Healthcare Systems · 47 Health Policy · 50 Quality Improvement | `#/learn/professional` |
+| **Culture & Grief** (Unit 8) *(new, highlighted)* | 24 Culture and Diversity · 27 Grief and Loss (Exemplar 3.B End-of-Life Care) · 30 Spirituality | `#/learn/unit-8` |
+| **Ethics & Law** (Unit 7) | 42 Accountability (42.A Competence) · 44 Ethics (44.A Morality, 44.B Ethical Dilemmas, 44.C Patient Rights) · 49 Legal Issues (49.A Nurse Practice Acts, 49.B Advance Directives, 49.C HIPAA, 49.D Mandatory Reporting) | `#/learn/unit-7` |
+| **Leadership & Quality** (Professional Nursing Concepts) | 37 Collaboration · 39 Managing Care · 43 Advocacy · 45 Evidence-Based Practice · 46 Healthcare Systems · 47 Health Policy · 50 Quality Improvement | `#/learn/professional` |
 | **Health & Communication** (Unit 6) | 7 · 23 · 29 · 38 · 41 | `#/learn/unit-6` |
 | **Physiology & Body Systems** (Physiological Concepts) | 5 Elimination · 6 Fluids & Electrolytes · 10 Inflammation · 15 Oxygenation · 16 Perfusion · 21 Tissue Integrity | `#/learn/core` |
 
 Module 6 is Fluids & Electrolytes. **Unit 6** is a separate course grouping.
 
-- **Learn**: 117 plain-language lessons. Each opens with **Key points** (a two-minute version), then explains the topic in plain words, with key terms and short numbered parts. Every part starts with a one-sentence **key idea**. Each lesson includes *Common traps*, *How the NCLEX tests this* (a sample question reasoned step by step), a *Worked case*, NCLEX tips, red flags, and self-checks. On wide screens a side rail tracks your place in the lesson.
+- **Learn**: 128 plain-language lessons. Each opens with **Key points** (a two-minute version), then explains the topic in plain words, with key terms and short numbered parts. Every part starts with a one-sentence **key idea**. Each lesson includes *Common traps*, *How the NCLEX tests this* (a sample question reasoned step by step), a *Worked case*, NCLEX tips, red flags, and self-checks. On wide screens a side rail tracks your place in the lesson.
 - **Practice**: filter by unit, module, topic, nursing skill, NCSBN clinical-judgment step, format, and difficulty. Content and strategy hints are available, and every option has its own rationale.
 - **Exam**: timed, with no hints, flag-and-review, and an optional confidence rating. The report breaks down performance and flags answers that were right but shaky.
-- **Questions**: about 4,600 items in three formats (priority, single best answer, select all that apply). The searchable bank opens with ⌘K. Every item cites its source (for example `Module 49 · Legal Issues · … · pp. 2759–2763`).
+- **Questions**: about 5,000 items in three formats (priority, single best answer, select all that apply). The searchable bank opens with ⌘K. Every item cites its source (for example `Module 49 · Legal Issues · … · pp. 2759–2763`).
 - **Flashcards**: spaced re-queueing of missed cards.
 - **New content highlight**: cards for new units and modules have a light green tint and a small **New** label, also shown in the sidebar. The `isNew` flag on a unit controls this.
 - **Best-answer questions**: about 89% of single-answer questions are written so every choice is plausible and partly right, and the key is the *most* right. Each wrong choice's rationale says what is reasonable about it and why it is not the best. These items carry `bestAnswer: true`; `npm test` requires at least 70% per module.
@@ -34,13 +35,14 @@ content/                 authored packs (window.NURSE_DATA.push({...}))
   guides-mNN*.js         full lessons (kind: "guide"), merged into topics by id
   *-unit6.js             Unit 6 packs
   *-pro.js               Professional Nursing Concepts packs
+  *-u8-N.js              Unit 8 packs (one lesson per file: outline+cards, guides-, xq-)
 scripts/import-data.mjs  converts content/*.js → src/data/raw/*.json (runs on build)
 src/data/index.ts        loads packs, module colours/icons, UNITS, NEW_MODULE_IDS
 src/data/types.ts        Question / Topic / Flashcard types
 src/data/data.test.ts    content-integrity tests (every question validated)
 src/pages/               Home, Learn (units, modules, topics), Practice, Exam, Session, Results, Bank, Flashcards, Progress
 src/components/          Layout (sidebar grouped by unit), UnitOverview, TopicArticle, question views
-docs/                    source maps (unit-6, unit-7, professional), coverage tables, content and UX review logs
+docs/                    source maps (unit-6, unit-7, unit-8, professional), coverage tables, content and UX review logs
 ```
 
 Source decks and PDFs live in the sibling `../source/` folder. They are not published.
@@ -84,7 +86,7 @@ npm run build     # content → typecheck → production build in dist/
   - `alsoTests` (an array, which may be empty)
 - Stems are clinical scenarios at application/analysis level: best response, first action, delegation, "needs further teaching", and look-alike concepts.
 - Correct-answer positions are balanced, and the correct answer must not be the longest option by habit.
-- **Professional Nursing** topics need at least 12 questions, 8 flashcards, and 2,200 words. They must include the sections *How the NCLEX tests this…*, *Worked case…*, and *Course source & clinical clarification*. `npm test` enforces this.
+- **Professional Nursing, Unit 7 and Unit 8** topics need at least 12 questions, 8 flashcards, and 2,200 words. They must include the sections *How the NCLEX tests this…*, *Worked case…*, and *Course source & clinical clarification*. `npm test` enforces this.
 - North Carolina specifics (NCBON, Nurse Aide I/II, G.S. 7B-301, 108A-102, 90-21.5, 90-21.14, MOST) appear in lessons. They appear in questions only when the answer is also correct by national NCLEX standards.
 
 ## Deploy

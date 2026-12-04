@@ -1106,7 +1106,7 @@ window.NURSE_DATA.push({
         "Incorrect. Building up hemoglobin is a reasonable blood-conservation step, but the nurse must first ask what she will accept; some Witnesses decline certain products."
       ],
       "priority": true,
-      "rationale": "Nurses must assess each client’s individual belief system rather than assuming that all members of a religion follow every tenet. Some Jehovah’s Witnesses accept certain fractions or cell-salvage techniques while refusing whole blood or red cells. Documenting a blanket refusal is tempting because it seems respectful, but it may withhold options the client would accept.",
+      "rationale": "Nurses must assess each client’s individual belief system rather than assuming that all members of a religion follow every tenet. Some Jehovah’s Witnesses accept certain fractions or cell-salvage techniques while refusing whole blood. Documenting a blanket refusal is tempting because it seems respectful, but it may withhold options the client would accept.",
       "takeaway": "Ask the individual what their faith means for their care; do not stereotype.",
       "hintContent": "Consider whether all members of a religion necessarily share identical beliefs.",
       "hintStrategy": "For cultural and religious items, prefer the option that assesses the individual client over one that assumes.",

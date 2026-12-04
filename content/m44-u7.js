@@ -93,7 +93,7 @@ window.NURSE_DATA.push({
     },
     {
       "front": "Is medical aid in dying legal in North Carolina?",
-      "back": "No. It is legal in about a dozen states plus D.C. The client takes the drug themself. The ANA says nurses must not give it.",
+      "back": "No. It is legal in 13 states plus D.C. (late 2026). The client takes the drug themself. The ANA says nurses must not give it.",
       "topic": "ethical-dilemmas"
     },
     {

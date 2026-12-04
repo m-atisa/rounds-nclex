@@ -3,7 +3,7 @@ import path from 'node:path'; import { load, strip, words, sentences, fk } from 
 const errs = [], warns = [];
 for (const f of process.argv.slice(2)) {
   let p; try { p = load(path.resolve(f)); } catch (e) { errs.push(f + ' syntax: ' + e.message); continue; }
-  const pro = /-pro\.js$/.test(f), u6 = /-unit6\.js$/.test(f);
+  const pro = /-(pro|u8-\d+)\.js$/.test(f), u6 = /-unit6\.js$/.test(f);
   if (p.kind !== 'guide') errs.push(f + ': kind must be "guide"');
   for (const t of p.topics) {
     const E = m => errs.push(t.id + ': ' + m), W = m => warns.push(t.id + ': ' + m);

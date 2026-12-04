@@ -4,7 +4,7 @@ import { MODULES, QUESTIONS, UNITS, UNIT_6, UNIT_6_MODULES, UNIT_BY_SLUG, unitMo
 
 describe('content integrity', () => {
   it('loads all modules', () => {
-    expect(MODULES.map((m) => m.number)).toEqual([5, 6, 7, 10, 15, 16, 21, 23, 29, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 49, 50]);
+    expect(MODULES.map((m) => m.number)).toEqual([5, 6, 7, 10, 15, 16, 21, 23, 24, 27, 29, 30, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 49, 50]);
   });
 
   it('assigns every module to exactly one unit', () => {
@@ -16,7 +16,8 @@ describe('content integrity', () => {
   it('has complete, NCLEX-style Professional Nursing Concepts modules', () => {
     expect(unitModules(UNIT_BY_SLUG.professional).map((m) => m.number)).toEqual([37, 39, 43, 45, 46, 47, 50]);
     expect(unitModules(UNIT_BY_SLUG['unit-7']).map((m) => m.number)).toEqual([42, 44, 49]);
-    const pro = [...unitModules(UNIT_BY_SLUG.professional), ...unitModules(UNIT_BY_SLUG['unit-7'])];
+    expect(unitModules(UNIT_BY_SLUG['unit-8']).map((m) => m.number)).toEqual([24, 27, 30]);
+    const pro = [...unitModules(UNIT_BY_SLUG.professional), ...unitModules(UNIT_BY_SLUG['unit-7']), ...unitModules(UNIT_BY_SLUG['unit-8'])];
     for (const m of pro) {
       expect(new Set(m.questions.map(formatOf)), m.id).toEqual(new Set(['priority', 'single', 'sata']));
       expect(new Set(m.questions.map((q) => q.cjmm)), m.id).toEqual(new Set(CJMM_STEPS));
@@ -110,6 +111,14 @@ describe('content integrity', () => {
     for (const e of ['44.A', '44.B', '44.C']) expect(ex('m44')).toContain(e);
     for (const e of ['49.A', '49.B', '49.C', '49.D']) expect(ex('m49')).toContain(e);
     expect(ex('m42')).toContain('42.A');
+  });
+
+  it('covers every Unit 8 deck with its own lessons', () => {
+    const ids = (id: string) => MODULES.find((m) => m.id === id)!.topics.map((t) => t.id);
+    expect(ids('m24')).toEqual(['culture-foundations', 'diversity-disparities', 'cultural-variations', 'cultural-competence']);
+    expect(ids('m27')).toEqual(['loss-and-grief', 'grief-nursing-care', 'grief-lifespan', 'end-of-life-care']);
+    expect(ids('m30')).toEqual(['spiritual-health', 'religious-practices', 'spiritual-care']);
+    for (const m of ['m24', 'm27', 'm30']) expect(MODULES.find((x) => x.id === m)!.questions.length, m).toBeGreaterThanOrEqual(120);
   });
 
   it('has unique question ids', () => {

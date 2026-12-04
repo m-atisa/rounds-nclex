@@ -26,6 +26,10 @@ const META: Record<string, { color: string; icon: IconName; fallbackTagline: str
   m47: { color: 'var(--brand)', icon: 'book', fallbackTagline: 'Policy shapes every bedside.' },
   m49: { color: 'var(--brand)', icon: 'alert', fallbackTagline: 'Know the law that protects your patient and your license.' },
   m50: { color: 'var(--brand)', icon: 'chart', fallbackTagline: 'Measure, improve, repeat.' },
+  // Unit 8 (new)
+  m24: { color: 'var(--brand)', icon: 'compass', fallbackTagline: 'See the person, not the stereotype.' },
+  m27: { color: 'var(--brand)', icon: 'heart', fallbackTagline: 'Be present. Name the loss. Support the grief.' },
+  m30: { color: 'var(--brand)', icon: 'sparkle', fallbackTagline: 'Care for body, mind, and spirit.' },
 };
 
 const byId: Record<string, Module> = {};
@@ -108,6 +112,17 @@ export interface Unit {
 
 const ALL_UNITS: Unit[] = [
   {
+    slug: 'unit-8',
+    label: 'Culture & Grief',
+    title: 'Culture & Grief',
+    eyebrow: 'Unit 8 · Modules 24, 27 & 30',
+    overview:
+      'Culture and diversity, spirituality and religious practices, grief and loss across the lifespan, and end-of-life care: how to give care that fits the person, support grieving clients and families, and keep the dying comfortable. Taught from your Unit 8 slides and study guides, with North Carolina practice notes.',
+    color: 'var(--brand)',
+    moduleIds: ['m24', 'm27', 'm30'],
+    isNew: true,
+  },
+  {
     slug: 'unit-7',
     label: 'Ethics & Law',
     title: 'Ethics & Law',
@@ -116,7 +131,6 @@ const ALL_UNITS: Unit[] = [
       'Accountability and competence, ethics and morality, ethical dilemmas and patient rights, and the law: torts and malpractice, nurse practice acts and licensure, advance directives, HIPAA privacy, and mandatory reporting — taught from your Unit 7 slides and handouts, with North Carolina practice notes.',
     color: 'var(--brand)',
     moduleIds: ['m42', 'm44', 'm49'],
-    isNew: true,
   },
   {
     slug: 'professional',
@@ -127,7 +141,6 @@ const ALL_UNITS: Unit[] = [
       'Collaboration, managing care, advocacy, evidence-based practice, healthcare systems, health policy, and quality improvement — the judgment behind delegation, prioritization, advocacy, and safe systems, with North Carolina practice notes.',
     color: 'var(--brand)',
     moduleIds: ['m37', 'm39', 'm43', 'm45', 'm46', 'm47', 'm50'],
-    isNew: true,
   },
   {
     slug: 'unit-6',
