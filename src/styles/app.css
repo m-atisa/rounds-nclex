@@ -196,7 +196,7 @@ main { outline: none; padding: 1.75rem 0 7rem; min-height: 70vh; }
 
 .tabbar {
   position: fixed; left: .6rem; right: .6rem; bottom: calc(.6rem + env(safe-area-inset-bottom)); z-index: 40;
-  display: grid; grid-template-columns: repeat(5, 1fr); padding: .35rem;
+  display: grid; grid-template-columns: repeat(6, 1fr); padding: .35rem;
   background: color-mix(in srgb, var(--surface) 94%, transparent); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
   border: 1px solid var(--line); border-radius: 1.1rem; box-shadow: var(--shadow-3);
 }
@@ -1426,3 +1426,54 @@ body { letter-spacing: 0; }
 .vocab-more { margin-top: 1rem; }
 @media (max-width: 40rem) { .vocab-card { padding: .85rem .95rem; } .vocab-grid { gap: .6rem; } }
 .unit-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr)); }
+
+/* ---------- Vocab practice (v5) ---------- */
+.vocab-controls { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem 1.25rem; padding: 1.1rem 1.25rem; margin-bottom: 1.5rem; }
+.vocab-field { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
+.vocab-mastery { grid-column: 1 / -1; }
+.vocab-options { gap: .75rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.vocab-q { padding: 1.5rem 1.6rem; display: flex; flex-direction: column; gap: .6rem; }
+.vocab-prompt { font-size: 1.2rem; line-height: 1.55; margin: .25rem 0 0; color: var(--ink); }
+.vocab-prompt b { font-family: var(--font-serif, inherit); font-size: 1.5rem; }
+.vocab-choices { display: grid; gap: .6rem; margin-top: .5rem; }
+.vocab-choice { display: flex; align-items: flex-start; gap: .75rem; text-align: left; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: var(--r-lg, .8rem); background: var(--surface); color: var(--ink); font: inherit; font-size: 1rem; line-height: 1.5; cursor: pointer; transition: border-color .15s, background .15s; }
+.vocab-choice:hover:not(:disabled) { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 4%, var(--surface)); }
+.vocab-choice:disabled { cursor: default; }
+.vocab-choice-n { flex: none; width: 1.6rem; height: 1.6rem; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); font-size: .8rem; font-weight: 600; color: var(--ink-2); }
+.vocab-choice.right { border-color: var(--good); background: color-mix(in srgb, var(--good) 10%, var(--surface)); }
+.vocab-choice.wrong { border-color: var(--bad, #c0392b); background: color-mix(in srgb, var(--bad, #c0392b) 9%, var(--surface)); }
+.vocab-choice.dim { opacity: .55; }
+.vocab-feedback { margin-top: .5rem; padding: 1rem 1.1rem; border-radius: var(--r-lg, .8rem); background: var(--surface-2); border-left: 3px solid var(--good); }
+.vocab-feedback.wrong { border-left-color: var(--bad, #c0392b); }
+.vocab-feedback p { margin: 0 0 .6rem; line-height: 1.55; }
+.vocab-flip { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .9rem; width: 100%; min-height: 17rem; padding: 2rem 1.75rem; text-align: center; font: inherit; color: var(--ink); cursor: pointer; }
+.vocab-flip-term { font-family: var(--font-serif, inherit); font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.25; }
+.vocab-flip-def { font-size: 1.1rem; line-height: 1.6; max-width: 42rem; margin: 0; }
+.vocab-done { text-align: center; }
+.vocab-missed { text-align: left; max-width: 44rem; margin: 0 auto 1.25rem; }
+.vocab-missed ul { margin: .5rem 0 0; padding-left: 1.1rem; line-height: 1.55; }
+.vocab-missed li { margin-bottom: .4rem; }
+.vocab-group { margin-bottom: 1.75rem; }
+.vocab-group h3 { font-size: 1.05rem; margin: 0 0 .75rem; }
+.vocab-group h3 a { color: var(--ink); }
+.vocab-badge { margin-left: .5rem; font: 600 .68rem var(--font); padding: .05rem .4rem; border-radius: .3rem; vertical-align: middle; }
+.vocab-badge.mastered { color: var(--good); background: color-mix(in srgb, var(--good) 12%, transparent); }
+.vocab-badge.learning { color: var(--ink-2); background: var(--surface-2); }
+.vocab-practice { margin-top: 1rem; }
+.vocab-summary { padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+.vocab-mod-list { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--r-lg, .8rem); background: var(--surface); overflow: hidden; }
+.vocab-mod-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(6rem, 1fr) 11rem 6rem; align-items: center; gap: 1rem; padding: .8rem 1.1rem; color: var(--ink); border-top: 1px solid var(--line); }
+.vocab-mod-row:first-child { border-top: 0; }
+.vocab-mod-row:hover { background: var(--surface-2); }
+.vocab-mod-go { display: inline-flex; align-items: center; justify-content: flex-end; gap: .2rem; color: var(--brand); font-weight: 600; font-size: .86rem; }
+@media (max-width: 48rem) {
+  .vocab-controls { grid-template-columns: 1fr; }
+  .vocab-mod-row { grid-template-columns: minmax(0, 1fr) auto; gap: .35rem .75rem; }
+  .vocab-mod-row .bar { grid-column: 1 / -1; grid-row: 2; }
+  .vocab-mod-count { grid-column: 1; grid-row: 3; }
+  .vocab-mod-go { grid-column: 2; grid-row: 1; }
+  .vocab-q { padding: 1.1rem; }
+}
+.vocab-page .fc-progress { max-width: none; margin-left: 0; margin-right: 0; }
+.vocab-field .seg { align-self: flex-start; }
+.vocab-summary { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(6rem, 2fr) auto; align-items: center; gap: 1rem; }

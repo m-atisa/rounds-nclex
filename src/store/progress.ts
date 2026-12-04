@@ -56,6 +56,7 @@ interface ProgressState {
   attempts: Record<string, Attempt[]>;
   read: Record<string, number>;
   cards: Record<string, { known: number; seen: number; last: number }>;
+  vocab: Record<string, { right: number; wrong: number; streak: number; last: number }>;
   sessions: Session[];
   days: Record<string, DayStat>;
   active: Session | null;
@@ -65,6 +66,7 @@ interface ProgressState {
   recordAttempt: (qid: string, a: Attempt) => void;
   markRead: (key: string) => void;
   rateCard: (key: string, known: boolean) => void;
+  rateVocab: (key: string, correct: boolean) => void;
   startSession: (s: Session) => void;
   updateActive: (fn: (s: Session) => Session) => void;
   finishActive: () => string | null;
@@ -81,6 +83,7 @@ export const useProgress = create<ProgressState>()(
       attempts: {},
       read: {},
       cards: {},
+      vocab: {},
       sessions: [],
       days: {},
       active: null,
@@ -105,6 +108,17 @@ export const useProgress = create<ProgressState>()(
           return { cards: { ...s.cards, [key]: { known: known ? c.known + 1 : 0, seen: c.seen + 1, last: Date.now() } } };
         }),
 
+      rateVocab: (key, correct) =>
+        set((s) => {
+          const v = s.vocab[key] ?? { right: 0, wrong: 0, streak: 0, last: 0 };
+          return {
+            vocab: {
+              ...s.vocab,
+              [key]: correct ? { ...v, right: v.right + 1, streak: v.streak + 1, last: Date.now() } : { ...v, wrong: v.wrong + 1, streak: 0, last: Date.now() },
+            },
+          };
+        }),
+
       startSession: (session) => set({ active: session }),
 
       updateActive: (fn) => set((s) => (s.active ? { active: fn(s.active) } : s)),
@@ -119,7 +133,7 @@ export const useProgress = create<ProgressState>()(
 
       discardActive: () => set({ active: null }),
 
-      reset: () => set({ attempts: {}, read: {}, cards: {}, sessions: [], days: {}, active: null }),
+      reset: () => set({ attempts: {}, read: {}, cards: {}, vocab: {}, sessions: [], days: {}, active: null }),
     }),
     {
       name: 'rounds.progress.v1',
@@ -138,7 +152,7 @@ export const useProgress = create<ProgressState>()(
           };
         }
       }),
-      partialize: ({ attempts, read, cards, sessions, days, active }) => ({ attempts, read, cards, sessions, days, active }),
+      partialize: ({ attempts, read, cards, vocab, sessions, days, active }) => ({ attempts, read, cards, vocab, sessions, days, active }),
     },
   ),
 );

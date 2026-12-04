@@ -7,6 +7,7 @@ import { Bar, CountUp, Modal, Ring, stagger, toast } from '../components/ui';
 import { groupStats, recordsFromAttempts, statusOf, streak, type Dimension } from '../lib/analytics';
 import { dayKey, fmtDuration, pct } from '../lib/util';
 import { useProgress } from '../store/progress';
+import { VOCAB, vocabFor, vocabStatus } from '../data/vocab';
 import { InsightTable, buildRows } from './Results';
 
 const DIMS: { d: Dimension; label: string }[] = [
@@ -17,7 +18,9 @@ const DIMS: { d: Dimension; label: string }[] = [
 ];
 
 export function ProgressPage() {
-  const { attempts, days, sessions, read, reset } = useProgress();
+  const { attempts, days, sessions, read, reset, vocab } = useProgress();
+  const vMastered = (list: typeof VOCAB) => list.filter((t) => vocabStatus(vocab[t.key]) === 'mastered').length;
+  const vSeen = (list: typeof VOCAB) => list.filter((t) => vocab[t.key]).length;
   const records = useMemo(() => recordsFromAttempts(attempts), [attempts]);
   const [dim, setDim] = useState<Dimension>('focus');
   const [confirm, setConfirm] = useState(false);
@@ -139,6 +142,50 @@ export function ProgressPage() {
         ))}
       </section>
 
+      <section className="section" id="vocab">
+        <div className="section-head">
+          <div>
+            <span className="eyebrow">Vocab</span>
+            <h2>Key terms</h2>
+          </div>
+          <Link to="/vocab" className="btn btn-primary">
+            Practice all {VOCAB.length} terms
+          </Link>
+        </div>
+        <div className="card vocab-summary">
+          <span className="vocab-mod-name">All modules</span>
+          <Bar value={vMastered(VOCAB) / VOCAB.length} />
+          <span className="small muted">
+            {vMastered(VOCAB)}/{VOCAB.length} mastered{vSeen(VOCAB) > vMastered(VOCAB) ? ` · ${vSeen(VOCAB) - vMastered(VOCAB)} learning` : ''}
+          </span>
+        </div>
+        {UNITS.map((u) => (
+          <div key={u.slug} className="curriculum-group">
+            <h3 className="curriculum-title">{u.title}</h3>
+            <div className="vocab-mod-list">
+              {unitModules(u).map((m) => {
+                const list = vocabFor(m.id);
+                const mv = vMastered(list);
+                return (
+                  <Link key={m.id} to={`/vocab?module=${m.id}`} className="vocab-mod-row">
+                    <span className="vocab-mod-name">
+                      <span className="faint small">Module {m.number}</span> {m.title}
+                    </span>
+                    <Bar value={list.length ? mv / list.length : 0} />
+                    <span className="small muted vocab-mod-count">
+                      {mv}/{list.length} mastered{vSeen(list) > mv ? ` · ${vSeen(list) - mv} learning` : ''}
+                    </span>
+                    <span className="vocab-mod-go">
+                      Practice <Icon name="chevronRight" width={16} />
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </section>
+
       <section className="section">
         <div className="section-head">
           <div>
@@ -202,7 +249,7 @@ export function ProgressPage() {
       </section>
 
       <Modal open={confirm} onClose={() => setConfirm(false)} title={<b>Reset all progress?</b>}>
-        <p className="muted">This permanently clears your attempts, sessions, flashcard history and streak in this browser.</p>
+        <p className="muted">This permanently clears your attempts, sessions, flashcard and vocab history, and streak in this browser.</p>
         <div className="row">
           <button className="btn" onClick={() => setConfirm(false)}>
             Cancel

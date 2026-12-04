@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { readingMinutes } from '../data';
 import type { SelfCheck, TableData, Topic } from '../data/types';
 import { cx } from '../lib/util';
@@ -82,7 +83,7 @@ export function CheckCard({ c, label = 'Quick check' }: { c: SelfCheck; label?: 
   );
 }
 
-export function TopicArticle({ topic, compact }: { moduleId: string; topic: Topic; compact?: boolean }) {
+export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; topic: Topic; compact?: boolean }) {
   const mins = readingMinutes(topic);
   const sections = topic.sections ?? [];
   const parts = sections.filter((s) => s.heading).length;
@@ -136,6 +137,9 @@ export function TopicArticle({ topic, compact }: { moduleId: string; topic: Topi
             Key terms <span>{topic.keyTerms.length} words to know</span>
           </h2>
           <VocabCards terms={topic.keyTerms} />
+          <Link className="btn btn-sm vocab-practice" to={`/vocab?module=${moduleId}&topic=${topic.id}`}>
+            Practice these terms
+          </Link>
         </section>
       )}
 

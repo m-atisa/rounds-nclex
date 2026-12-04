@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { CJMM_STEPS, FOCUS_AREAS, formatOf } from './types';
 import { MODULES, QUESTIONS, UNITS, UNIT_6, UNIT_6_MODULES, UNIT_BY_SLUG, unitModules } from './index';
+import { VOCAB, vocabFor } from './vocab';
 
 describe('content integrity', () => {
   it('loads all modules', () => {
@@ -119,6 +120,12 @@ describe('content integrity', () => {
     expect(ids('m27')).toEqual(['loss-and-grief', 'grief-nursing-care', 'grief-lifespan', 'end-of-life-care']);
     expect(ids('m30')).toEqual(['spiritual-health', 'religious-practices', 'spiritual-care']);
     for (const m of ['m24', 'm27', 'm30']) expect(MODULES.find((x) => x.id === m)!.questions.length, m).toBeGreaterThanOrEqual(120);
+  });
+
+  it('has a vocab deck for every module with unique keys', () => {
+    expect(new Set(VOCAB.map((v) => v.key)).size).toBe(VOCAB.length);
+    for (const m of MODULES) expect(vocabFor(m.id).length, m.id).toBeGreaterThanOrEqual(20);
+    for (const v of VOCAB) expect(v.def.length, v.key).toBeGreaterThan(5);
   });
 
   it('has unique question ids', () => {
