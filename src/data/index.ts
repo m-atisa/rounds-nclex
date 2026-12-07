@@ -30,6 +30,9 @@ const META: Record<string, { color: string; icon: IconName; fallbackTagline: str
   m24: { color: 'var(--brand)', icon: 'compass', fallbackTagline: 'See the person, not the stereotype.' },
   m27: { color: 'var(--brand)', icon: 'heart', fallbackTagline: 'Be present. Name the loss. Support the grief.' },
   m30: { color: 'var(--brand)', icon: 'sparkle', fallbackTagline: 'Care for body, mind, and spirit.' },
+  m31: { color: 'var(--brand)', icon: 'pulse', fallbackTagline: 'Spot the stress, support the coping.' },
+  // Skills (not a course module)
+  dc: { color: 'var(--brand)', icon: 'beaker', fallbackTagline: 'Set it up, cancel the units, check that it makes sense.' },
 };
 
 const byId: Record<string, Module> = {};
@@ -112,14 +115,25 @@ export interface Unit {
 
 const ALL_UNITS: Unit[] = [
   {
+    slug: 'dosage',
+    label: 'Dosage Calculation',
+    title: 'Dosage Calculation',
+    eyebrow: 'Clinical math · Oral, injectable, weight-based & IV',
+    overview:
+      'The math nurses do at the bedside, practiced the way the NCLEX asks it: type the number. Conversions, tablets and liquids, injections and insulin, weight-based and pediatric doses, IV pump and gravity rates, infusion and completion times, and dose- and weight-based IV drips. Built on your course IV practice handout, with a worked solution after every answer.',
+    color: 'var(--brand)',
+    moduleIds: ['dc'],
+    isNew: true,
+  },
+  {
     slug: 'unit-8',
     label: 'Culture & Grief',
     title: 'Culture & Grief',
-    eyebrow: 'Unit 8 · Modules 24, 27 & 30',
+    eyebrow: 'Unit 8 · Modules 24, 27, 30 & 31',
     overview:
-      'Culture and diversity, spirituality and religious practices, grief and loss across the lifespan, and end-of-life care: how to give care that fits the person, support grieving clients and families, and keep the dying comfortable. Taught from your Unit 8 slides and study guides, with North Carolina practice notes.',
+      'Culture and diversity, spirituality and religious practices, grief and loss across the lifespan, end-of-life care, and stress and coping: how to give care that fits the person, support grieving and stressed clients and families, and keep the dying comfortable. Taught from your Unit 8 slides and study guides, with North Carolina practice notes.',
     color: 'var(--brand)',
-    moduleIds: ['m24', 'm27', 'm30'],
+    moduleIds: ['m24', 'm27', 'm30', 'm31'],
     isNew: true,
   },
   {
@@ -178,6 +192,15 @@ export const FLASHCARDS = MODULES.flatMap((m) => m.flashcards);
 export function getTopic(moduleId: string, topicId: string): Topic | undefined {
   return byId[moduleId]?.topics.find((t) => t.id === topicId);
 }
+
+/** "Module 27", or "Clinical math" for skill sets that are not course modules (number 0). */
+export function modTag(m?: { number: number }) {
+  if (!m) return '';
+  return m.number ? `Module ${m.number}` : 'Clinical math';
+}
+
+/** Topic ids of the Dosage Calculation skill sets, in display order. */
+export const DOSAGE_MODULE_ID = 'dc';
 
 export function topicKey(moduleId: string, topicId: string) {
   return `${moduleId}:${topicId}`;

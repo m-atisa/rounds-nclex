@@ -1,4 +1,4 @@
-import { MODULE_BY_ID, QUESTIONS, getTopic, topicKey } from '../data';
+import { MODULE_BY_ID, QUESTIONS, getTopic, topicKey, modTag } from '../data';
 import type { Question } from '../data/types';
 import { FORMAT_LABEL, formatOf, type Format } from '../data/types';
 import type { Attempt } from '../store/progress';
@@ -62,12 +62,12 @@ function labelFor(dim: Dimension, key: string): { label: string; sub?: string } 
   if (dim === 'type') return { label: FORMAT_LABEL[key as Format] ?? key };
   if (dim === 'module') {
     const m = MODULE_BY_ID[key];
-    return { label: m ? m.title : key, sub: m ? `Module ${m.number}` : undefined };
+    return { label: m ? m.title : key, sub: m ? `${modTag(m)}` : undefined };
   }
   if (dim === 'topic') {
     const [mid, tid] = key.split(':');
     const m = MODULE_BY_ID[mid];
-    return { label: getTopic(mid, tid)?.title ?? tid, sub: m ? `Module ${m.number} · ${m.title}` : undefined };
+    return { label: getTopic(mid, tid)?.title ?? tid, sub: m ? `${modTag(m)} · ${m.title}` : undefined };
   }
   return { label: key };
 }

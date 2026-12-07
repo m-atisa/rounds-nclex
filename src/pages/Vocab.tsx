@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { MODULE_BY_ID, UNITS, unitModules } from '../data';
+import { MODULE_BY_ID, UNITS, unitModules, modTag } from '../data';
 import { VOCAB, vocabFor, vocabStatus, type VocabTerm } from '../data/vocab';
 import { Icon } from '../components/Icon';
 import { Bar, Html, celebrate } from '../components/ui';
@@ -52,7 +52,7 @@ export function Vocab() {
               <optgroup key={u.slug} label={u.title}>
                 {unitModules(u).map((mm) => (
                   <option key={mm.id} value={mm.id}>
-                    Module {mm.number} · {mm.title} ({vocabFor(mm.id).length})
+                    {modTag(mm)} · {mm.title} ({vocabFor(mm.id).length})
                   </option>
                 ))}
               </optgroup>
@@ -63,7 +63,7 @@ export function Vocab() {
           <label className="vocab-field">
             <span className="eyebrow">Lesson</span>
             <select className="select" value={topicId} onChange={(e) => set({ topic: e.target.value })}>
-              <option value="">All lessons in Module {m.number}</option>
+              <option value="">All lessons in {modTag(m)}</option>
               {m.topics
                 .filter((t) => vocabFor(m.id, t.id).length)
                 .map((t) => (
@@ -88,7 +88,7 @@ export function Vocab() {
         <div className="vocab-mastery">
           <div className="row" style={{ justifyContent: 'space-between', fontSize: '.86rem', marginBottom: 6 }}>
             <span className="muted">
-              {m ? `Module ${m.number}${topicTitle ? ` · ${topicTitle}` : ''}` : 'All modules'}
+              {m ? `${modTag(m)}${topicTitle ? ` · ${topicTitle}` : ''}` : 'All modules'}
             </span>
             <span>
               <b>{mastered}</b> <span className="muted">of {terms.length} mastered</span>
@@ -280,7 +280,7 @@ function Quiz({ terms }: { terms: VocabTerm[] }) {
 
       <div className="card vocab-q">
         <span className="eyebrow">
-          Module {mod?.number} · {cur.topicTitle}
+          {modTag(mod)} · {cur.topicTitle}
         </span>
         <p className="vocab-prompt">
           {dir === 'def' ? <Html html={cur.def} /> : <b>{cur.term}</b>}
@@ -385,7 +385,7 @@ function FlipCards({ terms }: { terms: VocabTerm[] }) {
         <>
           <button type="button" className={cx('card vocab-flip', flipped && 'flipped')} onClick={() => setFlipped((f) => !f)} aria-label={flipped ? 'Show term' : 'Show meaning'}>
             <span className="eyebrow">
-              Module {MODULE_BY_ID[cur.moduleId]?.number} · {cur.topicTitle}
+              {modTag(MODULE_BY_ID[cur.moduleId])} · {cur.topicTitle}
             </span>
             <span className="vocab-flip-term">{cur.term}</span>
             {flipped ? <Html as="p" className="vocab-flip-def" html={cur.def} /> : <span className="faint small">Say the meaning, then tap to check</span>}
@@ -464,7 +464,7 @@ function WordList({ terms }: { terms: VocabTerm[] }) {
           <section key={k} className="vocab-group">
             <h3>
               <Link to={`/learn/${list[0].moduleId}/${list[0].topicId}`}>
-                Module {mod?.number} · {list[0].topicTitle}
+                {modTag(mod)} · {list[0].topicTitle}
               </Link>
             </h3>
             <div className="vocab-grid">

@@ -1,4 +1,4 @@
-import type { Question, Response } from '../data/types';
+import type { CalcQuestion, Question, Response } from '../data/types';
 import { shuffle } from './util';
 
 export function emptyResponse(q: Question): Response {
@@ -23,7 +23,58 @@ export function emptyResponse(q: Question): Response {
       return { type: 'highlight', value: [] };
     case 'bowtie':
       return { type: 'bowtie', value: { condition: null, actions: [], parameters: [] } };
+    case 'calc':
+      return { type: 'calc', value: '' };
   }
+}
+
+/** Reads a typed answer. Numbers: commas and trailing units are ignored. Times: 0730, 730, 07:30, 7:30 pm. */
+export function parseCalcInput(raw: string, format?: 'number' | 'time'): number | null {
+  const s = raw.trim().toLowerCase().replace(/,/g, '');
+  if (!s) return null;
+  if (format === 'time') {
+    const m = s.match(/^(\d{1,2}):?(\d{2})\s*(a\.?m\.?|p\.?m\.?)?$/);
+    if (!m) return null;
+    let h = Number(m[1]);
+    const min = Number(m[2]);
+    if (m[3]) {
+      if (h < 1 || h > 12) return null;
+      const pm = m[3].startsWith('p');
+      h = h === 12 ? (pm ? 12 : 0) : pm ? h + 12 : h;
+    }
+    if (h > 24 || min > 59) return null;
+    return (h % 24) * 100 + min;
+  }
+  const m = s.match(/^[+-]?(\d+\.?\d*|\.\d+)(\s*[a-z/%²µ]+[a-z/%²µ ]*)?$/);
+  return m ? Number(m[0].match(/^[+-]?(\d+\.?\d*|\.\d+)/)![0]) : null;
+}
+
+export function calcCorrect(q: CalcQuestion, raw: string) {
+  const v = parseCalcInput(raw, q.format);
+  if (v === null) return false;
+  return [q.answer, ...(q.accept ?? [])].some((a) => Math.abs(a - v) < 1e-9);
+}
+
+export const fmtCalc = (q: CalcQuestion, v = q.answer) =>
+  q.format === 'time' ? String(v).padStart(4, '0') : `${v.toLocaleString('en-US', { maximumFractionDigits: 4 })}${q.unit ? ' ' + q.unit : ''}`;
+
+/** Diagnostic notes on a typed answer: notation habits and the classic error patterns. */
+export function calcNotes(q: CalcQuestion, raw: string): string[] {
+  const out: string[] = [];
+  const s = raw.trim();
+  const v = parseCalcInput(s, q.format);
+  if (v === null || q.format === 'time') return out;
+  if (/^\.\d/.test(s)) out.push('Always write a leading zero (0.5, not .5) — a missed decimal point turns .5 into 5.');
+  if (/\.\d*0(\s|$|[a-z])/i.test(s) && !/^0\.0*$/.test(s)) out.push('Avoid trailing zeros (5, not 5.0) — they can be misread as a dose 10 times larger.');
+  if (calcCorrect(q, s)) return out;
+  const near = (x: number) => Math.abs(x - q.answer) <= Math.max(1e-9, Math.abs(q.answer) * 0.005);
+  const step = 10 ** -q.decimals;
+  if (Math.abs(v - q.answer) <= step * 1.5) out.push(`Close — check your rounding. The question asks for ${q.decimals === 0 ? 'a whole number' : q.decimals === 1 ? 'the nearest tenth' : 'the nearest hundredth'}, rounding only the final answer.`);
+  else if (near(v / 1000) || near(v * 1000)) out.push('Your answer is off by a factor of 1,000 — check the g/mg/mcg conversion.');
+  else if (near(v / 60) || near(v * 60)) out.push('Your answer is off by a factor of 60 — check minutes versus hours.');
+  else if (near(v / 2.2) || near(v * 2.2)) out.push('Your answer is off by a factor of 2.2 — check the pounds-to-kilograms step.');
+  else if (near(v / 10) || near(v * 10)) out.push('Your answer is off by a factor of 10 — check the decimal point.');
+  return out;
 }
 
 /** Segments of a highlight passage: even indices are plain text, odd indices are selectable. */
@@ -46,6 +97,8 @@ export function isAnswered(r: Response): boolean {
       return r.value.length > 0;
     case 'bowtie':
       return r.value.condition !== null && r.value.actions.length === 2 && r.value.parameters.length === 2;
+    case 'calc':
+      return r.value.trim() !== '';
   }
 }
 
@@ -112,6 +165,10 @@ export function scoreResponse(q: Question, r: Response): Score {
         v.parameters.filter((a) => q.parameters.answer.includes(a)).length;
       return { score: earned / 5, correct: earned === 5, earned, possible: 5 };
     }
+    case 'calc': {
+      const ok = calcCorrect(q, (r as Extract<Response, { type: 'calc' }>).value);
+      return { score: ok ? 1 : 0, correct: ok, earned: ok ? 1 : 0, possible: 1 };
+    }
   }
 }
 
@@ -124,6 +181,7 @@ export const PACE_SECONDS: Record<Question['type'], number> = {
   dropdown: 90,
   highlight: 100,
   bowtie: 150,
+  calc: 150,
 };
 
 export function isSlow(q: Question, ms: number) {

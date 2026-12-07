@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { MODULES, MODULE_BY_ID, QUESTIONS, QUESTION_BY_ID, topicTitle, isNewModule } from '../data';
+import { MODULES, MODULE_BY_ID, QUESTIONS, QUESTION_BY_ID, topicTitle, isNewModule, modTag } from '../data';
 import type { Question, Response } from '../data/types';
 import { CJMM_STEPS, FOCUS_AREAS, FORMATS, FORMAT_LABEL, FORMAT_SHORT, formatOf } from '../data/types';
 import { Icon } from '../components/Icon';
@@ -28,7 +28,7 @@ export function Bank() {
   const attempts = useProgress((s) => s.attempts);
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState('');
-  const [mod, setMod] = useState('');
+  const [mod, setMod] = useState(() => params.get('module') ?? '');
   const [type, setType] = useState('');
   const [skill, setSkill] = useState('');
   const [status, setStatus] = useState('');
@@ -81,7 +81,7 @@ export function Bank() {
           <option value="">All modules</option>
           {MODULES.map((m) => (
             <option key={m.id} value={m.id}>
-              Module {m.number} · {m.title}{isNewModule(m.id) ? ' (new)' : ''}
+              {modTag(m)} · {m.title}{isNewModule(m.id) ? ' (new)' : ''}
             </option>
           ))}
         </select>
@@ -136,7 +136,7 @@ export function Bank() {
               >
                 <p className="stem">{stripTags(x.stem)}</p>
                 <p className="bank-meta">
-                  <span className={cx('status-dot', st)} title={STATUS_LABEL[st]} /> {MODULE_BY_ID[x.moduleId] ? `Module ${MODULE_BY_ID[x.moduleId].number} · ${MODULE_BY_ID[x.moduleId].title}` : ''} · {topicTitle(x)} · {FORMAT_SHORT[formatOf(x)]}
+                  <span className={cx('status-dot', st)} title={STATUS_LABEL[st]} /> {MODULE_BY_ID[x.moduleId] ? `${modTag(MODULE_BY_ID[x.moduleId])} · ${MODULE_BY_ID[x.moduleId].title}` : ''} · {topicTitle(x)} · {FORMAT_SHORT[formatOf(x)]}
                 </p>
               </motion.button>
             );

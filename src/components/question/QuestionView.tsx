@@ -10,10 +10,11 @@ import {
 import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
 import { AnimatePresence, motion } from 'motion/react';
-import { Fragment, useId } from 'react';
+import { Fragment, useId, useState } from 'react';
 import { MODULE_BY_ID, getTopic } from '../../data';
 import type {
   BowtieQuestion,
+  CalcQuestion,
   HighlightQuestion,
   ChoiceQuestion,
   DropdownQuestion,
@@ -24,7 +25,7 @@ import type {
   SataQuestion,
 } from '../../data/types';
 import { FORMAT_LABEL, formatOf } from '../../data/types';
-import { highlightSegments } from '../../lib/scoring';
+import { calcCorrect, calcNotes, fmtCalc, highlightSegments, parseCalcInput } from '../../lib/scoring';
 import { cx, letter } from '../../lib/util';
 import { Icon } from '../Icon';
 import { Difficulty, Html } from '../ui';
@@ -79,6 +80,7 @@ export function QuestionBody(props: Props) {
       {q.type === 'dropdown' && <Cloze {...props} q={q} />}
       {q.type === 'highlight' && <Highlight {...props} q={q} />}
       {q.type === 'bowtie' && <Bowtie {...props} q={q} />}
+      {q.type === 'calc' && <Calc {...props} q={q} />}
     </>
   );
 }
@@ -506,6 +508,150 @@ function Bowtie({ q, response, revealed, locked, onChange }: Props & { q: Bowtie
           </div>
         ))}
       </div>
+    </div>
+  );
+}
+
+
+// ------------------------------------------------------------------
+// Calculation (fill in the blank)
+// ------------------------------------------------------------------
+
+function Calc({ q, response, revealed, locked, onChange }: Props & { q: CalcQuestion }) {
+  const value = response.type === 'calc' ? response.value : '';
+  const time = q.format === 'time';
+  const parsed = parseCalcInput(value, q.format);
+  const ok = revealed && calcCorrect(q, value);
+  const notes = revealed ? calcNotes(q, value) : [];
+  return (
+    <motion.div className="calc" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 }}>
+      <label className={cx('calc-field', revealed && (ok ? 'correct' : 'wrong'))}>
+        <span className="calc-label">Your answer</span>
+        <span className="calc-box">
+          <input
+            className="calc-input"
+            inputMode={time ? 'numeric' : 'decimal'}
+            autoComplete="off"
+            spellCheck={false}
+            value={value}
+            disabled={locked}
+            placeholder={time ? 'HHMM' : ''}
+            aria-label={'Your answer' + (time ? ' (24-hour time)' : q.unit ? ' in ' + q.unit : '')}
+            onChange={(e) => onChange({ type: 'calc', value: e.target.value })}
+          />
+          <span className="calc-unit">{time ? '24-hour time' : q.unit}</span>
+        </span>
+      </label>
+      {!locked && value.trim() !== '' && parsed === null && (
+        <p className="calc-warn">{time ? 'Enter a time like 0730 or 2240.' : 'Enter a number, like 2.5.'}</p>
+      )}
+      {!locked && <Calculator />}
+      {revealed && (
+        <div className="calc-reveal">
+          <p className={cx('calc-result', ok ? 'good' : 'bad')}>
+            {ok ? (
+              <>
+                <Icon name="check" /> Correct: <b>{fmtCalc(q, parsed ?? q.answer)}</b>
+              </>
+            ) : (
+              <>
+                <Icon name="x" /> {value.trim() ? <>You entered {value.trim()}. </> : null}Correct answer: <b>{fmtCalc(q)}</b>
+              </>
+            )}
+          </p>
+          {notes.map((n) => (
+            <p key={n} className="calc-note">
+              <Icon name="alert" /> {n}
+            </p>
+          ))}
+          <h4 className="calc-steps-title">Worked solution</h4>
+          <ol className="calc-steps">
+            {q.steps.map((s, i) => (
+              <li key={i}>
+                <Html html={s} />
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </motion.div>
+  );
+}
+
+// Tiny arithmetic evaluator for the on-screen calculator (+ − × ÷, parentheses).
+function evaluate(expr: string): number | null {
+  const s = expr.replace(/×|x/gi, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/,/g, '').replace(/\s+/g, '');
+  if (!s || /[^0-9.+\-*\/()]/.test(s)) return null;
+  let i = 0;
+  const num = (): number => {
+    if (s[i] === '(') {
+      i++;
+      const v = add();
+      if (s[i] !== ')') throw new Error('paren');
+      i++;
+      return v;
+    }
+    if (s[i] === '-') {
+      i++;
+      return -num();
+    }
+    const m = /^(\d+\.?\d*|\.\d+)/.exec(s.slice(i));
+    if (!m) throw new Error('num');
+    i += m[0].length;
+    return Number(m[0]);
+  };
+  const mul = (): number => {
+    let v = num();
+    while (s[i] === '*' || s[i] === '/') {
+      const op = s[i++];
+      const r = num();
+      v = op === '*' ? v * r : v / r;
+    }
+    return v;
+  };
+  const add = (): number => {
+    let v = mul();
+    while (s[i] === '+' || s[i] === '-') {
+      const op = s[i++];
+      const r = mul();
+      v = op === '+' ? v + r : v - r;
+    }
+    return v;
+  };
+  try {
+    const v = add();
+    return i === s.length && Number.isFinite(v) ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+function Calculator() {
+  const [open, setOpen] = useState(false);
+  const [expr, setExpr] = useState('');
+  const v = evaluate(expr);
+  if (!open)
+    return (
+      <button type="button" className="link-btn calc-open" onClick={() => setOpen(true)}>
+        Open calculator
+      </button>
+    );
+  return (
+    <div className="calc-pad">
+      <input
+        className="input calc-expr"
+        value={expr}
+        onChange={(e) => setExpr(e.target.value)}
+        placeholder="e.g. 1000 × 15 ÷ 480"
+        aria-label="Calculator expression"
+        autoFocus
+      />
+      <span className="calc-eq" aria-live="polite">
+        = <b>{v === null ? '…' : Number(v.toFixed(6)).toLocaleString('en-US', { maximumFractionDigits: 6 })}</b>
+      </span>
+      <button type="button" className="link-btn" onClick={() => setOpen(false)}>
+        Hide
+      </button>
     </div>
   );
 }

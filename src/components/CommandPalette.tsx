@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { create } from 'zustand';
-import { MODULES, QUESTIONS } from '../data';
+import { MODULES, QUESTIONS, modTag } from '../data';
 import { FORMAT_SHORT, formatOf } from '../data/types';
 import { cx } from '../lib/util';
 import { Icon, type IconName } from './Icon';
@@ -39,7 +39,7 @@ const ENTRIES: Entry[] = [
   ).map(([title, to, icon]) => ({ group: 'Go to' as const, title, to, icon, hay: title.toLowerCase() })),
   ...MODULES.map((m) => ({
     group: 'Modules' as const,
-    title: `Module ${m.number} · ${m.title}`,
+    title: `${modTag(m)} · ${m.title}`,
     sub: m.tagline,
     to: `/learn/${m.id}`,
     icon: m.icon as IconName,
@@ -50,7 +50,7 @@ const ENTRIES: Entry[] = [
     m.topics.map((t) => ({
       group: 'Topics' as const,
       title: t.title,
-      sub: `Module ${m.number} · ${m.title}${t.exemplar ? ` · Exemplar ${t.exemplar}` : ''}`,
+      sub: `${modTag(m)} · ${m.title}${t.exemplar ? ` · Exemplar ${t.exemplar}` : ''}`,
       to: `/learn/${m.id}/${t.id}`,
       icon: 'book' as IconName,
       color: m.color,

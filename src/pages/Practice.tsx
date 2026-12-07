@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { MODULES, MODULE_BY_ID, UNITS, isNewModule, topicKey, unitModules } from '../data';
+import { MODULES, MODULE_BY_ID, UNITS, isNewModule, topicKey, unitModules, modTag } from '../data';
 import { CJMM_STEPS, FOCUS_AREAS, FORMATS, FORMAT_HELP, FORMAT_LABEL } from '../data/types';
 import { Icon } from '../components/Icon';
 import { Chip, toggleIn } from '../components/ui';
@@ -80,6 +80,14 @@ export function PracticeBuilder() {
         <p>Choose what to practice and how many questions. You get hints if you want them and an explanation after every answer.</p>
       </header>
 
+      <Link to="/dosage" className="card dose-banner">
+        <Icon name="beaker" />
+        <span>
+          <b>Dosage calculation</b> — practice weight-based, IV, or any mix of fill-in math problems.
+        </span>
+        <Icon name="chevronRight" />
+      </Link>
+
       <div className="builder">
         <div className="stack">
           <section className="card step-card">
@@ -110,7 +118,7 @@ export function PracticeBuilder() {
                         onClick={() => update({ modules: toggleIn(f.modules, m.id) })}
                         count={countWith({ modules: [m.id], topics: [] })}
                       >
-                        {m.number} · {m.title}
+                        {m.number ? `${m.number} · ` : ''}{m.title}
                       </Chip>
                     ))}
                   </div>
@@ -123,7 +131,7 @@ export function PracticeBuilder() {
                   {selectedModules.map((m) => (
                     <div key={m.id} className="topic-chips">
                       <span className="eyebrow" style={{ color: m.color }}>
-                        Module {m.number} topics
+                        {modTag(m)} topics
                       </span>
                       <div className="chips">
                         {m.topics.map((t) => {

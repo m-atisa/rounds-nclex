@@ -1,6 +1,6 @@
 # Unit 8 source map — Culture, Spirituality, Grief & End of Life
 
-Source folder: `Nursing/source/unit-8/` (unzipped from the Unit 8 course download) plus the Module 24, 27 and 30 study-guide PDFs in `Nursing/source/`. None of it is published. Unit 8 is a new course grouping: **Modules 24, 27 and 30**, shown on the site as **Culture & Grief**.
+Source folder: `Nursing/source/unit-8/` (unzipped from the Unit 8 course download) plus the Module 24, 27 and 30 study-guide PDFs in `Nursing/source/`. None of it is published. Unit 8 is a new course grouping: **Modules 24, 27, 30 and 31**, shown on the site as **Culture & Grief**.
 
 | Source | Slides / pages | Site lesson |
 | --- | --- | --- |
@@ -18,10 +18,14 @@ Source folder: `Nursing/source/unit-8/` (unzipped from the Unit 8 course downloa
 | Same | 10, 12–15, 20–22 | m30 · religious-practices |
 | Same | 16–19, 23–30 | m30 · spiritual-care |
 | Module 30 Spirituality study guide | LO 30.1–30.6 | split across the three m30 lessons |
+| Module 31 Stress and Coping exam study guide | §1–2, §5 (Selye GAS/LAS), §6 physiologic, §8 (pp. 2083–2093) | m31 · stress-response |
+| Same | §3, §4, §5 (Holmes & Rahe, Lazarus & Folkman, Peplau), §8 | m31 · stressors-coping |
+| Same | §6 psychologic and cognitive indicators, §7 Table 31.4, §8 | m31 · anxiety-defenses |
+| Same | §1 outcome list LO 31.5–31.10 and exemplars 31.A–C (named only; content added for the NCLEX) | m31 · stress-nursing-care |
 
 Slide text, speaker notes and SmartArt were extracted from every deck. The Spirituality deck's images were checked; they are decorative backgrounds with no text. Item-by-item coverage tables (source item → lesson section → questions/flashcards → status) are in `docs/coverage/unit-8-*.md`.
 
-The course download's title also names **Stress & Coping**, but no Stress & Coping deck or study guide was included. Stress and coping appear only where the other decks touch them (nurse self-care, compassion fatigue, healthy and unhealthy coping in grief).
+The course download's title also names **Stress & Coping**. No Stress & Coping deck was included; Module 31 is taught from its exam study guide alone. The guide only lists outcomes 31.5–31.10 and the exemplars (31.A Anxiety Disorders, 31.B Crisis, 31.C OCD), so the m31 nursing-care lesson teaches that content from current standards and labels it "added for the NCLEX".
 
 ## Process
 1. **Writing.** Eleven authors each wrote one lesson in the site's plain-language format, with 16–24 flashcards and 42 NCLEX-level questions. Each lesson has key points, a key idea for every part, common traps, an NCLEX walkthrough, a worked case, North Carolina practice notes and a course-source section. Every part cites its slides and study-guide pages.

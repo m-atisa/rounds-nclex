@@ -23,7 +23,7 @@ export function UnitOverview({ unit }: { unit: Unit }) {
           <span className="eyebrow">{unit.eyebrow}</span>
           <h2>{unit.title}</h2>
           <p>
-            {mods.length} modules · {topics} full lessons · {questions} questions · {cards} flashcards
+            {mods.length} module{mods.length === 1 ? '' : 's'} · {topics} full lessons · {questions} questions · {cards} flashcards
           </p>
         </div>
         <span className="btn btn-primary">

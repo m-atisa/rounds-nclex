@@ -8,6 +8,7 @@ import { Learn, ModulePage, TopicPage, UnitPage } from './pages/Learn';
 import { UNITS } from './data';
 import { Flashcards } from './pages/Flashcards';
 import { PracticeBuilder } from './pages/Practice';
+import { DosagePage } from './pages/Dosage';
 import { ExamBuilder } from './pages/Exam';
 import { SessionPage } from './pages/Session';
 import { Results } from './pages/Results';
@@ -29,6 +30,7 @@ const router = createHashRouter([
       { path: '/learn/:moduleId/:topicId', element: <TopicPage /> },
       { path: '/flashcards', element: <Flashcards /> },
       { path: '/practice', element: <PracticeBuilder /> },
+      { path: '/dosage', element: <DosagePage /> },
       { path: '/exam', element: <ExamBuilder /> },
       { path: '/session', element: <SessionPage /> },
       { path: '/results/:id', element: <Results /> },

@@ -20,7 +20,7 @@ export const FOCUS_AREAS = [
 ] as const;
 export type Focus = (typeof FOCUS_AREAS)[number];
 
-export const QUESTION_TYPES = ['mcq', 'sata', 'order', 'matrix', 'dropdown', 'highlight', 'bowtie'] as const;
+export const QUESTION_TYPES = ['mcq', 'sata', 'order', 'matrix', 'dropdown', 'highlight', 'bowtie', 'calc'] as const;
 export type QuestionType = (typeof QUESTION_TYPES)[number];
 
 export const TYPE_LABEL: Record<QuestionType, string> = {
@@ -31,6 +31,7 @@ export const TYPE_LABEL: Record<QuestionType, string> = {
   dropdown: 'Drop-down cloze',
   highlight: 'Highlight',
   bowtie: 'Bowtie',
+  calc: 'Calculation',
 };
 
 export const TYPE_SHORT: Record<QuestionType, string> = {
@@ -41,24 +42,28 @@ export const TYPE_SHORT: Record<QuestionType, string> = {
   dropdown: 'Cloze',
   highlight: 'Highlight',
   bowtie: 'Bowtie',
+  calc: 'Calc',
 };
 
 /** The three formats students see: priority (single answer), single best answer, select all that apply. */
-export const FORMATS = ['priority', 'single', 'sata'] as const;
+export const FORMATS = ['priority', 'single', 'sata', 'calc'] as const;
 export type Format = (typeof FORMATS)[number];
 export const FORMAT_LABEL: Record<Format, string> = {
   priority: 'Priority',
   single: 'Single best answer',
   sata: 'Select all that apply',
+  calc: 'Calculation (fill in)',
 };
-export const FORMAT_SHORT: Record<Format, string> = { priority: 'Priority', single: 'Single answer', sata: 'SATA' };
+export const FORMAT_SHORT: Record<Format, string> = { priority: 'Priority', single: 'Single answer', sata: 'SATA', calc: 'Calc' };
 export const FORMAT_HELP: Record<Format, string> = {
   priority: 'What should the nurse do or address first?',
   single: 'One correct answer',
   sata: 'Choose every correct option',
+  calc: 'Type the number, like the NCLEX',
 };
 export function formatOf(q: { type: string; priority?: boolean }): Format {
   if (q.type === 'sata') return 'sata';
+  if (q.type === 'calc') return 'calc';
   return q.priority ? 'priority' : 'single';
 }
 
@@ -145,7 +150,24 @@ export interface BowtieQuestion extends QuestionBase {
   optionRationales?: { condition?: string[]; actions?: string[]; parameters?: string[] };
 }
 
+/** Fill-in-the-blank calculation (NCLEX "calculation" item). */
+export interface CalcQuestion extends QuestionBase {
+  type: 'calc';
+  /** Unit shown after the answer box, e.g. "mL/hr". */
+  unit: string;
+  /** Correct answer after the rounding the stem asks for (times: HHMM as a number, e.g. 730). */
+  answer: number;
+  /** Other answers also accepted (e.g. weight rounded first). */
+  accept?: number[];
+  /** Decimal places the stem asks for. */
+  decimals: number;
+  format?: 'number' | 'time';
+  /** Worked solution, one step per item (HTML). */
+  steps: string[];
+}
+
 export type Question =
+  | CalcQuestion
   | ChoiceQuestion
   | SataQuestion
   | OrderQuestion
@@ -237,4 +259,5 @@ export type Response =
   | { type: 'matrix'; value: (number | null)[] }
   | { type: 'dropdown'; value: (number | null)[] }
   | { type: 'highlight'; value: number[] }
-  | { type: 'bowtie'; value: { condition: number | null; actions: number[]; parameters: number[] } };
+  | { type: 'bowtie'; value: { condition: number | null; actions: number[]; parameters: number[] } }
+  | { type: 'calc'; value: string };

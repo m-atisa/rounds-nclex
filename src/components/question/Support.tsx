@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
-import { MODULE_BY_ID, getTopic } from '../../data';
+import { MODULE_BY_ID, getTopic, modTag } from '../../data';
 import type { Question } from '../../data/types';
 import type { Confidence, Score } from '../../lib/scoring';
 import type { HintKind } from '../../store/progress';
@@ -158,7 +158,7 @@ export function Feedback({ q, score, extra }: { q: Question; score: Score; extra
           open={topicOpen}
           onClose={() => setTopicOpen(false)}
           wide
-          title={<span className="eyebrow">Module {m?.number} · {m?.title}</span>}
+          title={<span className="eyebrow">{modTag(m)} · {m?.title}</span>}
         >
           <div style={{ ['--mc' as string]: m?.color }}>
             <TopicArticle moduleId={q.moduleId} topic={topic} compact />

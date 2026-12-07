@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { QUESTIONS, topicKey, UNITS, unitModules } from '../data';
+import { QUESTIONS, topicKey, UNITS, unitModules, modTag } from '../data';
 import { Icon } from '../components/Icon';
 import { Bar, CountUp, Modal, Ring, stagger, toast } from '../components/ui';
 import { groupStats, recordsFromAttempts, statusOf, streak, type Dimension } from '../lib/analytics';
@@ -112,7 +112,7 @@ export function ProgressPage() {
                   {pct(mm / m.questions.length)}
                 </Ring>
                 <div style={{ flex: 1, minWidth: 0 }}>
-                  <span className="module-num">MODULE {m.number}</span>
+                  <span className="module-num">{modTag(m).toUpperCase()}</span>
                   <h3 style={{ margin: '2px 0 10px' }}>{m.title}</h3>
                   <div className="mini-stat">
                     <span>Attempted</span>
@@ -169,7 +169,7 @@ export function ProgressPage() {
                 return (
                   <Link key={m.id} to={`/vocab?module=${m.id}`} className="vocab-mod-row">
                     <span className="vocab-mod-name">
-                      <span className="faint small">Module {m.number}</span> {m.title}
+                      <span className="faint small">{modTag(m)}</span> {m.title}
                     </span>
                     <Bar value={list.length ? mv / list.length : 0} />
                     <span className="small muted vocab-mod-count">

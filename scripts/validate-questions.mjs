@@ -9,7 +9,7 @@ const mid = p.moduleId; const same = all.filter(x => x.p && x.p.moduleId === mid
 const topicIds = new Set(same.flatMap(x => (x.p.topics || []).map(t => t.id)));
 const otherQs = all.filter(x => x.p && path.join(new URL('../content', import.meta.url).pathname, x.f) !== target).flatMap(x => x.p.questions || []);
 const ids = new Set(otherQs.map(q => q.id));
-const exist = otherQs.filter(q => q.id.startsWith(mid + '-') || same.some(s => (s.p.questions||[]).includes(q))).map(q => ({ id: q.id, t: tokens(q.stem + ' ' + q.options.join(' ')) }));
+const exist = otherQs.filter(q => q.id.startsWith(mid + '-') || same.some(s => (s.p.questions||[]).includes(q))).map(q => ({ id: q.id, t: tokens(q.stem + ' ' + (q.options || []).join(' ')) }));
 const unit6 = ['m7','m23','m29','m38','m41'].includes(mid);
 const pos = {}; let longest = 0, mcqN = 0; const fm = { priority: 0, single: 0, sata: 0 }; const seen = [];
 for (const q of p.questions || []) {

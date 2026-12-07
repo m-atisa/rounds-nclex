@@ -204,7 +204,9 @@ function Runner({ session }: { session: Session }) {
     const onKey = (e: KeyboardEvent) => {
       if (exitOpen || reviewOpen || e.metaKey || e.ctrlKey) return;
       const el = e.target as HTMLElement;
-      if (el.closest('select, input, textarea, [role="dialog"]')) return;
+      if (el.closest('select, textarea, [role="dialog"]')) return;
+      // Enter in the calculation answer box submits; other keys typed in inputs stay in the input.
+      if (el.closest('input') && !(e.key === 'Enter' && el.classList.contains('calc-input'))) return;
       if (e.key === 'Enter' && !el.closest('button')) {
         e.preventDefault();
         if (!isExam && !item.locked) submit();
@@ -334,7 +336,7 @@ function Runner({ session }: { session: Session }) {
             </>
           ) : (
             <span className="faint small hide-sm kbd-inline">
-              <kbd>1</kbd>–<kbd>{'options' in q ? q.options.length : 6}</kbd> select · <kbd>Enter</kbd> {item.locked ? 'next' : 'submit'}
+              {q.type === 'calc' ? 'Type your answer' : <><kbd>1</kbd>–<kbd>{'options' in q ? q.options.length : 6}</kbd> select</>} · <kbd>Enter</kbd> {item.locked ? 'next' : 'submit'}
             </span>
           )}
           <div className="spacer" />

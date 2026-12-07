@@ -1,6 +1,6 @@
 import { motion, useScroll, useSpring } from 'motion/react';
 import { Link, useParams } from 'react-router-dom';
-import { MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_BY_SLUG, isNewModule, readingMinutes, topicKey, unitModules, unitOf } from '../data';
+import { MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_BY_SLUG, isNewModule, readingMinutes, topicKey, unitModules, unitOf, modTag } from '../data';
 import type { Module, Topic } from '../data/types';
 import { Icon } from '../components/Icon';
 import { TopicArticle, sectionId } from '../components/TopicArticle';
@@ -18,7 +18,7 @@ export function ModuleCard({ m }: { m: Module; label?: string }) {
   return (
     <Link to={`/learn/${m.id}`} className={cx('mod-card', isNewModule(m.id) && 'is-new')}>
       <span className="uc-top">
-        <span className="uc-eyebrow">Module {m.number}</span>
+        <span className="uc-eyebrow">{modTag(m)}</span>
         {isNewModule(m.id) && <span className="uc-new">New</span>}
       </span>
       <h3>{m.title}</h3>
@@ -93,11 +93,11 @@ export function UnitPage({ slug }: { slug: string }) {
         <p>{unit.overview}</p>
         <div className="head-actions">
           {firstLesson && <Link className="btn btn-primary" to={`/learn/${mods[0].id}/${firstLesson.id}`}>Start the first lesson</Link>}
-          <Link className="btn" to={`/practice?${query}`}>Practice this unit</Link>
+          <Link className="btn" to={unit.slug === 'dosage' ? '/dosage' : `/practice?${query}`}>Practice this unit</Link>
           <Link className="text-link" to={`/flashcards?${query}`}>Flashcards</Link>
-          <Link className="text-link" to={`/exam?${query}`}>Unit exam</Link>
+          <Link className="text-link" to={unit.slug === 'dosage' ? '/dosage?mode=exam' : `/exam?${query}`}>Unit exam</Link>
         </div>
-        <p className="head-meta">{mods.length} modules · {topics.length} lessons · {questions.length} questions</p>
+        <p className="head-meta">{mods.length} module{mods.length === 1 ? '' : 's'} · {topics.length} lessons · {questions.length} questions</p>
       </header>
       <section className="section">
         <h2 className="list-title">Modules</h2>
@@ -145,10 +145,10 @@ export function ModulePage() {
       <nav className="crumbs">
         <Link to="/learn">Learn</Link> <Icon name="chevronRight" width={14} />
         <UnitCrumb moduleId={m.id} />
-        <span>Module {m.number}</span>
+        <span>{modTag(m)}</span>
       </nav>
       <header className="page-head plain-head">
-        <span className="eyebrow">Module {m.number}</span>
+        <span className="eyebrow">{modTag(m)}</span>
         <h1>{m.title}</h1>
         <p>{m.overview || m.tagline}</p>
         <div className="head-actions">
@@ -240,14 +240,14 @@ export function TopicPage() {
         <Link to="/learn">Learn</Link> <Icon name="chevronRight" width={14} />
         <UnitCrumb moduleId={m.id} />
         <Link to={`/learn/${m.id}`}>
-          Module {m.number} · {m.title}
+          {modTag(m)} · {m.title}
         </Link>
       </nav>
       <div className="lesson-layout">
         <div className="lesson-main">
           <details className="lesson-switch">
             <summary>
-              Lesson {i + 1} of {m.topics.length} in Module {m.number}
+              Lesson {i + 1} of {m.topics.length} in {modTag(m)}
             </summary>
             <ol>
               {m.topics.map((t, k) => (
@@ -277,7 +277,7 @@ export function TopicPage() {
                 </Link>
               ) : (
                 <Link className="btn" to={`/learn/${m.id}`}>
-                  Back to Module {m.number}
+                  Back to {modTag(m)}
                 </Link>
               )}
               <Link className="text-link" to={`/flashcards?modules=${m.id}&topics=${topic.id}`}>

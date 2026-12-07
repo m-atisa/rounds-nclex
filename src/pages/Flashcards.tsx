@@ -1,7 +1,7 @@
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { FLASHCARDS, MODULE_BY_ID, getTopic } from '../data';
+import { FLASHCARDS, MODULE_BY_ID, getTopic, modTag } from '../data';
 import { Icon } from '../components/Icon';
 import { ModuleChips } from '../components/ModuleChips';
 import { Bar, Chip, Html, celebrate } from '../components/ui';
@@ -127,7 +127,7 @@ export function Flashcards() {
               color={m?.color}
               front={current.front}
               back={current.back}
-              label={`Module ${m?.number} · ${m?.title}${topicTitle ? ` · ${topicTitle}` : ''}`}
+              label={`${modTag(m)} · ${m?.title}${topicTitle ? ` · ${topicTitle}` : ''}`}
             />
           ) : (
             <motion.div key="done" className="card fc-done" initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }}>

@@ -28,7 +28,7 @@ export function ModuleChips({ selected, onChange, count }: { selected: string[];
             <div className="chips">
               {unitModules(u).map((m) => (
                 <Chip key={m.id} isNew={isNewModule(m.id)} on={selected.includes(m.id)} color={m.color} onClick={() => onChange(toggleIn(selected, m.id))} count={count?.(m)}>
-                  {m.number} · {m.title}
+                  {m.number ? `${m.number} · ` : ''}{m.title}
                 </Chip>
               ))}
             </div>

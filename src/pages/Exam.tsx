@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { MODULE_BY_ID, QUESTIONS } from '../data';
+import { MODULE_BY_ID, QUESTIONS, modTag } from '../data';
 import { Icon, type IconName } from '../components/Icon';
 import { ModuleChips } from '../components/ModuleChips';
 import { balancedPick } from '../lib/analytics';
@@ -38,7 +38,7 @@ export function ExamBuilder() {
   const start = () => {
     const qs = balancedPick(pool, n);
     const title =
-      modules.length === 1 ? `Module ${MODULE_BY_ID[modules[0]].number} exam · ${MODULE_BY_ID[modules[0]].title}` : modules.length ? 'Multi-module exam' : 'Comprehensive exam';
+      modules.length === 1 ? `${modTag(MODULE_BY_ID[modules[0]])} exam · ${MODULE_BY_ID[modules[0]].title}` : modules.length ? 'Multi-module exam' : 'Comprehensive exam';
     startSession(createSession(qs, { mode: 'exam', title, timeLimitSec: timed ? minutes * 60 : null, askConfidence }));
     navigate('/session');
   };
@@ -60,6 +60,14 @@ export function ExamBuilder() {
           types, skills and topics are solid, which are shaky, and where your time went.
         </p>
       </header>
+
+      <Link to="/dosage?mode=exam" className="card dose-banner">
+        <Icon name="beaker" />
+        <span>
+          <b>Dosage calculation exam</b> — a timed set of fill-in math problems from the skill sets you choose.
+        </span>
+        <Icon name="chevronRight" />
+      </Link>
 
       <div className="builder">
         <div className="stack">

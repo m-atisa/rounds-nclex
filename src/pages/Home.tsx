@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { MODULE_BY_ID, UNITS, getTopic, unitModules } from '../data';
+import { MODULE_BY_ID, UNITS, getTopic, unitModules, modTag } from '../data';
 import { Icon, type IconName } from '../components/Icon';
 import { emptyFilters, matchQuestions, recommendations, recordsFromAttempts, smartPick, statusOf, streak } from '../lib/analytics';
 import { createSession } from '../lib/session';
@@ -47,7 +47,7 @@ export function Home() {
 
   let next: { label: string; title: string; detail: string; to: string; cta: string };
   if (active) next = { label: 'Pick up where you left off', title: active.title, detail: `Question ${active.idx + 1} of ${active.qids.length}`, to: '/session', cta: 'Resume session' };
-  else if (lastT && lastM) next = { label: 'Continue reading', title: lastT.title, detail: `Module ${lastM.number} · ${lastM.title}`, to: `/learn/${lastMid}/${lastTid}`, cta: 'Open lesson' };
+  else if (lastT && lastM) next = { label: 'Continue reading', title: lastT.title, detail: `${modTag(lastM)} · ${lastM.title}`, to: `/learn/${lastMid}/${lastTid}`, cta: 'Open lesson' };
   else next = { label: 'Start here', title: firstUnit.title, detail: `${firstUnit.eyebrow}. Read a lesson, then practice its questions.`, to: `/learn/${firstUnit.slug}`, cta: 'Open this unit' };
 
   return (
