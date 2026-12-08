@@ -5,7 +5,7 @@ import { RouterProvider, createHashRouter } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { Learn, ModulePage, TopicPage, UnitPage } from './pages/Learn';
-import { UNITS } from './data';
+import { UNITS, UNIT_ALIASES } from './data';
 import { Flashcards } from './pages/Flashcards';
 import { PracticeBuilder } from './pages/Practice';
 import { DosagePage } from './pages/Dosage';
@@ -26,6 +26,7 @@ const router = createHashRouter([
       { path: '/', element: <Home /> },
       { path: '/learn', element: <Learn /> },
       ...UNITS.map((u) => ({ path: `/learn/${u.slug}`, element: <UnitPage slug={u.slug} /> })),
+      ...Object.keys(UNIT_ALIASES).map((slug) => ({ path: `/learn/${slug}`, element: <UnitPage slug={slug} /> })),
       { path: '/learn/:moduleId', element: <ModulePage /> },
       { path: '/learn/:moduleId/:topicId', element: <TopicPage /> },
       { path: '/flashcards', element: <Flashcards /> },

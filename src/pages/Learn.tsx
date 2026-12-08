@@ -1,6 +1,6 @@
 import { motion, useScroll, useSpring } from 'motion/react';
-import { Link, useParams } from 'react-router-dom';
-import { MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_BY_SLUG, isNewModule, readingMinutes, topicKey, unitModules, unitOf, modTag } from '../data';
+import { Link, Navigate, useParams } from 'react-router-dom';
+import { MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_ALIASES, UNIT_BY_SLUG, isNewModule, readingMinutes, topicKey, unitModules, unitOf, modTag } from '../data';
 import type { Module, Topic } from '../data/types';
 import { Icon } from '../components/Icon';
 import { TopicArticle, sectionId } from '../components/TopicArticle';
@@ -78,6 +78,7 @@ export function Learn() {
 
 export function UnitPage({ slug }: { slug: string }) {
   const unit = UNIT_BY_SLUG[slug];
+  if (!unit && UNIT_ALIASES[slug]) return <Navigate to={`/learn/${UNIT_ALIASES[slug]}`} replace />;
   if (!unit) return <NotFound />;
   const mods = unitModules(unit);
   const query = `modules=${unit.moduleIds.join(',')}`;

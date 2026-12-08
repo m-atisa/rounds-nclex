@@ -1,21 +1,23 @@
 import { motion } from 'motion/react';
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { MODULE_BY_ID, QUESTION_BY_ID } from '../data';
+import { DOSAGE_MODULE_ID, MODULE_BY_ID, QUESTIONS, QUESTION_BY_ID, getTopic } from '../data';
 import type { Question } from '../data/types';
 import { FORMAT_SHORT, formatOf } from '../data/types';
 import { Icon } from '../components/Icon';
 import { CaseLayout } from '../components/question/Exhibit';
 import { QuestionBody, QuestionMeta } from '../components/question/QuestionView';
 import { Feedback } from '../components/question/Support';
+import { TopicsToWork } from '../components/TopicsToWork';
+import { lessonHref } from '../lib/links';
 import { Bar, CountUp, Modal, Ring, celebrate, stagger } from '../components/ui';
-import { groupStats, recommendations, type Dimension, type GroupStat, type PerfRecord } from '../lib/analytics';
-import { PACE_SECONDS, classify, fragileReasons, isAnswered, scoreResponse, type Mastery } from '../lib/scoring';
+import { groupStats, statusOf, type Dimension, type GroupStat, type PerfRecord } from '../lib/analytics';
+import { isMiss, pickRetake, scaledTimeLimit, topicKeyOf, weakTopics } from '../lib/retake';
+import { PACE_SECONDS, classify, fmtCalc, fragileReasons, isAnswered, scoreResponse, type Mastery } from '../lib/scoring';
 import { createSession } from '../lib/session';
-import { cx, fmtDuration, pct } from '../lib/util';
+import { cx, fmtDuration, letter, pct } from '../lib/util';
 import { useProgress, type Session, type SessionItem } from '../store/progress';
 import { NotFound } from './NotFound';
-
 interface Row extends PerfRecord {
   i: number;
   item: SessionItem;
@@ -60,14 +62,32 @@ export function buildRows(session: Session): Row[] {
     .filter((r): r is Row => r !== null);
 }
 
+type ReviewFilter = 'missed' | 'shaky' | 'all';
+
 export function Results() {
   const { id = '' } = useParams();
   const session = useProgress((s) => s.sessions.find((x) => x.id === id));
   const startSession = useProgress((s) => s.startSession);
+  const attempts = useProgress((s) => s.attempts);
   const navigate = useNavigate();
   const rows = useMemo(() => (session ? buildRows(session) : []), [session]);
   const [dim, setDim] = useState<Dimension>('type');
-  const [open, setOpen] = useState<Row | null>(null);
+  const [open, setOpen] = useState<{ list: Row[]; i: number } | null>(null);
+  const missedRows = rows.filter((r) => isMiss(r.mastery));
+  const fragile = rows.filter((r) => r.mastery === 'fragile');
+  const [filter, setFilter] = useState<ReviewFilter>(() => (missedRows.length ? 'missed' : fragile.length ? 'shaky' : 'all'));
+  const weak = useMemo(() => weakTopics(rows), [rows]);
+  // Picked once per visit so the count on the button matches the set that starts.
+  const retakeSet = useMemo(
+    () => {
+      // A calculations-only set (dosage "calculations only") stays calculations-only.
+      const calcOnly = rows.length > 0 && rows.every((r) => r.q.type === 'calc');
+      const bank = calcOnly ? QUESTIONS.filter((q) => q.type === 'calc') : QUESTIONS;
+      return pickRetake({ records: rows, bank, status: (qid) => statusOf(attempts, qid) });
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- history is read once; re-picking on every answer would reshuffle the set
+    [rows],
+  );
 
   const score = rows.length ? rows.reduce((s, r) => s + r.score, 0) / rows.length : 0;
   useEffect(() => {
@@ -76,6 +96,7 @@ export function Results() {
 
   if (!session) return <NotFound />;
   const isExam = session.mode === 'exam';
+  const isDosage = rows.length > 0 && rows.every((r) => r.q.moduleId === DOSAGE_MODULE_ID);
   const scopeModules = [...new Set(rows.map((r) => r.q.moduleId))];
   const counts = { mastered: 0, fragile: 0, missed: 0, skipped: 0 } as Record<Mastery, number>;
   rows.forEach((r) => counts[r.mastery]++);
@@ -83,26 +104,51 @@ export function Results() {
   const correct = rows.filter((r) => r.correct).length;
   const hints = rows.reduce((s, r) => s + r.item.hints.length, 0);
   const groups = groupStats(rows, dim, scopeModules);
-  const recs = recommendations(rows, scopeModules, 3);
-  const fragile = rows.filter((r) => r.mastery === 'fragile');
   const lucky = rows.filter((r) => r.correct && r.item.confidence === 'guess').length;
   const overconfident = rows.filter((r) => !r.correct && r.item.confidence === 'sure').length;
+  const weakest = isDosage ? null : weakestArea(rows, scopeModules);
+
+  const shown = filter === 'missed' ? missedRows : filter === 'shaky' ? fragile : rows;
 
   const headline =
     score >= 0.9 ? 'Outstanding work' : score >= 0.8 ? 'Strong performance' : score >= 0.65 ? 'Solid foundation' : score >= 0.5 ? 'Keep building' : 'Every expert started here';
   const sub =
     score >= 0.8
-      ? 'You’re thinking like a nurse. Lock it in by clearing the shaky ones below.'
+      ? fragile.length
+        ? 'You’re thinking like a nurse. Lock it in by clearing the shaky ones below.'
+        : 'You’re thinking like a nurse. Keep it going with a new set.'
       : score >= 0.6
         ? 'You’re close to the passing zone. Focused practice on your weak spots will move you fastest.'
         : 'This is exactly what practice is for. Review the rationales, then target the areas below.';
 
-  const retryMissed = () => {
-    const qs = rows.filter((r) => r.mastery !== 'mastered').map((r) => r.q);
+  const redo = (qs: Question[], title: string) => {
     if (!qs.length) return;
-    startSession(createSession(qs, { mode: 'practice', title: 'Review: missed & shaky' }));
+    startSession(createSession(qs, { mode: 'practice', title }));
     navigate('/session');
   };
+  const retryMissed = () => redo(rows.filter((r) => r.mastery !== 'mastered').map((r) => r.q), 'Review: missed & shaky');
+  const redoMissed = () => redo(missedRows.map((r) => r.q), 'Redo: questions I missed');
+  const redoShaky = () => redo(fragile.map((r) => r.q), 'Redo: shaky questions');
+
+  const retakeLimit = isExam ? scaledTimeLimit(session.timeLimitSec, rows.length, retakeSet.length) : null;
+  const retakeTopics = () => {
+    if (!retakeSet.length) return;
+    const keys = [...new Set(retakeSet.map(topicKeyOf))];
+    const mods = [...new Set(retakeSet.map((q) => q.moduleId))];
+    const source = new URLSearchParams({ modules: mods.join(','), topics: keys.join(',') }).toString();
+    startSession(
+      createSession(retakeSet, {
+        mode: session.mode,
+        title: `${isDosage ? 'Dosage calc ' : ''}${isExam ? 'exam' : 'practice'} · topics I missed`.replace(/^./, (c) => c.toUpperCase()),
+        timeLimitSec: retakeLimit,
+        askConfidence: session.askConfidence,
+        source: isExam ? undefined : source,
+      }),
+    );
+    navigate('/session');
+  };
+
+  const againHref = isDosage ? `/dosage${isExam ? '?mode=exam' : ''}` : isExam ? '/exam' : `/practice${session.source ? `?${session.source}` : ''}`;
 
   return (
     <div className="container">
@@ -186,99 +232,154 @@ export function Results() {
         )}
       </section>
 
-      {recs.length > 0 && (
-        <section className="section">
-          <div className="section-head">
-            <div>
-              <span className="eyebrow">Recommended next</span>
-              <h2>Where practice pays off most</h2>
-            </div>
-          </div>
-          <motion.div className="grid grid-3" variants={stagger.container} initial="hidden" whileInView="show" viewport={{ once: true }}>
-            {recs.map((g) => (
-              <motion.div key={g.dim + g.key} variants={stagger.item} className="card rec-card">
-                <span className="eyebrow">{DIMS.find((d) => d.d === g.dim)?.label}</span>
-                <h3>{g.label}</h3>
-                {g.sub && <p className="faint small">{g.sub}</p>}
-                <p className="muted small">
-                  {pct(g.acc)} accuracy · {g.n} question{g.n > 1 ? 's' : ''}
-                  {g.fragile ? ` · ${g.fragile} shaky` : ''} · {fmtDuration(g.avgMs)} avg
-                </p>
-                <Link className="btn btn-primary btn-sm" to={`/practice?${g.practiceQuery}&pool=smart`}>
-                  Practice this <Icon name="arrowRight" />
-                </Link>
-              </motion.div>
-            ))}
-          </motion.div>
-        </section>
-      )}
-
-      <section className="section">
+      <section className="section" id="review">
         <div className="section-head">
           <div>
-            <span className="eyebrow">Performance insights</span>
-            <h2>Strengths &amp; gaps</h2>
+            <span className="eyebrow">Review</span>
+            <h2>Review your answers</h2>
           </div>
-          <div className="seg" role="tablist">
-            {DIMS.map((d) => (
-              <button key={d.d} role="tab" aria-pressed={dim === d.d} onClick={() => setDim(d.d)}>
-                {dim === d.d && <motion.span layoutId="dim-pill" className="seg-pill" />}
-                <span>{d.label}</span>
+          <div className="seg" role="group" aria-label="Show questions">
+            {(
+              [
+                { v: 'missed', label: 'Missed', n: missedRows.length },
+                { v: 'shaky', label: 'Shaky', n: fragile.length },
+                { v: 'all', label: 'All', n: rows.length },
+              ] as const
+            ).map((f) => (
+              <button key={f.v} type="button" aria-pressed={filter === f.v} onClick={() => setFilter(f.v)}>
+                {filter === f.v && <motion.span layoutId="review-pill" className="seg-pill" />}
+                <span>
+                  {f.label} <span className="seg-count">{f.n}</span>
+                </span>
               </button>
             ))}
           </div>
         </div>
-        <InsightTable groups={groups} key={dim} />
-      </section>
-
-      <section className="section">
-        <div className="section-head">
-          <div>
-            <span className="eyebrow">Pacing</span>
-            <h2>Time on each question</h2>
+        {isExam && <p className="faint small review-note">Exam mode hid the explanations. Open any question to see your answer, the correct answer, and why.</p>}
+        {shown.length ? (
+          <div className="stack">
+            {shown.map((r, i) => (
+              <ReviewItem
+                key={r.q.id}
+                r={r}
+                onOpen={() => setOpen({ list: shown, i })}
+                reasons={r.mastery === 'fragile' ? fragileReasons({ q: r.q, ms: r.ms, hints: r.item.hints.length, confidence: r.item.confidence }) : undefined}
+              />
+            ))}
           </div>
-          <span className="faint small">Dashed line ≈ NCLEX pace for that item type. Tap a bar to review.</span>
-        </div>
-        <PaceChart rows={rows} onPick={setOpen} />
+        ) : (
+          <p className="card review-empty">
+            <Icon name="check" /> {filter === 'missed' ? 'You didn’t miss any questions.' : 'No shaky answers. Every correct answer was quick and confident.'}
+          </p>
+        )}
       </section>
 
-      {fragile.length > 0 && (
+      {weak.length > 0 && (
         <section className="section">
           <div className="section-head">
             <div>
-              <span className="eyebrow">Right, but shaky</span>
-              <h2>You got these — but not solidly</h2>
+              <span className="eyebrow">What to study next</span>
+              <h2>Topics to work on</h2>
             </div>
           </div>
-          <div className="stack">
-            {fragile.map((r) => (
-              <ReviewItem key={r.q.id} r={r} onOpen={() => setOpen(r)} reasons={fragileReasons({ q: r.q, ms: r.ms, hints: r.item.hints.length, confidence: r.item.confidence })} />
-            ))}
-          </div>
+          <TopicsToWork topics={weak} />
+          {weakest && (
+            <p className="weakest-line">
+              <Icon name="target" width={16} />
+              <span>
+                {weakest.dim === 'cjmm' ? 'Clinical-judgment step' : 'Question format'} to watch: <b>{weakest.label}</b> — {weakest.mastered + weakest.fragile} of {weakest.n} right.{' '}
+                <Link to={`/practice?${weakest.practiceQuery}`}>Practice it</Link>
+              </span>
+            </p>
+          )}
         </section>
       )}
 
       <section className="section">
         <div className="section-head">
           <div>
-            <span className="eyebrow">Review</span>
-            <h2>Every question, with rationales</h2>
+            <span className="eyebrow">Try again</span>
+            <h2>Retake</h2>
           </div>
         </div>
-        <div className="stack">
-          {rows.map((r) => (
-            <ReviewItem key={r.q.id} r={r} onOpen={() => setOpen(r)} />
-          ))}
-        </div>
+        {missedRows.length ? (
+          <div className="retake-grid">
+            <button type="button" className="retake-opt primary" onClick={retakeTopics} disabled={!retakeSet.length}>
+              <Icon name="refresh" />
+              <span>
+                <b>New questions from the topics I missed</b>
+                <small>
+                  {retakeSet.length} question{retakeSet.length === 1 ? '' : 's'} · {weak.length} topic{weak.length === 1 ? '' : 's'} ·{' '}
+                  {isExam ? `exam${retakeLimit ? `, ${Math.round(retakeLimit / 60)} min` : ', untimed'}` : 'practice'}
+                </small>
+              </span>
+            </button>
+            <button type="button" className="retake-opt" onClick={redoMissed}>
+              <Icon name="arrowLeft" />
+              <span>
+                <b>
+                  Redo the {missedRows.length === 1 ? 'question' : `${missedRows.length} questions`} I missed
+                </b>
+                <small>Same questions, with the explanation after each</small>
+              </span>
+            </button>
+            {fragile.length > 0 && (
+              <button type="button" className="link-btn retake-more" onClick={retryMissed}>
+                Or redo missed &amp; shaky ({missedRows.length + fragile.length})
+              </button>
+            )}
+          </div>
+        ) : (
+          <div className="card retake-done">
+            <Icon name="check" />
+            <div>
+              <b>You didn’t miss anything. Nice work.</b>
+              <p className="muted small">
+                {fragile.length
+                  ? `${fragile.length} answer${fragile.length === 1 ? ' was' : 's were'} right but shaky. One more pass will lock ${fragile.length === 1 ? 'it' : 'them'} in.`
+                  : 'Keep the streak going with a new set.'}
+              </p>
+              {fragile.length > 0 && (
+                <button type="button" className="btn btn-sm" onClick={redoShaky}>
+                  <Icon name="refresh" /> Redo the shaky {fragile.length === 1 ? 'one' : 'ones'}
+                </button>
+              )}
+            </div>
+          </div>
+        )}
       </section>
 
+      <details className="more-options section results-more">
+        <summary>
+          More detail <span className="faint">— by question format, clinical judgment, skill, topic, and time on each question</span>
+        </summary>
+        <div className="more-body">
+          <section>
+            <div className="section-head">
+              <h3 style={{ margin: 0 }}>Strengths &amp; gaps</h3>
+              <div className="seg" role="tablist">
+                {DIMS.map((d) => (
+                  <button key={d.d} role="tab" aria-pressed={dim === d.d} onClick={() => setDim(d.d)}>
+                    {dim === d.d && <motion.span layoutId="dim-pill" className="seg-pill" />}
+                    <span>{d.label}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+            <InsightTable groups={groups} key={dim} />
+          </section>
+          <section>
+            <div className="section-head">
+              <h3 style={{ margin: 0 }}>Time on each question</h3>
+              <span className="faint small">Dashed line ≈ NCLEX pace for that item type. Tap a bar to review.</span>
+            </div>
+            <PaceChart rows={rows} onPick={(r) => setOpen({ list: rows, i: rows.indexOf(r) })} />
+          </section>
+        </div>
+      </details>
+
       <div className="results-actions">
-        {rows.some((r) => r.mastery !== 'mastered') && (
-          <button className="btn btn-accent btn-lg" onClick={retryMissed}>
-            <Icon name="refresh" /> Redo missed &amp; shaky
-          </button>
-        )}
-        <Link className="btn btn-lg" to={isExam ? '/exam' : `/practice${session.source ? `?${session.source}` : ''}`}>
+        <Link className="btn btn-lg" to={againHref}>
           {isExam ? 'New exam' : 'Practice again'}
         </Link>
         <Link className="btn btn-ghost btn-lg" to="/">
@@ -286,30 +387,169 @@ export function Results() {
         </Link>
       </div>
 
-      <Modal open={!!open} onClose={() => setOpen(null)} wide title={open && <span className="eyebrow">Question {open.i + 1}</span>}>
-        {open && (
-          <CaseLayout q={open.q}>
-          <div className="q-card review" style={{ ['--mc' as string]: MODULE_BY_ID[open.q.moduleId]?.color }}>
-            <QuestionMeta q={open.q} />
-            <QuestionBody q={open.q} response={open.item.response} perm={open.item.perm} revealed locked onChange={() => {}} />
-            <Feedback
-              q={open.q}
-              score={open.answered ? scoreResponse(open.q, open.item.response) : { score: 0, correct: false, earned: 0, possible: 1 }}
-              extra={
-                <div className="pace-note">
-                  <span className="badge">
-                    <Icon name="clock" width={13} /> {fmtDuration(open.ms)}
-                  </span>
-                  {open.item.confidence && <span className="badge">Confidence: {open.item.confidence}</span>}
-                  {!open.answered && <span className="badge badge-bad">Not answered</span>}
-                </div>
-              }
-            />
-          </div>
-          </CaseLayout>
-        )}
-      </Modal>
+      <ReviewModal open={open} setOpen={setOpen} />
     </div>
+  );
+}
+
+/** The weakest clinical-judgment step or question format with at least 2 questions and under 70%. */
+function weakestArea(rows: Row[], scopeModules: string[]): GroupStat | null {
+  const cands = [...groupStats(rows, 'cjmm', scopeModules), ...groupStats(rows, 'type', scopeModules)].filter(
+    (g) => g.n >= 2 && g.acc < 0.7 && g.key !== 'Unspecified',
+  );
+  cands.sort((a, b) => a.acc - b.acc || b.n - a.n);
+  return cands[0] ?? null;
+}
+
+function ReviewModal({ open, setOpen }: { open: { list: Row[]; i: number } | null; setOpen: (o: { list: Row[]; i: number } | null) => void }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const r = open ? open.list[open.i] : null;
+  const total = open?.list.length ?? 0;
+  const close = useCallback(() => setOpen(null), [setOpen]);
+  const go = useCallback(
+    (d: number) => {
+      if (!open) return;
+      const i = open.i + d;
+      if (i < 0 || i >= open.list.length) return;
+      setOpen({ ...open, i });
+    },
+    [open, setOpen],
+  );
+  useEffect(() => {
+    ref.current?.closest('.modal-panel')?.scrollTo({ top: 0 });
+  }, [r]);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement;
+      if (el.closest('input, textarea, select') || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'ArrowRight') go(1);
+      if (e.key === 'ArrowLeft') go(-1);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, go]);
+  const topic = r ? getTopic(r.q.moduleId, r.q.topic) : undefined;
+  return (
+    <Modal
+      open={!!r}
+      onClose={close}
+      wide
+      title={
+        r && (
+          <span className="eyebrow">
+            Question {r.i + 1}
+            {total > 1 ? ` · ${open!.i + 1} of ${total}` : ''}
+          </span>
+        )
+      }
+    >
+      {r && (
+        <div ref={ref} key={r.q.id}>
+          <AnswerCompare r={r} />
+          <CaseLayout q={r.q}>
+            <div className="q-card review" style={{ ['--mc' as string]: MODULE_BY_ID[r.q.moduleId]?.color }}>
+              <QuestionMeta q={r.q} />
+              <QuestionBody q={r.q} response={r.item.response} perm={r.item.perm} revealed locked onChange={() => {}} />
+              <Feedback
+                q={r.q}
+                score={r.answered ? scoreResponse(r.q, r.item.response) : { score: 0, correct: false, earned: 0, possible: 1 }}
+                extra={
+                  <div className="pace-note">
+                    <span className="badge">
+                      <Icon name="clock" width={13} /> {fmtDuration(r.ms)}
+                    </span>
+                    {r.item.confidence && <span className="badge">Confidence: {r.item.confidence}</span>}
+                    {!r.answered && <span className="badge badge-bad">Not answered</span>}
+                  </div>
+                }
+              />
+            </div>
+          </CaseLayout>
+          <p className="faint small review-kbd hide-sm">
+            <kbd>←</kbd> <kbd>→</kbd> move between questions · <kbd>Esc</kbd> close
+          </p>
+          <div className="review-nav">
+            <button type="button" className="btn" onClick={() => go(-1)} disabled={open!.i === 0} aria-label="Previous question">
+              <Icon name="arrowLeft" /> <span className="hide-sm">Previous</span>
+            </button>
+            {topic ? (
+              <Link className="btn btn-ghost review-lesson" to={lessonHref(r.q.moduleId, r.q.topic)}>
+                <Icon name="book" /> <span>Read the lesson</span>
+              </Link>
+            ) : (
+              <span />
+            )}
+            {open!.i < total - 1 ? (
+              <button type="button" className="btn btn-primary" onClick={() => go(1)} aria-label="Next question">
+                <span className="hide-sm">Next</span> <Icon name="arrowRight" />
+              </button>
+            ) : (
+              <button type="button" className="btn btn-primary" onClick={close}>
+                Done
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+    </Modal>
+  );
+}
+
+/** One line at the top of a reviewed question: what the student answered against the key. */
+function AnswerCompare({ r }: { r: Row }) {
+  const { q, item } = r;
+  const resp = item.response;
+  const pos = (orig: number) => (item.perm.length ? item.perm.indexOf(orig) : orig);
+  let text: React.ReactNode = null;
+  if (!r.answered) text = 'You didn’t answer this one. The correct answer is marked below.';
+  else if (q.type === 'mcq' && resp.type === 'mcq' && resp.value !== null) {
+    text = r.correct ? (
+      <>
+        You chose <b>{letter(pos(resp.value))}</b>, the correct answer.
+      </>
+    ) : (
+      <>
+        You chose <b>{letter(pos(resp.value))}</b>. The correct answer is <b>{letter(pos(q.answer))}</b>.
+      </>
+    );
+  } else if (q.type === 'sata' && resp.type === 'sata') {
+    const key = new Set(q.answer);
+    const right = resp.value.filter((v) => key.has(v)).length;
+    const wrong = resp.value.length - right;
+    text = (
+      <>
+        You picked <b>{right}</b> of the <b>{key.size}</b> correct options{wrong ? (
+          <>
+            {' '}
+            and <b>{wrong}</b> wrong one{wrong === 1 ? '' : 's'}
+          </>
+        ) : null}
+        .
+      </>
+    );
+  } else if (q.type === 'calc' && resp.type === 'calc') {
+    text = (
+      <>
+        You entered <b>{resp.value}</b>
+        {r.correct ? '. Correct.' : <>. The answer is <b>{fmtCalc(q)}</b>.</>}
+      </>
+    );
+  } else text = r.correct ? 'You got this one fully right.' : 'Your answer is marked below: green is correct, red is wrong.';
+  const cls = r.mastery === 'mastered' ? 'good' : r.mastery === 'fragile' ? 'part' : 'bad';
+  return (
+    <p className={cx('answer-compare', cls)}>
+      <span className={cx('review-dot', cls)}>
+        <Icon name={r.correct ? 'check' : r.score > 0 ? 'minus' : 'x'} />
+      </span>
+      <span>
+        <b className="answer-verdict">
+          {MASTERY_META[r.mastery].label}
+          {r.mastery === 'missed' && r.score > 0 ? ', partial credit' : ''}.
+        </b>{' '}
+        {text}
+      </span>
+    </p>
   );
 }
 

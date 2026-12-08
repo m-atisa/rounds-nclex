@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { CJMM_STEPS, FOCUS_AREAS, formatOf } from './types';
-import { MODULES, QUESTIONS, UNITS, UNIT_6, UNIT_6_MODULES, UNIT_BY_SLUG, unitModules } from './index';
+import { COURSE_UNIT_TOPICS, MODULES, QUESTIONS, UNITS, UNIT_6, UNIT_6_MODULES, UNIT_BY_SLUG, unitModules } from './index';
 import { calcCorrect, parseCalcInput } from '../lib/scoring';
 import { VOCAB, vocabFor } from './vocab';
 
 describe('content integrity', () => {
   it('loads all modules', () => {
-    expect(MODULES.map((m) => m.number)).toEqual([0, 5, 6, 7, 10, 15, 16, 21, 23, 24, 27, 29, 30, 31, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 49, 50]);
+    expect(MODULES.map((m) => m.number)).toEqual([0, 0, 3, 5, 6, 7, 9, 10, 13, 15, 16, 18, 20, 21, 23, 24, 27, 29, 30, 31, 36, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51]);
   });
 
   it('assigns every module to exactly one unit', () => {
@@ -19,7 +19,12 @@ describe('content integrity', () => {
     expect(unitModules(UNIT_BY_SLUG.professional).map((m) => m.number)).toEqual([37, 39, 43, 45, 46, 47, 50]);
     expect(unitModules(UNIT_BY_SLUG['unit-7']).map((m) => m.number)).toEqual([42, 44, 49]);
     expect(unitModules(UNIT_BY_SLUG['unit-8']).map((m) => m.number)).toEqual([24, 27, 30, 31]);
-    const pro = [...unitModules(UNIT_BY_SLUG.professional), ...unitModules(UNIT_BY_SLUG['unit-7']), ...unitModules(UNIT_BY_SLUG['unit-8'])];
+    expect(unitModules(UNIT_BY_SLUG['unit-1']).map((m) => m.id)).toEqual(['vs', 'm36']);
+    expect(unitModules(UNIT_BY_SLUG['unit-2']).map((m) => m.number)).toEqual([9, 51]);
+    expect(unitModules(UNIT_BY_SLUG['unit-3']).map((m) => m.number)).toEqual([20, 18, 13, 3]);
+    expect(unitModules(UNIT_BY_SLUG['unit-4']).map((m) => m.number)).toEqual([15, 16, 10, 21]);
+    expect(unitModules(UNIT_BY_SLUG['unit-5']).map((m) => m.number)).toEqual([6, 5]);
+    const pro = [...unitModules(UNIT_BY_SLUG.professional), ...unitModules(UNIT_BY_SLUG['unit-7']), ...unitModules(UNIT_BY_SLUG['unit-8']), ...unitModules(UNIT_BY_SLUG['unit-2']), ...unitModules(UNIT_BY_SLUG['unit-3'])].concat(MODULES.filter((m) => m.id === 'm36'));
     for (const m of pro) {
       expect(new Set(m.questions.map(formatOf)), m.id).toEqual(new Set(['priority', 'single', 'sata']));
       expect(new Set(m.questions.map((q) => q.cjmm)), m.id).toEqual(new Set(CJMM_STEPS));
@@ -125,6 +130,64 @@ describe('content integrity', () => {
     for (const m of ['m24', 'm27', 'm30', 'm31']) expect(MODULES.find((x) => x.id === m)!.questions.length, m).toBeGreaterThanOrEqual(120);
   });
 
+  it('gives every course-unit lesson the full lesson standard', () => {
+    expect(COURSE_UNIT_TOPICS.size).toBeGreaterThanOrEqual(40);
+    for (const key of COURSE_UNIT_TOPICS) {
+      const [mid, tid] = key.split(':');
+      const m = MODULES.find((x) => x.id === mid)!;
+      const t = m.topics.find((x) => x.id === tid)!;
+      const words = JSON.stringify(t).replace(/<[^>]+>/g, ' ').split(/\s+/).length;
+      expect(words, `${key} words`).toBeGreaterThan(2200);
+      expect(m.questions.filter((q) => q.topic === tid && q.type !== 'calc').length, `${key} questions`).toBeGreaterThanOrEqual(42);
+      expect(m.flashcards.filter((c) => c.topic === tid).length, `${key} cards`).toBeGreaterThanOrEqual(16);
+      const heads = t.sections?.map((s) => s.heading ?? '') ?? [];
+      expect(heads, key).toContain('Course source & clinical clarification');
+      expect(heads.some((h) => h.startsWith('Common traps')), `${key} traps`).toBe(true);
+    }
+  });
+
+  it('never repeats a section body across lessons', () => {
+    const seen = new Map<string, string>();
+    for (const m of MODULES) for (const t of m.topics) for (const s of t.sections ?? []) {
+      const body = (s.body ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+      if (body.length < 150) continue;
+      const key = body.slice(0, 220);
+      const here = `${m.id}/${t.id} · ${s.heading}`;
+      expect(seen.get(key), here).toBeUndefined();
+      seen.set(key, here);
+    }
+  });
+
+  it('covers the course Unit 1–5 materials', () => {
+    const mod = (id: string) => MODULES.find((m) => m.id === id)!;
+    const ids = (id: string) => mod(id).topics.map((t) => t.id);
+    expect(ids('m15').indexOf('resp-drug-classes-biologics')).toBe(ids('m15').indexOf('respiratory-medications') + 1);
+    expect(ids('m15').at(-1)).toBe('oxygenation-perfusion-judgment');
+    expect(ids('m16').slice(ids('m16').indexOf('promotion-interventions') + 1, -1)).toEqual(['cv-bp-medications', 'cv-heart-rhythm-medications', 'cv-clot-lipid-medications']);
+    expect(ids('m21').slice(-2)).toEqual(['sterile-technique-wound-culture', 'dressings-drains-npwt']);
+    const ex = (id: string) => mod(id).topics.map((t) => t.exemplar ?? '').join(' ');
+    expect(mod('vs').topics.map((t) => t.id)).toEqual(["vs-basics-temperature","vs-pulse-respirations-spo2","vs-blood-pressure-map"]);
+    expect(mod('m18').topics.map((t) => t.id)).toEqual(["sensory-perception-foundations","sensory-assessment-screening","hearing-impairment","eye-disorders-injuries","balance-meniere-neuropathy"]);
+    for (const e of ['9.A', '9.H']) expect(ex('m9')).toContain(e);
+    for (const e of ['51.A', '51.C', '51.D']) expect(ex('m51')).toContain(e);
+    expect(mod('vs').questions.filter((q) => q.type === 'calc').length).toBeGreaterThanOrEqual(20);
+  });
+
+  it('covers every Fundamentals study guide with its own lessons', () => {
+    const mod = (id: string) => MODULES.find((m) => m.id === id)!;
+    const ids = (id: string) => mod(id).topics.map((t) => t.id);
+    expect(ids('m3')).toEqual(['comfort-foundations', 'comfort-alterations', 'comfort-care', 'pain-acute-chronic', 'pain-medications', 'sleep-rest-disorders']);
+    expect(ids('m9')).toEqual(['infection-chain', 'infection-course', 'infection-control-hai', 'infection-assessment-lifespan', 'antibiotics-pharmacology', 'antimicrobials-nonbacterial', 'cellulitis', 'urinary-tract-infection', 'childhood-infections-rash', 'childhood-infections-vpd']);
+    expect(ids('m13')).toEqual(['mobility-foundations', 'mobility-alterations', 'mobility-related', 'mobility-tests-meds']);
+    expect(ids('m20')).toEqual(['thermo-physiology', 'thermo-alterations', 'thermo-lifespan']);
+    expect(ids('m36')).toEqual(['critical-thinking', 'decision-making', 'clinical-judgment', 'np-assessment-diagnosis', 'np-planning-care-plans', 'np-implementation-evaluation', 'prioritizing-care']);
+    expect(ids('m51')).toEqual(['safety-foundations', 'safety-systems', 'injury-prevention-children', 'injury-prevention-adults-home', 'nurse-safety', 'med-safety-basics', 'med-safety-admin']);
+    const ex = (id: string) => mod(id).topics.map((t) => t.exemplar ?? '').join(' ');
+    for (const e of ['36.A', '36.B', '36.C']) expect(ex('m36')).toContain(e);
+    expect(ex('m51')).toContain('51.D');
+    for (const m of ['m3', 'm9', 'm13', 'm20', 'm36', 'm51']) expect(mod(m).questions.length, m).toBeGreaterThanOrEqual(42 * mod(m).topics.length);
+  });
+
   it('has a vocab deck for every module with unique keys', () => {
     expect(new Set(VOCAB.map((v) => v.key)).size).toBe(VOCAB.length);
     for (const m of MODULES) expect(vocabFor(m.id).length, m.id).toBeGreaterThanOrEqual(20);
@@ -158,7 +221,7 @@ describe('content integrity', () => {
   for (const q of QUESTIONS) {
     it(`${q.id} is well-formed`, () => {
       const m = MODULES.find((x) => x.id === q.moduleId)!;
-      expect(q.moduleId === 'dc' ? ['mcq', 'calc'] : ['mcq', 'sata']).toContain(q.type);
+      expect(q.moduleId === 'dc' ? ['mcq', 'calc'] : q.moduleId === 'vs' ? ['mcq', 'sata', 'calc'] : ['mcq', 'sata']).toContain(q.type);
       if (q.type === 'mcq') expect(typeof q.priority).toBe('boolean');
       expect(q.caseId).toBeUndefined();
       expect(Array.isArray(q.alsoTests)).toBe(true);
@@ -173,7 +236,7 @@ describe('content integrity', () => {
       expect(m.topics.map((t) => t.id)).toContain(q.topic);
       expect(CJMM_STEPS).toContain(q.cjmm);
       expect(FOCUS_AREAS).toContain(q.focus);
-      expect(q.ref).toMatch(q.moduleId === 'dc' ? /^Dosage Calculation · / : /^Module \d+/);
+      expect(q.ref).toMatch(q.moduleId === 'dc' ? /^Dosage Calculation · / : q.moduleId === 'vs' ? /^Vital Signs · / : /^Module \d+/);
       if (q.type === 'calc') {
         expect(q.steps.length, q.id).toBeGreaterThan(0);
         expect(Number.isFinite(q.answer)).toBe(true);

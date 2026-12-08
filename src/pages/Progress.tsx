@@ -9,6 +9,8 @@ import { dayKey, fmtDuration, pct } from '../lib/util';
 import { useProgress } from '../store/progress';
 import { VOCAB, vocabFor, vocabStatus } from '../data/vocab';
 import { InsightTable, buildRows } from './Results';
+import { TopicsToWork } from '../components/TopicsToWork';
+import { weakTopics } from '../lib/retake';
 
 const DIMS: { d: Dimension; label: string }[] = [
   { d: 'type', label: 'Question format' },
@@ -22,6 +24,7 @@ export function ProgressPage() {
   const vMastered = (list: typeof VOCAB) => list.filter((t) => vocabStatus(vocab[t.key]) === 'mastered').length;
   const vSeen = (list: typeof VOCAB) => list.filter((t) => vocab[t.key]).length;
   const records = useMemo(() => recordsFromAttempts(attempts), [attempts]);
+  const weak = useMemo(() => weakTopics(records), [records]);
   const [dim, setDim] = useState<Dimension>('focus');
   const [confirm, setConfirm] = useState(false);
 
@@ -67,6 +70,25 @@ export function ProgressPage() {
           </motion.div>
         ))}
       </motion.div>
+
+      {records.length > 0 && (
+        <section className="section" id="topics">
+          <div className="section-head">
+            <div>
+              <span className="eyebrow">Study next</span>
+              <h2>Topics to work on</h2>
+            </div>
+            {weak.length > 0 && <span className="faint small">From your latest try at each question, most missed first.</span>}
+          </div>
+          {weak.length ? (
+            <TopicsToWork topics={weak} initial={5} />
+          ) : (
+            <p className="card review-empty good">
+              <Icon name="trophy" /> No missed questions on your latest tries. Keep practicing new topics.
+            </p>
+          )}
+        </section>
+      )}
 
       <section className="section card">
         <div className="section-head">

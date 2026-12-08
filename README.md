@@ -6,23 +6,28 @@ Rounds is a static study site (study guides, flashcards, practice, and timed exa
 
 ## What's on the site
 
-The **25 modules** are grouped into five units, plus a **Dosage Calculation** skills unit. Grouping is defined in `UNITS` in `src/data/index.ts`.
+The **32 course modules**, plus the **Vital Signs** and **Dosage Calculation** skills modules, follow the course: **Units 1–8**, then **Leadership & Quality** and **Dosage Calculation**. Grouping is defined in `UNITS` in `src/data/index.ts`.
 
 | Unit | Modules | Route |
 | --- | --- | --- |
-| **Dosage Calculation** (skills) *(new)* | Conversions · Oral · Injections & insulin · Weight-based · IV pump · IV gravity · Infusion time · Dose-based drips · Weight-based drips | `#/learn/dosage`, practice at `#/dosage` |
-| **Culture & Grief** (Unit 8) *(new, highlighted)* | 24 Culture and Diversity · 27 Grief and Loss (Exemplar 3.B End-of-Life Care) · 30 Spirituality · 31 Stress and Coping | `#/learn/unit-8` |
-| **Ethics & Law** (Unit 7) | 42 Accountability (42.A Competence) · 44 Ethics (44.A Morality, 44.B Ethical Dilemmas, 44.C Patient Rights) · 49 Legal Issues (49.A Nurse Practice Acts, 49.B Advance Directives, 49.C HIPAA, 49.D Mandatory Reporting) | `#/learn/unit-7` |
-| **Leadership & Quality** (Professional Nursing Concepts) | 37 Collaboration · 39 Managing Care · 43 Advocacy · 45 Evidence-Based Practice · 46 Healthcare Systems · 47 Health Policy · 50 Quality Improvement | `#/learn/professional` |
-| **Health & Communication** (Unit 6) | 7 · 23 · 29 · 38 · 41 | `#/learn/unit-6` |
-| **Physiology & Body Systems** (Physiological Concepts) | 5 Elimination · 6 Fluids & Electrolytes · 10 Inflammation · 15 Oxygenation · 16 Perfusion · 21 Tissue Integrity | `#/learn/core` |
+| **Unit 1 · Vital Signs & Decisions** *(new)* | Vital Signs (clinical skills: temperature, pulse, respirations, SpO₂, blood pressure, MAP) · 36 Clinical Decision Making (Exemplars 36.A–C, nursing process, care plans, prioritizing) | `#/learn/unit-1` |
+| **Unit 2 · Infection & Safety** *(new)* | 9 Infection (HAIs, labs, antimicrobials, childhood infections, Exemplars 9.A Cellulitis and 9.H UTI) · 51 Safety (Exemplars 51.A Injury Prevention, 51.C Nurse Safety, 51.D Medication Safety) | `#/learn/unit-2` |
+| **Unit 3 · Comfort, Mobility & Senses** *(new)* | 20 Thermoregulation · 18 Sensory Perception (hearing, eye disorders, balance, Ménière, neuropathy) · 13 Mobility · 3 Comfort (pain, pain medications, sleep) | `#/learn/unit-3` |
+| **Unit 4 · Oxygenation & Perfusion** *(new)* | 15 Oxygenation · 16 Perfusion (BP, heart failure and rhythm, clot and lipid drugs) · 10 Inflammation · 21 Tissue Integrity (sterile technique, dressings, drains, wound VAC) | `#/learn/unit-4` (old `#/learn/core` links redirect) |
+| **Unit 5 · Fluids & Elimination** *(new)* | 6 Fluids & Electrolytes (volume deficit and excess, IV tonicity) · 5 Elimination (tube feeding, enemas, bladder irrigation) | `#/learn/unit-5` |
+| **Unit 6 · Health & Communication** | 7 · 23 · 29 · 38 · 41 | `#/learn/unit-6` |
+| **Unit 7 · Ethics & Law** | 42 Accountability (42.A Competence) · 44 Ethics (44.A–C) · 49 Legal Issues (49.A–D) | `#/learn/unit-7` |
+| **Unit 8 · Culture & Grief** | 24 Culture and Diversity · 27 Grief and Loss (3.B End-of-Life Care) · 30 Spirituality · 31 Stress and Coping | `#/learn/unit-8` |
+| **Leadership & Quality** (Professional Nursing Concepts) | 37 · 39 · 43 · 45 · 46 · 47 · 50 | `#/learn/professional` |
+| **Dosage Calculation** (skills) | Conversions · Oral · Injections & insulin · Weight-based · IV pump · IV gravity · Infusion time · Dose-based drips · Weight-based drips | `#/learn/dosage`, practice at `#/dosage` |
 
 Module 6 is Fluids & Electrolytes. **Unit 6** is a separate course grouping.
 
-- **Learn**: 141 plain-language lessons. Each opens with **Key points** (a two-minute version), then explains the topic in plain words, with key terms and short numbered parts. Every part starts with a one-sentence **key idea**. Each lesson includes *Common traps*, *How the NCLEX tests this* (a sample question reasoned step by step), a *Worked case*, NCLEX tips, red flags, and self-checks. On wide screens a side rail tracks your place in the lesson.
+- **Learn**: 204 plain-language lessons. Each opens with **Key points** (a two-minute version), then explains the topic in plain words, with key terms and short numbered parts. Every part starts with a one-sentence **key idea**. Each lesson includes *Common traps*, *How the NCLEX tests this* (a sample question reasoned step by step), a *Worked case*, NCLEX tips, red flags, and self-checks. On wide screens a side rail tracks your place in the lesson.
 - **Practice**: filter by unit, module, topic, nursing skill, NCSBN clinical-judgment step, format, and difficulty. Content and strategy hints are available, and every option has its own rationale.
 - **Exam**: timed, with no hints, flag-and-review, and an optional confidence rating. The report breaks down performance and flags answers that were right but shaky.
-- **Questions**: about 5,450 items in four formats (priority, single best answer, select all that apply, and fill-in calculation). The searchable bank opens with ⌘K. Every item cites its source (for example `Module 49 · Legal Issues · … · pp. 2759–2763`).
+- **Mistake review** (after every practice session and exam): step through missed, shaky, or all questions, with your answer beside the correct one and every rationale. **Topics to work on** ranks the topics you missed, each with *Read the lesson* and *Practice this topic*. **Retake** builds a new set from only the topics you missed (unseen and previously missed questions first; exams keep their timing). The Progress page shows the same topic list across all sessions.
+- **Questions**: about 7,900 items in four formats (priority, single best answer, select all that apply, and fill-in calculation). The searchable bank opens with ⌘K. Every item cites its source (for example `Module 49 · Legal Issues · … · pp. 2759–2763`).
 - **Flashcards**: spaced re-queueing of missed cards.
 - **Dosage calculation** (`#/dosage`): 234 items (214 fill-in calculations typed like NCLEX calculation items, 20 safety-judgment MCQs) across 9 skill sets. Pick weight-based only, IV only, weight-based + IV, no IV, or any mix, in practice or timed exam mode. Each answer shows a worked solution and flags leading/trailing-zero habits and ×1,000 / ×60 / ×2.2 slips; an on-screen calculator is available. Answers are computed in `content/dc.js` from the same numbers shown in each stem, all 17 problems from the course IV handout are included (wording fixed where a pump was set in gtt/min), and every item was independently blind-solved. The dosage items also appear in the regular question bank and comprehensive exams.
 - **Vocab** (`#/vocab`, under Progress in the sidebar): practice every lesson's key terms for one module, one lesson, or all modules. Modes: quiz (meaning → term or term → meaning, distractors from the same lesson), flip cards, and a searchable word list. A term is mastered after two correct answers in a row; the Progress page shows vocab mastery per module.
@@ -39,14 +44,18 @@ content/                 authored packs (window.NURSE_DATA.push({...}))
   *-unit6.js             Unit 6 packs
   *-pro.js               Professional Nursing Concepts packs
   *-u8-N.js              Unit 8 packs (one lesson per file: outline+cards, guides-, xq-)
+  *-fn-N.js              Fundamentals packs (same one-lesson-per-file layout)
+  *-cu-N.js              Course Units 1–5 packs (same layout; coverage tables in docs/coverage/unit<U>-<mod>-<N>.md)
+  xq-vs-calc.js          Vital Signs numeric-entry items (temperature conversion, MAP)
   dc.js, guides-dc-*.js  Dosage Calculation: question generator (answers computed from stem numbers) and 9 lessons
 scripts/import-data.mjs  converts content/*.js → src/data/raw/*.json (runs on build)
-src/data/index.ts        loads packs, module colours/icons, UNITS, NEW_MODULE_IDS
+src/data/index.ts        loads packs, module colours/icons, UNITS (course order), topic order for new lessons
 src/data/types.ts        Question / Topic / Flashcard types
 src/data/data.test.ts    content-integrity tests (every question validated)
-src/pages/               Home, Learn (units, modules, topics), Practice, Exam, Session, Results, Bank, Flashcards, Progress
+src/pages/               Home, Learn (units, modules, topics), Practice, Exam, Session, Results (mistake review, retake), Bank, Flashcards, Progress
+src/lib/retake.ts        picks retake questions from missed topics
 src/components/          Layout (sidebar grouped by unit), UnitOverview, TopicArticle, question views
-docs/                    source maps (unit-6, unit-7, unit-8, professional), coverage tables, content and UX review logs
+docs/                    source maps (course-units 1–5, unit-6, unit-7, unit-8, professional, fundamentals), coverage tables, content and UX review logs
 ```
 
 Source decks and PDFs live in the sibling `../source/` folder. They are not published.
@@ -72,7 +81,7 @@ npm run build     # content → typecheck → production build in dist/
 ### Content standards
 
 **Lessons** must pass `node scripts/validate-guides.mjs content/guides-*.js`:
-- 1,800–3,600 words.
+- 1,800–3,600 words (Professional, Unit 7, Unit 8, Fundamentals and Course Unit lessons allow up to 5,200).
 - One key idea per section.
 - Paragraphs of 85 words or fewer.
 - No inline "(1)…(2)…" lists.
@@ -82,7 +91,7 @@ npm run build     # content → typecheck → production build in dist/
 `npm test` enforces key ideas and the required sections. New question files must pass `node scripts/validate-questions.mjs content/<file>.js`. It checks format, rationales, the answer-position balance, length cues, and near-duplicates against the whole bank.
 
 
-- **Questions** use only `mcq` (4 options, `priority: true` for "first/priority" stems) and `sata` (5–6 options). Each needs:
+- **Questions** use only `mcq` (4 options, `priority: true` for "first/priority" stems) and `sata` (5–6 options). `calc` (numeric entry) is used only by Dosage Calculation and Vital Signs. Each needs:
   - option rationales starting "Correct." or "Incorrect."
   - a teaching rationale and a takeaway
   - content and strategy hints
@@ -90,7 +99,7 @@ npm run build     # content → typecheck → production build in dist/
   - `alsoTests` (an array, which may be empty)
 - Stems are clinical scenarios at application/analysis level: best response, first action, delegation, "needs further teaching", and look-alike concepts.
 - Correct-answer positions are balanced, and the correct answer must not be the longest option by habit.
-- **Professional Nursing, Unit 7 and Unit 8** topics need at least 12 questions, 8 flashcards, and 2,200 words. They must include the sections *How the NCLEX tests this…*, *Worked case…*, and *Course source & clinical clarification*. `npm test` enforces this.
+- **Professional Nursing, Unit 7, Unit 8, Fundamentals and Course Unit 1–5** topics need at least 12 questions, 8 flashcards, and 2,200 words. They must include the sections *How the NCLEX tests this…*, *Worked case…*, and *Course source & clinical clarification*. `npm test` enforces this.
 - North Carolina specifics (NCBON, Nurse Aide I/II, G.S. 7B-301, 108A-102, 90-21.5, 90-21.14, MOST) appear in lessons. They appear in questions only when the answer is also correct by national NCLEX standards.
 
 ## Deploy

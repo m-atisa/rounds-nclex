@@ -31,11 +31,24 @@ const META: Record<string, { color: string; icon: IconName; fallbackTagline: str
   m27: { color: 'var(--brand)', icon: 'heart', fallbackTagline: 'Be present. Name the loss. Support the grief.' },
   m30: { color: 'var(--brand)', icon: 'sparkle', fallbackTagline: 'Care for body, mind, and spirit.' },
   m31: { color: 'var(--brand)', icon: 'pulse', fallbackTagline: 'Spot the stress, support the coping.' },
+  // Fundamentals (new)
+  m3: { color: 'var(--brand)', icon: 'heart', fallbackTagline: 'Ease the body, calm the mind, honor the person.' },
+  m9: { color: 'var(--brand)', icon: 'drop', fallbackTagline: 'Break the chain. Spot sepsis early.' },
+  m13: { color: 'var(--brand)', icon: 'bolt', fallbackTagline: 'Keep them moving, keep them safe.' },
+  m20: { color: 'var(--brand)', icon: 'flame', fallbackTagline: 'Read the temperature, treat the cause.' },
+  m36: { color: 'var(--brand)', icon: 'bulb', fallbackTagline: 'Notice, interpret, respond, reflect.' },
+  m51: { color: 'var(--brand)', icon: 'flag', fallbackTagline: 'Prevent harm before it happens.' },
+  m18: { color: 'var(--brand)', icon: 'compass', fallbackTagline: 'Notice what the senses miss.' },
   // Skills (not a course module)
+  vs: { color: 'var(--brand)', icon: 'pulse', fallbackTagline: 'Measure right, read the trend, act on the change.' },
   dc: { color: 'var(--brand)', icon: 'beaker', fallbackTagline: 'Set it up, cancel the units, check that it makes sense.' },
 };
 
 const byId: Record<string, Module> = {};
+/** Topics added from the course-unit packs (content/*-cu-N.js); listed after a module's existing lessons unless TOPIC_ORDER says otherwise. */
+const addedTopicIds = new Set<string>();
+/** `moduleId:topicId` for lessons written from the course Unit 1–5 materials. */
+export const COURSE_UNIT_TOPICS: ReadonlySet<string> = addedTopicIds;
 const guideTopics: Record<string, Topic[]> = {};
 
 for (const path of Object.keys(packs).sort()) {
@@ -60,6 +73,7 @@ for (const path of Object.keys(packs).sort()) {
     continue;
   }
   m.topics.push(...(p.topics ?? []));
+  if (/-cu-\d+\.json$/.test(path)) (p.topics ?? []).forEach((t) => addedTopicIds.add(`${p.moduleId}:${t.id}`));
   (p.flashcards ?? []).forEach((c, i) =>
     m.flashcards.push({ ...c, moduleId: m.id, key: `${path.split('/').pop()}:${i}` }),
   );
@@ -76,6 +90,37 @@ for (const [mid, topics] of Object.entries(guideTopics)) {
     if (i >= 0) m.topics[i] = { ...m.topics[i], ...t };
     else m.topics.push(t);
   }
+}
+
+/** Teaching order where new lessons belong between existing ones. */
+const TOPIC_ORDER: Record<string, string[]> = {
+  m51: ['safety-foundations', 'safety-systems', 'injury-prevention-children', 'injury-prevention-adults-home', 'nurse-safety', 'med-safety-basics', 'med-safety-admin'],
+};
+for (const m of Object.values(byId)) {
+  const order = TOPIC_ORDER[m.id] ?? [];
+  const rank = (t: Topic, i: number) => {
+    const k = order.indexOf(t.id);
+    if (k >= 0) return k;
+    return (addedTopicIds.has(`${m.id}:${t.id}`) ? 2000 : 1000) + i;
+  };
+  const ranked = m.topics.map((t, i) => ({ t, r: rank(t, i) }));
+  ranked.sort((a, b) => a.r - b.r);
+  m.topics = ranked.map((x) => x.t);
+}
+/** New lessons that belong right after an existing one (listed in teaching order). */
+const INSERT_AFTER: Record<string, [after: string, ids: string[]]> = {
+  m15: ['respiratory-medications', ['resp-drug-classes-biologics']],
+  m16: ['promotion-interventions', ['cv-bp-medications', 'cv-heart-rhythm-medications', 'cv-clot-lipid-medications']],
+};
+for (const [mid, [after, ids]] of Object.entries(INSERT_AFTER)) {
+  const m = byId[mid];
+  if (!m) continue;
+  const moving = ids.map((id) => m.topics.find((t) => t.id === id)).filter((t): t is Topic => !!t);
+  const rest = m.topics.filter((t) => !ids.includes(t.id));
+  const at = rest.findIndex((t) => t.id === after);
+  if (at < 0) continue;
+  rest.splice(at + 1, 0, ...moving);
+  m.topics = rest;
 }
 
 /** Approximate reading time for a topic, in minutes. */
@@ -115,26 +160,68 @@ export interface Unit {
 
 const ALL_UNITS: Unit[] = [
   {
-    slug: 'dosage',
-    label: 'Dosage Calculation',
-    title: 'Dosage Calculation',
-    eyebrow: 'Clinical math · Oral, injectable, weight-based & IV',
+    slug: 'unit-1',
+    label: 'Vital Signs & Decisions',
+    title: 'Vital Signs & Clinical Decision Making',
+    eyebrow: 'Unit 1 · Vital Signs & Module 36',
     overview:
-      'The math nurses do at the bedside, practiced the way the NCLEX asks it: type the number. Conversions, tablets and liquids, injections and insulin, weight-based and pediatric doses, IV pump and gravity rates, infusion and completion times, and dose- and weight-based IV drips. Built on your course IV practice handout, with a worked solution after every answer.',
+      'Measuring and interpreting vital signs across the lifespan, temperature conversion, and the thinking behind safe care: critical thinking, the nursing process, care planning, prioritizing, and clinical judgment. Taught from your Unit 1 slides and study guide.',
     color: 'var(--brand)',
-    moduleIds: ['dc'],
+    moduleIds: ['vs', 'm36'],
     isNew: true,
   },
   {
-    slug: 'unit-8',
-    label: 'Culture & Grief',
-    title: 'Culture & Grief',
-    eyebrow: 'Unit 8 · Modules 24, 27, 30 & 31',
+    slug: 'unit-2',
+    label: 'Infection & Safety',
+    title: 'Infection & Safety',
+    eyebrow: 'Unit 2 · Modules 9 & 51',
     overview:
-      'Culture and diversity, spirituality and religious practices, grief and loss across the lifespan, end-of-life care, and stress and coping: how to give care that fits the person, support grieving and stressed clients and families, and keep the dying comfortable. Taught from your Unit 8 slides and study guides, with North Carolina practice notes.',
+      'The chain of infection, asepsis and PPE, antibiotics, the infection exemplars from cellulitis to UTI, and safety: injury prevention, client and nurse safety, and medication safety. Taught from your Unit 2 slides, readings and study guides, with current standards where the course is out of date.',
     color: 'var(--brand)',
-    moduleIds: ['m24', 'm27', 'm30', 'm31'],
+    moduleIds: ['m9', 'm51'],
     isNew: true,
+  },
+  {
+    slug: 'unit-3',
+    label: 'Comfort, Mobility & Senses',
+    title: 'Thermoregulation, Sensory Perception, Mobility & Comfort',
+    eyebrow: 'Unit 3 · Modules 3, 13, 18 & 20',
+    overview:
+      'Body temperature and its alterations, sensory perception (vision, hearing and the cranial nerves), mobility and immobility, and comfort and pain: the everyday bedside concepts behind many NCLEX priority questions. Taught from your Unit 3 slides, worksheets and study guides.',
+    color: 'var(--brand)',
+    moduleIds: ['m20', 'm18', 'm13', 'm3'],
+    isNew: true,
+  },
+  {
+    slug: 'unit-4',
+    label: 'Oxygenation & Perfusion',
+    title: 'Oxygenation, Perfusion, Inflammation & Tissue Integrity',
+    eyebrow: 'Unit 4 · Modules 10, 15, 16 & 21',
+    overview:
+      'Breathing and gas exchange, the heart and circulation, respiratory and cardiovascular medications, inflammation, and skin and wound care: the physiology behind airway-breathing-circulation priorities.',
+    color: 'var(--brand)',
+    moduleIds: ['m15', 'm16', 'm10', 'm21'],
+    isNew: true,
+  },
+  {
+    slug: 'unit-5',
+    label: 'Fluids & Elimination',
+    title: 'Fluid & Electrolytes, Elimination',
+    eyebrow: 'Unit 5 · Modules 5 & 6',
+    overview:
+      'Fluid balance, IV solutions, electrolytes and their imbalances, and urinary and bowel elimination: intake and output, labs, catheters, and the priorities when balance is lost.',
+    color: 'var(--brand)',
+    moduleIds: ['m6', 'm5'],
+    isNew: true,
+  },
+  {
+    slug: 'unit-6',
+    label: 'Health & Communication',
+    title: 'Health & Communication',
+    eyebrow: 'Unit 6 · Modules 7, 23, 29, 38 & 41',
+    overview: UNIT_6.overview,
+    color: 'var(--brand)',
+    moduleIds: UNIT_6.moduleIds,
   },
   {
     slug: 'unit-7',
@@ -147,6 +234,16 @@ const ALL_UNITS: Unit[] = [
     moduleIds: ['m42', 'm44', 'm49'],
   },
   {
+    slug: 'unit-8',
+    label: 'Culture & Grief',
+    title: 'Culture & Grief',
+    eyebrow: 'Unit 8 · Modules 24, 27, 30 & 31',
+    overview:
+      'Culture and diversity, spirituality and religious practices, grief and loss across the lifespan, end-of-life care, and stress and coping: how to give care that fits the person, support grieving and stressed clients and families, and keep the dying comfortable. Taught from your Unit 8 slides and study guides, with North Carolina practice notes.',
+    color: 'var(--brand)',
+    moduleIds: ['m24', 'm27', 'm30', 'm31'],
+  },
+  {
     slug: 'professional',
     label: 'Leadership & Quality',
     title: 'Leadership & Quality',
@@ -157,25 +254,19 @@ const ALL_UNITS: Unit[] = [
     moduleIds: ['m37', 'm39', 'm43', 'm45', 'm46', 'm47', 'm50'],
   },
   {
-    slug: 'unit-6',
-    label: 'Health & Communication',
-    title: 'Health & Communication',
-    eyebrow: 'Unit 6 · Modules 7, 23, 29, 38 & 41',
-    overview: UNIT_6.overview,
+    slug: 'dosage',
+    label: 'Dosage Calculation',
+    title: 'Dosage Calculation',
+    eyebrow: 'Clinical math · Oral, injectable, weight-based & IV',
+    overview:
+      'The math nurses do at the bedside, practiced the way the NCLEX asks it: type the number. Conversions, tablets and liquids, injections and insulin, weight-based and pediatric doses, IV pump and gravity rates, infusion and completion times, and dose- and weight-based IV drips. Built on your course IV practice handout, with a worked solution after every answer.',
     color: 'var(--brand)',
-    moduleIds: UNIT_6.moduleIds,
-  },
-  {
-    slug: 'core',
-    label: 'Physiology & Body Systems',
-    title: 'Physiology & Body Systems',
-    eyebrow: 'Physiological Concepts · Modules 5, 6, 10, 15, 16 & 21',
-    overview: 'Elimination, fluids and electrolytes, inflammation, oxygenation, perfusion, and tissue integrity — the physiology behind priority-setting at the bedside.',
-    color: 'var(--brand)',
-    moduleIds: ['m5', 'm6', 'm10', 'm15', 'm16', 'm21'],
+    moduleIds: ['dc'],
   },
 ];
-/** Units with at least one loaded module, in display order (newest first). */
+/** Old unit links that were renamed when the site moved to the course's Unit 1–8 layout. */
+export const UNIT_ALIASES: Record<string, string> = { core: 'unit-4' };
+/** Units with at least one loaded module, in course order. */
 export const UNITS: Unit[] = ALL_UNITS.map((u) => ({ ...u, moduleIds: u.moduleIds.filter((id) => byId[id]) })).filter((u) => u.moduleIds.length);
 export const UNIT_BY_SLUG: Record<string, Unit> = Object.fromEntries(UNITS.map((u) => [u.slug, u]));
 export const unitModules = (u: Unit) => u.moduleIds.map((id) => byId[id]);
@@ -193,10 +284,11 @@ export function getTopic(moduleId: string, topicId: string): Topic | undefined {
   return byId[moduleId]?.topics.find((t) => t.id === topicId);
 }
 
-/** "Module 27", or "Clinical math" for skill sets that are not course modules (number 0). */
-export function modTag(m?: { number: number }) {
+/** "Module 27", or a skills label for sets that are not numbered course modules (number 0). */
+export function modTag(m?: { number: number; id?: string }) {
   if (!m) return '';
-  return m.number ? `Module ${m.number}` : 'Clinical math';
+  if (m.number) return `Module ${m.number}`;
+  return m.id === 'vs' ? 'Clinical skills' : 'Clinical math';
 }
 
 /** Topic ids of the Dosage Calculation skill sets, in display order. */

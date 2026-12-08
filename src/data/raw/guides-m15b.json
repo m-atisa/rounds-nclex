@@ -399,7 +399,7 @@
     },
     {
      "term": "LABA",
-     "def": "Long-acting beta-agonist, such as salmeterol. Lasts about 12 hours. A controller, never a rescue drug. In asthma it is always paired with an inhaled steroid."
+     "def": "Long-acting beta-agonist, such as salmeterol. Lasts about 12 hours. Salmeterol is a controller, never a rescue drug. In asthma a LABA is always paired with an inhaled steroid."
     },
     {
      "term": "Inhaled corticosteroid (ICS)",
@@ -448,7 +448,7 @@
    ],
    "recap": [
     "Rescue = albuterol (MDI or nebulizer). Everything else is a daily controller, taken even when well.",
-    "A LABA is never a rescue drug, and in asthma it is never given alone.",
+    "Salmeterol (a LABA) is never a rescue drug, and in asthma a LABA is never given alone.",
     "Albuterol: tremor and fast heart rate are expected. Watch potassium with frequent doses.",
     "Inhaled steroid → rinse and spit. Systemic steroid → watch glucose, take with food in the morning, taper.",
     "Theophylline toxicity: nausea and vomiting → fast or irregular heart → seizures. Hold and report.",
@@ -704,7 +704,7 @@
     }
    ],
    "pearls": [
-    "Only the SABA (albuterol, by MDI or nebulizer) is a rescue drug. ICS, LABA plus ICS, and theophylline are daily controllers.",
+    "Of the drugs in this lesson, only the SABA (albuterol, by MDI or nebulizer) is a rescue drug. ICS, salmeterol plus ICS, and theophylline are daily controllers.",
     "A LABA alone in asthma is unsafe. Clarify the order.",
     "Theophylline: nausea and vomiting → fast or irregular heart → seizures. Hold, report, and limit caffeine.",
     "Visible mist or poor timing with an MDI → request a spacer. DPI: do not shake, do not breathe out into it, breathe in fast.",

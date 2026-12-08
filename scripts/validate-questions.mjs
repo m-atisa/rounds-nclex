@@ -19,7 +19,8 @@ for (const q of p.questions || []) {
   if (!Array.isArray(q.alsoTests)) E('alsoTests must be array'); else q.alsoTests.forEach(a => { if (!topicIds.has(a) || a === q.topic) E('bad alsoTests ' + a); });
   if (!CJMM.includes(q.cjmm)) E('bad cjmm'); if (!FOCUS.includes(q.focus)) E('bad focus ' + q.focus);
   if (![1,2,3].includes(q.difficulty)) E('bad difficulty');
-  if (!new RegExp('^Module ' + p.moduleNumber + ' · ').test(q.ref || '')) E('ref must start "Module ' + p.moduleNumber + ' · "');
+  const refHead = p.moduleNumber ? 'Module ' + p.moduleNumber + ' · ' : p.moduleTitle + ' · ';
+  if (!(q.ref || '').startsWith(refHead)) E('ref must start "' + refHead + '"');
   if (unit6 && !/slides \d+/.test(q.ref)) E('Unit 6 ref must include "slides N"');
   if (/source slide|guide clarification|the slide|study guide|textbook|the pdf/i.test(q.stem)) E('stem mentions source material');
   if (!(q.hintContent?.length > 15) || !(q.hintStrategy?.length > 15)) E('hints missing/short');
