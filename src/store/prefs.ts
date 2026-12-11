@@ -19,14 +19,45 @@ function write(key: string, v: string | null) {
   }
 }
 
+export type LiveMode = 'practice' | 'exam';
+export interface LiveOpts {
+  /** Show right/wrong and the rationale as each question is answered. */
+  answers: boolean;
+  /** Show the running percent correct for questions done so far. */
+  score: boolean;
+}
+const LIVE_DEFAULTS: Record<LiveMode, LiveOpts> = {
+  practice: { answers: true, score: true },
+  exam: { answers: false, score: false },
+};
+function readLive(): Record<LiveMode, LiveOpts> {
+  try {
+    const v = JSON.parse(read('rounds.live') ?? '{}');
+    return {
+      practice: { ...LIVE_DEFAULTS.practice, ...v.practice },
+      exam: { ...LIVE_DEFAULTS.exam, ...v.exam },
+    };
+  } catch {
+    return LIVE_DEFAULTS;
+  }
+}
+
 interface Prefs {
+  live: Record<LiveMode, LiveOpts>;
+  setLive: (mode: LiveMode, patch: Partial<LiveOpts>) => void;
   zoom: number;
   theme: 'light' | 'dark' | null;
   setZoom: (z: number) => void;
   setTheme: (t: 'light' | 'dark' | null) => void;
 }
 
-const usePrefStore = create<Prefs>((set) => ({
+const usePrefStore = create<Prefs>((set, get) => ({
+  live: readLive(),
+  setLive: (mode, patch) => {
+    const live = { ...get().live, [mode]: { ...get().live[mode], ...patch } };
+    write('rounds.live', JSON.stringify(live));
+    set({ live });
+  },
   zoom: Number(read('rounds.zoom')) || 1,
   theme: read('rounds.theme') === 'dark' ? 'dark' : 'light',
   setZoom: (zoom) => {
@@ -67,6 +98,13 @@ export function useApplyPrefs() {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, []);
+}
+
+/** Per-mode "as you go" settings: instant answers and running score. Saved between visits. */
+export function useLive(mode: LiveMode) {
+  const opts = usePrefStore((s) => s.live[mode]);
+  const setLive = usePrefStore((s) => s.setLive);
+  return { ...opts, set: (patch: Partial<LiveOpts>) => setLive(mode, patch) };
 }
 
 export function usePrefs() {

@@ -7,6 +7,7 @@ import { ModuleChips } from '../components/ModuleChips';
 import { balancedPick } from '../lib/analytics';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
+import { useLive } from '../store/prefs';
 
 const PRESETS: { id: string; icon: IconName; title: string; sub: string; n: number; min: number }[] = [
   { id: 'quick', icon: 'bolt', title: 'Quick check', sub: '10 questions · 15 min', n: 10, min: 15 },
@@ -23,6 +24,7 @@ export function ExamBuilder() {
   const [timed, setTimed] = useState(true);
   const [askConfidence, setAskConfidence] = useState(true);
   const { startSession } = useProgress();
+  const live = useLive('exam');
   const navigate = useNavigate();
 
   const pool = useMemo(() => QUESTIONS.filter((q) => !modules.length || modules.includes(q.moduleId)), [modules]);
@@ -137,6 +139,19 @@ export function ExamBuilder() {
                   Rate my confidence on each answer <span className="faint">— reveals lucky guesses in your report</span>
                 </span>
               </label>
+              <label className="toggle">
+                <input type="checkbox" checked={live.answers} onChange={(e) => live.set({ answers: e.target.checked })} />
+                <span>
+                  Show answers as I go <span className="faint">— check each answer to see if it's right and why</span>
+                </span>
+              </label>
+              <label className="toggle">
+                <input type="checkbox" checked={live.score} onChange={(e) => live.set({ score: e.target.checked })} />
+                <span>
+                  Show my score so far <span className="faint">— percent correct of the questions answered</span>
+                </span>
+              </label>
+              <p className="faint small">You can switch these on or off at any time during the exam.</p>
             </div>
           </section>
         </div>
@@ -152,7 +167,7 @@ export function ExamBuilder() {
               <Icon name="flag" /> Flag &amp; revisit any question
             </li>
             <li>
-              <Icon name="x" /> No hints or rationales until you submit
+              <Icon name={live.answers ? 'check' : 'x'} /> {live.answers ? 'Answers & rationales as you go' : 'No rationales until you submit'}
             </li>
             <li>
               <Icon name="chart" /> Report by type, skill, topic &amp; pace

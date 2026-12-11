@@ -580,6 +580,17 @@ main { outline: none; padding: 1.75rem 0 7rem; min-height: 70vh; }
 .timer svg { width: .9rem; height: .9rem; }
 .timer.low { color: var(--bad); background: var(--bad-soft); border-color: transparent; animation: pulse-soft 1s infinite; }
 @keyframes pulse-soft { 50% { opacity: .6; } }
+.live-bar { display: flex; align-items: center; gap: 1rem; padding: .35rem 1rem .45rem; max-width: 90rem; margin: 0 auto; flex-wrap: wrap; }
+@media (min-width: 45rem) { .live-bar { padding: .3rem 1.5rem .45rem; gap: 1.4rem; } }
+.toggle-sm { font-size: .8rem; gap: .45rem; color: var(--ink-2); }
+.toggle-sm input { width: 1.9rem; height: 1.1rem; }
+.toggle-sm input::after { width: .8rem; height: .8rem; }
+.toggle-sm input:checked::after { transform: translateX(.8rem); }
+.live-score { font-size: .82rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.live-score b { font: 600 .9rem var(--font-mono); }
+.live-score.good b { color: var(--good); }
+.live-score.ok b { color: var(--brand); }
+.live-score.low b { color: var(--bad); }
 .streak-pill { display: inline-flex; align-items: center; gap: .25rem; font: 500 .8rem var(--font-mono); padding: .3rem .55rem; border-radius: .5rem; background: var(--warn-soft); color: var(--warn); }
 .streak-pill svg { width: .85rem; height: .85rem; }
 .session-body { flex: 1; width: 100%; max-width: 50rem; margin: 0 auto; padding: 1.5rem 1rem 7rem; }

@@ -11,6 +11,7 @@ import { ConfidencePicker, Feedback, Hints } from '../components/question/Suppor
 import { Modal, celebrate, toast } from '../components/ui';
 import { classify, fragileReasons, isAnswered, isSlow, scoreResponse, type Confidence } from '../lib/scoring';
 import { cx, fmtClock, fmtDuration } from '../lib/util';
+import { useLive } from '../store/prefs';
 import { useProgress, type HintKind, type Session, type SessionItem } from '../store/progress';
 
 export function SessionPage() {
@@ -39,6 +40,7 @@ function Runner({ session }: { session: Session }) {
   const { updateActive, recordAttempt, finishActive, discardActive } = useProgress();
   const navigate = useNavigate();
   const isExam = session.mode === 'exam';
+  const live = useLive(session.mode);
   const qid = session.qids[session.idx];
   const q = QUESTION_BY_ID[qid];
   const item = session.items[qid];
@@ -174,6 +176,11 @@ function Runner({ session }: { session: Session }) {
     const mastery = classify({ q, answered: true, correct: sc.correct, ms, hints: item.hints.length });
     patchItem(qid, { locked: true, score: sc.score, correct: sc.correct, ms });
     recordAttempt(qid, { t: Date.now(), score: sc.score, correct: sc.correct, ms, hints: item.hints.length, mode: 'practice', mastery });
+    if (!live.answers) {
+      // Answers hidden: no streak or shake, which would give the result away.
+      next();
+      return;
+    }
     if (sc.correct) {
       const s = runStreak + 1;
       setRunStreak(s);
@@ -185,6 +192,14 @@ function Runner({ session }: { session: Session }) {
       setRunStreak(0);
       setShakeKey((k) => k + 1);
     }
+  };
+
+  /** Exam with answers shown: lock this answer and reveal right/wrong and the rationale. */
+  const check = () => {
+    if (item.locked || !isAnswered(item.response)) return;
+    flush();
+    patchItem(qid, { locked: true });
+    if (!scoreResponse(q, item.response).correct) setShakeKey((k) => k + 1);
   };
 
   const go = (idx: number) => {
@@ -210,6 +225,7 @@ function Runner({ session }: { session: Session }) {
       if (e.key === 'Enter' && !el.closest('button')) {
         e.preventDefault();
         if (!isExam && !item.locked) submit();
+        else if (isExam && live.answers && !item.locked && isAnswered(item.response)) check();
         else next();
       }
       const n = Number(e.key);
@@ -247,8 +263,12 @@ function Runner({ session }: { session: Session }) {
   const answeredCount = session.qids.filter((id) => (isExam ? isAnswered(session.items[id].response) : session.items[id].locked)).length;
   const m = MODULE_BY_ID[q.moduleId];
   const answered = isAnswered(item.response);
-  const revealed = !isExam && item.locked;
+  const revealed = live.answers && item.locked;
   const sc = revealed ? scoreResponse(q, item.response) : null;
+  // Running score: practice counts submitted questions; exam counts every answered one.
+  const doneIds = session.qids.filter((id) => (isExam ? isAnswered(session.items[id].response) : session.items[id].locked));
+  const doneScores = doneIds.map((id) => scoreResponse(QUESTION_BY_ID[id], session.items[id].response));
+  const runPct = doneScores.length ? doneScores.reduce((s, x) => s + x.score, 0) / doneScores.length : null;
   const wide = !!q.exhibit?.tabs?.length;
 
   return (
@@ -271,12 +291,38 @@ function Runner({ session }: { session: Session }) {
               <Icon name="clock" /> {fmtClock(remaining)}
             </span>
           )}
-          {!isExam && runStreak >= 2 && (
+          {!isExam && live.answers && runStreak >= 2 && (
             <motion.span className="streak-pill" key={runStreak} initial={{ scale: 0.6 }} animate={{ scale: 1 }}>
               <Icon name="bolt" /> {runStreak}
             </motion.span>
           )}
           <ViewControls />
+        </div>
+        <div className="live-bar">
+          <label className="toggle toggle-sm" title="Show whether each answer is right and why">
+            <input type="checkbox" checked={live.answers} onChange={(e) => live.set({ answers: e.target.checked })} />
+            <span>
+              Answers <span className="hide-sm">as I go</span>
+            </span>
+          </label>
+          <label className="toggle toggle-sm" title="Show your percent correct so far">
+            <input type="checkbox" checked={live.score} onChange={(e) => live.set({ score: e.target.checked })} />
+            <span>
+              Score <span className="hide-sm">so far</span>
+            </span>
+          </label>
+          <div className="spacer" />
+          {live.score && (
+            <span className={cx('live-score', runPct === null ? '' : runPct >= 0.8 ? 'good' : runPct >= 0.6 ? 'ok' : 'low')} aria-live="polite">
+              {runPct === null ? (
+                <span className="faint">No answers yet</span>
+              ) : (
+                <>
+                  <b>{Math.round(runPct * 100)}%</b> <span className="faint">correct · {doneScores.length} answered</span>
+                </>
+              )}
+            </span>
+          )}
         </div>
         <div className="exam-progress">
           <motion.i animate={{ width: `${(answeredCount / total) * 100}%` }} transition={{ type: 'spring', stiffness: 120, damping: 24 }} />
@@ -316,6 +362,8 @@ function Runner({ session }: { session: Session }) {
                   <ConfidencePicker value={item.confidence} onChange={(c: Confidence) => patchItem(qid, { confidence: c })} />
                 )}
 
+                {isExam && item.locked && !live.answers && <p className="faint small">Answer checked and locked. Turn on “Answers” to see it.</p>}
+
                 {revealed && sc && <Feedback q={q} score={sc} extra={<PaceNote q={q} item={item} correct={sc.correct} />} />}
               </div>
             </CaseLayout>
@@ -328,7 +376,7 @@ function Runner({ session }: { session: Session }) {
           {isExam ? (
             <>
               <button className="btn btn-ghost" onClick={() => go(session.idx - 1)} disabled={session.idx === 0}>
-                <Icon name="arrowLeft" /> Previous
+                <Icon name="arrowLeft" /> <span className="hide-sm">Previous</span>
               </button>
               <button className="btn btn-ghost nav-toggle" onClick={() => setNavOpen(true)}>
                 <Icon name="list" /> <span className="hide-sm">All questions</span>
@@ -340,6 +388,11 @@ function Runner({ session }: { session: Session }) {
             </span>
           )}
           <div className="spacer" />
+          {isExam && live.answers && !item.locked && (
+            <button className="btn btn-lg" onClick={check} disabled={!answered}>
+              <Icon name="check" /> Check<span className="hide-sm"> answer</span>
+            </button>
+          )}
           {!isExam && !item.locked ? (
             <motion.button className="btn btn-primary btn-lg" onClick={submit} disabled={!answered} whileTap={{ scale: 0.97 }}>
               Submit answer
