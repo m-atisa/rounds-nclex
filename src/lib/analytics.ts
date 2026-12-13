@@ -1,4 +1,4 @@
-import { MODULE_BY_ID, QUESTIONS, getTopic, topicKey, modTag } from '../data';
+import { MODULE_BY_ID, QUESTIONS, TRACKED_QUESTIONS, getTopic, topicKey, modTag } from '../data';
 import type { Question } from '../data/types';
 import { FORMAT_LABEL, formatOf, type Format } from '../data/types';
 import type { Attempt } from '../store/progress';
@@ -141,7 +141,7 @@ export function recommendations(records: PerfRecord[], scopeModules?: string[], 
 
 export function recordsFromAttempts(attempts: Record<string, Attempt[]>): PerfRecord[] {
   const out: PerfRecord[] = [];
-  for (const q of QUESTIONS) {
+  for (const q of TRACKED_QUESTIONS) {
     const a = latest(attempts, q.id);
     if (a) out.push({ q, score: a.score, correct: a.correct, ms: a.ms, mastery: a.mastery });
   }

@@ -23,6 +23,7 @@ const SECTIONS: { title: string; items: NavItem[] }[] = [
       { to: '/flashcards', label: 'Flashcards', icon: 'cards', mobile: 'Cards' },
       { to: '/progress', label: 'Progress', icon: 'chart', mobile: 'Progress' },
       { to: '/vocab', label: 'Vocab', icon: 'list', mobile: 'Vocab' },
+      { to: '/final-test', label: 'Final practice test', icon: 'trophy' },
     ],
   },
 ];

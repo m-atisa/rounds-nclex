@@ -93,6 +93,10 @@ interface QuestionBase {
   alsoTests?: string[];
   /** Single-answer item whose distractors are all plausible and partly right; the key is the most right. */
   bestAnswer?: boolean;
+  /** Keep the option order as written (questions copied from a course test). */
+  fixedOrder?: boolean;
+  /** Question number in the source test. */
+  n?: number;
   /** Legacy (case studies removed). */
   caseId?: string;
   caseOrder?: number;

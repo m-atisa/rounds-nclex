@@ -277,7 +277,20 @@ export const isNewModule = (moduleId: string) => NEW_MODULE_IDS.has(moduleId);
 export const UNGROUPED_MODULES = Object.values(byId).filter((m) => !unitOf(m.id)).sort((a, b) => a.number - b.number);
 export const MODULE_BY_ID = byId;
 export const QUESTIONS: Question[] = MODULES.flatMap((m) => m.questions);
-export const QUESTION_BY_ID: Record<string, Question> = Object.fromEntries(QUESTIONS.map((q) => [q.id, q]));
+/** Course practice tests copied as written (src/data/final/*.json). Kept out of the question bank, but tracked in progress. */
+export interface CourseTest {
+  id: string;
+  title: string;
+  questions: Question[];
+}
+const testPacks = import.meta.glob<CourseTest>('./final/*.json', { eager: true, import: 'default' });
+export const FINAL_TEST: CourseTest | undefined = Object.values(testPacks)[0];
+export const FINAL_QUESTIONS: Question[] = FINAL_TEST?.questions ?? [];
+const FINAL_IDS = new Set(FINAL_QUESTIONS.map((q) => q.id));
+export const isFinalTestQuestion = (id: string) => FINAL_IDS.has(id);
+/** Every question whose attempts count toward progress: the bank plus the course practice test. */
+export const TRACKED_QUESTIONS: Question[] = [...QUESTIONS, ...FINAL_QUESTIONS];
+export const QUESTION_BY_ID: Record<string, Question> = Object.fromEntries(TRACKED_QUESTIONS.map((q) => [q.id, q]));
 export const FLASHCARDS = MODULES.flatMap((m) => m.flashcards);
 
 export function getTopic(moduleId: string, topicId: string): Topic | undefined {

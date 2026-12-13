@@ -15,6 +15,7 @@ import { Results } from './pages/Results';
 import { Bank } from './pages/Bank';
 import { ProgressPage } from './pages/Progress';
 import { Vocab } from './pages/Vocab';
+import { FinalTestPage } from './pages/FinalTest';
 import { NotFound } from './pages/NotFound';
 import './styles/app.css';
 
@@ -38,6 +39,7 @@ const router = createHashRouter([
       { path: '/questions', element: <Bank /> },
       { path: '/progress', element: <ProgressPage /> },
       { path: '/vocab', element: <Vocab /> },
+      { path: '/final-test', element: <FinalTestPage /> },
       { path: '*', element: <NotFound /> },
     ],
   },

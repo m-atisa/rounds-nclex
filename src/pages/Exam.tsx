@@ -1,13 +1,14 @@
 import { motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { MODULE_BY_ID, QUESTIONS, modTag } from '../data';
+import { FINAL_TEST, MODULE_BY_ID, QUESTIONS, modTag } from '../data';
 import { Icon, type IconName } from '../components/Icon';
 import { ModuleChips } from '../components/ModuleChips';
 import { balancedPick } from '../lib/analytics';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
 import { useLive } from '../store/prefs';
+import { ExamOptions } from '../components/ExamOptions';
 
 const PRESETS: { id: string; icon: IconName; title: string; sub: string; n: number; min: number }[] = [
   { id: 'quick', icon: 'bolt', title: 'Quick check', sub: '10 questions · 15 min', n: 10, min: 15 },
@@ -58,7 +59,7 @@ export function ExamBuilder() {
         </div>
         <h1>Test conditions</h1>
         <p>
-          No hints, no rationales until the end — just you and the clock, like the real NCLEX. Afterward you’ll see exactly which question
+          No hints and no rationales until the end (unless you switch them on) — just you and the clock, like the real NCLEX. Afterward you’ll see exactly which question
           types, skills and topics are solid, which are shaky, and where your time went.
         </p>
       </header>
@@ -70,6 +71,16 @@ export function ExamBuilder() {
         </span>
         <Icon name="chevronRight" />
       </Link>
+
+      {FINAL_TEST && (
+        <Link to="/final-test" className="card dose-banner">
+          <Icon name="trophy" />
+          <span>
+            <b>NUR 111 Final Practice Test</b> — all {FINAL_TEST.questions.length} questions from your course's practice test, exactly as written.
+          </span>
+          <Icon name="chevronRight" />
+        </Link>
+      )}
 
       <div className="builder">
         <div className="stack">
@@ -93,66 +104,23 @@ export function ExamBuilder() {
 
           <section className="card">
             <h3>Options</h3>
-            <div className="stack">
-              <label className="slider-label">
-                <span>
-                  Questions: <b>{n}</b> <span className="faint">of {pool.length} available</span>
-                </span>
-                <input
-                  className="slider"
-                  type="range"
-                  min={5}
-                  max={Math.max(5, Math.min(85, pool.length))}
-                  value={n}
-                  onChange={(e) => {
-                    setCount(Number(e.target.value));
-                    setPreset('custom');
-                  }}
-                />
-              </label>
-              <label className="toggle">
-                <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} />
-                Timed
-              </label>
-              {timed && (
-                <label className="slider-label">
-                  <span>
-                    Time limit: <b>{minutes} min</b> <span className="faint">≈ {Math.round((minutes * 60) / Math.max(1, n))}s per question</span>
-                  </span>
-                  <input
-                    className="slider"
-                    type="range"
-                    min={5}
-                    max={180}
-                    step={5}
-                    value={minutes}
-                    onChange={(e) => {
-                      setMinutes(Number(e.target.value));
-                      setPreset('custom');
-                    }}
-                  />
-                </label>
-              )}
-              <label className="toggle">
-                <input type="checkbox" checked={askConfidence} onChange={(e) => setAskConfidence(e.target.checked)} />
-                <span>
-                  Rate my confidence on each answer <span className="faint">— reveals lucky guesses in your report</span>
-                </span>
-              </label>
-              <label className="toggle">
-                <input type="checkbox" checked={live.answers} onChange={(e) => live.set({ answers: e.target.checked })} />
-                <span>
-                  Show answers as I go <span className="faint">— check each answer to see if it's right and why</span>
-                </span>
-              </label>
-              <label className="toggle">
-                <input type="checkbox" checked={live.score} onChange={(e) => live.set({ score: e.target.checked })} />
-                <span>
-                  Show my score so far <span className="faint">— percent correct of the questions answered</span>
-                </span>
-              </label>
-              <p className="faint small">You can switch these on or off at any time during the exam.</p>
-            </div>
+            <ExamOptions
+              n={n}
+              available={pool.length}
+              onCount={(v) => {
+                setCount(v);
+                setPreset('custom');
+              }}
+              timed={timed}
+              onTimed={setTimed}
+              minutes={minutes}
+              onMinutes={(v) => {
+                setMinutes(v);
+                setPreset('custom');
+              }}
+              askConfidence={askConfidence}
+              onAskConfidence={setAskConfidence}
+            />
           </section>
         </div>
 

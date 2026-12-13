@@ -111,6 +111,9 @@ function Runner({ session }: { session: Session }) {
         const answered = isAnswered(it.response);
         const sc = scoreResponse(qq, it.response);
         items[id] = { ...it, locked: true, score: answered ? sc.score : 0, correct: answered && sc.correct };
+        // Unanswered exam questions count as wrong in this exam's score, but they were never attempted,
+        // so they don't go into progress (attempted count, average, streak).
+        if (!answered) continue;
         recordAttempt(id, {
           t: Date.now(),
           score: answered ? sc.score : 0,

@@ -4,7 +4,8 @@ import { emptyResponse } from './scoring';
 import { shuffle, uid } from './util';
 
 export function newItem(q: Question): SessionItem {
-  const perm = q.type === 'mcq' || q.type === 'sata' ? shuffle(q.options.map((_, i) => i)) : [];
+  const order = q.type === 'mcq' || q.type === 'sata' ? q.options.map((_, i) => i) : [];
+  const perm = q.fixedOrder ? order : shuffle(order);
   return { response: emptyResponse(q), perm, locked: false, ms: 0, hints: [], confidence: null, flagged: false };
 }
 

@@ -591,6 +591,15 @@ main { outline: none; padding: 1.75rem 0 7rem; min-height: 70vh; }
 .live-score.good b { color: var(--good); }
 .live-score.ok b { color: var(--brand); }
 .live-score.low b { color: var(--bad); }
+.stat-tiles { display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 56rem) { .stat-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.stat-tile { display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem 1.05rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); min-width: 0; }
+.st-label { font-size: .8rem; font-weight: 600; color: var(--ink-2); }
+.st-value { font: 600 1.85rem/1.1 var(--font); letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.st-value small { font-size: .95rem; font-weight: 500; letter-spacing: 0; color: var(--ink-3); }
+.stat-tile .bar { margin-top: .2rem; }
+.st-sub { font-size: .78rem; color: var(--ink-3); line-height: 1.35; }
+.final-progress { color: inherit; align-items: center; }
 .streak-pill { display: inline-flex; align-items: center; gap: .25rem; font: 500 .8rem var(--font-mono); padding: .3rem .55rem; border-radius: .5rem; background: var(--warn-soft); color: var(--warn); }
 .streak-pill svg { width: .85rem; height: .85rem; }
 .session-body { flex: 1; width: 100%; max-width: 50rem; margin: 0 auto; padding: 1.5rem 1rem 7rem; }
@@ -1346,7 +1355,10 @@ h3 { letter-spacing: -.005em; }
 .key-points ul li::before { width: .4rem !important; height: .4rem !important; border-radius: 50% !important; top: .7em !important; }
 .section-head .text-link { font-size: .95rem; }
 .side-nav { flex: none !important; }
-.side-units { flex: 1; }
+.side-units { flex: 1 0 auto; }
+/* Zoomed in, the nav + units can be taller than the window: let the sidebar scroll. */
+.sidebar { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.side-foot { flex: none; }
 .count-seg { padding: 0; gap: 0; background: var(--surface); }
 .count-seg button { border-radius: 0 !important; box-shadow: none !important; }
 .on-page-cta { color: var(--brand) !important; border-color: var(--line-2) !important; font-weight: 600; }

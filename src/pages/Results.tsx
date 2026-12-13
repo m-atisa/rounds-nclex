@@ -148,7 +148,7 @@ export function Results() {
     navigate('/session');
   };
 
-  const againHref = isDosage ? `/dosage${isExam ? '?mode=exam' : ''}` : isExam ? '/exam' : `/practice${session.source ? `?${session.source}` : ''}`;
+  const againHref = session.source === 'final-test' ? '/final-test' : isDosage ? `/dosage${isExam ? '?mode=exam' : ''}` : isExam ? '/exam' : `/practice${session.source ? `?${session.source}` : ''}`;
 
   return (
     <div className="container">

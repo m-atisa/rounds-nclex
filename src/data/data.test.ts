@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { CJMM_STEPS, FOCUS_AREAS, formatOf } from './types';
-import { COURSE_UNIT_TOPICS, MODULES, QUESTIONS, UNITS, UNIT_6, UNIT_6_MODULES, UNIT_BY_SLUG, unitModules } from './index';
+import { COURSE_UNIT_TOPICS, FINAL_QUESTIONS, FINAL_TEST, MODULES, MODULE_BY_ID, QUESTIONS, QUESTION_BY_ID, TRACKED_QUESTIONS, UNITS, UNIT_6, UNIT_6_MODULES, UNIT_BY_SLUG, getTopic, unitModules } from './index';
+import { newItem } from '../lib/session';
+import { recordsFromAttempts } from '../lib/analytics';
 import { calcCorrect, parseCalcInput } from '../lib/scoring';
 import { VOCAB, vocabFor } from './vocab';
 
@@ -283,4 +285,45 @@ describe('content integrity', () => {
       if (q.exhibit) expect(q.exhibit.tabs.length).toBeGreaterThan(0);
     });
   }
+});
+
+describe('NUR 111 final practice test', () => {
+  it('has all 300 questions in test order, kept out of the question bank', () => {
+    expect(FINAL_TEST?.questions.length).toBe(300);
+    FINAL_QUESTIONS.forEach((q, i) => expect(q.n).toBe(i + 1));
+    expect(new Set(FINAL_QUESTIONS.map((q) => q.id)).size).toBe(300);
+    const bank = new Set(QUESTIONS.map((q) => q.id));
+    expect(FINAL_QUESTIONS.some((q) => bank.has(q.id))).toBe(false);
+    expect(TRACKED_QUESTIONS.length).toBe(QUESTIONS.length + 300);
+    FINAL_QUESTIONS.forEach((q) => expect(QUESTION_BY_ID[q.id]).toBe(q));
+  });
+
+  it('every question has a valid key and links to a real lesson', () => {
+    for (const q of FINAL_QUESTIONS) {
+      expect(q.type === 'mcq' || q.type === 'sata').toBe(true);
+      if (q.type === 'mcq') expect(q.answer).toBeLessThan(q.options.length);
+      if (q.type === 'sata') {
+        expect(q.answer.length).toBeGreaterThan(1);
+        q.answer.forEach((a) => expect(a).toBeLessThan(q.options.length));
+      }
+      expect(q.rationale.length).toBeGreaterThan(20);
+      expect(MODULE_BY_ID[q.moduleId], q.id).toBeTruthy();
+      expect(getTopic(q.moduleId, q.topic), q.id).toBeTruthy();
+      expect(CJMM_STEPS).toContain(q.cjmm);
+      expect(FOCUS_AREAS).toContain(q.focus);
+    }
+  });
+
+  it('keeps the options in the order printed on the test', () => {
+    for (const q of FINAL_QUESTIONS.slice(0, 20)) {
+      const it = newItem(q);
+      expect(it.perm).toEqual((q as { options: string[] }).options.map((_, i) => i));
+    }
+  });
+
+  it('counts final-test attempts in progress', () => {
+    const q = FINAL_QUESTIONS[0];
+    const recs = recordsFromAttempts({ [q.id]: [{ t: 1, score: 1, correct: true, ms: 1000, hints: 0, mode: 'exam', mastery: 'mastered' }] });
+    expect(recs.map((r) => r.q.id)).toEqual([q.id]);
+  });
 });

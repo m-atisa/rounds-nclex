@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { QUESTIONS, topicKey, UNITS, unitModules, modTag } from '../data';
+import { FINAL_TEST, TRACKED_QUESTIONS, isFinalTestQuestion, topicKey, UNITS, unitModules, modTag } from '../data';
 import { Icon } from '../components/Icon';
 import { Bar, CountUp, Modal, Ring, stagger, toast } from '../components/ui';
 import { groupStats, recordsFromAttempts, statusOf, streak, type Dimension } from '../lib/analytics';
@@ -32,6 +32,40 @@ export function ProgressPage() {
   const acc = answered ? records.reduce((s, r) => s + r.score, 0) / answered : 0;
   const mastered = records.filter((r) => r.mastery === 'mastered').length;
   const totalMs = Object.values(days).reduce((s, d) => s + d.ms, 0);
+  const st = streak(days);
+  const today = days[dayKey()]?.q ?? 0;
+  const share = answered / TRACKED_QUESTIONS.length;
+  const tiles: { label: string; v: number | null; suffix?: string; of?: number; bar?: number; color?: string; sub: string }[] = [
+    {
+      label: 'Questions attempted',
+      v: answered,
+      of: TRACKED_QUESTIONS.length,
+      bar: share,
+      sub: answered ? `${share < 0.01 ? 'Under 1' : Math.round(share * 100)}% of all questions` : 'Start a practice set to begin',
+    },
+    {
+      label: 'Average score',
+      v: answered ? Math.round(acc * 100) : null,
+      suffix: '%',
+      bar: answered ? acc : 0,
+      color: acc >= 0.8 ? 'var(--good)' : acc >= 0.6 ? 'var(--brand)' : 'var(--bad)',
+      sub: answered ? 'Latest try at each question' : 'No answers yet',
+    },
+    {
+      label: 'Mastered',
+      v: mastered,
+      of: answered,
+      bar: answered ? mastered / answered : 0,
+      color: 'var(--good)',
+      sub: 'Right, on pace, no hints',
+    },
+    {
+      label: 'Day streak',
+      v: st,
+      suffix: st === 1 ? ' day' : ' days',
+      sub: today ? `${today} answered today` : st ? 'Answer one today to keep it' : 'Answer a question today to start',
+    },
+  ];
 
   const weeks = 18;
   const cells = useMemo(() => {
@@ -55,18 +89,16 @@ export function ProgressPage() {
         <p>Built from your most recent attempt at each question. Progress is saved in this browser.</p>
       </header>
 
-      <motion.div className="kpis" variants={stagger.container} initial="hidden" animate="show">
-        {[
-          { v: answered, label: `of ${QUESTIONS.length} questions attempted` },
-          { v: Math.round(acc * 100), suffix: '%', label: 'average score' },
-          { v: mastered, label: 'questions mastered' },
-          { v: streak(days), label: 'day streak' },
-        ].map((k) => (
-          <motion.div key={k.label} className="card kpi" variants={stagger.item}>
-            <b>
-              <CountUp to={k.v} suffix={k.suffix} />
-            </b>
-            <span>{k.label}</span>
+      <motion.div className="stat-tiles" variants={stagger.container} initial="hidden" animate="show">
+        {tiles.map((t) => (
+          <motion.div key={t.label} className="stat-tile" variants={stagger.item}>
+            <span className="st-label">{t.label}</span>
+            <span className="st-value">
+              {t.v === null ? '—' : <CountUp to={t.v} suffix={t.suffix} />}
+              {t.of !== undefined && <small> / {t.of.toLocaleString()}</small>}
+            </span>
+            {t.bar !== undefined && <Bar value={t.bar} color={t.color} />}
+            <span className="st-sub">{t.sub}</span>
           </motion.div>
         ))}
       </motion.div>
@@ -114,6 +146,8 @@ export function ProgressPage() {
         </div>
       </section>
 
+      {FINAL_TEST && <FinalTestCard records={records} />}
+
       <section className="section">
         <div className="section-head">
           <h2>By module</h2>
@@ -124,7 +158,7 @@ export function ProgressPage() {
             <div className="grid grid-2">
           {unitModules(u).map((m) => {
             const seen = m.questions.filter((q) => statusOf(attempts, q.id) !== 'new');
-            const recs = records.filter((r) => r.q.moduleId === m.id);
+            const recs = records.filter((r) => r.q.moduleId === m.id && !isFinalTestQuestion(r.q.id));
             const a = recs.length ? recs.reduce((s, r) => s + r.score, 0) / recs.length : 0;
             const mm = m.questions.filter((q) => statusOf(attempts, q.id) === 'mastered').length;
             const rd = m.topics.filter((t) => read[topicKey(m.id, t.id)]).length;
@@ -290,5 +324,37 @@ export function ProgressPage() {
         </div>
       </Modal>
     </div>
+  );
+}
+
+function FinalTestCard({ records }: { records: ReturnType<typeof recordsFromAttempts> }) {
+  const qs = FINAL_TEST!.questions;
+  const recs = records.filter((r) => isFinalTestQuestion(r.q.id));
+  const a = recs.length ? recs.reduce((s, r) => s + r.score, 0) / recs.length : 0;
+  return (
+    <section className="section">
+      <Link to="/final-test" className="card module-progress final-progress">
+        <Ring value={recs.length / qs.length} size={72} stroke={8}>
+          {pct(recs.length / qs.length)}
+        </Ring>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <span className="module-num">COURSE PRACTICE TEST</span>
+          <h3 style={{ margin: '2px 0 10px' }}>{FINAL_TEST!.title}</h3>
+          <div className="mini-stat">
+            <span>Attempted</span>
+            <Bar value={recs.length / qs.length} />
+            <b>
+              {recs.length}/{qs.length}
+            </b>
+          </div>
+          <div className="mini-stat">
+            <span>Accuracy</span>
+            <Bar value={a} />
+            <b>{recs.length ? pct(a) : '—'}</b>
+          </div>
+        </div>
+        <Icon name="chevronRight" width={18} />
+      </Link>
+    </section>
   );
 }
