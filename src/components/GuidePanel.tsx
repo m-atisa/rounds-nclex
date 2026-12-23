@@ -62,14 +62,14 @@ function PanelBody({ q, onClose }: { q: Question; onClose: () => void }) {
   /** Brings the first highlighted line into view without moving the page. */
   const toMark = (smooth: boolean) => {
     const box = scroller.current;
-    const el = box?.querySelector('.hl, .hl-row, .hl-block');
+    const el = box?.querySelector('.guide-article :is(.hl, .hl-row, .hl-block)');
     if (!box || !el) return;
     const top = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
     box.scrollTo({ top: Math.max(0, top - 90), behavior: smooth ? 'smooth' : 'auto' });
   };
   useEffect(() => {
     const box = scroller.current;
-    const el = box?.querySelector('.hl, .hl-row, .hl-block');
+    const el = box?.querySelector('.guide-article :is(.hl, .hl-row, .hl-block)');
     if (!box || !el) return;
     setBelow(el.getBoundingClientRect().top > box.getBoundingClientRect().bottom - 40);
   }, [q.id]);
