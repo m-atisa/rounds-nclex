@@ -268,7 +268,7 @@ export function Results() {
         {isExam && <p className="faint small review-note">Exam mode hid the explanations. Open any question to see your answer, the correct answer, and why.</p>}
         {revealed.length > 0 && (
           <p className="faint small review-note">
-            You revealed {revealed.length} answer{revealed.length === 1 ? '' : 's'} without answering. {revealed.length === 1 ? 'It isn’t' : 'They aren’t'} counted in your score or progress.
+            You revealed {revealed.length} answer{revealed.length === 1 ? '' : 's'} without submitting. {revealed.length === 1 ? 'It isn’t' : 'They aren’t'} counted in your score or progress.
           </p>
         )}
         {shown.length ? (
@@ -528,7 +528,7 @@ function AnswerCompare({ r }: { r: Row }) {
   const resp = item.response;
   const pos = (orig: number) => (item.perm.length ? item.perm.indexOf(orig) : orig);
   let text: React.ReactNode = null;
-  if (r.revealed) text = 'The correct answer is marked below.';
+  if (r.revealed && !r.answered) text = 'The correct answer is marked below.';
   else if (!r.answered) text = 'You didn’t answer this one. The correct answer is marked below.';
   else if (q.type === 'mcq' && resp.type === 'mcq' && resp.value !== null) {
     text = r.correct ? (
@@ -572,7 +572,7 @@ function AnswerCompare({ r }: { r: Row }) {
       <span>
         <b className="answer-verdict">
           {r.revealed ? 'You revealed this answer' : MASTERY_META[r.mastery].label}
-          {r.mastery === 'missed' && r.score > 0 ? ', partial credit' : ''}.
+          {!r.revealed && r.mastery === 'missed' && r.score > 0 ? ', partial credit' : ''}.
         </b>{' '}
         {text}
       </span>

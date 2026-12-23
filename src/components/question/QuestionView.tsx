@@ -133,9 +133,9 @@ function Choices({ q, response, perm, revealed, locked, onChange }: Props & { q:
             <span className="opt-text">
               <Html html={q.options[orig]} />
               {revealed && (state === 'correct' || state === 'missed') && (
-                <span className="opt-flag good">{state === 'missed' ? (selected.size ? 'Correct answer, not selected' : 'Correct answer') : 'Correct'}</span>
+                <span className="opt-flag good">{state === 'missed' ? (selected.size ? 'Correct answer, not selected' : 'Correct answer') : 'Your answer · Correct'}</span>
               )}
-              {revealed && state === 'wrong' && <span className="opt-flag bad">Your answer</span>}
+              {revealed && state === 'wrong' && <span className="opt-flag bad">Your answer · Not correct</span>}
               <AnimatePresence>
                 {why && (
                   <motion.span className="opt-why" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>

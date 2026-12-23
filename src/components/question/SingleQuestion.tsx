@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { MODULE_BY_ID } from '../../data';
 import type { Question, Response } from '../../data/types';
 import { guideFitsBeside, useGuidePanel } from '../../lib/guide';
-import { classify, emptyResponse, isAnswered, scoreResponse } from '../../lib/scoring';
+import { classify, isAnswered, scoreResponse } from '../../lib/scoring';
 import { newItem } from '../../lib/session';
 import { useProgress, type SessionItem } from '../../store/progress';
 import { Icon } from '../Icon';
@@ -38,7 +38,7 @@ export function SingleQuestion({ q, inLesson }: { q: Question; inLesson?: boolea
     showGuide();
   };
   const reveal = () => {
-    setItem((it) => ({ ...it, response: emptyResponse(q), locked: true, revealed: true }));
+    setItem((it) => ({ ...it, locked: true, revealed: true }));
     showGuide();
   };
 

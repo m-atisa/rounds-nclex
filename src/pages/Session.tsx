@@ -10,7 +10,7 @@ import { QuestionBody, QuestionMeta } from '../components/question/QuestionView'
 import { ConfidencePicker, Feedback, Hints } from '../components/question/Support';
 import { Modal, celebrate, toast } from '../components/ui';
 import { guideFitsBeside, useGuidePanel } from '../lib/guide';
-import { classify, emptyResponse, fragileReasons, isAnswered, isSlow, scoreResponse, type Confidence } from '../lib/scoring';
+import { classify, fragileReasons, isAnswered, isSlow, scoreResponse, type Confidence } from '../lib/scoring';
 import { cx, fmtClock, fmtDuration } from '../lib/util';
 import { useLive } from '../store/prefs';
 import { useProgress, type HintKind, type Session, type SessionItem } from '../store/progress';
@@ -198,11 +198,11 @@ function Runner({ session }: { session: Session }) {
     }
   };
 
-  /** Practice: show the answer and why without answering. Nothing is scored or recorded. */
+  /** Practice: show the answer and why without submitting. The student's pick stays on screen; nothing is scored or recorded. */
   const reveal = () => {
     if (item.locked) return;
     flush();
-    patchItem(qid, { locked: true, revealed: true, response: emptyResponse(q) });
+    patchItem(qid, { locked: true, revealed: true });
     setRunStreak(0);
   };
 

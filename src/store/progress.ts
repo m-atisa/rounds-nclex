@@ -29,7 +29,7 @@ export interface SessionItem {
   hints: HintKind[];
   confidence: Confidence | null;
   flagged: boolean;
-  /** Practice: the student asked to see the answer instead of answering. Never scored. */
+  /** Practice: the student asked to see the answer instead of submitting. Any pick they made is kept to show them. Never scored. */
   revealed?: boolean;
 }
 
