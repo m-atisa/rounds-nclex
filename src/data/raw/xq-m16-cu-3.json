@@ -331,7 +331,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-clot-lipid-medications|Warfarin: INR, vitamin K, and interactions"
+   ],
+   "hl": [
+    "An INR below the goal means clot risk.",
+    "Missed doses"
+   ]
   },
   {
    "id": "m16-ccl-011",
@@ -362,7 +369,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -459,7 +466,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -595,7 +602,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-clot-lipid-medications|Thrombolytics: alteplase and tenecteplase for stroke",
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "BP must be below 185/110."
+   ]
   },
   {
    "id": "m16-ccl-019",
@@ -802,7 +816,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-clot-lipid-medications|Statins: lowering LDL safely"
+   ],
+   "hl": [
+    "Teach the client to report unexplained muscle pain, weakness, or dark, cola-colored urine.",
+    "Hold the statin and call the same day."
+   ]
   },
   {
    "id": "m16-ccl-025",
@@ -1250,7 +1271,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-clot-lipid-medications|Bleeding precautions for every blood thinner",
+    "cv-clot-lipid-medications|Factor Xa inhibitors: apixaban and rivaroxaban"
+   ],
+   "hl": [
+    "A hemoglobin drop of 2 g/dL or more suggests bleeding.",
+    "Instead, check kidney function, liver function, and a CBC."
+   ]
   },
   {
    "id": "m16-ccl-038",
@@ -1318,7 +1347,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-clot-lipid-medications|Bleeding precautions for every blood thinner"
+   ],
+   "hl": [
+    "go to the emergency department now, even if you feel fine.",
+    "Hidden bleeding is the most dangerous."
+   ]
   },
   {
    "id": "m16-ccl-040",

@@ -1,10 +1,14 @@
-import type { ContentPack, Module, Question, Topic } from './types';
+import type { ConceptMapData, ContentPack, Module, Question, Topic } from './types';
 import type { IconName } from '../components/Icon';
+
+const mapFiles = import.meta.glob<Record<string, ConceptMapData>>('./maps/maps.json', { eager: true, import: 'default' });
+/** Concept maps by "moduleId:topicId". */
+export const CONCEPT_MAPS: Record<string, ConceptMapData> = Object.assign({}, ...Object.values(mapFiles));
 
 const packs = import.meta.glob<ContentPack>('./raw/*.json', { eager: true, import: 'default' });
 
 const META: Record<string, { color: string; icon: IconName; fallbackTagline: string }> = {
-  m5: { color: 'var(--brand)', icon: 'drop', fallbackTagline: 'What goes in must come out — safely.' },
+  m5: { color: 'var(--brand)', icon: 'drop', fallbackTagline: 'What goes in must come out safely.' },
   m6: { color: 'var(--brand)', icon: 'beaker', fallbackTagline: 'Balance is everything.' },
   m10: { color: 'var(--brand)', icon: 'flame', fallbackTagline: 'The body’s first responder.' },
   m15: { color: 'var(--brand)', icon: 'lungs', fallbackTagline: 'Every cell, every breath.' },
@@ -229,7 +233,7 @@ const ALL_UNITS: Unit[] = [
     title: 'Ethics & Law',
     eyebrow: 'Unit 7 · Modules 42, 44 & 49',
     overview:
-      'Accountability and competence, ethics and morality, ethical dilemmas and patient rights, and the law: torts and malpractice, nurse practice acts and licensure, advance directives, HIPAA privacy, and mandatory reporting — taught from your Unit 7 slides and handouts, with North Carolina practice notes.',
+      'Accountability and competence, ethics and morality, ethical dilemmas and patient rights, and the law: torts and malpractice, nurse practice acts and licensure, advance directives, HIPAA privacy, and mandatory reporting. Taught from your Unit 7 slides and handouts, with North Carolina practice notes.',
     color: 'var(--brand)',
     moduleIds: ['m42', 'm44', 'm49'],
   },
@@ -249,7 +253,7 @@ const ALL_UNITS: Unit[] = [
     title: 'Leadership & Quality',
     eyebrow: 'Professional Nursing · Modules 37, 39, 43, 45–47 & 50',
     overview:
-      'Collaboration, managing care, advocacy, evidence-based practice, healthcare systems, health policy, and quality improvement — the judgment behind delegation, prioritization, advocacy, and safe systems, with North Carolina practice notes.',
+      'Collaboration, managing care, advocacy, evidence-based practice, healthcare systems, health policy, and quality improvement: the judgment behind delegation, prioritization, advocacy, and safe systems, with North Carolina practice notes.',
     color: 'var(--brand)',
     moduleIds: ['m37', 'm39', 'm43', 'm45', 'm46', 'm47', 'm50'],
   },

@@ -1,0 +1,75 @@
+[
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "append": {
+   "section": "What is a V/Q mismatch?",
+   "field": "bullets",
+   "value": "<b>The ratio in words:</b> your course uses about 0.8 as a normal V/Q, meaning air and blood nearly match. Blocked airflow gives a <b>low V/Q</b> (blood passes poorly ventilated alveoli; with no air at all, it is a shunt). Blocked blood flow, such as a clot, gives a <b>high V/Q</b> (too little blood for the air; with no blood flow at all, it is dead space)."
+  },
+  "why": "Course-test items 187 and 275 use low and high V/Q; no part taught them."
+ },
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "append": {
+   "section": "What is a V/Q mismatch?",
+   "field": "bullets",
+   "value": "<b>Fluid in the alveoli:</b> new crackles and low SpO₂ while IV fluids run fast mean fluid overload. Sit the client up, slow the infusion, and call the provider."
+  },
+  "why": "Question x1-006 needs the first action."
+ },
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "append": {
+   "section": "Common traps",
+   "field": "rows",
+   "value": [
+    "Normal SpO₂ vs. enough breathing",
+    "On oxygen, SpO₂ can stay normal while slow breathing lets CO₂ build up. After opioids, trust the rate and alertness."
+   ]
+  },
+  "why": "Question x1-011 depends on this and the part it opened did not say it."
+ },
+ {
+  "id": "m15-x1-011",
+  "set": {
+   "guide": [
+    "oxygenation-physiology|Common traps",
+    "breathing-patterns|Rate words: too fast, too slow, none"
+   ],
+   "hl": [
+    "On oxygen, SpO₂ can stay normal while slow breathing lets CO₂ build up."
+   ]
+  },
+  "why": "Opened basic definitions; now opens the line on normal SpO₂ with slow breathing."
+ },
+ {
+  "id": "m15-x1-006",
+  "set": {
+   "guide": [
+    "oxygenation-physiology|What is a V/Q mismatch?"
+   ],
+   "hl": [
+    "Sit the client up, slow the infusion, and call the provider."
+   ]
+  },
+  "why": "Highlights the deciding action."
+ },
+ {
+  "id": "nur111-final-187",
+  "set": {
+   "hl": [
+    "Blocked airflow gives a low V/Q (blood passes poorly ventilated alveoli; with no air at all, it is a shunt)."
+   ]
+  },
+  "why": "Highlights the deciding line."
+ },
+ {
+  "id": "nur111-final-275",
+  "set": {
+   "hl": [
+    "Blocked blood flow, such as a clot, gives a high V/Q (too little blood for the air; with no blood flow at all, it is dead space)."
+   ]
+  },
+  "why": "Highlights the deciding line."
+ }
+]

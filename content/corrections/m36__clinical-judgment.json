@@ -1,0 +1,193 @@
+[
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "If a client is choking or has no pulse, you act at once.",
+  "replace": "If a client is choking or has no pulse, you act at once. For an unresponsive client who is not breathing normally, shout for help and activate the emergency response system.",
+  "why": "m36-cj-041 needs the first action."
+ },
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "Novices lean on rules and guidelines.",
+  "replace": "Novices lean on rules and guidelines. New graduates are often advanced beginners, who need help seeing which cues matter most.",
+  "why": "m36-cj-037 tests this stage."
+ },
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "may need a held medication and a call to the provider, not the scheduled dose.",
+  "replace": "may need a held medication and a call to the provider, not the scheduled dose. A client who is hard to rouse should not get the next opioid. Hold it, rouse the client, and support breathing.",
+  "why": "m36-cj-020 tests this."
+ },
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "plus family teaching on triggers, starting with a smoke-free home and car.",
+  "replace": "plus family teaching on triggers, starting with a smoke-free home and car. Do not stop daily controller medicine without the provider.",
+  "why": "m36-cj-027 tests this."
+ },
+ {
+  "id": "m36-cj-035",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "clinical-judgment|Clinical judgment: Benner, Tanner, and Lasater"
+   ],
+   "hl": [
+    "What you notice depends on what you know, what you expect, and how well you know the client."
+   ]
+  },
+  "why": "One-step match to Tanner noticing; highlight now names it."
+ },
+ {
+  "id": "m36-cj-002",
+  "set": {
+   "guide": [
+    "clinical-judgment|Trial and error and intuition: know the limits"
+   ],
+   "hl": [
+    "Treat it as a cue: do a focused assessment, collect hard data, and report your concern."
+   ]
+  },
+  "why": "Points to the action."
+ },
+ {
+  "id": "m36-cj-005",
+  "set": {
+   "guide": [
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "The classic rule is assess before you act."
+   ]
+  },
+  "why": "Opened the wrong section first."
+ },
+ {
+  "id": "m36-cj-012",
+  "set": {
+   "guide": [
+    "clinical-judgment|Planning: client-centered, SMART outcomes",
+    "decision-making|Prioritizing care: ABCs and Maslow"
+   ],
+   "hl": [
+    "Problems that threaten the airway, breathing, circulation, or safety come first."
+   ]
+  },
+  "why": "Points to ranking."
+ },
+ {
+  "id": "m36-cj-020",
+  "set": {
+   "guide": [
+    "clinical-judgment|Implementation: reassess, act, delegate, document"
+   ],
+   "hl": [
+    "Is this intervention still right for the client now?",
+    "A client who is hard to rouse should not get the next opioid. Hold it, rouse the client, and support breathing."
+   ]
+  },
+  "why": "Points to the action."
+ },
+ {
+  "id": "m36-cj-022",
+  "set": {
+   "guide": [
+    "clinical-judgment|Implementation: reassess, act, delegate, document",
+    "clinical-judgment|Evaluation: did the client meet the outcome?"
+   ],
+   "hl": [
+    "document what you did and how the client responded."
+   ]
+  },
+  "why": "Points to the step tested."
+ },
+ {
+  "id": "m36-cj-026",
+  "set": {
+   "guide": [
+    "clinical-judgment|Planning: client-centered, SMART outcomes",
+    "decision-making|Lifespan considerations in clinical decisions"
+   ],
+   "hl": [
+    "Problems that threaten the airway, breathing, circulation, or safety come first.",
+    "Watch for retractions, nasal flaring, grunting, and fewer wet diapers."
+   ]
+  },
+  "why": "Points to the cue."
+ },
+ {
+  "id": "m36-cj-027",
+  "set": {
+   "guide": [
+    "clinical-judgment|Worked case: Austin’s asthma, phase by phase"
+   ],
+   "hl": [
+    "family teaching on triggers, starting with a smoke-free home and car. Do not stop daily controller medicine without the provider."
+   ]
+  },
+  "why": "Points to teaching."
+ },
+ {
+  "id": "m36-cj-032",
+  "set": {
+   "guide": [
+    "clinical-judgment|The NCSBN Clinical Judgment Measurement Model"
+   ],
+   "hl": [
+    "New confusion for 2 hours after a fast diuresis, on digoxin",
+    "call the provider using SBAR"
+   ]
+  },
+  "why": "Points to the facts to report."
+ },
+ {
+  "id": "m36-cj-037",
+  "set": {
+   "guide": [
+    "clinical-judgment|Clinical judgment: Benner, Tanner, and Lasater"
+   ],
+   "hl": [
+    "New graduates are often advanced beginners, who need help seeing which cues matter most."
+   ]
+  },
+  "why": "Points to the stage."
+ },
+ {
+  "id": "m36-cj-040",
+  "set": {
+   "guide": [
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "You keep assessing while you implement.",
+    "If the client changes, the plan changes."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m36-cj-041",
+  "set": {
+   "guide": [
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "The exception is an emergency.",
+    "shout for help and activate the emergency response system."
+   ]
+  },
+  "why": "Points to the first action."
+ },
+ {
+  "id": "m36-cj-042",
+  "set": {
+   "guide": [
+    "clinical-judgment|The nursing plan of care: what goes in it",
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "Update it whenever the client’s condition, goals, or orders change.",
+    "If the client changes, the plan changes."
+   ]
+  },
+  "why": "Points to the rule."
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "find": "especially medication orders.",
+  "replace": "especially medication orders. That means every verbal or phone order and every critical result.",
+  "why": "x1-040 tests when to use checkback."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "Call-out, checkback, and safe handoffs",
+   "field": "bullets",
+   "value": "Closed-loop task in an emergency: name one person, give the task, and ask them to tell you when it is done."
+  },
+  "why": "x1-047 tests this; it was not taught."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "Call-out, checkback, and safe handoffs",
+   "field": "bullets",
+   "value": "Critical result with no owner at handoff? Act on it first. A low potassium with digoxin or a diuretic can cause dangerous rhythms. Check rhythm and symptoms, then notify the provider now."
+  },
+  "why": "pro-022 and x1-034 test this."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "Call-out, checkback, and safe handoffs",
+   "field": "bullets",
+   "value": "At bedside handoff, compare each high-alert drip with the order together. If the pump and the report differ, check the order before changing the rate."
+  },
+  "why": "x1-051 tests this."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "How do you speak up when ignored?",
+   "field": "bullets",
+   "value": "Client getting worse and meeting rapid response criteria? Activate the team right away. You do not need the provider’s permission."
+  },
+  "why": "x1-041 tests this; it appeared only as a late step in a case."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "How do you speak up when ignored?",
+   "field": "bullets",
+   "value": "Students can speak up too. Name what you saw and offer the fix: “The tip touched the sheet. Can we open a new kit?”"
+  },
+  "why": "x1-054 tests this."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "What blocks teamwork, and what fixes it?",
+   "field": "bullets",
+   "value": "If a client or family member questions a drug, stop. Recheck the order, the drug, and the identifiers before giving it."
+  },
+  "why": "x1-053 tests this; it was not taught."
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "append": {
+   "section": "Course source & clinical clarification",
+   "field": "bullets",
+   "value": "The course checkback example uses atropine 0.5 mg. Current adult bradycardia care uses 1 mg per dose (AHA). Use the example only to learn checkback."
+  },
+  "why": "The source dose is outdated."
+ },
+ {
+  "id": "m37-pro-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m37-pro-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the next taught step."
+ },
+ {
+  "id": "m37-x1-044",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m37-pro-021",
+  "set": {
+   "hl": [
+    "Do not save it for when you are unsure.",
+    "The receiver repeats it, and the sender confirms."
+   ]
+  },
+  "why": "Highlights the deciding line."
+ },
+ {
+  "id": "m37-pro-022",
+  "set": {
+   "hl": [
+    "Critical result with no owner at handoff? Act on it first. A low potassium with digoxin or a diuretic can cause dangerous rhythms."
+   ]
+  },
+  "why": "The old highlight was about call-outs."
+ },
+ {
+  "id": "m37-pro-028",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|How do you make an SBAR call?"
+   ],
+   "hl": [
+    "Before you call, assess the client yourself.",
+    "Review recent vital signs, labs, medicines, allergies, and code status."
+   ]
+  },
+  "why": "Trims to the deciding lines."
+ },
+ {
+  "id": "m37-x1-034",
+  "set": {
+   "hl": [
+    "Critical result with no owner at handoff? Act on it first.",
+    "Check rhythm and symptoms, then notify the provider now."
+   ]
+  },
+  "why": "The old highlight was about call-outs."
+ },
+ {
+  "id": "m37-x1-035",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|Status-based vs. team-centered talk"
+   ],
+   "hl": [
+    "State your own view clearly.",
+    "“His pain is 8/10 and respirations are 12. What do you think about the dose?”"
+   ]
+  },
+  "why": "Opens team-centered talk instead of the competency list."
+ },
+ {
+  "id": "m37-x1-038",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|Call-out, checkback, and safe handoffs"
+   ],
+   "hl": [
+    "Ownership: assign responsibility for actions"
+   ]
+  },
+  "why": "Removes an unrelated row."
+ },
+ {
+  "id": "m37-x1-040",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|Call-out, checkback, and safe handoffs"
+   ],
+   "hl": [
+    "That means every verbal or phone order and every critical result.",
+    "A call-out says a critical value aloud to the whole team at the same time."
+   ]
+  },
+  "why": "Highlights when to use checkback."
+ },
+ {
+  "id": "m37-x1-041",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|How do you speak up when ignored?",
+    "ipec-teamstepps|Worked case: the concern nobody wanted"
+   ],
+   "hl": [
+    "Activate the team right away. You do not need the provider’s permission.",
+    "Call rapid response if criteria are met."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m37-x1-047",
+  "set": {
+   "hl": [
+    "name one person, give the task, and ask them to tell you when it is done."
+   ]
+  },
+  "why": "Highlights the technique."
+ },
+ {
+  "id": "m37-x1-051",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|Call-out, checkback, and safe handoffs"
+   ],
+   "hl": [
+    "compare each high-alert drip with the order together. If the pump and the report differ, check the order before changing the rate."
+   ]
+  },
+  "why": "The old highlight was about call-outs."
+ },
+ {
+  "id": "m37-x1-053",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|What blocks teamwork, and what fixes it?"
+   ],
+   "hl": [
+    "If a client or family member questions a drug, stop. Recheck the order, the drug, and the identifiers before giving it."
+   ]
+  },
+  "why": "The old guide opened CUS."
+ },
+ {
+  "id": "m37-x1-054",
+  "set": {
+   "guide": [
+    "ipec-teamstepps|How do you speak up when ignored?"
+   ],
+   "hl": [
+    "Students can speak up too. Name what you saw and offer the fix",
+    "CUS gives words the whole team knows as a stop signal."
+   ]
+  },
+  "why": "The old guide opened SBAR."
+ }
+]

@@ -233,7 +233,15 @@
    ],
    "rationale": "Outcomes are judged against the client's own trend. A BP coming down gradually, clearing secretions, and a slower heart rate all show improvement; dropping BP too fast would be dangerous, so 172/94 trending down is expected. The kidneys are a target organ in hypertensive emergency and also a key bedside indicator of cardiac output: urine output persistently below about 30 mL/h means the kidneys are still underperfused and needs immediate follow-up.",
    "takeaway": "After a hypertensive emergency, a slowly falling BP is good news; low urine output means an organ is still in trouble.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "perfusion-emergencies|What are pulmonary edema and hypertensive emergency?",
+    "perfusion-emergencies|Worked case: B.E., day 4 on the ventilator"
+   ],
+   "hl": [
+    "Rising creatinine, falling urine output",
+    "Still grimacing or very low urine = still needs follow-up."
+   ]
   },
   {
    "id": "m16c-009",
@@ -349,7 +357,14 @@
    ],
    "rationale": "Coronary angiography uses contrast dye to outline the coronary arteries and show blockages. The left main coronary artery divides into the left anterior descending and circumflex arteries, which together supply much of the left ventricle — the chamber that pumps blood to the whole body. A severe left main blockage threatens the contractility of the main pump and therefore cardiac output. The right ventricle (which pumps to the lungs) and, in most people, the SA node are supplied by the right coronary artery, which is also why the left main is not the only artery feeding the heart muscle.",
    "takeaway": "Left main → LAD + circumflex → much of the left ventricle; blockage threatens the main pump.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "Together they feed much of the left ventricle, so a left main blockage is very dangerous.",
+    "In most people it also feeds the SA node"
+   ]
   },
   {
    "id": "m16c-014",
@@ -415,7 +430,15 @@
    ],
    "rationale": "Pericardial fluid collects in the pericardial cavity, between the parietal and visceral layers. Because the pericardium fits snugly, fluid that builds up again compresses the heart and keeps the ventricles from filling. Less filling means less preload and stroke volume, so cardiac output and BP fall, and the heart rate rises to compensate. After pericardiocentesis the nurse monitors the ECG, BP, and heart sounds and immediately reports a falling BP with a rising heart rate as a sign that fluid may be reaccumulating.",
    "takeaway": "After pericardiocentesis: falling BP + rising HR = fluid reaccumulating and blocking filling — report now.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-anatomy|What is the pericardium?",
+    "diagnostics|What is pericardiocentesis?"
+   ],
+   "hl": [
+    "BP is falling, heart rate is rising, and the neck veins are distended.",
+    "The fluid is squeezing the heart, so it cannot fill. Report this right away."
+   ]
   },
   {
    "id": "m16c-016",
@@ -554,8 +577,17 @@
     "Incorrect. An S4 may be a normal finding in a well-conditioned athlete with no symptoms.",
     "Correct. A new loud murmur with exertional dizziness suggests a valve problem limiting cardiac output and needs evaluation."
    ],
-   "rationale": "The meaning of an extra heart sound depends on the client. S3 may be normal in children, young adults, and pregnant clients in the third trimester, and S4 may be normal in children, well-conditioned athletes, and healthy older adults. A new S3 in an older adult with signs of fluid overload suggests heart failure. Physiologic S2 splitting and innocent newborn murmurs are expected, but a new murmur with symptoms warrants evaluation.",
-   "takeaway": "Extra sounds depend on the client: S3 OK in the young and pregnant, S4 OK in athletes; new sounds with symptoms need follow-up."
+   "rationale": "The meaning of an extra heart sound depends on the client. S3 may be normal in children, young adults, and pregnant clients in the third trimester. S4 may be normal in well-conditioned athletes and healthy older adults, but not in children. A new S3 in an older adult with signs of fluid overload suggests heart failure. Physiologic S2 splitting and innocent newborn murmurs are expected, but a new murmur with symptoms warrants evaluation.",
+   "takeaway": "Extra sounds depend on the client: S3 OK in the young and pregnant, S4 OK in athletes; new sounds with symptoms need follow-up.",
+   "guide": [
+    "heart-sounds|When is an extra sound expected?",
+    "heart-sounds|What is a murmur?"
+   ],
+   "hl": [
+    "This means fluid overload.",
+    "S4 in a symptom-free, well-conditioned adult athlete or healthy older adult.",
+    "a new loud murmur with dizziness, chest pain, or shortness of breath."
+   ]
   },
   {
    "id": "m16c-022",
@@ -703,7 +735,7 @@
     "lifespan"
    ],
    "ref": "Module 16 · Perfusion · Cardiac Output, Preload, Afterload & Contractility",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -836,7 +868,14 @@
    ],
    "rationale": "Prioritize the client who is unstable and symptomatic. Because CO = HR × SV, a new rate of 42/min can drop cardiac output enough to cause dizziness and hypotension, so this client needs immediate assessment and provider notification. A slightly long PR interval in an older adult reflects slowed AV node conduction (fibrosis with aging) and is not urgent when the client is asymptomatic. Chronic, controlled, or compensatory rhythms in stable clients can be seen after.",
    "takeaway": "Treat the client, not the monitor: new rhythm + symptoms = see first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conduction-system|Why treat the client, not the monitor?",
+    "conduction-system|What if the SA node fails?"
+   ],
+   "hl": [
+    "Rhythm is hurting perfusion if you see: dizziness, low BP, chest pain, shortness of breath, or confusion."
+   ]
   },
   {
    "id": "m16c-030",
@@ -1101,7 +1140,14 @@
    ],
    "rationale": "Unlike adults, who become tachycardic with hypoxemia, children respond to severe hypoxemia with bradycardia. Because CO = HR × SV, a falling rate in a child sharply reduces cardiac output, and in children cardiac arrest is usually the end result of respiratory failure. Bradycardia with falling SpO₂ and lethargy requires immediate bag-mask ventilation with 100% oxygen and a call for help; correcting the oxygen problem should restore the rate.",
    "takeaway": "Hypoxic child + bradycardia = impending arrest; ventilate now.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How do children react to low oxygen?"
+   ],
+   "hl": [
+    "A slowing heart rate in a hypoxic child is not improvement. Arrest is near.",
+    "Start bag-mask ventilation with 100% oxygen and call for help."
+   ]
   },
   {
    "id": "m16c-048",
@@ -1134,7 +1180,13 @@
    ],
    "rationale": "Children's bone marrow responds to chronic hypoxemia by producing more RBCs (polycythemia) to increase oxygen-carrying capacity. The trade-off is thicker blood; dehydration further concentrates it, increasing viscosity and the risk of thrombosis, including stroke. These children need prompt fluid replacement during illness.",
    "takeaway": "Cyanotic heart disease → polycythemia; add dehydration → high viscosity → thrombosis/stroke risk.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How do children react to low oxygen?"
+   ],
+   "hl": [
+    "If the child gets dehydrated, blood gets even thicker. The risk of clots, including clots in the brain, rises."
+   ]
   },
   {
    "id": "m16c-049",

@@ -262,7 +262,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Class, poverty, homelessness, and undocumented status"
+   ],
+   "hl": [
+    "Treat an adult as not vaccinated and start catch-up vaccines.",
+    "They may lack preventive care, immunizations, medical records"
+   ]
   },
   {
    "id": "m24-dd-009",
@@ -332,7 +339,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Sexual orientation and LGBTQ+ health"
+   ],
+   "hl": [
+    "Ask directly about suicidal thoughts first. Housing and support groups come next."
+   ]
   },
   {
    "id": "m24-dd-011",
@@ -399,7 +412,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "diversity-disparities|Disability and age: depending on others"
+   ],
+   "hl": [
+    "It shows up as speaking to the daughter instead of the client.",
+    "It also shows up as calling new confusion"
+   ]
   },
   {
    "id": "m24-dd-013",
@@ -760,7 +780,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Birth equity: safer pregnancy and postpartum care",
+    "diversity-disparities|Worked case: Ms. Grant's postpartum headache"
+   ],
+   "hl": [
+    "that medicine does not help or that comes with vision changes",
+    "More than half happened between 1 week and 1 year after birth."
+   ]
   },
   {
    "id": "m24-dd-024",
@@ -859,7 +887,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Birth equity: safer pregnancy and postpartum care"
+   ],
+   "hl": [
+    "Ask directly if she is thinking about killing herself, even if her vital signs are normal."
+   ]
   },
   {
    "id": "m24-dd-027",
@@ -928,7 +962,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Birth equity: safer pregnancy and postpartum care"
+   ],
+   "hl": [
+    "It remains even for Black women with college degrees. Bias and dismissed symptoms play a role."
+   ]
   },
   {
    "id": "m24-dd-029",
@@ -1093,7 +1133,15 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Class, poverty, homelessness, and undocumented status",
+    "diversity-disparities|Disparity, equity, and social determinants"
+   ],
+   "hl": [
+    "Ask about generic drugs and assistance programs; refer to social work",
+    "trouble paying for medicine or follow-up"
+   ]
   },
   {
    "id": "m24-dd-034",
@@ -1124,7 +1172,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Sexual orientation and LGBTQ+ health",
+    "diversity-disparities|Diversity and the words for unequal treatment"
+   ],
+   "hl": [
+    "hospitals that take Medicare must let clients choose their visitors, including a same-sex or unmarried partner."
+   ]
   },
   {
    "id": "m24-dd-035",
@@ -1188,7 +1243,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Sexual orientation and LGBTQ+ health"
+   ],
+   "hl": [
+    "ask about behavior, not labels"
+   ]
   },
   {
    "id": "m24-dd-037",
@@ -1257,7 +1318,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Worked case: Ms. Grant's postpartum headache",
+    "diversity-disparities|North Carolina practice note"
+   ],
+   "hl": [
+    "Headache with vision changes is a severe feature.",
+    "stroke and seizure risk come first. Equity gaps matter, but after her safety."
+   ]
   },
   {
    "id": "m24-dd-039",
@@ -1288,7 +1357,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Class, poverty, homelessness, and undocumented status"
+   ],
+   "hl": [
+    "Screen and stabilize her first, whatever her insurance or legal status."
+   ]
   },
   {
    "id": "m24-dd-040",
@@ -1356,7 +1431,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diversity-disparities|Race and racism: a social idea with real effects"
+   ],
+   "hl": [
+    "It also includes policies, procedures, traditions, and rules that benefit one group over another.",
+    "delayed transplant listing. Race-free formulas are now the standard."
+   ]
   },
   {
    "id": "m24-dd-042",

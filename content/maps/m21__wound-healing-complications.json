@@ -1,0 +1,89 @@
+{
+ "center": "Wound complications and first actions",
+ "note": "Timing is the clue: bleeding first, infection next, reopening near the end of week 1.",
+ "branches": [
+  {
+   "title": "Bleeding",
+   "link": "comes first as",
+   "kind": "danger",
+   "points": [
+    "Highest risk in the first 48 hours",
+    "Early: restless, fast pulse. Late: low pressure",
+    "Dry dressing can hide bleeding: check swelling, urine",
+    "Soaked dressing: press firmly, then call surgeon"
+   ]
+  },
+  {
+   "title": "Infection",
+   "link": "comes next as",
+   "kind": "sign",
+   "points": [
+    "Usually day 3 to 5: pain and redness get worse",
+    "Pus, odor, fever, rising white cells",
+    "Higher risk: weak immunity, dirty wound, bowel surgery"
+   ]
+  },
+  {
+   "title": "Treat and check",
+   "link": "is treated with",
+   "kind": "action",
+   "points": [
+    "Culture first, then antibiotic on time",
+    "Mark the edge of the redness",
+    "Working: redness inside the line, drainage clear",
+    "Doses given does not prove it works"
+   ]
+  },
+  {
+   "title": "Wound reopens (dehiscence)",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "“Something popped,” pink gush, edges apart",
+    "Often near day 5 to 8",
+    "Stay, head low, knees bent, moist sterile cover",
+    "Call surgeon; watch for organs"
+   ]
+  },
+  {
+   "title": "Organs out (evisceration)",
+   "link": "can worsen to",
+   "kind": "danger",
+   "points": [
+    "Surgical emergency: stay and call for help",
+    "Cover with sterile gauze wet with saline",
+    "Knees bent, nothing by mouth, watch for shock",
+    "Never push organs back in"
+   ]
+  },
+  {
+   "title": "Prevent it",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Hold a pillow on the cut when coughing",
+    "No heavy lifting; prevent constipation",
+    "Protein, glucose control, no smoking",
+    "Report pus, fever, bleeding, or open edges"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "An opened wound can let organs push through"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "Less strain on the cut lowers the risk"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Infection weakens the wound"
+  }
+ ],
+ "nclex": "See first: active bleeding or organs out, then a wound that popped, then infection. Expected healing signs come last."
+}

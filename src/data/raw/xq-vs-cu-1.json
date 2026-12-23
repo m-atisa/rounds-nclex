@@ -391,7 +391,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "bestAnswer": true
   },
@@ -494,7 +494,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {
@@ -559,7 +559,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones"
+   ],
+   "hl": [
+    "take off damp clothes first, then cover with warm blankets.",
+    "Below 35 °C (95 °F) is hypothermia."
+   ]
   },
   {
    "id": "vs-bt-018",
@@ -590,7 +597,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones"
+   ],
+   "hl": [
+    "very hot after heat exposure, with confusion. Start rapid cooling and call for help. Fever medicine does not fix it."
+   ]
   },
   {
    "id": "vs-bt-019",
@@ -611,7 +624,7 @@
     "Incorrect. Noticing the morning value is right, but 37.5 °C is not a fever. Close follow-up fits better than an urgent call."
    ],
    "priority": false,
-   "rationale": "Body temperature follows a daily rhythm. It is lowest in the early morning, during sleep, and highest in the late afternoon or early evening. The swing is often about 0.5–1 °C. So 37.5 °C at 1800 is expected, but the same value at 0400 is high for that time. It is not a fever, but it is a cue. The nurse watches the trend, looks for other signs, and reports if the temperature keeps rising or symptoms appear.",
+   "rationale": "Body temperature follows a daily rhythm. It is lowest in the early morning, during sleep, and highest in the late afternoon or early evening. The swing is about 0.5 °C (0.9 °F). So 37.5 °C at 1800 is expected, but the same value at 0400 is high for that time. It is not a fever, but it is a cue. The nurse watches the trend, looks for other signs, and reports if the temperature keeps rising or symptoms appear.",
    "takeaway": "The same temperature means more at 0400, the daily low, than at 1800, the daily high.",
    "hintContent": "When in the day is temperature normally lowest?",
    "hintStrategy": "Interpret a value in its context: time, site, baseline, and trend.",
@@ -809,7 +822,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|Core vs surface temperature: a quick review"
+   ],
+   "hl": [
+    "wait 15 to 30 minutes after eating, drinking, or smoking, or use another site. Ice lowers the reading."
+   ]
   },
   {
    "id": "vs-bt-026",
@@ -840,7 +859,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|Who measures, who decides, who reports"
+   ],
+   "hl": [
+    "such as the first 15 minutes of a blood transfusion.",
+    "Keep the task when the client is unstable."
+   ]
   },
   {
    "id": "vs-bt-027",
@@ -873,7 +899,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|How often: order, protocol, and judgment"
+   ],
+   "hl": [
+    "check respirations, SpO2, blood pressure, and sedation now. A set from hours ago is not enough."
+   ]
   },
   {
    "id": "vs-bt-028",
@@ -904,7 +936,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|Convert, then interpret: what comes next"
+   ],
+   "hl": [
+    "Look at the whole client.",
+    "compare the value with normal, the site, the client’s baseline, and the orders, then decide what to do."
+   ]
   },
   {
    "id": "vs-bt-029",
@@ -968,7 +1007,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-basics-temperature|Convert, then interpret: what comes next"
+   ],
+   "hl": [
+    "Look for a lower temperature, a slower pulse, and no chills. A lower temperature with a faster pulse or new confusion is a warning."
+   ]
   },
   {
    "id": "vs-bt-031",
@@ -1067,7 +1112,7 @@
    "id": "vs-bt-034",
    "topic": "vs-basics-temperature",
    "type": "mcq",
-   "stem": "A healthy adult’s home log shows an oral temperature of 99.9 °F most evenings and 98.1 °F most mornings. The client feels well. The clinic records in Celsius. Which interpretation is best?",
+   "stem": "A healthy adult’s home log shows an oral temperature of 99.9 °F most evenings and 99.0 °F most mornings. The client feels well. The clinic records in Celsius. Which interpretation is best?",
    "options": [
     "The evening value is about 37.7 °C, a low-grade fever that needs a workup",
     "The evening value is about 38.8 °C, a fever that should be reported",
@@ -1082,7 +1127,7 @@
     "Correct. 99.9 °F is 37.7 °C. It is just above the normal oral range but below fever, and higher evening readings fit the daily rhythm."
    ],
    "priority": false,
-   "rationale": "First convert: (99.9 − 32) ÷ 1.8 = 37.7 °C. That is just above the course’s normal oral range of 36.4–37.5 °C and below the NCLEX fever threshold of 38.0 °C. The morning value of 98.1 °F is about 36.7 °C. Temperature is normally lowest in the early morning and highest in the late afternoon or evening. In a healthy adult who feels well, this pattern fits normal daily variation. It also becomes the client’s baseline for judging future readings.",
+   "rationale": "First convert: (99.9 − 32) ÷ 1.8 = 37.7 °C. That is just above the course’s normal oral range of 36.4–37.5 °C and below the NCLEX fever threshold of 38.0 °C. The morning value of 99.0 °F is about 37.2 °C. Temperature is normally lowest in the early morning and highest in the late afternoon or evening. In a healthy adult who feels well, this pattern fits normal daily variation. It also becomes the client’s baseline for judging future readings.",
    "takeaway": "Interpret a reading with the time of day: evening values run higher than morning values.",
    "hintContent": "Convert, then compare morning and evening.",
    "hintStrategy": "Context such as time of day can explain a value that sits just outside a range.",
@@ -1166,7 +1211,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "vs-basics-temperature|Infants and older adults need closer watching"
+   ],
+   "hl": [
+    "Infants have a large skin surface for their size, little fat, and immature control. Newborns cannot shiver well."
+   ]
   },
   {
    "id": "vs-bt-037",
@@ -1203,7 +1254,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones",
+    "vs-basics-temperature|Fahrenheit to Celsius, step by step"
+   ],
+   "hl": [
+    "38.0 °C (100.4 °F) or higher a fever",
+    "100.4 °F − 32 = 68.4."
+   ]
   },
   {
    "id": "vs-bt-038",
@@ -1241,7 +1300,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones",
+    "vs-basics-temperature|Core vs surface temperature: a quick review"
+   ],
+   "hl": [
+    "Exercise, heat, stress, and ovulation also raise it a little.",
+    "Hot drinks raise it.",
+    "highest in the late afternoon or early evening"
+   ]
   },
   {
    "id": "vs-bt-039",

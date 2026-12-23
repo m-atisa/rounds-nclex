@@ -1,0 +1,87 @@
+{
+ "center": "Wound color guide and debridement",
+ "note": "Color sets the goal: protect red, cleanse yellow, debride black. Dead tissue must go so new tissue can grow.",
+ "branches": [
+  {
+   "title": "Why dead tissue must go",
+   "link": "heals only after",
+   "kind": "concept",
+   "points": [
+    "It feeds germs",
+    "It blocks new tissue from growing",
+    "It hides how deep the wound is",
+    "Wounds fill from the bottom and edges"
+   ]
+  },
+  {
+   "title": "Red: protect",
+   "link": "reads color as",
+   "kind": "sign",
+   "points": [
+    "Beefy red, moist, bumpy healing tissue",
+    "May bleed a little when touched",
+    "Keep moist, clean gently, never scrub"
+   ]
+  },
+  {
+   "title": "Yellow: cleanse",
+   "link": "also reads color as",
+   "kind": "sign",
+   "points": [
+    "Soft, stringy, wet dead tissue",
+    "Rinse with saline; absorb drainage",
+    "Lumpy yellow in the wall is living fat: protect"
+   ]
+  },
+  {
+   "title": "Black: debride",
+   "link": "also reads color as",
+   "kind": "sign",
+   "points": [
+    "Thick, dry, leathery dead tissue",
+    "Mixed wound: black first, then yellow, then red",
+    "Dry, firm, intact heel crust: leave it, float the heel"
+   ]
+  },
+  {
+   "title": "Ways to remove it",
+   "link": "is cleaned by",
+   "kind": "action",
+   "points": [
+    "Scalpel: surgeon only",
+    "Wet-to-dry gauze: painful, pulls off healthy tissue too",
+    "Enzyme ointment or special moist dressings: slower, gentler",
+    "Sterile maggots: eat dead tissue, spare healthy"
+   ]
+  },
+  {
+   "title": "Watch and report",
+   "link": "needs the nurse to",
+   "kind": "danger",
+   "points": [
+    "Question wet-to-dry on a clean red wound",
+    "Pus, odor, fever, spreading redness: infection",
+    "New black or yellow tissue: wound is worse",
+    "Heel crust turns soft or wet: report"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Black tissue needs a prescribed method"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Red tissue is harmed by wet-to-dry"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Dead tissue raises infection risk"
+  }
+ ],
+ "nclex": "Name the color, then the goal, then who may do it. Pressure relief and nutrition continue with every method."
+}

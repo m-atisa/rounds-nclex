@@ -101,7 +101,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "injury-prevention-children|Safe sleep: alone, on the back, bare crib"
+   ],
+   "hl": [
+    "Back for every sleep until age 1.",
+    "Alone: room-share, ideally for 6 months, but never bed-share.",
+    "No wedges or positioners:",
+    "offer a pacifier at sleep, keep the home smoke-free",
+    "Dress the baby in no more than one layer more than an adult would wear."
+   ]
   },
   {
    "id": "m51-ipc-004",
@@ -163,7 +173,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-children|Before and during pregnancy: change what you can"
+   ],
+   "hl": [
+    "Medicines: review all drugs with the provider.",
+    "Never stop a seizure medicine suddenly; see the provider first."
+   ]
   },
   {
    "id": "m51-ipc-006",
@@ -531,7 +548,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "injury-prevention-children|Drowning, poisoning, and choking in young children"
+   ],
+   "hl": [
+    "Drowning is fast and silent, so teach touch supervision: an adult within arm’s reach, with no phone in hand.",
+    "Empty buckets.",
+    "Use life jackets.",
+    "Arm floats are not life jackets.",
+    "often with alcohol involved."
+   ]
   },
   {
    "id": "m51-ipc-017",
@@ -691,7 +718,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-children|Burns, hot cars, falls, and firearms",
+    "injury-prevention-children|Adolescents: driving, substances, mood, sex, vaccines"
+   ],
+   "hl": [
+    "Store guns unloaded and locked, with ammunition locked apart.",
+    "Ask directly about suicide"
+   ]
   },
   {
    "id": "m51-ipc-022",
@@ -1122,7 +1157,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-children|Adolescents: driving, substances, mood, sex, vaccines"
+   ],
+   "hl": [
+    "Clues to self-induced vomiting:",
+    "Assess in private, without blame."
+   ]
   },
   {
    "id": "m51-ipc-035",
@@ -1254,7 +1296,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-children|Hospital safety: children, pregnant clients, and newborns"
+   ],
+   "hl": [
+    "After about 20 weeks, have her lie tilted to the left, not flat on her back."
+   ]
   },
   {
    "id": "m51-ipc-039",
@@ -1316,7 +1364,7 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },

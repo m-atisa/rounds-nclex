@@ -237,7 +237,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "culture-foundations|Worked case: Mrs. Delgado, rest, and the family tea",
+    "culture-foundations|When belief systems clash with the care plan"
+   ],
+   "hl": [
+    "learn the tea’s ingredients. Ask the pharmacist to check them against her heart medicines."
+   ]
   },
   {
    "id": "m24-cf-008",
@@ -309,7 +316,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "culture-foundations|Acculturation, assimilation, and culture shock"
+   ],
+   "hl": [
+    "if a client hints at not wanting to live, ask directly about suicidal thoughts and a plan. Do this before teaching or referral."
+   ]
   },
   {
    "id": "m24-cf-010",
@@ -411,7 +424,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan",
+    "culture-foundations|How we view other cultures: words to know"
+   ],
+   "hl": [
+    "Ask if a protective amulet can be taped or pinned in place, per policy, during surgery."
+   ]
   },
   {
    "id": "m24-cf-013",
@@ -444,7 +464,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "culture-foundations|Values and beliefs: the hidden part of culture"
+   ],
+   "hl": [
+    "Offer a private room instead of asking the family to be quiet."
+   ]
   },
   {
    "id": "m24-cf-014",
@@ -589,7 +615,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan"
+   ],
+   "hl": [
+    "Prayer, a blessed cord on the wrist, or family foods that fit the diet.",
+    "such as St. John’s wort with an antidepressant",
+    "skipping insulin during a fast"
+   ]
   },
   {
    "id": "m24-cf-018",
@@ -769,7 +803,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "culture-foundations|Acculturation, assimilation, and culture shock"
+   ],
+   "hl": [
+    "headaches, poor sleep, and irritability may come from adapting. Speaking the home language is a strength, not a symptom.",
+    "Watch recent immigrants and refugees for poor sleep, sadness, worry, or isolation."
+   ]
   },
   {
    "id": "m24-cf-023",
@@ -1313,7 +1354,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan",
+    "culture-foundations|How we view other cultures: words to know"
+   ],
+   "hl": [
+    "giving a child a stomach powder such as greta, which can contain lead. Tell the family about the risk and call the provider."
+   ]
   },
   {
    "id": "m24-cf-039",
@@ -1417,9 +1465,16 @@
    ],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan",
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Helpful or harmless: keep it. Prayer"
+   ]
   },
   {
    "id": "m24-cf-042",

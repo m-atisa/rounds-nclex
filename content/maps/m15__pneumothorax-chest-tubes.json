@@ -1,0 +1,88 @@
+{
+ "center": "Pneumothorax and chest tubes",
+ "note": "Air in the pleural space collapses the lung; a one-way drain lets it out.",
+ "branches": [
+  {
+   "title": "Why the lung collapses",
+   "link": "is caused by",
+   "kind": "cause",
+   "points": [
+    "Negative pressure normally holds the lung open",
+    "Air enters through a wound, rib fracture, or torn lung",
+    "Classic: tall, thin young smoker, or emphysema after coughing"
+   ]
+  },
+  {
+   "title": "Signs on one side",
+   "link": "shows up as",
+   "kind": "sign",
+   "points": [
+    "Sudden sharp pain, worse with breathing",
+    "Quiet breath sounds, less chest rise",
+    "Hollow sound when tapped; dull means fluid instead"
+   ]
+  },
+  {
+   "title": "Tension pneumothorax",
+   "link": "can become deadly:",
+   "kind": "danger",
+   "points": [
+    "Trachea shifts away; neck veins bulge; blood pressure drops",
+    "Unclamp the tube or free a kink first",
+    "Call for help; prepare for needle decompression",
+    "Do not wait for an x-ray"
+   ]
+  },
+  {
+   "title": "Read the drainage unit",
+   "link": "is drained and checked by",
+   "kind": "test",
+   "points": [
+    "Water rising and falling with breaths is normal",
+    "Constant water-seal bubbling means an air leak",
+    "Gentle bubbling in wet suction is normal",
+    "No movement: re-expanded or blocked; assess first"
+   ]
+  },
+  {
+   "title": "Daily tube care",
+   "link": "needs steady care:",
+   "kind": "action",
+   "points": [
+    "Unit upright and below the chest, even when walking",
+    "Never clamp for transport; no routine stripping",
+    "Pain medicine, then cough, deep breathe, and walk",
+    "Removal: hold breath or bear down, seal the site"
+   ]
+  },
+  {
+   "title": "Emergencies",
+   "link": "requires fast fixes:",
+   "kind": "danger",
+   "points": [
+    "Out of the chest: cover, tape three sides",
+    "Out of the unit: end 2–3 cm in sterile water",
+    "Over 100 mL per hour or bright red: call now",
+    "Unit tipped: set upright, check the water seal"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 4,
+   "to": 2,
+   "label": "a clamped or kinked tube traps air under pressure"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "a sudden change in the unit warns of trouble"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "the water seal restores one-way air flow"
+  }
+ ],
+ "nclex": "Fix the mechanical cause first: unclamp, unkink, cover, or submerge. Then call for help and recheck breathing."
+}

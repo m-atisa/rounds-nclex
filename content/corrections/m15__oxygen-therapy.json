@@ -1,0 +1,85 @@
+[
+  {
+    "lesson": "m15/oxygen-therapy",
+    "append": {
+      "section": "Meet the devices",
+      "field": "rows",
+      "value": [
+        "<b>Partial rebreather</b>",
+        "6–15 L/min",
+        "About 40–70% (sources vary)",
+        "Reservoir bag without all the one-way valves. The bag should stay at least one-third to one-half full when the client breathes in."
+      ]
+    },
+    "why": "Course-test item 153 needs it and no part taught it."
+  },
+  {
+    "lesson": "m15/oxygen-therapy",
+    "append": {
+      "section": "Meet the devices",
+      "field": "rows",
+      "value": [
+        "<b>High-flow nasal cannula</b>",
+        "Up to 60 L/min",
+        "21–100%",
+        "Heated, humidified oxygen through wide prongs. Adds mild positive airway pressure. Used when standard devices are not enough."
+      ]
+    },
+    "why": "Course-test item 153 needs it and no part taught it."
+  },
+  {
+    "lesson": "m15/oxygen-therapy",
+    "find": "Humidify higher flows per policy.",
+    "replace": "Add humidity above 4 L/min, or per policy.",
+    "why": "Course-test item 153 keys the 4 L/min cutoff."
+  },
+  {
+    "id": "m15-x2-006",
+    "set": {
+      "options[0]": "\"I'll keep the spare tank standing in the corner of my closet, behind the coats.\"",
+      "optionRationales[0]": "Correct. Cylinders are kept upright and secured in a stand or cart, in an open, ventilated area. A loose tank in a closet can fall, and leaking oxygen can build up there.",
+      "rationale": "Oxygen is not flammable itself, but it lets fires ignite more easily and burn faster, so home safety teaching centers on keeping sparks and flames away, securing cylinders upright, and using only the prescribed dose. A client who plans to leave a tank loose in a closet, light candles at the table, or turn up the flow without calling the provider has unsafe gaps. The candle statement is the most tempting to overlook because it sounds cautious, but distance in the same room is not enough. Checking tank levels, posting signs, and wearing the cannula during meals are all correct."
+    },
+    "why": "Some home oxygen guidance allows an unsecured tank to lie flat, so the old option was not clearly wrong."
+  },
+  {
+    "id": "m15-x2-011",
+    "set": {
+      "guide": [
+        "oxygen-therapy|What do you check on every round?",
+        "oxygen-therapy|Common traps"
+      ],
+      "hl": [
+        "Mouth breathing is fine. Oxygen still pools in the nose and throat.",
+        "Not a problem. The SpO₂ tells you if it works."
+      ]
+    },
+    "why": "Opened the simple mask example instead of the mouth breathing line."
+  },
+  {
+    "id": "m15-x2-019",
+    "set": {
+      "guide": [
+        "breathing-patterns|Worked case: opioid and a quiet night",
+        "oxygen-therapy|Common traps"
+      ],
+      "hl": [
+        "Act first: rouse the client and support the airway.",
+        "A normal SpO₂ on oxygen doesn't prove ventilation is enough. Check rate and alertness."
+      ]
+    },
+    "why": "Opened general traps; the item is about opioid hypoventilation."
+  },
+  {
+    "id": "nur111-final-153",
+    "set": {
+      "hl": [
+        "Add humidity above 4 L/min, or per policy.",
+        "Needs 5 L/min or more to flush exhaled CO₂ out of the mask.",
+        "The bag should stay at least one-third to one-half full when the client breathes in.",
+        "Heated, humidified oxygen through wide prongs. Adds mild positive airway pressure."
+      ]
+    },
+    "why": "Highlights each deciding fact."
+  }
+]

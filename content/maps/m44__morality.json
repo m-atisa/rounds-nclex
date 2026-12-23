@@ -1,0 +1,84 @@
+{
+ "center": "Morality and accountability",
+ "note": "Feelings tell you a moral issue is present. Reasoning tells you what to do.",
+ "branches": [
+  {
+   "title": "Where morals begin",
+   "link": "grow from",
+   "kind": "concept",
+   "points": [
+    "Family, culture, religion, education, and life experience.",
+    "Clues: guilt, shame, \"ought,\" \"should,\" \"wrong.\"",
+    "Ask about the client's views. Do not judge."
+   ]
+  },
+  {
+   "title": "True moral dilemma?",
+   "link": "is tested by",
+   "kind": "test",
+   "points": [
+    "Needs conflict and moral principles conflict.",
+    "You are free to choose. No law or standard decides.",
+    "Feelings and the situation shape the choice."
+   ]
+  },
+  {
+   "title": "Three ways to reason",
+   "link": "uses",
+   "kind": "concept",
+   "points": [
+    "Outcome (teleologic): most good for the most people.",
+    "Duty (deontologic): right no matter the result.",
+    "Caring: what this person and these relationships need."
+   ]
+  },
+  {
+   "title": "Own your care",
+   "link": "includes",
+   "kind": "action",
+   "points": [
+    "Fidelity: keep promises. Never promise harmful secrecy.",
+    "Responsibility: do the job. Accountability: answer for it.",
+    "After an error: assess, notify, document facts, report."
+   ]
+  },
+  {
+   "title": "Moral distress",
+   "link": "can lead to",
+   "kind": "sign",
+   "points": [
+    "You know what is right but feel blocked.",
+    "Signs: dread, anger, avoiding a client, exhaustion.",
+    "Help: mentor, debriefing, ethics committee."
+   ]
+  },
+  {
+   "title": "Not a choice",
+   "link": "has limits in",
+   "kind": "danger",
+   "points": [
+    "Suspected abuse or neglect: report now, without proof.",
+    "False charting: report through the chain of command.",
+    "Opioids for the dying: to relieve pain, never to kill."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "If a law decides, it is not a dilemma"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Strong feelings alone do not make a dilemma"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "Speaking up protects clients and nurses"
+  }
+ ],
+ "nclex": "Client need first. After any error, assess the client before you call, chart, or report."
+}

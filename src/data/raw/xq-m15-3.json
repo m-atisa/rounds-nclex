@@ -562,7 +562,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "hintContent": "Recall the three conditions that show a chest tube has finished its job.",
-   "hintStrategy": "In evaluate-outcome SATAs, select each finding that matches the treatment goal and reject any that show the problem continuing."
+   "hintStrategy": "In evaluate-outcome SATAs, select each finding that matches the treatment goal and reject any that show the problem continuing.",
+   "guide": [
+    "pneumothorax-chest-tubes|How is a chest tube removed?"
+   ],
+   "hl": [
+    "The tube is ready to come out when the lung has re-expanded on x-ray, there is no air leak, and drainage is minimal."
+   ]
   },
   {
    "id": "m15-x3-017",
@@ -1338,7 +1344,11 @@
    "focus": "Pharmacology",
    "hintContent": "Listen to what the client said they plan to do and what risk it creates.",
    "hintStrategy": "When several options are true, choose the one that addresses the client's stated unsafe plan.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Do not smoke while using NRT.",
+    "Too much nicotine causes nausea, dizziness, palpitations, and headache."
+   ]
   },
   {
    "id": "m15-x3-037",
@@ -1710,7 +1720,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 15 · Oxygenation · Health Promotion & Smoking Cessation",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "stem": "The nurse reviews nicotine replacement therapy with a client who will use a patch plus lozenges. Which client statements indicate correct understanding? Select all that apply.",
    "options": [
@@ -1820,7 +1830,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 15 · Oxygenation · Health Promotion & Smoking Cessation",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "stem": "A community health nurse reviews intake forms at a senior center. Which clients have a factor that increases their risk for impaired oxygenation? Select all that apply.",
    "options": [

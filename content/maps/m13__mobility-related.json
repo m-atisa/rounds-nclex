@@ -1,0 +1,90 @@
+{
+ "center": "Mobility: inherited disorders and daily life",
+ "note": "Each disorder hides one deadly risk. Know it and act on it first.",
+ "branches": [
+  {
+   "title": "Inherited disorders",
+   "link": "can start with",
+   "kind": "cause",
+   "points": [
+    "Duchenne: young boys, Gowers sign, big calves",
+    "Marfan: tall, long limbs, loose joints",
+    "ALS: motor neurons fail, thinking usually stays",
+    "OI: bones break with little force"
+   ]
+  },
+  {
+   "title": "Sciatica cues",
+   "link": "is limited by",
+   "kind": "sign",
+   "points": [
+    "Low back pain running down one leg",
+    "Positive straight-leg raise at 30–70 degrees",
+    "Worse with bending",
+    "Most cases improve in weeks"
+   ]
+  },
+  {
+   "title": "Life threats",
+   "link": "can turn deadly with",
+   "kind": "danger",
+   "points": [
+    "Marfan: tearing chest or back pain, call 911",
+    "ALS: wet voice or cough at meals",
+    "Myotonic MD: fainting, heart rhythm",
+    "Sciatica: bladder change or saddle numbness"
+   ]
+  },
+  {
+   "title": "Gentle, active care",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "OI: lift by the buttocks, never ankles",
+    "MD: stretch, splint, cough exercises, heart checks",
+    "Sciatica: stay active, bent knees when resting",
+    "Give pain medicine before therapy"
+   ]
+  },
+  {
+   "title": "Canes, walkers, crutches",
+   "link": "is aided by",
+   "kind": "teach",
+   "points": [
+    "Cane: strong side, moves with weak leg",
+    "Walker, weak leg, then strong leg",
+    "Crutches: weight on hands, not armpits",
+    "Stairs: up with the good, down with the bad"
+   ]
+  },
+  {
+   "title": "Whole person, whole team",
+   "link": "also affects",
+   "kind": "concept",
+   "points": [
+    "Hopeless words: ask directly about suicide",
+    "PT: walking. OT: dressing and daily tasks",
+    "Use a qualified interpreter and teach-back",
+    "Home: rugs out, lights and rails in"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "each disorder has one main deadly risk"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "movement helps more than bed rest"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "pain relief and support keep clients moving"
+  }
+ ],
+ "nclex": "In a chronic disorder, find the hidden airway, heart, or nerve emergency before comfort or teaching."
+}

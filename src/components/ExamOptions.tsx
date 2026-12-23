@@ -49,19 +49,19 @@ export function ExamOptions(props: {
       <label className="toggle">
         <input type="checkbox" checked={askConfidence} onChange={(e) => onAskConfidence(e.target.checked)} />
         <span>
-          Rate my confidence on each answer <span className="faint">— reveals lucky guesses in your report</span>
+          Rate my confidence on each answer <span className="faint">Reveals lucky guesses in your report</span>
         </span>
       </label>
       <label className="toggle">
         <input type="checkbox" checked={live.answers} onChange={(e) => live.set({ answers: e.target.checked })} />
         <span>
-          Show answers as I go <span className="faint">— check each answer to see if it's right and why</span>
+          Show answers as I go <span className="faint">Check each answer to see if it's right and why</span>
         </span>
       </label>
       <label className="toggle">
         <input type="checkbox" checked={live.score} onChange={(e) => live.set({ score: e.target.checked })} />
         <span>
-          Show my score so far <span className="faint">— percent correct of the questions answered</span>
+          Show my score so far <span className="faint">Percent correct of the questions answered</span>
         </span>
       </label>
       <p className="faint small">You can switch these on or off at any time during the exam.</p>

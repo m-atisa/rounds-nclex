@@ -64,16 +64,16 @@ export function calcNotes(q: CalcQuestion, raw: string): string[] {
   const s = raw.trim();
   const v = parseCalcInput(s, q.format);
   if (v === null || q.format === 'time') return out;
-  if (/^\.\d/.test(s)) out.push('Always write a leading zero (0.5, not .5) — a missed decimal point turns .5 into 5.');
-  if (/\.\d*0(\s|$|[a-z])/i.test(s) && !/^0\.0*$/.test(s)) out.push('Avoid trailing zeros (5, not 5.0) — they can be misread as a dose 10 times larger.');
+  if (/^\.\d/.test(s)) out.push('Always write a leading zero (0.5, not .5): a missed decimal point turns .5 into 5.');
+  if (/\.\d*0(\s|$|[a-z])/i.test(s) && !/^0\.0*$/.test(s)) out.push('Avoid trailing zeros (5, not 5.0): they can be misread as a dose 10 times larger.');
   if (calcCorrect(q, s)) return out;
   const near = (x: number) => Math.abs(x - q.answer) <= Math.max(1e-9, Math.abs(q.answer) * 0.005);
   const step = 10 ** -q.decimals;
-  if (Math.abs(v - q.answer) <= step * 1.5) out.push(`Close — check your rounding. The question asks for ${q.decimals === 0 ? 'a whole number' : q.decimals === 1 ? 'the nearest tenth' : 'the nearest hundredth'}, rounding only the final answer.`);
-  else if (near(v / 1000) || near(v * 1000)) out.push('Your answer is off by a factor of 1,000 — check the g/mg/mcg conversion.');
-  else if (near(v / 60) || near(v * 60)) out.push('Your answer is off by a factor of 60 — check minutes versus hours.');
-  else if (near(v / 2.2) || near(v * 2.2)) out.push('Your answer is off by a factor of 2.2 — check the pounds-to-kilograms step.');
-  else if (near(v / 10) || near(v * 10)) out.push('Your answer is off by a factor of 10 — check the decimal point.');
+  if (Math.abs(v - q.answer) <= step * 1.5) out.push(`Close. Check your rounding. The question asks for ${q.decimals === 0 ? 'a whole number' : q.decimals === 1 ? 'the nearest tenth' : 'the nearest hundredth'}, rounding only the final answer.`);
+  else if (near(v / 1000) || near(v * 1000)) out.push('Your answer is off by a factor of 1,000. Check the g/mg/mcg conversion.');
+  else if (near(v / 60) || near(v * 60)) out.push('Your answer is off by a factor of 60. Check minutes versus hours.');
+  else if (near(v / 2.2) || near(v * 2.2)) out.push('Your answer is off by a factor of 2.2. Check the pounds-to-kilograms step.');
+  else if (near(v / 10) || near(v * 10)) out.push('Your answer is off by a factor of 10. Check the decimal point.');
   return out;
 }
 

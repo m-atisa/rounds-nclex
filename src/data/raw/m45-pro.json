@@ -318,7 +318,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ebp-foundations|What is evidence-based practice?",
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Your assessment says if this client fits. The client says if the plan is acceptable.",
+    "Respecting a refusal is not a failure of EBP."
+   ]
   },
   {
    "id": "m45-pro-003",
@@ -722,7 +730,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?",
+    "ebp-foundations|What is evidence-based practice?"
+   ],
+   "hl": [
+    "rubbing red skin"
+   ]
   },
   {
    "id": "m45-pro-014",
@@ -786,7 +801,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|How does EBP link to other concepts?"
+   ],
+   "hl": [
+    "Take it to the manager or practice council. Do not switch methods alone."
+   ]
   },
   {
    "id": "m45-pro-016",
@@ -918,7 +939,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Children (need parent permission",
+    "Prisoners (restricted liberty",
+    "Educationally disadvantaged people",
+    "Cognitively impaired people"
+   ]
   },
   {
    "id": "m45-pro-020",
@@ -987,7 +1017,14 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "a participant with a bad reaction gets normal emergency care first.",
+    "hold the study drug, call the provider and research team, and document."
+   ]
   },
   {
    "id": "m45-pro-022",
@@ -1115,7 +1152,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -1148,7 +1185,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Stop it first: secure the papers or end the hallway talk."
+   ]
   },
   {
    "id": "m45-pro-027",
@@ -1245,8 +1288,15 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
+    "Children (need parent permission"
+   ]
   },
   {
    "id": "m45-pro-030",
@@ -1367,7 +1417,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "Meta-analysis of 15 RCTs",
+    "Opinions of well-known experts"
+   ]
   },
   {
    "id": "m45-pro-034",
@@ -1405,7 +1462,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Decide: accept, reject, or modify, based on the data.",
+    "Blend the evidence with assessment findings and client preferences.",
+    "watch for unexpected ones.",
+    "Share results informally"
+   ]
   },
   {
    "id": "m45-pro-035",
@@ -1434,7 +1500,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1637,7 +1703,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -1669,7 +1735,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1805,7 +1871,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "if a client is unsafe, stop that step.",
+    "Sit a dizzy client down, or hold fluids if they are vomiting."
+   ]
   }
  ]
 }

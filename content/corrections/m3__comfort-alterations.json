@@ -1,0 +1,161 @@
+[
+ {
+  "lesson": "m3/comfort-alterations",
+  "append": {
+   "section": "When the client cannot self-report",
+   "field": "bullets",
+   "value": "Chart the tool, the score, and what you saw: “PAINAD 6 with turning: grimace, moaning.” Do not write it as “pain 6/10.”"
+  },
+  "why": "ca-031 tests this; only implied."
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "append": {
+   "section": "Emotional, spiritual, and social alterations",
+   "field": "bullets",
+   "value": "Client says they cannot stop drinking? First ask when the last drink was and how much they usually drink. Withdrawal can be deadly."
+  },
+  "why": "ca-024 tests this; not taught here."
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "append": {
+   "section": "Physical alterations: dyspnea, fatigue, GI, and sleep",
+   "field": "bullets",
+   "value": "Snoring with pauses in a client on opioids is a breathing risk. Start continuous oxygen monitoring and report it."
+  },
+  "why": "ca-017 tests this; not taught here."
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "append": {
+   "section": "How the NCLEX tests this",
+   "field": "bullets",
+   "value": "Several clients? See the one with a sudden, unexpected change first, such as new confusion after surgery. Usual pain and expected nausea can wait briefly."
+  },
+  "why": "ca-042 tests this; not taught."
+ },
+ {
+  "id": "m3-ca-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught cutoff and next step."
+ },
+ {
+  "id": "m3-ca-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Chooses a first action from a cue."
+ },
+ {
+  "id": "m3-ca-009",
+  "set": {
+   "hl": [
+    "FLACC (2 months–7 years)",
+    "Ages 3 and up; language barriers"
+   ]
+  },
+  "why": "Highlights the ages that decide the tool."
+ },
+ {
+  "id": "m3-ca-014",
+  "set": {
+   "hl": [
+    "Sit upright; oxygen and inhalers as prescribed; pursed-lip breathing; stay present"
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m3-ca-017",
+  "set": {
+   "hl": [
+    "Start continuous oxygen monitoring and report it.",
+    "snoring with pauses in breathing"
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m3-ca-018",
+  "set": {
+   "guide": [
+    "comfort-alterations|Exam, diagnostic tests, and lifespan considerations",
+    "comfort-alterations|Physical alterations: dyspnea, fatigue, GI, and sleep"
+   ],
+   "hl": [
+    "GI discomfort may be a medication side effect, so check medicines and allergies."
+   ]
+  },
+  "why": "Opens the exact rule."
+ },
+ {
+  "id": "m3-ca-024",
+  "set": {
+   "hl": [
+    "First ask when the last drink was and how much they usually drink."
+   ]
+  },
+  "why": "Highlights the first step."
+ },
+ {
+  "id": "m3-ca-031",
+  "set": {
+   "hl": [
+    "Chart the tool, the score, and what you saw",
+    "It does not equal a self-reported rating."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m3-ca-032",
+  "set": {
+   "hl": [
+    "Self-report is the gold standard. If the client can rate pain, use that rating.",
+    "Older adults; mild cognitive impairment",
+    "PAINAD (advanced dementia), CPOT (critically ill adults)"
+   ]
+  },
+  "why": "Covers every option."
+ },
+ {
+  "id": "m3-ca-035",
+  "set": {
+   "hl": [
+    "Anemia that causes fatigue",
+    "Sleep disorders such as sleep apnea"
+   ]
+  },
+  "why": "Adds the second correct test."
+ },
+ {
+  "id": "m3-ca-041",
+  "set": {
+   "guide": [
+    "comfort-alterations|Opening the comfort interview",
+    "comfort-alterations|Worked case: Ms. Daves after her car crash"
+   ],
+   "hl": [
+    "Ask what pain level would let the client do what matters, such as walk or sleep.",
+    "pain at or below her goal, more sleep, less daytime sleepiness, better ADL function"
+   ]
+  },
+  "why": "Opens the comfort-function goal."
+ },
+ {
+  "id": "m3-ca-042",
+  "set": {
+   "guide": [
+    "comfort-alterations|How the NCLEX tests this",
+    "comfort-alterations|When the client cannot self-report"
+   ],
+   "hl": [
+    "See the one with a sudden, unexpected change first, such as new confusion after surgery."
+   ]
+  },
+  "why": "Highlights the priority rule."
+ }
+]

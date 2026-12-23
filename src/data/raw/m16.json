@@ -1412,8 +1412,8 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "hintContent": "Recall the five Korotkoff phases and how the diastolic endpoint differs between adults and children.",
-   "hintStrategy": "Assign systolic first, then decide which diastolic phase applies to this age group.",
+   "hintContent": "Recall the five Korotkoff phases and which one marks the end point when sounds stop clearly.",
+   "hintStrategy": "Assign systolic first. Then ask whether the sounds stopped or continued to near zero.",
    "stem": "The nurse measures the blood pressure of a calm 9-year-old child with a correctly sized arm cuff. The first clear tapping is heard at 104 mm Hg, the sounds become muffled at 62 mm Hg, and they disappear at 54 mm Hg. How should the nurse record this blood pressure?",
    "options": [
     "104/62, because muffling marks diastolic pressure in children",
@@ -1421,17 +1421,23 @@
     "62/54, because muffling and silence together mark the range",
     "104/58, because diastolic is averaged between the two points"
    ],
-   "answer": 0,
+   "answer": 1,
    "optionRationales": [
-    "Correct. In children, the diastolic pressure is the onset of phase IV (muffling), so the reading is 104/62.",
-    "Incorrect. Phase V (silence) is used for diastolic in adults; in children the onset of muffling (phase IV) is used.",
+    "Incorrect. Muffling (phase IV) is an older rule for children. It is now used only when sounds continue down to near zero.",
+    "Correct. The first tap (104) is the systolic, and silence (54) is the diastolic in children and adults.",
     "Incorrect. Systolic pressure is always the first clear tapping (phase I), here 104 mm Hg.",
-    "Incorrect. Korotkoff phases are not averaged; a specific phase is recorded as the diastolic value."
+    "Incorrect. Korotkoff phases are not averaged; one phase is recorded as the diastolic."
    ],
-   "rationale": "Korotkoff phase I (first tapping) is the systolic pressure at every age. The diastolic differs by age: adults use phase V (disappearance), while children use the onset of phase IV (muffling). This child's BP is therefore 104/62. BP is measured in all children older than 3 years, ideally before other procedures so discomfort does not raise it.",
-   "takeaway": "Adults: phase I / phase V. Children: phase I / phase IV (muffling).",
+   "rationale": "Korotkoff phase I (first tapping) is the systolic pressure at every age. Phase V (silence) is the diastolic in children as well as adults, per current American Academy of Pediatrics and AHA guidance. Phase IV (muffling) is used only when sounds continue to near zero. This child’s BP is 104/54. Course slides use muffling for children; that rule is outdated. BP is checked yearly from age 3, ideally before other procedures so discomfort does not raise it.",
+   "takeaway": "Children and adults: phase I over phase V. Use muffling only if sounds never stop.",
    "alsoTests": [
     "lifespan"
+   ],
+   "guide": [
+    "blood-pressure|How do you hear a blood pressure?"
+   ],
+   "hl": [
+    "current AAP and AHA guidelines use silence (phase V)."
    ]
   },
   {
@@ -1633,7 +1639,15 @@
     "peripheral-assessment",
     "lifespan"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hemostasis|How do nurses keep leg blood moving?",
+    "hemostasis|Why do clots form in the legs?"
+   ],
+   "hl": [
+    "a leg with signs of a clot. Hold the device, limit movement of that leg, and notify the provider.",
+    "new swelling of one leg, warmth, redness, and calf pain or tenderness."
+   ]
   },
   {
    "id": "m16-018",
@@ -1641,7 +1655,7 @@
    "priority": false,
    "topic": "diagnostics",
    "ref": "Module 16 · Perfusion · Diagnostic Tests for Perfusion",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1696,7 +1710,14 @@
    "alsoTests": [
     "blood-pressure"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "press firmly just above the puncture site first. Keep the leg flat and call for help while you press.",
+    "Rising heart rate with a narrowing pulse pressure"
+   ]
   },
   {
    "id": "m16-020",
@@ -1704,7 +1725,7 @@
    "priority": true,
    "topic": "diagnostics",
    "ref": "Module 16 · Perfusion · Diagnostic Tests for Perfusion",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1737,7 +1758,7 @@
    "priority": true,
    "topic": "perfusion-emergencies",
    "ref": "Module 16 · Perfusion · Stroke, Heart Failure, Pulmonary Edema & Hypertensive Crisis",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
@@ -1834,7 +1855,7 @@
    "priority": true,
    "topic": "lifespan",
    "ref": "Module 16 · Perfusion · Lifespan Considerations in Perfusion",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
@@ -2075,6 +2096,14 @@
    "alsoTests": [
     "cardiac-anatomy",
     "heart-sounds"
+   ],
+   "guide": [
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "Left backs into the Lungs",
+    "Crackles, cough, pink frothy sputum (severe)",
+    "In an adult with heart failure, a new S3 means volume overload."
    ]
   },
   {
@@ -2233,6 +2262,15 @@
    "takeaway": "No cuff on an arm with a fistula, infusing IV, node dissection, cast — or a fresh radial cath site.",
    "alsoTests": [
     "diagnostics"
+   ],
+   "guide": [
+    "blood-pressure|Which limb should you use?"
+   ],
+   "hl": [
+    "Lymph nodes removed from the armpit on that side",
+    "An IV infusing in that limb.",
+    "An AV fistula for dialysis.",
+    "A recent artery puncture"
    ]
   },
   {
@@ -2279,7 +2317,7 @@
    "type": "sata",
    "topic": "lifespan",
    "ref": "Module 16 · Perfusion · Lifespan Considerations in Perfusion",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
@@ -2312,6 +2350,14 @@
    "takeaway": "Aging: wide pulse pressure, slightly low PaO₂, barrel chest, slow pulse recovery; high PaCO₂ and new fatigue are not normal.",
    "alsoTests": [
     "blood-pressure"
+   ],
+   "guide": [
+    "lifespan|What changes in the aging body?",
+    "lifespan|Checking pulse and BP in older adults"
+   ],
+   "hl": [
+    "Slightly lower PaO₂ is expected; a high PaCO₂ is disease",
+    "Expect the pulse to take longer to settle after exercise."
    ]
   },
   {
@@ -2574,6 +2620,14 @@
    "alsoTests": [
     "heart-sounds",
     "hemostasis"
+   ],
+   "guide": [
+    "lifespan|How does pregnancy change circulation?"
+   ],
+   "hl": [
+    "BP of 140/90 or higher in pregnancy is not normal. Report it.",
+    "One calf swollen, warm, and painful (possible clot)",
+    "An S3 may be normal in the third trimester."
    ]
   },
   {

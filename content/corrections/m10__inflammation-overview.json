@@ -1,0 +1,173 @@
+[
+ {
+  "lesson": "m10/inflammation-overview",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Watch breathing in Guillain-Barré syndrome.</b> Weakness often moves up from the legs. If it reaches the breathing muscles, the client can stop breathing. See this client first.",
+   "section": "When does inflammation become harmful?"
+  },
+  "why": "Item x1-006 needs this; it was not taught."
+ },
+ {
+  "lesson": "m10/inflammation-overview",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Assess how the organ works.</b> Nephritis: urine output and appearance. Bronchitis: cough and lung sounds. Colitis: stools and fluid loss.",
+   "section": "How do I spot it by name?"
+  },
+  "why": "Item x1-012 needs this step."
+ },
+ {
+  "lesson": "m10/inflammation-overview",
+  "append": {
+   "field": "bullets",
+   "value": "<b>“More than” means more than.</b> HR exactly 90 or RR exactly 20 does not meet the cutoff.",
+   "section": "Is it local or whole-body?"
+  },
+  "why": "Items c-036 and x1-026 turn on this rule."
+ },
+ {
+  "id": "m10c-036",
+  "set": {
+   "rationale": "The course lists systemic signs as a temperature above 38.5 °C or below 36 °C, HR above 90, RR above 20, and WBC above 12,000 or increased bands. Tenderness and guarding are local signs at the pancreas. A low temperature counts as much as a high one, and a value exactly at a “more than” cutoff, such as HR 90, does not meet it."
+  },
+  "why": "Uses words, not symbols, so no cutoff is lost on display."
+ },
+ {
+  "id": "m10-x1-006",
+  "set": {
+   "guide": [
+    "inflammation-overview|When does inflammation become harmful?"
+   ],
+   "hl": [
+    "If it reaches the breathing muscles, the client can stop breathing. See this client first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-012",
+  "set": {
+   "guide": [
+    "inflammation-overview|How do I spot it by name?"
+   ],
+   "hl": [
+    "Nephritis: urine output and appearance.",
+    "the first part of the word names the organ."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-024",
+  "set": {
+   "guide": [
+    "inflammation-overview|What is inflammation trying to do?"
+   ],
+   "hl": [
+    "Every inflammatory response aims to neutralize the invader, clear damaged tissue, and begin repair."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-036",
+  "set": {
+   "guide": [
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "temperature above 38.5 °C (101.3 °F) or below 36 °C (96.8 °F); HR over 90; RR over 20; WBC over 12,000/mm³ or more bands",
+    "HR exactly 90 or RR exactly 20 does not meet the cutoff."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-026",
+  "set": {
+   "guide": [
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "temperature above 38.5 °C (101.3 °F) or below 36 °C (96.8 °F); HR over 90; RR over 20; WBC over 12,000/mm³ or more bands",
+    "In older adults, a low temperature can be the systemic sign."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-018",
+  "set": {
+   "guide": [
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "The client feels tired and loses appetite.",
+    "temperature above 38.5 °C (101.3 °F)"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-016",
+  "set": {
+   "guide": [
+    "inflammation-overview|What is inflammation trying to do?",
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "A small rise in the WBC count with local redness after an injury is the body doing its job.",
+    "WBC over 12,000/mm³ or more bands"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-023",
+  "set": {
+   "guide": [
+    "inflammation-overview|When does inflammation become harmful?"
+   ],
+   "hl": [
+    "Misdirected at self (autoimmune).",
+    "Overactive chemicals cause allergic reactions and anaphylaxis."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-015",
+  "set": {
+   "guide": [
+    "inflammation-overview|Is inflammation the same as infection?",
+    "inflammation-overview|What causes inflammation?"
+   ],
+   "hl": [
+    "A sprain, a sunburn, and a chemical burn are inflamed but not infected. They do not need antibiotics."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught idea."
+ },
+ {
+  "id": "m10-x1-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Checks values against one taught list."
+ },
+ {
+  "id": "m10-x1-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One airway rule decides it."
+ }
+]

@@ -167,7 +167,8 @@
       "Check skin, sensation, and circulation before you start.",
       "Recheck the skin every 5 to 10 minutes. Stop for blisters, numbness, mottling, or more pain.",
       "Limit time, often 15 to 20 minutes, per the order and policy. Long use can reverse the effect.",
-      "No heat on a new injury, a bleeding area, or a belly with possible appendicitis."
+      "No heat on a new injury, a bleeding area, or a belly with possible appendicitis.",
+      "Client feels faint in a sitz bath? Stay, keep them seated, and call for help. Do not stand them up alone."
      ]
     },
     {
@@ -214,7 +215,10 @@
      "check": {
       "q": "A client says, “A glass of wine helps me fall asleep.” What do you teach?",
       "a": "Alcohol makes you drowsy at first but breaks up sleep later in the night. Suggest a calm ritual and no alcohol close to bedtime."
-     }
+     },
+     "bullets": [
+      "Awake in bed for about 20 minutes? Get up, do something calm in dim light, and go back when sleepy."
+     ]
     },
     {
      "heading": "Protecting sleep in the hospital (Box 3.2)",
@@ -225,7 +229,8 @@
       "<b>Noise:</b> a single room when possible, curtains drawn if shared, and the door closed. In quiet hours, turn off TVs, lower phones, stop overhead paging, and keep staff talk low.",
       "<b>Light:</b> close blinds at night and open them by day. Use a nightlight or bathroom light, not the overhead light. Carry a flashlight into a dark room.",
       "<b>Surroundings:</b> use pleasant colors. Limit bold, abstract wall art, which can increase agitation.",
-      "<b>Older adults:</b> sleep medicines raise the risk of falls and delirium. The AGS Beers Criteria advise avoiding benzodiazepines, “Z-drugs” such as zolpidem, and diphenhydramine."
+      "<b>Older adults:</b> sleep medicines raise the risk of falls and delirium. The AGS Beers Criteria advise avoiding benzodiazepines, “Z-drugs” such as zolpidem, and diphenhydramine.",
+      "If a sleep medicine is given: lower the bed, put the call light in reach, and tell the client to call before getting up."
      ],
      "check": {
       "q": "At 0100, an 82-year-old client cannot sleep and asks for “something to help.” What do you do first?",
@@ -307,7 +312,10 @@
         "Physical therapy, massage, spiritual care, or palliative care, matched to the client’s goals."
        ]
       ]
-     }
+     },
+     "bullets": [
+      "BP or pulse up on milnacipran? Let the client rest 5 minutes, recheck, then notify the provider if it stays high. Never change the dose yourself."
+     ]
     },
     {
      "heading": "Worked case: Ms. Daves at the orthopedic clinic",
@@ -331,7 +339,9 @@
      "bullets": [
       "<b>Comfort now:</b> remove pressure, avoid tight clothing and needless touching, support her position, adjust the room, offer heat, coach slow breathing, and ask about timely pain medicine.",
       "<b>Expect other symptoms:</b> “fibro fog,” headaches, bowel symptoms like irritable bowel syndrome, tingling, and sensitivity to touch, light, noise, or temperature.",
-      "<b>Discharge teaching:</b> milnacipran safety, sleep hygiene, low-impact exercise such as walking, water exercise, or t’ai chi, pacing, and follow-up."
+      "<b>Discharge teaching:</b> milnacipran safety, sleep hygiene, low-impact exercise such as walking, water exercise, or t’ai chi, pacing, and follow-up.",
+      "Words such as “I don’t see the point of anything” are a warning sign. Ask directly about suicide before other care.",
+      "Judge the plan by function: hours of sleep, work, and self-care. A small drop in the pain score is not enough."
      ],
      "check": {
       "q": "Ms. Daves asks, “If every test is normal, is this all in my head?” Best response?",

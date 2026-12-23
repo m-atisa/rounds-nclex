@@ -32,7 +32,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "Then notify the provider, chart the facts, and file an event report."
+   ]
   },
   {
    "id": "m42-x1-002",
@@ -164,7 +172,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "accountability-foundations|What does autonomy mean in nursing?",
+    "accountability-foundations|Common traps"
+   ],
+   "hl": [
+    "You may perform needed nursing actions within scope, like repositioning, teaching, or holding an opioid when breathing is slow.",
+    "Needs a medical order or a skill you lack? Out of scope."
+   ]
   },
   {
    "id": "m42-x1-006",
@@ -195,7 +211,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "reporting your own error, an impaired coworker, or opioid charting that does not match clients’ pain relief."
+   ]
   },
   {
    "id": "m42-x1-007",
@@ -384,7 +406,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Witness a signature or a drug waste only if you saw it happen."
+   ]
   },
   {
    "id": "m42-x1-013",
@@ -421,7 +449,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Charting late? Label it a late entry, use the current date and time, and say when the care was given."
+   ]
   },
   {
    "id": "m42-x1-014",
@@ -449,7 +483,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -483,7 +517,16 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "Then notify the provider, chart the facts, and file an event report.",
+    "A missed dose is an omission."
+   ]
   },
   {
    "id": "m42-x1-016",
@@ -553,7 +596,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -683,7 +726,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "When these conflict, client safety wins."
+   ]
   },
   {
    "id": "m42-x1-021",
@@ -749,7 +800,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "If you receive a critical result near shift change, act on it before you hand off."
+   ]
   },
   {
    "id": "m42-x1-023",
@@ -822,7 +879,16 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Then notify the provider, chart the facts, and file an event report.",
+    "Never mention the report in the chart.",
+    "It discloses, documents truthfully, and reports."
+   ]
   },
   {
    "id": "m42-x1-025",
@@ -853,7 +919,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|Why habit is not a defense"
+   ],
+   "hl": [
+    "If an order conflicts with evidence or no longer fits the client, clarify it with the prescriber."
+   ]
   },
   {
    "id": "m42-x1-026",
@@ -915,7 +987,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What is top-of-license practice?"
+   ],
+   "hl": [
+    "A safe handoff means talking with the receiving nurse, not just sending papers."
+   ]
   },
   {
    "id": "m42-x1-028",
@@ -950,7 +1028,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Fix a wrong-chart entry through the facility’s correction process.",
+    "Never delete or back-time an entry."
+   ]
   },
   {
    "id": "m42-x1-029",
@@ -988,7 +1073,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "reporting your own error, an impaired coworker, or opioid charting that does not match clients’ pain relief.",
+    "Stop her from giving care and tell the charge nurse or supervisor right away."
+   ]
   },
   {
    "id": "m42-x1-030",
@@ -1023,7 +1115,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "accountability-foundations|Why habit is not a defense"
+   ],
+   "hl": [
+    "After any practice change, check that client outcomes improved."
+   ]
   },
   {
    "id": "m42-x1-031",
@@ -1108,7 +1206,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What if an order seems unsafe?",
+    "accountability-practice|What do you answer for with medications?"
+   ],
+   "hl": [
+    "Call the prescriber using SBAR and make a clear recommendation.",
+    "Before any NSAID, she checks kidney function, bleeding risk, and GI history."
+   ]
   },
   {
    "id": "m42-x1-032",
@@ -1139,7 +1245,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What can you delegate or assign?",
+    "accountability-practice|Common traps"
+   ],
+   "hl": [
+    "Check in, review results yourself, act, and give feedback.",
+    "New symptoms or a fresh post-op client stay with the RN."
+   ]
   },
   {
    "id": "m42-x1-033",
@@ -1326,7 +1440,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
    "exhibit": {
@@ -1508,7 +1622,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
    "bestAnswer": true
@@ -1573,7 +1687,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What if the client says “I’m fine”?"
+   ],
+   "hl": [
+    "For a client with dementia, use a behavioral pain scale.",
+    "Notice that the words and cues don’t match."
+   ]
   },
   {
    "id": "m42-x1-043",
@@ -1663,7 +1784,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -1694,7 +1815,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "bestAnswer": true
@@ -1821,7 +1942,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What duties does accountability cover?"
+   ],
+   "hl": [
+    "Use teach-back for facts and a return demonstration for skills."
+   ]
   },
   {
    "id": "m42-x1-051",
@@ -1963,7 +2090,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "accountability-practice|Safety, infection, abuse, and suicide screening"
+   ],
+   "hl": [
+    "If the answer is yes, keep the client in constant view, remove unsafe items, ask about means at home, and notify the provider."
+   ]
   },
   {
    "id": "m42-x1-055",
@@ -2000,7 +2133,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "accountability-practice|Safety, infection, abuse, and suicide screening"
+   ],
+   "hl": [
+    "For a very low neutrophil count, screen visitors, avoid rectal temperatures, and do not share equipment.",
+    "If you have a fever, tell your supervisor and employee health, and stay home."
+   ]
   },
   {
    "id": "m42-x1-056",
@@ -2367,7 +2507,15 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "competence|Why is fitness for duty part of competence?",
+    "competence|What if a task is beyond you?"
+   ],
+   "hl": [
+    "She tells the supervisor she is too tired to be safe and offers to stay briefly for a safe handoff.",
+    "Once you accept clients, never leave without a proper handoff."
+   ]
   },
   {
    "id": "m42-x1-066",
@@ -2584,7 +2732,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "competence|Why is fitness for duty part of competence?"
+   ],
+   "hl": [
+    "If a coworker is not fit, stop the unsafe task and tell the charge nurse."
+   ]
   },
   {
    "id": "m42-x1-072",
@@ -2738,7 +2892,14 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "competence|How do critical thinking and EI work?"
+   ],
+   "hl": [
+    "So is giving a diabetes pill to a client who is fasting for surgery.",
+    "Hold the dose, assess, and call the provider."
+   ]
   },
   {
    "id": "m42-x1-076",
@@ -2800,7 +2961,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "competence|What is cultural competence?"
+   ],
+   "hl": [
+    "in practice, ask “What matters to you and your family?”",
+    "Develop strong listening skills and understand cultural rites and traditions."
+   ]
   },
   {
    "id": "m42-x1-078",
@@ -2862,7 +3030,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "competence|North Carolina practice note"
+   ],
+   "hl": [
+    "Stay until someone equally or more qualified, such as EMS, takes over.",
+    "protects unpaid emergency aid unless there is gross negligence, wanton conduct, or intentional wrongdoing."
+   ]
   },
   {
    "id": "m42-x1-080",
@@ -3211,7 +3386,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3274,7 +3449,14 @@
       }
      }
     ]
-   }
+   },
+   "guide": [
+    "competence|How do critical thinking and EI work?"
+   ],
+   "hl": [
+    "Critical thinkers investigate before acting, and emotionally intelligent nurses notice when feelings, not data, are driving a choice.",
+    "Hold the dose, assess, and call the provider."
+   ]
   }
  ]
 }

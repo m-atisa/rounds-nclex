@@ -1,0 +1,84 @@
+{
+ "center": "Dose-based IV drips",
+ "note": "The order is a dose. The pump needs mL/hr. Concentration links them.",
+ "branches": [
+  {
+   "title": "Find concentration",
+   "link": "start with",
+   "kind": "concept",
+   "points": [
+    "Drug in bag ÷ mL in bag",
+    "Match the unit in the order",
+    "25,000 units in 250 mL = 100 units/mL"
+   ]
+  },
+  {
+   "title": "Make the dose hourly",
+   "link": "then",
+   "kind": "action",
+   "points": [
+    "Per-minute orders: multiply by 60",
+    "Bag in mg, order in mcg: multiply by 1,000",
+    "1 unit = 1,000 milliunits"
+   ]
+  },
+  {
+   "title": "Set the pump",
+   "link": "divide to",
+   "kind": "action",
+   "points": [
+    "Hourly dose ÷ concentration = mL/hr",
+    "Heparin: a weaker bag runs faster",
+    "Insulin 1 unit/mL: units/hr = mL/hr"
+   ]
+  },
+  {
+   "title": "Reverse check",
+   "link": "confirm with",
+   "kind": "test",
+   "points": [
+    "mL/hr × concentration = dose per hour",
+    "Divide by 60 for a per-minute dose",
+    "Do this at every handoff"
+   ]
+  },
+  {
+   "title": "High-alert drips",
+   "link": "double-check",
+   "kind": "med",
+   "points": [
+    "Heparin, insulin, opioids, magnesium, oxytocin, vasoactive drugs",
+    "Second nurse does the math alone",
+    "Recheck after each rate change or new bag"
+   ]
+  },
+  {
+   "title": "Warning signs",
+   "link": "stop and call",
+   "kind": "danger",
+   "points": [
+    "Heparin: bleeding or black stools",
+    "Insulin: glucose below 70 mg/dL",
+    "Magnesium: lost reflexes, slow breathing, low urine"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "The rate depends on the bag strength"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "The pump works per hour"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Backward math catches a wrong pump setting"
+  }
+ ],
+ "nclex": "Expect a bag in mg and an order in mcg per minute. Convert both, divide, then work backward to check."
+}

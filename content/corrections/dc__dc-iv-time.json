@@ -1,0 +1,124 @@
+[
+ {
+  "lesson": "dc/dc-iv-time",
+  "find": "A 12-hour shift is 12 hours. A day is 24 hours.",
+  "replace": "A 12-hour shift is 12 hours. A day is 24 hours. If the client also gets piggybacks, add them: bag volume × doses per day.",
+  "why": "dc-time-021 adds piggybacks to the daily total; not taught"
+ },
+ {
+  "id": "dc-time-006",
+  "set": {
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "So 16 hours 40 minutes.",
+    "Multiply only the decimal part of the hours by 60 to get minutes; never read the decimal digits as minutes."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-007",
+  "set": {
+   "guide": [
+    "dc-iv-time|Infusion time: volume divided by rate",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find how long an IV will run, divide the volume in mL by the rate in mL/hr; the answer is in hours."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-008",
+  "set": {
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "Multiply only the decimal part of the hours by 60 to get minutes; never read the decimal digits as minutes."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-009",
+  "set": {
+   "guide": [
+    "dc-iv-time|Infusion time: volume divided by rate"
+   ],
+   "hl": [
+    "To find how long an IV will run, divide the volume in mL by the rate in mL/hr; the answer is in hours."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-010",
+  "set": {
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "Multiply only the decimal part of the hours by 60 to get minutes; never read the decimal digits as minutes."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-012",
+  "set": {
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Crossing midnight"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "If the hour is 24 or more, subtract 24. The IV ends the next day."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-014",
+  "set": {
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Volume infused and volume remaining"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "Time remaining = volume remaining ÷ mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-time-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Two steps: rate, then time"
+ },
+ {
+  "id": "dc-time-021",
+  "set": {
+   "guide": [
+    "dc-iv-time|Total volume over a shift or a day"
+   ],
+   "hl": [
+    "If the client also gets piggybacks, add them: bag volume × doses per day.",
+    "total volume = mL/hr × hours"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ }
+]

@@ -1,0 +1,88 @@
+{
+ "center": "Staging pressure injuries",
+ "note": "Stage by the deepest tissue you can see or feel, not by how deep or bad it looks.",
+ "branches": [
+  {
+   "title": "Check redness first",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Press for a few seconds, then let go",
+    "Turns pale and refills: normal redness",
+    "Stays red: Stage 1",
+    "Still red 30 minutes after turning: assess further"
+   ]
+  },
+  {
+   "title": "Stage 1 and Stage 2",
+   "link": "is shallow in",
+   "kind": "sign",
+   "points": [
+    "Stage 1: intact skin, redness that stays",
+    "Stage 2: clear-fluid blister or shallow pink moist wound",
+    "Stage 2 often hurts; no fat shows"
+   ]
+  },
+  {
+   "title": "Stage 3 and Stage 4",
+   "link": "is deep in",
+   "kind": "sign",
+   "points": [
+    "Stage 3: fat shows; no muscle, tendon, or bone",
+    "Stage 4: muscle, tendon, or bone seen or felt",
+    "Heel has little fat, so Stage 3 can look shallow",
+    "Pockets under the edge do not set the stage"
+   ]
+  },
+  {
+   "title": "Not numbered 1 to 4",
+   "link": "leaves out",
+   "kind": "sign",
+   "points": [
+    "Base hidden by dead tissue: unstageable",
+    "Purple, maroon, or blood blister: deep tissue injury",
+    "Report both; do not guess a stage"
+   ]
+  },
+  {
+   "title": "Dark skin",
+   "link": "looks different in",
+   "kind": "test",
+   "points": [
+    "Look for an area darker than nearby skin",
+    "Use bright or natural light",
+    "Feel for warmth, coolness, firmness, or sponginess",
+    "Ask about pain; do not rely on blanching"
+   ]
+  },
+  {
+   "title": "Act and report",
+   "link": "always calls for",
+   "kind": "action",
+   "points": [
+    "Take pressure off first",
+    "Never massage or pop a blister",
+    "Deeper wound: new stage, call provider, change plan",
+    "Healing Stage 4 stays a healing Stage 4"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Redness that stays is Stage 1"
+  },
+  {
+   "from": 4,
+   "to": 1,
+   "label": "Touch finds Stage 1 when redness cannot be seen"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Fever or foul drainage in a deep wound means report"
+  }
+ ],
+ "nclex": "Ladder: red, blister, fat, bone. Find the deepest tissue named in the stem and ignore size, drainage, and color."
+}

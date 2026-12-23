@@ -1,0 +1,90 @@
+{
+ "center": "Cognitive changes across the lifespan",
+ "note": "Sort by onset and course. New and sudden always comes first.",
+ "branches": [
+  {
+   "title": "Sort by time course",
+   "link": "is sorted by",
+   "kind": "concept",
+   "points": [
+    "Delirium: hours to days, attention fluctuates",
+    "Dementia: gradual, permanent",
+    "Depression: gradual, oriented, “I don’t know”",
+    "More than one can happen together"
+   ]
+  },
+  {
+   "title": "Developmental causes",
+   "link": "may begin with",
+   "kind": "cause",
+   "points": [
+    "Learning disability: normal intelligence",
+    "Intellectual disability: IQ 70–75 or lower, daily limits",
+    "Down syndrome: extra chromosome 21",
+    "FASD: alcohol in pregnancy, preventable"
+   ]
+  },
+  {
+   "title": "What is normal?",
+   "link": "is compared with",
+   "kind": "test",
+   "points": [
+    "Older adult: mild slow word recall",
+    "Not normal: lost on known routes, unpaid bills",
+    "Teen: private talk, ask about self-harm",
+    "Child: illness or dehydration can confuse"
+   ]
+  },
+  {
+   "title": "Dementia care",
+   "link": "is supported by",
+   "kind": "action",
+   "points": [
+    "Meet the feeling, then redirect",
+    "Routine, simple words, real choices",
+    "Confabulation is not lying",
+    "Check caregiver stress; offer respite"
+   ]
+  },
+  {
+   "title": "Psychosis safety",
+   "link": "can include",
+   "kind": "danger",
+   "points": [
+    "Command voices: ask about intent first",
+    "Do not argue or agree",
+    "Hospital onset: check drugs, oxygen, last drink",
+    "Steroids can cause it; report"
+   ]
+  },
+  {
+   "title": "Prevention",
+   "link": "is lowered by",
+   "kind": "teach",
+   "points": [
+    "Universal: everyone",
+    "Selective: high-risk groups",
+    "Indicated: early signs already present",
+    "No alcohol in pregnancy; helmets, car seats, vaccines"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "sudden change in dementia means check for delirium"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "delirium can cause hallucinations"
+  },
+  {
+   "from": 5,
+   "to": 1,
+   "label": "some childhood causes can be prevented"
+  }
+ ],
+ "nclex": "When every client has a thinking problem, see the one that is new, sudden, or has abnormal vital signs."
+}

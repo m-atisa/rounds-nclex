@@ -1,0 +1,63 @@
+[
+ {
+  "id": "m16c-029",
+  "set": {
+   "guide": [
+    "conduction-system|Why treat the client, not the monitor?",
+    "conduction-system|What if the SA node fails?"
+   ],
+   "hl": [
+    "Rhythm is hurting perfusion if you see: dizziness, low BP, chest pain, shortness of breath, or confusion."
+   ]
+  },
+  "why": "Guide opened the sample question that is this same item, so it gave the key without teaching the rule."
+ },
+ {
+  "id": "m16-x1-073",
+  "set": {
+   "guide": [
+    "conduction-system|Why treat the client, not the monitor?",
+    "conduction-system|What if the SA node fails?"
+   ],
+   "hl": [
+    "Rhythm is hurting perfusion if you see: dizziness, low BP, chest pain, shortness of breath, or confusion.",
+    "Junctional rhythm. Narrow QRS, because the ventricle path is normal."
+   ]
+  },
+  "why": "Priority rule first, then rhythm identification."
+ },
+ {
+  "id": "m16-x1-087",
+  "set": {
+   "guide": [
+    "conduction-system|Worked case: irregular beats and low potassium",
+    "conduction-system|How does a heart cell fire?"
+   ],
+   "hl": [
+    "Give replacement as prescribed.",
+    "A normal potassium level and the irregular beats have stopped."
+   ]
+  },
+  "why": "Highlight now shows the evaluation line."
+ },
+ {
+  "lesson": "m16/conduction-system",
+  "find": "Potassium helps cells recharge. Low potassium makes cells fire at the wrong time.",
+  "replace": "Potassium helps cells recharge. Low potassium makes cells fire at the wrong time. Normal is 3.5 to 5.0 mEq/L; a level that is too high is dangerous too.",
+  "why": "Items 072 and 087 need the range and the overcorrection risk."
+ },
+ {
+  "id": "m16-x1-085",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One fact (self-excitation) explained to one client."
+ },
+ {
+  "id": "m16-x1-075",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal interval against one normal range."
+ }
+]

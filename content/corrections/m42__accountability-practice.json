@@ -1,0 +1,179 @@
+[
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "Before teaching, assess learning style and readiness.",
+  "replace": "Before teaching, assess learning style and readiness. Afterward, check learning. Use teach-back for facts and a return demonstration for skills.",
+  "why": "x1-050 tests return demonstration; not taught"
+ },
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "Asking does not plant the idea.",
+  "replace": "Asking does not plant the idea. If the answer is yes, keep the client in constant view, remove unsafe items, ask about means at home, and notify the provider.",
+  "why": "x1-054 tests these steps; not taught"
+ },
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "Know how diseases spread. Use PPE",
+  "replace": "Know how diseases spread. For a very low neutrophil count, screen visitors, avoid rectal temperatures, and do not share equipment. Use PPE",
+  "why": "x1-055 tests these steps; not taught"
+ },
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "Finish the assessment: pain scale, nonverbal signs, vital signs, and fears.",
+  "replace": "Finish the assessment: pain scale, nonverbal signs, vital signs, and fears. For a client with dementia, use a behavioral pain scale.",
+  "why": "x1-042 tests this; not taught"
+ },
+ {
+  "id": "m42-pro-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule in one or two steps"
+ },
+ {
+  "id": "m42-x1-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule in one or two steps"
+ },
+ {
+  "id": "m42-x1-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule in one or two steps"
+ },
+ {
+  "id": "m42-x1-045",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule in one or two steps"
+ },
+ {
+  "id": "m42-x1-046",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule in one or two steps"
+ },
+ {
+  "id": "m42-pro-016",
+  "set": {
+   "guide": [
+    "accountability-practice|What if the client says “I’m fine”?"
+   ],
+   "hl": [
+    "When words and cues don’t match, believe the whole picture, finish the assessment, and keep working on the problem.",
+    "Finish the assessment: pain scale, nonverbal signs, vital signs, and fears."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-pro-019",
+  "set": {
+   "guide": [
+    "accountability-practice|What can you delegate or assign?"
+   ],
+   "hl": [
+    "The LPN answers for doing the task properly.",
+    "The RN keeps overall accountability for outcomes, proper delegation, clear directions, and supervising and evaluating the care."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-pro-023",
+  "set": {
+   "guide": [
+    "accountability-practice|What if an order seems unsafe?"
+   ],
+   "hl": [
+    "IV push potassium can cause fatal dysrhythmias.",
+    "If it stays unsafe, hold it and tell the prescriber.",
+    "So if a prescriber refuses to change an unsafe order, refuse to carry it out."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-031",
+  "set": {
+   "guide": [
+    "accountability-practice|What if an order seems unsafe?",
+    "accountability-practice|What do you answer for with medications?"
+   ],
+   "hl": [
+    "Call the prescriber using SBAR and make a clear recommendation.",
+    "Before any NSAID, she checks kidney function, bleeding risk, and GI history."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-032",
+  "set": {
+   "guide": [
+    "accountability-practice|What can you delegate or assign?",
+    "accountability-practice|Common traps"
+   ],
+   "hl": [
+    "Check in, review results yourself, act, and give feedback.",
+    "New symptoms or a fresh post-op client stay with the RN."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-042",
+  "set": {
+   "guide": [
+    "accountability-practice|What if the client says “I’m fine”?"
+   ],
+   "hl": [
+    "For a client with dementia, use a behavioral pain scale.",
+    "Notice that the words and cues don’t match."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-050",
+  "set": {
+   "guide": [
+    "accountability-practice|What duties does accountability cover?"
+   ],
+   "hl": [
+    "Use teach-back for facts and a return demonstration for skills."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-054",
+  "set": {
+   "guide": [
+    "accountability-practice|Safety, infection, abuse, and suicide screening"
+   ],
+   "hl": [
+    "If the answer is yes, keep the client in constant view, remove unsafe items, ask about means at home, and notify the provider."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-055",
+  "set": {
+   "guide": [
+    "accountability-practice|Safety, infection, abuse, and suicide screening"
+   ],
+   "hl": [
+    "For a very low neutrophil count, screen visitors, avoid rectal temperatures, and do not share equipment.",
+    "If you have a fever, tell your supervisor and employee health, and stay home."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ }
+]

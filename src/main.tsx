@@ -16,6 +16,7 @@ import { Bank } from './pages/Bank';
 import { ProgressPage } from './pages/Progress';
 import { Vocab } from './pages/Vocab';
 import { FinalTestPage } from './pages/FinalTest';
+import { ConceptMapPage } from './pages/ConceptMap';
 import { NotFound } from './pages/NotFound';
 import './styles/app.css';
 
@@ -30,6 +31,7 @@ const router = createHashRouter([
       ...Object.keys(UNIT_ALIASES).map((slug) => ({ path: `/learn/${slug}`, element: <UnitPage slug={slug} /> })),
       { path: '/learn/:moduleId', element: <ModulePage /> },
       { path: '/learn/:moduleId/:topicId', element: <TopicPage /> },
+      { path: '/learn/:moduleId/:topicId/map', element: <ConceptMapPage /> },
       { path: '/flashcards', element: <Flashcards /> },
       { path: '/practice', element: <PracticeBuilder /> },
       { path: '/dosage', element: <DosagePage /> },

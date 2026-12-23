@@ -147,7 +147,10 @@
        ]
       ]
      },
-     "example": "Mr. D has been on his back most of the shift. Which areas do you check most closely? The back of the head, shoulder blades, sacrum and coccyx, and heels. These carry weight when supine. The front of the knees and forehead are prone pressure points, so they are not his priority right now."
+     "example": "Mr. D has been on his back most of the shift. Which areas do you check most closely? The back of the head, shoulder blades, sacrum and coccyx, and heels. These carry weight when supine. The front of the knees and forehead are prone pressure points, so they are not his priority right now.",
+     "bullets": [
+      "<b>Devices press too.</b> Check the skin under oxygen tubing, masks, casts, splints, and tubes. Common spots are the ears, the nose, and any place the device touches."
+     ]
     },
     {
      "heading": "What are friction and shear?",
@@ -197,7 +200,8 @@
       "<b>Activity</b>: bedfast, chairfast, or walking?",
       "<b>Mobility</b>: can the client change position?",
       "<b>Nutrition</b>: what is the usual intake?",
-      "<b>Friction and shear</b>: does the client slide or need to be dragged?"
+      "<b>Friction and shear</b>: does the client slide or need to be dragged?",
+      "<b>A sudden drop in the score</b> after surgery, sedation, new incontinence, or fever means risk is higher now. Step up turning, skin checks, and moisture care this shift. Do not wait for a repeat score."
      ],
      "table": {
       "caption": "Braden total score (common cutoffs; your textbook may vary slightly)",
@@ -318,7 +322,7 @@
     "On “who is at greatest risk?” items, pick the client with the most stacked risk factors, especially lost feeling plus immobility."
    ],
    "redFlags": [
-    "New redness over a bone that does not fade after pressure is relieved: keep the client off it and assess further (possible Stage I).",
+    "New redness over a bone that does not fade after pressure is relieved: keep the client off it and assess further (possible Stage 1).",
     "Sudden drop in Braden score from sedation, surgery, new incontinence, or fever: increase turning, skin checks, and moisture control this shift.",
     "Client sliding down with the HOB high: lift, do not drag, and lower the HOB if allowed."
    ],
@@ -439,7 +443,8 @@
       "<b>Vitamin C</b>: needed to make collagen, the scaffolding of skin.",
       "<b>Zinc</b>: helps cells divide and repair.",
       "<b>Iron</b>: needed for hemoglobin to carry oxygen to tissue.",
-      "<b>Fluids</b>: keep skin supple."
+      "<b>Fluids</b>: keep skin supple.",
+      "<b>Food picks:</b> chicken, eggs, and beans for protein; beans for iron and zinc; oranges and strawberries for vitamin C; carrots and sweet potatoes for vitamin A."
      ],
      "example": "Mrs. P, 68, has a sacral wound. She lost 5 kg in 6 weeks and eats about half of each meal. Her albumin is 2.9 g/dL, which is low. Her kidneys work normally. Offer high-protein, high-calorie supplements between meals. Encourage foods rich in protein and vitamin C. Trend weight, albumin, hemoglobin, and lymphocytes. Ask for a dietitian consult. Vitamin C alone is not enough; she needs protein and calories.",
      "check": {
@@ -467,7 +472,7 @@
      "bullets": [
       "<b>Hot water and harsh soap</b>: strip natural oils and damage fragile skin, especially in older adults.",
       "<b>Baby powder and cornstarch</b>: clump when wet and make a gritty paste in skin folds. Cornstarch can also feed yeast.",
-      "<b>Petroleum ointments</b>: listed on your slides as products to avoid.",
+      "<b>Petroleum ointments</b>: your course lists these as products to avoid. They can clog pads and briefs. Some facilities do stock petroleum barriers, so follow policy. On exams, pick a barrier such as dimethicone.",
       "<b>Rubbing the skin dry</b>: this is friction. Pat instead.",
       "<b>Massage over red bony areas</b>: can break fragile vessels and make deep damage worse."
      ],
@@ -511,8 +516,11 @@
        ]
       ]
      },
-     "example": "A client has a Stage II injury on the sacrum and nonblanchable redness over the RIGHT hip. Which way do you turn him? A LEFT 30° tilt, with pillows behind the back and between the knees. This keeps weight off both the sacrum and the right hip. Turning onto the right side, or propping him up at 45°, would load an injured area.",
-     "analogy": "Think of a parking meter. In bed, the meter runs about 2 hours. In a chair, only about 1 hour. A client who can move should “feed the meter” with a small weight shift every 15 minutes."
+     "example": "A client has a Stage 2 injury on the sacrum and nonblanchable redness over the RIGHT hip. Which way do you turn him? A LEFT 30° tilt, with pillows behind the back and between the knees. This keeps weight off both the sacrum and the right hip. Turning onto the right side, or propping him up at 45°, would load an injured area.",
+     "analogy": "Think of a parking meter. In bed, the meter runs about 2 hours. In a chair, only about 1 hour. A client who can move should “feed the meter” with a small weight shift every 15 minutes.",
+     "bullets": [
+      "<b>Client refuses to turn?</b> Ask why and work with them. Give pain medicine first if pain is the reason. Time turns with waking and use small pillow shifts. Do not skip turns until morning."
+     ]
     },
     {
      "heading": "How do you prevent friction and shear?",
@@ -522,7 +530,8 @@
       "<b>Smooth, firm, wrinkle-free surfaces.</b> Wrinkles, crumbs, tubing, and stacks of pads dig into skin. Use one breathable pad, not several.",
       "<b>Correct positioning, transfers, and turning.</b> Poor technique is a risk factor by itself.",
       "<b>HOB 30° or lower when possible.</b> Above 30°, the body slides down the bed. Raising the knee gatch slightly helps stop sliding.",
-      "<b>Draw sheets or lifts, never dragging.</b> Two staff lift the client so the skin does not scrape the bed."
+      "<b>Draw sheets or lifts, never dragging.</b> Two staff lift the client so the skin does not scrape the bed.",
+      "<b>Breathing comes first.</b> If the client is short of breath, raise the HOB until breathing eases. Then raise the knee gatch and check the sacrum more often."
      ],
      "example": "A client on continuous tube feedings is at high risk for pressure injury. Tube feedings need the HOB raised to prevent aspiration (food going into the lungs). A high HOB causes shear. The best balance is HOB at 30° with the knee gatch slightly raised, plus turning at least every 2 hours. Flat risks aspiration. 60° causes shear. Every 4 hours is not often enough.",
      "check": {
@@ -539,7 +548,8 @@
       "<b>Overlays</b>: foam or gel pads on top of a regular mattress.",
       "<b>Special beds</b>: low-air-loss, high-air-loss, and kinetic therapy beds. Air beds spread pressure and keep skin cool and dry. Kinetic beds slowly rotate the client.",
       "<b>Pillows, wedges, and heel protectors</b>: offload one spot. Put a pillow lengthwise under the calves so the heels “float.”",
-      "<b>Never doughnut (ring) devices.</b> The ring presses hard on the tissue around it. That cuts off blood flow to the very center it was meant to protect."
+      "<b>Never doughnut (ring) devices.</b> The ring presses hard on the tissue around it. That cuts off blood flow to the very center it was meant to protect.",
+      "<b>Check under the device.</b> Tight straps can cause a new injury. If you see marks, take the device off, look at the skin, then refit it."
      ],
      "analogy": "A support surface works like snowshoes. Your weight is the same, but spreading it out keeps you from sinking. A doughnut cushion does the opposite. It puts weight on a narrow ring, like standing on the rim of a bucket.",
      "example": "A client was just placed on a low-air-loss mattress. A new nurse says, “Now I can turn her every 4 hours.” That needs correction. The bed adds to turning; it never replaces it. Heels still need floating. Skin checks continue. Only one breathable pad should be under her so air flow isn't blocked."
@@ -555,7 +565,8 @@
       "Use a draw sheet with a second person. Keep the HOB at 30° or lower when possible.",
       "Offer protein at every meal. Float the heels. Keep skin clean and dry.",
       "Never use a doughnut pillow, massage red areas, or use powder.",
-      "If a red spot does not fade 30 minutes after pressure is off, keep weight off it and call the clinic."
+      "If a red spot does not fade 30 minutes after pressure is off, keep weight off it and call the clinic.",
+      "<b>Ways to shift in a wheelchair:</b> do a push-up off the seat, lean side to side, or lean the chest toward the thighs. Hold long enough for blood to return, often 1 to 2 minutes."
      ],
      "example": "A client with a T8 spinal cord injury says, “Since I can't feel my buttocks, I'll shift my weight when I feel uncomfortable.” This needs more teaching. He cannot feel the warning. He must shift on a schedule, about every 15 minutes, not by feel."
     },
@@ -618,7 +629,7 @@
       "What it is really asking: Which action puts weight on an injured spot?",
       "Key cues: the injury is on the right hip. Side-lying on the right loads the right greater trochanter.",
       "Why the others are wrong: A floats the heels, which is correct. C prevents friction and shear. D avoids rubbing.",
-      "The answer: B. Never position a client on a Stage I or red area.",
+      "The answer: B. Never position a client on a Stage 1 or red area.",
       "Strategy: Find where the injury is, then ask which position or action puts weight or friction on it."
      ]
     },
@@ -626,13 +637,13 @@
      "heading": "Worked case: a stroke client who eats poorly",
      "keyIdea": "Match one action to each risk factor, and balance safety rules like aspiration and shear.",
      "source": "Added: worked example based on Tissue Integrity slides 42–44, 46, 55",
-     "example": "Mr. K, 81, had a stroke and has trouble swallowing. He eats a pureed diet. He must sit fully upright for meals and keep the HOB at 30° or higher for 1 hour after. He is incontinent. He has a Stage I area on the sacrum. He eats about 30% of meals and has lost weight.",
+     "example": "Mr. K, 81, had a stroke and has trouble swallowing. He eats a pureed diet. He must sit fully upright for meals and keep the HOB at 30° or higher for 1 hour after. He is incontinent. He has a Stage 1 area on the sacrum. He eats about 30% of meals and has lost weight.",
      "steps": [
-      "Name the risks: aspiration, shear, moisture, poor nutrition, and an existing Stage I.",
+      "Name the risks: aspiration, shear, moisture, poor nutrition, and an existing Stage 1.",
       "Aspiration plus shear: sit him fully upright to eat. After meals, keep the HOB at 30° with the knee gatch slightly raised. Do not leave him high and sliding.",
       "Moisture: after each episode, cleanse with a mild cleanser, pat dry, and apply barrier cream.",
       "Nutrition: offer a high-protein supplement between meals and trend weight and labs. Consult the dietitian.",
-      "Stage I: keep him off the sacrum. Turn at least every 2 hours with a draw sheet.",
+      "Stage 1: keep him off the sacrum. Turn at least every 2 hours with a draw sheet.",
       "Evaluate: does the sacral redness now blanch and fade? Is intake rising?"
      ],
      "check": {
@@ -688,22 +699,22 @@
    "id": "pressure-injuries-staging",
    "title": "The Four Stages of Pressure Injuries",
    "exemplar": "21.B Pressure Injuries",
-   "summary": "Stage a pressure injury by the deepest tissue involved, from intact skin that stays red (Stage I) to damage reaching muscle, tendon, or bone (Stage IV).",
+   "summary": "Stage a pressure injury by the deepest tissue involved, from intact skin that stays red (Stage 1) to damage reaching muscle, tendon, or bone (Stage 4).",
    "objectives": [
     "You can name the skin and tissue layers that staging is based on.",
-    "You can do the blanch test and tell normal redness from Stage I.",
-    "You can find Stage I in dark skin using color, warmth, firmness, and pain.",
+    "You can do the blanch test and tell normal redness from Stage 1.",
+    "You can find Stage 1 in dark skin using color, warmth, firmness, and pain.",
     "You can describe what Stages I, II, III, and IV look like at the bedside.",
     "You can stage a wound by the deepest tissue you can see or feel."
    ],
-   "bigPicture": "<p>Staging is a shared language. When you chart “Stage III sacral pressure injury,” the whole team knows how deep the damage goes. That shared picture drives the care plan. It also shows whether a wound is getting better or worse over time.</p><p>There are four stages. They move from the surface inward. First the skin is intact but damaged. Then the top layers are lost. Then the fat is involved. Last, the damage reaches muscle, bone, or the tissues that hold them. Ask one question: “What is the deepest tissue I can see or feel?” That answers almost every staging item.</p>",
+   "bigPicture": "<p>Staging is a shared language. When you chart “Stage 3 sacral pressure injury,” the whole team knows how deep the damage goes. That shared picture drives the care plan. It also shows whether a wound is getting better or worse over time.</p><p>There are four stages. They move from the surface inward. First the skin is intact but damaged. Then the top layers are lost. Then the fat is involved. Last, the damage reaches muscle, bone, or the tissues that hold them. Ask one question: “What is the deepest tissue I can see or feel?” That answers almost every staging item.</p>",
    "recap": [
     "There are four stages, based on the deepest tissue involved. Exams may write them as Stage 1–4 or I–IV.",
-    "Stage I: intact skin with redness that does not blanch. In dark skin, it may look darker instead.",
-    "Stage II: partial thickness. A clear-fluid blister (intact or broken) or a shallow, pink, moist wound.",
-    "Stage III: full thickness into fat. Fat may show, but no muscle, tendon, or bone.",
-    "Stage IV: full thickness with muscle, bone, or supporting structures seen or felt.",
-    "The blanch test separates normal redness from Stage I.",
+    "Stage 1: intact skin with redness that does not blanch. In dark skin, it may look darker instead.",
+    "Stage 2: partial thickness. A clear-fluid blister (intact or broken) or a shallow, pink, moist wound.",
+    "Stage 3: full thickness into fat. Fat may show, but no muscle, tendon, or bone.",
+    "Stage 4: full thickness with muscle, bone, or supporting structures seen or felt.",
+    "The blanch test separates normal redness from Stage 1.",
     "In dark skin, use good light and compare warmth, firmness, and pain with nearby skin.",
     "Base hidden by slough or eschar = unstageable. Do not guess a stage."
    ],
@@ -734,15 +745,15 @@
     },
     {
      "term": "Nonblanchable erythema",
-     "def": "Redness that STAYS red when pressed. The capillaries are damaged. This is the hallmark of Stage I."
+     "def": "Redness that STAYS red when pressed. The capillaries are damaged. This is the hallmark of Stage 1."
     },
     {
      "term": "Partial thickness",
-     "def": "Skin loss through the epidermis and maybe part of the dermis, but not all the way through (Stage II)."
+     "def": "Skin loss through the epidermis and maybe part of the dermis, but not all the way through (Stage 2)."
     },
     {
      "term": "Full thickness",
-     "def": "Skin loss through the whole epidermis and dermis into deeper tissue (Stages III and IV)."
+     "def": "Skin loss through the whole epidermis and dermis into deeper tissue (Stages 3 and 4)."
     },
     {
      "term": "Granulation tissue",
@@ -808,19 +819,19 @@
        ]
       ]
      },
-     "analogy": "Think of a layer cake on a plate. The epidermis is the thin frosting. The dermis is the first cake layer. Fat is the thick filling. Muscle and bone are the bottom layer and the plate. Stage I bruises the frosting without breaking it. Stage II scrapes off frosting and maybe some cake. Stage III digs into the filling. Stage IV reaches the bottom layer or the plate."
+     "analogy": "Think of a layer cake on a plate. The epidermis is the thin frosting. The dermis is the first cake layer. Fat is the thick filling. Muscle and bone are the bottom layer and the plate. Stage 1 bruises the frosting without breaking it. Stage 2 scrapes off frosting and maybe some cake. Stage 3 digs into the filling. Stage 4 reaches the bottom layer or the plate."
     },
     {
-     "heading": "Normal redness or Stage I?",
-     "keyIdea": "Press on the red area: if it turns pale and refills, it is normal; if it stays red, it is Stage I.",
+     "heading": "Normal redness or Stage 1?",
+     "keyIdea": "Press on the red area: if it turns pale and refills, it is normal; if it stays red, it is Stage 1.",
      "source": "Tissue Integrity slides 46, 52 (30-minute rule added)",
-     "body": "<p>After a client lies on one spot, the skin often looks pink or red when you turn them. This is normal “reactive” redness. Blood is rushing back into tissue that was briefly squeezed. It fades once pressure is off.</p><p>To tell normal from damaged, do the blanch test. Your slides list the blanch response with capillary refill. Press firmly on the red area for a few seconds with a finger or a clear disk. Then let go and watch.</p><p>If it turns white and quickly refills, the capillaries work. If it stays red, the capillaries are damaged. That is nonblanchable erythema, a Stage I injury. A practical rule: redness that has not faded about 30 minutes after pressure is off needs more assessment.</p>",
+     "body": "<p>After a client lies on one spot, the skin often looks pink or red when you turn them. This is normal “reactive” redness. Blood is rushing back into tissue that was briefly squeezed. It fades once pressure is off.</p><p>To tell normal from damaged, do the blanch test. Your slides list the blanch response with capillary refill. Press firmly on the red area for a few seconds with a finger or a clear disk. Then let go and watch.</p><p>If it turns white and quickly refills, the capillaries work. If it stays red, the capillaries are damaged. That is nonblanchable erythema, a Stage 1 injury. A practical rule: redness that has not faded about 30 minutes after pressure is off needs more assessment.</p>",
      "steps": [
       "Turn the client off the area and look in good light.",
       "Press firmly on the red area for a few seconds.",
       "Let go and watch: does it turn pale, then refill?",
       "Pale, then refills: normal redness. Keep pressure off and recheck.",
-      "Stays red: nonblanchable, so Stage I. Keep the client off it, document, and update the plan."
+      "Stays red: nonblanchable, so Stage 1. Keep the client off it, document, and update the plan."
      ],
      "check": {
       "q": "A UAP reports a client's sacrum is “red” after turning. What is your FIRST action?",
@@ -828,61 +839,69 @@
      }
     },
     {
-     "heading": "Stage I: intact skin that stays red",
-     "keyIdea": "Stage I is intact skin with redness that does not blanch; in dark skin, look for darkening and confirm by touch.",
+     "heading": "Stage 1: intact skin that stays red",
+     "keyIdea": "Stage 1 is intact skin with redness that does not blanch; in dark skin, look for darkening and confirm by touch.",
      "source": "Tissue Integrity slides 6, 46, 52",
-     "body": "<p>Your slide defines Stage I as nonblanchable erythema that signals possible ulceration. The key words are <b>intact</b> and <b>nonblanchable</b>. The skin is not broken, but it is damaged underneath.</p><p>In light skin, you see a pink-to-deep-red patch right over a bony spot. It is often round or oval, from coin-size to palm-size. There is no blister and no open area. When you press, the color stays.</p><p>Compared with nearby skin, it may feel warmer, cooler, firmer, or spongy (boggy). The client may say it is sore.</p><p>In dark skin, your slides say Stage I shows as darkening instead of redness. Look for an area that is darker, taut, shiny, or hard (indurated). It may look purplish or bluish. Blanching is hard to see.</p><p>So use touch and compare with nearby skin. Is it warmer or cooler? Is there swelling (edema) or hardness? Is it tender? Use good natural or bright light. Moistening the skin may help reveal changes.</p><p>Stage I is the last chance before the skin opens. With pressure relief, it can heal.</p>",
-     "example": "Mr. T has darkly pigmented skin. An area over his left hip is a bit darker than the skin around it. What supports Stage I? The area feels warmer and firmer than nearby skin, and he says it is tender. If the mark had been there since childhood, it is likely normal skin. A clear blister would be Stage II. If it blanched, that argues against Stage I."
+     "body": "<p>Your slide defines Stage 1 as nonblanchable erythema that signals possible ulceration. The key words are <b>intact</b> and <b>nonblanchable</b>. The skin is not broken, but it is damaged underneath.</p><p>In light skin, you see a pink-to-deep-red patch right over a bony spot. It is often round or oval, from coin-size to palm-size. There is no blister and no open area. When you press, the color stays.</p><p>Compared with nearby skin, it may feel warmer, cooler, firmer, or spongy (boggy). The client may say it is sore.</p><p>In dark skin, your slides say Stage 1 shows as darkening instead of redness. Look for an area that is darker, taut, shiny, or hard (indurated). It may look purplish or bluish. Blanching is hard to see.</p><p>So use touch and compare with nearby skin. Is it warmer or cooler? Is there swelling (edema) or hardness? Is it tender? Use good natural or bright light. Moistening the skin may help reveal changes.</p><p>Stage 1 is the last chance before the skin opens. With pressure relief, it can heal.</p>",
+     "example": "Mr. T has darkly pigmented skin. An area over his left hip is a bit darker than the skin around it. What supports Stage 1? The area feels warmer and firmer than nearby skin, and he says it is tender. If the mark had been there since childhood, it is likely normal skin. A clear blister would be Stage 2. If it blanched, that argues against Stage 1."
     },
     {
-     "heading": "Stage II: shallow, partial skin loss",
-     "keyIdea": "Stage II is a clear-fluid blister or a shallow, pink, moist wound with no fat showing.",
+     "heading": "Stage 2: shallow, partial skin loss",
+     "keyIdea": "Stage 2 is a clear-fluid blister or a shallow, pink, moist wound with no fat showing.",
      "source": "Tissue Integrity slide 46",
-     "body": "<p>Your slide defines Stage II as partial-thickness skin loss of the epidermis and maybe the dermis. The skin has opened, or is about to, but the damage is shallow.</p><p>Stage II usually looks one of two ways:</p>",
+     "body": "<p>Your slide defines Stage 2 as partial-thickness skin loss of the epidermis and maybe the dermis. The skin has opened, or is about to, but the damage is shallow.</p><p>Stage 2 usually looks one of two ways:</p>",
      "bullets": [
       "A <b>blister</b> filled with clear or straw-colored fluid. It can be intact or broken.",
-      "A <b>shallow open wound</b> with a pink or red, moist, shiny base, like a skinned knee."
+      "A <b>shallow open wound</b> with a pink or red, moist, shiny base, like a skinned knee.",
+      "<b>Leave an intact blister alone.</b> Its roof works like a natural dressing. Do not pop it. Take the pressure off, such as by floating the heel."
      ],
-     "example": "On a stroke client's right heel, you find an intact blister with clear, straw-colored fluid and pink skin around it. Chart it as a Stage II pressure injury. A broken blister with a moist pink base is also Stage II. So is a shallow pink open area on the sit bone of a client who sits all day. Expect Stage II to hurt, because nerve endings in the dermis are exposed.",
+     "example": "On a stroke client's right heel, you find an intact blister with clear, straw-colored fluid and pink skin around it. Chart it as a Stage 2 pressure injury. A broken blister with a moist pink base is also Stage 2. So is a shallow pink open area on the sit bone of a client who sits all day. Expect Stage 2 to hurt, because nerve endings in the dermis are exposed.",
      "check": {
-      "q": "Is an intact, clear-fluid blister Stage I or Stage II?",
-      "a": "Stage II. A blister means the epidermis has separated (partial-thickness loss), even if it hasn't broken."
+      "q": "Is an intact, clear-fluid blister Stage 1 or Stage 2?",
+      "a": "Stage 2. A blister means the epidermis has separated (partial-thickness loss), even if it hasn't broken."
      }
     },
     {
-     "heading": "Stage III: full-thickness loss into fat",
-     "keyIdea": "Stage III goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+     "heading": "Stage 3: full-thickness loss into fat",
+     "keyIdea": "Stage 3 goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
      "source": "Tissue Integrity slide 46",
-     "body": "<p>Your slide defines Stage III as full-thickness skin loss with damage or death of the fat layer. The whole skin is gone.</p><p>You see a true crater with depth. Yellow, slightly lumpy fat may show at the base or walls. The bed may have red granulation tissue and patches of yellow slough. The edges are clear, and the wound can be deeper than it looks. You do NOT see muscle, tendon, or bone.</p><p>Depth depends on location. Over the sacrum or buttock, there is more fat, so Stage III can be deep. Over the heel or ankle, there is little fat. A Stage III wound there may look shallow even though it is full thickness.</p>",
-     "example": "A coccyx wound measures 3 × 2 × 0.5 cm. The bed has red granulation and visible yellow fat. Yellow slough covers about 20% of the base. No muscle, tendon, or bone is seen or felt. This is Stage III. Fat shows, but nothing deeper does."
+     "body": "<p>Your slide defines Stage 3 as full-thickness skin loss with damage or death of the fat layer. The whole skin is gone.</p><p>You see a true crater with depth. Yellow, slightly lumpy fat may show at the base or walls. The bed may have red granulation tissue and patches of yellow slough. The edges are clear, and the wound can be deeper than it looks. You do NOT see muscle, tendon, or bone.</p><p>Depth depends on location. Over the sacrum or buttock, there is more fat, so Stage 3 can be deep. Over the heel or ankle, there is little fat. A Stage 3 wound there may look shallow even though it is full thickness.</p>",
+     "example": "A coccyx wound measures 3 × 2 × 0.5 cm. The bed has red granulation and visible yellow fat. Yellow slough covers about 20% of the base. No muscle, tendon, or bone is seen or felt. This is Stage 3. Fat shows, but nothing deeper does."
     },
     {
-     "heading": "Stage IV: down to muscle, tendon, or bone",
-     "keyIdea": "Stage IV means you can see or feel muscle, tendon, bone, or other supporting structures.",
+     "heading": "Stage 4: down to muscle, tendon, or bone",
+     "keyIdea": "Stage 4 means you can see or feel muscle, tendon, bone, or other supporting structures.",
      "source": "Tissue Integrity slides 46, 52",
-     "body": "<p>Your slide defines Stage IV as full-thickness loss with damage to muscle, bone, or supporting structures, such as tendons or joint capsules.</p><p>You see a deep, cave-like wound. At its base you can see or feel deeper parts: dark red muscle, a shiny white tendon, or hard white or gray bone. You can touch bone with a sterile cotton-tipped applicator. There may be slough or black eschar, heavier drainage, and odor. Tissue may also be destroyed under the edges (undermining).</p><p>Stage IV wounds are the most serious. Exposed bone and deep tissue can get infected, and healing takes a long time.</p>",
-     "example": "A client from a nursing home has a sacral wound. After cleansing, you see a 3-cm-deep crater. There is yellow fat in the upper wall and a hard, white structure at the base that you feel with a sterile applicator. Fat alone would be Stage III. Bone makes this Stage IV. Always stage by the deepest tissue.",
+     "body": "<p>Your slide defines Stage 4 as full-thickness loss with damage to muscle, bone, or supporting structures, such as tendons or joint capsules.</p><p>You see a deep, cave-like wound. At its base you can see or feel deeper parts: dark red muscle, a shiny white tendon, or hard white or gray bone. You can touch bone with a sterile cotton-tipped applicator. There may be slough or black eschar, heavier drainage, and odor. Tissue may also be destroyed under the edges (undermining).</p><p>Stage 4 wounds are the most serious. Exposed bone and deep tissue can get infected, and healing takes a long time.</p>",
+     "example": "A client from a nursing home has a sacral wound. After cleansing, you see a 3-cm-deep crater. There is yellow fat in the upper wall and a hard, white structure at the base that you feel with a sterile applicator. Fat alone would be Stage 3. Bone makes this Stage 4. Always stage by the deepest tissue.",
      "check": {
-      "q": "A wound has 1 cm of undermining and red granulation on the walls. Does that make it Stage IV?",
-      "a": "No. These describe the wound but do not set the stage. Stage IV needs muscle, bone, tendon, or another supporting structure seen or felt."
-     }
+      "q": "A wound has 1 cm of undermining and red granulation on the walls. Does that make it Stage 4?",
+      "a": "No. These describe the wound but do not set the stage. Stage 4 needs muscle, bone, tendon, or another supporting structure seen or felt."
+     },
+     "bullets": [
+      "<b>Call the provider</b> for fever, more pain, or foul or pus-like drainage from a deep wound. These point to infection."
+     ]
     },
     {
      "heading": "How do you stage any wound?",
      "keyIdea": "Work from the surface down and stop at the deepest tissue you can see or feel.",
      "source": "Tissue Integrity slides 46, 58; unstageable and deep tissue injury added (current standard)",
      "steps": [
-      "Is the skin intact? If the redness does not blanch, or dark skin shows a darker, warm, firm, tender area: Stage I.",
-      "Is there a clear-fluid blister, or a shallow, pink, moist open area with no fat? Stage II.",
-      "Is it full thickness with yellow fat showing, but no muscle, tendon, or bone? Stage III.",
-      "Can you see or feel muscle, tendon, or bone? Stage IV."
+      "Is the skin intact? If the redness does not blanch, or dark skin shows a darker, warm, firm, tender area: Stage 1.",
+      "Is there a clear-fluid blister, or a shallow, pink, moist open area with no fat? Stage 2.",
+      "Is it full thickness with yellow fat showing, but no muscle, tendon, or bone? Stage 3.",
+      "Can you see or feel muscle, tendon, or bone? Stage 4."
      ],
      "bullets": [
       "Stage by the deepest tissue, not the average look.",
       "Color (slough, eschar) tells you how to TREAT. Deepest tissue tells you the STAGE.",
       "Redness that blanches and fades is not a pressure injury.",
       "<b>Unstageable</b> (current standard; your slides teach only four stages): slough or eschar covers the base so you cannot see the deepest tissue. Do not guess a stage until the base shows.",
-      "<b>Deep tissue pressure injury</b> (also current standard): intact skin with lasting deep red, maroon, or purple color, or a blood-filled blister. Damage starts near the bone. It is not Stage I or II. Report both of these."
+      "<b>Deep tissue pressure injury</b> (also current standard): intact skin with lasting deep red, maroon, or purple color, or a blood-filled blister. Damage starts near the bone. It is not Stage 1 or 2. Report both of these.",
+      [
+       "<b>Getting worse means a new stage.</b> If a Stage 2 wound now shows fat, chart Stage 3, tell the provider, and change the plan.",
+       "<b>Getting better does not lower the stage.</b> A Stage 4 wound that is filling in is charted as a healing Stage 4, not Stage 3."
+      ]
      ]
     },
     {
@@ -897,28 +916,28 @@
       ],
       "rows": [
        [
-        "Normal redness vs. Stage I",
-        "Normal redness blanches and fades. Stage I stays red when pressed."
+        "Normal redness vs. Stage 1",
+        "Normal redness blanches and fades. Stage 1 stays red when pressed."
        ],
        [
-        "Stage I vs. Stage II blister",
-        "Any clear-fluid blister, even intact, is Stage II. Stage I has no blister."
+        "Stage 1 vs. Stage 2 blister",
+        "Any clear-fluid blister, even intact, is Stage 2. Stage 1 has no blister."
        ],
        [
         "Clear blister vs. blood-filled blister",
-        "Clear fluid = Stage II. Blood-filled = deep tissue pressure injury."
+        "Clear fluid = Stage 2. Blood-filled = deep tissue pressure injury."
        ],
        [
         "Yellow fat vs. yellow slough",
-        "Fat is living, lumpy, and part of the wall (Stage III clue). Slough is a soft film of dead tissue."
+        "Fat is living, lumpy, and part of the wall (Stage 3 clue). Slough is a soft film of dead tissue."
        ],
        [
-        "Shallow heel wound vs. Stage II",
-        "The heel has little fat. If any fat shows, it is Stage III even if shallow."
+        "Shallow heel wound vs. Stage 2",
+        "The heel has little fat. If any fat shows, it is Stage 3 even if shallow."
        ],
        [
-        "Undermining or granulation vs. Stage IV",
-        "These describe the wound. Only muscle, tendon, or bone makes Stage IV."
+        "Undermining or granulation vs. Stage 4",
+        "These describe the wound. Only muscle, tendon, or bone makes Stage 4."
        ],
        [
         "Covered base vs. a guessed stage",
@@ -933,17 +952,17 @@
      "source": "Added for the NCLEX — not in course materials",
      "body": "<p>Common question patterns include:</p>",
      "bullets": [
-      "Select-all items: which findings fit Stage I, Stage II, or full thickness (III or IV)?",
+      "Select-all items: which findings fit Stage 1, Stage 2, or full thickness (III or IV)?",
       "A wound with fat AND bone: the deepest tissue wins.",
-      "Dark skin: how to confirm Stage I by warmth, firmness, and tenderness in good light.",
+      "Dark skin: how to confirm Stage 1 by warmth, firmness, and tenderness in good light.",
       "Stage plus care goal: the stage comes from depth, the goal comes from wound color.",
       "Stage plus diagnosis: any existing injury means impaired skin integrity."
      ],
      "steps": [
-      "Read the stem: Which findings indicate full-thickness skin loss (Stage III or IV)? A. Hip wound with visible yellow fat, no muscle or bone. B. Shallow heel wound with a little yellow fat at the base. C. Ruptured blister with a moist pink base. D. Deep ischial wound with exposed muscle. E. Intact skin that stays red when pressed.",
+      "Read the stem: Which findings indicate full-thickness skin loss (Stage 3 or 4)? A. Hip wound with visible yellow fat, no muscle or bone. B. Shallow heel wound with a little yellow fat at the base. C. Ruptured blister with a moist pink base. D. Deep ischial wound with exposed muscle. E. Intact skin that stays red when pressed.",
       "What it is really asking: Which wounds have gone all the way through the skin?",
       "Key cues: fat, muscle, or bone means full thickness. Depth alone does not.",
-      "Why the wrong options are wrong: C is a broken blister, which is Stage II (partial). E is intact skin, which is Stage I.",
+      "Why the wrong options are wrong: C is a broken blister, which is Stage 2 (partial). E is intact skin, which is Stage 1.",
       "The answer: A, B, and D. B looks shallow, but fat shows, and the heel has little fat.",
       "Strategy: Ignore how deep it looks. Name the deepest tissue, then match it to the stage."
      ]
@@ -954,58 +973,58 @@
      "source": "Added: worked example based on Tissue Integrity slides 45–46, 52",
      "example": "Mrs. B, 83, is on bed rest for pneumonia. Her right heel has a 2 × 2 cm area of intact redness that does not blanch and feels spongy. Her left heel has an intact 1 × 1 cm blister filled with clear fluid. Both heels are resting right on the mattress.",
      "steps": [
-      "Right heel: intact skin, nonblanchable, boggy. This is Stage I.",
-      "Left heel: clear-fluid blister. Even though intact, this is Stage II.",
+      "Right heel: intact skin, nonblanchable, boggy. This is Stage 1.",
+      "Left heel: clear-fluid blister. Even though intact, this is Stage 2.",
       "Diagnosis: an injury exists, so impaired skin integrity applies.",
       "Cause: both heels carry weight on the mattress.",
       "Priority action: float both heels with pillows placed lengthwise under the calves.",
       "Then: document, protect the blister, and recheck the right heel's blanch response."
      ],
      "check": {
-      "q": "A classmate wants to chart both heels as Stage I because “the skin is still closed.” Is that right?",
-      "a": "No. Any clear-fluid blister means the epidermis has separated. The left heel is Stage II, even with the blister intact."
+      "q": "A classmate wants to chart both heels as Stage 1 because “the skin is still closed.” Is that right?",
+      "a": "No. Any clear-fluid blister means the epidermis has separated. The left heel is Stage 2, even with the blister intact."
      }
     }
    ],
    "mnemonics": [
     {
      "name": "Red – Blister – Fat – Bone",
-     "text": "A ladder for Stages I to IV. Nonblanchable RED on intact skin (I). BLISTER or shallow pink open area (II). FAT visible (III). BONE, muscle, or tendon (IV)."
+     "text": "A ladder for Stages 1 to 4. Nonblanchable RED on intact skin (I). BLISTER or shallow pink open area (II). FAT visible (III). BONE, muscle, or tendon (IV)."
     }
    ],
    "pearls": [
-    "Intact skin plus redness that stays = Stage I. Redness that blanches and fades = normal.",
-    "Any clear-fluid blister, intact or broken, is Stage II.",
-    "See fat: Stage III. See or feel bone, tendon, or muscle: Stage IV.",
-    "In dark skin, Stage I may look like darkening. Confirm with warmth or coolness, firmness, and pain.",
+    "Intact skin plus redness that stays = Stage 1. Redness that blanches and fades = normal.",
+    "Any clear-fluid blister, intact or broken, is Stage 2.",
+    "See fat: Stage 3. See or feel bone, tendon, or muscle: Stage 4.",
+    "In dark skin, Stage 1 may look like darkening. Confirm with warmth or coolness, firmness, and pain.",
     "A UAP's report of “redness” means the RN assesses first. Never chart a stage you haven't assessed.",
     "Undermining, granulation, and drainage describe a wound. They do not set the stage."
    ],
    "redFlags": [
-    "A Stage I area that doesn't fade after pressure relief: keep the client fully off it and revise the positioning plan.",
+    "A Stage 1 area that doesn't fade after pressure relief: keep the client fully off it and revise the positioning plan.",
     "A wound that got deeper (now shows fat or bone): the plan is failing. Reassess and notify the provider.",
     "Deep wound with fever, more pain, or foul or pus-like drainage: possible infection. Report it to the provider."
    ],
    "checks": [
     {
      "q": "A broken blister on the elbow has a moist pink base. What stage?",
-     "a": "Stage II. It is partial-thickness loss with a shallow pink base."
+     "a": "Stage 2. It is partial-thickness loss with a shallow pink base."
     },
     {
      "q": "A deep sacral wound shows yellow fat and a shiny white tendon. What stage?",
-     "a": "Stage IV. A tendon is a supporting structure, and you stage by the deepest tissue."
+     "a": "Stage 4. A tendon is a supporting structure, and you stage by the deepest tissue."
     },
     {
-     "q": "Which fit Stage I? (a) nonblanchable redness on intact skin (b) a darker area in dark skin (c) redness that fades 20 minutes after turning (d) warmth, firmness, and tenderness (e) a clear blister",
-     "a": "a, b, and d. Redness that fades is normal. A blister is Stage II."
+     "q": "Which fit Stage 1? (a) nonblanchable redness on intact skin (b) a darker area in dark skin (c) redness that fades 20 minutes after turning (d) warmth, firmness, and tenderness (e) a clear blister",
+     "a": "a, b, and d. Redness that fades is normal. A blister is Stage 2."
     },
     {
-     "q": "Why can't you rely on redness to find Stage I in dark skin?",
+     "q": "Why can't you rely on redness to find Stage 1 in dark skin?",
      "a": "Redness and blanching may not show. The injury may only look darker, so compare warmth, firmness, and pain with nearby skin in good light."
     },
     {
      "q": "A heel wound is full thickness but looks shallow. You see a little yellow fat. What stage?",
-     "a": "Stage III. The heel has little fat, so full-thickness wounds there can look shallow."
+     "a": "Stage 3. The heel has little fat, so full-thickness wounds there can look shallow."
     }
    ]
   },
@@ -1092,7 +1111,7 @@
        ],
        [
         "Red area that stays red when pressed",
-        "Tissue damage: Stage I"
+        "Tissue damage: Stage 1"
        ],
        [
         "Warmer than nearby skin",
@@ -1108,7 +1127,7 @@
        ],
        [
         "Darker area in dark skin",
-        "Possible Stage I; confirm by touch"
+        "Possible Stage 1; confirm by touch"
        ]
       ]
      },
@@ -1126,7 +1145,11 @@
       "<b>Wound bed color by percent</b>, such as “80% red granulation, 20% yellow slough.”",
       "<b>Margins and surrounding skin</b>: intact, red, or macerated?",
       "<b>Drainage</b>: amount, type (such as serous, serosanguineous, or purulent), and any odor after cleansing.",
-      "<b>Signs of infection and pain</b>: use a pain scale, including during dressing changes."
+      "<b>Signs of infection and pain</b>: use a pain scale, including during dressing changes.",
+      [
+       "<b>Plan for pain.</b> If dressing changes hurt, give the ordered pain medicine ahead of time so it is working when you start. For many oral medicines that is about 30 minutes before.",
+       "<b>Breathing beats the wound.</b> After an opioid, a client who is hard to wake with slow breaths is in danger. Stop the dressing change, stimulate the client, check breathing, and call for help. The protocol may include naloxone."
+      ]
      ],
      "steps": [
       "Do hand hygiene, put on clean gloves, and remove the old dressing.",
@@ -1135,7 +1158,7 @@
       "Place a sterile, moistened cotton-tipped applicator in the deepest spot. Mark it at skin level and hold it to a ruler for depth.",
       "Gently probe under the edges for undermining. Record its depth and location."
      ],
-     "example": "Poor charting: “Large, gross wound on backside; drainage everywhere” or “Looks a little better.” Good charting: “Sacral Stage III pressure injury, 4.2 cm (L) × 3.0 cm (W) × 1.1 cm (D). Undermining 1.5 cm under the upper edge. Bed 80% red granulation, 20% yellow slough. Moderate serosanguineous drainage, no odor after cleansing. Periwound skin intact without maceration. Pain 3/10 during dressing change.” The good entry uses numbers anyone can compare."
+     "example": "Poor charting: “Large, gross wound on backside; drainage everywhere” or “Looks a little better.” Good charting: “Sacral Stage 3 pressure injury, 4.2 cm (L) × 3.0 cm (W) × 1.1 cm (D). Undermining 1.5 cm under the upper edge. Bed 80% red granulation, 20% yellow slough. Moderate serosanguineous drainage, no odor after cleansing. Periwound skin intact without maceration. Pain 3/10 during dressing change.” The good entry uses numbers anyone can compare."
     },
     {
      "heading": "Which nursing diagnosis fits?",
@@ -1152,7 +1175,7 @@
      ],
      "example": "A 75-year-old on bed rest has a Braden score of 12. Her BMI is 23. Her skin is intact, and all red areas blanch and fade after turning. The best diagnosis is potential for impaired skin integrity. She is high risk, with no damage yet. Her BMI is normal, so underweight does not fit.",
      "check": {
-      "q": "A client with a Stage IV wound says, “I can smell my wound. I don't want my grandkids to visit.” Which two diagnoses fit his words?",
+      "q": "A client with a Stage 4 wound says, “I can smell my wound. I don't want my grandkids to visit.” Which two diagnoses fit his words?",
       "a": "Compromised dignity and situational low self-esteem. Impaired skin integrity and risk for infection also apply because of the wound."
      }
     },
@@ -1228,7 +1251,11 @@
       "Redness and swelling.",
       "More drainage, or purulent (pus-like) drainage, with odor.",
       "Necrosis (dead tissue) in the wound.",
-      "Fever and a rising white blood cell (WBC) count."
+      "Fever and a rising white blood cell (WBC) count.",
+      [
+       "<b>Change a soiled, wet, or loose dressing now.</b> Do not wait for the next scheduled change.",
+       "<b>Sudden drop in eating?</b> Ask why first. Nausea, pain, trouble swallowing, or low mood each need a different fix."
+      ]
      ]
     },
     {
@@ -1257,9 +1284,9 @@
       ]
      },
      "body": "<p>Your slide says an interprofessional team improves outcomes. It brings better communication and fewer complications. Key members are nurses, UAPs, wound care nurses, case managers, HCPs, dermatologists, oncologists, and surgeons.</p><p>When a hand-off list has a pressure injury client with signs of whole-body illness, that client comes first. New confusion, a fast heart rate, and low blood pressure can mean an infection is spreading from the wound.</p>",
-     "example": "In hand-off, you get four clients: a Stage II with a rolled dressing edge; a Braden 12 client last turned 2½ hours ago; a Stage III due for a routine dressing change; and a Stage IV client who is newly confused with HR 116 and BP 88/50. See the Stage IV client first. Delegate the overdue turn to the UAP.",
+     "example": "In hand-off, you get four clients: a Stage 2 with a rolled dressing edge; a Braden 12 client last turned 2½ hours ago; a Stage 3 due for a routine dressing change; and a Stage 4 client who is newly confused with HR 116 and BP 88/50. See the Stage 4 client first. Delegate the overdue turn to the UAP.",
      "check": {
-      "q": "Which task fits an LPN best: admission skin assessment, the prescribed dressing change on a Stage III wound the RN staged today, a discharge teaching plan, or staging a new heel wound?",
+      "q": "Which task fits an LPN best: admission skin assessment, the prescribed dressing change on a Stage 3 wound the RN staged today, a discharge teaching plan, or staging a new heel wound?",
       "a": "The dressing change. It is a set procedure on a stable, already-assessed wound. The others need RN assessment or planning."
      }
     },
@@ -1346,7 +1373,7 @@
       "Therapeutic talk: a client embarrassed by wound odor."
      ],
      "steps": [
-      "Read the stem: The nurse removes an old dressing from a sacral wound. It is soaked with thick yellow drainage that covers the bed. The nurse plans to stage it and estimate red, yellow, and black. After changing gloves, what next? A. Measure the length and width. B. Cleanse the wound with normal saline. C. Chart a Stage III. D. Apply the new dressing.",
+      "Read the stem: The nurse removes an old dressing from a sacral wound. It is soaked with thick yellow drainage that covers the bed. The nurse plans to stage it and estimate red, yellow, and black. After changing gloves, what next? A. Measure the length and width. B. Cleanse the wound with normal saline. C. Chart a Stage 3. D. Apply the new dressing.",
       "What it is really asking: What must happen before you can assess this wound?",
       "Key cues: drainage covers the bed. You cannot see the tissue.",
       "Why the others are wrong: A and C assess a wound you can't see yet. D skips assessment entirely.",
@@ -1358,7 +1385,7 @@
      "heading": "Worked case: a wound that is getting worse",
      "keyIdea": "Compare numbers over time; worse numbers mean reassess and revise, not more of the same.",
      "source": "Added: worked example based on Tissue Integrity slides 52, 57",
-     "example": "Mr. R has a Stage III sacral pressure injury. Two weeks ago it was 3.0 × 2.0 × 0.8 cm with 20% slough. Today it is 4.0 × 3.0 × 1.2 cm with 40% slough. His turning log has gaps overnight. He eats about half his meals.",
+     "example": "Mr. R has a Stage 3 sacral pressure injury. Two weeks ago it was 3.0 × 2.0 × 0.8 cm with 20% slough. Today it is 4.0 × 3.0 × 1.2 cm with 40% slough. His turning log has gaps overnight. He eats about half his meals.",
      "steps": [
       "Compare: length, width, depth, and slough all increased.",
       "Conclude: the wound is getting worse. The plan is not working.",
@@ -1403,7 +1430,7 @@
      "a": "Turning every 2 hours and reporting redness. The Braden assessment and staging need RN judgment."
     },
     {
-     "q": "Which findings show a Stage III wound is healing? (a) length down from 5.0 to 3.8 cm (b) 90% beefy red tissue (c) new pink tissue at the edge (d) more undermining (e) macerated edges",
+     "q": "Which findings show a Stage 3 wound is healing? (a) length down from 5.0 to 3.8 cm (b) 90% beefy red tissue (c) new pink tissue at the edge (d) more undermining (e) macerated edges",
      "a": "a, b, and c. More undermining and macerated edges mean the wound is worse."
     }
    ]
@@ -1510,7 +1537,7 @@
      "heading": "Yellow wounds: cleanse",
      "keyIdea": "Soft, stringy yellow tissue is dead slough, so cleanse it away; do not confuse it with living yellow fat.",
      "source": "Tissue Integrity slide 58 (notes)",
-     "body": "<p><b>What it looks like:</b> soft, moist, yellow, cream, or tan tissue. It may be stringy, like wet threads or melted cheese. It may form a film over the bed. This is slough, dead tissue mixed with drainage. It may be loose or stuck to the bed. Drainage may be yellow, tan, or green, and there may be an odor. Yellow can also mean a higher risk of infection.</p><p>Be careful. Yellow slough is not the same as yellow fat in a Stage III wound. Fat is living, lumpy, and part of the wound wall. Slough is a soft film or strands of dead material.</p><p><b>Goal: CLEANSE</b> to remove the nonviable (dead) tissue. Then the red tissue underneath can grow. Nursing care from your slide notes:</p>",
+     "body": "<p><b>What it looks like:</b> soft, moist, yellow, cream, or tan tissue. It may be stringy, like wet threads or melted cheese. It may form a film over the bed. This is slough, dead tissue mixed with drainage. It may be loose or stuck to the bed. Drainage may be yellow, tan, or green, and there may be an odor. Yellow can also mean a higher risk of infection.</p><p>Be careful. Yellow slough is not the same as yellow fat in a Stage 3 wound. Fat is living, lumpy, and part of the wound wall. Slough is a soft film or strands of dead material.</p><p><b>Goal: CLEANSE</b> to remove the nonviable (dead) tissue. Then the red tissue underneath can grow. Nursing care from your slide notes:</p>",
      "bullets": [
       "Irrigate with normal saline or a prescribed solution.",
       "Debride if prescribed (mechanical, enzymatic, or autolytic).",
@@ -1606,14 +1633,20 @@
      "check": {
       "q": "Fill in: ___ debridement uses a wet-to-dry dressing. ___ debridement is done by a surgeon with a scalpel. ___ debridement uses special dressings and the body's own enzymes.",
       "a": "Mechanical; sharp; autolytic."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Who may cut?</b> On exams, sharp debridement belongs to the surgeon. In some places a specially trained wound nurse may do limited sharp debridement under state rules and facility policy. A staff nurse does not.",
+       "<b>Wet-to-dry is used less today</b> because it hurts and pulls off healthy tissue. You will still see it on exams, so know when to question it."
+      ]
+     ]
     },
     {
      "heading": "Why question a wet-to-dry order?",
      "keyIdea": "Wet-to-dry pulls off everything it sticks to, so it only belongs in wounds that contain dead tissue.",
      "source": "Tissue Integrity slide 58 (nonselective detail added)",
      "body": "<p>A wet-to-dry dressing is gauze moistened, usually with saline, and placed in the wound. As it dries, it grabs any tissue it touches. When you remove it, that tissue comes off too.</p><p>The gauze can't tell dead tissue from healthy tissue. That makes it <b>nonselective</b>. It pulls off slough and eschar, but also healthy red granulation. Removal also hurts. So it only belongs in wounds that have dead tissue to remove.</p>",
-     "example": "The provider orders wet-to-dry dressings every 6 hours for a Stage III wound. You find the bed is 100% red granulation with scant clear drainage. Clarify the order before doing it. Wet-to-dry would strip the healthy tissue the RYB guide says to protect.",
+     "example": "The provider orders wet-to-dry dressings every 6 hours for a Stage 3 wound. You find the bed is 100% red granulation with scant clear drainage. Clarify the order before doing it. Wet-to-dry would strip the healthy tissue the RYB guide says to protect.",
      "analogy": "Wet-to-dry is like pulling off a bandage that dried into a scraped knee. It takes the scab, but it also rips away the fresh skin underneath."
     },
     {
@@ -1627,7 +1660,7 @@
       "They are removed after treatment. They do not stay until the wound closes.",
       "Pressure relief and the rest of the care plan continue."
      ],
-     "example": "A client with a nonhealing Stage IV heel wound full of dead tissue is set for biosurgery. Which statement shows understanding? “The larvae digest dead tissue and do little harm to healthy tissue.” These need more teaching: “They'll eat healthy tissue too,” “They stay until the wound closes,” and “I don't have to keep pressure off my heel now.”"
+     "example": "A client with a nonhealing Stage 4 heel wound full of dead tissue is set for biosurgery. Which statement shows understanding? “The larvae digest dead tissue and do little harm to healthy tissue.” These need more teaching: “They'll eat healthy tissue too,” “They stay until the wound closes,” and “I don't have to keep pressure off my heel now.”"
     },
     {
      "heading": "The nurse's role and watching for infection",
@@ -1695,7 +1728,7 @@
       "Infection: culture before the first antibiotic dose."
      ],
      "steps": [
-      "Read the stem: A client's Stage IV sacral wound is 70% black eschar and 30% yellow slough. A student asks about the nurse's role in removing the dead tissue. Which reply is accurate? A. “Only a surgeon can remove dead tissue.” B. “I can apply a prescribed enzyme; scalpel removal is done by the surgeon.” C. “I can cut away the eschar at the bedside.” D. “We should protect the black tissue.”",
+      "Read the stem: A client's Stage 4 sacral wound is 70% black eschar and 30% yellow slough. A student asks about the nurse's role in removing the dead tissue. Which reply is accurate? A. “Only a surgeon can remove dead tissue.” B. “I can apply a prescribed enzyme; scalpel removal is done by the surgeon.” C. “I can cut away the eschar at the bedside.” D. “We should protect the black tissue.”",
       "What it is really asking: Which debridement methods are in the nurse's scope?",
       "Key cues: black eschar means debride. The question is who does what.",
       "Why the others are wrong: A ignores the nurse's role in chemical, mechanical, and autolytic care. C is sharp debridement, a surgeon's task. D applies the red goal to black tissue.",
@@ -1734,7 +1767,7 @@
     "Scalpel = surgeon. Mechanical, chemical, and autolytic = nurse, with a prescription.",
     "Clarify a wet-to-dry order for a clean, 100% red wound.",
     "Maggots eat dead tissue, not healthy tissue, and pressure relief still continues.",
-    "Don't confuse yellow slough (dead) with yellow fat (living, a Stage III clue)."
+    "Don't confuse yellow slough (dead) with yellow fat (living, a Stage 3 clue)."
    ],
    "redFlags": [
     "Pus-like, foul drainage with spreading redness, warmth, fever, or rising white count: possible infection. Report it, and collect the culture before antibiotics if ordered.",

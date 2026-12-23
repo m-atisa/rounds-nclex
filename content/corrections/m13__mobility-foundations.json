@@ -1,0 +1,178 @@
+[
+ {
+  "lesson": "m13/mobility-foundations",
+  "append": {
+   "section": "Normal mobility: three systems working together",
+   "field": "bullets",
+   "value": "When arteries are narrowed, working muscle runs short of oxygen. The calf cramps with walking and eases within minutes of rest (claudication). Smoking and diabetes raise the risk."
+  },
+  "why": "mf-042 tests this; the lesson never described it."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "append": {
+   "section": "Gait, balance, and fall-risk screening",
+   "field": "bullets",
+   "value": "Dizzy or pale while dangling? Help the client lie back down and check blood pressure. Do not stand them up."
+  },
+  "why": "mf-029 tests this action; it was not taught."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "append": {
+   "section": "Gait, balance, and fall-risk screening",
+   "field": "bullets",
+   "value": "Do not raise all four side rails to prevent falls. That is a restraint, and a client who climbs over falls farther."
+  },
+  "why": "mf-027 and mf-028 test this; it was not taught."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "append": {
+   "section": "Gait, balance, and fall-risk screening",
+   "field": "bullets",
+   "value": "Expected with age: a slightly slower gait, shorter steps, some muscle loss, and brief morning stiffness. Report new weakness on one side or fast height loss with back pain."
+  },
+  "why": "mf-038 tests expected aging versus disease; it was not taught."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "append": {
+   "section": "Safe patient handling and body mechanics",
+   "field": "bullets",
+   "value": "Never pull a client up by the armpits. It hurts the shoulders, shears skin, and strains your back. If you see it, stop the move first, then teach and report."
+  },
+  "why": "mf-035 tests this; it was not taught."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "find": "compare distal pulses on both sides. Check capillary refill.",
+  "replace": "compare distal pulses on both sides. Check capillary refill; more than 3 seconds is slow.",
+  "why": "mf-023 uses a 4-second refill; no cutoff was given."
+ },
+ {
+  "id": "m13-mf-016",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One classic pattern with weak alternatives."
+ },
+ {
+  "id": "m13-mf-001",
+  "set": {
+   "guide": [
+    "mobility-foundations|Joints, ligaments, tendons, and cartilage"
+   ],
+   "hl": [
+    "No blood vessels (avascular); heals poorly.",
+    "Poor blood supply; heals slowly. Injury = sprain"
+   ]
+  },
+  "why": "Highlights the cartilage row, not tendon."
+ },
+ {
+  "id": "m13-mf-005",
+  "set": {
+   "hl": [
+    "about 1,000 mg a day for most adults; 1,200 mg for women over 50 and adults over 70. Add vitamin D (600–800 IU).",
+    "150 minutes of moderate activity a week plus strength work on 2 days.",
+    "smoking and heavy drinking. Both weaken bone."
+   ]
+  },
+  "why": "Highlights the facts behind each option."
+ },
+ {
+  "id": "m13-mf-016",
+  "set": {
+   "guide": [
+    "mobility-foundations|Physical exam: posture, inspection, and range of motion",
+    "mobility-tests-meds|Aging, pregnancy, and patterns across the lifespan"
+   ],
+   "hl": [
+    "kyphosis and height loss in an older adult suggest osteoporosis."
+   ]
+  },
+  "why": "Opens the section that teaches the link."
+ },
+ {
+  "id": "m13-mf-026",
+  "set": {
+   "hl": [
+    "Stand close. Swaying or stepping with eyes closed is positive."
+   ]
+  },
+  "why": "Highlights the safety step."
+ },
+ {
+  "id": "m13-mf-027",
+  "set": {
+   "hl": [
+    "bed low and locked, call light in reach, nonskid footwear, good light, a clear path, and hourly rounding.",
+    "Do not raise all four side rails to prevent falls."
+   ]
+  },
+  "why": "Covers the side rail option."
+ },
+ {
+  "id": "m13-mf-028",
+  "set": {
+   "hl": [
+    "a toileting schedule",
+    "Do not raise all four side rails to prevent falls.",
+    "Many call 45 or more high risk."
+   ]
+  },
+  "why": "Highlights the deciding facts."
+ },
+ {
+  "id": "m13-mf-029",
+  "set": {
+   "hl": [
+    "Dizzy or pale while dangling? Help the client lie back down and check blood pressure."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m13-mf-035",
+  "set": {
+   "hl": [
+    "If you see it, stop the move first, then teach and report.",
+    "Use a friction-reducing sheet and at least two staff to move a client up in bed."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m13-mf-038",
+  "set": {
+   "guide": [
+    "mobility-foundations|Gait, balance, and fall-risk screening",
+    "mobility-foundations|Muscle strength and the 5 Ps"
+   ],
+   "hl": [
+    "Expected with age: a slightly slower gait, shorter steps, some muscle loss, and brief morning stiffness.",
+    "Report new weakness on one side or fast height loss with back pain."
+   ]
+  },
+  "why": "The old section did not cover expected aging."
+ },
+ {
+  "id": "m13-mf-042",
+  "set": {
+   "hl": [
+    "When arteries are narrowed, working muscle runs short of oxygen. The calf cramps with walking and eases within minutes of rest (claudication)."
+   ]
+  },
+  "why": "Highlights the exact pattern."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "append": {
+   "section": "Safe patient handling and body mechanics",
+   "field": "bullets",
+   "value": "Bed to chair with one weak side: put the chair on the client’s stronger side, so the strong leg leads."
+  },
+  "why": "final-133 tests this; no lesson taught it."
+ }
+]

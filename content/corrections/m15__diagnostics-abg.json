@@ -1,0 +1,75 @@
+[
+ {
+  "lesson": "m15/diagnostics-abg",
+  "append": {
+   "section": "What is the nurse's job for an ABG?",
+   "field": "bullets",
+   "value": "<b>Before</b> a radial draw, do the modified Allen test: press both wrist arteries, then release the ulnar side. Color should return to the hand within about 10 seconds (cutoffs vary by facility). If it does not, choose another site."
+  },
+  "why": "Standard NCLEX step before a radial ABG was missing."
+ },
+ {
+  "id": "m15-x1-069",
+  "set": {
+   "guide": [
+    "diagnostics-abg|Common traps",
+    "diagnostics-abg|Worked case: M.L. is tiring out"
+   ],
+   "hl": [
+    "Not reassuring. The client is tiring and can't blow CO₂ off.",
+    "early in an attack, fast breathing lowers CO₂. A high CO₂ means she can no longer blow it off."
+   ]
+  },
+  "why": "Opened the compensation table and highlighted a COPD baseline ABG."
+ },
+ {
+  "id": "m15-011",
+  "set": {
+   "hl": [
+    "Uncompensated respiratory alkalosis. Fast breathing blew off CO₂, and bicarbonate is still normal. Treat the cause of the fast breathing.",
+    "CO₂ matches = respiratory."
+   ]
+  },
+  "why": "Highlight showed a respiratory acidosis example."
+ },
+ {
+  "id": "m15-013",
+  "set": {
+   "hl": [
+    "Dark nail polish or artificial nails: can block the light.",
+    "Poor circulation (cold hands, low blood pressure): weak or wrong signal.",
+    "Severe anemia: SpO₂ can look normal while total oxygen is low.",
+    "A client can have a normal SpO₂ while CO₂ is dangerously high."
+   ]
+  },
+  "why": "Highlight covered one of four correct options."
+ },
+ {
+  "id": "nur111-final-091",
+  "set": {
+   "guide": [
+    "diagnostics-abg|What is compensation?",
+    "diagnostics-abg|How do you read an ABG?"
+   ],
+   "hl": [
+    "Hyperventilation: anxiety, pain",
+    "CO₂ matches = respiratory."
+   ]
+  },
+  "why": "Highlight showed a respiratory acidosis example."
+ },
+ {
+  "id": "nur111-final-012",
+  "set": {
+   "note": "By the usual rule, pH 7.34 is still below 7.35, so on the NCLEX call this partially compensated respiratory acidosis. “Nearly compensated” here means the same thing."
+  },
+  "why": "Clarifies the wording of the key against the standard rule."
+ },
+ {
+  "id": "nur111-final-300",
+  "set": {
+   "note": "“Same direction” in the rationale means both values point to acid. With ROME, pH is down and PaCO2 is up: opposite directions, so the problem is respiratory."
+  },
+  "why": "The printed rationale seems to contradict ROME."
+ }
+]

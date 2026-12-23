@@ -7,6 +7,7 @@ import { cx, dayKey } from '../lib/util';
 import { useProgress } from '../store/progress';
 import { useApplyPrefs, usePrefs } from '../store/prefs';
 import { CommandPalette, useCommand } from './CommandPalette';
+import { GuidePanel } from './GuidePanel';
 import { Icon, type IconName } from './Icon';
 import { Toasts } from './ui';
 
@@ -111,7 +112,7 @@ function Sidebar({ isActive }: { isActive: (to: string) => boolean }) {
         {UNITS.map((u) => (
           <NavLink key={u.slug} to={`/learn/${u.slug}`} className={({ isActive: a }) => cx('side-link side-unit-link', a && 'active')}>
             <span>{u.label}</span>
-            {u.isNew && <span className="side-new">New</span>}
+            {u.isNew && <span className="side-new" title="New unit" aria-label="New" />}
           </NavLink>
         ))}
       </div>
@@ -201,6 +202,7 @@ export function Layout() {
           ))}
         </nav>
       )}
+      <GuidePanel />
       <CommandPalette />
       <Toasts />
     </div>

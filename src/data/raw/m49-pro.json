@@ -730,7 +730,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "id": "m49-pro-012",
    "bestAnswer": true
@@ -805,7 +805,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "id": "m49-pro-014",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "going on after consent is withdrawn",
+    "Any procedure done without consent is battery."
+   ]
   },
   {
    "topic": "law-torts-privacy",
@@ -1062,7 +1066,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "id": "m49-pro-022"
   },
@@ -1353,7 +1357,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "id": "m49-pro-030",
    "bestAnswer": true

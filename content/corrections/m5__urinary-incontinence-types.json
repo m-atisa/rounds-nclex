@@ -1,0 +1,118 @@
+[
+ {
+  "lesson": "m5/urinary-incontinence-types",
+  "find": "Do NOT limit fluids.",
+  "replace": "Do NOT limit fluids. The exception is a client with a fluid limit order, such as in heart failure or kidney disease.",
+  "why": "Safety exception was missing."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-types",
+  "find": "Options include Kegels, estrogen, a pessary",
+  "replace": "Options include Kegels, vaginal estrogen after menopause, a pessary",
+  "why": "Only vaginal estrogen helps; oral estrogen can worsen leaking."
+ },
+ {
+  "id": "m5x-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-073",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-076",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-078",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-071",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "urinary-incontinence-types|Common traps",
+    "urinary-incontinence-types|Stress vs. urge: strain or sudden urge?"
+   ],
+   "hl": [
+    "Urge: the client feels it coming but can't hold it. Reflex: no urge at all, usually with nerve damage.",
+    "It squeezes when it should rest, so the client cannot hold it once the urge hits."
+   ]
+  },
+  "why": "Guide opened the wrong type; the urge-vs-reflex row answers it. One-cue item, so D2."
+ },
+ {
+  "id": "m5-x2-066",
+  "set": {
+   "guide": [
+    "urinary-incontinence-types|Common traps",
+    "urinary-incontinence-types|What is urinary incontinence?"
+   ],
+   "hl": [
+    "New, sudden leaking with burning, fever, or confusion in an older adult points to an acute cause such as UTI. Report it.",
+    "Because UI is a symptom, the treatment depends on the cause."
+   ]
+  },
+  "why": "Points to the deciding row."
+ },
+ {
+  "id": "m5x-012",
+  "set": {
+   "guide": [
+    "urinary-incontinence-types|Common traps",
+    "urinary-incontinence-types|What is urinary incontinence?",
+    "urinary-assessment-diagnostics|How do you read a urinalysis?"
+   ],
+   "hl": [
+    "New, sudden leaking with burning, fever, or confusion in an older adult points to an acute cause such as UTI. Report it.",
+    "Because UI is a symptom, the treatment depends on the cause."
+   ]
+  },
+  "why": "Points to the deciding row."
+ },
+ {
+  "id": "m5x-003",
+  "set": {
+   "guide": [
+    "urinary-incontinence-types|Reflex, overflow, and functional types",
+    "urinary-incontinence-types|Common traps"
+   ],
+   "hl": [
+    "The bladder overfills and urine dribbles out.",
+    "Overflow has a firm, full bladder and constant dribbling. Scan and empty the bladder before using pads."
+   ]
+  },
+  "why": "Highlight missed the action."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-types",
+  "find": "Kegels, estrogen, pessary, urethral insert, surgery",
+  "replace": "Kegels, vaginal estrogen after menopause, pessary, urethral insert, surgery",
+  "why": "Cochrane CD001405 and USPSTF: vaginal estrogen may help; systemic estrogen worsens incontinence."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-types",
+  "find": "anticholinergic and estrogen medicines",
+  "replace": "anticholinergic medicines, vaginal estrogen after menopause",
+  "why": "Cochrane CD001405 and USPSTF: vaginal estrogen may help; systemic estrogen worsens incontinence."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-types",
+  "find": "to calm the detrusor, and estrogen.",
+  "replace": "to calm the detrusor, and vaginal estrogen after menopause.",
+  "why": "Cochrane CD001405 and USPSTF: vaginal estrogen may help; systemic estrogen worsens incontinence."
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "lesson": "m24/culture-foundations",
+  "find": "Examples include an herb that interacts with warfarin or skipping insulin during a fast.",
+  "replace": "Examples include an herb that interacts with a medicine, such as St. John’s wort with an antidepressant. Others are skipping insulin during a fast, or giving a child a stomach powder such as greta, which can contain lead. Tell the family about the risk and call the provider.",
+  "why": "cf-017 and cf-038 need these facts"
+ },
+ {
+  "lesson": "m24/culture-foundations",
+  "find": "Give a pill with warm tea instead of ice water.",
+  "replace": "Give a pill with warm tea instead of ice water. Ask if a protective amulet can be taped or pinned in place, per policy, during surgery.",
+  "why": "cf-012"
+ },
+ {
+  "lesson": "m24/culture-foundations",
+  "append": {
+   "section": "Acculturation, assimilation, and culture shock",
+   "field": "bullets",
+   "value": "<b>Safety comes first:</b> if a client hints at not wanting to live, ask directly about suicidal thoughts and a plan. Do this before teaching or referral."
+  },
+  "why": "cf-009 priority; not taught"
+ },
+ {
+  "lesson": "m24/culture-foundations",
+  "append": {
+   "section": "Acculturation, assimilation, and culture shock",
+   "field": "bullets",
+   "value": "<b>Stress can show up in the body:</b> headaches, poor sleep, and irritability may come from adapting. Speaking the home language is a strength, not a symptom."
+  },
+  "why": "cf-022"
+ },
+ {
+  "lesson": "m24/culture-foundations",
+  "append": {
+   "section": "Values and beliefs: the hidden part of culture",
+   "field": "bullets",
+   "value": "<b>Grief looks different across families.</b> Loud crying may be a way to honor the person who died. Offer a private room instead of asking the family to be quiet."
+  },
+  "why": "cf-013"
+ },
+ {
+  "id": "m24-cf-038",
+  "set": {
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan",
+    "culture-foundations|How we view other cultures: words to know"
+   ],
+   "hl": [
+    "giving a child a stomach powder such as greta, which can contain lead. Tell the family about the risk and call the provider."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cf-012",
+  "set": {
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan",
+    "culture-foundations|How we view other cultures: words to know"
+   ],
+   "hl": [
+    "Ask if a protective amulet can be taped or pinned in place, per policy, during surgery."
+   ]
+  },
+  "why": "GUIDE opened transmission channels"
+ },
+ {
+  "id": "m24-cf-009",
+  "set": {
+   "guide": [
+    "culture-foundations|Acculturation, assimilation, and culture shock"
+   ],
+   "hl": [
+    "if a client hints at not wanting to live, ask directly about suicidal thoughts and a plan. Do this before teaching or referral."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cf-022",
+  "set": {
+   "guide": [
+    "culture-foundations|Acculturation, assimilation, and culture shock"
+   ],
+   "hl": [
+    "headaches, poor sleep, and irritability may come from adapting. Speaking the home language is a strength, not a symptom.",
+    "Watch recent immigrants and refugees for poor sleep, sadness, worry, or isolation."
+   ]
+  },
+  "why": "covers every option"
+ },
+ {
+  "id": "m24-cf-013",
+  "set": {
+   "guide": [
+    "culture-foundations|Values and beliefs: the hidden part of culture"
+   ],
+   "hl": [
+    "Offer a private room instead of asking the family to be quiet."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cf-017",
+  "set": {
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan"
+   ],
+   "hl": [
+    "Prayer, a blessed cord on the wrist, or family foods that fit the diet.",
+    "such as St. John’s wort with an antidepressant",
+    "skipping insulin during a fast"
+   ]
+  },
+  "why": "covers the unsafe options"
+ },
+ {
+  "id": "m24-cf-007",
+  "set": {
+   "guide": [
+    "culture-foundations|Worked case: Mrs. Delgado, rest, and the family tea",
+    "culture-foundations|When belief systems clash with the care plan"
+   ],
+   "hl": [
+    "learn the tea’s ingredients. Ask the pharmacist to check them against her heart medicines."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cf-041",
+  "set": {
+   "guide": [
+    "culture-foundations|When belief systems clash with the care plan",
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Helpful or harmless: keep it. Prayer"
+   ]
+  },
+  "why": "one highlight was unrelated"
+ },
+ {
+  "id": "m24-cf-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "needs a choice among actions, not recall"
+ }
+]

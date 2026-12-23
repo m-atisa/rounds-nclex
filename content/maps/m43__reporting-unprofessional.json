@@ -1,0 +1,90 @@
+{
+ "center": "Reporting unsafe and unprofessional conduct",
+ "note": "Stop the harm, tell the supervisor, write the facts. Suspicion is enough.",
+ "branches": [
+  {
+   "title": "Why you must report",
+   "link": "is required by",
+   "kind": "concept",
+   "points": [
+    "Nurse practice acts and ethics codes require it",
+    "Covers anyone on the team, not only nurses",
+    "First loyalty is to client safety",
+    "Silence can lead to discipline for you"
+   ]
+  },
+  {
+   "title": "Impaired coworker",
+   "link": "is noticed by",
+   "kind": "sign",
+   "points": [
+    "Slurred speech, alcohol smell, tiny pupils, drowsiness",
+    "Drug wastes with no witness",
+    "Clients still in pain after charted doses",
+    "Deep grief can impair practice too"
+   ]
+  },
+  {
+   "title": "Boundaries and privacy",
+   "link": "is broken by",
+   "kind": "sign",
+   "points": [
+    "Whose need is being met?",
+    "Dating, gifts, secrets, private contact: violation",
+    "A post can identify a client without a name",
+    "Restraint to punish or for staff ease: abuse"
+   ]
+  },
+  {
+   "title": "What to do, in order",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Stop the harm and check the client",
+    "Tell the direct supervisor in private",
+    "Supervisor involved or ignores it: next level up",
+    "Write facts, not labels"
+   ]
+  },
+  {
+   "title": "Fair response to errors",
+   "link": "is judged by",
+   "kind": "teach",
+   "points": [
+    "Accidental slip: console and fix the system",
+    "Shortcut: coach",
+    "Knowing big risk: discipline",
+    "Drug theft, impairment, privacy breach: the board"
+   ]
+  },
+  {
+   "title": "Never do this",
+   "link": "is made worse by",
+   "kind": "danger",
+   "points": [
+    "Cosign a waste you did not see",
+    "Wait to collect proof",
+    "Promise secrecy or cover for someone",
+    "Let a supervisor replace your child abuse report"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Take the syringe away, then call the charge nurse"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "These are conduct issues for the board"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Loyalty to a coworker is not an excuse"
+  }
+ ],
+ "nclex": "Harm happening now: stop it first. Otherwise the supervisor comes first. Suspected child abuse: report it yourself to protective services."
+}

@@ -1,0 +1,84 @@
+{
+ "center": "Conversions, rounding, safe notation",
+ "note": "Get the units and the zeros right before you do any dose math.",
+ "branches": [
+  {
+   "title": "Metric steps",
+   "link": "move three places",
+   "kind": "concept",
+   "points": [
+    "1 g = 1,000 mg",
+    "1 mg = 1,000 mcg",
+    "Going to a smaller unit: multiply by 1,000"
+   ]
+  },
+  {
+   "title": "Pounds to kilograms",
+   "link": "divide by 2.2",
+   "kind": "action",
+   "points": [
+    "1 kg = 2.2 lb",
+    "Kilograms are a little less than half the pounds",
+    "Newborns: 16 oz of weight = 1 lb"
+   ]
+  },
+  {
+   "title": "Household and fluid volumes",
+   "link": "convert to mL",
+   "kind": "concept",
+   "points": [
+    "1 tsp = 5 mL and 1 tbsp = 15 mL",
+    "1 fluid oz = 30 mL",
+    "Urine: at least about 0.5 mL/kg/hr"
+   ]
+  },
+  {
+   "title": "24-hour clock",
+   "link": "write times in",
+   "kind": "action",
+   "points": [
+    "Afternoon and evening: add 12",
+    "12:30 AM is 0030; noon is 1200",
+    "Always use four digits"
+   ]
+  },
+  {
+   "title": "Rounding",
+   "link": "finish with",
+   "kind": "test",
+   "points": [
+    "Follow the question’s rounding rule first",
+    "Round only at the end",
+    "Under 1 mL: hundredths; over 1 mL: tenths"
+   ]
+  },
+  {
+   "title": "Dangerous notation",
+   "link": "avoid",
+   "kind": "danger",
+   "points": [
+    "Write 0.5 mg, never .5 mg",
+    "Write 5 mg, never 5.0 mg",
+    "Write “units,” never U"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "A lost decimal point means a tenfold error"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Do not round the weight early"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "label": "Urine output is judged by weight"
+  }
+ ],
+ "nclex": "Convert first, keep full numbers, round last, and use a leading zero but never a trailing zero."
+}

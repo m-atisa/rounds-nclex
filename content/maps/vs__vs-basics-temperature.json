@@ -1,0 +1,90 @@
+{
+ "center": "Vital signs and temperature",
+ "note": "A change from the client’s own baseline is often the first warning. The number is only step one.",
+ "branches": [
+  {
+   "title": "Four vital signs",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Temperature, pulse, respirations, blood pressure",
+    "Many units add oxygen level (SpO2)",
+    "First set is the baseline",
+    "Trend says more than one reading"
+   ]
+  },
+  {
+   "title": "When to check",
+   "link": "is scheduled by",
+   "kind": "action",
+   "points": [
+    "Order and protocol set the minimum",
+    "Check more often, never less",
+    "Before and after surgery and risky drugs",
+    "Any new symptom: check now"
+   ]
+  },
+  {
+   "title": "Who does what",
+   "link": "is shared by",
+   "kind": "action",
+   "points": [
+    "Aide measures stable clients and reports limits",
+    "RN interprets, assesses, decides, calls",
+    "Student reports every change",
+    "Abnormal value: go see the client"
+   ]
+  },
+  {
+   "title": "Normal and danger numbers",
+   "link": "is judged by",
+   "kind": "sign",
+   "points": [
+    "Normal oral: 36.4 to 37.5 °C",
+    "Fever: 38.0 °C (100.4 °F) or higher",
+    "Below 35 °C: hypothermia; warm and report",
+    "Record the site; trend one site"
+   ]
+  },
+  {
+   "title": "Watch closely",
+   "link": "is risky in",
+   "kind": "danger",
+   "points": [
+    "Under 3 months with fever: seen now",
+    "Older adult: new confusion may be infection",
+    "Call-if limit is a floor, not ceiling",
+    "Hot and confused: cool fast, get help"
+   ]
+  },
+  {
+   "title": "Convert the number",
+   "link": "is converted by",
+   "kind": "teach",
+   "points": [
+    "To °F: times 1.8, then add 32",
+    "To °C: subtract 32, then divide 1.8",
+    "37 °C is 98.6 °F",
+    "38 °C is 100.4 °F"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Small rises matter more in these clients"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "label": "The RN may add checks at any time"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "Convert first, then judge the value"
+  }
+ ],
+ "nclex": "A changed value means assess the client, compare with baseline, then report. Do not wait for the next scheduled check."
+}

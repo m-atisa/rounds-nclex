@@ -164,7 +164,14 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|Weight math: 1 kg equals 1 liter"
+   ],
+   "hl": [
+    "Daily weight is the best fluid measure.",
+    "So a fast change in weight is a change in fluid."
+   ]
   },
   {
    "id": "m6-fve-006",
@@ -676,7 +683,15 @@
    "focus": "Pathophysiology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|Common traps: look-alikes to tell apart",
+    "fe-volume-excess|Why fluid builds up: causes and mechanisms"
+   ],
+   "hl": [
+    "Mostly water kept, low sodium, little edema vs sodium and water kept, with edema",
+    "Sodium of 126 mEq/L with concentrated urine"
+   ]
   },
   {
    "id": "m6-fve-021",
@@ -774,7 +789,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|CVP: the right heart’s filling pressure",
+    "fe-volume-excess|Third spacing: a wet body with dry vessels"
+   ],
+   "hl": [
+    "Hypovolemia: bleeding, fluid loss, or fluid lost to a third space"
+   ]
   },
   {
    "id": "m6-fve-024",
@@ -811,7 +833,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "fe-volume-excess|CVP: the right heart’s filling pressure",
+    "fe-volume-excess|Measuring CVP and keeping the line safe"
+   ],
+   "hl": [
+    "Hypervolemia, or a weak pump (poor contractility, right heart failure)",
+    "High means too much volume or a weak right heart"
+   ]
   },
   {
    "id": "m6-fve-025",
@@ -945,7 +975,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|Who does what: weighing versus assessing",
+    "fe-volume-excess|Weight math: 1 kg equals 1 liter"
+   ],
+   "hl": [
+    "If the UAP reports a big gain, assess lungs, edema, and vital signs, then call the provider."
+   ]
   },
   {
    "id": "m6-fve-029",
@@ -976,7 +1013,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|Weight math: 1 kg equals 1 liter",
+    "fe-volume-excess|Labs go down, assessments go up"
+   ],
+   "hl": [
+    "a fast gain with trouble lying flat needs a call the same day."
+   ]
   },
   {
    "id": "m6-fve-030",
@@ -1158,7 +1202,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|First-do priorities: RESTRICT"
+   ],
+   "hl": [
+    "If the client gets dizzy after a diuretic, help them sit or lie down first, then check BP."
+   ]
   },
   {
    "id": "m6-fve-035",
@@ -1191,7 +1241,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|Why fluid builds up: causes and mechanisms",
+    "fe-volume-excess|Labs go down, assessments go up"
+   ],
+   "hl": [
+    "Before any bolus, listen to the lungs and check the neck veins."
+   ]
   },
   {
    "id": "m6-fve-036",
@@ -1286,7 +1343,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|Measuring CVP and keeping the line safe"
+   ],
+   "hl": [
+    "Relevel after every position change."
+   ]
   },
   {
    "id": "m6-fve-039",
@@ -1352,7 +1415,13 @@
    "focus": "Client Teaching",
    "difficulty": 1,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-excess|First-do priorities: RESTRICT"
+   ],
+   "hl": [
+    "Count anything liquid at room temperature: ice chips, gelatin, soup, and ice cream."
+   ]
   },
   {
    "id": "m6-fve-041",

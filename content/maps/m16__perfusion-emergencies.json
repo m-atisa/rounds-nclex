@@ -1,0 +1,90 @@
+{
+ "center": "Perfusion emergencies: brain, heart, pressure",
+ "note": "Spot the cluster of cues, then do the first safe action.",
+ "branches": [
+  {
+   "title": "Stroke signs",
+   "link": "can strike the",
+   "kind": "sign",
+   "points": [
+    "BE-FAST: balance, eyes, face, arm, speech, time",
+    "Right brain: left weakness, left neglect, impulsive",
+    "Left brain: right weakness, aphasia, cautious",
+    "TIA signs go away but still need care now"
+   ]
+  },
+  {
+   "title": "Heart failure signs",
+   "link": "can back up from",
+   "kind": "sign",
+   "points": [
+    "Left side backs into lungs: crackles, needs pillows, S3",
+    "Right side backs into body: neck veins, edema, weight",
+    "Low urine with crackles is pump failure, not dehydration",
+    "Chest pain at rest or lasting longer is unstable"
+   ]
+  },
+  {
+   "title": "Pressure crisis and shock",
+   "link": "show up as",
+   "kind": "danger",
+   "points": [
+    "Over about 180/120 plus organ damage is an emergency",
+    "Pink frothy sputum means fluid in the air sacs",
+    "Early shock: fast pulse, narrow pulse pressure, restless",
+    "Warm skin and slow pulse: spinal cord shock"
+   ]
+  },
+  {
+   "title": "Stroke first actions",
+   "link": "need fast",
+   "kind": "action",
+   "points": [
+    "Ask the time last known well",
+    "Check glucose; get CT before any clot drug",
+    "Nothing by mouth until a swallow screen is passed",
+    "Head up, suction, frequent neuro checks"
+   ]
+  },
+  {
+   "title": "Fluid overload actions",
+   "link": "need careful",
+   "kind": "action",
+   "points": [
+    "Sit upright with legs down; give oxygen",
+    "Give diuretics as prescribed; no fluid bolus",
+    "Weigh daily: same scale, same time",
+    "Better: weight down, crackles less, oxygen up"
+   ]
+  },
+  {
+   "title": "Pressure crisis actions",
+   "link": "need steady",
+   "kind": "action",
+   "points": [
+    "Notify the provider now",
+    "Lower BP slowly; a fast drop starves organs",
+    "Treat pain, full bladder, and low oxygen",
+    "Watch urine, neuro status, and lungs"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Sudden one-sided signs start the stroke clock"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Crackles and low oxygen mean sit up first"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "label": "Very high pressure can push fluid into the lungs"
+  }
+ ],
+ "nclex": "Cluster the cues before acting. Airway and breathing come first, sudden beats chronic, and organ damage, not the number, makes high BP an emergency."
+}

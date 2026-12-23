@@ -1,19 +1,16 @@
 import { AnimatePresence, motion } from 'motion/react';
-import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { MODULES, MODULE_BY_ID, QUESTIONS, QUESTION_BY_ID, topicTitle, isNewModule, modTag } from '../data';
-import type { Question, Response } from '../data/types';
+import type { Question } from '../data/types';
 import { CJMM_STEPS, FOCUS_AREAS, FORMATS, FORMAT_LABEL, FORMAT_SHORT, formatOf } from '../data/types';
 import { Icon } from '../components/Icon';
-import { CaseLayout } from '../components/question/Exhibit';
-import { QuestionBody, QuestionMeta } from '../components/question/QuestionView';
-import { Feedback, Hints } from '../components/question/Support';
+import { SingleQuestion } from '../components/question/SingleQuestion';
 import { Modal } from '../components/ui';
 import { statusOf, type QStatus } from '../lib/analytics';
-import { classify, isAnswered, scoreResponse } from '../lib/scoring';
-import { newItem } from '../lib/session';
 import { cx } from '../lib/util';
-import { useProgress, type SessionItem } from '../store/progress';
+import { useGuidePanel } from '../lib/guide';
+import { useProgress } from '../store/progress';
 import { stripTags } from './Results';
 
 const STATUS_LABEL: Record<QStatus, string> = {
@@ -36,6 +33,7 @@ export function Bank() {
   const [open, setOpenState] = useState<Question | null>(() => QUESTION_BY_ID[params.get('open') ?? ''] ?? null);
   const setOpen = (q: Question | null) => {
     setOpenState(q);
+    useGuidePanel.getState().close();
     const p = new URLSearchParams(params);
     if (q) p.set('open', q.id);
     else p.delete('open');
@@ -161,65 +159,5 @@ export function Bank() {
         {open && <SingleQuestion key={open.id} q={open} />}
       </Modal>
     </div>
-  );
-}
-
-/** Stand-alone practice of one question (used in the bank). */
-export function SingleQuestion({ q }: { q: Question }) {
-  const [item, setItem] = useState<SessionItem>(() => newItem(q));
-  const recordAttempt = useProgress((s) => s.recordAttempt);
-  const shownAt = useRef(performance.now());
-  const answered = isAnswered(item.response);
-  const sc = item.locked ? scoreResponse(q, item.response) : null;
-
-  const check = () => {
-    const ms = performance.now() - shownAt.current;
-    const s = scoreResponse(q, item.response);
-    setItem((it) => ({ ...it, locked: true, ms }));
-    recordAttempt(q.id, {
-      t: Date.now(),
-      score: s.score,
-      correct: s.correct,
-      ms,
-      hints: item.hints.length,
-      mode: 'practice',
-      mastery: classify({ q, answered: true, correct: s.correct, ms, hints: item.hints.length }),
-    });
-  };
-
-  return (
-    <CaseLayout q={q}>
-    <div className="q-card" style={{ ['--mc' as string]: MODULE_BY_ID[q.moduleId]?.color }}>
-      <QuestionMeta q={q} />
-      <QuestionBody
-        q={q}
-        response={item.response}
-        perm={item.perm}
-        revealed={item.locked}
-        locked={item.locked}
-        onChange={(r: Response) => setItem((it) => ({ ...it, response: r }))}
-      />
-      {!item.locked && <Hints q={q} used={item.hints} onUse={(k) => setItem((it) => ({ ...it, hints: [...it.hints, k] }))} />}
-      {sc && <Feedback q={q} score={sc} />}
-      <div className="quiz-actions">
-        <div className="spacer" />
-        {!item.locked ? (
-          <button className="btn btn-primary" onClick={check} disabled={!answered}>
-            Check answer <Icon name="check" />
-          </button>
-        ) : (
-          <button
-            className="btn"
-            onClick={() => {
-              setItem(newItem(q));
-              shownAt.current = performance.now();
-            }}
-          >
-            <Icon name="refresh" /> Try again
-          </button>
-        )}
-      </div>
-    </div>
-    </CaseLayout>
   );
 }

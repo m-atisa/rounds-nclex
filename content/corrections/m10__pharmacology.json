@@ -1,0 +1,247 @@
+[
+ {
+  "lesson": "m10/pharmacology",
+  "find": "It starts with vomiting, lethargy, and confusion, and can injure the brain and liver.",
+  "replace": "It starts with vomiting, lethargy, and confusion, and can injure the brain and liver. Send the child for emergency care now.",
+  "why": "m10-x3-004 needs the action beside the signs."
+ },
+ {
+  "lesson": "m10/pharmacology",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Missed dose:</b> take it when you remember that day. If it is almost time for the next dose, skip the missed one. Never double up.",
+   "section": "What should clients on steroids learn?"
+  },
+  "why": "m10-041 tests doubling; it was not taught."
+ },
+ {
+  "lesson": "m10/pharmacology",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Vomiting or NPO?</b> The body still needs the steroid. Call the provider, who can order it by another route, such as IV.",
+   "section": "What should clients on steroids learn?"
+  },
+  "why": "m10-x3-001 turns on a missed steroid in an NPO client; it was not taught."
+ },
+ {
+  "id": "m10-017",
+  "set": {
+   "guide": [
+    "pharmacology|Common traps: look-alikes to tell apart",
+    "pharmacology|What are the risks of NSAIDs?"
+   ],
+   "hl": [
+    "Black, sticky stools on an NSAID mean a GI bleed. Hold and report.",
+    "Irritation, ulcers, bleeding: black tarry stools, coffee-ground vomit, fatigue, dizziness"
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10-029",
+  "set": {
+   "guide": [
+    "pharmacology|What are the risks of NSAIDs?"
+   ],
+   "hl": [
+    "Take with food or milk. Avoid alcohol. Report dark stools right away.",
+    "Stay hydrated. Report less urine or new swelling.",
+    "Never take two NSAIDs together"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-030",
+  "set": {
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?"
+   ],
+   "hl": [
+    "Steroids are the strongest anti-inflammatories: sugar goes up, potassium goes down, bones thin, and infection hides.",
+    "Fever and redness may be blunted."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-041",
+  "set": {
+   "guide": [
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "Take in the morning with food",
+    "Always taper as prescribed.",
+    "Check glucose as directed, protect bones, and report small signs of infection.",
+    "Never double up."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-007",
+  "set": {
+   "guide": [
+    "pharmacology|Common traps: look-alikes to tell apart",
+    "pharmacology|What are the risks of NSAIDs?"
+   ],
+   "hl": [
+    "Black, sticky stools on an NSAID mean a GI bleed. Hold and report.",
+    "Then the nurse prevents falls and trends hemoglobin, vital signs, and orthostatic BP as ordered."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-036",
+  "set": {
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?"
+   ],
+   "hl": [
+    "Fever and redness may be blunted. Avoid sick people. Report small changes, like more pain or low-grade fever."
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10-x3-001",
+  "set": {
+   "guide": [
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "The body still needs the steroid. Call the provider, who can order it by another route, such as IV.",
+    "weakness, dizziness, and low BP. Report these signs right away."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-002",
+  "set": {
+   "guide": [
+    "pharmacology|How is acetaminophen different?"
+   ],
+   "hl": [
+    "The limit is lower with regular alcohol use or liver disease",
+    "Teach clients to count the acetaminophen hidden in combination cold and pain products."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-004",
+  "set": {
+   "guide": [
+    "pharmacology|What must you know about aspirin?"
+   ],
+   "hl": [
+    "It starts with vomiting, lethargy, and confusion, and can injure the brain and liver. Send the child for emergency care now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-014",
+  "set": {
+   "guide": [
+    "pharmacology|How is acetaminophen different?"
+   ],
+   "hl": [
+    "It will not bring down swelling.",
+    "Healthy adults take no more than 4 g/day",
+    "The limit is lower with regular alcohol use or liver disease",
+    "Teach clients to count the acetaminophen hidden in combination cold and pain products."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-017",
+  "set": {
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?",
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "Avoid sick people. Report small changes, like more pain or low-grade fever.",
+    "Calcium, vitamin D, and weight-bearing exercise as prescribed.",
+    "Never skip doses or stop suddenly."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-018",
+  "set": {
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?",
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "Check glucose more often. Clients with diabetes may need more insulin.",
+    "Monitor potassium (normal about 3.5–5.0 mEq/L).",
+    "in the morning with food"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-016",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: no aspirin in a viral illness."
+ },
+ {
+  "id": "m10-017",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught action."
+ },
+ {
+  "id": "m10d-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught table."
+ },
+ {
+  "id": "m10-x3-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m10-x3-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recognizes one drug effect."
+ },
+ {
+  "id": "m10-x3-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught contraindications."
+ },
+ {
+  "id": "m10-x3-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught table."
+ },
+ {
+  "id": "m10-x3-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught table."
+ }
+]

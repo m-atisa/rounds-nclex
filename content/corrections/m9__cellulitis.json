@@ -1,0 +1,129 @@
+[
+ {
+  "lesson": "m9/cellulitis",
+  "find": "Ask about water exposure.",
+  "replace": "Ask about water exposure. A cut made in a lake, river, or sea can carry germs that the usual strep and staph drugs do not cover, so tell the provider.",
+  "why": "Q039 needs the reason"
+ },
+ {
+  "lesson": "m9/cellulitis",
+  "append": {
+   "section": "Recognize it: assessment and marking the border",
+   "field": "bullets",
+   "value": "<b>Signs the antibiotic is working:</b> by about 48 hours, the red area is shrinking inside the first line and the fever is gone. Less pain after a pain pill does not prove this."
+  },
+  "why": "Q023 asks for best evidence; not taught"
+ },
+ {
+  "lesson": "m9/cellulitis",
+  "append": {
+   "section": "Which germ? Strep, staph, and MRSA",
+   "field": "bullets",
+   "value": "<b>Stop MRSA spread at home and in sports:</b> cover the wound, wash hands after touching the bandage, never squeeze it, do not share towels, razors, or gear, and clean shared equipment. Return to contact sports only when cleared."
+  },
+  "why": "Q026 tests these; only partly taught"
+ },
+ {
+  "lesson": "m9/cellulitis",
+  "find": "Start teaching early, not on discharge day.",
+  "replace": "Start teaching early, not on discharge day. Use <b>teach-back</b>: have the client repeat the plan in their own words, through a trained interpreter if needed.",
+  "why": "Q037 keys teach-back"
+ },
+ {
+  "id": "m9-cel-004",
+  "set": {
+   "guide": [
+    "cellulitis|Red flags: when cellulitis is spreading",
+    "cellulitis|Recognize it: assessment and marking the border"
+   ],
+   "hl": [
+    "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher"
+   ]
+  },
+  "why": "sepsis cues decide the item"
+ },
+ {
+  "id": "m9-cel-023",
+  "set": {
+   "guide": [
+    "cellulitis|Recognize it: assessment and marking the border",
+    "cellulitis|Treatment: antibiotics, drainage, elevation, and comfort"
+   ],
+   "hl": [
+    "by about 48 hours, the red area is shrinking inside the first line and the fever is gone"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cel-026",
+  "set": {
+   "guide": [
+    "cellulitis|Which germ? Strep, staph, and MRSA"
+   ],
+   "hl": [
+    "cover the wound, wash hands after touching the bandage, never squeeze it, do not share towels, razors, or gear"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cel-029",
+  "set": {
+   "guide": [
+    "cellulitis|Red flags: when cellulitis is spreading",
+    "cellulitis|Recognize it: assessment and marking the border"
+   ],
+   "hl": [
+    "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher"
+   ]
+  },
+  "why": "red flags table decides"
+ },
+ {
+  "id": "m9-cel-037",
+  "set": {
+   "guide": [
+    "cellulitis|Nursing priorities and self-care teaching",
+    "cellulitis|Worked case: Ms. Gonzalez with leg cellulitis"
+   ],
+   "hl": [
+    "have the client repeat the plan in their own words, through a trained interpreter if needed"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cel-039",
+  "set": {
+   "guide": [
+    "cellulitis|Recognize it: assessment and marking the border"
+   ],
+   "hl": [
+    "A cut made in a lake, river, or sea can carry germs that the usual strep and staph drugs do not cover"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cel-042",
+  "set": {
+   "guide": [
+    "cellulitis|What cellulitis is and how it starts",
+    "cellulitis|Treatment: antibiotics, drainage, elevation, and comfort"
+   ],
+   "hl": [
+    "Usually the immune system keeps the infection in one place.",
+    "Germs can then spread through the lymph channels and into the blood."
+   ]
+  },
+  "why": "local vs systemic is taught in part 0"
+ },
+ {
+  "id": "m9-cel-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies culture-before-antibiotic order in a client situation"
+ }
+]

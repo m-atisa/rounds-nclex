@@ -129,7 +129,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -169,7 +169,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "safety-systems|Latex and chemical safety"
+   ],
+   "hl": [
+    "Flag the allergy on the chart and ID band, per policy.",
+    "Use latex-free, powder-free gloves and supplies.",
+    "Tell the surgical, lab, and imaging teams before any procedure.",
+    "Keep anaphylaxis drugs and airway equipment ready.",
+    "ask for the first case of the day"
+   ]
   },
   {
    "id": "m51-ss-006",
@@ -200,7 +210,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-safety|Hazardous drugs, chemicals, and latex",
+    "safety-systems|Latex and chemical safety"
+   ],
+   "hl": [
+    "flush eyes for at least 15 minutes. Then report.",
+    "Each hazardous chemical has a Safety Data Sheet (SDS) with hazards, PPE, and first aid."
+   ]
   },
   {
    "id": "m51-ss-007",
@@ -333,7 +351,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-systems|Preventing falls, and responding to one",
+    "safety-systems|Worked case: Mrs. Hale wants to walk alone"
+   ],
+   "hl": [
+    "Teach: “Call, don’t fall,” and explain the specific risk.",
+    "no falls, she calls for help"
+   ]
   },
   {
    "id": "m51-ss-011",
@@ -364,7 +390,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-systems|Restraints: the last resort"
+   ],
+   "hl": [
+    "Treat the cause, such as pain, a full bladder, hypoxia, or delirium.",
+    "hide IV lines, or involve family."
+   ]
   },
   {
    "id": "m51-ss-012",
@@ -403,7 +436,16 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "safety-systems|Restraints: the last resort"
+   ],
+   "hl": [
+    "tie a quick-release knot to the bed frame, not the rail.",
+    "Monitor circulation, skin, and breathing often per policy.",
+    "Release at least every 2 hours for movement, toileting, and fluids.",
+    "Document the reason, alternatives tried, checks, and response."
+   ]
   },
   {
    "id": "m51-ss-013",
@@ -432,7 +474,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
    "bestAnswer": true
   },
@@ -595,7 +637,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "safety-systems|Fire and oxygen safety: RACE and PASS"
+   ],
+   "hl": [
+    "Use water-based, not petroleum, lip and skin products.",
+    "no smoking, candles, or flames.",
+    "Teach the client not to change the flow without an order",
+    "keep smoke alarms working."
+   ]
   },
   {
    "id": "m51-ss-019",
@@ -792,7 +843,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-systems|Speaking up and reporting errors"
+   ],
+   "hl": [
+    "assess the client and notify the provider.",
+    "Be honest, follow the disclosure policy, and file an incident report."
+   ]
   },
   {
    "id": "m51-ss-025",
@@ -955,7 +1013,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -987,7 +1045,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-systems|Joint Commission goals: NPSGs become NPGs"
+   ],
+   "hl": [
+    "check the client first, every time. Then fix the cause, such as a loose probe."
+   ]
   },
   {
    "id": "m51-ss-031",
@@ -1020,7 +1084,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Assessment step 1: interview and observation",
+    "safety-systems|Joint Commission goals: NPSGs become NPGs"
+   ],
+   "hl": [
+    "Take any yes seriously right away. Stay with the client",
+    "remove risky objects; 1:1 watch if high risk"
+   ]
   },
   {
    "id": "m51-ss-032",
@@ -1184,7 +1256,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-systems|SBAR, handoffs, and read-back"
+   ],
+   "hl": [
+    "Stay with the client and call the rapid response team. Do not wait for a callback."
+   ]
   },
   {
    "id": "m51-ss-037",
@@ -1297,7 +1375,7 @@
    "id": "m51-ss-040",
    "topic": "safety-systems",
    "type": "sata",
-   "stem": "A client has third-degree burns over more than half of the body. Which nursing actions promote the client’s safety and comfort during care? Select all that apply.",
+   "stem": "A client has full-thickness (third-degree) burns over more than half of the body. Which nursing actions promote the client’s safety and comfort during care? Select all that apply.",
    "options": [
     "Give the prescribed analgesic so it takes effect before wound care begins",
     "Place pillows under the client’s knees for comfort",
@@ -1324,7 +1402,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation"
   },
   {

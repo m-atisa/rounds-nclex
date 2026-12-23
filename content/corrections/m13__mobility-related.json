@@ -1,0 +1,274 @@
+[
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Aging, genetics, and disorders with inherited risk",
+   "field": "bullets",
+   "value": "Pavlik harness: leave the straps as set, put the diaper under them, check the skin daily, and skip lotion and powder."
+  },
+  "why": "mr-017 tests this; it was only in a self-check."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Muscular dystrophy: muscles that weaken over time",
+   "field": "bullets",
+   "value": "Carrier mother, father not affected: each son has a 50 percent chance of the disease, and each daughter has a 50 percent chance of being a carrier."
+  },
+  "why": "mr-002 tests this; it was only in a self-check."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Muscular dystrophy: muscles that weaken over time",
+   "field": "bullets",
+   "value": "Low-impact activity such as swimming helps. Heavy weight training harms weak muscle."
+  },
+  "why": "mr-003 tests this."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Muscular dystrophy: muscles that weaken over time",
+   "field": "bullets",
+   "value": "Fainting or near fainting in myotonic MD, or palpitations or swelling in a carrier, may mean heart disease. Report it."
+  },
+  "why": "mr-005 and mr-042 test this."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Marfan syndrome: watch the aorta",
+   "field": "bullets",
+   "value": "Collapsed lung: sudden sharp pain on one side with no breath sounds there. Aortic tear: ripping pain that goes through to the back."
+  },
+  "why": "mr-009 asks learners to tell these apart."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Mr. Hayes: reading the cues of sciatica",
+   "field": "bullets",
+   "value": "NSAIDs such as ibuprofen can raise blood pressure and strain the kidneys. Tell the provider about a high reading in a client who takes them daily."
+  },
+  "why": "mr-026 tests this link."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Canes, walkers, and crutches: fit and teach",
+   "field": "bullets",
+   "value": "Other crutch gaits: two-point and four-point need some weight on both legs. Swing-through needs strong arms and is used when both legs are weak or paralyzed."
+  },
+  "why": "mr-038 compares the gaits; only three-point was taught."
+ },
+ {
+  "lesson": "m13/mobility-related",
+  "append": {
+   "section": "Lifespan safety from infancy to older age",
+   "field": "bullets",
+   "value": "Crawling babies: anchor furniture and TVs to the wall, stay within arm’s reach in the bath, and use a crib for sleep, never an adult bed with pillows."
+  },
+  "why": "mr-040 tests these points."
+ },
+ {
+  "id": "m13-mr-002",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one inheritance rule."
+ },
+ {
+  "id": "m13-mr-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m13-mr-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m13-mr-002",
+  "set": {
+   "hl": [
+    "each daughter has a 50 percent chance of being a carrier.",
+    "Offer genetic counseling."
+   ]
+  },
+  "why": "Highlights the odds."
+ },
+ {
+  "id": "m13-mr-003",
+  "set": {
+   "guide": [
+    "mobility-related|Muscular dystrophy: muscles that weaken over time"
+   ],
+   "hl": [
+    "Keep function: daily stretching and night splints to prevent contractures. Avoid long bed rest.",
+    "Protect breathing and the heart: cough exercises, prompt care of chest infections, and regular heart checks.",
+    "Low-impact activity such as swimming helps. Heavy weight training harms weak muscle."
+   ]
+  },
+  "why": "Removes the Marfan section; covers exercise."
+ },
+ {
+  "id": "m13-mr-005",
+  "set": {
+   "hl": [
+    "Heart rhythm problems and cataracts are common.",
+    "Fainting or near fainting in myotonic MD"
+   ]
+  },
+  "why": "Highlights the priority cue."
+ },
+ {
+  "id": "m13-mr-009",
+  "set": {
+   "hl": [
+    "Collapsed lung: sudden sharp pain on one side with no breath sounds there. Aortic tear: ripping pain that goes through to the back."
+   ]
+  },
+  "why": "Highlights the comparison."
+ },
+ {
+  "id": "m13-mr-012",
+  "set": {
+   "hl": [
+    "Most clients keep their thinking and memory. Some develop changes in thinking or behavior, so watch for them."
+   ]
+  },
+  "why": "The old highlight was only the definition."
+ },
+ {
+  "id": "m13-mr-013",
+  "set": {
+   "hl": [
+    "Planning: talk about advance directives and goals of care early.",
+    "Early talks let the client decide while speech and strength allow"
+   ]
+  },
+  "why": "Drops the definition line."
+ },
+ {
+  "id": "m13-mr-017",
+  "set": {
+   "hl": [
+    "Pavlik harness: leave the straps as set, put the diaper under them, check the skin daily, and skip lotion and powder."
+   ]
+  },
+  "why": "Highlights harness care."
+ },
+ {
+  "id": "m13-mr-022",
+  "set": {
+   "hl": [
+    "Most sciatica improves in weeks. MRI is used when symptoms persist, surgery or an injection is planned, or red flags appear"
+   ]
+  },
+  "why": "Highlights the timing rule."
+ },
+ {
+  "id": "m13-mr-025",
+  "set": {
+   "guide": [
+    "mobility-related|Worked case: Mr. Hayes goes back to work"
+   ],
+   "hl": [
+    "Lie on his back with pillows under bent knees, or on his side with a pillow between the knees."
+   ]
+  },
+  "why": "Removes an unrelated section."
+ },
+ {
+  "id": "m13-mr-026",
+  "set": {
+   "hl": [
+    "A reading of 138/84 falls in the stage 1 hypertension range.",
+    "NSAIDs such as ibuprofen can raise blood pressure and strain the kidneys."
+   ]
+  },
+  "why": "Adds the drug link."
+ },
+ {
+  "id": "m13-mr-027",
+  "set": {
+   "hl": [
+    "Asking does not plant the idea. If the risk is real, stay with the client and start suicide precautions.",
+    "ask directly about suicide"
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m13-mr-030",
+  "set": {
+   "guide": [
+    "mobility-related|Six concepts linked to mobility"
+   ],
+   "hl": [
+    "Teach clients to alternate activity with rest.",
+    "Weaker muscles tire faster, and fatigue lowers balance and control."
+   ]
+  },
+  "why": "Removes an unrelated section."
+ },
+ {
+  "id": "m13-mr-033",
+  "set": {
+   "guide": [
+    "mobility-related|Team care and discharge teaching",
+    "mobility-alterations|Fractures and hip fractures: immobilize, then watch closely"
+   ],
+   "hl": [
+    "Weight-bearing and activity limits",
+    "Care of splints, braces, or casts",
+    "Never push objects inside."
+   ]
+  },
+  "why": "Adds cast care."
+ },
+ {
+  "id": "m13-mr-037",
+  "set": {
+   "hl": [
+    "Pads 2 to 3 finger widths below the armpit. Weight on the hands, not the armpits, to prevent nerve damage."
+   ]
+  },
+  "why": "Highlights the deciding cell."
+ },
+ {
+  "id": "m13-mr-038",
+  "set": {
+   "hl": [
+    "Three-point gait for one injured leg: both crutches and the injured leg forward, then the strong leg.",
+    "two-point and four-point need some weight on both legs."
+   ]
+  },
+  "why": "Covers the other gaits."
+ },
+ {
+  "id": "m13-mr-040",
+  "set": {
+   "hl": [
+    "Infants: stair gates, a car seat every ride, and no baby walkers on wheels.",
+    "anchor furniture and TVs to the wall, stay within arm’s reach in the bath, and use a crib for sleep"
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m13-mr-042",
+  "set": {
+   "hl": [
+    "Family: carrier mothers need heart checks too.",
+    "palpitations or swelling in a carrier, may mean heart disease"
+   ]
+  },
+  "why": "Drops the child’s care line."
+ }
+]

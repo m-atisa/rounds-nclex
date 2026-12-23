@@ -98,7 +98,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "When needs compete, start at the base. Trouble breathing beats loneliness.",
+    "Pain is a physiologic need, but an airway or breathing problem still comes first."
+   ]
   },
   {
    "id": "m3-cf-004",
@@ -264,7 +268,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-foundations|Culture, bias, and pain disparities",
+    "comfort-foundations|Comfort: Kolcaba’s definition and five domains"
+   ],
+   "hl": [
+    "explain why first. Then ask the client how to handle it.",
+    "Respect sacred items such as a pendant. Ask before moving one."
+   ]
   },
   {
    "id": "m3-cf-009",
@@ -331,7 +343,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -537,7 +549,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Use a withdrawal scale and notify the provider.",
+    "Alcohol or sedative withdrawal can cause seizures or delirium tremens."
+   ]
   },
   {
    "id": "m3-cf-017",
@@ -707,7 +723,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "guide": [
+    "comfort-foundations|Normal presentation: baseline, discomfort, and coping",
+    "comfort-foundations|Comfort: Kolcaba’s definition and five domains"
+   ],
+   "hl": [
+    "But a client can feel discomfort with no physical pain. Worry, loneliness, or a cold room all count."
+   ]
   },
   {
    "id": "m3-cf-022",
@@ -736,9 +759,12 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "When needs compete, start at the base. Trouble breathing beats loneliness."
+   ]
   },
   {
    "id": "m3-cf-023",
@@ -806,7 +832,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "Alcohol or drug use",
+    "Eating or drinking too much",
+    "Compulsive habits: nail biting, skin picking, hair pulling"
+   ]
   },
   {
    "id": "m3-cf-025",
@@ -837,7 +868,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-foundations|Normal presentation: baseline, discomfort, and coping"
+   ],
+   "hl": [
+    "Alcohol is risky with opioids, sedatives, or acetaminophen.",
+    "Notice them without judging, and steer the client toward healthy ones."
+   ]
   },
   {
    "id": "m3-cf-026",
@@ -972,7 +1010,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-foundations|Physiology: SNS cues and the normal-vitals trap"
+   ],
+   "hl": [
+    "Stay, check vital signs and oxygen, and call for help."
+   ]
   },
   {
    "id": "m3-cf-030",
@@ -1100,7 +1144,11 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Some cultures expect loud, open expression.",
+    "Neither tells you how much it hurts. Never guess from a client’s background. Always ask the individual."
+   ]
   },
   {
    "id": "m3-cf-034",
@@ -1198,7 +1246,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-foundations|Normal presentation: baseline, discomfort, and coping",
+    "comfort-foundations|Comfort: Kolcaba’s definition and five domains"
+   ],
+   "hl": [
+    "use the client’s own words first. Vital signs only support them."
+   ]
   },
   {
    "id": "m3-cf-037",
@@ -1227,7 +1282,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Prioritization",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
    "bestAnswer": true
   },
@@ -1394,7 +1449,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "meet physiologic and safety needs before love, esteem, and self-actualization",
+    "Physical pain belongs here too."
+   ]
   }
  ]
 }

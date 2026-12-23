@@ -1,0 +1,90 @@
+{
+ "center": "Normal cognition and how to assess it",
+ "note": "Compare with baseline. Knowing the date does not prove safe thinking.",
+ "branches": [
+  {
+   "title": "What cognition is",
+   "link": "is made of",
+   "kind": "concept",
+   "points": [
+    "Perception, attention, memory, language",
+    "Executive function: plan, order, stop unsafe acts",
+    "Memory: sensory, short-term, long-term",
+    "Cerebellum: coordination and balance"
+   ]
+  },
+  {
+   "title": "When a skill fails",
+   "link": "shows trouble as",
+   "kind": "sign",
+   "points": [
+    "Anomia: cannot name an object",
+    "Aphasia: cannot use or understand language",
+    "Apraxia: normal strength, cannot do the act",
+    "Ataxia: poor balance or coordination"
+   ]
+  },
+  {
+   "title": "Baseline and screening",
+   "link": "is checked with",
+   "kind": "test",
+   "points": [
+    "Ask: usual, what changed, how fast",
+    "MMSE and MoCA flag; they do not diagnose",
+    "Follow the exact tool; chart the limits",
+    "Normal score does not prove safe at home"
+   ]
+  },
+  {
+   "title": "Fix access first",
+   "link": "can look worse with",
+   "kind": "cause",
+   "points": [
+    "Hearing aids and glasses on",
+    "Qualified interpreter, never a child",
+    "Treat pain, fatigue, distress",
+    "Quiet room, then retest"
+   ]
+  },
+  {
+   "title": "Sudden change",
+   "link": "is an emergency if",
+   "kind": "danger",
+   "points": [
+    "ABCs, vital signs, oxygen, neuro exam",
+    "On insulin, sweaty, confused: check glucose",
+    "Word trouble plus weakness: stroke alert",
+    "Never finish the screen first"
+   ]
+  },
+  {
+   "title": "Support strengths",
+   "link": "is protected by",
+   "kind": "teach",
+   "points": [
+    "Least help that keeps the client safe",
+    "One step at a time; watch the real task",
+    "AP: sensory aids, vital signs, report changes",
+    "RN: assess, interpret, teach, evaluate"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 2,
+   "label": "poor access makes a score wrong"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "a new change from baseline is urgent"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "name the skill, then fit the help"
+  }
+ ],
+ "nclex": "Sudden change: assess the body first. Stable client: fix hearing, vision, pain, and language, then retest."
+}

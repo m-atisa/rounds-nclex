@@ -220,7 +220,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "topic": "cultural-competence",
    "bestAnswer": true
@@ -254,7 +254,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|The LEARN model for cross-cultural talks"
+   ],
+   "hl": [
+    "Use the steps in order.",
+    "the differences and likenesses between the two views"
+   ]
   },
   {
    "id": "m24-cc-009",
@@ -562,7 +569,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|Language access: federal law and North Carolina"
+   ],
+   "hl": [
+    "treat first. An adult relative may help briefly while you connect a phone or video interpreter."
+   ]
   },
   {
    "id": "m24-cc-018",
@@ -687,10 +700,17 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|Implementation and evaluation",
+    "cultural-competence|Using an interpreter well"
+   ],
+   "hl": [
+    "The client explains the diagnosis and treatment plan in their own words."
+   ]
   },
   {
    "id": "m24-cc-022",
@@ -728,7 +748,16 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "guide": [
+    "cultural-competence|Using an interpreter well",
+    "cultural-competence|Diagnosis and planning with the client"
+   ],
+   "hl": [
+    "use a version prepared by a qualified translator.",
+    "Use teach-back.",
+    "the interpreter’s name or ID number and the language used"
+   ]
   },
   {
    "id": "m24-cc-023",
@@ -793,7 +822,13 @@
    "focus": "Client Teaching",
    "difficulty": 1,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "guide": [
+    "cultural-competence|Language access: federal law and North Carolina"
+   ],
+   "hl": [
+    "One is to protect the client’s privacy. The other is to guard against errors and misunderstanding."
+   ]
   },
   {
    "id": "m24-cc-025",
@@ -919,7 +954,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|Assessment: ask, don’t assume"
+   ],
+   "hl": [
+    "If the INR is high or there are new bruises, check for other bleeding and report both facts."
+   ]
   },
   {
    "id": "m24-cc-029",
@@ -989,7 +1030,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|Assessment: ask, don’t assume"
+   ],
+   "hl": [
+    "High glucose with nausea and thirst may mean diabetic ketoacidosis (DKA). Assess and call the provider now."
+   ]
   },
   {
    "id": "m24-cc-031",
@@ -1119,7 +1166,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|Implementation and evaluation"
+   ],
+   "hl": [
+    "Raise the head of the bed, give oxygen, and call the rapid response team."
+   ]
   },
   {
    "id": "m24-cc-035",
@@ -1149,10 +1202,17 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-competence|Implementation and evaluation",
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Warm-water perineal care and frequent pad changes meet the safety need without a shower."
+   ]
   },
   {
    "id": "m24-cc-036",
@@ -1213,7 +1273,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "topic": "cultural-competence",
    "bestAnswer": true

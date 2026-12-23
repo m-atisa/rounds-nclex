@@ -1,0 +1,90 @@
+{
+ "center": "How body fluid moves",
+ "note": "Pressure pushes, water follows sodium, particles spread out, and pumps use energy.",
+ "branches": [
+  {
+   "title": "Filtration",
+   "link": "pushes fluid by",
+   "kind": "concept",
+   "points": [
+    "Blood pressure pushes fluid out of tiny vessels",
+    "Happens at the artery end",
+    "Albumin pulls fluid back at the vein end",
+    "Lymph vessels carry away what is left"
+   ]
+  },
+  {
+   "title": "Osmosis and diffusion",
+   "link": "moves passively by",
+   "kind": "concept",
+   "points": [
+    "Osmosis: water moves toward more dissolved particles",
+    "Water follows sodium",
+    "Diffusion: particles spread from high to low",
+    "Oxygen enters blood by diffusion; no energy needed"
+   ]
+  },
+  {
+   "title": "The sodium-potassium pump",
+   "link": "moves uphill by",
+   "kind": "concept",
+   "points": [
+    "Uses energy to push sodium out, potassium in",
+    "Magnesium switches it on; replace magnesium first",
+    "Broken cells spill potassium and phosphate into blood",
+    "Damaged blood sample: falsely high potassium"
+   ]
+  },
+  {
+   "title": "Why swelling happens",
+   "link": "goes wrong as",
+   "kind": "cause",
+   "points": [
+    "Pressure up: heart failure",
+    "Albumin down: poor diet, liver disease",
+    "Lymph lost: no BP or needles in that arm",
+    "Bedbound: check the lower back"
+   ]
+  },
+  {
+   "title": "Swell or shrink",
+   "link": "shifts water when",
+   "kind": "danger",
+   "points": [
+    "Dilute fluid: cells swell",
+    "Concentrated fluid: cells shrink",
+    "Matching fluid: no major shift",
+    "New confusion on free water: slow it, report"
+   ]
+  },
+  {
+   "title": "What the nurse does",
+   "link": "is managed by",
+   "kind": "action",
+   "points": [
+    "Crackles or low oxygen: slow IV, sit up, call",
+    "Only 0.9% saline with blood",
+    "Never push IV potassium",
+    "Low BP with low albumin: report first"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Swelling starts when push and pull are out of balance"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Water direction decides whether cells swell or shrink"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "High potassium after cell damage: check heart rhythm"
+  }
+ ],
+ "nclex": "Name what moves and which way. Then treat the effect that threatens breathing or circulation first."
+}

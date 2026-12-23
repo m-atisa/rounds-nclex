@@ -1,0 +1,360 @@
+[
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "How do I prepare for a call?",
+   "field": "bullets",
+   "value": "An aide reports a worrying number? If the client is awake and stable, go assess and recheck it yourself, then call."
+  },
+  "why": "x2-014 tests this."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "How do I prepare for a call?",
+   "field": "bullets",
+   "value": "Several things to report in one call? Say the most urgent first. Example: urine output below about 30 mL an hour after surgery."
+  },
+  "why": "x2-017 tests this; no cutoff was given."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "What goes in shift and transfer reports?",
+   "field": "bullets",
+   "value": "If you hear about an unstable client during report, stop. Go to the bedside with the outgoing nurse, then assess and escalate."
+  },
+  "why": "x2-001 and x2-011 test this."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "What goes in shift and transfer reports?",
+   "field": "bullets",
+   "value": "Report to an aide: which tasks, what times, safety needs, and the exact findings to report at once. Keep assessment, teaching, and evaluation yourself."
+  },
+  "why": "x2-025 tests this; it was not taught."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "How do I take a telephone order?",
+   "field": "bullets",
+   "value": "A complete medicine order has the drug, dose with unit, route, and how often. A PRN order also needs a reason. If any part is missing, ask while the prescriber is still on the line."
+  },
+  "why": "x2-010 and x2-026 test this; it was not taught."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "How do I take a telephone order?",
+   "field": "bullets",
+   "value": "If read-back finds an error, fix the written order and read it all back again. Hydroxyzine and hydralazine sound alike."
+  },
+  "why": "x2-020 tests this."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "How do I take a telephone order?",
+   "field": "bullets",
+   "value": "An aide may not take a medicine order. Take the phone yourself."
+  },
+  "why": "x2-002 tests this."
+ },
+ {
+  "lesson": "m38/reporting",
+  "append": {
+   "section": "What if the client worsens after reporting?",
+   "field": "bullets",
+   "value": "No callback and still worried? Do not keep paging. Tell the charge nurse and go up the pathway."
+  },
+  "why": "x2-005 tests this."
+ },
+ {
+  "id": "m38-u6-016",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m38-u6-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m38-u6-046",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m38-u6-047",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m38-u6-051",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught order steps."
+ },
+ {
+  "id": "m38-x2-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught order steps."
+ },
+ {
+  "id": "m38-x2-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m38-u6-016",
+  "set": {
+   "guide": [
+    "reporting|How do I prepare for a call?",
+    "reporting|Common traps"
+   ],
+   "hl": [
+    "Prepare well for a stable client, but never let preparation delay help for an unstable one.",
+    "Unstable client: get help now."
+   ]
+  },
+  "why": "The old highlight was a call checklist line."
+ },
+ {
+  "id": "m38-u6-048",
+  "set": {
+   "hl": [
+    "Your analysis and consideration of options.",
+    "Assessment is your analysis and the options you see, within your role."
+   ]
+  },
+  "why": "The old highlights were Background and Recommendation."
+ },
+ {
+  "id": "m38-u6-052",
+  "set": {
+   "hl": [
+    "significant changes in your assessment and vital signs.",
+    "pertinent lab data.",
+    "current medications, allergies, and a specific request.",
+    "every past surgery from every admission."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m38-x2-001",
+  "set": {
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "If you hear about an unstable client during report, stop. Go to the bedside with the outgoing nurse, then assess and escalate."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m38-x2-002",
+  "set": {
+   "hl": [
+    "An aide may not take a medicine order. Take the phone yourself.",
+    "Many allow only RNs to receive telephone orders."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m38-x2-004",
+  "set": {
+   "hl": [
+    "Never leave the Recommendation blank.",
+    "Make the urgency clear.",
+    "“I am requesting that you assess the client at the bedside now.”"
+   ]
+  },
+  "why": "Highlights request plus urgency."
+ },
+ {
+  "id": "m38-x2-005",
+  "set": {
+   "guide": [
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "No callback and still worried? Do not keep paging. Tell the charge nurse and go up the pathway."
+   ]
+  },
+  "why": "Highlights the next step."
+ },
+ {
+  "id": "m38-x2-007",
+  "set": {
+   "hl": [
+    "What needs reassessment, when, and who is responsible.",
+    "If a test is pending, say it is pending."
+   ]
+  },
+  "why": "Highlights what shows it worked."
+ },
+ {
+  "id": "m38-x2-009",
+  "set": {
+   "hl": [
+    "It does not prove the order is safe. Question any drug, dose, or change that does not seem right for the client."
+   ]
+  },
+  "why": "The old highlights were about who may take orders."
+ },
+ {
+  "id": "m38-x2-010",
+  "set": {
+   "hl": [
+    "A complete medicine order has the drug, dose with unit, route, and how often. A PRN order also needs a reason.",
+    "Question any drug, dose, or change that does not seem right for the client."
+   ]
+  },
+  "why": "Highlights what makes an order unclear."
+ },
+ {
+  "id": "m38-x2-011",
+  "set": {
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "If you hear about an unstable client during report, stop.",
+    "Significant changes in condition and newly started HCP orders."
+   ]
+  },
+  "why": "The old guide opened SBAR definitions."
+ },
+ {
+  "id": "m38-x2-014",
+  "set": {
+   "hl": [
+    "If the client is awake and stable, go assess and recheck it yourself, then call.",
+    "Assess the client first. Know your specific concern and request."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m38-x2-016",
+  "set": {
+   "guide": [
+    "reporting|How do I receive a phone result?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "Writing “notified” does not show the concern was understood.",
+    "Document reports, orders, clarifications, actions, and outcomes with exact times."
+   ]
+  },
+  "why": "Highlights what a full entry needs."
+ },
+ {
+  "id": "m38-x2-017",
+  "set": {
+   "guide": [
+    "reporting|How do I prepare for a call?"
+   ],
+   "hl": [
+    "Say the most urgent first. Example: urine output below about 30 mL an hour after surgery."
+   ]
+  },
+  "why": "Highlights the cue."
+ },
+ {
+  "id": "m38-x2-018",
+  "set": {
+   "guide": [
+    "reporting|What are the four parts of SBAR?"
+   ],
+   "hl": [
+    "A concise statement of the problem."
+   ]
+  },
+  "why": "Highlights only the Situation."
+ },
+ {
+  "id": "m38-x2-020",
+  "set": {
+   "hl": [
+    "If read-back finds an error, fix the written order and read it all back again."
+   ]
+  },
+  "why": "Highlights the next step."
+ },
+ {
+  "id": "m38-x2-021",
+  "set": {
+   "guide": [
+    "reporting|What are the four parts of SBAR?"
+   ],
+   "hl": [
+    "Assessment is your analysis and the options you see, within your role.",
+    "Background is information relevant to the situation, not the full history."
+   ]
+  },
+  "why": "The old highlights were only Background."
+ },
+ {
+  "id": "m38-x2-025",
+  "set": {
+   "guide": [
+    "reporting|What goes in shift and transfer reports?"
+   ],
+   "hl": [
+    "Report to an aide: which tasks, what times, safety needs, and the exact findings to report at once. Keep assessment, teaching, and evaluation yourself."
+   ]
+  },
+  "why": "Highlights the aide report."
+ },
+ {
+  "id": "m38-x2-026",
+  "set": {
+   "hl": [
+    "A complete medicine order has the drug, dose with unit, route, and how often.",
+    "If any part is missing, ask while the prescriber is still on the line."
+   ]
+  },
+  "why": "The old highlights were about who may take orders."
+ },
+ {
+  "id": "nur111-final-201",
+  "set": {
+   "hl": [
+    "A recommendation based on the relevant information.",
+    "“I am requesting that you assess the client at the bedside now.”"
+   ]
+  },
+  "why": "Highlights only the Recommendation."
+ },
+ {
+  "id": "nur111-final-230",
+  "set": {
+   "hl": [
+    "Capture the whole order, clarify anything unclear, read it back, and get confirmation before acting.",
+    "Have the HCP confirm the read-back."
+   ]
+  },
+  "why": "The old highlights did not mention read-back."
+ }
+]

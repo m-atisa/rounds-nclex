@@ -1,0 +1,167 @@
+[
+ {
+  "lesson": "m27/grief-lifespan",
+  "append": {
+   "section": "Who died matters: the significance of the loss",
+   "field": "bullets",
+   "value": "<b>If a grandparent raised the child:</b> the loss can feel like losing a parent. Plan the same level of support."
+  },
+  "why": "m27-gl-042 tests this."
+ },
+ {
+  "lesson": "m27/grief-lifespan",
+  "append": {
+   "section": "Caring for a dying child and the family",
+   "field": "bullets",
+   "value": "<b>If the child asks, “Am I going to die?”</b> First ask what the child has noticed or is thinking. Then answer honestly at the child’s level, with the parents involved."
+  },
+  "why": "m27-gl-020 tests this first step; the lesson did not teach it."
+ },
+ {
+  "lesson": "m27/grief-lifespan",
+  "append": {
+   "section": "Assessing and caring for grieving older adults",
+   "field": "bullets",
+   "value": [
+    "<b>Sleep aids are risky.</b> In older adults they can cause falls and confusion. A client who falls after taking them needs a call right away.",
+    "<b>Signs the plan works:</b> the client shares memories, eats and regains weight, and stays connected. Hiding all reminders or sleeping all day is not healing."
+   ]
+  },
+  "why": "m27-gl-029 and m27-gl-038 test these."
+ },
+ {
+  "id": "m27-gl-002",
+  "set": {
+   "guide": [
+    "grief-lifespan|Children’s grief by developmental stage",
+    "grief-lifespan|Talking with children about death"
+   ],
+   "hl": [
+    "A 5- to 7-year-old may believe a bad thought caused the death.",
+    "“It’s not your fault. Nothing you thought or did made this happen.”"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-003",
+  "set": {
+   "guide": [
+    "grief-lifespan|Children’s grief by developmental stage",
+    "grief-lifespan|Complicated and traumatic grief in children"
+   ],
+   "hl": [
+    "Guilt, eating and sleep changes, more nightmares, fear others will die, acting as if nothing happened",
+    "prolonged mutism or total silence, preoccupation with death",
+    "Talk of wanting to die"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-009",
+  "set": {
+   "guide": [
+    "grief-lifespan|Who died matters: the significance of the loss",
+    "grief-lifespan|Talking with children about death"
+   ],
+   "hl": [
+    "Reassure about who will care for them; keep routines; involve the surviving caregiver",
+    "“You will be taken care of. Here is who will take care of you.”"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-017",
+  "set": {
+   "guide": [
+    "grief-lifespan|Caring for a dying child and the family"
+   ],
+   "hl": [
+    "Give pain medicine on time and as needed. Use a pain scale that fits the child’s age. Do not wait for the child to ask."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-020",
+  "set": {
+   "guide": [
+    "grief-lifespan|Caring for a dying child and the family"
+   ],
+   "hl": [
+    "First ask what the child has noticed or is thinking. Then answer honestly at the child’s level, with the parents involved.",
+    "Children who are dying often sense it, even when no one says so."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-026",
+  "set": {
+   "guide": [
+    "grief-lifespan|Perinatal loss: when a baby dies",
+    "grief-lifespan|Worked case: Mr. Ellis, four months a widower"
+   ],
+   "hl": [
+    "Screen for depression and suicidal thoughts.",
+    "ask directly, “Are you thinking about killing yourself?”"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-029",
+  "set": {
+   "guide": [
+    "grief-lifespan|Assessing and caring for grieving older adults",
+    "grief-lifespan|Prolonged grief disorder: when grief gets stuck"
+   ],
+   "hl": [
+    "In older adults they can cause falls and confusion. A client who falls after taking them needs a call right away.",
+    "Avoid sleep aids and sedatives"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-038",
+  "set": {
+   "guide": [
+    "grief-lifespan|Assessing and caring for grieving older adults"
+   ],
+   "hl": [
+    "the client shares memories, eats and regains weight, and stays connected. Hiding all reminders or sleeping all day is not healing."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-042",
+  "set": {
+   "guide": [
+    "grief-lifespan|Who died matters: the significance of the loss"
+   ],
+   "hl": [
+    "the loss can feel like losing a parent. Plan the same level of support.",
+    "Often the first death; sparks fear of losing parents"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-gl-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught point."
+ },
+ {
+  "id": "m27-gl-031",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught point."
+ }
+]

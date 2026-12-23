@@ -70,7 +70,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation"
   },
   {
@@ -133,7 +133,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Vestibular neuritis and BPPV"
+   ],
+   "hl": [
+    "BPPV often clears on its own over days to weeks, but it can come back.",
+    "rise slowly, sit on the bed edge before standing, and use a night-light."
+   ]
   },
   {
    "id": "m18-bn-005",
@@ -164,7 +171,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Vertigo drugs: helpful short term, risky later"
+   ],
+   "hl": [
+    "scan the bladder first, then report the volume and the drug.",
+    "urinary retention"
+   ]
   },
   {
    "id": "m18-bn-006",
@@ -435,7 +449,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -466,9 +480,17 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Preventing attacks, specialists, and surgery",
+    "balance-meniere-neuropathy|During a Ménière attack: still, dark, safe"
+   ],
+   "hl": [
+    "Dizziness is expected at first, so prevent falls",
+    "Use fall precautions. Help with every trip to the bathroom."
+   ]
   },
   {
    "id": "m18-bn-015",
@@ -506,7 +528,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "balance-meniere-neuropathy|Peripheral neuropathy: causes and the stocking-glove pattern"
+   ],
+   "hl": [
+    "Most common cause; glucose control slows it",
+    "platinum drugs, taxanes, and vincristine",
+    "Vitamin B12 deficiency",
+    "Alcohol use"
+   ]
   },
   {
    "id": "m18-bn-016",
@@ -539,7 +570,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Monofilament testing and the foot exam"
+   ],
+   "hl": [
+    "Have the client close their eyes.",
+    "Avoid calluses, scars, and sores.",
+    "Show the client the filament on a hand"
+   ]
   },
   {
    "id": "m18-bn-017",
@@ -570,7 +609,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Foot care: prevent burns and pressure injuries"
+   ],
+   "hl": [
+    "look at it first for size, drainage, redness, and warmth. Then take off the pressure and notify the provider."
+   ]
   },
   {
    "id": "m18-bn-018",
@@ -700,7 +745,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Pain medicines for neuropathic pain"
+   ],
+   "hl": [
+    "Stay with the client and check oxygen saturation first.",
+    "breathing risk with opioids or sedatives"
+   ]
   },
   {
    "id": "m18-bn-022",
@@ -865,7 +917,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Balance and smell loss: safety at home and hospital"
+   ],
+   "hl": [
+    "help with toileting, keep the walker in reach, and measure vital signs. The RN assesses balance, interprets results, and teaches."
+   ]
   },
   {
    "id": "m18-bn-027",
@@ -896,7 +954,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Vestibular neuritis and BPPV",
+    "balance-meniere-neuropathy|Balance and smell loss: safety at home and hospital"
+   ],
+   "hl": [
+    "Vestibular rehab with a physical therapist retrains the brain. Long-term meclizine slows that recovery."
+   ]
   },
   {
    "id": "m18-bn-028",
@@ -962,7 +1027,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Common traps: look-alikes to tell apart",
+    "balance-meniere-neuropathy|Dizziness or vertigo? Name it first"
+   ],
+   "hl": [
+    "orthostatic vital signs and a drug review first.",
+    "Orthostatic hypotension, fluid loss, drugs, heart rhythm, low glucose"
+   ]
   },
   {
    "id": "m18-bn-030",
@@ -999,7 +1072,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -1031,7 +1104,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Vestibular neuritis and BPPV"
+   ],
+   "hl": [
+    "Rolling over in bed, lying down, or looking up sets it off.",
+    "It moves the crystals back where they belong."
+   ]
   },
   {
    "id": "m18-bn-032",
@@ -1094,7 +1174,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -1230,7 +1310,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Foot care: prevent burns and pressure injuries"
+   ],
+   "hl": [
+    "Sitting in one spot can damage numb skin unnoticed.",
+    "Change position often in bed and chair; check bony areas"
+   ]
   },
   {
    "id": "m18-bn-038",
@@ -1296,7 +1383,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -1365,7 +1452,15 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "balance-meniere-neuropathy|During a Ménière attack: still, dark, safe",
+    "balance-meniere-neuropathy|Vertigo drugs: helpful short term, risky later"
+   ],
+   "hl": [
+    "Give prescribed antiemetics and vestibular suppressants.",
+    "Drugs are for short-term relief of severe nausea or a bad attack."
+   ]
   },
   {
    "id": "m18-bn-042",
@@ -1396,7 +1491,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "balance-meniere-neuropathy|Balance and smell loss: safety at home and hospital",
+    "balance-meniere-neuropathy|Foot care: prevent burns and pressure injuries"
+   ],
+   "hl": [
+    "Good lighting and night-lights; clear floors, no loose rugs; grab bars; rise slowly",
+    "Walk barefoot, even indoors or at the beach"
+   ]
   }
  ]
 }

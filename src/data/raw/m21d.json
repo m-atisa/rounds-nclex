@@ -107,7 +107,15 @@
     "Correct. An elevated WBC supports an active bacterial infection."
    ],
    "rationale": "The wound has pus and dead tissue (a dirty/infected wound), and the surrounding findings show the infection is spreading: redness extending up the calf, chills, fever, tachycardia, a soft BP, and a high WBC. High glucose and low albumin will also slow healing. Normal SpO₂ and platelets need no action.",
-   "takeaway": "Spreading redness, fever, ↑ HR, ↑ WBC, and ↑ glucose around a dirty wound all need follow-up."
+   "takeaway": "Spreading redness, fever, ↑ HR, ↑ WBC, and ↑ glucose around a dirty wound all need follow-up.",
+   "guide": [
+    "wound-types-classification|How do you check a treated wound?",
+    "diagnostics-labs-nutrition|Which labs predict wound healing?"
+   ],
+   "hl": [
+    "spreading redness, warmth, swelling, pus, odor, dead tissue, and fever.",
+    "high blood glucose matters too."
+   ]
   },
   {
    "id": "m21d-002",
@@ -290,7 +298,16 @@
     "Correct. High glucose slows healing and feeds bacteria, so glucose is monitored and treated."
    ],
    "rationale": "Care for a dirty/infected wound links several parts of the module: a culture before antibiotics to guide therapy, debridement to remove dead tissue, never trapping drainage under an airtight cover, assessing home remedies without judgment, and correcting factors that delay healing such as high glucose.",
-   "takeaway": "Dirty wound: culture first, debride, don't trap drainage, control glucose, and ask about home remedies."
+   "takeaway": "Dirty wound: culture first, debride, don't trap drainage, control glucose, and ask about home remedies.",
+   "guide": [
+    "wound-types-classification|Worked case: a dog bite gone bad",
+    "wound-healing-complications|How do you treat infection and check progress?"
+   ],
+   "hl": [
+    "Some home remedies harm wounds.",
+    "clean with saline, collect a wound culture, then give the antibiotic promptly.",
+    "the dead tissue may need surgical removal. The wound may be left open so drainage can escape."
+   ]
   },
   {
    "id": "m21d-005",
@@ -428,7 +445,15 @@
     "Correct. A falling WBC shows the infection is responding to treatment."
    ],
    "rationale": "Evaluation compares current findings with the starting point. Fever, heart rate, redness, WBC, and the wound bed all show the infection is responding: beefy red granulation tissue with scant serous drainage is expected healing, unlike the earlier pus and dead tissue. Glucose and nutrition goals are not met and still need intervention.",
-   "takeaway": "Evaluate each goal separately: infection improving, glucose and nutrition not yet."
+   "takeaway": "Evaluate each goal separately: infection improving, glucose and nutrition not yet.",
+   "guide": [
+    "diagnostics-labs-nutrition|How do you prevent wound infection?",
+    "diagnostics-labs-nutrition|How does food help a wound heal?"
+   ],
+   "hl": [
+    "temperature and pulse return to normal, redness shrinks, the WBC falls toward normal, and the bed is beefy red with little clear drainage.",
+    "A working plan shows rising albumin, better intake, weight gain, and a smaller wound."
+   ]
   },
   {
    "id": "m21d-007",
@@ -542,7 +567,15 @@
    ],
    "rationale": "Antibiotics such as doxycycline are among the medications that increase sun sensitivity. With prolonged outdoor exposure, the most important teaching is full sun protection: long sleeves, a wide-brimmed hat, shade, and broad-spectrum SPF 30+ sunscreen reapplied often. Taking doses with water and away from dairy, antacids, and iron is also correct, but it does not address the trip.",
    "takeaway": "Photosensitizing drug + outdoor plans = teach clothing, shade, and sunscreen.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can the client change?",
+    "skin-cancer-sun-protection|How do you teach sun protection?"
+   ],
+   "hl": [
+    "The most important teaching is about photosensitivity. Wear long sleeves and a wide-brimmed hat.",
+    "cause photosensitivity, so the skin burns much faster in the sun."
+   ]
   },
   {
    "id": "m21d-010",
@@ -552,7 +585,7 @@
     "lifespan-skin"
    ],
    "ref": "Module 21 · Tissue Integrity · Skin Cancer, Screening & Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
@@ -675,7 +708,7 @@
     "Incorrect. A blister at a cryotherapy site may seem worrying, but it is an expected reaction the day after treatment and is not urgent.",
     "Incorrect. Shingles pain can be severe and may need better pain control, but burning pain at the rash is expected and is less urgent than ongoing bleeding."
    ],
-   "rationale": "Biopsy teaching includes reporting bleeding that will not stop and signs of infection. Persistent bleeding despite pressure is an actual complication. Expected medication effects (benzoyl peroxide dryness), refills, and mild chronic symptoms can wait.",
+   "rationale": "Persistent bleeding despite pressure is an actual complication, so this client is called first. Biopsy teaching includes pressing firmly and reporting bleeding that will not stop. A blister is expected after wart freezing, and burning pain is expected with shingles. New joint pain with psoriasis needs a prompt visit because it may be psoriatic arthritis, but it is not an emergency.",
    "takeaway": "Uncontrolled bleeding after a procedure comes before expected drug effects or refills.",
    "bestAnswer": true
   },
@@ -687,7 +720,7 @@
     "lifespan-skin"
    ],
    "ref": "Module 21 · Tissue Integrity · Skin Cancer, Screening & Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
@@ -1063,7 +1096,7 @@
     "infectious-skin-disorders"
    ],
    "ref": "Module 21 · Tissue Integrity · Diagnostics, Labs & Nursing Care",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1236,7 +1269,15 @@
     "Correct. Psoriasis is chronic, and the provider manages it long term; the high-potency steroid is used only for the prescribed short course."
    ],
    "rationale": "Psoriasis is a chronic immune-related disorder treated with prescription medicines, often topical corticosteroids. Safe use: thin layer on the plaques only, no face or skin folds, no occlusion unless ordered, for the prescribed course only, and report signs of skin thinning.",
-   "takeaway": "Topical steroid: thin layer, plaques only, no wrap, short course, report thinning."
+   "takeaway": "Topical steroid: thin layer, plaques only, no wrap, short course, report thinning.",
+   "guide": [
+    "skin-therapies-pharm|How do you apply a topical steroid safely?"
+   ],
+   "hl": [
+    "apply a thin layer only to the plaques. Use it only for the 2 weeks ordered. Keep it off the face and skin folds.",
+    "Report thin, shiny, or easily bruised skin.",
+    "unless prescribed. Covering increases absorption."
+   ]
   },
   {
    "id": "m21d-032",

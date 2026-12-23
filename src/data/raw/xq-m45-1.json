@@ -63,7 +63,13 @@
    "focus": "Pathophysiology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Box 45.1: Oxygen for clients with COPD"
+   ],
+   "hl": [
+    "If SpO2 is above target, lower the flow into range first. Do not shut oxygen off."
+   ]
   },
   {
    "id": "m45-x1-003",
@@ -94,7 +100,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?",
+    "ebp-foundations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "offload red skin",
+    "rubbing red skin"
+   ]
   },
   {
    "id": "m45-x1-004",
@@ -125,7 +139,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "High glucose, nausea, and fruity breath after stopping insulin is an emergency."
+   ]
   },
   {
    "id": "m45-x1-005",
@@ -156,7 +176,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "First ask why and what they understand of the risks."
+   ]
   },
   {
    "id": "m45-x1-006",
@@ -186,7 +212,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Follow up first and tell the provider."
+   ]
   },
   {
    "id": "m45-x1-007",
@@ -217,7 +249,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "First ask why and what they understand of the risks."
+   ]
   },
   {
    "id": "m45-x1-008",
@@ -248,7 +286,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Box 45.1: Oxygen for clients with COPD"
+   ],
+   "hl": [
+    "titrate (adjust) to about 88–92%, or the range the provider orders.",
+    "Titrate to a target saturation, not a fixed flow"
+   ]
   },
   {
    "id": "m45-x1-009",
@@ -279,7 +324,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "First ask what makes it hard. Then pick the fix"
+   ]
   },
   {
    "id": "m45-x1-010",
@@ -345,7 +396,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "routine holding at low residuals causes underfeeding without reducing aspiration"
+   ]
   },
   {
    "id": "m45-x1-011",
@@ -376,7 +433,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Work with the provider on medicine timing, and teach low-glucose signs."
+   ]
   },
   {
    "id": "m45-x1-012",
@@ -440,7 +503,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "put babies on their backs to lower sudden infant death risk."
+   ]
   },
   {
    "id": "m45-x1-014",
@@ -471,7 +540,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "use clippers just before surgery"
+   ]
   },
   {
    "id": "m45-x1-015",
@@ -534,7 +609,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-foundations|Common traps: look-alikes in this topic"
+   ],
+   "hl": [
+    "QI uses local data to improve one setting. EBP brings in outside evidence."
+   ]
   },
   {
    "id": "m45-x1-017",
@@ -657,7 +738,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -758,7 +839,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ebp-foundations|Common traps: look-alikes in this topic",
+    "ebp-foundations|What is evidence-based practice?"
+   ],
+   "hl": [
+    "Studies show"
+   ]
   },
   {
    "id": "m45-x1-024",
@@ -975,7 +1063,13 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Ask about all supplements, tell the provider and pharmacist, and teach bleeding signs."
+   ]
   },
   {
    "id": "m45-x1-030",
@@ -1011,8 +1105,16 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?",
+    "ebp-foundations|Box 45.1: Oxygen for clients with COPD"
+   ],
+   "hl": [
+    "rubbing red skin",
+    "holding feedings for small residuals"
+   ]
   },
   {
    "id": "m45-x1-031",
@@ -1078,7 +1180,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "a participant with a bad reaction gets normal emergency care first."
+   ]
   },
   {
    "id": "m45-x1-033",
@@ -1109,7 +1217,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Who can be in a study?",
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "Report it to the IRB.",
+    "Prisoners (restricted liberty makes pressure easy)"
+   ]
   },
   {
    "id": "m45-x1-034",
@@ -1140,7 +1256,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Stop the research-only step, even if a parent or daughter signed."
+   ]
   },
   {
    "id": "m45-x1-035",
@@ -1171,7 +1293,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "drowsy from opioids",
+    "Consent waits, and a spouse does not sign for a client who will soon be alert."
+   ]
   },
   {
    "id": "m45-x1-036",
@@ -1202,7 +1331,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Stop it first: secure the papers or end the hallway talk."
+   ]
   },
   {
    "id": "m45-x1-037",
@@ -1233,7 +1368,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Worked case: a child says no",
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Assess her mouth and pain first.",
+    "Hold the research swab."
+   ]
   },
   {
    "id": "m45-x1-038",
@@ -1264,7 +1407,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Airway, low glucose, or bleeding comes before any study sample or form."
+   ]
   },
   {
    "id": "m45-x1-039",
@@ -1294,7 +1443,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "sure the drug will cure them.",
+    "If understanding is weak, hold study procedures and ask the investigator to re-explain."
+   ]
   },
   {
    "id": "m45-x1-040",
@@ -1325,7 +1481,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?",
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "There is no penalty, and usual care continues.",
+    "Telling a client their care will suffer if they leave the study"
+   ]
   },
   {
    "id": "m45-x1-041",
@@ -1356,7 +1520,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Pause it and support the person. Data can wait."
+   ]
   },
   {
    "id": "m45-x1-042",
@@ -1420,9 +1590,16 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "Consent is usually written and comes before the study starts.",
+    "Study dose or sample before consent and IRB approval?"
+   ]
   },
   {
    "id": "m45-x1-043",
@@ -1453,7 +1630,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "No study with human participants should start without IRB approval.",
+    "Decline or hold it, then notify the investigator."
+   ]
   },
   {
    "id": "m45-x1-044",
@@ -1544,9 +1728,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Continuing a study drug after a serious adverse effect",
+    "Protection from physical injury"
+   ]
   },
   {
    "id": "m45-x1-047",
@@ -1631,7 +1822,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Exclusion criteria rule people out",
+    "they fit the inclusion criteria"
+   ]
   },
   {
    "id": "m45-x1-048",
@@ -1816,7 +2014,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "A participant may ask questions or withdraw at any time.",
+    "The principal investigator or trained research staff explain the study"
+   ]
   },
   {
    "id": "m45-x1-054",
@@ -2022,7 +2227,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -2129,8 +2334,15 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Cognitively impaired people (need a legal representative’s permission",
+    "Prisoners who understand a study still consent for themselves."
+   ]
   },
   {
    "id": "m45-x1-062",
@@ -2264,7 +2476,14 @@
    "focus": "Client Teaching",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "Assess the site and how often they use it.",
+    "Avoid it and teach why."
+   ]
   },
   {
    "id": "m45-x1-066",
@@ -2276,14 +2495,14 @@
     "Conclude the protocol is ineffective and return to the previous practice.",
     "Re-educate all staff on the oral-care step right away.",
     "Continue the protocol 4 more months and recheck the rate.",
-    "Check whether the protocol is being carried out as designed."
+    "Find out why the oral-care step is being missed."
    ],
    "answer": 3,
    "optionRationales": [
     "Incorrect. Outcomes have not improved, but the protocol has not truly been tested because a key step is often missed.",
     "Incorrect. Education may be part of the fix, but the team should first find out why the step is missed, such as time, supplies, or training.",
     "Incorrect. Giving a change more time can be reasonable, but waiting ignores the known gap in carrying out the protocol.",
-    "Correct. When outcomes do not improve, the team first checks fidelity: whether the protocol is carried out as designed and, if not, why. The audit points to the missed oral-care step."
+    "Correct. The audit already shows a missed step. The team learns the cause, such as time, supplies, or training, before it chooses a fix or judges the protocol."
    ],
    "rationale": "In Step 4, the team checks fidelity, measures outcomes, watches for unexpected effects, and then decides to accept, reject, or modify the change. If the outcome does not improve, the first question is whether the intervention was actually carried out as the evidence describes. Here the audit shows the oral-care step is often missed, so the team examines why, such as time, supplies, or training. Concluding the protocol is ineffective is tempting because outcomes have not changed, but the protocol has not truly been tested yet.",
    "takeaway": "Before deciding that an evidence-based change failed, confirm it was carried out as designed.",
@@ -2295,7 +2514,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "If a step is missed, find out why before you judge the protocol or retrain.",
+    "is the change done the way the evidence describes?"
+   ]
   },
   {
    "id": "m45-x1-067",
@@ -2357,7 +2583,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "if a client is unsafe, stop that step.",
+    "Measure intended outcomes and watch for unexpected ones."
+   ]
   },
   {
    "id": "m45-x1-069",
@@ -2388,7 +2621,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|The four steps, starting with the question",
+    "ebp-steps|Step 2: Retrieve the evidence"
+   ],
+   "hl": [
+    "search databases for studies."
+   ]
   },
   {
    "id": "m45-x1-070",
@@ -2460,7 +2700,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Look at that group first, then modify the protocol.",
+    "Measure intended outcomes and watch for unexpected ones."
+   ]
   },
   {
    "id": "m45-x1-071",
@@ -2491,7 +2738,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "See the client with a positive screen and low blood pressure first."
+   ]
   },
   {
    "id": "m45-x1-072",
@@ -2522,7 +2775,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Prepare champions and teach staff first, then pilot, then audit."
+   ]
   },
   {
    "id": "m45-x1-073",
@@ -2553,7 +2812,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Sit a dizzy client down, or hold fluids if they are vomiting.",
+    "Then reassess and call the provider."
+   ]
   },
   {
    "id": "m45-x1-074",
@@ -2623,7 +2889,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 3: Evaluate the evidence"
+   ],
+   "hl": [
+    "A fall study in young athletes may not fit frail older adults."
+   ]
   },
   {
    "id": "m45-x1-075",
@@ -2652,9 +2924,17 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "One small randomized trial",
+    "no randomization",
+    "Opinions of well-known experts"
+   ]
   },
   {
    "id": "m45-x1-076",
@@ -2747,7 +3027,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|Step 3: Evaluate the evidence"
+   ],
+   "hl": [
+    "It may be chance. Wait for larger studies.",
+    "only means the result is unlikely to be chance."
+   ]
   },
   {
    "id": "m45-x1-079",
@@ -2902,7 +3189,15 @@
    "focus": "Pathophysiology",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ebp-steps|How strong is the evidence?",
+    "ebp-steps|The four steps, starting with the question"
+   ],
+   "hl": [
+    "A cohort study gives the best evidence.",
+    "it follows an exposed group and an unexposed group forward over time."
+   ]
   },
   {
    "id": "m45-x1-084",
@@ -3061,7 +3356,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3130,7 +3425,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3202,7 +3497,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "creates new, generalizable knowledge using strict controls. It also needs IRB approval.",
+    "It often uses local data and quick cycles"
+   ]
   },
   {
    "id": "m45-x1-092",
@@ -3236,7 +3538,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   }
  ]

@@ -1,0 +1,90 @@
+{
+ "center": "Perfusion tests: before and after",
+ "note": "What each test shows and what the nurse must check.",
+ "branches": [
+  {
+   "title": "Blood tests",
+   "link": "include",
+   "kind": "test",
+   "points": [
+    "LDL under 100; HDL 40+ men, 50+ women",
+    "Total under 200; triglycerides under 150",
+    "Troponin is most specific for heart injury",
+    "One early normal troponin rules nothing out; repeat it"
+   ]
+  },
+  {
+   "title": "Pictures and tracings",
+   "link": "include",
+   "kind": "test",
+   "points": [
+    "ECG shows electrical activity",
+    "Echo shows pumping, valves, and ejection fraction",
+    "Electron beam CT shows calcium in coronary arteries",
+    "MRI: report a pacemaker or metal implant"
+   ]
+  },
+  {
+   "title": "Stress tests",
+   "link": "add effort in",
+   "kind": "test",
+   "points": [
+    "Exercise test: walking shoes, no caffeine, tobacco, or big meal",
+    "Chemical test: for clients who cannot exercise",
+    "No coffee, tea, cola, or chocolate 12 to 24 hours",
+    "Chest pain or falling BP: stop the test, report"
+   ]
+  },
+  {
+   "title": "Throat echo (TEE)",
+   "link": "needs care in",
+   "kind": "action",
+   "points": [
+    "Before: nothing by mouth, remove dentures",
+    "During: watch oxygen level because of sedation",
+    "After: check gag and swallow before any sip",
+    "Awake does not mean safe to drink"
+   ]
+  },
+  {
+   "title": "Cardiac cath care",
+   "link": "needs care in",
+   "kind": "action",
+   "points": [
+    "Before: report high creatinine or past dye reaction",
+    "Mark foot pulses before the test",
+    "After groin access: leg straight, head 30 degrees or less",
+    "Wrist access: no BP or blood draws on that arm"
+   ]
+  },
+  {
+   "title": "Danger after procedures",
+   "link": "can end in",
+   "kind": "danger",
+   "points": [
+    "Warm, wet groin: press just above the site first",
+    "Cold, pale foot without a pulse: notify provider now",
+    "Fast heart rate with narrowing pulse pressure means bleeding",
+    "After fluid is drained: falling BP means it is returning"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Bleeding and lost leg blood flow are the main dangers"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Creatinine is checked because contrast dye can harm kidneys"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "An abnormal stress test may lead to a cath"
+  }
+ ],
+ "nclex": "Active bleeding: press first, then call. After a numb throat: check the gag reflex first. Before contrast: check creatinine and past reactions."
+}

@@ -1,0 +1,89 @@
+{
+ "center": "Cardiovascular and pulse assessment",
+ "note": "Clues you see, feel, and hear that show if blood reaches the body.",
+ "branches": [
+  {
+   "title": "Ask and look first",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Ask about pain, fatigue, short breath, and lightheadedness",
+    "Chest pain: provokes, quality, region, severity, timing",
+    "Then inspect, palpate, percuss, and listen",
+    "Look for blue lips, pallor, swelling, and neck veins"
+   ]
+  },
+  {
+   "title": "Five pulse checks",
+   "link": "is measured by",
+   "kind": "test",
+   "points": [
+    "Rate, rhythm, volume, elasticity, and equal sides",
+    "0 absent, 1+ weak, 2+ normal, 4+ bounding",
+    "Use fingertips, never the thumb",
+    "Compare with the other side and with yesterday"
+   ]
+  },
+  {
+   "title": "Apical pulse",
+   "link": "is most accurate with",
+   "kind": "action",
+   "points": [
+    "Fifth rib space, left midclavicular line, one full minute",
+    "Use for irregular pulse, heart drugs, and young children",
+    "Two nurses count together to find a pulse deficit",
+    "Radial can never be higher than apical; recount"
+   ]
+  },
+  {
+   "title": "Neck clues",
+   "link": "can show",
+   "kind": "sign",
+   "points": [
+    "Bulging neck veins: right heart backing up or fluid overload",
+    "Flat neck veins are normal, or fit low volume",
+    "Blowing carotid sound: narrowing and stroke risk",
+    "Press one carotid at a time"
+   ]
+  },
+  {
+   "title": "Weak or hidden pulse",
+   "link": "is clarified with",
+   "kind": "action",
+   "points": [
+    "Doppler: gel, 45-degree angle, mark the spot",
+    "Refill is normally under 2 to 3 seconds",
+    "Cold hands slow refill: warm them, then recheck"
+   ]
+  },
+  {
+   "title": "Limb in danger",
+   "link": "becomes urgent with",
+   "kind": "danger",
+   "points": [
+    "New cold, pale, pulseless foot: report now",
+    "Cool, hairless leg: poor artery flow",
+    "Warm, red, swollen calf: possible vein clot",
+    "New neck vein bulging with crackles: sit up, report"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Comparing sides reveals the limb that is losing blood flow"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "label": "An irregular radial pulse means count the apical"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Use a Doppler to confirm, but do not delay reporting"
+  }
+ ],
+ "nclex": "Compare side to side and with the baseline. A new change on one side is more urgent than an old, stable abnormal finding."
+}

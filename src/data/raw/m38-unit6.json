@@ -233,7 +233,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "therapeutic-communication|Which replies are therapeutic?",
+    "therapeutic-communication|Which replies block communication?"
+   ],
+   "hl": [
+    "Open questions let the client describe a concern in their own words.",
+    "“Tell me what is most frightening.”"
+   ]
   },
   {
    "id": "m38-u6-003",
@@ -303,7 +311,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Read each cue in context, and ask instead of assuming.",
+    "Consider other cues that back it up, the setting, the expressions of others there, and cultural background."
+   ]
   },
   {
    "id": "m38-u6-005",
@@ -446,7 +458,13 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Speak directly to the client, not to the interpreter.",
+    "Talk in short segments, and pause for interpretation.",
+    "Verify understanding through the interpreted exchange, such as teach-back.",
+    "Avoid using children as interpreters."
+   ]
   },
   {
    "id": "m38-u6-009",
@@ -476,7 +494,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
    "bestAnswer": true
@@ -722,10 +740,18 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting|How do I prepare for a call?",
+    "reporting|Common traps"
+   ],
+   "hl": [
+    "Prepare well for a stable client, but never let preparation delay help for an unstable one.",
+    "Unstable client: get help now."
+   ]
   },
   {
    "id": "m38-u6-017",
@@ -826,7 +852,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
    "bestAnswer": true
@@ -1047,7 +1073,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false,
    "bestAnswer": true
@@ -1080,10 +1106,14 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "The nurse contacts the client directly right away and follows the emergency protocol.",
+    "Messages that need a phone call now: lip or tongue swelling"
+   ]
   },
   {
    "id": "m38-u6-027",
@@ -1120,7 +1150,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "“Let’s talk about lunch.” It avoids the concern.",
+    "It promises what you cannot guarantee.",
+    "It replaces the client’s values with yours."
+   ]
   },
   {
    "id": "m38-u6-028",
@@ -1322,7 +1357,11 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "School-age: let the child see or handle supplies.",
+    "Answer honestly in words they understand."
+   ]
   },
   {
    "id": "m38-u6-034",
@@ -1431,7 +1470,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -1462,7 +1501,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "hl": [
+    "Never document in advance of an event.",
+    "Charting early creates a false record.",
+    "In current practice, a late entry shows both when it was written and when the event happened, per policy."
+   ]
   },
   {
    "id": "m38-u6-038",
@@ -1526,7 +1570,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first.",
+    "Log off the computer when you are not actively using it."
+   ]
   },
   {
    "id": "m38-u6-040",
@@ -1589,7 +1637,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "bestAnswer": true
@@ -1664,7 +1712,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1705,7 +1753,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Physical, cognitive, and mental health status at discharge.",
+    "Continuing health problems and current care needs.",
+    "Current medication list.",
+    "Education and instruction given at discharge."
+   ]
   },
   {
    "id": "m38-u6-045",
@@ -1768,7 +1822,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "bestAnswer": true
@@ -1801,7 +1855,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
    "bestAnswer": true
@@ -1835,7 +1889,11 @@
    "difficulty": 1,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Your analysis and consideration of options.",
+    "Assessment is your analysis and the options you see, within your role."
+   ]
   },
   {
    "id": "m38-u6-049",
@@ -1947,7 +2005,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1988,7 +2046,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "significant changes in your assessment and vital signs.",
+    "pertinent lab data.",
+    "current medications, allergies, and a specific request.",
+    "every past surgery from every admission."
+   ]
   }
  ]
 }

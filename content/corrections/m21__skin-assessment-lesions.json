@@ -1,0 +1,55 @@
+[
+ {
+  "lesson": "m21/skin-assessment-lesions",
+  "append": {
+   "section": "What are primary lesions?",
+   "field": "rows",
+   "value": [
+    "Patch",
+    "Flat color change you cannot feel; 1 cm or larger",
+    "Melasma, vitiligo"
+   ]
+  },
+  "why": "Used in questions but never defined."
+ },
+ {
+  "lesson": "m21/skin-assessment-lesions",
+  "append": {
+   "section": "What are primary lesions?",
+   "field": "rows",
+   "value": [
+    "Plaque",
+    "Raised, flat-topped area; 1 cm or larger",
+    "Psoriasis"
+   ]
+  },
+  "why": "Used in questions but never defined."
+ },
+ {
+  "lesson": "m21/skin-assessment-lesions",
+  "find": "Hives with hoarseness, wheezing, or throat tightness are an airway emergency.",
+  "replace": "Hives with hoarseness, wheezing, or throat tightness are an airway emergency. If an IV drug is running, stop it first, then get help.",
+  "why": "Adds the first action."
+ },
+ {
+  "id": "m21-x1-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one definition or location rule."
+ },
+ {
+  "id": "m21-x1-054",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one definition or location rule."
+ },
+ {
+  "id": "m21-x1-057",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one definition or location rule."
+ }
+]

@@ -444,7 +444,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Vasopressors: epinephrine, dopamine, norepinephrine"
+   ],
+   "hl": [
+    "Watch for blanching, coolness, swelling, or pain at the site.",
+    "Stop the infusion, leave the catheter in, and try to pull back the drug."
+   ]
   },
   {
    "id": "m16-hfr-014",
@@ -794,7 +801,16 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Heart failure therapy: the four pillars",
+    "cv-bp-medications|ACE inhibitors (-pril): cough, potassium, airway"
+   ],
+   "hl": [
+    "An ARNI and an ACE inhibitor both raise bradykinin.",
+    "It is an airway emergency.",
+    "Stop the drug, protect the airway, and call for help."
+   ]
   },
   {
    "id": "m16-hfr-024",
@@ -849,7 +865,7 @@
     "Incorrect. Keeping BP in range matters, but more nitroprusside would add to the toxic load."
    ],
    "priority": false,
-   "rationale": "Nitroprusside breaks down into cyanide, which the body converts to thiocyanate and clears through the kidneys. High doses, use for more than a couple of days, and kidney or liver disease raise the risk of toxicity. Signs include confusion, metabolic acidosis, and a falling or unstable BP. The nurse reports these signs and expects the provider to stop the drug and order levels and an antidote if needed.",
+   "rationale": "Nitroprusside breaks down into cyanide, which the body converts to thiocyanate and clears through the kidneys. High doses, use for more than a couple of days, and kidney or liver disease raise the risk of toxicity. Signs include confusion, metabolic acidosis, and a falling response to the drug. The nurse reports these signs and expects the provider to stop the drug and order levels and an antidote if needed.",
    "takeaway": "Days of nitroprusside plus confusion and acidosis: suspect cyanide toxicity.",
    "hintContent": "What does nitroprusside turn into in the body?",
    "hintStrategy": "Match new signs to the known toxicity of the drug in use.",
@@ -861,7 +877,11 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Watch for cyanide toxicity with high doses, long use, or kidney or liver disease.",
+    "Signs include confusion, metabolic acidosis, and a falling response to the drug."
+   ]
   },
   {
    "id": "m16-hfr-026",
@@ -1114,7 +1134,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "cv-heart-rhythm-medications|Heart failure therapy: the four pillars",
+    "cv-bp-medications|ACE inhibitors (-pril): cough, potassium, airway"
+   ],
+   "hl": [
+    "Potassium and creatinine. No potassium pills or salt substitutes unless prescribed.",
+    "Report potassium above 5.0 mEq/L or a large creatinine jump."
+   ]
   },
   {
    "id": "m16-hfr-033",
@@ -1251,7 +1279,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Antidysrhythmics: amiodarone and rate control"
+   ],
+   "hl": [
+    "slow the rate in atrial fibrillation.",
+    "Hold and report a systolic BP below about 90, or the ordered limit."
+   ]
   },
   {
    "id": "m16-hfr-037",
@@ -1315,7 +1350,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Vasopressors: epinephrine, dopamine, norepinephrine"
+   ],
+   "hl": [
+    "skin can die",
+    "Watch for blanching, coolness, swelling, or pain at the site."
+   ]
   },
   {
    "id": "m16-hfr-039",
@@ -1414,7 +1456,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Vasopressors: epinephrine, dopamine, norepinephrine"
+   ],
+   "hl": [
+    "Watch for tachycardia, dysrhythmias, chest pain",
+    "Expect a lower dose or a different pressor.",
+    "causes more dysrhythmias than norepinephrine"
+   ]
   },
   {
    "id": "m16-hfr-042",

@@ -1,0 +1,69 @@
+[
+ {
+  "lesson": "m15/health-promotion-smoking",
+  "find": "Pneumococcal vaccine: ask the provider, especially for chronic lung disease and older adults.",
+  "replace": "Pneumococcal vaccine: ask the provider, especially for chronic lung disease and older adults. The CDC advises it for all adults 50 and older, and for younger adults with chronic lung disease.",
+  "why": "Adds the current age cutoff."
+ },
+ {
+  "lesson": "m15/health-promotion-smoking",
+  "append": {
+   "section": "How does nicotine replacement help?",
+   "field": "bullets",
+   "value": "Prescription pills also help. <b>Varenicline</b> eases cravings: take it with food and a full glass of water, expect nausea or vivid dreams, and report mood changes. <b>Bupropion</b> is not for clients with a seizure disorder. Both are started before the quit date."
+  },
+  "why": "First-line cessation drugs were missing."
+ },
+ {
+  "lesson": "m15/health-promotion-smoking",
+  "append": {
+   "section": "How does nicotine replacement help?",
+   "field": "bullets",
+   "value": "E-cigarettes are not approved by the FDA as a quitting aid."
+  },
+  "why": "Common client question; missing."
+ },
+ {
+  "lesson": "m15/health-promotion-smoking",
+  "append": {
+   "section": "What happens after quitting?",
+   "field": "bullets",
+   "value": "If a client slips and smokes while using a patch, do not shame. Review symptoms of too much nicotine, call the provider with concerns, and return to the quit plan."
+  },
+  "why": "Links relapse support with NRT safety."
+ },
+ {
+  "id": "m15-x3-047",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught patch and lozenge directions."
+ },
+ {
+  "id": "m15-x3-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches clients to a taught list."
+ },
+ {
+  "id": "m15-050",
+  "set": {
+   "hl": [
+    "Respects the right to choose. Gives honest facts without threats, shame, or lectures. Keeps the door open.",
+    "Best: \"Quitting is the best thing for your lungs. I'll help when you're ready.\""
+   ]
+  },
+  "why": "One highlighted line was for a client who is ready to quit, the opposite case."
+ },
+ {
+  "id": "m15-x3-036",
+  "set": {
+   "hl": [
+    "Do not smoke while using NRT.",
+    "Too much nicotine causes nausea, dizziness, palpitations, and headache."
+   ]
+  },
+  "why": "Highlights the rule tested."
+ }
+]

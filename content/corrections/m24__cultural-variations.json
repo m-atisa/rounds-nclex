@@ -1,0 +1,252 @@
+[
+ {
+  "lesson": "m24/cultural-variations",
+  "append": {
+   "section": "Communication: words, meanings, and nonverbal cues",
+   "field": "bullets",
+   "value": "<b>Never blame culture for a sign of illness.</b> New slurred speech, new confusion, or stopping to catch a breath needs urgent assessment in every client."
+  },
+  "why": "cv-003; not taught"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "append": {
+   "section": "Daily living: hygiene, food, and family roles",
+   "field": "bullets",
+   "value": "<b>Fasting on a diabetes medicine:</b> if the client is shaky, sweaty, or irritable, check the blood glucose first. Treat a low per protocol. Adjust the timing with the provider later."
+  },
+  "why": "cv-020; not taught"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "append": {
+   "section": "Daily living: hygiene, food, and family roles",
+   "field": "bullets",
+   "value": "<b>Refusing an ice pack:</b> ask about the belief and explain how cold limits swelling. Do not just switch a new sprain to heat, which can increase swelling. Offer elevation, and plan with the provider."
+  },
+  "why": "cv-023; not taught"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "append": {
+   "section": "Ethnopharmacology: same dose, different response",
+   "field": "bullets",
+   "value": "<b>Lip, tongue, or throat swelling on an ACE inhibitor:</b> call 911 and take no more doses. The airway can close."
+  },
+  "why": "cv-030 first action"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "append": {
+   "section": "Ethnopharmacology: same dose, different response",
+   "field": "bullets",
+   "value": "<b>Very sleepy with slow breathing after codeine:</b> support breathing and call for help first. Look for a genetic cause later."
+  },
+  "why": "cv-033 first action"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "append": {
+   "section": "Ethnopharmacology: same dose, different response",
+   "field": "bullets",
+   "value": "<b>INR above goal with bleeding on warfarin:</b> hold the dose and notify the provider."
+  },
+  "why": "cv-031 first action"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Follow standard screening and fall-prevention teaching for everyone.",
+  "replace": "Follow standard screening for everyone, including a bone density test for women 65 and older. Teach fall prevention to all.",
+  "why": "cv-028"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Report a mismatch between the reading and signs such as rising respiratory rate or confusion.",
+  "replace": "If the client is struggling to breathe or newly confused, trust the client, not the number. Give oxygen per protocol and notify the provider.",
+  "why": "cv-034 first action"
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Changes in temperature, firmness, or sensation can come before any color change.",
+  "replace": "Changes in temperature, firmness, or sensation can come before any color change. Take pressure off the area and report it.",
+  "why": "cv-036 action"
+ },
+ {
+  "id": "m24-cv-003",
+  "set": {
+   "guide": [
+    "cultural-variations|Communication: words, meanings, and nonverbal cues",
+    "cultural-variations|Personal space and touch"
+   ],
+   "hl": [
+    "New slurred speech, new confusion, or stopping to catch a breath needs urgent assessment in every client.",
+    "Respect for authority, modesty",
+    "Respect, thinking it over"
+   ]
+  },
+  "why": "covers wrong and right options"
+ },
+ {
+  "id": "m24-cv-020",
+  "set": {
+   "guide": [
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "if the client is shaky, sweaty, or irritable, check the blood glucose first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-023",
+  "set": {
+   "guide": [
+    "cultural-variations|Daily living: hygiene, food, and family roles",
+    "culture-foundations|When belief systems clash with the care plan"
+   ],
+   "hl": [
+    "ask about the belief and explain how cold limits swelling. Do not just switch a new sprain to heat, which can increase swelling."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-022",
+  "set": {
+   "guide": [
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Heparin and enoxaparin come from pig tissue, and some capsules contain pork gelatin.",
+    "Tell the provider and pharmacist about any concern."
+   ]
+  },
+  "why": "HL missed the action"
+ },
+ {
+  "id": "m24-cv-030",
+  "set": {
+   "guide": [
+    "cultural-variations|Ethnopharmacology: same dose, different response"
+   ],
+   "hl": [
+    "call 911 and take no more doses. The airway can close."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-033",
+  "set": {
+   "guide": [
+    "cultural-variations|Ethnopharmacology: same dose, different response"
+   ],
+   "hl": [
+    "support breathing and call for help first.",
+    "Ultrarapid metabolizers make too much morphine"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-031",
+  "set": {
+   "guide": [
+    "cultural-variations|Ethnopharmacology: same dose, different response"
+   ],
+   "hl": [
+    "hold the dose and notify the provider.",
+    "Many Asian clients need lower doses because of gene variants"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-028",
+  "set": {
+   "guide": [
+    "cultural-variations|Biological variations: disease risk and body build"
+   ],
+   "hl": [
+    "On average, Black adults have higher bone density.",
+    "But any woman can develop osteoporosis.",
+    "a bone density test for women 65 and older"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-034",
+  "set": {
+   "guide": [
+    "cultural-variations|Skin assessment across skin tones"
+   ],
+   "hl": [
+    "trust the client, not the number. Give oxygen per protocol and notify the provider.",
+    "They can read falsely high and hide low oxygen."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cv-036",
+  "set": {
+   "guide": [
+    "cultural-variations|Skin assessment across skin tones"
+   ],
+   "hl": [
+    "early damage may not look red on dark skin.",
+    "Take pressure off the area and report it."
+   ]
+  },
+  "why": "adds the action"
+ },
+ {
+  "id": "m24-cv-039",
+  "set": {
+   "guide": [
+    "cultural-variations|Related concepts: where culture touches all care",
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Respect practices and leaders; support religious practices without judgment; do not assume your beliefs are shared"
+   ]
+  },
+  "why": "spiritual care row is the deciding line"
+ },
+ {
+  "id": "m24-cv-018",
+  "set": {
+   "guide": [
+    "cultural-variations|Time: past, present, and future views"
+   ],
+   "hl": [
+    "Explain which times truly matter, such as insulin with meals or antibiotics on schedule.",
+    "Tie doses to daily events"
+   ]
+  },
+  "why": "HL missed the reason step"
+ },
+ {
+  "id": "m24-cv-032",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "facts applied in one step"
+ },
+ {
+  "id": "m24-cv-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "facts applied in one step"
+ },
+ {
+  "id": "m24-cv-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "recall of known patterns, no trend or priority"
+ }
+]

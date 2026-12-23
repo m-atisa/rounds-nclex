@@ -131,7 +131,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advance-directives|What can the health care proxy do?",
+    "advance-directives|Living will vs. power of attorney for health care"
+   ],
+   "hl": [
+    "If the client’s capacity comes back, the client decides again. The proxy steps back."
+   ]
   },
   {
    "id": "m49-ad-005",
@@ -200,7 +207,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Consent to or refuse treatments or procedures.",
+    "Hire or discharge health care providers.",
+    "Approve comfort measures and pain control.",
+    "Access medical records.",
+    "the proxy’s own preferences do not replace the client’s"
+   ]
   },
   {
    "id": "m49-ad-007",
@@ -298,7 +312,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -626,7 +640,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -730,7 +744,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advance-directives|What is an advance directive?"
+   ],
+   "hl": [
+    "A dementia diagnosis alone does not stop a person from making one.",
+    "It is written ahead of time, while the person has capacity."
+   ]
   },
   {
    "id": "m49-ad-021",
@@ -799,7 +820,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?"
+   ],
+   "hl": [
+    "No order in hand? Start or continue CPR, and tell the provider at once what the family or paper says."
+   ]
   },
   {
    "id": "m49-ad-023",
@@ -1273,7 +1300,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advance-directives|What does the PSDA require?",
+    "consent-laws-lifespan|What makes consent “informed”?"
+   ],
+   "hl": [
+    "Tell each adult client, in writing at admission, their rights to accept or refuse care",
+    "Avoid family as interpreters, to protect privacy and accuracy."
+   ]
   },
   {
    "id": "m49-ad-035",

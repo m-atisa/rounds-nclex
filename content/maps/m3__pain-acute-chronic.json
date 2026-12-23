@@ -1,0 +1,89 @@
+{
+ "center": "Acute and chronic pain",
+ "note": "Pain is what the client says it is. Normal vital signs never rule it out.",
+ "branches": [
+  {
+   "title": "Describe the pain",
+   "link": "is described by",
+   "kind": "sign",
+   "points": [
+    "Location, intensity, quality, duration",
+    "Radiating spreads from the source",
+    "Referred is felt elsewhere: heart to jaw or arm"
+   ]
+  },
+  {
+   "title": "Mechanisms and gate",
+   "link": "arises from",
+   "kind": "cause",
+   "points": [
+    "Tissue: somatic is sharp, visceral is cramping",
+    "Nerve: burning, tingling, electric",
+    "Sensitized system: fibromyalgia, normal tests",
+    "Touch, TENS, and calm close the gate"
+   ]
+  },
+  {
+   "title": "Types over time",
+   "link": "is sorted into",
+   "kind": "concept",
+   "points": [
+    "Acute: recent cause, fades with healing",
+    "Chronic: over 3 months, vital signs adapt",
+    "Incident: premedicate; end-of-dose: report",
+    "Phantom pain is real"
+   ]
+  },
+  {
+   "title": "Treat and reassess",
+   "link": "is relieved by",
+   "kind": "action",
+   "points": [
+    "Believe, treat, then recheck",
+    "IV: 15–30 minutes; oral: 30–60 minutes",
+    "SMART goals about function",
+    "Home opioids: continue baseline plus extra doses"
+   ]
+  },
+  {
+   "title": "Age and barriers",
+   "link": "is missed because of",
+   "kind": "cause",
+   "points": [
+    "Older adults under-report; never give less for age",
+    "Dementia: use a behavior scale such as PAINAD",
+    "Newborn: breastfeed, skin-to-skin, sucrose",
+    "Fear of addiction, cost, bias"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "becomes dangerous with",
+   "kind": "danger",
+   "points": [
+    "Jaw or arm pain, pale, sweaty: call for help",
+    "Sleepy after opioids: hold and notify",
+    "Epidural with new leg weakness: notify now",
+    "Nerve block with numb lips: stop infusion"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "the client’s words point to the mechanism"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "the type of pain decides the timing"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "finding the barrier opens the way to relief"
+  }
+ ],
+ "nclex": "Believe the client, use a tool that fits, treat before painful care, and judge success by what the client can do."
+}

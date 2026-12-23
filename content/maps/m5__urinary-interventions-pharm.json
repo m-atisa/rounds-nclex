@@ -1,0 +1,88 @@
+{
+ "center": "Urinary care, drugs, and dialysis",
+ "note": "What nurses do, give, and watch to help the bladder and kidneys do their job.",
+ "branches": [
+  {
+   "title": "Nurse actions, no order needed",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Over 2,000 mL of fluid a day unless restricted.",
+    "Measure all intake and output. Count ice chips as half.",
+    "Do not delay voiding. Do not strain.",
+    "Limit caffeine, alcohol, and artificial sweeteners."
+   ]
+  },
+  {
+   "title": "Catheter safety",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Bag below the bladder, off the floor, no kinks, closed system.",
+    "Ask every day: is it still needed?",
+    "Fever with flank pain in a catheterized client: see first."
+   ]
+  },
+  {
+   "title": "Bladder drugs",
+   "link": "may be treated with",
+   "kind": "med",
+   "points": [
+    "Oxybutynin calms the bladder. Avoid in glaucoma.",
+    "Bethanechol empties the bladder. Not with asthma or blocked flow.",
+    "Phenazopyridine: orange urine; treats pain, not infection.",
+    "Mirabegron can raise BP."
+   ]
+  },
+  {
+   "title": "Diuretics",
+   "link": "gets rid of fluid with",
+   "kind": "med",
+   "points": [
+    "Check potassium, sodium, BUN, creatinine, and BP first.",
+    "Furosemide and hydrochlorothiazide lose potassium: hold if low.",
+    "Spironolactone keeps potassium: hold if high; no salt substitutes.",
+    "Give in the morning. Weigh daily."
+   ]
+  },
+  {
+   "title": "Dialysis",
+   "link": "if kidneys fail needs",
+   "kind": "action",
+   "points": [
+    "Hemodialysis: blood through a machine, about three times a week.",
+    "Fistula arm: no BP, IV, or blood draws. Feel thrill, hear bruit.",
+    "Peritoneal: fluid in the abdomen, daily, strict aseptic technique."
+   ]
+  },
+  {
+   "title": "Hold, report, or teach",
+   "link": "becomes unsafe with",
+   "kind": "danger",
+   "points": [
+    "New confusion or full bladder on oxybutynin: hold, scan, notify.",
+    "No thrill or bruit: possible clot. Report now.",
+    "Cloudy peritoneal drainage or belly pain: infection.",
+    "Burning gone: still finish the antibiotic."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Blocking the squeeze signal can cause retention"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Daily weight and output show if a diuretic works"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "A catheter gives germs a direct path to the bladder"
+  }
+ ],
+ "nclex": "Before any diuretic, ask: would this dose push an abnormal potassium or BP further? If yes, hold it and notify the provider."
+}

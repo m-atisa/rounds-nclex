@@ -1,0 +1,149 @@
+[
+ {
+  "lesson": "dc/dc-iv-pump",
+  "find": "Then find the percent change: (new rate − old rate) ÷ old rate × 100.",
+  "replace": "The same math works for an IV that is ahead: spread the volume left over the hours left. Then find the percent change: (new rate − old rate) ÷ old rate × 100.",
+  "why": "dc-pump-020 tests an IV running ahead; not taught"
+ },
+ {
+  "lesson": "dc/dc-iv-pump",
+  "find": "Compare the dose rate with policy.",
+  "replace": "Compare the dose rate with policy. For the shortest safe time, divide the mEq by the limit: 20 mEq ÷ 10 mEq/hr = 2 hours.",
+  "why": "dc-pump-017 needs this step; not taught"
+ },
+ {
+  "id": "dc-pump-005",
+  "set": {
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-013",
+  "set": {
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-014",
+  "set": {
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-015",
+  "set": {
+   "guide": [
+    "dc-iv-pump|Same answer with dimensional analysis",
+    "dc-iv-pump|Piggybacks that run less than an hour"
+   ],
+   "hl": [
+    "Setup: (150 mL ÷ 90 min) × (60 min ÷ 1 hr)."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-017",
+  "set": {
+   "guide": [
+    "dc-iv-pump|Potassium chloride riders: check mEq per hour"
+   ],
+   "hl": [
+    "For the shortest safe time, divide the mEq by the limit: 20 mEq ÷ 10 mEq/hr = 2 hours."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-018",
+  "set": {
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Two steps: hours left, then rate"
+ },
+ {
+  "id": "dc-pump-020",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-pump|Recalculating an IV that is behind"
+   ],
+   "hl": [
+    "The same math works for an IV that is ahead: spread the volume left over the hours left.",
+    "Assess lungs, edema, vital signs, and intake and output."
+   ]
+  },
+  "why": "Two steps: hours left, then rate"
+ },
+ {
+  "id": "dc-pump-021",
+  "set": {
+   "guide": [
+    "dc-iv-pump|Setting a blood transfusion rate"
+   ],
+   "hl": [
+    "volume left ÷ time left"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-022",
+  "set": {
+   "guide": [
+    "dc-iv-pump|TPN and other infusions you never catch up"
+   ],
+   "hl": [
+    "The math is the same pump formula.",
+    "If TPN falls behind, do not increase the rate to catch up."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-pump-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Chooses the first action among real options"
+ },
+ {
+  "lesson": "dc/dc-iv-pump",
+  "append": {
+   "section": "Potassium chloride riders: check mEq per hour",
+   "field": "bullets",
+   "value": "Drug labels prefer a central line for concentrated KCl bags. With a peripheral IV, check the site often for burning or swelling."
+  },
+  "why": "FDA label for premixed 10 and 20 mEq/100 mL bags."
+ }
+]

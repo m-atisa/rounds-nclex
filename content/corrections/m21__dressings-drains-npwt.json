@@ -1,0 +1,106 @@
+[
+ {
+  "lesson": "m21/dressings-drains-npwt",
+  "append": {
+   "section": "Negative pressure wound therapy: run it safely",
+   "field": "bullets",
+   "value": "<b>Report before starting:</b> untreated bone infection, black dead tissue (eschar), cancer in the wound, an unexplored fistula, or exposed vessels or organs. NPWT is not safe until these are addressed."
+  },
+  "why": "m21-ddn-037 tests contraindications no part taught."
+ },
+ {
+  "lesson": "m21/dressings-drains-npwt",
+  "append": {
+   "section": "Negative pressure wound therapy: run it safely",
+   "field": "bullets",
+   "value": "<b>Tubing:</b> keep it free of kinks. Never run it under the client, because it can cause a pressure injury."
+  },
+  "why": "m21-ddn-033 needs this."
+ },
+ {
+  "id": "m21-ddn-004",
+  "set": {
+   "guide": [
+    "dressings-drains-npwt|Wet-to-moist: why saline gauze heals",
+    "dressings-drains-npwt|Removing the old dressing without harm"
+   ],
+   "hl": [
+    "Moisten it with sterile saline before removal, and tell the provider. More frequent changes may be needed.",
+    "Moisten any stuck gauze with sterile saline."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-ddn-022",
+  "set": {
+   "options[1]": "Recheck the drain in 1 hour to see whether the bleeding slows",
+   "optionRationales[1]": "Incorrect. Waiting an hour is unsafe. A sudden rise in bright red output with a rising pulse suggests active bleeding now."
+  },
+  "why": "“Notify the surgeon right away” was a second defensible first action with these findings."
+ },
+ {
+  "id": "m21-ddn-033",
+  "set": {
+   "guide": [
+    "dressings-drains-npwt|Negative pressure wound therapy: run it safely"
+   ],
+   "hl": [
+    "A working dressing looks firm and collapsed, like a raisin.",
+    "compare the pump’s pressure and mode with the order every shift.",
+    "a soft, puffy dressing or a hissing sound means a leak.",
+    "Never run it under the client, because it can cause a pressure injury."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-ddn-037",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dressings-drains-npwt|Negative pressure wound therapy: run it safely"
+   ],
+   "hl": [
+    "untreated bone infection, black dead tissue (eschar), cancer in the wound, an unexplored fistula, or exposed vessels or organs."
+   ]
+  },
+  "why": "Contraindication line now taught; one-step application."
+ },
+ {
+  "id": "m21-ddn-039",
+  "set": {
+   "guide": [
+    "dressings-drains-npwt|Pressure injury wound care and documentation"
+   ],
+   "hl": [
+    "very 2 hours in bed and every 1 hour in a chair. Teach weight shifts every 15 minutes.",
+    "Avoid cornstarch and powder.",
+    "Do not massage bony prominences. Keep the head of the bed at 30° or lower when you can."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-ddn-042",
+  "set": {
+   "guide": [
+    "dressings-drains-npwt|Worked case: an open abdominal wound with a JP",
+    "dressings-drains-npwt|Reading drain output: what to report",
+    "dressings-drains-npwt|Securing dressings: tape edges and Montgomery straps"
+   ],
+   "hl": [
+    "the bulb stays flat, output is lighter and smaller, pain is 3 out of 10, and the packing is still moist at the next check.",
+    "The amount goes down day by day."
+   ]
+  },
+  "why": "Guide opened drain emptying; the question is about evaluating the plan."
+ },
+ {
+  "id": "m21-ddn-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One cue (maceration) leads to one taught action."
+ }
+]

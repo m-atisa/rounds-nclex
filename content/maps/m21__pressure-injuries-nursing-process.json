@@ -1,0 +1,90 @@
+{
+ "center": "Pressure injury care, step by step",
+ "note": "Assess, diagnose, plan, act, evaluate. Look before you treat, and change what is not working.",
+ "branches": [
+  {
+   "title": "Assess first",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Risk score, good light, blanch test, feel the skin",
+    "“It looks red” from a helper: assess it yourself",
+    "Clean the wound before you measure or stage it",
+    "Chart size in cm, bed color, drainage, pain"
+   ]
+  },
+  {
+   "title": "Name the problem",
+   "link": "then moves to",
+   "kind": "concept",
+   "points": [
+    "Intact but high risk: potential for impaired skin",
+    "Any injury, even Stage 1: impaired skin integrity",
+    "Open skin: risk for infection",
+    "Odor or shame: dignity and self-esteem"
+   ]
+  },
+  {
+   "title": "Write the outcome",
+   "link": "sets",
+   "kind": "concept",
+   "points": [
+    "Starts with “The client will”",
+    "Something you can see or count",
+    "Has a time limit",
+    "“Understand” and “quickly” cannot be measured"
+   ]
+  },
+  {
+   "title": "Act and protect",
+   "link": "is carried out by",
+   "kind": "action",
+   "points": [
+    "Turn on schedule, clean gently, control moisture",
+    "Give pain medicine before dressing changes",
+    "Change soiled or loose dressings right away",
+    "Culture first, then the antibiotic"
+   ]
+  },
+  {
+   "title": "Share the work",
+   "link": "is shared by",
+   "kind": "teach",
+   "points": [
+    "Nurse: assess, stage, plan, teach, evaluate",
+    "LPN: set dressing change on a stable wound",
+    "Nursing assistant: turn, bathe, record meals, report redness",
+    "Teach family: turning, food, dressing, warning signs"
+   ]
+  },
+  {
+   "title": "Evaluate and report",
+   "link": "ends with",
+   "kind": "danger",
+   "points": [
+    "Healing: smaller, redder, new pink edges",
+    "Worse: deeper, more dead tissue, odor, pus",
+    "No progress in 2 weeks: revise the plan",
+    "New confusion, fast pulse, low pressure: see first"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 5,
+   "to": 0,
+   "label": "Not working? Assess again and revise"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Compare today’s numbers with the outcome"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Findings decide the diagnosis"
+  }
+ ],
+ "nclex": "For “first,” follow the steps: assess before treating. Exception: breathing or circulation trouble beats wound care every time."
+}

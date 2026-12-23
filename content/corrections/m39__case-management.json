@@ -1,0 +1,225 @@
+[
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "When a client falls off the pathway",
+   "field": "bullets",
+   "value": "<b>Variances that can be emergencies:</b> a fast pulse with low blood pressure can mean bleeding. Put the client back to bed and assess now. A warm, swollen, painful calf can mean a clot. Stop walking, keep the client in bed, and notify the provider."
+  },
+  "why": "x1-031, x1-046 not taught"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "When a client falls off the pathway",
+   "field": "bullets",
+   "value": "<b>Record it now.</b> Chart the variance, what you did, and whom you told. Do not leave it for the next shift."
+  },
+  "why": "final-115 and x1-057"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "Case management across the lifespan",
+   "field": "bullets",
+   "value": "<b>Opioid use in pregnancy:</b> link the client to prenatal care plus medicine treatment, such as methadone or buprenorphine. Withdrawal or a taper often leads to relapse and overdose."
+  },
+  "why": "x1-048 not taught"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "Case management across the lifespan",
+   "field": "bullets",
+   "value": "<b>Cleft lip and palate:</b> arrange feeding help and special bottles first. Plan both repairs, then hearing and speech follow-up. Do not close the case after the lip repair."
+  },
+  "why": "x1-049 not taught"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "Case management across the lifespan",
+   "field": "bullets",
+   "value": "<b>Many medicines, many prescribers:</b> ask a pharmacist to review them all, look for duplicates, and send one list to every prescriber. Do not tell the client to stop a medicine."
+  },
+  "why": "x1-039"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "Case management across the lifespan",
+   "field": "bullets",
+   "value": "<b>Abuse told in secret:</b> do not promise to keep it secret. Say kindly that you must report it so the client can get help."
+  },
+  "why": "x1-051 not taught"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "The case manager's four core jobs",
+   "field": "bullets",
+   "value": "<b>Language and family:</b> use a professional interpreter, not a relative. Ask the client whom to include in decisions."
+  },
+  "why": "x1-052"
+ },
+ {
+  "lesson": "m39/case-management",
+  "append": {
+   "section": "What makes a program work?",
+   "field": "bullets",
+   "value": "<b>Going home on a ventilator:</b> before discharge, confirm the ventilator and backup power, tell the power company, watch caregivers show suctioning and alarm steps, and set up home nursing."
+  },
+  "why": "x1-053 not taught"
+ },
+ {
+  "id": "m39-x1-031",
+  "set": {
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "a fast pulse with low blood pressure can mean bleeding. Put the client back to bed and assess now."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-046",
+  "set": {
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "A warm, swollen, painful calf can mean a clot. Stop walking, keep the client in bed, and notify the provider."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-048",
+  "set": {
+   "guide": [
+    "case-management|Case management across the lifespan"
+   ],
+   "hl": [
+    "link the client to prenatal care plus medicine treatment, such as methadone or buprenorphine."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-049",
+  "set": {
+   "guide": [
+    "case-management|Case management across the lifespan"
+   ],
+   "hl": [
+    "arrange feeding help and special bottles first.",
+    "Do not close the case after the lip repair."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-039",
+  "set": {
+   "guide": [
+    "case-management|Case management across the lifespan"
+   ],
+   "hl": [
+    "ask a pharmacist to review them all, look for duplicates, and send one list to every prescriber."
+   ]
+  },
+  "why": "HL included an unrelated line"
+ },
+ {
+  "id": "m39-x1-051",
+  "set": {
+   "guide": [
+    "case-management|Case management across the lifespan",
+    "case-management|North Carolina practice note"
+   ],
+   "hl": [
+    "do not promise to keep it secret. Say kindly that you must report it so the client can get help."
+   ]
+  },
+  "why": "HL opened the child rule"
+ },
+ {
+  "id": "m39-x1-052",
+  "set": {
+   "guide": [
+    "case-management|The case manager's four core jobs"
+   ],
+   "hl": [
+    "use a professional interpreter, not a relative. Ask the client whom to include in decisions."
+   ]
+  },
+  "why": "GUIDE opened the overview"
+ },
+ {
+  "id": "m39-x1-053",
+  "set": {
+   "guide": [
+    "case-management|What makes a program work?"
+   ],
+   "hl": [
+    "confirm the ventilator and backup power, tell the power company"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-057",
+  "set": {
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "The bedside nurse assesses, keeps the client safe, and notifies per the pathway; the case manager adjusts the plan and studies trends.",
+    "Chart the variance, what you did, and whom you told."
+   ]
+  },
+  "why": "trim unrelated rows"
+ },
+ {
+  "id": "nur111-final-115",
+  "set": {
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "Chart the variance, what you did, and whom you told. Do not leave it for the next shift.",
+    "Do not ignore it, wait, or rewrite the pathway alone."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-pro-029",
+  "set": {
+   "guide": [
+    "case-management|Case management across the lifespan",
+    "case-management|North Carolina practice note"
+   ],
+   "hl": [
+    "If a dependent child is found neglected, report it to the county DSS (child protective services) right away. Do not wait for proof."
+   ]
+  },
+  "why": "shorter deciding line first"
+ },
+ {
+  "id": "m39-x1-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "sorts items by one rule"
+ },
+ {
+  "id": "m39-pro-023",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one clear safety cue, one step"
+ }
+]

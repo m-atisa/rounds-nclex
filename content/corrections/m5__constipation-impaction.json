@@ -1,0 +1,130 @@
+[
+ {
+  "lesson": "m5/constipation-impaction",
+  "find": "Symptoms must be present for at least 12 weeks.",
+  "replace": "Symptoms must be present for the last 3 months, and the first signs must have started at least 6 months ago.",
+  "why": "Full Rome IV timing; m5x-039 tests the 6-month onset."
+ },
+ {
+  "lesson": "m5/constipation-impaction",
+  "find": "Avoid for simple constipation.",
+  "replace": "Do not start with them for simple constipation.",
+  "why": "Short-term laxatives are accepted once lifestyle steps fail."
+ },
+ {
+  "lesson": "m5/constipation-impaction",
+  "find": "avoid long-term use and for simple constipation.",
+  "replace": "avoid long-term use, and try fiber, fluid, and activity first.",
+  "why": "Matches the corrected rule."
+ },
+ {
+  "id": "m5x-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-044",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-036",
+  "set": {
+   "guide": [
+    "constipation-impaction|How do you remove an impaction safely?"
+   ],
+   "hl": [
+    "It causes a slow heart rate, low blood pressure, dizziness, sweating, or fainting.",
+    "Stop at once if the heart rate drops or the client feels faint."
+   ]
+  },
+  "why": "Highlight missed the action."
+ },
+ {
+  "id": "m5x-039",
+  "set": {
+   "guide": [
+    "constipation-impaction|Constipation or impaction: how can you tell?"
+   ],
+   "hl": [
+    "Symptoms must be present for the last 3 months, and the first signs must have started at least 6 months ago.",
+    "Lumpy or hard stool",
+    "Fewer than 3 BMs per week"
+   ]
+  },
+  "why": "Points to the criteria tested."
+ },
+ {
+  "id": "m5x-045",
+  "set": {
+   "guide": [
+    "constipation-impaction|What is constipation, and how does impaction form?",
+    "constipation-impaction|Who is at risk, and why?"
+   ],
+   "hl": [
+    "The colon absorbs water. Slow movement allows more water to be absorbed"
+   ]
+  },
+  "why": "Points to the mechanism."
+ },
+ {
+  "id": "m5-x3-020",
+  "set": {
+   "guide": [
+    "constipation-impaction|What is constipation, and how does impaction form?",
+    "bowel-physiology-alterations|Diverticulosis or diverticulitis: what's the difference?"
+   ],
+   "hl": [
+    "The pressure can cause ulcers, perforation (a hole), and poor blood flow to the bowel wall.",
+    "Watch for sudden worse pain, a rigid belly, and fever."
+   ]
+  },
+  "why": "Highlight was about seepage, not perforation."
+ },
+ {
+  "id": "m5-x3-023",
+  "set": {
+   "guide": [
+    "constipation-impaction|How the NCLEX tests this",
+    "constipation-impaction|How do fiber, fluid, and routine help?"
+   ],
+   "hl": [
+    "assistive personnel can help with scheduled toileting and privacy.",
+    "Assessment, teaching, and disimpaction stay with the nurse.",
+    "Toilet after meals, especially breakfast, to use the gastrocolic reflex."
+   ]
+  },
+  "why": "Points to the delegation rule."
+ },
+ {
+  "id": "m5-x3-026",
+  "set": {
+   "guide": [
+    "constipation-impaction|Pregnancy and older adults"
+   ],
+   "hl": [
+    "Prenatal vitamins with iron harden stool.",
+    "Involve the provider instead of telling her to stop the vitamin."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ }
+]

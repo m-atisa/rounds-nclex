@@ -1,0 +1,89 @@
+{
+ "center": "Comfort",
+ "note": "Comfort is what the client says it is. It is more than having no pain.",
+ "branches": [
+  {
+   "title": "Five domains",
+   "link": "has parts:",
+   "kind": "concept",
+   "points": [
+    "Physical: body. Emotional: feelings",
+    "Psychospiritual: meaning and faith",
+    "Sociocultural: people, values, respect",
+    "Environmental: noise, light, home safety"
+   ]
+  },
+  {
+   "title": "What shapes it",
+   "link": "is shaped by",
+   "kind": "cause",
+   "points": [
+    "Expectations and past experience",
+    "Culture changes how pain is shown, not how much",
+    "Genes: sickle cell, Marfan, SCN9A",
+    "Bias leads to unequal pain care"
+   ]
+  },
+  {
+   "title": "Signs of discomfort",
+   "link": "is assessed by",
+   "kind": "sign",
+   "points": [
+    "Best sign: the client’s own report",
+    "Acute: fast pulse, high BP, sweating",
+    "Chronic: vital signs may be normal",
+    "Watch guarding, grimacing, restlessness"
+   ]
+  },
+  {
+   "title": "Set priorities",
+   "link": "is planned by",
+   "kind": "action",
+   "points": [
+    "Airway and breathing first",
+    "Then pain and safety, then fears",
+    "Ask what would help; tailor the plan"
+   ]
+  },
+  {
+   "title": "Treat everyone fairly",
+   "link": "depends on",
+   "kind": "action",
+   "points": [
+    "Notice your own bias first",
+    "Trained interpreter, not family",
+    "Drug use history never cancels pain relief",
+    "Ask about herbs; respect sacred items"
+   ]
+  },
+  {
+   "title": "Teach and watch",
+   "link": "is protected by",
+   "kind": "danger",
+   "points": [
+    "Healthy: prayer, support, massage, relaxation",
+    "Alcohol with opioids or acetaminophen is unsafe",
+    "Daily heavy drinker: supervised withdrawal",
+    "Cannot feel pain: check skin daily"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "baseline and culture change what you will see"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "believe the report, then rank the need"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "knowing about bias helps close the gap"
+  }
+ ],
+ "nclex": "Believe the client over the monitor. Breathing and safety come first, then pain, then feelings and faith."
+}

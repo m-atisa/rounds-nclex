@@ -1,0 +1,90 @@
+{
+ "center": "How people learn and what proves it",
+ "note": "Teaching is what you do. Learning is the change you can see.",
+ "branches": [
+  {
+   "title": "Teaching versus learning",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Teaching: planned steps to change behavior",
+    "Learning: a change you can observe",
+    "A leaflet or signed form proves nothing",
+    "Learning happens inside the learner"
+   ]
+  },
+  {
+   "title": "Three domains",
+   "link": "is sorted into",
+   "kind": "concept",
+   "points": [
+    "Head: thinking, facts, and reasoning",
+    "Heart: feelings, values, willingness",
+    "Hands: physical skills",
+    "One need can involve all three"
+   ]
+  },
+  {
+   "title": "Proof for each domain",
+   "link": "is checked by",
+   "kind": "test",
+   "points": [
+    "Head: client applies it to a real situation",
+    "Heart: client gives a personal reason and does it",
+    "Hands: client performs while you watch",
+    "Success in one does not prove another"
+   ]
+  },
+  {
+   "title": "Teaching adults",
+   "link": "is made useful by",
+   "kind": "teach",
+   "points": [
+    "Say why it matters to them",
+    "Ask what they already do",
+    "Let them help plan",
+    "Correct old habits with respect and a reason"
+   ]
+  },
+  {
+   "title": "Theories in action",
+   "link": "is guided by",
+   "kind": "action",
+   "points": [
+    "Behaviorist: praise the exact correct step",
+    "Cognitive: simple to complex, small chunks",
+    "Social: show it, then they copy it",
+    "Constructivist: solve a real problem from experience"
+   ]
+  },
+  {
+   "title": "Safety traps",
+   "link": "is unsafe with",
+   "kind": "danger",
+   "points": [
+    "Unsafe skill: stop, correct, and watch again",
+    "New device: get trained before you teach it",
+    "Coughing while eating: assess breathing first",
+    "Do not leave learning checks to a UAP"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Match the proof to the domain"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "A video watched is not a skill shown"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Relevance and experience open the door"
+  }
+ ],
+ "nclex": "Name the domain in the stem first. Then pick the option where the client shows that domain, not where the nurse gave something."
+}

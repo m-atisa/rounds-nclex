@@ -1,0 +1,105 @@
+[
+ {
+  "lesson": "m5/bowel-lifespan",
+  "find": "You notify the provider immediately. This needs prompt diagnosis and treatment.",
+  "replace": "You notify the provider immediately and give nothing by mouth. This needs prompt diagnosis and treatment.",
+  "why": "m5-x2-044 turns on giving nothing by mouth."
+ },
+ {
+  "lesson": "m5/bowel-lifespan",
+  "find": "Its risk rises with age.",
+  "replace": "Its risk rises with age. Routine colorectal cancer screening starts at age 45 for people at average risk.",
+  "why": "USPSTF 2021 guidance; missing NCLEX health-promotion fact."
+ },
+ {
+  "id": "m5q-060",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-060",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-062",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-064",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-044",
+  "set": {
+   "guide": [
+    "bowel-lifespan|Intussusception: why is it an emergency?"
+   ],
+   "hl": [
+    "Sudden, severe, crampy pain in waves. The child screams and draws the knees to the chest.",
+    "You notify the provider immediately and give nothing by mouth."
+   ]
+  },
+  "why": "Adds the first action."
+ },
+ {
+  "id": "m5-x2-046",
+  "set": {
+   "guide": [
+    "bowel-lifespan|Common traps",
+    "constipation-impaction|Constipation or impaction: how can you tell?"
+   ],
+   "hl": [
+    "Distention, vomiting, and no flatus are urgent. They outrank slow, chronic changes in an older adult."
+   ]
+  },
+  "why": "Opened the chronic-change part; the deciding rule is in the traps table."
+ },
+ {
+  "lesson": "m5/bowel-lifespan",
+  "setSection": "Breastfed or formula-fed: what's normal?",
+  "set": {
+   "table": {
+    "caption": "Infant stools",
+    "headers": [
+     "Feature",
+     "Breastfed infant",
+     "Formula-fed infant"
+    ],
+    "rows": [
+     [
+      "<b>Color</b>",
+      "Mustard yellow",
+      "Tan to yellow to green"
+     ],
+     [
+      "<b>Look</b>",
+      "Seedy",
+      "Not described as seedy"
+     ],
+     [
+      "<b>Consistency</b>",
+      "Soft and liquid",
+      "Soft, often pasty"
+     ],
+     [
+      "<b>Odor</b>",
+      "Faint until solid food starts",
+      "Faint until solid food starts"
+     ]
+    ]
+   }
+  },
+  "why": "Table said formula stool is liquid, but the key points and self-check say pasty."
+ }
+]

@@ -1,0 +1,90 @@
+{
+ "center": "Sleep–rest disorders",
+ "note": "Safety order: breathing first, then falls and driving, then comfort.",
+ "branches": [
+  {
+   "title": "Insomnia",
+   "link": "includes",
+   "kind": "concept",
+   "points": [
+    "Trouble falling or staying asleep",
+    "Chronic: 3 nights a week for 3 months",
+    "First: find the cause, then CBT-I",
+    "Up after 20 minutes; same wake time daily"
+   ]
+  },
+  {
+   "title": "Sleep apnea",
+   "link": "includes",
+   "kind": "sign",
+   "points": [
+    "Loud snoring, pauses, morning headache",
+    "Apnea: 10 seconds or more",
+    "AHI: 5 mild, 15 moderate, 30 severe",
+    "No chest movement in the pause: central"
+   ]
+  },
+  {
+   "title": "Narcolepsy and restless legs",
+   "link": "includes",
+   "kind": "sign",
+   "points": [
+    "Sleep attacks; weak knees with laughter, still aware",
+    "Restless legs: evening urge, relieved by moving",
+    "Check ferritin and iron first",
+    "Kicks during sleep: limb movement disorder"
+   ]
+  },
+  {
+   "title": "Tests and CPAP",
+   "link": "is checked and treated with",
+   "kind": "action",
+   "points": [
+    "Lab sleep study is the full test",
+    "Home test: likely sleep apnea, healthy heart and lungs",
+    "CPAP all night, every sleep",
+    "Fix leaks and dryness; bring it to surgery"
+   ]
+  },
+  {
+   "title": "Sleep medicines",
+   "link": "may be treated with",
+   "kind": "med",
+   "points": [
+    "Zolpidem group: stop after sleep driving or walking",
+    "No alcohol, opioids, or next-day drowsy driving",
+    "Older adults: avoid; falls and confusion",
+    "Suvorexant: not in narcolepsy"
+   ]
+  },
+  {
+   "title": "Keep clients safe",
+   "link": "puts clients at risk of",
+   "kind": "danger",
+   "points": [
+    "Apnea plus opioids: head up, CPAP, oxygen monitor",
+    "Drowsy driver: arrange another ride",
+    "Sleepwalker: lock doors, gate stairs, guide back",
+    "Bedwetting: never punish"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "CPAP splints the throat open"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "sedatives raise fall and breathing risk"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "sleep attacks make driving unsafe"
+  }
+ ],
+ "nclex": "Hard to rouse with slow breathing? Wake the client first. For poor sleep, assess the cause before you give a pill."
+}

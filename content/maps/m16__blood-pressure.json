@@ -1,0 +1,89 @@
+{
+ "center": "Blood pressure",
+ "note": "The push of blood on artery walls, highest when the heart squeezes.",
+ "branches": [
+  {
+   "title": "The numbers",
+   "link": "is read as",
+   "kind": "concept",
+   "points": [
+    "Systolic: heart squeezes. Diastolic: heart rests",
+    "Pulse pressure: top minus bottom, normally 30 to 50",
+    "Compare with the client’s own usual reading",
+    "Wide with age: stiff arteries. Narrow: less blood per beat"
+   ]
+  },
+  {
+   "title": "What changes it",
+   "link": "is set by",
+   "kind": "cause",
+   "points": [
+    "Up: stronger pump, tight vessels, more fluid, thick blood",
+    "Down: bleeding, dehydration, wide vessels, weak heart",
+    "Short-term rise: pain, stress, coffee, smoking, exercise"
+   ]
+  },
+  {
+   "title": "Correct technique",
+   "link": "is measured with",
+   "kind": "action",
+   "points": [
+    "Rest 5 minutes, back supported, bare arm at heart level",
+    "Feel the pulse vanish; pump 30 higher",
+    "Let air out 2 to 3 mm Hg per second",
+    "First tap over silence, in adults and children"
+   ]
+  },
+  {
+   "title": "Limb choice",
+   "link": "must avoid",
+   "kind": "danger",
+   "points": [
+    "Dialysis fistula, running IV, cast, or injury",
+    "Side with armpit lymph nodes removed",
+    "Both arms out: thigh cuff, listen behind the knee",
+    "Chart the site; thigh reads higher"
+   ]
+  },
+  {
+   "title": "Technique errors",
+   "link": "can be wrong from",
+   "kind": "cause",
+   "points": [
+    "Small cuff or low arm: falsely high",
+    "Large cuff or raised arm: falsely low",
+    "Missed silent gap: falsely low systolic",
+    "Odd number and no symptoms: recheck before acting"
+   ]
+  },
+  {
+   "title": "Drop on standing",
+   "link": "can fall with",
+   "kind": "sign",
+   "points": [
+    "Down 20 systolic or 10 diastolic within 3 minutes",
+    "Lie 5 minutes first, then stand; stay close",
+    "Gray vision or pale: sit or lie down at once",
+    "Never stand a client who may be bleeding"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "A narrow gap plus a fast pulse means falling volume"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Good technique prevents false highs and lows"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Low volume and wide vessels make BP drop on standing"
+  }
+ ],
+ "nclex": "If a reading does not fit a well client, recheck it correctly. If the client has symptoms, act on the client first."
+}

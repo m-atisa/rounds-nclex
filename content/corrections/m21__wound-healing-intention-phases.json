@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": "m21/wound-healing-intention-phases",
+  "append": {
+   "section": "Phase 3: How does a scar mature?",
+   "field": "bullets",
+   "value": [
+    "<b>Scar care once the wound is fully closed:</b> use sunscreen so the scar does not darken. Gentle massage or silicone sheets may help flatten it. Ask the surgeon when to start.",
+    "<b>Lifting:</b> follow the surgeon’s limit and date. No pain does not mean full strength."
+   ]
+  },
+  "why": "Teaching points that answer common client questions in the item set."
+ },
+ {
+  "id": "m21b-036",
+  "set": {
+   "guide": [
+    "wound-healing-complications|Dehiscence: what if the wound reopens?",
+    "wound-healing-intention-phases|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A “pop” after coughing plus a gush of pink drainage means the wound may be opening; protect it and call the surgeon.",
+    "Edges pulling apart on a closed incision suggest dehiscence."
+   ]
+  },
+  "why": "Guide opened normal rebuilding; reopened edges decide."
+ },
+ {
+  "id": "m21-x5-029",
+  "set": {
+   "guide": [
+    "wound-healing-intention-phases|How does a wound close?"
+   ],
+   "hl": [
+    "There is more scarring and a higher infection risk.",
+    "Longer healing; more scarring; higher infection risk"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21f-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ },
+ {
+  "id": "m21-x5-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ },
+ {
+  "id": "m21-x5-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ },
+ {
+  "id": "m21-x5-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ },
+ {
+  "id": "m21-x5-046",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ },
+ {
+  "id": "m21-x5-048",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ },
+ {
+  "id": "m21-x5-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one timeline or definition."
+ }
+]

@@ -1,0 +1,388 @@
+[
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Client names a fear?</b> First ask which part worries them most. Teaching, breathing, or medicine comes after you know.",
+      "section": "Fear vs anxiety: can the client name it?"
+    },
+    "why": "m31-dm-002 keys this."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>A good sign:</b> vague dread or denial becomes a named fear, and the client asks to learn.",
+      "section": "Fear vs anxiety: can the client name it?"
+    },
+    "why": "m31-dm-036 tests this; only shown in the worked case."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Ready to learn?</b> The client asks a focused question and repeats a step correctly. A slower pulse or “I’m fine” is weaker proof.",
+      "section": "Severe anxiety and panic: stay, simplify, keep safe"
+    },
+    "why": "m31-dm-005 keys this."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Too anxious for discharge teaching?</b> Pause, stay, and lower the anxiety. Then teach with teach-back.",
+      "section": "Severe anxiety and panic: stay, simplify, keep safe"
+    },
+    "why": "m31-dm-039 keys this."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>The goal is safe expression, not zero anger.</b> Success sounds like, “When I start to get mad, I tell staff and we talk.”",
+      "section": "Anger: from displeasure to violence"
+    },
+    "why": "m31-dm-011 tests the outcome."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Once a client throws objects or threatens someone,</b> call the crisis team and move others away. Talking alone is no longer enough.",
+      "section": "Safety first with an angry client"
+    },
+    "why": "m31-dm-010 keys this step."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Sending an aide to a client who was violent?</b> Tell them the warning signs. If they appear, the aide steps out and reports at once.",
+      "section": "Safety first with an angry client"
+    },
+    "why": "m31-dm-040 tests delegation; not taught."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>No memory after a crash?</b> Check level of consciousness and pupils first. It may be a head injury, not repression.",
+      "section": "Defenses that block or bend reality"
+    },
+    "why": "m31-dm-033 keys this; it sat only in the source notes."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>A tidy reason for stopping a medicine?</b> Ask how the client decided before you teach. Cost, side effects, or fear may be the real reason.",
+      "section": "Defenses that block or bend reality"
+    },
+    "why": "m31-dm-032 keys this."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Punching walls at home is a warning sign</b> for partner violence. Ask the partner in private about safety, threats, and harm.",
+      "section": "Defenses that redirect feelings"
+    },
+    "why": "m31-dm-035 keys this; the table alone could teach the wrong idea."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Snapped at staff, no threats?</b> Name the feeling and ask about the real cause. If it continues, set a calm limit.",
+      "section": "Defenses that redirect feelings"
+    },
+    "why": "m31-dm-021 keys this."
+  },
+  {
+    "lesson": "m31/anxiety-defenses",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Denial during an emergency,</b> such as “just indigestion” with crushing chest pain: acknowledge the wish to leave and get the ECG now.",
+      "section": "Responding therapeutically to a defense"
+    },
+    "why": "m31-dm-018 keys this."
+  },
+  {
+    "id": "m31-dm-002",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Fear vs anxiety: can the client name it?"
+      ],
+      "hl": [
+        "First ask which part worries them most."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-036",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Fear vs anxiety: can the client name it?",
+        "anxiety-defenses|Defenses that block or bend reality"
+      ],
+      "hl": [
+        "vague dread or denial becomes a named fear, and the client asks to learn."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-005",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Severe anxiety and panic: stay, simplify, keep safe",
+        "anxiety-defenses|Fear vs anxiety: can the client name it?"
+      ],
+      "hl": [
+        "The client asks a focused question and repeats a step correctly.",
+        "Alert, wide focus; learns well"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-039",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Severe anxiety and panic: stay, simplify, keep safe"
+      ],
+      "hl": [
+        "Pause, stay, and lower the anxiety. Then teach with teach-back."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-011",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Anger: from displeasure to violence"
+      ],
+      "hl": [
+        "The goal is safe expression, not zero anger.",
+        "Displeasure put into words, leading to conflict resolution"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-010",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Safety first with an angry client"
+      ],
+      "hl": [
+        "call the crisis team and move others away. Talking alone is no longer enough.",
+        "Seclusion or restraint is a last resort."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-040",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Safety first with an angry client",
+        "anxiety-defenses|Anger: from displeasure to violence"
+      ],
+      "hl": [
+        "If they appear, the aide steps out and reports at once."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-038",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Anger: from displeasure to violence"
+      ],
+      "hl": [
+        "Threats, shouting, pacing, slamming doors, moving into your space",
+        "intoxication or withdrawal"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-033",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Defenses that block or bend reality"
+      ],
+      "hl": [
+        "Check level of consciousness and pupils first. It may be a head injury, not repression."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-032",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Defenses that block or bend reality"
+      ],
+      "hl": [
+        "Ask how the client decided before you teach.",
+        "Rationalization gives a good-sounding excuse."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-035",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Defenses that redirect feelings"
+      ],
+      "hl": [
+        "Ask the partner in private about safety, threats, and harm."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-021",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Defenses that redirect feelings"
+      ],
+      "hl": [
+        "Name the feeling and ask about the real cause.",
+        "Feelings go to a less dangerous target."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-018",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Responding therapeutically to a defense"
+      ],
+      "hl": [
+        "acknowledge the wish to leave and get the ECG now.",
+        "Do not argue, label, or say"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-016",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Cognitive indicators: how clients think through stress"
+      ],
+      "hl": [
+        "Becomes avoiding the problem",
+        "Ignoring feelings and not seeking help"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-020",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Common traps: look-alikes to tell apart",
+        "anxiety-defenses|Defenses that block or bend reality",
+        "anxiety-defenses|Defenses that redirect feelings"
+      ],
+      "hl": [
+        "Conscious choice to set aside vs unconscious blocking from awareness",
+        "Feeling moved to a safer target vs blame put on others for one’s own fault",
+        "Refuses the fact vs admits the act but shrinks its importance"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-030",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Defenses that borrow or rebuild strength"
+      ],
+      "hl": [
+        "copies an instructor’s nurturing way with clients",
+        "repeating adults’ rule",
+        "A person with strong sexual drives invests that energy"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-034",
+    "set": {
+      "guide": [
+        "anxiety-defenses|Defenses that redirect feelings",
+        "anxiety-defenses|Responding therapeutically to a defense"
+      ],
+      "hl": [
+        "Onto someone else as blame: projection",
+        "To a safer target: displacement",
+        "Into the opposite behavior: reaction formation"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "nur111-final-238",
+    "set": {
+      "guide": [
+        "stress-nursing-care|Collaborative therapies and medicine safety"
+      ],
+      "hl": [
+        "Daily for GAD; takes weeks; not for a panic attack or as needed."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m31-dm-015",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Matches one statement to one taught definition."
+  },
+  {
+    "id": "m31-dm-020",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Matches statements to taught clues."
+  },
+  {
+    "id": "m31-dm-023",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Names one defense from its taught clue."
+  },
+  {
+    "id": "m31-dm-025",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught rule."
+  },
+  {
+    "id": "m31-dm-029",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Sorts cues against one taught table."
+  },
+  {
+    "id": "m31-dm-030",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Matches examples to taught definitions."
+  }
+]

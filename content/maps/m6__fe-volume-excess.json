@@ -1,0 +1,89 @@
+{
+ "center": "Fluid volume excess",
+ "note": "The body holds too much salt and water. The biggest danger is fluid in the lungs.",
+ "branches": [
+  {
+   "title": "Two places fluid goes",
+   "link": "settles in",
+   "kind": "concept",
+   "points": [
+    "Vessels: bounding pulse, high BP, swollen neck veins",
+    "Third space: belly, chest, or tissues; vessels may be dry",
+    "Low albumin lets fluid leak out of vessels"
+   ]
+  },
+  {
+   "title": "Why fluid builds up",
+   "link": "is caused by",
+   "kind": "cause",
+   "points": [
+    "IV fluid or blood given too fast",
+    "Heart, kidney, or liver failure",
+    "Steroids and extra sodium; water follows sodium",
+    "Days after a burn, fluid returns to the vessels"
+   ]
+  },
+  {
+   "title": "Labs down, assessments up",
+   "link": "shows as",
+   "kind": "sign",
+   "points": [
+    "Down: hematocrit, BUN, urine specific gravity under 1.010",
+    "Up: BP, neck veins, crackles, edema, weight",
+    "Trouble breathing when lying flat",
+    "Older adult: new confusion, so check oxygen"
+   ]
+  },
+  {
+   "title": "Measure it",
+   "link": "is tracked by",
+   "kind": "test",
+   "points": [
+    "1 kg equals about 1 L of fluid",
+    "Report a gain over 2 lb in 24 hours",
+    "Central venous pressure normal: about 2 to 8 mmHg",
+    "Level at the right atrium; relevel after each move"
+   ]
+  },
+  {
+   "title": "Act on breathing first",
+   "link": "is treated by",
+   "kind": "action",
+   "points": [
+    "Slow the IV, sit the client up, give oxygen",
+    "Then call and expect furosemide; check potassium",
+    "Limit sodium and fluid; turn every 2 hours",
+    "Dyspnea during a transfusion: stop the blood first"
+   ]
+  },
+  {
+   "title": "Emergencies and teaching",
+   "link": "can lead to",
+   "kind": "danger",
+   "points": [
+    "Pink frothy sputum: fluid in the lungs",
+    "Air in a central line: clamp, left side, head down",
+    "Swollen belly with low BP: vessels are dry, report",
+    "Weigh every morning, same scale; never self-adjust diuretics"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Check perfusion before treating swelling as simple overload"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Crackles mean stop adding fluid"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Falling weight with clear lungs shows treatment works"
+  }
+ ],
+ "nclex": "Crackles or dyspnea during IV fluid: slow the IV, raise the head of the bed, give oxygen, then call."
+}

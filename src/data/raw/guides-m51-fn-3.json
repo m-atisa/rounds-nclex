@@ -229,13 +229,16 @@
      "check": {
       "q": "Why does a client in shock receive drugs IV rather than IM?",
       "a": "Poor blood flow to muscle slows and limits absorption. An IV drug goes straight into the blood."
-     }
+     },
+     "bullets": [
+      "<b>Genes and codeine:</b> some people turn codeine into morphine very fast. A normal dose can slow their breathing. If a relative had this reaction, tell the provider before giving codeine."
+     ]
     },
     {
      "heading": "Half-life, blood levels, and the therapeutic range",
      "keyIdea": "Half-life tells how fast a drug leaves; for narrow-range drugs, blood levels guide dosing, but always read them with the client’s signs.",
      "source": "Exemplar 51.D summary §2 (blood drug levels), p. 2894; half-life, peak, and trough added for the NCLEX",
-     "body": "<p>A drug’s <b>half-life</b> is the time it takes for its blood level to fall by half. A long half-life means the drug lasts longer and builds up more easily. A steady level takes about four to five half-lives.</p><p>Your course says a blood drug level is the most accurate way to judge a drug’s effect, especially in children and older adults. Levels matter most for drugs with a <b>narrow therapeutic range</b>. For these drugs, the helpful level and the toxic level sit close together.</p><p>Always read the level with the client’s signs. A client with low albumin can be toxic with a normal level.</p><p>A <b>trough</b> is the lowest level. Draw it just before the next dose. A <b>peak</b> is the highest level. Its timing depends on the drug and route, so follow the lab or pharmacy schedule.</p>",
+     "body": "<p>A drug’s <b>half-life</b> is the time it takes for its blood level to fall by half. A long half-life means the drug lasts longer and builds up more easily. A steady level takes about four to five half-lives. After the last dose, the drug takes about that long to clear.</p><p>Your course says a blood drug level is the most accurate way to judge a drug’s effect, especially in children and older adults. Levels matter most for drugs with a <b>narrow therapeutic range</b>. For these drugs, the helpful level and the toxic level sit close together.</p><p>Always read the level with the client’s signs. A client with low albumin can be toxic with a normal level.</p><p>A <b>trough</b> is the lowest level. Draw it just before the next dose. A <b>peak</b> is the highest level. Its timing depends on the drug and route, so follow the lab or pharmacy schedule.</p>",
      "table": {
       "headers": [
        "Drug",
@@ -279,7 +282,7 @@
      "source": "Exemplar 51.D summary §2, Focus on Diversity and Culture: Age and Pharmacokinetics, p. 2894; infant ADME details added for the NCLEX",
      "body": "<p>Your course says young children have faster metabolism and excretion. That is true for many drugs in toddlers and school-age children. It is not true for newborns and young infants.</p><p>A newborn’s liver enzymes and kidneys are immature. Many drugs stay in the body longer and can build up. Kidney function reaches adult levels by about age 1 to 2.</p><p>Doses for children are based on weight in kilograms, or on body surface area. A small math error can cause a large overdose. Check every pediatric dose against a reference. Follow your facility’s rule for a second nurse check on high-alert drugs.</p>",
      "bullets": [
-      "<b>Absorption:</b> thin skin with a large surface area takes in more of a topical drug. IM absorption varies with small muscles.",
+      "<b>Absorption:</b> thin skin with a large surface area takes in more of a topical drug. A tight cover, such as plastic pants, raises it more. IM absorption varies with small muscles.",
       "<b>Distribution:</b> more body water spreads water-soluble drugs through a larger volume. Less albumin leaves more free drug. A leaky blood-brain barrier lets more drug reach the brain.",
       "<b>Metabolism:</b> slow in newborns; often faster than adults, per kilogram, in young children.",
       "<b>Excretion:</b> kidney-cleared drugs stay longer in newborns.",
@@ -398,7 +401,7 @@
      "source": "Exemplar 51.D summary §1 (ADE definition), §3 (adverse effects), and Box 51.1, p. 2895; emergency steps added for the NCLEX",
      "body": "<p>A <b>drug allergy</b> is an immune reaction. An earlier exposure sensitizes the body, so a reaction often comes with a later dose. Even a tiny amount can trigger it. Mild signs are rash, hives, and itching. Swelling of the lips, tongue, or throat is more serious.</p><p><b>Anaphylaxis</b> is a severe, fast, whole-body reaction. It can close the airway and drop the blood pressure within minutes. Watch for throat tightness, hoarseness, wheezing, low blood pressure, and a sense of doom. Most start within minutes, fastest with IV drugs.</p><p>Do not confuse allergy with a side effect. Nausea from codeine is an intolerance, not an allergy. Ask, “What happened when you took it?” Record the drug and the exact reaction.</p>",
      "steps": [
-      "Stop the drug. For an IV drug, stop the infusion but keep the IV access.",
+      "Stop the drug. For an IV drug, stop the infusion but keep the IV access. Do not flush the old tubing, because it still holds the drug.",
       "Stay with the client and call for help, such as a rapid response team.",
       "Give IM epinephrine in the outer thigh, as ordered or by protocol. It is the first-line drug.",
       "Support airway and breathing; give oxygen. Lay the client flat with legs raised, unless sitting eases breathing.",
@@ -497,7 +500,10 @@
      "check": {
       "q": "A client on theophylline starts ciprofloxacin and reports a racing heart and tremor. What do you suspect?",
       "a": "Theophylline toxicity from the interaction. Check vital signs, hold the next dose, and notify the provider. A level may be ordered."
-     }
+     },
+     "bullets": [
+      "<b>INR above target:</b> hold the warfarin, check for bleeding, and call the provider."
+     ]
     },
     {
      "heading": "Adverse drug events: four types, six error points",

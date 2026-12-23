@@ -1,0 +1,90 @@
+{
+ "center": "Blood pressure and organ blood flow",
+ "note": "A reading is only as good as the technique. MAP (mean arterial pressure) shows if organs get enough blood.",
+ "branches": [
+  {
+   "title": "What sets the pressure",
+   "link": "is set by",
+   "kind": "cause",
+   "points": [
+    "Heart output, artery resistance, blood volume",
+    "Pain, stress, exercise, caffeine: raise it",
+    "Opioids, bleeding, sepsis, sleep: lower it",
+    "Children: normal rises with age"
+   ]
+  },
+  {
+   "title": "Adult categories",
+   "link": "is sorted by",
+   "kind": "concept",
+   "points": [
+    "Normal: below 120 and below 80",
+    "Elevated: 120 to 129 and below 80",
+    "Stage 1: 130 to 139 or 80 to 89",
+    "Stage 2: 140 or more, or 90 or more"
+   ]
+  },
+  {
+   "title": "Get a true reading",
+   "link": "depends on",
+   "kind": "action",
+   "points": [
+    "Rest 5 minutes; back, feet, arm supported",
+    "Small cuff reads high; large reads low",
+    "Feel the pulse first, then listen",
+    "Average two readings, 1 to 2 minutes apart"
+   ]
+  },
+  {
+   "title": "Work out the MAP",
+   "link": "is averaged by",
+   "kind": "test",
+   "points": [
+    "Lower number plus one third of the gap",
+    "120/80 gives about 93",
+    "Normal is about 70 to 100",
+    "Below 65: organs at risk; act"
+   ]
+  },
+  {
+   "title": "Home checks",
+   "link": "is tracked with",
+   "kind": "teach",
+   "points": [
+    "Upper-arm cuff in the right size",
+    "Two readings, morning and evening",
+    "Write down every one; bring the log",
+    "Never change pills from one reading"
+   ]
+  },
+  {
+   "title": "Act now",
+   "link": "is an emergency with",
+   "kind": "danger",
+   "points": [
+    "Above 180/120 plus chest pain or confusion",
+    "Tearing pain with a big arm difference",
+    "Child: systolic below 70 + (2 × age)",
+    "Dizzy on standing: sit or lie down first"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 1,
+   "label": "Poor technique puts clients in the wrong category"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Low MAP plus confusion needs help now"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "Same rest, position, and cuff rules at home"
+  }
+ ],
+ "nclex": "If the number does not fit the client, look at the client first, then recheck by hand. Sick client plus bad number: call for help."
+}

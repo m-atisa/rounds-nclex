@@ -216,7 +216,12 @@
      "body": "<p>When a reading is above 180 systolic and/or above 120 diastolic, recheck it with the right cuff. Then look for <b>acute target-organ damage</b>. If there is none, it is <b>severe hypertension</b>. The provider usually restarts or adds oral medicine. Lowering it too fast can cause a stroke.</p><p>With organ damage, it is a <b>hypertensive emergency</b>. Expect ICU care and IV medicine, lowering BP by no more than about 25% in the first hour. The Module 16 lesson on perfusion emergencies covers BP crisis care.</p><p><b>Low BP</b> is often a systolic below 90 or a MAP below 65. A fit adult may run 95/60 and feel fine. The same number with dizziness, confusion, cool skin, and low urine output means poor perfusion. <b>Orthostatic hypotension</b> is a drop of 20 or more systolic, or 10 or more diastolic, within 3 minutes of standing. It raises fall risk.</p>",
      "bullets": [
       "<b>Organ-damage cues:</b> severe headache, confusion, vision change, chest pain, shortness of breath, new weakness or trouble speaking, seizure, or low urine output.",
-      "<b>Low-perfusion cues:</b> dizziness, new confusion, pale or cool skin, a fast weak pulse, and urine below 0.5 mL/kg/hr."
+      "<b>Low-perfusion cues:</b> dizziness, new confusion, pale or cool skin, a fast weak pulse, and urine below 0.5 mL/kg/hr.",
+      [
+       "<b>Dizzy on standing:</b> help the client sit or lie down first. Then chart, report, and review medicines.",
+       "<b>To check for orthostatic hypotension:</b> measure after 5 minutes lying down. Help the client sit, then stand, and measure again each time. Recheck at 1 and 3 minutes of standing.",
+       "<b>Pressure falling too fast on IV medicine,</b> or the client turns drowsy: slow the infusion per protocol and call the provider now."
+      ]
      ],
      "check": {
       "q": "A client’s BP is 188/118. He feels fine, has no symptoms, and missed two days of his pills. Emergency?",
@@ -286,7 +291,8 @@
      "body": "<p>Measure the arm around its middle. Choose a cuff whose <b>bladder length is about 80%</b> of that circumference and whose <b>width is about 40%</b>. Your course says the cuff should “cover 80% of the upper arm.” The 80% rule is about how far the bladder wraps <i>around</i> the arm, not how much of its length it covers. In a child, the bladder should wrap 80–100% of the way around.</p><p>A <b>cuff too small reads falsely high</b>. A <b>cuff too large reads falsely low</b>. Use the size lines printed on the cuff.</p><p><b>Position:</b> seated, back supported, feet flat, legs uncrossed. Rest the forearm on a surface so the cuff is at heart level. An arm below the heart reads high. An arm above the heart reads low. Put the cuff on bare skin, about 2–3 cm above the elbow crease.</p><p><b>Limb:</b> the brachial artery is the usual site. The Module 16 BP lesson covers limb choice and the thigh site in depth.</p>",
      "bullets": [
       "Avoid an arm with an IV line, a dialysis fistula or graft, a skin graft, a cast, paralysis, or major trauma.",
-      "Do not use the arm on the side of breast, axillary, or shoulder surgery or a mastectomy unless the provider says it is safe."
+      "Do not use the arm on the side of breast, axillary, or shoulder surgery or a mastectomy unless the provider says it is safe.",
+      "<b>Both arms off limits?</b> Use a thigh with a thigh-size cuff, and listen behind the knee. The systolic often reads higher there, so chart the site."
      ],
      "check": {
       "q": "A client’s arm measures 34 cm around. About how long should the bladder be?",
@@ -302,7 +308,8 @@
       "<b>Phase I:</b> the first clear tapping. Record it as the systolic.",
       "<b>Phase II:</b> soft swishing. <b>Phase III:</b> sharper, crisp tapping.",
       "<b>Phase IV:</b> sounds become muffled and fade.",
-      "<b>Phase V:</b> silence. Record it as the diastolic in adults and children."
+      "<b>Phase V:</b> silence. Record it as the diastolic in adults and children.",
+      "<b>These raise the reading:</b> talking, crossed legs, no back support, a full bladder, and recent caffeine, smoking, or exercise."
      ],
      "steps": [
       "Palpate the radial or brachial pulse while inflating. Note where it disappears: the estimated systolic.",
@@ -324,7 +331,10 @@
      "check": {
       "q": "Right arm 136/84, left arm 148/88, both confirmed. Which arm do you use from now on?",
       "a": "The left, the arm with the higher reading. Report the 12 mm Hg systolic difference, because it is over 10."
-     }
+     },
+     "bullets": [
+      "<b>Tearing chest or back pain with a big arm difference:</b> stay with the client and call the rapid response team. Do not wait to recheck."
+     ]
     },
     {
      "heading": "Manual vs automated readings",
@@ -345,12 +355,13 @@
     {
      "heading": "MAP: a measure of organ perfusion",
      "keyIdea": "MAP is the average pressure pushing blood into organs; normal is about 70–100, and below 60–65 organs are underperfused.",
-     "source": "Unit 1 slides, Vital Signs, slide 32 (MAP; “more accurate” clarified); sepsis target from the Surviving Sepsis Campaign 2021 (see the Module 9 Infection lesson)",
+     "source": "Unit 1 slides, Vital Signs, slide 32 (MAP; “more accurate” clarified); sepsis target from the Surviving Sepsis Campaign 2021 and 2026 (see the Module 9 Infection lesson)",
      "body": "<p><b>Mean arterial pressure</b> is the average pressure in the arteries over one full heartbeat. It is what pushes blood into the brain, heart, and kidneys. The heart spends more time filling than pumping. So MAP sits closer to the diastolic than to the systolic.</p><p><b>Normal MAP is about 70–100 mm Hg.</b> Below 60–65, organs may not get enough blood. Urine drops, the client grows confused, and lactate rises.</p><p>Your course says MAP is “more accurate than systolic.” Correct this. MAP is a different measure, not a better reading. It tells you about <b>perfusion</b>. A systolic of 90 can come with a MAP of 70 or 60, so MAP gives a clearer view of organ blood flow.</p>",
      "bullets": [
       "<b>Sepsis and septic shock:</b> the starting target is a MAP of 65 or more. The Module 9 lesson <i>Infection: Cues, Stages, Sepsis and Treatment</i> covers the bundle.",
       "<b>Head injury:</b> cerebral perfusion pressure (CPP) = MAP − intracranial pressure. A low MAP or high ICP lowers brain blood flow.",
-      "<b>High MAP:</b> a MAP well above 100 means high pressure on vessel walls. Like any high BP, a MAP that stays high raises the risk of heart disease, stroke, and death from them."
+      "<b>High MAP:</b> a MAP well above 100 means high pressure on vessel walls. Like any high BP, a MAP that stays high raises the risk of heart disease, stroke, and death from them.",
+      "<b>Septic shock from age 65:</b> 2026 guidance starts with a MAP goal of 60 to 65. Follow the prescribed goal."
      ],
      "check": {
       "q": "Two clients both have a systolic of 92. One is 92/64, the other 92/44. Which worries you more?",
@@ -516,7 +527,7 @@
      "heading": "Worked case: putting a full vital sign set together",
      "keyIdea": "Read every vital sign together and against the baseline; a falling MAP with fever, fast heart rate, fast breathing, and confusion is a perfusion emergency.",
      "source": "Added: worked example based on Unit 1 slides, Vital Signs (temperature, pulse, respirations, SpO2, BP, and MAP); sepsis care from the Module 9 Infection lesson",
-     "body": "<p>Mr. Lewis, 68, is on day 2 after bowel surgery. At 0800 his vitals were T 37.1 °C, P 84, R 16, SpO2 96% on room air, and BP 128/76. At 1200 the nurse aide reports T 38.6 °C, P 118, R 26, SpO2 92%, and BP 92/50 on the automated cuff. Pain is 4/10. His daughter says, “He’s mixing up words.”</p>",
+     "body": "<p>Mr. Lewis, 58, is on day 2 after bowel surgery. At 0800 his vitals were T 37.1 °C, P 84, R 16, SpO2 96% on room air, and BP 128/76. At 1200 the nurse aide reports T 38.6 °C, P 118, R 26, SpO2 92%, and BP 92/50 on the automated cuff. Pain is 4/10. His daughter says, “He’s mixing up words.”</p>",
      "steps": [
       "<b>Recognize cues:</b> fever (38.6 °C = 101.5 °F), heart rate up 34, breathing fast, SpO2 down, BP down, and new confusion. Pain is only 4/10, so pain does not explain the change.",
       "<b>Analyze:</b> MAP = 50 + (42 ÷ 3) = 64, below 65. The heart rate is higher than the systolic. With fever and new confusion, this fits sepsis with poor perfusion.",

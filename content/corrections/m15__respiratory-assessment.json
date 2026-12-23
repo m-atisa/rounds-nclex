@@ -1,0 +1,51 @@
+[
+ {
+  "lesson": "m15/respiratory-assessment",
+  "find": "Listen on bare skin with the diaphragm of the stethoscope.",
+  "replace": "Ask the client to breathe slowly and deeply through the mouth. Listen on bare skin with the diaphragm of the stethoscope.",
+  "why": "Course-test item 138 keys mouth breathing; the lesson left it out."
+ },
+ {
+  "lesson": "m15/respiratory-assessment",
+  "find": "Grating, like leather rubbing; in and out; one spot",
+  "replace": "Grating, like leather rubbing; in and out; one spot; stops when the breath is held",
+  "why": "Course-test item 244 needs this fact."
+ },
+ {
+  "lesson": "m15/respiratory-assessment",
+  "find": "how often the rescue inhaler is used, plus opioids",
+  "replace": "how often the rescue inhaler is used (every day means poor control, so report it), plus opioids",
+  "why": "Question x1-030 needs the meaning, not only the question."
+ },
+ {
+  "id": "m15-x1-030",
+  "set": {
+   "hl": [
+    "how often the rescue inhaler is used (every day means poor control, so report it)"
+   ]
+  },
+  "why": "Highlights the deciding line."
+ },
+ {
+  "id": "nur111-final-138",
+  "set": {
+   "hl": [
+    "Ask the client to breathe slowly and deeply through the mouth.",
+    "Listen on bare skin with the diaphragm of the stethoscope.",
+    "Compare side to side.",
+    "Listen through a full breath in and out at each spot."
+   ]
+  },
+  "why": "Highlights all four technique points."
+ },
+ {
+  "id": "nur111-final-073",
+  "set": {
+   "hl": [
+    "Short pops, like hair rubbed near your ear; often on breathing in",
+    "fluid overload"
+   ]
+  },
+  "why": "Removes stray highlights about stridor and rhonchi."
+ }
+]

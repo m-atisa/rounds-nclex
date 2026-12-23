@@ -77,7 +77,7 @@
    "priority": true,
    "topic": "promotion-interventions",
    "ref": "Module 16 · Perfusion · Health Promotion, Independent & Collaborative Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -163,7 +163,14 @@
    ],
    "rationale": "Tracking intake and output is an independent nursing intervention because a drop in urine output can be an early sign that the kidneys are not being perfused well. An output of 20 mL/hr for 2 hours is below the usual minimum of 30 mL/hr and, after a procedure using contrast, needs the nurse's assessment of perfusion and fluid status. The most tempting distractor is the client voiding frequently after furosemide, but increased urination is the intended effect of the diuretic. The stable BP and the request for fluids are expected or routine findings.",
    "takeaway": "A falling urine output is an early perfusion warning; increased urination after a diuretic is expected.",
-   "alsoTests": []
+   "alsoTests": [],
+   "guide": [
+    "promotion-interventions|Monitoring, devices, and delegation"
+   ],
+   "hl": [
+    "Report urine under 30 mL/hr.",
+    "More urine after a diuretic is expected."
+   ]
   },
   {
    "id": "m16-x3-005",
@@ -629,7 +636,14 @@
    ],
    "rationale": "Independent nursing interventions are actions the nurse can take without an order to support and promote perfusion: teaching, promoting circulation and venous return, monitoring intake and output and daily weights, providing psychosocial support, and starting CPR. Collaborative therapies are provided by the interprofessional team and require orders or referrals, including medications, surgery, and cardiac rehabilitation. Cardiac rehab is a tempting choice because nurses often teach about it, but enrolling the client requires a provider referral. Giving furosemide is likewise a prescribed therapy even when the nurse recognizes the need.",
    "takeaway": "Independent = teach, promote circulation, monitor I&O, support, start CPR; collaborative = medications, surgery, cardiac rehab.",
-   "alsoTests": []
+   "alsoTests": [],
+   "guide": [
+    "promotion-interventions|What does the whole team provide?"
+   ],
+   "hl": [
+    "medicines, surgery, and cardiac rehab.",
+    "teaching, ankle pumps, intake and output, emotional support, and CPR."
+   ]
   },
   {
    "id": "m16-x3-018",
@@ -731,7 +745,14 @@
    ],
    "rationale": "Chronic hypoxemia in a child with a cyanotic heart defect causes compensatory polycythemia: the marrow makes extra red cells to carry more oxygen, which also makes the blood thicker. Fever and poor intake can cause dehydration, which thickens the blood even more and raises the risk of clots, including cerebral thrombosis. Care therefore focuses on maintaining hydration, monitoring fluid balance, and watching for neurologic changes. Restricting fluids is tempting because children are sensitive to volume overload, but in this situation dehydration is the immediate danger.",
    "takeaway": "Polycythemic child + dehydration = thick blood and stroke risk; hydrate, monitor I&O, and watch neuro status.",
-   "alsoTests": []
+   "alsoTests": [],
+   "guide": [
+    "lifespan|How do children react to low oxygen?"
+   ],
+   "hl": [
+    "do not restrict fluids unless prescribed. Offer sips often",
+    "If the child gets dehydrated, blood gets even thicker."
+   ]
   },
   {
    "id": "m16-x3-021",
@@ -801,6 +822,14 @@
    "takeaway": "Infant vital signs: apical pulse and respirations first while calm; arm and thigh BPs are equal before age 1.",
    "alsoTests": [
     "peripheral-assessment"
+   ],
+   "guide": [
+    "lifespan|Checking a child's pulse and BP"
+   ],
+   "hl": [
+    "Under age 1, arm and thigh pressures are equal.",
+    "In infants and young children, use the apical pulse.",
+    "if you can’t hear it with a stethoscope or Doppler, use palpation."
    ]
   },
   {
@@ -867,7 +896,13 @@
    "alsoTests": [
     "hemostasis"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How does pregnancy change circulation?"
+   ],
+   "hl": [
+    "a clot may have reached the lungs. See this client first."
+   ]
   },
   {
    "id": "m16-x3-025",
@@ -999,7 +1034,13 @@
    "rationale": "Older adults often present with heart problems atypically: instead of chest pain, the first sign may be mental status changes, agitation, or falls. A sudden change in behavior in a resident with heart failure could reflect low oxygen or poor perfusion to the brain. The nurse assesses vital signs, oxygen saturation, and skin perfusion before treating the behavior. Attributing the change to dementia is tempting because the resident has a known diagnosis, but a new, acute change is never assumed to be the chronic condition.",
    "takeaway": "New confusion, agitation, or falls in an older adult may be the first sign of a heart problem; assess perfusion first.",
    "alsoTests": [],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How do older adults show heart problems?"
+   ],
+   "hl": [
+    "check vital signs, oxygen level, and skin first."
+   ]
   },
   {
    "id": "m16-x3-029",
@@ -1073,7 +1114,7 @@
    "type": "sata",
    "topic": "lifespan",
    "ref": "Module 16 · Perfusion · Lifespan Considerations in Perfusion",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1104,7 +1145,14 @@
    ],
    "rationale": "By age 80, GFR may be reduced by 30% to 50%, the kidneys retain water, and they cannot concentrate urine well, so older adults can become overloaded or dehydrated more easily. Extra fluid increases preload and taxes a heart that already has less reserve, so the nurse monitors lung sounds, daily weights, and intake and output. New confusion or restlessness can be the first sign of a cardiac or oxygenation problem in an older adult. Speeding up the IV is tempting because older adults dehydrate easily, but rapid fluids can tip a stiff, aging heart into failure.",
    "takeaway": "Older adults on IV fluids: watch for overload and dehydration with lung sounds, daily weights, I&O, and mental status.",
-   "alsoTests": []
+   "alsoTests": [],
+   "guide": [
+    "lifespan|What changes in the aging body?"
+   ],
+   "hl": [
+    "do not speed the rate. Listen for crackles, weigh daily, and track intake and output.",
+    "GFR down 30–50% by age 80; water retention; less able to concentrate urine"
+   ]
   },
   {
    "id": "m16-x3-031",
@@ -1137,7 +1185,13 @@
    "alsoTests": [
     "conduction-system"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|What changes in the aging body?"
+   ],
+   "hl": [
+    "Hold a drug that slows the heart, such as metoprolol, check BP and alertness, then notify the provider."
+   ]
   },
   {
    "id": "m16-x3-032",
@@ -1284,7 +1338,15 @@
    ],
    "rationale": "Normal pregnancy brings a higher cardiac output and pulse, a 40% to 50% rise in blood volume with a slightly lower hematocrit, more white cells, and higher fibrinogen and clotting factors. These changes support mother and baby but also raise the risk of venous thrombosis. BP is lowest in the second trimester and returns toward the prepregnancy level, so a reading well above baseline is a warning sign. The rising fibrinogen is tempting to flag because it relates to clotting, but it is an expected change; the calf findings are what show an actual clot may be present.",
    "takeaway": "Pregnancy normally raises pulse, WBC, and clotting factors and lowers hematocrit slightly; rising BP and a painful calf are not normal.",
-   "alsoTests": []
+   "alsoTests": [],
+   "guide": [
+    "lifespan|How does pregnancy change circulation?"
+   ],
+   "hl": [
+    "BP of 140/90 or higher in pregnancy is not normal. Report it.",
+    "Because plasma rises more, the hematocrit drops slightly",
+    "fibrin, fibrinogen, and factors VII, VIII, IX, and X rise."
+   ]
   }
  ]
 }

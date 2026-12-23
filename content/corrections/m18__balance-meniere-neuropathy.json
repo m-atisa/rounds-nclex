@@ -1,0 +1,282 @@
+[
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Trouble starting urine</b> on meclizine: scan the bladder first, then report the volume and the drug.",
+   "section": "Vertigo drugs: helpful short term, risky later"
+  },
+  "why": "m18-bn-005 keys this action."
+ },
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Still off balance weeks after neuritis?</b> Vestibular rehab with a physical therapist retrains the brain. Long-term meclizine slows that recovery.",
+   "section": "Vestibular neuritis and BPPV"
+  },
+  "why": "m18-bn-027 was not taught in the part its guide opened."
+ },
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "find": "Destroys hearing in that ear; used when hearing is already poor",
+  "replace": "Destroys hearing in that ear; used when hearing is already poor. Dizziness is expected at first, so prevent falls",
+  "why": "m18-bn-014 needs the post-op priority."
+ },
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Nurse aide may</b> help with toileting, keep the walker in reach, and measure vital signs. The RN assesses balance, interprets results, and teaches.",
+   "section": "Balance and smell loss: safety at home and hospital"
+  },
+  "why": "m18-bn-026 tests delegation."
+ },
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "append": {
+   "field": "bullets",
+   "value": "<b>New foot wound:</b> look at it first for size, drainage, redness, and warmth. Then take off the pressure and notify the provider.",
+   "section": "Foot care: prevent burns and pressure injuries"
+  },
+  "why": "m18-bn-017 keys assessment first."
+ },
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Very drowsy or breathing slowly?</b> Stay with the client and check oxygen saturation first. Then notify the provider and hold the next dose.",
+   "section": "Pain medicines for neuropathic pain"
+  },
+  "why": "m18-bn-021 keys this order."
+ },
+ {
+  "id": "m18-bn-005",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Vertigo drugs: helpful short term, risky later"
+   ],
+   "hl": [
+    "scan the bladder first, then report the volume and the drug.",
+    "urinary retention"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-027",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Vestibular neuritis and BPPV",
+    "balance-meniere-neuropathy|Balance and smell loss: safety at home and hospital"
+   ],
+   "hl": [
+    "Vestibular rehab with a physical therapist retrains the brain. Long-term meclizine slows that recovery."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-014",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Preventing attacks, specialists, and surgery",
+    "balance-meniere-neuropathy|During a Ménière attack: still, dark, safe"
+   ],
+   "hl": [
+    "Dizziness is expected at first, so prevent falls",
+    "Use fall precautions. Help with every trip to the bathroom."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-026",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Balance and smell loss: safety at home and hospital"
+   ],
+   "hl": [
+    "help with toileting, keep the walker in reach, and measure vital signs. The RN assesses balance, interprets results, and teaches."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-017",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Foot care: prevent burns and pressure injuries"
+   ],
+   "hl": [
+    "look at it first for size, drainage, redness, and warmth. Then take off the pressure and notify the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-021",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Pain medicines for neuropathic pain"
+   ],
+   "hl": [
+    "Stay with the client and check oxygen saturation first.",
+    "breathing risk with opioids or sedatives"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-016",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Monofilament testing and the foot exam"
+   ],
+   "hl": [
+    "Have the client close their eyes.",
+    "Avoid calluses, scars, and sores.",
+    "Show the client the filament on a hand"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-015",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Peripheral neuropathy: causes and the stocking-glove pattern"
+   ],
+   "hl": [
+    "Most common cause; glucose control slows it",
+    "platinum drugs, taxanes, and vincristine",
+    "Vitamin B12 deficiency",
+    "Alcohol use"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-029",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Common traps: look-alikes to tell apart",
+    "balance-meniere-neuropathy|Dizziness or vertigo? Name it first"
+   ],
+   "hl": [
+    "orthostatic vital signs and a drug review first.",
+    "Orthostatic hypotension, fluid loss, drugs, heart rhythm, low glucose"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-004",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Vestibular neuritis and BPPV"
+   ],
+   "hl": [
+    "BPPV often clears on its own over days to weeks, but it can come back.",
+    "rise slowly, sit on the bed edge before standing, and use a night-light."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-031",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Vestibular neuritis and BPPV"
+   ],
+   "hl": [
+    "Rolling over in bed, lying down, or looking up sets it off.",
+    "It moves the crystals back where they belong."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-037",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Foot care: prevent burns and pressure injuries"
+   ],
+   "hl": [
+    "Sitting in one spot can damage numb skin unnoticed.",
+    "Change position often in bed and chair; check bony areas"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-041",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|During a Ménière attack: still, dark, safe",
+    "balance-meniere-neuropathy|Vertigo drugs: helpful short term, risky later"
+   ],
+   "hl": [
+    "Give prescribed antiemetics and vestibular suppressants.",
+    "Drugs are for short-term relief of severe nausea or a bad attack."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-042",
+  "set": {
+   "guide": [
+    "balance-meniere-neuropathy|Balance and smell loss: safety at home and hospital",
+    "balance-meniere-neuropathy|Foot care: prevent burns and pressure injuries"
+   ],
+   "hl": [
+    "Good lighting and night-lights; clear floors, no loose rugs; grab bars; rise slowly",
+    "Walk barefoot, even indoors or at the beach"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-bn-002",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught red-flag list."
+ },
+ {
+  "id": "m18-bn-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught fact about gentamicin."
+ },
+ {
+  "id": "m18-bn-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: prevent falls."
+ },
+ {
+  "id": "m18-bn-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recognizes taught drug risks."
+ },
+ {
+  "id": "m18-bn-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught action for fluid loss."
+ },
+ {
+  "id": "m18-bn-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught cause."
+ }
+]

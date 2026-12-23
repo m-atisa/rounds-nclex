@@ -1,0 +1,251 @@
+[
+ {
+  "lesson": "m47/agencies-accreditation",
+  "append": {
+   "section": "Which federal agency handles what?",
+   "field": "bullets",
+   "value": [
+    "<b>Sick client first, agency second.</b> Treat low blood pressure or bleeding before you call any agency.",
+    "<b>“Everyone would be better off without me”:</b> ask directly about suicide and a plan. Then share 988."
+   ]
+  },
+  "why": "m47-x1-039 and m47-x1-046 test these."
+ },
+ {
+  "lesson": "m47/agencies-accreditation",
+  "append": {
+   "section": "What do state and local agencies do?",
+   "field": "bullets",
+   "value": [
+    "<b>Minors and sexual health:</b> a minor can consent to testing and treatment for a sexually transmitted infection. City clinics offer confidential care.",
+    "<b>Emergency at a routine visit:</b> pregnancy with severe headache, seeing spots, and blood pressure of 160/110 or higher needs obstetric care now. The WIC visit waits."
+   ]
+  },
+  "why": "m47-x1-041 and m47-x1-069 test these."
+ },
+ {
+  "lesson": "m47/agencies-accreditation",
+  "append": {
+   "section": "How are international groups sorted?",
+   "field": "bullets",
+   "value": "<b>Update:</b> in July 2025, USAID’s foreign aid work moved to the U.S. State Department. Course exams may still use USAID as the bilateral example."
+  },
+  "why": "Current status of USAID."
+ },
+ {
+  "lesson": "m47/agencies-accreditation",
+  "append": {
+   "section": "What does The Joint Commission expect?",
+   "field": "bullets",
+   "value": [
+    "<b>Error in progress:</b> stop the drug or infusion, then assess the client. Reports to the facility, the FDA, or anyone else come later.",
+    "<b>Critical result by phone:</b> write it down, read it back with two identifiers, and call the provider.",
+    "<b>Two identifiers:</b> use name, birth date, or record number. Never use a room number or a yes-or-no question.",
+    "<b>Report near misses and falls now,</b> even with no harm and even before a survey. If told to wait, file the report and tell the manager."
+   ]
+  },
+  "why": "m47-pro-034, x1-036, 054, 055, 058, 059 test these."
+ },
+ {
+  "lesson": "m47/agencies-accreditation",
+  "append": {
+   "section": "North Carolina practice note",
+   "field": "bullets",
+   "value": [
+    "<b>Impaired coworker:</b> stop them from giving care and tell the charge nurse at once. The Board report follows.",
+    "<b>Just Culture response:</b> console after human error and fix the system. Coach at-risk behavior. Discipline reckless behavior. Judge the behavior, not the outcome."
+   ]
+  },
+  "why": "m47-x1-060 and m47-x1-062 test these."
+ },
+ {
+  "id": "m47-pro-030",
+  "set": {
+   "guide": [
+    "agencies-accreditation|North Carolina practice note"
+   ],
+   "hl": [
+    "Anyone who suspects a juvenile (under 18) is abused, neglected, or dependent must report to county DSS.",
+    "Report suspicion; do not wait for proof."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-pro-034",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "stop the drug or infusion, then assess the client.",
+    "use name, birth date, or record number."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-036",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "stop the drug or infusion, then assess the client. Reports to the facility, the FDA, or anyone else come later."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-039",
+  "set": {
+   "guide": [
+    "agencies-accreditation|Which federal agency handles what?",
+    "agencies-accreditation|What do state and local agencies do?"
+   ],
+   "hl": [
+    "Treat low blood pressure or bleeding before you call any agency.",
+    "Restaurant food-poisoning cluster"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-041",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What do state and local agencies do?"
+   ],
+   "hl": [
+    "a minor can consent to testing and treatment for a sexually transmitted infection. City clinics offer confidential care."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-046",
+  "set": {
+   "guide": [
+    "agencies-accreditation|Which federal agency handles what?"
+   ],
+   "hl": [
+    "ask directly about suicide and a plan. Then share 988."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-054",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "Report near misses and falls now,"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-055",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "If told to wait, file the report and tell the manager."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-058",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "write it down, read it back with two identifiers, and call the provider."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-059",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "use name, birth date, or record number. Never use a room number or a yes-or-no question."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-060",
+  "set": {
+   "guide": [
+    "agencies-accreditation|North Carolina practice note"
+   ],
+   "hl": [
+    "stop them from giving care and tell the charge nurse at once. The Board report follows."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-062",
+  "set": {
+   "guide": [
+    "agencies-accreditation|North Carolina practice note"
+   ],
+   "hl": [
+    "console after human error and fix the system. Coach at-risk behavior. Discipline reckless behavior. Judge the behavior, not the outcome."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-069",
+  "set": {
+   "guide": [
+    "agencies-accreditation|What do state and local agencies do?"
+   ],
+   "hl": [
+    "pregnancy with severe headache, seeing spots, and blood pressure of 160/110 or higher needs obstetric care now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches facts to one taught rule."
+ },
+ {
+  "id": "m47-x1-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches facts to one taught rule."
+ },
+ {
+  "id": "m47-x1-061",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches facts to one taught rule."
+ },
+ {
+  "id": "m47-x1-068",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches facts to one taught rule."
+ }
+]

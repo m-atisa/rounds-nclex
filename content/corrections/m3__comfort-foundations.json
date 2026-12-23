@@ -1,0 +1,178 @@
+[
+ {
+  "lesson": "m3/comfort-foundations",
+  "append": {
+   "section": "Physiology: SNS cues and the normal-vitals trap",
+   "field": "bullets",
+   "value": "New, sudden, or different pain with SNS signs, such as crushing chest pain and sweating, may be an emergency. Stay, check vital signs and oxygen, and call for help."
+  },
+  "why": "cf-029 tests this; only in the red flags list."
+ },
+ {
+  "lesson": "m3/comfort-foundations",
+  "append": {
+   "section": "Health promotion: lifestyle, withdrawal, and work hazards",
+   "field": "bullets",
+   "value": "In the hospital, a heavy drinker who becomes shaky, sweaty, and anxious within the first few days may be in withdrawal. Use a withdrawal scale and notify the provider."
+  },
+  "why": "cf-016 tests this; not taught."
+ },
+ {
+  "lesson": "m3/comfort-foundations",
+  "append": {
+   "section": "Culture, bias, and pain disparities",
+   "field": "bullets",
+   "value": "If safety means a sacred item must come off, as in an MRI, explain why first. Then ask the client how to handle it."
+  },
+  "why": "cf-008 tests this; not taught."
+ },
+ {
+  "lesson": "m3/comfort-foundations",
+  "append": {
+   "section": "Normal presentation: baseline, discomfort, and coping",
+   "field": "bullets",
+   "value": "To judge whether comfort improved, use the client’s own words first. Vital signs only support them."
+  },
+  "why": "cf-036 tests this; not taught."
+ },
+ {
+  "id": "m3-cf-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the assess-first step to a plan."
+ },
+ {
+  "id": "m3-cf-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught safety point."
+ },
+ {
+  "id": "m3-cf-003",
+  "set": {
+   "hl": [
+    "When needs compete, start at the base. Trouble breathing beats loneliness.",
+    "Pain is a physiologic need, but an airway or breathing problem still comes first."
+   ]
+  },
+  "why": "Highlights the priority rule."
+ },
+ {
+  "id": "m3-cf-022",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "When needs compete, start at the base. Trouble breathing beats loneliness."
+   ]
+  },
+  "why": "Highlights the priority rule; needs a priority choice."
+ },
+ {
+  "id": "m3-cf-042",
+  "set": {
+   "hl": [
+    "meet physiologic and safety needs before love, esteem, and self-actualization",
+    "Physical pain belongs here too."
+   ]
+  },
+  "why": "Highlights why pain comes first."
+ },
+ {
+  "id": "m3-cf-008",
+  "set": {
+   "guide": [
+    "comfort-foundations|Culture, bias, and pain disparities",
+    "comfort-foundations|Comfort: Kolcaba’s definition and five domains"
+   ],
+   "hl": [
+    "explain why first. Then ask the client how to handle it.",
+    "Respect sacred items such as a pendant. Ask before moving one."
+   ]
+  },
+  "why": "Opens the exact rule."
+ },
+ {
+  "id": "m3-cf-016",
+  "set": {
+   "hl": [
+    "Use a withdrawal scale and notify the provider.",
+    "Alcohol or sedative withdrawal can cause seizures or delirium tremens."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m3-cf-025",
+  "set": {
+   "guide": [
+    "comfort-foundations|Normal presentation: baseline, discomfort, and coping"
+   ],
+   "hl": [
+    "Alcohol is risky with opioids, sedatives, or acetaminophen.",
+    "Notice them without judging, and steer the client toward healthy ones."
+   ]
+  },
+  "why": "Drops an unrelated section and row."
+ },
+ {
+  "id": "m3-cf-029",
+  "set": {
+   "guide": [
+    "comfort-foundations|Physiology: SNS cues and the normal-vitals trap"
+   ],
+   "hl": [
+    "Stay, check vital signs and oxygen, and call for help."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m3-cf-033",
+  "set": {
+   "hl": [
+    "Some cultures expect loud, open expression.",
+    "Neither tells you how much it hurts. Never guess from a client’s background. Always ask the individual."
+   ]
+  },
+  "why": "Adds the deciding rule."
+ },
+ {
+  "id": "m3-cf-036",
+  "set": {
+   "guide": [
+    "comfort-foundations|Normal presentation: baseline, discomfort, and coping",
+    "comfort-foundations|Comfort: Kolcaba’s definition and five domains"
+   ],
+   "hl": [
+    "use the client’s own words first. Vital signs only support them."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m3-cf-021",
+  "set": {
+   "guide": [
+    "comfort-foundations|Normal presentation: baseline, discomfort, and coping",
+    "comfort-foundations|Comfort: Kolcaba’s definition and five domains"
+   ],
+   "hl": [
+    "But a client can feel discomfort with no physical pain. Worry, loneliness, or a cold room all count."
+   ]
+  },
+  "why": "Opens the exact line."
+ },
+ {
+  "id": "m3-cf-024",
+  "set": {
+   "hl": [
+    "Alcohol or drug use",
+    "Eating or drinking too much",
+    "Compulsive habits: nail biting, skin picking, hair pulling"
+   ]
+  },
+  "why": "Covers every correct option."
+ }
+]

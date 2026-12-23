@@ -1,0 +1,90 @@
+{
+ "center": "Ask, retrieve, evaluate, apply",
+ "note": "Pick the very next step. Never skip one.",
+ "branches": [
+  {
+   "title": "Ask",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "“What is…?” question: use a drug guide",
+    "“Does X beat Y?” question: use research",
+    "PICOT: population, intervention, comparison, outcome, time",
+    "The outcome must be measurable"
+   ]
+  },
+  {
+   "title": "Retrieve",
+   "link": "needs",
+   "kind": "action",
+   "points": [
+    "Primary source: the researchers' own article",
+    "Search CINAHL, PubMed, Cochrane",
+    "Abstract shows relevance; methods show trust",
+    "Not brochures, news, or social media"
+   ]
+  },
+  {
+   "title": "Evaluate",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Validity: measures the right thing",
+    "Reliability: same result each time",
+    "Statistical: unlikely to be chance",
+    "Clinical: big enough to change care"
+   ]
+  },
+  {
+   "title": "Rank the strength",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Top: many randomized trials pooled",
+    "Bottom: personal, then expert opinion",
+    "Cohort goes forward; case-control looks back",
+    "Green use; yellow unsure; red avoid"
+   ]
+  },
+  {
+   "title": "Apply and share",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Your own routine: change it now",
+    "Protocol, product, or form: practice council",
+    "Champions and training, pilot, then audit",
+    "Accept, reject, or modify; share results"
+   ]
+  },
+  {
+   "title": "Stay safe",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Client unsafe: stop the protocol step",
+    "Watch for unexpected harm",
+    "Step missed: find out why first",
+    "Aide does tasks; RN keeps judgment"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Good methods and high rank both matter"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Every rollout needs outcome checks"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "PICOT words become search words"
+  }
+ ],
+ "nclex": "Find where the nurse is on the four steps and choose the next one. An unsafe client always comes before the protocol."
+}

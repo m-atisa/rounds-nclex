@@ -1,0 +1,189 @@
+[
+ {
+  "id": "dc-dose-001",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Two linked steps, same as dc-dose-003"
+ },
+ {
+  "id": "dc-dose-002",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Two linked steps, same as dc-dose-003"
+ },
+ {
+  "id": "dc-dose-003",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Units per hour: heparin and insulin"
+   ],
+   "hl": [
+    "The second is 50 units/mL.",
+    "The same order runs twice as fast in the weaker bag."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-004",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Units per hour: heparin and insulin"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "The second is 50 units/mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-006",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Units per hour: heparin and insulin"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "So units/hr equals mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-007",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-010",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Micrograms per minute: nitroglycerin, norepinephrine"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "For a per-minute order, divide that by 60.",
+    "Concentration is 200 mcg/mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-012",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Micrograms per minute: nitroglycerin, norepinephrine"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "For a per-minute order, divide that by 60.",
+    "Concentration is 16 mcg/mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-016",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-dose|Labor and delivery drips: magnesium, oxytocin",
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Oxytocin 30 units in 500 mL is 30,000 milliunits ÷ 500 mL = 60 milliunits/mL.",
+    "If the order is per minute, multiply by 60 first."
+   ]
+  },
+  "why": "Same steps as dc-dose-015"
+ },
+ {
+  "id": "dc-dose-019",
+  "set": {
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration.",
+    "If the order is per minute, multiply by 60 first."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-dose-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Two linked steps, same as dc-dose-003"
+ },
+ {
+  "id": "dc-dose-021",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration."
+   ]
+  },
+  "why": "Two linked steps, same as dc-dose-003; guide shows the general method"
+ },
+ {
+  "id": "dc-dose-022",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration.",
+    "If the order is per minute, multiply by 60 first."
+   ]
+  },
+  "why": "Same steps as the other D2 per-minute items; guide shows the general method"
+ },
+ {
+  "id": "dc-dose-023",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration."
+   ]
+  },
+  "why": "Two linked steps, same as dc-dose-003; guide shows the general method"
+ },
+ {
+  "id": "dc-dose-024",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-dose|Common traps with dose-based drips",
+    "dc-iv-dose|Micrograms per minute: nitroglycerin, norepinephrine"
+   ],
+   "hl": [
+    "The bag is in mg but the order is in mcg. Convert the bag first.",
+    "Concentration is 200 mcg/mL."
+   ]
+  },
+  "why": "Works backward to find the error"
+ }
+]

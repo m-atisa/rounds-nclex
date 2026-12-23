@@ -1,0 +1,84 @@
+{
+ "center": "Infusion time and volume",
+ "note": "Volume ÷ rate gives hours. Then turn hours into a clock time.",
+ "branches": [
+  {
+   "title": "How long it runs",
+   "link": "divide for",
+   "kind": "concept",
+   "points": [
+    "mL ÷ mL/hr = hours",
+    "Do not use the drop factor on a pump",
+    "1,000 mL at 125 mL/hr = 8 hours"
+   ]
+  },
+  {
+   "title": "Decimals to minutes",
+   "link": "convert",
+   "kind": "action",
+   "points": [
+    "Multiply only the decimal part by 60",
+    "0.25 hour = 15 minutes, not 25",
+    "Do not round until the end"
+   ]
+  },
+  {
+   "title": "Clock time it ends",
+   "link": "add to start",
+   "kind": "action",
+   "points": [
+    "Add hours to hours, minutes to minutes",
+    "60 minutes carry into 1 hour",
+    "Past 2400: subtract 2400, next day"
+   ]
+  },
+  {
+   "title": "Volume over time",
+   "link": "multiply for",
+   "kind": "concept",
+   "points": [
+    "mL/hr × hours = total mL",
+    "125 mL/hr for 24 hours = 3,000 mL",
+    "Add piggybacks to the intake total"
+   ]
+  },
+  {
+   "title": "What is left",
+   "link": "check at handoff",
+   "kind": "test",
+   "points": [
+    "Infused = rate × elapsed hours",
+    "Remaining = bag total − infused",
+    "Compare the math with the bag and pump"
+   ]
+  },
+  {
+   "title": "Bag does not match",
+   "link": "act on",
+   "kind": "danger",
+   "points": [
+    "More left than expected: IV is behind",
+    "Less left than expected: fluid overload risk",
+    "Assess the client before changing the rate"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "A clock needs minutes, not decimals"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Add real hours and minutes to the start"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "The math shows the IV is off schedule"
+  }
+ ],
+ "nclex": "Find the hours, convert the decimal to minutes, add to the start time, and watch for midnight. Type four digits."
+}

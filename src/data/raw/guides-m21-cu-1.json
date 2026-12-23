@@ -322,7 +322,9 @@
       "<b>Clock face:</b> 12 o’clock always points to the client’s head.",
       "<b>Undermining:</b> tissue loss under the edge, like a shelf. Probe around the edge. Record where it starts and stops, such as “1.5 cm from 2 to 5 o’clock.”",
       "<b>Tunneling:</b> a channel into deeper tissue. Record its position and length, such as “3 cm at 7 o’clock.”",
-      "<b>Drainage:</b> amount (scant, small, moderate, large), color and type, odor, and consistency (thin or thick)."
+      "<b>Drainage:</b> amount (scant, small, moderate, large), color and type, odor, and consistency (thin or thick).",
+      "<b>Trend:</b> smaller numbers, red granulation tissue, and scant clear drainage mean the wound is healing. Continue the plan and keep measuring. Larger or deeper means report it.",
+      "<b>Probe hits something hard and gritty:</b> it may be touching bone. Stop and report it. With a fever, suspect a bone infection (osteomyelitis)."
      ],
      "example": "Charting: “Left lower leg wound 5.0 cm × 3.0 cm × 0.8 cm. Tunnel 2 cm at 6 o’clock. Moderate thick yellow-green drainage, foul odor after cleansing. Old dressing: one gauze saturated.”",
      "check": {
@@ -360,7 +362,11 @@
      "check": {
       "q": "The first IV antibiotic dose has just arrived, and a wound culture is also ordered. Which comes first?",
       "a": "The culture. Collect it promptly, then give the antibiotic without delay."
-     }
+     },
+     "bullets": [
+      "<b>Sepsis comes before the culture.</b> Fever, fast heart rate, fast breathing, low blood pressure, or new confusion: stop, cover the wound, and call the rapid response team.",
+      "<b>When the report comes back:</b> “resistant” means the drug will not work well against that germ. Call the provider for a new order, even if the fever is falling."
+     ]
     },
     {
      "heading": "Collect the culture: Levine technique step by step",

@@ -1,0 +1,101 @@
+[
+ {
+  "lesson": "m36/np-implementation-evaluation",
+  "find": "Routine care often brings new data, such as a red heel found during a bath.",
+  "replace": "Routine care often brings new data, such as a red heel found during a bath. If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+  "why": "m36-ie-011, 032, and 042 turn on stopping."
+ },
+ {
+  "lesson": "m36/np-implementation-evaluation",
+  "find": "Is the action still needed and still safe?",
+  "replace": "Is the action still needed and still safe? If the client refuses, find out why first, such as pain or fear.",
+  "why": "m36-ie-022 needs this rule."
+ },
+ {
+  "id": "m36-ie-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-ie-011",
+  "set": {
+   "guide": [
+    "np-implementation-evaluation|Implementation: the action phase",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+    "Is the action still needed and still safe?"
+   ]
+  },
+  "why": "Points to the stop-and-reassess rule."
+ },
+ {
+  "id": "m36-ie-032",
+  "set": {
+   "guide": [
+    "np-implementation-evaluation|Implementation: the action phase",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+    "Is the action still needed and still safe?"
+   ]
+  },
+  "why": "Points to the stop-and-reassess rule."
+ },
+ {
+  "id": "m36-ie-042",
+  "set": {
+   "guide": [
+    "np-implementation-evaluation|Implementation: the action phase",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+    "Is the action still needed and still safe?"
+   ]
+  },
+  "why": "Points to the stop-and-reassess rule."
+ },
+ {
+  "id": "m36-ie-002",
+  "set": {
+   "guide": [
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "Reassess (preassess) the client. Is the action still needed and still safe?"
+   ]
+  },
+  "why": "Points to the first step."
+ },
+ {
+  "id": "m36-ie-022",
+  "set": {
+   "guide": [
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client refuses, find out why first, such as pain or fear."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m36-ie-021",
+  "set": {
+   "guide": [
+    "prioritizing-care|High, medium, and low priority",
+    "np-implementation-evaluation|Drawing conclusions: met, partially met, not met"
+   ],
+   "hl": [
+    "Life-threatening, an ABC problem, or likely to become life threatening soon",
+    "The actual problem persists, with some progress"
+   ]
+  },
+  "why": "The deciding rule is airway and breathing first."
+ }
+]

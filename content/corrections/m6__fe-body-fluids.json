@@ -1,0 +1,165 @@
+[
+ {
+  "lesson": "m6/fe-body-fluids",
+  "find": "Teach infant caregivers to offer fluids often, count wet diapers, and call early.",
+  "replace": "Teach infant caregivers to offer fluids often, count wet diapers, and call early. Few wet diapers with sleepiness, poor feeding, or ongoing vomiting or diarrhea means the infant is seen today.",
+  "why": "Q005, x1-005, x1-007 need the threshold"
+ },
+ {
+  "lesson": "m6/fe-body-fluids",
+  "find": "Speak up early if an older adult's NPO time (nothing by mouth) runs long.",
+  "replace": "Speak up early if an older adult's NPO time (nothing by mouth) runs long. Call the surgeon to clarify the order and ask for IV fluids. Do not give sips against an NPO order.",
+  "why": "x1-009 action"
+ },
+ {
+  "lesson": "m6/fe-body-fluids",
+  "append": {
+   "section": "Why are infants and older adults at risk?",
+   "field": "bullets",
+   "value": "<b>Infant first step:</b> weigh the infant and check the soft spot, mouth, and wet diapers before you teach or test."
+  },
+  "why": "x1-001 assessment first"
+ },
+ {
+  "lesson": "m6/fe-body-fluids",
+  "append": {
+   "section": "Why are infants and older adults at risk?",
+   "field": "bullets",
+   "value": "<b>Clients who fast:</b> plan steady drinking between sunset and dawn. Break the fast for dizziness or confusion."
+  },
+  "why": "x1-010 deciding fact"
+ },
+ {
+  "lesson": "m6/fe-body-fluids",
+  "find": "Their kidneys have less reserve, because they have fewer working nephrons.",
+  "replace": "Their kidneys have less reserve, because they have fewer working nephrons. They also respond less to ADH, the hormone that saves water.",
+  "why": "course-test 082; not taught"
+ },
+ {
+  "lesson": "m6/fe-body-fluids",
+  "find": "The share of the body that is water changes a lot with age, as the table shows.",
+  "replace": "The share of the body that is water changes a lot with age, as the table shows. Premature infants have the most because a large share of their fluid sits outside the cells and they have little fat or muscle.",
+  "why": "course-test 222; not taught"
+ },
+ {
+  "lesson": "m6/fe-body-fluids",
+  "find": "The interstitial space is the nearest reserve to refill them.",
+  "replace": "The interstitial space is the nearest reserve to refill them. Speed matters: losing 1 L of blood in 30 minutes, about 20% of blood volume, is far more dangerous than losing 1 L of urine over 8 hours.",
+  "why": "x1-008 reasoning"
+ },
+ {
+  "id": "m6q-002",
+  "set": {
+   "guide": [
+    "fe-body-fluids|How does fluid reach the cells?",
+    "fe-body-fluids|Where does body fluid live?"
+   ],
+   "hl": [
+    "When a client bleeds, the blood vessels empty first.",
+    "The interstitial space is the nearest reserve to refill them."
+   ]
+  },
+  "why": "deciding line is in part 4"
+ },
+ {
+  "id": "m6q-005",
+  "set": {
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "Few wet diapers with sleepiness, poor feeding, or ongoing vomiting or diarrhea means the infant is seen today.",
+    "Their fluid balance can change quickly."
+   ]
+  },
+  "why": "GUIDE opened age percentages"
+ },
+ {
+  "id": "m6-x1-001",
+  "set": {
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "weigh the infant and check the soft spot, mouth, and wet diapers before you teach or test."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-008",
+  "set": {
+   "guide": [
+    "fe-body-fluids|How does fluid reach the cells?",
+    "fe-body-fluids|Where does body fluid live?"
+   ],
+   "hl": [
+    "Speed matters: losing 1 L of blood in 30 minutes, about 20% of blood volume"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-009",
+  "set": {
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "Call the surgeon to clarify the order and ask for IV fluids. Do not give sips against an NPO order."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-010",
+  "set": {
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "plan steady drinking between sunset and dawn. Break the fast for dizziness or confusion."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-021",
+  "set": {
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?",
+    "fe-body-fluids|How does body water change with age?"
+   ],
+   "hl": [
+    "Their thirst sense is weaker.",
+    "They have less muscle, so less water.",
+    "because they have fewer working nephrons"
+   ]
+  },
+  "why": "HL showed one of three causes"
+ },
+ {
+  "id": "nur111-final-082",
+  "set": {
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "They also respond less to ADH, the hormone that saves water."
+   ]
+  },
+  "why": "GUIDE did not mention ADH"
+ },
+ {
+  "id": "nur111-final-222",
+  "set": {
+   "guide": [
+    "fe-body-fluids|How does body water change with age?"
+   ],
+   "hl": [
+    "a large share of their fluid sits outside the cells and they have little fat or muscle"
+   ]
+  },
+  "why": "deciding line"
+ }
+]

@@ -1,0 +1,284 @@
+[
+ {
+  "lesson": "dc/dc-injectable",
+  "find": "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+  "replace": "In the formula, Have is the amount per mL and Quantity is 1 mL. If the label reads 125 mg/2 mL, Have is 125 mg and Quantity is 2 mL.",
+  "why": "dc-inj-014 needs a per-2-mL label; not taught"
+ },
+ {
+  "lesson": "dc/dc-injectable",
+  "find": "Read the vial in your hand, then do the math from that label.",
+  "replace": "Read the vial in your hand, then do the math from that label. Epinephrine 1 mg/mL is for IM use. The IV push strength is ten times weaker (0.1 mg/mL).",
+  "why": "dc-inj-011 rests on this; not taught"
+ },
+ {
+  "lesson": "dc/dc-injectable",
+  "append": {
+   "section": "Insulin: units and the U-100 syringe",
+   "field": "bullets",
+   "value": "Mixing regular (clear) and NPH (cloudy): put air in the NPH vial, then air in the regular vial. Draw up regular first, then NPH. Roll NPH gently; never shake it."
+  },
+  "why": "dc-inj-025 and 028 test mixing order; not taught"
+ },
+ {
+  "lesson": "dc/dc-injectable",
+  "append": {
+   "section": "Insulin: units and the U-100 syringe",
+   "field": "bullets",
+   "value": "The syringe should read the total of both doses: 10 units of regular plus 20 units of NPH reads 30 units."
+  },
+  "why": "dc-inj-025 tests the total; not taught"
+ },
+ {
+  "lesson": "dc/dc-injectable",
+  "append": {
+   "field": "redFlags",
+   "value": "An order for potassium chloride by IV push or IM. Never give it. Hold it and call the prescriber."
+  },
+  "why": "dc-inj-026 tests this; missing from this lesson"
+ },
+ {
+  "id": "dc-inj-001",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 4 ÷ 10 × 1 = 0.4 mL. Volumes under 1 mL are drawn up in a 1-mL syringe and rounded to the hundredth."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-inj-002",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 0.5 ÷ 2 × 1 = 0.25 mL. Hydromorphone is about 5 to 7 times as potent as morphine; it is high-alert."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-inj-003",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 15 ÷ 30 × 1 = 0.5 mL."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-inj-004",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 40 ÷ 10 × 1 = 4 mL. Push IV furosemide slowly (about 20 mg/min or slower) to avoid ototoxicity.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-005",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 12.5 ÷ 25 × 1 = 0.5 mL. Deep IM is the preferred route; IV promethazine can cause severe tissue injury.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial",
+    "dc-injectable|Choosing the syringe and rounding to it"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(15 ÷ 30) × 1 mL = 0.5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-006",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 0.1 ÷ 0.4 × 1 = 0.25 mL. Small, repeated naloxone doses reverse respiratory depression without causing sudden severe pain and withdrawal.",
+   "difficulty": 1
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; One-step setup, same as the D1 items"
+ },
+ {
+  "id": "dc-inj-007",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 1 ÷ 0.1 × 1 = 10 mL.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-008",
+  "set": {
+   "guide": [
+    "dc-oral|Convert first when the units do not match",
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "Convert: 0.1 mg × 1,000 = 100 mcg.",
+    "In the formula, Have is the amount per mL and Quantity is 1 mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-009",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 2 ÷ 5 × 1 = 0.4 mL.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial",
+    "dc-injectable|Choosing the syringe and rounding to it"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(15 ÷ 30) × 1 mL = 0.5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-010",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 25 ÷ 50 × 1 = 0.5 mL.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial",
+    "dc-injectable|Choosing the syringe and rounding to it"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(15 ÷ 30) × 1 mL = 0.5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-011",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 0.3 ÷ 1 × 1 = 0.3 mL. The 1 mg/mL strength is for IM use; IV epinephrine uses a far more dilute solution.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "Epinephrine 1 mg/mL is for IM use."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-012",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 5,000 ÷ 10,000 × 1 = 0.5 mL. Heparin vials come in many strengths; read the label every time."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-inj-013",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 7,500 ÷ 10,000 × 1 = 0.75 mL."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-inj-014",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 80 ÷ 125 × 2 = 1.28 mL.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "If the label reads 125 mg/2 mL, Have is 125 mg and Quantity is 2 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-015",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 10 ÷ 4 × 1 = 2.5 mL.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-016",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 4 ÷ 2 × 1 = 2 mL.",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-020",
+  "set": {
+   "guide": [
+    "dc-injectable|Reconstitution: read the label, then label the vial"
+   ],
+   "hl": [
+    "Use the label’s number.",
+    "The powder takes up space once it dissolves."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-021",
+  "set": {
+   "guide": [
+    "dc-injectable|Reconstitution: read the label, then label the vial"
+   ],
+   "hl": [
+    "Use the label’s number.",
+    "The powder takes up space once it dissolves."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-025",
+  "set": {
+   "guide": [
+    "dc-injectable|Insulin: units and the U-100 syringe"
+   ],
+   "hl": [
+    "Draw up regular first, then NPH.",
+    "The syringe should read the total of both doses: 10 units of regular plus 20 units of NPH reads 30 units."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-inj-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Judges an unsafe order and picks the action; D2"
+ },
+ {
+  "id": "dc-inj-028",
+  "set": {
+   "guide": [
+    "dc-injectable|Insulin: units and the U-100 syringe"
+   ],
+   "hl": [
+    "Draw up regular first, then NPH.",
+    "Roll NPH gently; never shake it."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ }
+]

@@ -1,0 +1,136 @@
+[
+ {
+  "lesson": "m6/fe-iv-solutions",
+  "append": {
+   "section": "What makes lactated Ringer's special?",
+   "field": "bullets",
+   "value": "<b>Use LR with care:</b> it contains potassium, so question it with severe kidney disease or a high potassium. It contains calcium, so do not run it in the same line as blood."
+  },
+  "why": "safety facts for LR; supports course-test 059"
+ },
+ {
+  "lesson": "m6/fe-iv-solutions",
+  "append": {
+   "section": "Why does albumin matter so much?",
+   "field": "bullets",
+   "value": "<b>Read these labs with care:</b> infection, inflammation, and liver disease also lower albumin and prealbumin. Current guidance does not use either one alone to judge nutrition. Look at intake, weight, and muscle too."
+  },
+  "why": "current nutrition guidance; course teaches prealbumin as a nutrition marker"
+ },
+ {
+  "lesson": "m6/fe-iv-solutions",
+  "find": "works the same way.",
+  "replace": "works the same way. U.S. supply has been short at times, but your slides list it.",
+  "why": "currency note, softened to what sources support"
+ },
+ {
+  "id": "m6q-035",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|What do normal saline and LR do?",
+    "fe-iv-solutions|What makes lactated Ringer's special?"
+   ],
+   "hl": [
+    "They raise vessel and ECF volume, replace sodium, and support circulation.",
+    "It has sodium, potassium, calcium, and lactate in amounts close to plasma."
+   ]
+  },
+  "why": "HL missed the LR contents"
+ },
+ {
+  "id": "m6q-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "recall of two fluids, not analysis"
+ },
+ {
+  "id": "m6q-042",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|What do normal saline and LR do?",
+    "fe-electrolytes|How do you name an abnormal lab value?"
+   ],
+   "hl": [
+    "fluids can fix volume while a lab like potassium stays abnormal. Check every lab."
+   ]
+  },
+  "why": "this lesson has the deciding line"
+ },
+ {
+  "id": "m6q-044",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|What if overload or a reaction starts?",
+    "fe-iv-solutions|What do normal saline and LR do?"
+   ],
+   "hl": [
+    "If a fast fluid rate is ordered for a client like him, clarify it before starting."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x2-009",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|How do I monitor IV fluids?",
+    "fe-iv-solutions|What do dextrose fluids do?"
+   ],
+   "hl": [
+    "Match the bag label to the order.",
+    "So D5W acts like plain water and spreads into all compartments, including cells."
+   ]
+  },
+  "why": "item is about the order check"
+ },
+ {
+  "id": "m6-x2-017",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|What are colloids, and when are they used?"
+   ],
+   "hl": [
+    "It is made from human plasma.",
+    "Tell clients this honestly, and respect their right to decide."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-124",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|What are colloids, and when are they used?",
+    "fe-iv-solutions|How do I monitor IV fluids?"
+   ],
+   "hl": [
+    "Watch for fluid overload, because colloids pull fluid into the vessels."
+   ]
+  },
+  "why": "colloid part has the deciding line"
+ },
+ {
+  "id": "nur111-final-059",
+  "set": {
+   "guide": [
+    "fe-iv-solutions|What if overload or a reaction starts?",
+    "fe-iv-solutions|What makes lactated Ringer's special?"
+   ],
+   "hl": [
+    "New crackles, shortness of breath, fast weight gain, rising BP, more edema",
+    "question it with severe kidney disease or a high potassium"
+   ]
+  },
+  "why": "adds the kidney risk"
+ },
+ {
+  "id": "m6-x2-018",
+  "set": {
+   "optionRationales[1]": "Correct. Prealbumin is a shorter-lived protein, so it changes within days. Inflammation can also lower it, so it is not proof of nutrition by itself.",
+   "rationale": "The question asks which test changes soonest. Albumin lasts weeks in the blood, so it changes slowly. Prealbumin lasts only days, so it shifts sooner after feeding starts. Albumin is tempting because it is the better-known protein, but it lags behind. Current guidance (ASPEN) adds a caution: inflammation and illness lower both proteins. Neither one alone proves that nutrition is better or worse. The nurse also reports intake, weight trend, muscle, and wound healing.",
+   "takeaway": "Prealbumin changes in days and albumin in weeks, but inflammation lowers both, so check intake and weight too."
+  },
+  "why": "ASPEN 2021: visceral proteins track inflammation, not nutrition alone"
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "Dizziness, graying vision, or fainting mean “sit down now.”",
+  "replace": "Dizziness, graying vision, or fainting mean “sit or lie down now.” If BP is very low, lay the client flat, raise the legs, and stay. Then notify the provider.",
+  "why": "Item 033 needs the first action for first-dose hypotension; no part taught it."
+ },
+ {
+  "id": "m16-bpm-033",
+  "set": {
+   "guide": [
+    "cv-bp-medications|ACE inhibitors (-pril): cough, potassium, airway",
+    "cv-bp-medications|Orthostatic safety and adherence teaching"
+   ],
+   "hl": [
+    "The first dose can drop BP sharply. The risk is highest in clients who are dry or on diuretics.",
+    "If BP is very low, lay the client flat, raise the legs, and stay."
+   ]
+  },
+  "why": "Guide opened the hold-or-give table with unrelated rows; first-dose hypotension is taught in the ACE part."
+ },
+ {
+  "id": "m16-bpm-006",
+  "set": {
+   "guide": [
+    "cv-bp-medications|Hold or give? Bedside decisions before each dose",
+    "cv-bp-medications|ARBs (-sartan): same rules, no cough"
+   ],
+   "hl": [
+    "Potassium 5.9 mEq/L",
+    "Check potassium and creatinine."
+   ]
+  },
+  "why": "Guide opened the ACE part for an ARB hyperkalemia question."
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "Report potassium above 5.0 mEq/L or a large creatinine jump.",
+  "replace": "Report potassium above 5.0 mEq/L or a large creatinine jump. Potassium near 6.0 with weak legs is an emergency: dangerous heart rhythms can follow.",
+  "why": "Items 005 and 006 need the danger level and its sign."
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "They are avoided in heart failure with a weak pump.",
+  "replace": "They are avoided in heart failure with a weak pump. Both can control a fast rate in atrial fibrillation.",
+  "why": "Item 022 rests on the rate-control use."
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "The tubing does not need covering. A blue solution has broken down; discard it.",
+  "replace": "The tubing does not need covering. Fresh solution is faintly brown. If it turns blue, green, or dark red, it has broken down. Discard it and hang a new bag.",
+  "why": "Item 035: state the normal colour and the action."
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Do not start</b> a beta blocker in sudden (acute) heart failure with wet lungs, or with a slow pulse and symptoms. It weakens the squeeze even more. Clarify the order first. In stable heart failure, a low starting dose helps.",
+   "section": "Beta blockers (-lol): slow the heart safely"
+  },
+  "why": "Item 013 needs the acute heart failure rule; it was only in the case."
+ },
+ {
+  "id": "m16-bpm-013",
+  "set": {
+   "guide": [
+    "cv-bp-medications|Beta blockers (-lol): slow the heart safely"
+   ],
+   "hl": [
+    "Avoid in asthma: can trigger bronchospasm",
+    "Do not start a beta blocker in sudden (acute) heart failure with wet lungs, or with a slow pulse and symptoms."
+   ]
+  },
+  "why": "Highlight now covers all three keyed clients."
+ },
+ {
+  "id": "m16-bpm-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught number (25%) to one client; one step."
+ },
+ {
+  "id": "nur111-final-088",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Diuretics: lower preload, guard the potassium",
+    "cv-bp-medications|ARBs (-sartan): same rules, no cough"
+   ],
+   "hl": [
+    "Teach clients to avoid potassium salt substitutes unless prescribed."
+   ]
+  },
+  "why": "Spironolactone is taught in the diuretics part, not the ARB part."
+ }
+]

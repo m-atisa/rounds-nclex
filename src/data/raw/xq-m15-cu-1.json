@@ -476,7 +476,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hl": [
+    "Using one ICS-formoterol inhaler daily and as needed is called MART.",
+    "The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11."
+   ]
   },
   {
    "id": "m15-rdc-015",
@@ -677,7 +681,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
   },
   {
@@ -1013,7 +1017,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "resp-drug-classes-biologics|Common traps: fixing the memory hooks",
+    "resp-drug-classes-biologics|The eight-class map: rescue, control, special watch"
+   ],
+   "hl": [
+    "Ipratropium is slower than albuterol",
+    "A SABA (or prescribed ICS-formoterol) comes first. Ipratropium is a COPD reliever or an add-on in severe attacks."
+   ]
   },
   {
    "id": "m15-rdc-031",
@@ -1280,7 +1292,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Give it slowly by infusion pump. A fast push can cause a dangerous heart rhythm, low blood pressure, or seizures."
+   ]
   },
   {
    "id": "m15-rdc-039",
@@ -1385,7 +1400,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {

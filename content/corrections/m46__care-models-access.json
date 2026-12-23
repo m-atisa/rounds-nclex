@@ -1,0 +1,385 @@
+[
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Cutting or skipping doses to save money?</b> Check the body first, then tell the provider, then call social work. Never label the client noncompliant.",
+   "section": "Who is uninsured, underinsured, or covered?"
+  },
+  "why": "m46-x1-030, m46-x1-050 and m46-pro-027 key this order."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Half doses of insulin</b> plus nausea, belly pain, and deep, fast breathing suggest ketoacidosis. Fast weight gain after halving heart pills suggests fluid buildup.",
+   "section": "Who is uninsured, underinsured, or covered?"
+  },
+  "why": "m46-x1-030 and -050 test these signs; they sat in a self-check."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Medicare and nursing facilities:</b> it pays for short-term skilled care after a qualifying hospital stay. It does not pay for long-term custodial care.",
+   "section": "Who is uninsured, underinsured, or covered?"
+  },
+  "why": "m46-x1-043 and -058 key this; it was only in the source note."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Preexisting condition:</b> plans that follow the ACA cannot refuse a client because of one.",
+   "section": "Who is uninsured, underinsured, or covered?"
+  },
+  "why": "m46-x1-052 keys this; only in a glossary entry."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Vaccines not covered?</b> The health department gives them at low or no cost. Do not delay shots.",
+   "section": "Who is uninsured, underinsured, or covered?"
+  },
+  "why": "m46-x1-033 keys this."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Call 911 or go to the ED for</b> chest pressure, sudden one-sided weakness, or bleeding that will not stop. Colds and refills go to the clinic.",
+   "section": "Why does a usual source of care matter?"
+  },
+  "why": "m46-x1-045 and -047 key this; the lesson gave no list."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Late pregnancy with severe headache and seeing spots</b> may be preeclampsia. Call 911, even if the drive is long.",
+   "section": "Why does a usual source of care matter?"
+  },
+  "why": "m46-x1-054 keys this; guide opened a chest pain case."
+ },
+ {
+  "lesson": "m46/care-models-access",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A baby under 3 months with a temperature of 100.4°F (38°C) or higher</b> needs to be examined now.",
+   "section": "Why does a usual source of care matter?"
+  },
+  "why": "m46-x1-031 depends on this."
+ },
+ {
+  "id": "m46-x1-030",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "Check the body first, then tell the provider, then call social work.",
+    "plus nausea, belly pain, and deep, fast breathing suggest ketoacidosis."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-050",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "Check the body first, then tell the provider, then call social work.",
+    "Fast weight gain after halving heart pills suggests fluid buildup.",
+    "Never label the client noncompliant."
+   ]
+  },
+  "why": "Highlight pointed at the ACA mandate line, which does not answer the item."
+ },
+ {
+  "id": "m46-pro-027",
+  "set": {
+   "guide": [
+    "care-models-access|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Assess for headache, chest pain, vision change, and neuro deficits before referring."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-043",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "It does not pay for long-term custodial care.",
+    "long-term nursing home care"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-058",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "it pays for short-term skilled care after a qualifying hospital stay."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-052",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "plans that follow the ACA cannot refuse a client because of one."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-033",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The health department gives them at low or no cost."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-045",
+  "set": {
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "chest pressure, sudden one-sided weakness, or bleeding that will not stop.",
+    "Some wait too long with chest pressure."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-047",
+  "set": {
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "chest pressure, sudden one-sided weakness, or bleeding that will not stop.",
+    "Colds and refills go to the clinic."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-054",
+  "set": {
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "Call 911, even if the drive is long."
+   ]
+  },
+  "why": "Guide opened an unrelated chest pain case."
+ },
+ {
+  "id": "m46-x1-031",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?",
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "Payment questions never delay screening.",
+    "needs to be examined now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-032",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "EMTALA (a law, not insurance)",
+    "sliding fee scale"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-044",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "sliding fee scale"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-028",
+  "set": {
+   "guide": [
+    "care-models-access|What does access to care mean?"
+   ],
+   "hl": [
+    "that offers the needed services.",
+    "A client with new Medicaid may find no nearby clinic taking new Medicaid patients."
+   ]
+  },
+  "why": "Highlight marked step 3; the key is step 2."
+ },
+ {
+  "id": "m46-x1-055",
+  "set": {
+   "guide": [
+    "care-models-access|What does access to care mean?",
+    "prevention-settings|How are people and technology changing care?"
+   ],
+   "hl": [
+    "Rural areas lack specialists",
+    "brings specialists to rural and remote areas"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-037",
+  "set": {
+   "guide": [
+    "care-models-access|What are the three frameworks of care?"
+   ],
+   "hl": [
+    "The competent client still decides who joins those decisions."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-057",
+  "set": {
+   "guide": [
+    "care-models-access|What are the three frameworks of care?"
+   ],
+   "hl": [
+    "The competent client still decides who joins those decisions."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-024",
+  "set": {
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?",
+    "care-models-access|Worked case: course Clinical Examples A and B"
+   ],
+   "hl": [
+    "Teach home care, drug onset time",
+    "often 30–60 minutes"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-019",
+  "set": {
+   "guide": [
+    "care-models-access|What does a case manager do?"
+   ],
+   "hl": [
+    "Facilitate and coordinate services",
+    "Advocate for options and services, including appealing denials.",
+    "Evaluate outcomes such as readmissions"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-034",
+  "set": {
+   "guide": [
+    "care-models-access|What are the three frameworks of care?",
+    "care-models-access|What does a case manager do?"
+   ],
+   "hl": [
+    "Arranging services and follow-up across settings",
+    "Evaluate outcomes such as readmissions"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-059",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The hospital must give a medical screening exam regardless of ability to pay.",
+    "arrange a proper transfer. Payment questions never delay screening."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-189",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The hospital must give a medical screening exam regardless of ability to pay.",
+    "it must stabilize her"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-020",
+  "set": {
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The hospital must give a medical screening exam regardless of ability to pay.",
+    "Payment questions never delay screening."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-023",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls the taught Medicare groups."
+ },
+ {
+  "id": "m46-pro-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Same case is taught."
+ }
+]

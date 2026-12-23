@@ -1,0 +1,36 @@
+[
+ {
+  "lesson": "m15/airway-clearance",
+  "find": "Reoxygenate. Check SpO₂, heart rate, and breath sounds before any next pass.",
+  "replace": "Reoxygenate. Check SpO₂, heart rate, and breath sounds before any next pass. Do not put saline into the tube as a routine step; it can lower oxygen and carry germs deeper.",
+  "why": "Question 022 uses saline as a distractor and no part taught why it is wrong."
+ },
+ {
+  "lesson": "m15/airway-clearance",
+  "find": "Acetylcysteine can cause bronchospasm and smells like rotten eggs, which is expected.",
+  "replace": "Acetylcysteine smells like rotten eggs, which is expected. It can also cause bronchospasm. If wheezing starts, stop it and give the bronchodilator.",
+  "why": "Old wording read as if bronchospasm were expected; adds the action question x2-052 needs."
+ },
+ {
+  "id": "m15-x2-046",
+  "set": {
+   "hl": [
+    "Treat pain first. A client who is not hurting breathes deeper."
+   ],
+   "guide": [
+    "airway-clearance|Which breathing and coughing skills do you teach?",
+    "airway-clearance|Worked case: Mr. R on post-op day 2"
+   ]
+  },
+  "why": "The highlight missed the pain-first line."
+ },
+ {
+  "id": "m15-x2-052",
+  "set": {
+   "hl": [
+    "It can also cause bronchospasm. If wheezing starts, stop it and give the bronchodilator."
+   ]
+  },
+  "why": "Highlights the deciding action."
+ }
+]

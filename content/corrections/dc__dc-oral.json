@@ -1,0 +1,314 @@
+[
+ {
+  "lesson": "dc/dc-oral",
+  "find": "In the formula, Have is 250 mg and Quantity is 5 mL.",
+  "replace": "In the formula, Have is 250 mg and Quantity is 5 mL. If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL.",
+  "why": "Several items use per-mL oral liquids; only per-5-mL was taught"
+ },
+ {
+  "lesson": "dc/dc-oral",
+  "find": "Ask: does this make sense?",
+  "replace": "Ask: does this make sense? Reread whether the question wants one dose or the day’s total. For the day, multiply one dose by the doses per day.",
+  "why": "dc-oral-025 tests per dose versus per day"
+ },
+ {
+  "lesson": "dc/dc-oral",
+  "find": "Give a small amount at a time into the side of a child’s cheek.",
+  "replace": "Give a small amount at a time into the side of a child’s cheek. Do not mix the dose into a full bottle, because the baby may not finish it. Give every antibiotic dose, even after the fever is gone.",
+  "why": "dc-oral-027 options rest on this; not taught"
+ },
+ {
+  "lesson": "dc/dc-oral",
+  "find": "Oral syringes do not fit IV ports, so they help prevent giving an oral drug into a vein.",
+  "replace": "Oral syringes do not fit IV ports, so they help prevent giving an oral drug into a vein. Concentrated oral morphine (20 mg/mL) is high-alert. A mix-up of mg and mL can kill, so double-check the strength.",
+  "why": "dc-oral-022 tests the concentrate; not taught"
+ },
+ {
+  "id": "dc-oral-001",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 50 ÷ 25 × 1 = 2 tablets. Check the apical pulse and blood pressure before giving a beta blocker."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-003",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 40 ÷ 20 × 1 = 2 tablets. Check potassium and blood pressure before giving a loop diuretic."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-004",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 0.25 ÷ 0.125 × 1 = 2 tablets. Take an apical pulse for 1 full minute before giving digoxin.",
+   "guide": [
+    "dc-oral|Desired over have: the core formula"
+   ],
+   "hl": [
+    "It reads: (Desired ÷ Have) × Quantity.",
+    "Desired over have: (40 mg ÷ 20 mg) × 1 tablet = 2 tablets."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-005",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 5 ÷ 10 × 1 = 0.5 tablet. Split only scored tablets, and never split extended-release or enteric-coated tablets."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-006",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 650 ÷ 325 × 1 = 2 tablets. Track the total from all sources; adult maximum is usually 4 g per day or less."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-007",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 12.5 ÷ 25 × 1 = 0.5 tablet. Check the apical pulse and blood pressure before giving a beta blocker."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-008",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 12.5 ÷ 6.25 × 1 = 2 tablets."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-009",
+  "set": {
+   "guide": [
+    "dc-oral|Convert first when the units do not match",
+    "dc-oral|Too many tablets is a red flag"
+   ],
+   "hl": [
+    "Convert: 0.1 mg × 1,000 = 100 mcg.",
+    "Most oral doses need one or two tablets."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-010",
+  "set": {
+   "guide": [
+    "dc-oral|Convert first when the units do not match"
+   ],
+   "hl": [
+    "Convert: 0.5 g × 1,000 = 500 mg."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-011",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 40 ÷ 20 × 15 = 30 mL. Dilute oral potassium in juice or water to reduce GI irritation."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-012",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 500 ÷ 250 × 5 = 10 mL."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-013",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 300 ÷ 400 × 5 = 3.75 mL."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-014",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 375 ÷ 250 × 5 = 7.5 mL."
+  },
+  "why": "Rationale opened mid-thought with \"Then\""
+ },
+ {
+  "id": "dc-oral-015",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 20 ÷ 10 × 15 = 30 mL. The goal is 2–3 soft stools a day and a falling ammonia level.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-016",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 100 ÷ 125 × 5 = 4 mL. Shake phenytoin suspension well, and hold tube feeding around the dose per policy.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL",
+    "dc-oral|Measuring liquids: oral syringes, not spoons"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL.",
+    "Shake suspensions well."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-017",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 0.125 ÷ 0.05 × 1 = 2.5 mL.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-018",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 240 ÷ 160 × 5 = 7.5 mL.",
+   "guide": [
+    "dc-oral|Measuring liquids: oral syringes, not spoons",
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "Volume: (150 ÷ 160) × 5 mL = 4.6875 mL.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-019",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 8 ÷ 4 × 5 = 10 mL.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-020",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 12 ÷ 15 × 5 = 4 mL.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-021",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 30 ÷ 10 × 1 = 3 mL.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-022",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 5 ÷ 20 × 1 = 0.25 mL. Concentrated morphine is high-alert: use the calibrated dropper or an oral syringe and double-check the strength, because mL-for-mg mix-ups cause deaths.",
+   "guide": [
+    "dc-oral|Measuring liquids: oral syringes, not spoons",
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "Concentrated oral morphine (20 mg/mL) is high-alert.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ],
+   "difficulty": 1
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; One-step setup like the D1 items; guide shows the concentrate warning"
+ },
+ {
+  "id": "dc-oral-023",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 750 ÷ 100 × 1 = 7.5 mL.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-024",
+  "set": {
+   "rationale": "Use Desired ÷ Have × Quantity: 7.5 ÷ 5 × 5 = 7.5 mL.",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
+  },
+  "why": "Rationale opened mid-thought with \"Then\"; Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-025",
+  "set": {
+   "guide": [
+    "dc-oral|Desired over have: the core formula"
+   ],
+   "hl": [
+    "Reread whether the question wants one dose or the day’s total.",
+    "For the day, multiply one dose by the doses per day."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-oral-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the red-flag rule to an order; D2"
+ },
+ {
+  "id": "dc-oral-027",
+  "set": {
+   "guide": [
+    "dc-oral|Measuring liquids: oral syringes, not spoons"
+   ],
+   "hl": [
+    "Teach families to use the oral syringe or dosing cup that comes with the drug.",
+    "Do not mix the dose into a full bottle, because the baby may not finish it."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ }
+]

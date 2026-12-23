@@ -1,0 +1,138 @@
+[
+ {
+  "lesson": "m42/competence",
+  "find": "is task completion, not thinking.",
+  "replace": "is task completion, not thinking. So is giving a diabetes pill to a client who is fasting for surgery. Hold the dose, assess, and call the provider.",
+  "why": "x1-075 tests this; not taught"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "and decline extra hours <em>before</em> an error happens.",
+  "replace": "and decline extra hours <em>before</em> an error happens. If a coworker is not fit, stop the unsafe task and tell the charge nurse.",
+  "why": "x1-071 tests this; not taught"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "It does not cover your paid shift.",
+  "replace": "It does not cover your paid shift. Stay until someone equally or more qualified, such as EMS, takes over.",
+  "why": "x1-079 tests this; not taught"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "You show him how to judge a site:",
+  "replace": "First, you ask him to keep taking his prescribed medicine. Then you show him how to judge a site:",
+  "why": "u7-007 tests this as the first step; not taught"
+ },
+ {
+  "id": "m42-pro-042",
+  "set": {
+   "guide": [
+    "competence|How do critical thinking and EI work?"
+   ],
+   "hl": [
+    "Hold the dose, assess, and call the provider.",
+    "Giving a 0900 blood pressure pill without checking a BP of 88/52 is task completion, not thinking."
+   ],
+   "difficulty": 2
+  },
+  "why": "Applies data to a medication decision; D2"
+ },
+ {
+  "id": "m42-x1-089",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches behaviors to a table"
+ },
+ {
+  "id": "m42-x1-065",
+  "set": {
+   "guide": [
+    "competence|Why is fitness for duty part of competence?",
+    "competence|What if a task is beyond you?"
+   ],
+   "hl": [
+    "She tells the supervisor she is too tired to be safe and offers to stay briefly for a safe handoff.",
+    "Once you accept clients, never leave without a proper handoff."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-071",
+  "set": {
+   "guide": [
+    "competence|Why is fitness for duty part of competence?"
+   ],
+   "hl": [
+    "If a coworker is not fit, stop the unsafe task and tell the charge nurse."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-075",
+  "set": {
+   "guide": [
+    "competence|How do critical thinking and EI work?"
+   ],
+   "hl": [
+    "So is giving a diabetes pill to a client who is fasting for surgery.",
+    "Hold the dose, assess, and call the provider."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-077",
+  "set": {
+   "guide": [
+    "competence|What is cultural competence?"
+   ],
+   "hl": [
+    "in practice, ask “What matters to you and your family?”",
+    "Develop strong listening skills and understand cultural rites and traditions."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-079",
+  "set": {
+   "guide": [
+    "competence|North Carolina practice note"
+   ],
+   "hl": [
+    "Stay until someone equally or more qualified, such as EMS, takes over.",
+    "protects unpaid emergency aid unless there is gross negligence, wanton conduct, or intentional wrongdoing."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-090",
+  "set": {
+   "guide": [
+    "competence|How do critical thinking and EI work?"
+   ],
+   "hl": [
+    "Critical thinkers investigate before acting, and emotionally intelligent nurses notice when feelings, not data, are driving a choice.",
+    "Hold the dose, assess, and call the provider."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-u7-007",
+  "set": {
+   "guide": [
+    "competence|How do technology and telehealth change care?"
+   ],
+   "hl": [
+    "First, you ask him to keep taking his prescribed medicine.",
+    "But not every site is accurate, so know which websites are reliable."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ }
+]

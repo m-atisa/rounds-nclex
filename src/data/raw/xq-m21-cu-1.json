@@ -61,7 +61,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -132,7 +132,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sterile-technique-wound-culture|Surgical asepsis rules that keep things sterile",
+    "sterile-technique-wound-culture|Setting up a sterile field (Skill 13.4)"
+   ],
+   "hl": [
+    "A tear, moisture, or an old date means not sterile",
+    "Check that each package is dry, sealed, and in date."
+   ]
   },
   {
    "id": "m21-stc-005",
@@ -295,7 +303,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -427,7 +435,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sterile-technique-wound-culture|Open-method sterile gloves: the check-off skill",
+    "sterile-technique-wound-culture|Surgical asepsis rules that keep things sterile"
+   ],
+   "hl": [
+    "Keep gloved hands above the waist, in sight, and over the sterile field. Touch only sterile items.",
+    "Any touch by a clean or dirty item adds germs"
+   ]
   },
   {
    "id": "m21-stc-014",
@@ -562,7 +578,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sterile-technique-wound-culture|Assess and measure the wound"
+   ],
+   "hl": [
+    "Stop and report it. With a fever, suspect a bone infection (osteomyelitis)."
+   ]
   },
   {
    "id": "m21-stc-018",
@@ -702,7 +724,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sterile-technique-wound-culture|Assess and measure the wound"
+   ],
+   "hl": [
+    "smaller numbers, red granulation tissue, and scant clear drainage mean the wound is healing. Continue the plan and keep measuring."
+   ]
   },
   {
    "id": "m21-stc-022",
@@ -804,7 +832,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort"
   },
   {
@@ -1011,7 +1039,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -1148,7 +1176,15 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sterile-technique-wound-culture|Wound culture: before you swab",
+    "sterile-technique-wound-culture|Worked case: Mrs. Alvarez’s infected leg wound"
+   ],
+   "hl": [
+    "Call the provider for a new order, even if the fever is falling.",
+    "if the organism resists cefazolin, call the provider."
+   ]
   },
   {
    "id": "m21-stc-035",
@@ -1294,7 +1330,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "sterile-technique-wound-culture|Cleanse and irrigate: least to most contaminated"
+   ],
+   "hl": [
+    "Do hand hygiene before and after wound care, and bag soiled dressings safely.",
+    "Teach the client to report redness, swelling, more drainage, or dark dead tissue.",
+    "Activity helps blood flow. Enough calories, protein, and vitamins A and C help the wound heal."
+   ]
   },
   {
    "id": "m21-stc-039",
@@ -1391,7 +1435,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
   },
   {
@@ -1425,7 +1469,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sterile-technique-wound-culture|Wound culture: before you swab"
+   ],
+   "hl": [
+    "stop, cover the wound, and call the rapid response team."
+   ]
   }
  ]
 }

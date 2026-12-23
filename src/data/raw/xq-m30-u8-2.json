@@ -256,7 +256,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "religious-practices|Holy days, Sabbaths, and fasting"
+   ],
+   "hl": [
+    "emergency or time-sensitive care for a holy day or prayer time.",
+    "Explain the risk and let the client decide."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -430,7 +437,17 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "religious-practices|Islam: prayer, modesty, diet, and death",
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "If that is not possible, let a same-gender colleague or a family member be present.",
+    "Offer a longer gown, a robe, or the client’s own clothes when safe.",
+    "Expose only the body part you are examining.",
+    "Ask before removing any head covering."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -461,7 +478,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "Ask before removing any head covering.",
+    "A hospital gown can cause real distress."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -492,7 +516,14 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "Gelatin capsules come from pigs or cattle, and most heparin comes from pigs.",
+    "Tell the provider and pharmacist, who may find an alternative."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -630,7 +661,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort"
   },
   {
@@ -662,7 +693,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "religious-practices|Buddhism and Hinduism"
+   ],
+   "hl": [
+    "Some herbs raise bleeding risk with warfarin.",
+    "If the INR is high, check for bleeding first, then list the herbs and tell the provider."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -695,7 +733,13 @@
    "cjmm": "Take Action",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "religious-practices|Christian traditions: what to ask each client"
+   ],
+   "hl": [
+    "Call a priest for the Anointing of the Sick before surgery or when seriously ill or dying."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -727,8 +771,15 @@
    ],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "difficulty": 2,
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "religious-practices|Christian traditions: what to ask each client"
+   ],
+   "hl": [
+    "If parents ask and no priest can come in time, anyone may baptize a dying infant.",
+    "Pour water on the head, say the baptism words, and chart it."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -790,7 +841,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "religious-practices|Christian Science and Jehovah’s Witnesses: refusing treatment"
+   ],
+   "hl": [
+    "First ask what the client understands about the illness and the risk of saying no.",
+    "They rely on lay and professional Christian Science practitioners for prayer-based healing."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -820,7 +878,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -921,7 +979,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1030,7 +1088,16 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "religious-practices|Islam: prayer, modesty, diet, and death"
+   ],
+   "hl": [
+    "After death, Muslims bury the body as soon as possible, ideally within 24 hours.",
+    "Same-gender family members often wash the body.",
+    "Tell the provider right away so paperwork does not delay burial.",
+    "Cremation is not allowed."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -1061,7 +1128,15 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "religious-practices|Worked case: Mr. Abrams on the Sabbath",
+    "religious-practices|Judaism: kosher diet, Sabbath, prayer, and death"
+   ],
+   "hl": [
+    "agree on how he will signal for help and on hourly rounds.",
+    "Orthodox Jews may avoid using lights, switches, and electric devices."
+   ]
   },
   {
    "topic": "religious-practices",
@@ -1260,7 +1335,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "religious-practices|Supporting religious practices: the nurse’s checklist",
+    "religious-practices|Religion and religiosity: what faiths share"
+   ],
+   "hl": [
+    "For a ceremony with smoke, such as burning sage, ask what it involves and check agency policy first.",
+    "Each tribe has its own spiritual ways, so ask."
+   ]
   },
   {
    "topic": "religious-practices",

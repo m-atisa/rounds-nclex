@@ -151,7 +151,14 @@
     "Incorrect. The client is on a 2-g sodium diet; extra sodium makes the body hold water and adds to the fluid overload."
    ],
    "rationale": "This client has too much preload. Interventions should remove or monitor fluid (the prescribed diuretic, daily weights, strict I&O, a fluid restriction supported by mouth care) and avoid anything that adds volume, sodium, or venous return (salty foods, elevating the legs above the heart). The tachycardia is compensation for the weak, overloaded pump and improves as fluid is removed. Low urine output is reported because it reflects reduced kidney perfusion.",
-   "takeaway": "HF fluid overload: weigh daily, strict I&O, follow the sodium and fluid limits — no extra sodium, no leg elevation, and tachycardia is not a reason to stop diuresis."
+   "takeaway": "HF fluid overload: weigh daily, strict I&O, follow the sodium and fluid limits — no extra sodium, no leg elevation, and tachycardia is not a reason to stop diuresis.",
+   "guide": [
+    "promotion-interventions|Monitoring, devices, and delegation"
+   ],
+   "hl": [
+    "give the prescribed diuretic even with a fast pulse, spread the fluid allowance over the day, and offer mouth care.",
+    "Report urine under 30 mL/hr."
+   ]
   },
   {
    "id": "m16d-005",
@@ -224,7 +231,14 @@
     "Incorrect. Urine output above about 30 mL/hr shows adequate kidney perfusion and an expected response to the diuretic."
    ],
    "rationale": "Evaluation compares results with the goals: less fluid (weight down, fewer crackles, less orthopnea) and adequate urine output show improvement. But the symptomatic orthostatic drop and the rising creatinine suggest the client may now be volume depleted, lowering perfusion to the brain and kidneys. These are reported so the provider can adjust therapy.",
-   "takeaway": "During diuresis, watch for going too far: a symptomatic orthostatic BP drop and a rising creatinine need follow-up."
+   "takeaway": "During diuresis, watch for going too far: a symptomatic orthostatic BP drop and a rising creatinine need follow-up.",
+   "guide": [
+    "promotion-interventions|Monitoring, devices, and delegation",
+    "blood-pressure|What is orthostatic hypotension?"
+   ],
+   "hl": [
+    "BP drops with dizziness on standing, and creatinine rises. Report both."
+   ]
   },
   {
    "id": "m16d-007",
@@ -511,7 +525,7 @@
    "topic": "peripheral-assessment",
    "alsoTests": [],
    "ref": "Module 16 · Perfusion · Pulse, Peripheral & Cardiovascular Assessment",
-   "difficulty": 1,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Health Promotion and Maintenance",
@@ -732,7 +746,15 @@
     "Correct. Antihypertensives can cause orthostatic hypotension, so the client should change position slowly — sit, dangle, then stand."
    ],
    "rationale": "Teaching combines lifestyle changes (no smoking, BMI below 25, daily activity, limited alcohol, stress reduction) with safe medication use: take BP medications even when feeling well and rise slowly because they can cause orthostatic hypotension.",
-   "takeaway": "HTN teaching: no smoking, BMI < 25, daily activity, limit alcohol, keep taking meds, and rise slowly."
+   "takeaway": "HTN teaching: no smoking, BMI < 25, daily activity, limit alcohol, keep taking meds, and rise slowly.",
+   "guide": [
+    "promotion-interventions|Which lifestyle changes protect blood flow?",
+    "promotion-interventions|What do clients need to know at home?"
+   ],
+   "hl": [
+    "No smoking, a heart-healthy diet, BMI below 25, daily activity, limited alcohol, and real stress relief.",
+    "Teach the client to sit on the bed edge, dangle the legs, and pump the ankles before standing."
+   ]
   },
   {
    "id": "m16d-038",
@@ -781,7 +803,7 @@
     "perfusion-emergencies"
    ],
    "ref": "Module 16 · Perfusion · Health Promotion, Independent & Collaborative Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
@@ -810,7 +832,15 @@
     "Incorrect. Thirst is common with a fluid limit and can be managed with mouth care; it is not a sign of worsening failure."
    ],
    "rationale": "Home monitoring focuses on fluid buildup: daily weights (report about 1 kg/2–3 lb in a day or 2 kg/5 lb in a week), orthopnea from lung congestion, and increasing dependent edema from venous backup — which clients often notice first as tight shoes or sock marks. A small weekly weight change, diuretic effects, and thirst on a fluid limit are expected.",
-   "takeaway": "HF: report ~1 kg/day or 2 kg/week gain, needing to sleep upright, and new swelling (tight shoes, sock marks)."
+   "takeaway": "HF: report ~1 kg/day or 2 kg/week gain, needing to sleep upright, and new swelling (tight shoes, sock marks).",
+   "guide": [
+    "promotion-interventions|What do clients need to know at home?"
+   ],
+   "hl": [
+    "Weight gain of about 1 kg (2–3 lb) in a day or 2 kg (5 lb) in a week.",
+    "Needing more pillows to sleep, or waking up short of breath.",
+    "New or worse swelling in ankles or feet, like tight shoes or sock marks."
+   ]
   },
   {
    "id": "m16d-040",
@@ -874,7 +904,14 @@
    ],
    "rationale": "Doppler steps: explain and expose, apply gel, hold the probe at about 45° and move slowly until the signal is heard, mark the spot, clean off the gel, and document (for example, 'pedal pulse present by Doppler').",
    "takeaway": "Doppler: gel → probe at 45° → mark the spot → clean → document.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "peripheral-assessment|Capillary refill and the Doppler"
+   ],
+   "hl": [
+    "Put ultrasound gel where you expect the pulse. Gel helps the sound waves travel.",
+    "Hold the probe at about 45° and move it slowly until you hear a pulsing signal."
+   ]
   },
   {
    "id": "m16d-043",
@@ -979,7 +1016,15 @@
    ],
    "rationale": "Pulse pressure = systolic − diastolic (normal about 30–50 mm Hg). After trauma, bleeding lowers preload and stroke volume, dropping the systolic. The heart speeds up and vessels constrict to maintain cardiac output and BP, keeping the diastolic up. A narrowing pulse pressure with a rising heart rate and cool skin is an early sign of poor perfusion even when the systolic still looks acceptable.",
    "takeaway": "Narrow pulse pressure + tachycardia + cool skin = falling volume with compensation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "blood-pressure|Worked case: dizzy after a car crash",
+    "blood-pressure|What does blood pressure measure?"
+   ],
+   "hl": [
+    "pulse pressure is 96 − 80 = 16. That is narrow.",
+    "blood loss drops the systolic. Tight vessels hold the diastolic up."
+   ]
   },
   {
    "id": "m16d-049",

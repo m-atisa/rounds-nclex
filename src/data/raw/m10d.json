@@ -33,12 +33,12 @@
     4
    ],
    "optionRationales": [
-    "Rebound tenderness is a local sign: pain and tenderness over the inflamed organ itself.",
+    "Incorrect. Rebound tenderness is a local sign: pain and tenderness over the inflamed organ itself.",
     "Correct. A temperature above 38.5 °C (101.3 °F) is a systemic sign; mediators have reset the brain’s thermostat.",
     "Correct. A heart rate above 90/min is one of the systemic cutoffs on the slides.",
-    "Holding the hip flexed is guarding, a local loss-of-function sign caused by pain at the site.",
+    "Incorrect. Holding the hip flexed is guarding, a local loss-of-function sign caused by pain at the site.",
     "Correct. A WBC above 12,000/mm³ with increased bands shows the bone marrow is responding to the whole-body demand.",
-    "An RR of 20/min does not exceed the systemic cutoff of more than 20 breaths/min."
+    "Incorrect. An RR of 20/min does not exceed the systemic cutoff of more than 20 breaths/min."
    ],
    "rationale": "The client has both kinds of findings. Rebound tenderness and a flexed, guarded hip are local cardinal signs (pain and loss of function) at the appendix. Fever above 38.5 °C, HR above 90, and WBC above 12,000 with bands meet the slide cutoffs for a systemic response, which means the inflammation is no longer contained. An RR of exactly 20 does not meet the cutoff of more than 20.",
    "takeaway": "Local = signs at the organ (tenderness, guarding). Systemic = T >38.5 °C, HR >90, RR >20, WBC >12,000 or ↑ bands.",
@@ -111,7 +111,15 @@
    "takeaway": "NSAIDs (and steroids) can mask fever; judge a systemic response by all the cutoffs, not the temperature alone.",
    "hintContent": "Link how ibuprofen works on prostaglandins with the four systemic signs of inflammation.",
    "hintStrategy": "Check each value against its systemic cutoff, then ask which finding a recent medication could be hiding.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|How do you put it all together?",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "steroids, NSAIDs, and older age can hide fever and redness.",
+    "Compare T, HR, RR, and WBC/bands with the systemic cutoffs."
+   ]
   },
   {
    "id": "m10d-004",
@@ -142,11 +150,11 @@
    ],
    "optionRationales": [
     "Correct. NPO rests the inflamed bowel and prepares the client for possible surgery and anesthesia.",
-    "Heat causes vasodilation, bringing more blood to the inflamed appendix and increasing the risk of rupture.",
+    "Incorrect. Heat causes vasodilation, bringing more blood to the inflamed appendix and increasing the risk of rupture.",
     "Correct. Severe pain should be treated with the prescribed analgesic; current practice is to relieve pain while continuing to reassess.",
-    "Laxatives and suppositories increase pressure and movement in the bowel and can cause the appendix to rupture.",
+    "Incorrect. Laxatives and suppositories increase pressure and movement in the bowel and can cause the appendix to rupture.",
     "Correct. Rising temperature, HR, and RR signal a worsening systemic response or perforation.",
-    "Withholding analgesia “so it won’t mask symptoms” is outdated; pain should be managed while the nurse keeps reassessing."
+    "Incorrect. Withholding analgesia “so it won’t mask symptoms” is outdated; pain should be managed while the nurse keeps reassessing."
    ],
    "rationale": "Care for an inflamed appendix combines resting the organ (NPO), pain control, and close watching for systemic spread. Heat is avoided because vasodilation increases blood flow and swelling at an already inflamed site, and laxatives raise pressure in the bowel; both can lead to perforation. Pain medication is given as prescribed rather than withheld.",
    "takeaway": "Suspected appendicitis: NPO, IV fluids, analgesia, monitor systemic signs; no heat, laxatives, or enemas.",
@@ -185,7 +193,13 @@
    "takeaway": "Appendicitis + sudden relief then diffuse pain, rigid belly, and worsening vital signs = perforation; call the surgeon now.",
    "hintContent": "Connect a change from localized to generalized abdominal pain with the trend of the systemic signs.",
    "hintStrategy": "Decide whether this is an expected change or a new complication, then choose the action that gets definitive treatment fastest.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nursing-interventions|What does the nurse do before surgery?"
+   ],
+   "hl": [
+    "Sudden pain relief, then belly-wide pain and a rigid abdomen suggests the appendix has burst. Notify the surgeon at once."
+   ]
   },
   {
    "id": "m10d-006",
@@ -219,7 +233,14 @@
    "takeaway": "Judge systemic markers and the wound separately; purulent drainage with spreading redness needs reporting even when labs improve.",
    "hintContent": "Connect the types of exudate with what falling WBC and CRP can and cannot tell you.",
    "hintStrategy": "Separate the whole-body trend from the local wound findings, then ask whether any single finding is abnormal on its own.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nursing-interventions|What happens after surgery?"
+   ],
+   "hl": [
+    "Judge each separately. Labs can improve while a wound infection starts.",
+    "Report wound changes: spreading redness, cloudy drainage, or more pain."
+   ]
   },
   {
    "id": "m10d-007",
@@ -325,9 +346,9 @@
     "Correct. Spreading hives show histamine acting on skin vessels beyond a local site.",
     "Correct. Mediators acting on gut smooth muscle cause vomiting; skin plus GI after a known allergen already meets the two-system rule.",
     "Correct. Hoarseness means capillary leak is swelling the larynx, an airway threat.",
-    "Near-normal vital signs do not rule out anaphylaxis; epinephrine should not wait for low BP.",
-    "Seasonal allergies are history, not a current sign of this reaction.",
-    "Past inhaler use is history and does not indicate the current reaction."
+    "Incorrect. Near-normal vital signs do not rule out anaphylaxis; epinephrine should not wait for low BP.",
+    "Incorrect. Seasonal allergies are history, not a current sign of this reaction.",
+    "Incorrect. Past inhaler use is history and does not indicate the current reaction."
    ],
    "rationale": "Mast cells release histamine and other mediators that dilate and leak vessels (hives, laryngeal swelling) and act on smooth muscle (vomiting, wheezing). When two or more body systems are involved suddenly after a likely trigger, or any airway sign is present, it is anaphylaxis and epinephrine is given immediately. The student has skin, GI, and airway involvement; normal BP does not change that.",
    "takeaway": "Two or more systems after a trigger, or any airway sign, = anaphylaxis. Do not wait for low BP.",
@@ -361,12 +382,12 @@
     4
    ],
    "optionRationales": [
-    "Taking prednisone in the morning with food matches the natural cortisol rhythm and protects the stomach; this is correct.",
+    "Incorrect. Taking prednisone in the morning with food matches the natural cortisol rhythm and protects the stomach; this is correct.",
     "Correct. Skipping doses after long-term use can cause adrenal insufficiency; steroids must never be stopped suddenly.",
-    "Steroids raise blood glucose, so checking glucose when thirsty is appropriate.",
+    "Incorrect. Steroids raise blood glucose, so checking glucose when thirsty is appropriate.",
     "Correct. Steroids cause bone loss silently; calcium and vitamin D are needed even when the client feels fine.",
     "Correct. Steroids blunt fever and redness, so a sore throat may be the only early sign of infection and should be reported.",
-    "Telling every provider about steroid use is correct."
+    "Incorrect. Telling every provider about steroid use is correct."
    ],
    "rationale": "Long-term prednisone suppresses the adrenal glands, raises glucose, thins bone, and suppresses the inflammatory response. Because the classic signs and fever are blunted, a client on steroids cannot wait for a high fever before reporting possible infection. Skipping doses and stopping bone protection also show the teaching was not understood.",
    "takeaway": "Steroids: never skip or stop suddenly, protect bone, watch glucose, and report small signs of infection because fever is masked.",
@@ -405,14 +426,22 @@
     "Correct. In older adults, new confusion is often the first sign of infection and is a change from this client’s baseline.",
     "Correct. A temperature below 36 °C is a systemic sign on the slides; older adults often run low instead of febrile.",
     "Correct. A heart rate above 90/min meets the systemic cutoff.",
-    "An RR of 18/min is within normal limits and does not meet the cutoff of more than 20.",
-    "This BP is within an acceptable range and is not a systemic sign.",
+    "Incorrect. An RR of 18/min is within normal limits and does not meet the cutoff of more than 20.",
+    "Incorrect. This BP is within an acceptable range and is not a systemic sign.",
     "Correct. A WBC above 12,000/mm³ meets the systemic cutoff."
    ],
    "rationale": "Older adults often have a blunted fever response, so infection may show up as a low temperature or as new confusion compared with baseline. The low temperature, HR above 90, and WBC above 12,000 meet the slide cutoffs for systemic inflammation, and the new confusion is the typical atypical presentation of infection in this age group.",
    "takeaway": "In older adults, a LOW temperature and new confusion can signal infection; compare with the client’s own baseline.",
    "hintContent": "Combine the systemic cutoffs (including the low-temperature cutoff) with how infection presents in older adults.",
-   "hintStrategy": "Check each vital sign and lab against its cutoff in both directions, then compare the behavior finding with the stated baseline."
+   "hintStrategy": "Check each vital sign and lab against its cutoff in both directions, then compare the behavior finding with the stated baseline.",
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "In older adults, new confusion can be the first sign of a spreading infection, even without a fever.",
+    "a low temperature counts. This is easy to miss, especially in older adults.",
+    "A value exactly at the cutoff, like an HR of 90, does not count."
+   ]
   },
   {
    "id": "m10d-012",
@@ -454,7 +483,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -478,7 +507,13 @@
    "rationale": "Two body systems (skin and GI) involved after a known allergen meet the definition of anaphylaxis, so epinephrine is given right away. Antihistamines block only histamine and act slowly. The parent correctly understands the injection site, calling 911, and weight-based pediatric dosing.",
    "takeaway": "Hives + vomiting after a known allergen = epinephrine now, then 911. Pediatric doses are weight-based.",
    "hintContent": "Connect the two-system rule for anaphylaxis with why an antihistamine is not first-line, and recall how children’s doses are chosen.",
-   "hintStrategy": "Check each statement against the two-system rule, the injection technique, dosing, and what to do after use."
+   "hintStrategy": "Check each statement against the two-system rule, the injection technique, dosing, and what to do after use.",
+   "guide": [
+    "anaphylaxis|What should the client learn before discharge?"
+   ],
+   "hl": [
+    "An antihistamine never replaces epinephrine. Taking one and waiting delays life-saving care."
+   ]
   },
   {
    "id": "m10d-017",
@@ -518,7 +553,7 @@
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "alsoTests": [
@@ -544,7 +579,14 @@
    "takeaway": "Airway threat from anaphylaxis beats chronic, expected, and medication-related findings.",
    "hintContent": "Weigh an airway sign after an allergen against a chronic symptom, a borderline temperature, and a known steroid effect.",
    "hintStrategy": "Apply the ABCs first, then ask which findings are expected for the condition or drug.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|How do you recognize anaphylaxis?"
+   ],
+   "hl": [
+    "Airway trouble or low BP alone is enough.",
+    "Swollen lips, tongue, or throat; “my throat feels tight”; hoarse voice; stridor; wheezing; hard to breathe"
+   ]
   },
   {
    "id": "m10d-020",
@@ -552,7 +594,7 @@
    "ref": "Module 10 · Inflammation · Anaphylaxis",
    "clientNeed": "Health Promotion and Maintenance",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -575,16 +617,24 @@
    ],
    "optionRationales": [
     "Correct. A second dose may be needed if symptoms continue or return.",
-    "Heat in a car can damage epinephrine, and the drug must be with the client wherever a reaction could happen.",
+    "Incorrect. Heat in a car can damage epinephrine, and the drug must be with the client wherever a reaction could happen.",
     "Correct. A medical alert ID informs responders if the client cannot speak.",
-    "Antihistamines never replace epinephrine; delaying epinephrine is a leading cause of death in anaphylaxis.",
+    "Incorrect. Antihistamines never replace epinephrine; delaying epinephrine is a leading cause of death in anaphylaxis.",
     "Correct. Prevention means avoiding the trigger.",
-    "Symptoms can return after epinephrine wears off, so 911 is called after every use, even if the client feels better."
+    "Incorrect. Symptoms can return after epinephrine wears off, so 911 is called after every use, even if the client feels better."
    ],
    "rationale": "Prevention on the slides means avoiding triggers, so the client learns to read labels and ask about ingredients. Because epinephrine is the only first-line drug, the client carries two auto-injectors at room temperature, never substitutes an antihistamine, and calls 911 after every use because symptoms can return. A medical ID helps responders if the client cannot speak.",
    "takeaway": "Avoid the trigger, carry two auto-injectors on your body, wear medical ID, use epinephrine first, and call 911 after every use.",
    "hintContent": "Combine prevention (trigger avoidance) with what you know about epinephrine versus antihistamines.",
-   "hintStrategy": "Accept options that prevent exposure or get epinephrine and emergency care quickly; check each one for a single unsafe detail."
+   "hintStrategy": "Accept options that prevent exposure or get epinephrine and emergency care quickly; check each one for a single unsafe detail.",
+   "guide": [
+    "anaphylaxis|What should the client learn before discharge?"
+   ],
+   "hl": [
+    "Read food labels.",
+    "Keep them on your body at room temperature, not in a hot car.",
+    "An antihistamine never replaces epinephrine."
+   ]
   },
   {
    "id": "m10d-022",
@@ -617,7 +667,14 @@
    "takeaway": "Falling CRP + drainage changing from purulent to serous = treatment working, even if ESR is still high.",
    "hintContent": "Connect how quickly CRP and ESR change with what each type of wound exudate means.",
    "hintStrategy": "Interpret the fast marker, the slow marker, and the wound trend separately, then see if they agree.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|What do ESR and CRP measure?"
+   ],
+   "hl": [
+    "CRP falls fast when treatment works; ESR lags behind.",
+    "Rises and falls slowly; can stay high for weeks"
+   ]
   },
   {
    "id": "m10d-024",
@@ -647,11 +704,11 @@
     5
    ],
    "optionRationales": [
-    "A narrow pink border along a closed incision is expected inflammation during healing.",
-    "Scant serosanguineous drainage is expected in the first days after surgery.",
+    "Incorrect. A narrow pink border along a closed incision is expected inflammation during healing.",
+    "Incorrect. Scant serosanguineous drainage is expected in the first days after surgery.",
     "Correct. A red streak moving away from the wound means inflammation or infection is spreading.",
     "Correct. Thick, cloudy, foul-smelling drainage is purulent exudate and suggests wound infection.",
-    "Mild tenderness is an expected local sign early after surgery.",
+    "Incorrect. Mild tenderness is an expected local sign early after surgery.",
     "Correct. A temperature above 38.5 °C with HR above 90 meets the systemic cutoffs."
    ],
    "rationale": "Every incision causes some inflammation: narrow pink edges, mild tenderness, and scant serosanguineous drainage are expected. Findings that need follow-up are spreading redness (a red streak), purulent exudate, and systemic signs (fever above 38.5 °C and tachycardia), which show the process is no longer contained and healing is off track.",
@@ -723,7 +780,15 @@
    "takeaway": "A LOW temperature with tachycardia, tachypnea, and a left shift in an older adult is a systemic response; report it first.",
    "hintContent": "Combine the systemic cutoffs (including low temperature) with how older adults present with infection and how chronic disease markers trend.",
    "hintStrategy": "Mark each client as improving, expected, or unstable, then report the unstable one.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs",
+    "assessment-diagnostics|How the NCLEX tests this"
+   ],
+   "hl": [
+    "a low temperature counts. This is easy to miss, especially in older adults.",
+    "Systemic beats local. Unstable beats stable and chronic."
+   ]
   },
   {
    "id": "m10d-031",
@@ -755,10 +820,10 @@
    "optionRationales": [
     "Correct. Tinnitus is an early sign of salicylate toxicity.",
     "Correct. Hyperventilation (rapid, deep breathing) is a sign of salicylate toxicity.",
-    "Pinpoint pupils suggest opioid effect, not salicylate toxicity.",
+    "Incorrect. Pinpoint pupils suggest opioid effect, not salicylate toxicity.",
     "Correct. Confusion is a sign of toxicity; a new change in an older adult should not be dismissed as aging.",
     "Correct. Nausea and vomiting occur with salicylate toxicity.",
-    "Bradycardia is not a sign of salicylate toxicity."
+    "Incorrect. Bradycardia is not a sign of salicylate toxicity."
    ],
    "rationale": "Toxicity often occurs when high-dose aspirin is combined with another OTC product that also contains aspirin. Signs include tinnitus, hearing loss, nausea and vomiting, rapid deep breathing, and confusion. In older adults, new confusion is a change from baseline that needs to be investigated, not attributed to age.",
    "takeaway": "Tinnitus + hyperventilation + N/V + confusion on aspirin = salicylate toxicity; new confusion in an older adult is never “just age.”",
@@ -836,7 +901,7 @@
    "ref": "Module 10 · Inflammation · Anti-inflammatory Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -859,10 +924,10 @@
     5
    ],
    "optionRationales": [
-    "An acute sprain in a healthy young adult is an appropriate use of an NSAID.",
+    "Incorrect. An acute sprain in a healthy young adult is an appropriate use of an NSAID.",
     "Correct. NSAIDs plus an anticoagulant greatly increase bleeding risk.",
     "Correct. Prostaglandins help maintain kidney blood flow; blocking them can worsen advanced kidney disease.",
-    "Menstrual cramps are prostaglandin-driven pain and an appropriate use of an NSAID.",
+    "Incorrect. Menstrual cramps are prostaglandin-driven pain and an appropriate use of an NSAID.",
     "Correct. Blocking the prostaglandins that protect the stomach lining worsens ulcers and bleeding.",
     "Correct. In an older, dehydrated client, blocking prostaglandins further reduces kidney blood flow and raises the risk of kidney injury."
    ],
@@ -903,7 +968,13 @@
    "takeaway": "Steroids hide the classic signs; in these clients, rising pain or HR may be the only early sign of infection.",
    "hintContent": "Connect how corticosteroids affect the cardinal signs with which assessment findings still change during infection.",
    "hintStrategy": "Ask what you would normally expect to see with a wound infection and how the medication changes that picture.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?"
+   ],
+   "hl": [
+    "Fever and redness may be blunted. Avoid sick people. Report small changes, like more pain or low-grade fever."
+   ]
   },
   {
    "id": "m10d-037",
@@ -912,7 +983,7 @@
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "alsoTests": [
@@ -937,7 +1008,14 @@
    "takeaway": "Ice for fresh acute swelling; heat for chronic stiffness without acute redness or warmth.",
    "hintContent": "Connect the difference between acute and chronic inflammation with the vessel effects of heat and cold.",
    "hintStrategy": "Check whether acute cardinal signs are present, then match the therapy to the problem.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nursing-interventions|Ice or heat: which one, when?"
+   ],
+   "hl": [
+    "heat later, or for chronic stiffness without redness or warmth.",
+    "Later healing and chronic stiffness, such as RA morning stiffness"
+   ]
   },
   {
    "id": "m10d-040",
@@ -1066,11 +1144,11 @@
    ],
    "optionRationales": [
     "Correct. The slides state that inflammatory markers in older adults can be improved with resistance training.",
-    "Bed rest worsens frailty and muscle loss.",
+    "Incorrect. Bed rest worsens frailty and muscle loss.",
     "Correct. An anti-inflammatory diet guided by a dietitian lowers inflammation.",
-    "Long-term high-dose NSAIDs carry GI, kidney, and bleeding risks in older adults and are not the recommended approach.",
+    "Incorrect. Long-term high-dose NSAIDs carry GI, kidney, and bleeding risks in older adults and are not the recommended approach.",
     "Correct. Controlling diabetes is a modifiable factor that reduces chronic inflammation.",
-    "Saturated fat promotes inflammation; the dietitian aims to reduce it."
+    "Incorrect. Saturated fat promotes inflammation; the dietitian aims to reduce it."
    ],
    "rationale": "CRP, a liver protein that rises with inflammation, is commonly higher in older adults, especially frail ones, and is linked to more illness and hospitalization. The slides say diet and resistance training improve these markers, and control of diabetes is a modifiable risk factor. The team approach uses a dietitian and physical therapist rather than drugs.",
    "takeaway": "Frail older adult with high CRP: anti-inflammatory diet, resistance training, and glucose control.",

@@ -1,0 +1,90 @@
+{
+ "center": "Quality improvement: a loop that never ends",
+ "note": "Measure, compare, test small, check, repeat.",
+ "branches": [
+  {
+   "title": "Review the care",
+   "link": "starts by asking",
+   "kind": "test",
+   "points": [
+    "One profession: intraprofessional; several: interprofessional",
+    "During the stay: concurrent audit",
+    "After discharge: retrospective audit",
+    "Peer review: preset standards, never punishment"
+   ]
+  },
+  {
+   "title": "Compare and measure",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Structure: staff, equipment, skill mix",
+    "Process: was the step done?",
+    "Outcome: what happened to the client",
+    "Rate = events ÷ device days × 1,000"
+   ]
+  },
+  {
+   "title": "Resource use",
+   "link": "can show",
+   "kind": "cause",
+   "points": [
+    "Overuse: given but will not help",
+    "Underuse: helpful care not given",
+    "Misuse: right care done wrong",
+    "Unneeded catheter: remove it by protocol"
+   ]
+  },
+  {
+   "title": "Test a change (PDSA)",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Plan: goal, prediction, who, data",
+    "Do: small test, record problems",
+    "Study: compare results with prediction",
+    "Act: adopt, adapt, or abandon"
+   ]
+  },
+  {
+   "title": "Name the program",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "TQM: whole-organization philosophy",
+    "CQI: one problem, step by step",
+    "Six Sigma: fewer defects; Lean: less waste",
+    "Quality assurance: check results after change"
+   ]
+  },
+  {
+   "title": "Client before project",
+   "link": "protects by",
+   "kind": "danger",
+   "points": [
+    "Audit gap: check that client first",
+    "Never drop a safety step to save time",
+    "Do not spread before Study",
+    "Aides log data; the RN interprets"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "The biggest harmful gap picks the test"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Concurrent audits can still prevent harm"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Results are checked again after spreading"
+  }
+ ],
+ "nclex": "Find the clue word: percent done is process, rate of harm is outcome. Never adopt before Study, and never let paperwork outrank a client."
+}

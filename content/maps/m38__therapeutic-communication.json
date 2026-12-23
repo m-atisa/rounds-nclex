@@ -1,0 +1,90 @@
+{
+ "center": "Therapeutic and assertive communication",
+ "note": "Pick the reply that keeps the client talking, unless there is danger.",
+ "branches": [
+  {
+   "title": "Clear message",
+   "link": "starts with a",
+   "kind": "concept",
+   "points": [
+    "Simple words, right time, right pace",
+    "Words and body language match",
+    "Be honest: “I will find out”",
+    "It worked only if the client understood"
+   ]
+  },
+  {
+   "title": "Nonverbal cues",
+   "link": "is read through",
+   "kind": "sign",
+   "points": [
+    "Read in context, with culture and setting",
+    "Describe it and ask; do not assume",
+    "Ask before you touch",
+    "Chart behavior, not labels"
+   ]
+  },
+  {
+   "title": "Replies that help",
+   "link": "opens up with",
+   "kind": "action",
+   "points": [
+    "Open question: “What worries you most?”",
+    "Reflection: “You feel unheard”",
+    "Silence: sit and stay attentive",
+    "Focused question for urgent facts"
+   ]
+  },
+  {
+   "title": "Replies that block",
+   "link": "is shut down by",
+   "kind": "danger",
+   "points": [
+    "False reassurance: “It will be fine”",
+    "Advice: “If I were you…”",
+    "“Why” questions and judgment",
+    "Changing the subject; being defensive"
+   ]
+  },
+  {
+   "title": "Speak up assertively",
+   "link": "protects clients with",
+   "kind": "action",
+   "points": [
+    "“I” statement, finding, clear request",
+    "Passive backs off; aggressive attacks",
+    "Repeat calmly after pushback",
+    "Client worse: call rapid response"
+   ]
+  },
+  {
+   "title": "Channel and check",
+   "link": "is confirmed by",
+   "kind": "teach",
+   "points": [
+    "Urgent: phone or in person, not portal",
+    "Use the approved secure system",
+    "A nod is not proof",
+    "Ask the client to explain or show"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "a cue tells you what to explore"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "blocked talk hides poor understanding"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "urgent concerns need a direct voice"
+  }
+ ],
+ "nclex": "Cross out replies that promise, advise, judge, or change the subject. Then pick the one about feelings."
+}

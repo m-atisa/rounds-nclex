@@ -1,0 +1,90 @@
+{
+ "center": "Intake, output, and fluid hormones",
+ "note": "What goes in should about equal what comes out. Urine shows whether the kidneys are perfused.",
+ "branches": [
+  {
+   "title": "Fluid in",
+   "link": "comes from",
+   "kind": "concept",
+   "points": [
+    "Drinks, food, tube feedings, flushes, IV fluids and medicines",
+    "Must be absorbed to count; diarrhea wastes it",
+    "IV skips the gut and works at once",
+    "Under the skin or into bone when needed"
+   ]
+  },
+  {
+   "title": "Fluid out",
+   "link": "leaves by",
+   "kind": "concept",
+   "points": [
+    "Urine is the biggest: 1,400 to 1,500 mL a day",
+    "Measured: stool, vomit, drains, blood",
+    "Not measured: skin and lungs, 700 to 800 mL",
+    "Fever and fast breathing raise hidden losses"
+   ]
+  },
+  {
+   "title": "Check the urine",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Minimum: 0.5 mL/kg/hr; pounds divided by 2.2 first",
+    "At least 400 to 600 mL a day clears wastes",
+    "Bladder irrigation: subtract what went in",
+    "1 kg of weight change is about 1 L"
+   ]
+  },
+  {
+   "title": "When output is low",
+   "link": "needs",
+   "kind": "action",
+   "points": [
+    "Check tubing for kinks and the bladder",
+    "Then report the number and the trend",
+    "Never just write down a low number",
+    "Unstable vital signs with big losses: call now"
+   ]
+  },
+  {
+   "title": "Kidney hormones",
+   "link": "is controlled by",
+   "kind": "concept",
+   "points": [
+    "Aldosterone keeps sodium and water; potassium leaves",
+    "ADH keeps water only; urine is dark and scant",
+    "Heart hormones release sodium and water",
+    "Huge pale urine after brain surgery: report"
+   ]
+  },
+  {
+   "title": "Thirst and teamwork",
+   "link": "is protected by",
+   "kind": "teach",
+   "points": [
+    "Older adults: offer drinks on a schedule",
+    "Night urination: drink earlier, do not cut total",
+    "Aides measure, record, and weigh",
+    "The nurse interprets and decides"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "A balanced sheet can still hide low urine"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "Hormones decide how much urine is made and how dark"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Compare actual urine with the weight-based minimum"
+  }
+ ],
+ "nclex": "Change pounds to kilograms, multiply by 0.5 and by the hours, then compare. Low means assess, then report."
+}

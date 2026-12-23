@@ -132,7 +132,13 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "eye-disorders-injuries|Glaucoma drugs: nursing points by class"
+   ],
+   "hl": [
+    "If it is slow, or the client is dizzy or wheezing, check BP and lungs, then notify the provider."
+   ]
   },
   {
    "id": "m18-ey-005",
@@ -231,7 +237,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -328,7 +334,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "bestAnswer": true
   },
@@ -498,7 +504,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -693,7 +699,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -795,7 +801,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -831,7 +837,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -892,7 +898,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -928,7 +934,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "eye-disorders-injuries|Cataracts: a cloudy lens, painless and gradual"
+   ],
+   "hl": [
+    "Colors look faded or yellowed",
+    "Glare and halos around lights, worse when driving at night",
+    "No pain and no redness"
+   ]
   },
   {
    "id": "m18-ey-029",
@@ -1028,7 +1042,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "eye-disorders-injuries|Macular degeneration: dry versus wet"
+   ],
+   "hl": [
+    "Check each eye daily, one at a time, with reading glasses on. Look at the center dot.",
+    "Report new wavy or missing lines that same day."
+   ]
   },
   {
    "id": "m18-ey-032",
@@ -1059,7 +1080,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "eye-disorders-injuries|Acute angle-closure: an emergency in the eye"
+   ],
+   "hl": [
+    "a falling eye pressure is the best proof that treatment works."
+   ]
   },
   {
    "id": "m18-ey-033",
@@ -1094,7 +1121,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "eye-disorders-injuries|Refractive errors: four ways focus goes wrong"
+   ],
+   "hl": [
+    "“I can read fine, but road signs are blurry.”",
+    "Convex (plus) lenses",
+    "Toric (cylinder) lenses; laser surgery",
+    "Aging lens loses elasticity, usually after about 40"
+   ]
   },
   {
    "id": "m18-ey-034",
@@ -1127,7 +1163,16 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "eye-disorders-injuries|Diabetic retinopathy and who carries the burden",
+    "eye-disorders-injuries|Glaucoma: open-angle versus acute angle-closure"
+   ],
+   "hl": [
+    "Open-angle glaucoma is most common in older Black and Hispanic adults.",
+    "dilated exam at least every 2 years for Black adults from age 40.",
+    "About half of people with glaucoma do not know they have it."
+   ]
   },
   {
    "id": "m18-ey-035",
@@ -1158,7 +1203,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "eye-disorders-injuries|Low vision: safety, orientation, coping, and the team"
+   ],
+   "hl": [
+    "guide a stable client to the bathroom and keep items in reach. The nurse gives eye drops, teaches, and assesses vision.",
+    "Let the client grasp your arm just above the elbow."
+   ]
   },
   {
    "id": "m18-ey-036",
@@ -1227,7 +1279,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -1294,7 +1346,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -1326,7 +1378,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "eye-disorders-injuries|Low vision: safety, orientation, coping, and the team"
+   ],
+   "hl": [
+    "need a direct question about thoughts of suicide first."
+   ]
   },
   {
    "id": "m18-ey-041",
@@ -1388,7 +1446,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   }

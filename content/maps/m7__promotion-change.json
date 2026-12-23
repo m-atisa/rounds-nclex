@@ -1,0 +1,87 @@
+{
+ "center": "Prevention and behavior change",
+ "note": "Match care to the timing of disease and to how ready the client is.",
+ "branches": [
+  {
+   "title": "Primary prevention",
+   "link": "can be",
+   "kind": "concept",
+   "points": [
+    "Before the disease or injury happens",
+    "Vaccines, helmets, safe lifting",
+    "High risk but no problem yet is still primary"
+   ]
+  },
+  {
+   "title": "Secondary prevention",
+   "link": "can be",
+   "kind": "test",
+   "points": [
+    "Find disease early, before symptoms",
+    "Screening: blood pressure, vision, Pap test",
+    "Teaching skin self-exams counts here"
+   ]
+  },
+  {
+   "title": "Tertiary prevention",
+   "link": "can be",
+   "kind": "action",
+   "points": [
+    "The disease is already there",
+    "Limit harm and restore function",
+    "Rehab after a stroke; foot checks in diabetes"
+   ]
+  },
+  {
+   "title": "Stages of change",
+   "link": "is guided by",
+   "kind": "teach",
+   "points": [
+    "No reason to change: explore beliefs",
+    "Part of me wants to: explore mixed feelings",
+    "Picked a date: plan first steps",
+    "Doing it: solve triggers; slips are expected"
+   ]
+  },
+  {
+   "title": "Talk and set goals",
+   "link": "is built by",
+   "kind": "action",
+   "points": [
+    "Open questions, affirm effort, reflect",
+    "No threats, lectures, or “why” blame",
+    "Client chooses the first change",
+    "Goal: what, how much, how often, review date"
+   ]
+  },
+  {
+   "title": "Safety checks",
+   "link": "must include",
+   "kind": "danger",
+   "points": [
+    "Chest tightness with activity: see provider first",
+    "Stopped insulin for a supplement: contact now",
+    "“Natural” is not always safe: ask and review",
+    "Ginkgo with warfarin: call the prescriber"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "The stage tells you what to say next"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Replacing treatment can bring harm fast"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Ask: has the condition already started?"
+  }
+ ],
+ "nclex": "Teaching can be any level. Look at the purpose. For change questions, name the stage, then pick the matching response."
+}

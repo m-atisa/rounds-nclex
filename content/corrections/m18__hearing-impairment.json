@@ -1,0 +1,280 @@
+[
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "Hearing may seem worse at first because of packing and swelling.",
+  "replace": "Hearing may seem worse at first because of packing and swelling. Mild dizziness is also common early on.",
+  "why": "m18-hi-009 and -030 need expected versus reportable signs."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "move the head slowly; keep the ear dry;",
+  "replace": "move the head slowly; no bending or heavy lifting; keep the ear dry;",
+  "why": "m18-hi-018 tests bending and lifting; not taught."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "Never irrigate if the eardrum may be torn or ear tubes are in place.",
+  "replace": "Never irrigate if the eardrum may be torn or ear tubes are in place. Ear pain that suddenly stops, followed by drainage, suggests a torn eardrum.",
+  "why": "m18-hi-004 needs this cue."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "It can bring stress, anxiety, poor sleep, and depression, so ask about mood and sleep.",
+  "replace": "It can bring stress, anxiety, poor sleep, and depression, so ask about mood and sleep. If the client sounds hopeless, ask directly about thoughts of suicide.",
+  "why": "m18-hi-029 keys this action; it was not taught."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Quick check:</b> if you must shout to be heard at arm’s length, the noise is too loud.",
+   "section": "Presbycusis, congenital loss, and noise-induced loss"
+  },
+  "why": "m18-hi-042 keys this rule."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Nurse aide may:</b> insert, remove, clean, and store the aids. The nurse assesses hearing changes, teaches, and evaluates.",
+   "section": "Hearing aids: styles, OTC aids, care, batteries"
+  },
+  "why": "m18-hi-026 tests delegation; not taught here."
+ },
+ {
+  "id": "m18-hi-026",
+  "set": {
+   "guide": [
+    "hearing-impairment|Hearing aids: styles, OTC aids, care, batteries"
+   ],
+   "hl": [
+    "Nurse aide may: insert, remove, clean, and store the aids. The nurse assesses hearing changes, teaches, and evaluates.",
+    "store them in a labeled case, never on a meal tray."
+   ]
+  },
+  "why": "Highlight covered prescription fitting, not delegation."
+ },
+ {
+  "id": "m18-hi-002",
+  "set": {
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Louder in the better ear",
+    "Air beats bone, but both are shorter",
+    "Consonants such as s, f, and th blur, so speech sounds mumbled."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-003",
+  "set": {
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Louder in the affected ear",
+    "Bone equals or beats air in the affected ear",
+    "Often speaks softly",
+    "Cerumen, swelling, narrow canal, tumor"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-021",
+  "set": {
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Sound is softer, but once it is loud enough, words are clear.",
+    "Louder in the affected ear",
+    "Bone equals or beats air in the affected ear"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-004",
+  "set": {
+   "guide": [
+    "hearing-impairment|Four clients: name the loss and why"
+   ],
+   "hl": [
+    "Never irrigate if the eardrum may be torn or ear tubes are in place. Ear pain that suddenly stops, followed by drainage, suggests a torn eardrum."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-009",
+  "set": {
+   "guide": [
+    "hearing-impairment|Surgery, medicines, and post-op teaching"
+   ],
+   "hl": [
+    "Mild dizziness is also common early on.",
+    "report vertigo, drainage, or facial weakness"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-018",
+  "set": {
+   "guide": [
+    "hearing-impairment|Surgery, medicines, and post-op teaching"
+   ],
+   "hl": [
+    "sneeze or cough with the mouth open",
+    "no bending or heavy lifting; keep the ear dry",
+    "report vertigo, drainage, or facial weakness"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-024",
+  "set": {
+   "guide": [
+    "hearing-impairment|Hearing aids: styles, OTC aids, care, batteries"
+   ],
+   "hl": [
+    "Adults 18 and older with perceived mild to moderate loss can buy them without an exam or fitting.",
+    "See a provider first for ear pain, drainage, sudden loss, loss in one ear, or dizziness."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-025",
+  "set": {
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table",
+    "hearing-impairment|Hearing aids: styles, OTC aids, care, batteries"
+   ],
+   "hl": [
+    "Louder is not clearer, and noise makes it worse.",
+    "In sensorineural loss they also amplify noise, so speech in noise stays hard.",
+    "It does not restore normal hearing."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-027",
+  "set": {
+   "guide": [
+    "hearing-impairment|Nursing process for hearing loss",
+    "hearing-impairment|Talking with a client who has hearing loss"
+   ],
+   "hl": [
+    "Flag the hearing loss per policy and show how the call light works.",
+    "A client who cannot hear may miss a fire alarm, a call-system reply, or a car.",
+    "Rephrase or write key points"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-029",
+  "set": {
+   "guide": [
+    "hearing-impairment|Tinnitus and the hearing tests"
+   ],
+   "hl": [
+    "If the client sounds hopeless, ask directly about thoughts of suicide."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-030",
+  "set": {
+   "guide": [
+    "hearing-impairment|Ototoxic drugs: watch, monitor, and report",
+    "hearing-impairment|Surgery, medicines, and post-op teaching"
+   ],
+   "hl": [
+    "New symptom: report before the next dose, assess hearing and balance, and prevent falls.",
+    "Harm hearing and balance; often permanent.",
+    "Mild dizziness is also common early on."
+   ]
+  },
+  "why": "Highlight included an unrelated aspirin row."
+ },
+ {
+  "id": "m18-hi-040",
+  "set": {
+   "guide": [
+    "hearing-impairment|Talking with a client who has hearing loss",
+    "hearing-impairment|Nursing process for hearing loss"
+   ],
+   "hl": [
+    "Use teach-back",
+    "Accept a nod to “Do you understand?”",
+    "the client communicates with the chosen method"
+   ]
+  },
+  "why": "Highlight covered the call light, not teach-back."
+ },
+ {
+  "id": "m18-hi-042",
+  "set": {
+   "guide": [
+    "hearing-impairment|Presbycusis, congenital loss, and noise-induced loss"
+   ],
+   "hl": [
+    "if you must shout to be heard at arm’s length, the noise is too loud.",
+    "Damaged hair cells do not grow back."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-227",
+  "set": {
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Inner ear (cochlea, hair cells), CN VIII, or brain pathways",
+    "high pitches lost first",
+    "Poor, especially with background noise",
+    "Air beats bone, but both are shorter"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-hi-001",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule: report before the next dose."
+ },
+ {
+  "id": "m18-hi-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Expected versus reportable, one list."
+ },
+ {
+  "id": "m18-hi-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts causes with one table."
+ },
+ {
+  "id": "m18-hi-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls taught limits of aids."
+ }
+]

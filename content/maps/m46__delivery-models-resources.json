@@ -1,0 +1,90 @@
+{
+ "center": "Who does what, and who comes first",
+ "note": "Hand off tasks. Keep judgment and accountability.",
+ "branches": [
+  {
+   "title": "Delivery models",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Functional: split by task; fast, fragmented",
+    "Team: RN leads a mixed group",
+    "Primary: one RN, admission to discharge",
+    "Total care: one RN, one shift"
+   ]
+  },
+  {
+   "title": "RN keeps",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "First assessment, plan, first teaching, evaluation",
+    "Unstable, new, or unpredictable clients",
+    "Accountability for every delegated task",
+    "Abnormal report: go assess first"
+   ]
+  },
+  {
+   "title": "Who can help",
+   "link": "needs",
+   "kind": "concept",
+   "points": [
+    "LPN: stable client, routine medicines, reinforce teaching",
+    "Aide: bathe, feed, walk, routine vital signs",
+    "Task on the approved list",
+    "Skill proven on that device"
+   ]
+  },
+  {
+   "title": "Delegate safely",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Right task, circumstance, person, direction, supervision",
+    "Say what, when, and what to report",
+    "Check back at a set time",
+    "One right fails: do not delegate"
+   ]
+  },
+  {
+   "title": "Share scarce resources",
+   "link": "is judged by",
+   "kind": "action",
+   "points": [
+    "Clinical need and risk of harm first",
+    "Never status, money, or manners",
+    "Airborne room: suspected tuberculosis",
+    "Disaster: most good for most people"
+   ]
+  },
+  {
+   "title": "Speak up",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Unsafe staffing: accept, prioritize, escalate now",
+    "Walking off is abandonment",
+    "Cut waste, never needed care",
+    "Take data to leaders and lawmakers"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Judgment stays with the RN even when tasks move"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Every model still needs an accountable RN"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Escalate when status tries to win"
+  }
+ ],
+ "nclex": "Assess, teach, evaluate, and unstable mean RN. For one bed or one visit, choose the client in the most danger now."
+}

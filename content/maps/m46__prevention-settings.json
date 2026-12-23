@@ -1,0 +1,90 @@
+{
+ "center": "Prevent it, spot it, or restore",
+ "note": "Ask: does the client already have the target condition?",
+ "branches": [
+  {
+   "title": "Primary: prevent",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Vaccines, even in a chronically ill client",
+    "Healthy habits, safety gear, prenatal care",
+    "Lead removal, safe water, fresh food",
+    "Client does not have the condition"
+   ]
+  },
+  {
+   "title": "Secondary: spot early",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "All screenings and self-exams",
+    "Newborn hearing and metabolic tests",
+    "Yearly diabetic eye exam",
+    "Course rule: turning, clot prevention in hospital"
+   ]
+  },
+  {
+   "title": "Tertiary: restore",
+   "link": "is improved by",
+   "kind": "action",
+   "points": [
+    "Rehab, physical therapy, ostomy nurse",
+    "Dietitian or pain specialist for complications",
+    "Hospice and palliative care",
+    "Goal: function and quality of life"
+   ]
+  },
+  {
+   "title": "Settings are places",
+   "link": "needs",
+   "kind": "concept",
+   "points": [
+    "Primary: office, clinic, school",
+    "Secondary: hospital, surgery center, specialist",
+    "Tertiary: rehab, extended, highly specialized care",
+    "Pick the least costly safe setting"
+   ]
+  },
+  {
+   "title": "Barriers to care",
+   "link": "comes from",
+   "kind": "cause",
+   "points": [
+    "Money, rides, housing, food, no provider",
+    "Hard childhood events raise lifelong risk",
+    "Low health literacy cannot be seen",
+    "Refer and teach back; do not blame"
+   ]
+  },
+  {
+   "title": "Safety comes first",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Stroke signs or very high BP with headache: 911",
+    "Suspected abuse: report, do not investigate",
+    "Suicide hint: ask directly",
+    "Scan accepted is not proof of safe"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Any setting can give all three levels"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Barriers can hide a real danger"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Late finding turns secondary into tertiary care"
+  }
+ ],
+ "nclex": "Write P, S, or T beside each option using the target condition, never the building. An emergency at a screening comes first."
+}

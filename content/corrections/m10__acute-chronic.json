@@ -1,0 +1,162 @@
+[
+ {
+  "lesson": "m10/acute-chronic",
+  "append": {
+   "field": "bullets",
+   "value": "<b>COPD baseline:</b> daily cough, barrel chest, short breath with walking. <b>New danger:</b> short breath at rest, fast breathing, falling oxygen, or confusion.",
+   "section": "What if acute strikes on top of chronic?"
+  },
+  "why": "Item x2-033 needs this contrast."
+ },
+ {
+  "lesson": "m10/acute-chronic",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Lupus baseline:</b> tiredness, joint aches, faint rash. <b>New danger:</b> rising creatinine means the kidneys are being harmed. Report it.",
+   "section": "What if acute strikes on top of chronic?"
+  },
+  "why": "Item x2-035 needs this contrast."
+ },
+ {
+  "id": "m10-x2-033",
+  "set": {
+   "guide": [
+    "acute-chronic|What if acute strikes on top of chronic?"
+   ],
+   "hl": [
+    "short breath at rest, fast breathing, falling oxygen, or confusion.",
+    "daily cough, barrel chest, short breath with walking."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-035",
+  "set": {
+   "guide": [
+    "acute-chronic|What if acute strikes on top of chronic?"
+   ],
+   "hl": [
+    "A new sign of organ damage outranks abnormal-but-stable baseline findings.",
+    "rising creatinine means the kidneys are being harmed. Report it."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-038",
+  "set": {
+   "guide": [
+    "acute-chronic|What if acute strikes on top of chronic?",
+    "acute-chronic|What does acute inflammation look like?"
+   ],
+   "hl": [
+    "Stable, known problems are not the emergency. New or sudden changes are, especially in the ABCs.",
+    "Systemic signs or an organ needing surgery mean hospital care."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-040",
+  "set": {
+   "guide": [
+    "acute-chronic|How do acute and chronic differ?",
+    "acute-chronic|How do nursing goals differ?"
+   ],
+   "hl": [
+    "Short; resolves once the cause is neutralized",
+    "Chronic inflammation is controlled, not cured."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-042",
+  "set": {
+   "guide": [
+    "acute-chronic|How do acute and chronic differ?",
+    "acute-chronic|What does chronic inflammation look like?"
+   ],
+   "hl": [
+    "Lymphocytes and macrophages",
+    "The constant inflammation damages the tissue itself. The body patches it with scar"
+   ]
+  },
+  "why": "Adds the scar line that decides the item."
+ },
+ {
+  "id": "m10-x2-053",
+  "set": {
+   "guide": [
+    "acute-chronic|How common is it? Who is at risk?",
+    "acute-chronic|Common traps"
+   ],
+   "hl": [
+    "Nonmodifiable risks are genetics, age, and family history."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-057",
+  "set": {
+   "guide": [
+    "acute-chronic|What does chronic inflammation look like?"
+   ],
+   "hl": [
+    "Lymphocytes and macrophages lead. Instead of finishing and leaving, they keep releasing mediators.",
+    "The body patches it with scar, so the organ slowly loses structure and function."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-056",
+  "set": {
+   "guide": [
+    "acute-chronic|Why doesn't chronic inflammation shut off?"
+   ],
+   "hl": [
+    "The most effective way to slow it is smoking cessation. Antibiotics treat a new infection on top of COPD, but they do not stop the chronic process.",
+    "Ongoing smoke keeps the inflammation going."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches cells to type from one table."
+ },
+ {
+  "id": "m10-x2-045",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one taught fact pair."
+ },
+ {
+  "id": "m10-x2-057",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one mechanism."
+ },
+ {
+  "id": "m10-x2-055",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught list."
+ },
+ {
+  "id": "m10c-044",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: remove the trigger."
+ }
+]

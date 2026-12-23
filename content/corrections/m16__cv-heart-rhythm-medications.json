@@ -1,0 +1,164 @@
+[
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Signs include confusion, metabolic acidosis, and a falling BP.",
+  "replace": "Signs include confusion, metabolic acidosis, and a falling response to the drug.",
+  "why": "Matches the BP drug lesson and labeling: early cyanide toxicity shows as tachyphylaxis (rising dose need), not simply low BP."
+ },
+ {
+  "id": "m16-hfr-025",
+  "set": {
+   "rationale": "Nitroprusside breaks down into cyanide, which the body converts to thiocyanate and clears through the kidneys. High doses, use for more than a couple of days, and kidney or liver disease raise the risk of toxicity. Signs include confusion, metabolic acidosis, and a falling response to the drug. The nurse reports these signs and expects the provider to stop the drug and order levels and an antidote if needed.",
+   "hl": [
+    "Watch for cyanide toxicity with high doses, long use, or kidney or liver disease.",
+    "Signs include confusion, metabolic acidosis, and a falling response to the drug."
+   ]
+  },
+  "why": "Corrected \"falling BP\" to loss of drug response; highlight follows the edited line."
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Remove the old patch and clean the skin first.",
+  "replace": "Remove the old patch and clean the skin first. Do not cut a patch; that can change the dose.",
+  "why": "Items 008 and 037 test cutting patches; no part taught it."
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "So do kidney decline and older age, because the kidneys clear digoxin.",
+  "replace": "So do kidney decline and older age, because the kidneys clear digoxin. A small body size raises risk too.",
+  "why": "Item 003 keys low body weight as a risk."
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Long QTc; risk of torsades de pointes",
+  "replace": "Long QTc, most worrying above 500 ms; risk of torsades de pointes",
+  "why": "Item 016 needs the danger number."
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Check apical pulse and BP before each dose. Their full care",
+  "replace": "Check apical pulse and BP before each dose. Hold and report a systolic BP below about 90, or the ordered limit. Their full care",
+  "why": "Item 036 turns on the low-BP hold."
+ },
+ {
+  "id": "m16-hfr-036",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Antidysrhythmics: amiodarone and rate control"
+   ],
+   "hl": [
+    "slow the rate in atrial fibrillation.",
+    "Hold and report a systolic BP below about 90, or the ordered limit."
+   ]
+  },
+  "why": "Highlight now shows the deciding line."
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Watch for tachycardia, dysrhythmias, chest pain, and cold, pale, or mottled fingers and toes.",
+  "replace": "Watch for tachycardia, dysrhythmias, chest pain, and cold, pale, or mottled fingers and toes. Report them right away. Expect a lower dose or a different pressor.",
+  "why": "Item 041 needs the action, not only the signs."
+ },
+ {
+  "id": "m16-hfr-041",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Vasopressors: epinephrine, dopamine, norepinephrine"
+   ],
+   "hl": [
+    "Watch for tachycardia, dysrhythmias, chest pain",
+    "Expect a lower dose or a different pressor.",
+    "causes more dysrhythmias than norepinephrine"
+   ]
+  },
+  "why": "Highlight pointed to extravasation steps."
+ },
+ {
+  "id": "m16-hfr-013",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Vasopressors: epinephrine, dopamine, norepinephrine"
+   ],
+   "hl": [
+    "Watch for blanching, coolness, swelling, or pain at the site.",
+    "Stop the infusion, leave the catheter in, and try to pull back the drug."
+   ]
+  },
+  "why": "Highlight missed the keyed first step (stop the infusion)."
+ },
+ {
+  "id": "m16-hfr-038",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Vasopressors: epinephrine, dopamine, norepinephrine"
+   ],
+   "hl": [
+    "skin can die",
+    "Watch for blanching, coolness, swelling, or pain at the site."
+   ]
+  },
+  "why": "Highlight missed the deciding site signs."
+ },
+ {
+  "id": "m16-hfr-023",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Heart failure therapy: the four pillars",
+    "cv-bp-medications|ACE inhibitors (-pril): cough, potassium, airway"
+   ],
+   "hl": [
+    "An ARNI and an ACE inhibitor both raise bradykinin.",
+    "It is an airway emergency.",
+    "Stop the drug, protect the airway, and call for help."
+   ]
+  },
+  "why": "Highlight missed the airway action."
+ },
+ {
+  "id": "m16-hfr-032",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Heart failure therapy: the four pillars",
+    "cv-bp-medications|ACE inhibitors (-pril): cough, potassium, airway"
+   ],
+   "hl": [
+    "Potassium and creatinine. No potassium pills or salt substitutes unless prescribed.",
+    "Report potassium above 5.0 mEq/L or a large creatinine jump."
+   ]
+  },
+  "why": "Highlight now shows the report limits."
+ },
+ {
+  "id": "nur111-final-265",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Nitroglycerin for chest pain: the SL routine"
+   ],
+   "hl": [
+    "If pain is not better, or is worse, 5 minutes after the first dose, call 911 right away."
+   ]
+  },
+  "why": "Highlight missed the deciding step."
+ },
+ {
+  "id": "nur111-final-117",
+  "set": {
+   "guide": [
+    "cv-heart-rhythm-medications|Digoxin toxicity: spot it early, act fast",
+    "cv-heart-rhythm-medications|Digoxin: a stronger, slower beat"
+   ],
+   "hl": [
+    "When potassium is low, more digoxin binds.",
+    "Low magnesium and high calcium raise the risk too.",
+    "For adults, it is often 60/min."
+   ]
+  },
+  "why": "Highlight now covers all four keyed findings."
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Surviving Sepsis Campaign 2021",
+  "replace": "Surviving Sepsis Campaign 2026",
+  "why": "The 2026 guideline keeps norepinephrine first, a starting MAP goal of 65, and 30 mL/kg."
+ }
+]

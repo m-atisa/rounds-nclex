@@ -1,0 +1,86 @@
+{
+ "center": "Health promotion and quitting smoking",
+ "note": "Prevent lung harm early, and match your help to how ready the client is.",
+ "branches": [
+  {
+   "title": "What harms lungs",
+   "link": "is needed because of",
+   "kind": "cause",
+   "points": [
+    "Smoke, wood smoke, aerosol sprays, and pollution",
+    "Infections, low hemoglobin, and sedating medicines",
+    "Smoke: more mucus, slower cilia, late symptoms"
+   ]
+  },
+  {
+   "title": "Risks to sort",
+   "link": "starts by sorting",
+   "kind": "concept",
+   "points": [
+    "Can change: pressure, weight, diabetes, smoking, stress",
+    "Cannot change: age, family history, genetics",
+    "Pack-years = packs per day × years"
+   ]
+  },
+  {
+   "title": "Vaccines and clean air",
+   "link": "prevents illness with",
+   "kind": "action",
+   "points": [
+    "Yearly flu vaccine for client and household",
+    "Pneumococcal vaccine: age 50 and up, or lung disease",
+    "Poor air day: stay inside, windows closed"
+   ]
+  },
+  {
+   "title": "Ready or not?",
+   "link": "asks every client:",
+   "kind": "action",
+   "points": [
+    "Ask, advise, assess, assist, arrange",
+    "Not ready: respect the choice, keep door open",
+    "Ready: quit date, triggers, quitline, medicine",
+    "No threats, shame, or \"why\" questions"
+   ]
+  },
+  {
+   "title": "Quitting aids",
+   "link": "is supported by",
+   "kind": "med",
+   "points": [
+    "Patch plus gum or lozenge beats patch alone",
+    "Gum: chew, park; no coffee or soda",
+    "Varenicline: with food, report mood changes",
+    "Bupropion: not with a seizure disorder"
+   ]
+  },
+  {
+   "title": "Expected or danger?",
+   "link": "watches for",
+   "kind": "danger",
+   "points": [
+    "Expected: irritable, hungry, cough worse for a while",
+    "Too much nicotine: nausea, dizziness, palpitations",
+    "Smoking near oxygen: fire risk, act first"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "a ready client gets medicine plus counseling"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "smoking on a patch can cause nicotine excess"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "infection and irritants trigger flares"
+  }
+ ],
+ "nclex": "Assess readiness before you plan. If oxygen and cigarettes are in the same room, handle that safety risk first."
+}

@@ -200,7 +200,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -233,7 +233,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-rights|Advance directives and the PSDA"
+   ],
+   "hl": [
+    "Never refuse care or treat a client differently based on whether they have one."
+   ]
   },
   {
    "id": "m44-pr-008",
@@ -299,9 +305,16 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-rights|Advance directives and the PSDA",
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "The agent acts only when the client cannot decide."
+   ]
   },
   {
    "id": "m44-pr-010",
@@ -331,7 +344,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "patient-rights|Advance directives and the PSDA"
+   ],
+   "hl": [
+    "names an agent to decide. The agent acts only when the client cannot decide."
+   ]
   },
   {
    "id": "m44-pr-011",
@@ -360,7 +379,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -531,7 +550,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "If a caller asks about a person, do not confirm or deny."
+   ]
   },
   {
    "id": "m44-pr-016",
@@ -664,7 +689,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -862,7 +887,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-rights|Children and teens: family and privacy",
+    "ethical-dilemmas|Teens and pregnant clients: whose rights?"
+   ],
+   "hl": [
+    "Promise only the privacy you can keep.",
+    "Abuse, or a risk of suicide or of harming others, must be shared."
+   ]
   },
   {
    "id": "m44-pr-026",
@@ -899,7 +932,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1057,7 +1090,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1327,7 +1360,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-rights|Informed consent: the right to decide"
+   ],
+   "hl": [
+    "First check that the client understands and is not sedated or pressured. If not, stop and call the provider."
+   ]
   },
   {
    "id": "m44-pr-038",
@@ -1504,7 +1543,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "patient-rights|Informed consent: the right to decide"
+   ],
+   "hl": [
+    "The client can explain it back in their own words",
+    "Purpose, risks, benefits, alternatives, and who will do it"
+   ]
   },
   {
    "id": "m44-pr-042",

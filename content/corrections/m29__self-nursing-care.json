@@ -1,0 +1,299 @@
+[
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Where does assessment start?",
+   "field": "bullets",
+   "value": "<b>Means in hand:</b> if a client who talks of dying is holding something harmful, stay with them. Call for help and calmly ask for the item. Do not leave to make a call."
+  },
+  "why": "x1-053 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "How do you build trust?",
+   "field": "bullets",
+   "value": "<b>Secrets:</b> never promise to keep one. Say that safety concerns are shared with the team."
+  },
+  "why": "x1-052 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "How do you build trust?",
+   "field": "bullets",
+   "value": "<b>Personal questions:</b> answer briefly, then turn the talk back to the client."
+  },
+  "why": "x1-067 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Body-image and role concerns",
+   "field": "bullets",
+   "value": "<b>First look:</b> before giving a mirror, ask what the client expects to see and describe the changes. Then stay."
+  },
+  "why": "x1-058 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Body-image and role concerns",
+   "field": "bullets",
+   "value": "<b>AP reports hopeless words:</b> the RN goes to the client now to assess for suicide."
+  },
+  "why": "x1-060 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "How do you set a respectful limit?",
+   "field": "bullets",
+   "value": "<b>Personal contact:</b> do not give out your phone number or text a client. List people and services the client can call. If a coworker crosses this line, tell the nurse manager."
+  },
+  "why": "x1-051 and x1-062 test this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "How do you set a respectful limit?",
+   "field": "bullets",
+   "value": "<b>Frequent calls:</b> plan brief check-ins at set times that all staff keep."
+  },
+  "why": "x1-063 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Therapy and medicines: who does what?",
+   "field": "bullets",
+   "value": "<b>CBT in action:</b> ask, “What evidence supports that thought?”"
+  },
+  "why": "x1-064 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Therapy and medicines: who does what?",
+   "field": "bullets",
+   "value": "<b>Antidepressant safety:</b> energy can return before mood lifts, so suicide risk can rise early, most of all in children and young adults. Sudden calm, giving things away, or “I have made my plans” means ask directly about suicide."
+  },
+  "why": "x1-054 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Families, team, and measuring progress",
+   "field": "bullets",
+   "value": "<b>After aggression:</b> check the client and staff for injuries first. Then debrief, chart, and update the plan."
+  },
+  "why": "x1-056 tests this order; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "append": {
+   "section": "Families, team, and measuring progress",
+   "field": "bullets",
+   "value": "<b>Privacy:</b> do not share an adult client’s information with family, even a parent, without the client’s permission."
+  },
+  "why": "x1-057 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-nursing-care",
+  "find": "Check caregiver strain.",
+  "replace": "Check caregiver strain. Signs are poor sleep, skipped medical visits, and irritability.",
+  "why": "x1-074 tests these signs; not taught"
+ },
+ {
+  "id": "m29-x1-064",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught therapy skill"
+ },
+ {
+  "id": "m29-u6-034",
+  "set": {
+   "guide": [
+    "self-nursing-care|How do you set a respectful limit?",
+    "self-nursing-care|Common traps"
+   ],
+   "hl": [
+    "Keep assessing and treating symptoms while you hold the limit.",
+    "A limit protects safety and keeps care going. Punishment withholds care."
+   ],
+   "difficulty": 2
+  },
+  "why": "Old highlight showed the same question with its answer; one clear danger cue"
+ },
+ {
+  "id": "m29-x1-051",
+  "set": {
+   "guide": [
+    "self-nursing-care|How do you set a respectful limit?"
+   ],
+   "hl": [
+    "do not give out your phone number or text a client.",
+    "If a coworker crosses this line, tell the nurse manager."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-052",
+  "set": {
+   "guide": [
+    "self-nursing-care|How do you build trust?"
+   ],
+   "hl": [
+    "Say that safety concerns are shared with the team.",
+    "promises outside your control."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-053",
+  "set": {
+   "guide": [
+    "self-nursing-care|Where does assessment start?"
+   ],
+   "hl": [
+    "stay with them.",
+    "Call for help and calmly ask for the item.",
+    "Do not leave to make a call."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-054",
+  "set": {
+   "guide": [
+    "self-nursing-care|Therapy and medicines: who does what?"
+   ],
+   "hl": [
+    "energy can return before mood lifts, so suicide risk can rise early, most of all in children and young adults.",
+    "Sudden calm, giving things away, or “I have made my plans” means ask directly about suicide."
+   ]
+  },
+  "why": "Old highlights were about therapy types"
+ },
+ {
+  "id": "m29-x1-056",
+  "set": {
+   "guide": [
+    "self-nursing-care|Families, team, and measuring progress"
+   ],
+   "hl": [
+    "check the client and staff for injuries first.",
+    "Then debrief, chart, and update the plan."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-057",
+  "set": {
+   "guide": [
+    "self-nursing-care|Families, team, and measuring progress"
+   ],
+   "hl": [
+    "do not share an adult client’s information with family, even a parent, without the client’s permission."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-058",
+  "set": {
+   "guide": [
+    "self-nursing-care|Body-image and role concerns"
+   ],
+   "hl": [
+    "before giving a mirror, ask what the client expects to see and describe the changes.",
+    "Then stay."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-060",
+  "set": {
+   "guide": [
+    "self-nursing-care|Body-image and role concerns"
+   ],
+   "hl": [
+    "the RN goes to the client now to assess for suicide.",
+    "Emotional assessment, teaching, and evaluation stay with the RN."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-062",
+  "set": {
+   "guide": [
+    "self-nursing-care|How do you set a respectful limit?"
+   ],
+   "hl": [
+    "do not give out your phone number or text a client.",
+    "List people and services the client can call."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-063",
+  "set": {
+   "guide": [
+    "self-nursing-care|How do you set a respectful limit?"
+   ],
+   "hl": [
+    "plan brief check-ins at set times that all staff keep.",
+    "Every staff member should reinforce the same limits and expectations."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-067",
+  "set": {
+   "guide": [
+    "self-nursing-care|How do you build trust?"
+   ],
+   "hl": [
+    "answer briefly, then turn the talk back to the client.",
+    "Avoid false reassurance, oversharing about yourself, and promises outside your control."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-071",
+  "set": {
+   "guide": [
+    "self-nursing-care|Families, team, and measuring progress",
+    "self-nursing-care|Common traps"
+   ],
+   "hl": [
+    "“I feel better” matters, but also look at function and safety.",
+    "Look for named strengths, decisions, and tasks done, not just a statement."
+   ]
+  },
+  "why": "Old highlights were about delegation"
+ },
+ {
+  "id": "m29-x1-074",
+  "set": {
+   "guide": [
+    "self-nursing-care|Families, team, and measuring progress"
+   ],
+   "hl": [
+    "Signs are poor sleep, skipped medical visits, and irritability.",
+    "A willing helper may still need skills, rest breaks, or resources."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ }
+]

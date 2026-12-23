@@ -1,0 +1,283 @@
+[
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>Emergency first, bill later.</b> Chest pressure or other emergency signs need emergency transport now, even if the client fears the cost. Emergency departments must screen and stabilize everyone."
+  },
+  "why": "x1-074 not taught"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>Client is stretching insulin:</b> check the glucose and ask about nausea and vomiting first. Then work on the cost."
+  },
+  "why": "x1-058 not taught"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>Not ready for discharge:</b> new confusion or a falling SpO2 goes to the provider before the client leaves, no matter the planned date."
+  },
+  "why": "x1-064 not taught"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>Teach-back fails:</b> reteach right away and have the client show you again before discharge."
+  },
+  "why": "x1-077 not taught"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>Cheaper product, poor fit:</b> thin film cannot hold heavy wound drainage. Ask for the product that fits the wound and explain why."
+  },
+  "why": "x1-072 not taught"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>One sitter, many clients:</b> give the scarce resource to the client in the most danger now, such as one with delirium who is climbing out of bed."
+  },
+  "why": "x1-083 not taught"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "append": {
+   "section": "What can the bedside nurse do?",
+   "field": "bullets",
+   "value": "<b>Did it work?</b> Look for better results and lower use: fewer infections, ED visits, and catheter days. Lower spending with more falls is not success."
+  },
+  "why": "x1-078, x1-084 not taught"
+ },
+ {
+  "id": "m39-x1-074",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "need emergency transport now, even if the client fears the cost."
+   ]
+  },
+  "why": "GUIDE opened insurance terms"
+ },
+ {
+  "id": "m39-x1-058",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "check the glucose and ask about nausea and vomiting first. Then work on the cost."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-064",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|How do DRGs and prospective payment work?"
+   ],
+   "hl": [
+    "new confusion or a falling SpO2 goes to the provider before the client leaves, no matter the planned date."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-077",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "reteach right away and have the client show you again before discharge."
+   ]
+  },
+  "why": "HL showed a cost line"
+ },
+ {
+  "id": "m39-x1-072",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "Ask for the product that fits the wound and explain why."
+   ]
+  },
+  "why": "GUIDE opened payment"
+ },
+ {
+  "id": "m39-x1-083",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "give the scarce resource to the client in the most danger now"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-078",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|How does the U.S. compare with other countries?"
+   ],
+   "hl": [
+    "fewer infections, ED visits, and catheter days."
+   ]
+  },
+  "why": "GUIDE opened country comparison"
+ },
+ {
+  "id": "m39-x1-084",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|How do DRGs and prospective payment work?"
+   ],
+   "hl": [
+    "Lower spending with more falls is not success."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-085",
+  "set": {
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|Who pays for care?"
+   ],
+   "hl": [
+    "When a client cannot afford care, assess the barrier.",
+    "teach-back, an affordability check, follow-up within 7 days"
+   ]
+  },
+  "why": "GUIDE opened insurance terms"
+ },
+ {
+  "id": "m39-x1-076",
+  "set": {
+   "guide": [
+    "cost-effective-care|How do DRGs and prospective payment work?",
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "Examples are stage 3 or 4 pressure injuries, falls with injury, catheter urinary infections (CAUTI), and central line bloodstream infections (CLABSI).",
+    "Turning every 2 hours, a skin check each shift, and nutrition support would have cost far less."
+   ]
+  },
+  "why": "adds the prevention line"
+ },
+ {
+  "id": "m39-x1-059",
+  "set": {
+   "guide": [
+    "cost-effective-care|What do deductible, co-pay, and coinsurance mean?"
+   ],
+   "hl": [
+    "The client pays the first $1,000. Of the remaining $2,000, the client pays 20%, or $400."
+   ]
+  },
+  "why": "shows the method"
+ },
+ {
+  "id": "m39-x1-062",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied in one or two steps"
+ },
+ {
+  "id": "m39-pro-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied in one or two steps"
+ },
+ {
+  "id": "m39-x1-059",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied in one or two steps"
+ },
+ {
+  "id": "m39-x1-080",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied in one or two steps"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "Current data: these rankings are among high-income peer countries, not every country in the world.",
+  "replace": "Current data: these comparisons are with high-income peer countries, not every country in the world. The U.S. suicide rate is above average for peers but not the highest; South Korea’s is higher (OECD, 2025).",
+  "why": "suicide ranking is outdated"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "the highest chronic disease burden, the highest suicide rate, and the lowest life expectancy.",
+  "replace": "the highest chronic disease burden, a high suicide rate, and the lowest life expectancy.",
+  "why": "suicide ranking is outdated"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "in 2017 the U.S. DALY rate was 31% higher than in other developed countries.",
+  "replace": "the U.S. loses more healthy years of life to illness and early death (DALYs) than similar wealthy countries. Your course guide gives 31% more in 2017.",
+  "why": "31% figure not found in the original Peterson-KFF source"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "Current data: these rankings are among high-income peer countries. On a course exam,",
+  "replace": "Current data: these comparisons are with high-income peer countries, and the U.S. suicide rate is high but not the highest. On a course exam,",
+  "why": "suicide ranking is outdated"
+ },
+ {
+  "id": "m39-pro-041",
+  "set": {
+   "rationale": "The resident’s statement assumes that spending equals health. Commonwealth Fund comparisons show that the United States spends more on healthcare than other high-income countries. Yet it has the highest obesity rate and chronic disease burden, a high suicide rate, and the lowest life expectancy. Drivers of cost include administrative waste, high drug prices, and public health shocks such as the COVID-19 pandemic. The chronic disease option is tempting because it is phrased like an outcome statistic, but it reverses the finding. Unlike the United Kingdom and Canada, the U.S. does not have a nationalized or socialized system.",
+   "guide": [
+    "cost-effective-care|How does the U.S. compare with other countries?"
+   ],
+   "hl": [
+    "the most spending, yet the highest obesity rate, the highest chronic disease burden, a high suicide rate, and the lowest life expectancy.",
+    "administrative waste, high drug prices, and public health shocks."
+   ]
+  },
+  "why": "suicide ranking outdated; 31% figure not confirmed at source"
+ },
+ {
+  "id": "m39-x1-094",
+  "set": {
+   "rationale": "Commonwealth Fund comparisons show the U.S. spends more on health care than other high-income countries. Yet it has the highest obesity rate and chronic disease burden, a high suicide rate, and the lowest life expectancy. It also loses more healthy years of life to illness and early death. The idea that more spending buys longer lives is tempting but wrong. Preventive care is a solution to cost, not a driver. The main drivers are administrative waste, high drug prices, and public health shocks.",
+   "guide": [
+    "cost-effective-care|How does the U.S. compare with other countries?"
+   ],
+   "hl": [
+    "the most spending, yet the highest obesity rate, the highest chronic disease burden, a high suicide rate, and the lowest life expectancy."
+   ]
+  },
+  "why": "suicide ranking outdated; 31% figure not confirmed at source"
+ }
+]

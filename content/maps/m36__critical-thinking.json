@@ -1,0 +1,85 @@
+{
+ "center": "Critical thinking",
+ "note": "Use facts and sound reasoning to decide what matters and what to do.",
+ "branches": [
+  {
+   "title": "Six core skills",
+   "link": "is built from",
+   "kind": "concept",
+   "points": [
+    "Intellect finds what matters. Inquiry asks why.",
+    "Reasoning draws conclusions. Creativity finds new ways.",
+    "Reflection learns from events. Intuition senses trouble."
+   ]
+  },
+  {
+   "title": "Find key cues",
+   "link": "starts by finding",
+   "kind": "sign",
+   "points": [
+    "A key (salient) cue shows a change or something unexpected.",
+    "Group related cues into a pattern.",
+    "A cue that does not fit may be most urgent."
+   ]
+  },
+  {
+   "title": "Reason it out",
+   "link": "reasons in two ways",
+   "kind": "test",
+   "points": [
+    "Deductive: general rule to one client.",
+    "Inductive: specific cues to a general conclusion.",
+    "Both give a hunch to confirm, not a diagnosis."
+   ]
+  },
+  {
+   "title": "Facts, not labels",
+   "link": "relies on",
+   "kind": "teach",
+   "points": [
+    "Fact: can be checked. Inference: goes beyond the facts.",
+    "Chart what the client said and did.",
+    "Never write \"difficult\" or \"drug seeking.\""
+   ]
+  },
+  {
+   "title": "Use it at the bedside",
+   "link": "leads to",
+   "kind": "action",
+   "points": [
+    "Quick safety scan every time you enter.",
+    "Usual plan fails: change the method, keep the safety rules.",
+    "Question routines and look for current evidence.",
+    "After an event, name what you will change."
+   ]
+  },
+  {
+   "title": "Thinking traps",
+   "link": "is harmed by",
+   "kind": "danger",
+   "points": [
+    "Copying others, jumping to a cause, or only two choices.",
+    "Judging from one event, or using feelings as facts.",
+    "Gut feeling: assess and tell someone, never skip checks."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Key cues are the raw material for reasoning"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "Facts are the cure for faulty reasoning"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Reflection turns mistakes into safer habits"
+  }
+ ],
+ "nclex": "Choose the option that gathers or uses objective data. New one-sided weakness or a falling oxygen level comes first."
+}

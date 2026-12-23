@@ -1,0 +1,88 @@
+{
+ "center": "Cellulitis",
+ "note": "A bacterial infection of the skin and the tissue just under it that can spread fast.",
+ "branches": [
+  {
+   "title": "How it starts",
+   "link": "begins when",
+   "kind": "cause",
+   "points": [
+    "Skin germs enter through a cut, bite, or crack",
+    "Highest risk: athlete’s foot, lymphedema, prior cellulitis",
+    "Diabetes and numb feet hide small wounds",
+    "Older adults may have no skin break"
+   ]
+  },
+  {
+   "title": "What you see and feel",
+   "link": "shows as",
+   "kind": "sign",
+   "points": [
+    "Warm, swollen, tender skin with a flat edge",
+    "Darker skin: feel for warmth and firmness; compare limbs",
+    "Raised, sharp edge: erysipelas; pus or soft lump: abscess"
+   ]
+  },
+  {
+   "title": "Check for spread",
+   "link": "is tracked by",
+   "kind": "test",
+   "points": [
+    "Trace the border with date and time; recheck every 2 hours",
+    "Cultures before antibiotics; lactate if sepsis is possible",
+    "Better by 48 hours: smaller area, no fever"
+   ]
+  },
+  {
+   "title": "Treat and support",
+   "link": "is treated with",
+   "kind": "action",
+   "points": [
+    "Check allergies, then give antibiotics on time",
+    "Abscess: incision and drainage comes first",
+    "Elevate the limb, then check foot pulses and color",
+    "Never massage the infected area"
+   ]
+  },
+  {
+   "title": "Teach from day one",
+   "link": "needs teaching about",
+   "kind": "teach",
+   "points": [
+    "Take every dose even when redness fades",
+    "Check feet daily; dry between toes; treat athlete’s foot",
+    "Wash hands 20 seconds before and after touching it",
+    "Use teach-back and a trained interpreter"
+   ]
+  },
+  {
+   "title": "Red flags: call now",
+   "link": "becomes dangerous with",
+   "kind": "danger",
+   "points": [
+    "Red streaks, spread past the line, fever over 38.3°C (101°F)",
+    "Fast pulse, low BP, confusion, lactate 2 or more: sepsis",
+    "Pain out of proportion, blisters, gray skin: deep infection",
+    "Eye pain, bulging eye, or vision change"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Treating athlete’s foot closes the door germs use"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Redness past the line means assess, then call"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Pus means drain; no pus means antibiotic and elevation"
+  }
+ ],
+ "nclex": "Warmth and soreness inside the line are expected. See the client with spread, sepsis signs, or pain out of proportion first."
+}

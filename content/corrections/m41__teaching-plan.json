@@ -1,0 +1,424 @@
+[
+ {
+  "lesson": "m41/teaching-plan",
+  "add": {
+   "after": "How do teach-back and return demonstration work?",
+   "section": {
+    "heading": "Client statements that need reteaching",
+    "keyIdea": "A wrong statement in teach-back is a warning. Fix the most dangerous one first, then ask again.",
+    "body": "Listen for a statement that could cause harm at home. Reteach that point now, in new words. Then have the client explain it again. These examples show up often on tests.",
+    "bullets": [
+     "<b>Nitroglycerin:</b> “I’ll call in the morning if the pain stays” is unsafe. Call 911 if chest pain is not better 5 minutes after the first tablet.",
+     "<b>Inhaled corticosteroid alone:</b> it is used every day, even when breathing is fine. It does not stop sudden symptoms. The rescue inhaler does. Rinse and spit after each dose. Some combination inhalers do both jobs, so follow the written plan.",
+     "<b>Antibiotic:</b> take it as prescribed, not only when the infection looks worse. Do not stop early without asking the provider. Call about a fever.",
+     "<b>Missed dose:</b> do not double the next dose unless the written plan says so."
+    ],
+    "source": "Added for the NCLEX — not in course materials"
+   }
+  },
+  "why": "x1-033, x1-045, x1-047 tested facts were not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "What helps or blocks learning?",
+   "field": "bullets",
+   "value": "<b>New confusion, or hard to wake up:</b> this is a change in condition, not a teaching problem. Stop teaching. Assess breathing, sedation, orientation, and vital signs, then call the provider."
+  },
+  "why": "x1-025, x1-038 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "What helps or blocks learning?",
+   "field": "bullets",
+   "value": "<b>Off-topic answers:</b> check hearing first. Help the client put in hearing aids, cut the noise, and face them. Shouting does not help."
+  },
+  "why": "x1-034 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "What helps or blocks learning?",
+   "field": "bullets",
+   "value": "<b>Just heard bad news:</b> sit with the client, name the distress, and ask what they need now. Detailed teaching can wait."
+  },
+  "why": "x1-040 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "What helps or blocks learning?",
+   "field": "bullets",
+   "value": "<b>“My wife handles that”:</b> ask what role the client wants and what matters most to them before you chart a refusal."
+  },
+  "why": "x1-026 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "How do teach-back and return demonstration work?",
+   "field": "bullets",
+   "value": "<b>If a step is missed:</b> say what was right, name the missed step and why it matters, and practice it now."
+  },
+  "why": "x1-037, x1-048 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "How do teach-back and return demonstration work?",
+   "field": "bullets",
+   "value": "<b>Use the exact device from home.</b> Skill on the hospital glucose meter does not prove skill on another brand."
+  },
+  "why": "x1-046 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "Compliance, adherence, and the “noncompliant” label",
+   "field": "bullets",
+   "value": "<b>Fear or belief behind a “no”:</b> ask about it before you correct it. Example: “What do you think insulin did to your uncle?”"
+  },
+  "why": "x1-032 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "Compliance, adherence, and the “noncompliant” label",
+   "field": "bullets",
+   "value": "<b>Religious fasting:</b> ask about the client’s fasting plan. Then work with the provider on medicine timing and glucose checks."
+  },
+  "why": "x1-041 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "How do I document and plan for discharge?",
+   "field": "bullets",
+   "value": "<b>Who does what:</b> the RN assesses learning needs, writes the plan, and evaluates learning. An LPN can reinforce the RN’s teaching with a stable client."
+  },
+  "why": "x1-039 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "How do I document and plan for discharge?",
+   "field": "bullets",
+   "value": "<b>Which teaching comes first?</b> The essential skill with the most risk and the least time. Example: insulin injection not yet shown, going home in 2 hours."
+  },
+  "why": "x1-029 not taught"
+ },
+ {
+  "lesson": "m41/teaching-plan",
+  "append": {
+   "section": "How do I document and plan for discharge?",
+   "field": "bullets",
+   "value": "<b>The plan must work where the client lives.</b> No safe, cool place to store insulin is a problem for the case manager before discharge."
+  },
+  "why": "x1-036 not taught"
+ },
+ {
+  "id": "m41-u6-010",
+  "set": {
+   "guide": [
+    "teaching-plan|Common traps",
+    "teaching-plan|How do I write a measurable goal?"
+   ],
+   "hl": [
+    "Can explain but cannot open supplies? Adapt equipment or get help.",
+    "the goal may involve a trained caregiver or adapted equipment."
+   ]
+  },
+  "why": "GUIDE opened documentation"
+ },
+ {
+  "id": "m41-u6-025",
+  "set": {
+   "guide": [
+    "teaching-plan|What do I assess before teaching?"
+   ],
+   "hl": [
+    "prior experience, usual routines, and misbeliefs.",
+    "can they see labels, open containers, coordinate movements, and remember steps?",
+    "native language, education level, and cultural influences.",
+    "home environment, support system, supplies, money, and transportation."
+   ]
+  },
+  "why": "HL showed one of four data groups"
+ },
+ {
+  "id": "m41-x1-025",
+  "set": {
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "Stop teaching. Assess breathing, sedation, orientation, and vital signs, then call the provider."
+   ]
+  },
+  "why": "GUIDE opened documentation"
+ },
+ {
+  "id": "m41-x1-026",
+  "set": {
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "ask what role the client wants and what matters most to them before you chart a refusal."
+   ]
+  },
+  "why": "GUIDE opened an older adult case"
+ },
+ {
+  "id": "m41-x1-028",
+  "set": {
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "First find out why they are not following the plan.",
+    "Cost or insurance problems.",
+    "Side effects.",
+    "Misunderstanding."
+   ]
+  },
+  "why": "HL missed cost"
+ },
+ {
+  "id": "m41-x1-029",
+  "set": {
+   "guide": [
+    "teaching-plan|How do I document and plan for discharge?"
+   ],
+   "hl": [
+    "The essential skill with the most risk and the least time."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-030",
+  "set": {
+   "guide": [
+    "teaching-plan|How do I write a measurable goal?"
+   ],
+   "hl": [
+    "If a physical limit prevents the task, the goal may involve a trained caregiver or adapted equipment.",
+    "A strong objective names an observable action and when you will check it."
+   ]
+  },
+  "why": "deciding line missing from HL"
+ },
+ {
+  "id": "m41-x1-032",
+  "set": {
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "ask about it before you correct it.",
+    "Beliefs and values."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-033",
+  "set": {
+   "guide": [
+    "teaching-plan|Client statements that need reteaching",
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "Call 911 if chest pain is not better 5 minutes after the first tablet.",
+    "Reteach that point now, in new words. Then have the client explain it again."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-034",
+  "set": {
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "Help the client put in hearing aids, cut the noise, and face them. Shouting does not help."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-036",
+  "set": {
+   "guide": [
+    "teaching-plan|How do I document and plan for discharge?"
+   ],
+   "hl": [
+    "No safe, cool place to store insulin is a problem for the case manager before discharge."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-037",
+  "set": {
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "say what was right, name the missed step and why it matters, and practice it now."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-038",
+  "set": {
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "this is a change in condition, not a teaching problem.",
+    "Assess breathing, sedation, orientation, and vital signs, then call the provider."
+   ]
+  },
+  "why": "GUIDE opened the noncompliant label"
+ },
+ {
+  "id": "m41-x1-039",
+  "set": {
+   "guide": [
+    "teaching-plan|How do I document and plan for discharge?"
+   ],
+   "hl": [
+    "the RN assesses learning needs, writes the plan, and evaluates learning. An LPN can reinforce the RN’s teaching with a stable client."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-040",
+  "set": {
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "sit with the client, name the distress, and ask what they need now."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-041",
+  "set": {
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "Then work with the provider on medicine timing and glucose checks."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-044",
+  "set": {
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?",
+    "learning-theories|What are the three learning domains?"
+   ],
+   "hl": [
+    "Watch the client perform with real or training equipment.",
+    "if the learner must physically do it, it is psychomotor."
+   ]
+  },
+  "why": "HL was an unrelated example"
+ },
+ {
+  "id": "m41-x1-045",
+  "set": {
+   "guide": [
+    "teaching-plan|Client statements that need reteaching"
+   ],
+   "hl": [
+    "take it as prescribed, not only when the infection looks worse. Do not stop early without asking the provider. Call about a fever."
+   ]
+  },
+  "why": "GUIDE opened the noncompliant label"
+ },
+ {
+  "id": "m41-x1-046",
+  "set": {
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "Skill on the hospital glucose meter does not prove skill on another brand."
+   ]
+  },
+  "why": "GUIDE opened documentation"
+ },
+ {
+  "id": "m41-x1-047",
+  "set": {
+   "guide": [
+    "teaching-plan|Client statements that need reteaching"
+   ],
+   "hl": [
+    "it is used every day, even when breathing is fine. It does not stop sudden symptoms. The rescue inhaler does. Rinse and spit after each dose."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-048",
+  "set": {
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "say what was right, name the missed step and why it matters, and practice it now.",
+    "Reteach the gap with different words or a different method."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-103",
+  "set": {
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "Emotions: fear, anger, depression, anxiety",
+    "Physiologic status: pain, fatigue",
+    "Cultural factors, such as native language"
+   ]
+  },
+  "why": "HL included helping factors and missed emotions"
+ },
+ {
+  "id": "nur111-final-252",
+  "set": {
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "First find out why they are not following the plan.",
+    "In mutual agreement, the patient plays an active role in choosing the course of treatment.",
+    "Cost or insurance problems.",
+    "Side effects."
+   ]
+  },
+  "why": "deciding line missing from HL"
+ },
+ {
+  "id": "m41-x1-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one-step choice: explore, then involve the provider"
+ }
+]

@@ -1,0 +1,84 @@
+{
+ "center": "Weight-based and pediatric doses",
+ "note": "Weight first, dose second, safety check third, volume last.",
+ "branches": [
+  {
+   "title": "Weight in kilograms",
+   "link": "start with",
+   "kind": "action",
+   "points": [
+    "Pounds ÷ 2.2 = kilograms",
+    "Do not round early unless told",
+    "Never use pounds as kilograms"
+   ]
+  },
+  {
+   "title": "Per dose or per day",
+   "link": "read the",
+   "kind": "concept",
+   "points": [
+    "mg/kg per dose: give that amount each time",
+    "mg/kg/day: divide by the number of doses",
+    "Every 6 hours = 4 doses; every 8 = 3"
+   ]
+  },
+  {
+   "title": "Safe range check",
+   "link": "always do a",
+   "kind": "test",
+   "points": [
+    "Multiply low and high limits by weight",
+    "Compare on the same basis",
+    "Outside the range: hold and call the prescriber"
+   ]
+  },
+  {
+   "title": "Fever and pain medicines",
+   "link": "common ones are",
+   "kind": "med",
+   "points": [
+    "Acetaminophen 10–15 mg/kg per dose",
+    "Acetaminophen limit: 75 mg/kg/day from all products",
+    "Ibuprofen 10 mg/kg; not under 6 months"
+   ]
+  },
+  {
+   "title": "Body surface area",
+   "link": "chemotherapy uses",
+   "kind": "concept",
+   "points": [
+    "Square root of height cm × weight kg ÷ 3,600",
+    "Multiply by the ordered mg per square meter",
+    "Two nurses double-check chemotherapy"
+   ]
+  },
+  {
+   "title": "Dosing dangers",
+   "link": "watch for",
+   "kind": "danger",
+   "points": [
+    "Pounds used as kilograms: dose more than doubles",
+    "Daily total given as one dose",
+    "Milligram and microgram mix-up: 1,000-fold error"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "The limits depend on kilograms"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Match the order and range before comparing"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "The range check catches these errors"
+  }
+ ],
+ "nclex": "Convert pounds first. Check the safe range on the same basis. Hold and clarify any dose above or below it."
+}

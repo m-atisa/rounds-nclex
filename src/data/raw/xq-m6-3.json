@@ -640,7 +640,14 @@
    "rationale": "The kidneys are the main control of output, so when they fail, potassium and other electrolytes build up. Salt substitutes are a hidden potassium source, potassium tablets add it directly, and magnesium-based antacids add magnesium that the kidneys cannot remove. That is why the nurse asks about over-the-counter and self-prescribed products and teaches the client to check with the provider first. The tempting wrong choice is skipping the salt substitute warning because it sounds healthier than salt, but for this client it is a potassium supplement in disguise.",
    "takeaway": "Clients with kidney disease should avoid salt substitutes, potassium supplements, and magnesium antacids unless the provider approves.",
    "hintContent": "Ask which products secretly add an electrolyte that failing kidneys cannot remove.",
-   "hintStrategy": "For SATA teaching items, check each product's hidden electrolyte content against the client's ability to excrete it."
+   "hintStrategy": "For SATA teaching items, check each product's hidden electrolyte content against the client's ability to excrete it.",
+   "guide": [
+    "fe-risk-interventions|What should clients learn to prevent imbalance?",
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "avoid salt substitutes and potassium supplements unless the provider approves. With kidney disease, also avoid magnesium antacids."
+   ]
   },
   {
    "id": "m6-x3-018",
@@ -713,7 +720,17 @@
    "rationale": "Risk for fluid volume deficit comes from losses (fever, laxatives, high-glucose urine) and from poor intake, and it is greatest at the extremes of age. Infants have little renal reserve and a large surface area, and older adults have a blunted thirst response and less body water. Heart failure and corticosteroids both cause the body to retain sodium and water, so those clients are at risk for excess rather than deficit. The prednisone client is the most tempting wrong choice because steroids are listed as a medication risk factor, but the imbalance they cause is retention.",
    "takeaway": "Losses, poor intake, and extremes of age point to deficit; heart failure and steroids point to excess.",
    "hintContent": "For each client, decide whether the condition makes the body lose fluid or hold on to it.",
-   "hintStrategy": "In risk SATA items, label each option with the direction of the imbalance before deciding whether it fits the stem."
+   "hintStrategy": "In risk SATA items, label each option with the direction of the imbalance before deciding whether it fits the stem.",
+   "guide": [
+    "fe-risk-interventions|Who is at risk?",
+    "fe-risk-interventions|Why are infants and older adults at risk?",
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "High blood glucose pulls extra water out in the urine.",
+    "Poor intake, plus losses from vomiting or laxative misuse.",
+    "They may be dehydrated without feeling thirsty."
+   ]
   },
   {
    "id": "m6-x3-020",

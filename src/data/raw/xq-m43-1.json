@@ -32,7 +32,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "first ask what they understand could happen. Then teach, tell the provider, and document."
+   ]
   },
   {
    "id": "m43-x1-002",
@@ -63,7 +69,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "Call the provider to check capacity now. If there is a health care agent, involve that person."
+   ]
   },
   {
    "id": "m43-x1-003",
@@ -158,7 +171,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "Show the provider the card or order first.",
+    "Find written wishes: advance directive, health care power of attorney, portable medical orders."
+   ]
   },
   {
    "id": "m43-x1-005",
@@ -288,7 +308,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|What are the three jobs of an advocate?"
+   ],
+   "hl": [
+    "A group: the gap gets smaller, such as fewer missed visits."
+   ]
   },
   {
    "id": "m43-x1-009",
@@ -420,7 +446,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "tell the provider right away. Sedation does not cancel the right to refuse. The same goes for an exam the client never agreed to."
+   ]
   },
   {
    "id": "m43-x1-012",
@@ -517,7 +549,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Worked case: leaving against medical advice"
+   ],
+   "hl": [
+    "first ask what they understand could happen. Then teach, tell the provider, and document."
+   ]
   },
   {
    "id": "m43-x1-015",
@@ -610,7 +649,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|What are the three jobs of an advocate?",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "the client states a goal and takes part in the decision."
+   ]
   },
   {
    "id": "m43-x1-018",
@@ -707,7 +753,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "check pain with a faces scale first. Then treat and teach the parent."
+   ]
   },
   {
    "id": "m43-x1-020",
@@ -800,7 +852,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "stay with the client and keep them safe. Call the provider to check capacity now."
+   ]
   },
   {
    "id": "m43-x1-023",
@@ -831,7 +890,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "tell the provider right away. Sedation does not cancel the right to refuse."
+   ]
   },
   {
    "id": "m43-x1-024",
@@ -860,9 +925,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "A diagnosis does not remove capacity.",
+    "Can the client understand, weigh the options, and state a choice?"
+   ]
   },
   {
    "id": "m43-x1-025",
@@ -1008,7 +1080,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Who makes the decision in other cultures?"
+   ],
+   "hl": [
+    "Objectivity keeps you from paternalism (deciding for the client) or coercion (pressuring the client until they agree).",
+    "Never assume the family speaks for the client."
+   ]
   },
   {
    "id": "m43-x1-029",
@@ -1044,8 +1124,14 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "explains it in own words, weighs options against own goals, and gives the same choice each time."
+   ]
   },
   {
    "id": "m43-x1-030",
@@ -1138,7 +1224,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|What makes consent valid?"
+   ],
+   "hl": [
+    "ask what the client wants, in private. If they do not want the surgery, do not witness."
+   ]
   },
   {
    "id": "m43-x1-033",
@@ -1233,7 +1325,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|What makes consent valid?"
+   ],
+   "hl": [
+    "stop the preparations and tell the surgeon. Do not give a calming drug first."
+   ]
   },
   {
    "id": "m43-x1-036",
@@ -1326,7 +1424,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|Who decides when the client cannot?"
+   ],
+   "hl": [
+    "ask in simple words what the worry is. Share it with the guardian and the provider before going on."
+   ]
   },
   {
    "id": "m43-x1-039",
@@ -1357,7 +1461,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|Who else can help the client?"
+   ],
+   "hl": [
+    "ask directly about suicide first."
+   ]
   },
   {
    "id": "m43-x1-040",
@@ -1423,7 +1533,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|How do you protect vulnerable clients?",
+    "advocacy-interventions|Who else can help the client?"
+   ],
+   "hl": [
+    "Call the case manager before discharge."
+   ]
   },
   {
    "id": "m43-x1-041",
@@ -1454,7 +1571,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|How do nurses advocate for children and families?"
+   ],
+   "hl": [
+    "ask what makes it hard before you reteach or label them."
+   ]
   },
   {
    "id": "m43-x1-042",
@@ -1547,7 +1670,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|What makes consent valid?"
+   ],
+   "hl": [
+    "a client may leave a study at any time and keep regular care. No permission is needed."
+   ]
   },
   {
    "id": "m43-x1-045",
@@ -1670,7 +1799,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|How do you empower a client?"
+   ],
+   "hl": [
+    "when the client spots a problem, acts on the plan, and calls when needed."
+   ]
   },
   {
    "id": "m43-x1-048",
@@ -1767,7 +1902,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|What does an advocate do, step by step?"
+   ],
+   "hl": [
+    "Check the medicines with the person who fills the pillbox and with pharmacy records."
+   ]
   },
   {
    "id": "m43-x1-050",
@@ -1878,7 +2019,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "advocacy-interventions|How do you empower a client?"
+   ],
+   "hl": [
+    "when the client spots a problem, acts on the plan, and calls when needed. Letting someone else handle it all is not enough."
+   ]
   },
   {
    "id": "m43-x1-053",
@@ -1952,8 +2099,15 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "advocacy-interventions|North Carolina practice note"
+   ],
+   "hl": [
+    "minors may consent to care for sexually transmitted and other reportable diseases.",
+    "They may also consent to pregnancy care (not sterilization or abortion), substance or alcohol abuse care, and care for emotional disturbance."
+   ]
   },
   {
    "id": "m43-x1-055",
@@ -2258,7 +2412,13 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "hold the dose and go to the charge nurse now. Do not give it, and do not change the dose yourself."
+   ]
   },
   {
    "id": "m43-x1-063",
@@ -2289,7 +2449,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "Protect the client now. Stop the unsafe act if you safely can, and assess the client."
+   ]
   },
   {
    "id": "m43-x1-064",
@@ -2452,7 +2618,15 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Worked case: a pattern in the drug records",
+    "reporting-unprofessional|How do you spot an impaired coworker?"
+   ],
+   "hl": [
+    "practice signs plus drowsiness and pinpoint pupils suggest diversion and impairment.",
+    "privately tell the charge nurse or manager the facts now."
+   ]
   },
   {
    "id": "m43-x1-068",
@@ -2483,7 +2657,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|How does Just Culture sort mistakes?"
+   ],
+   "hl": [
+    "check the client first, such as heart rate and blood pressure after a beta blocker. Then call the provider"
+   ]
   },
   {
    "id": "m43-x1-069",
@@ -2514,7 +2694,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Where is the line with boundaries?"
+   ],
+   "hl": [
+    "Accepting money from a client",
+    "Refuse the gift kindly, even on discharge day."
+   ]
   },
   {
    "id": "m43-x1-070",
@@ -2543,7 +2730,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -2607,7 +2794,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|How do you spot an impaired coworker?"
+   ],
+   "hl": [
+    "when clients were rechecked and are safe, and the coworker is in monitored treatment."
+   ]
   },
   {
    "id": "m43-x1-073",
@@ -2638,7 +2831,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|How do you spot an impaired coworker?",
+    "reporting-unprofessional|Worked case: a pattern in the drug records"
+   ],
+   "hl": [
+    "“I care about you, and I must report this so clients are safe and you get help.”"
+   ]
   },
   {
    "id": "m43-x1-074",
@@ -2730,7 +2930,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Worked case: William Johnson was restrained",
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "His diagnosis does not make the report less believable.",
+    "Report to your supervisor or facility administration right away."
+   ]
   },
   {
    "id": "m43-x1-077",
@@ -2761,7 +2969,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "assess the client now, then report the false charting to your supervisor. Never edit another person’s entries."
+   ]
   },
   {
    "id": "m43-x1-078",
@@ -2831,7 +3045,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "reassess the clients that person cared for. Arrange a safe ride home. Write facts on the incident report."
+   ]
   },
   {
    "id": "m43-x1-080",
@@ -2869,7 +3089,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "reporting-unprofessional|Where is the line with boundaries?"
+   ],
+   "hl": [
+    "special privileges, a private phone number, visits on days off, secrets, or a costly gift.",
+    "Briefly sharing your own knee surgery to ease a client’s fear"
+   ]
   },
   {
    "id": "m43-x1-081",
@@ -3047,7 +3274,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -3083,7 +3310,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "reporting-unprofessional|Worked case: a pattern in the drug records",
+    "reporting-unprofessional|How do you spot an impaired coworker?"
+   ],
+   "hl": [
+    "Refuse to cosign wastes you did not see. Reassess clients in pain."
+   ]
   },
   {
    "id": "m43-x1-087",

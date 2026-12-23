@@ -187,7 +187,10 @@
      "check": {
       "q": "A client on PCA morphine is asleep and snoring loudly. His daughter asks if she should press the button so he wakes up comfortable. What do you say?",
       "a": "No. Only he may press it. Explain that if he is too drowsy to press it, he is too drowsy for more opioid. Then check his sedation level and breathing."
-     }
+     },
+     "bullets": [
+      "PCA teaching: press when pain starts to build, not when you are comfortable or too sleepy. The pump has a lockout time and a dose limit."
+     ]
     },
     {
      "heading": "Acetaminophen: count every source, protect the liver",
@@ -241,7 +244,10 @@
      "check": {
       "q": "A client with heart failure who takes furosemide asks for ibuprofen for knee pain. What is your concern?",
       "a": "NSAIDs cause fluid and sodium retention and can injure the kidneys, especially with a diuretic. They can worsen heart failure. Ask the prescriber about acetaminophen or a topical option."
-     }
+     },
+     "bullets": [
+      "Ketorolac: 5 days at most. Before any NSAID dose, report urine output under 30 mL an hour."
+     ]
     },
     {
      "heading": "Opioid types: full, weak, partial, and mixed",
@@ -280,7 +286,12 @@
      "check": {
       "q": "A client on morphine for 10 days for cancer pain has a new order for nalbuphine. What do you do?",
       "a": "Hold it and call the prescriber. Nalbuphine blocks a receptor that morphine uses, so it can cause sudden withdrawal and severe pain in a dependent client."
-     }
+     },
+     "bullets": [
+      "Fentanyl patch teaching: drug levels rise slowly over 12–24 hours, so relief is not quick. Never cut it. Change the site each time. Fold used patches sticky sides together, then flush them. Report a fever, since body heat also speeds absorption.",
+      "Never crush or give an extended-release opioid early for quick relief. Use the fast-acting rescue dose.",
+      "After tonsil or adenoid removal, no codeine or tramadol for anyone under 18. Breathing can stop."
+     ]
     },
     {
      "heading": "Opioid side effects: constipation never goes away",
@@ -378,7 +389,10 @@
      "check": {
       "q": "A client on opioids for 3 weeks after a spine fracture needs a higher dose for the same relief. Her son asks, “Is she addicted?” What is the best answer?",
       "a": "Needing more for the same effect is tolerance, an expected body change. Addiction, now called opioid use disorder, means craving, loss of control, and use despite harm. Report the change so the team can review her plan."
-     }
+     },
+     "bullets": [
+      "Home safety: lock up opioids, avoid alcohol, and take leftovers to a drug take-back site. If the client will not wake: call 911, give nasal naloxone, and stay."
+     ]
     },
     {
      "heading": "Co-analgesics: drugs that help pain medicines work",
@@ -548,7 +562,7 @@
       "Your course materials teach the WHO ladder as the plan. Current standard: it was built for cancer pain. Most acute pain care is multimodal, nonopioids first (CDC, 2022); skip steps for severe pain. End-of-life opioid use is in Module 27, End-of-Life Care.",
       "Your course materials say nonopioids cause “liver and kidney toxicity.” Current standard: acetaminophen harms the liver; NSAIDs harm the GI tract, kidneys, and heart and vessels, and affect platelets.",
       "Your course materials say nonopioids have a “narrow therapeutic index.” Current standard: they are not formally narrow-index drugs like warfarin or digoxin. Teach the ceiling effect and daily maximum instead. Alcohol, liver disease, and hidden doses shrink acetaminophen’s safety margin.",
-      "Your course materials list “medical marijuana” as a collaborative therapy. Current standard: state laws vary; North Carolina has no state medical cannabis program as of late 2026. Ask about cannabis use without judgment.",
+      "Your course materials list “medical marijuana” as a collaborative therapy. Current standard: state laws vary; North Carolina had not passed a medical cannabis bill when checked in December 2026. Its law has a narrow exemption for low-THC hemp extract for hard-to-treat epilepsy. Ask about cannabis use without judgment.",
       "Your course materials say reassess 30–60 minutes after medication. Current standard: that fits oral doses; reassess IV doses in 15–30 minutes.",
       "Your course materials say aging decreases drug absorption. Current standard: absorption changes little; slower liver and kidney clearance matters most.",
       "Your course materials call pain “the fifth vital sign.” Current standard: pair the pain score with function and sedation; a number alone should not drive opioid doses.",

@@ -134,7 +134,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "A client asks that her ex-husband not be told she is here.",
+    "Being a client is private too."
+   ]
   },
   {
    "id": "m49-pc-005",
@@ -266,7 +274,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A client in physical danger comes before any privacy task."
+   ]
   },
   {
    "id": "m49-pc-008",
@@ -334,7 +348,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "do not confirm or deny that the person is there"
+   ]
   },
   {
    "id": "m49-pc-010",
@@ -433,7 +453,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "Voicemail: leave only your name, the clinic name, and a call-back number."
+   ]
   },
   {
    "id": "m49-pc-013",
@@ -635,7 +661,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "consent-laws-lifespan|What makes consent “informed”?",
+    "privacy-confidentiality|Confidentiality in three actions"
+   ],
+   "hl": [
+    "Arrange an official medical interpreter if needed.",
+    "Avoid family as interpreters, to protect privacy and accuracy."
+   ]
   },
   {
    "id": "m49-pc-018",
@@ -908,7 +942,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
+    "advance-directives|What can the health care proxy do?"
+   ],
+   "hl": [
+    "Privacy is the client’s right to choose who knows.",
+    "steps in only when the client cannot decide"
+   ]
   },
   {
    "id": "m49-pc-026",
@@ -939,7 +981,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|What is a breach? What do I do?"
+   ],
+   "hl": [
+    "Stop the breach if you can. Close the screen, get back the paper, or recall the message."
+   ]
   },
   {
    "id": "m49-pc-027",
@@ -1041,7 +1089,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Required by law: suspected abuse, certain diseases to public health, and court orders."
+   ]
   },
   {
    "id": "m49-pc-030",
@@ -1072,7 +1123,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?"
+   ],
+   "hl": [
+    "Privacy is the client’s right to choose who knows.",
+    "The client decides what to tell you."
+   ]
   },
   {
    "id": "m49-pc-031",
@@ -1173,7 +1231,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|What is a breach? What do I do?"
+   ],
+   "hl": [
+    "check the name and second identifier on every page before you hand over papers"
+   ]
   },
   {
    "id": "m49-pc-034",
@@ -1272,7 +1336,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|Minimum necessary: how much can I share?",
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "Then share that, and no more.",
+    "Yes: payment, minimum necessary"
+   ]
   },
   {
    "id": "m49-pc-036",
@@ -1334,7 +1406,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?",
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?"
+   ],
+   "hl": [
+    "do not confirm or deny that the person is there",
+    "A client asks that her ex-husband not be told she is here."
+   ]
   },
   {
    "id": "m49-pc-037",
@@ -1365,7 +1445,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?",
+    "consent-laws-lifespan|Reporting abuse and keeping teen confidences"
+   ],
+   "hl": [
+    "Serious risk of harm, such as thoughts of suicide: ask about it directly",
+    "Never promise total secrecy."
+   ]
   },
   {
    "id": "m49-pc-038",
@@ -1466,7 +1554,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "Call back at the listed number before you share."
+   ]
   },
   {
    "id": "m49-pc-041",
@@ -1505,7 +1599,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Health care providers involved in care: for treatment, handoff, consults, and referrals.",
+    "Required by law: suspected abuse, certain diseases to public health, and court orders.",
+    "Needs written authorization: employers, the media"
+   ]
   },
   {
    "id": "m49-pc-042",
@@ -1536,7 +1635,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A diagnosis does not change standard precautions.",
+    "Use, ask for, and share only the least information needed"
+   ]
   }
  ]
 }

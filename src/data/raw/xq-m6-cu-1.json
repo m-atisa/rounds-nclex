@@ -564,7 +564,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out"
+   ],
+   "hl": [
+    "The fluid is still in the body, so weight may not fall and may even rise.",
+    "Yet the client is dry inside the vessels."
+   ]
   },
   {
    "id": "m6-fvd-018",
@@ -634,7 +641,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-deficit|Older adults and infants: different cues",
+    "fe-volume-deficit|Who is at risk: the DEHYDRATION mnemonic"
+   ],
+   "hl": [
+    "A sleepy, hard-to-wake infant or no wet diaper in 8 hours is an emergency."
+   ]
   },
   {
    "id": "m6-fvd-020",
@@ -733,7 +747,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "fe-volume-deficit|Labs go up, assessments go down"
+   ],
+   "hl": [
+    "Hematocrit and hemoglobin (hemoconcentration)",
+    "BUN (rises more than creatinine)",
+    "Serum sodium (in dehydration)"
+   ]
   },
   {
    "id": "m6-fvd-023",
@@ -1071,7 +1093,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out",
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "SGLT2 inhibitors such as empagliflozin",
+    "laxative overuse"
+   ]
   },
   {
    "id": "m6-fvd-033",
@@ -1102,7 +1132,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-deficit|Teaching and delegation for fluid deficit"
+   ],
+   "hl": [
+    "sip oral rehydration solution often, in small amounts. Skip soda and sports drinks."
+   ]
   },
   {
    "id": "m6-fvd-034",
@@ -1133,7 +1169,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out",
+    "fe-volume-deficit|From deficit to shock"
+   ],
+   "hl": [
+    "Urine output stays high even as the client dries out, so trust the pulse and BP."
+   ]
   },
   {
    "id": "m6-fvd-035",
@@ -1195,7 +1238,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-deficit|Common traps: look-alikes and wrong moves"
+   ],
+   "hl": [
+    "Simple dehydration: dry skin and mouth",
+    "That fits hypovolemic shock"
+   ]
   },
   {
    "id": "m6-fvd-037",
@@ -1226,7 +1276,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-volume-deficit|Teaching and delegation for fluid deficit"
+   ],
+   "hl": [
+    "Never take extra diuretic pills after a sudden weight loss; call instead.",
+    "Report a gain or loss of more than 2 lb (about 1 kg)."
+   ]
   },
   {
    "id": "m6-fvd-038",

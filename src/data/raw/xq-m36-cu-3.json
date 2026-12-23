@@ -71,7 +71,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "Reassess (preassess) the client. Is the action still needed and still safe?"
+   ]
   },
   {
    "id": "m36-ie-003",
@@ -368,7 +374,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-implementation-evaluation|Implementation: the action phase",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+    "Is the action still needed and still safe?"
+   ]
   },
   {
    "id": "m36-ie-012",
@@ -399,7 +413,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
    "bestAnswer": true
   },
@@ -709,7 +723,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prioritizing-care|High, medium, and low priority",
+    "np-implementation-evaluation|Drawing conclusions: met, partially met, not met"
+   ],
+   "hl": [
+    "Life-threatening, an ABC problem, or likely to become life threatening soon",
+    "The actual problem persists, with some progress"
+   ]
   },
   {
    "id": "m36-ie-022",
@@ -740,7 +762,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client refuses, find out why first, such as pain or fear."
+   ]
   },
   {
    "id": "m36-ie-023",
@@ -1069,7 +1097,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-implementation-evaluation|Implementation: the action phase",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+    "Is the action still needed and still safe?"
+   ]
   },
   {
    "id": "m36-ie-033",
@@ -1412,7 +1448,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "np-implementation-evaluation|Implementation: the action phase",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "If the client suddenly looks worse, stop the activity, assess, and act on the new data.",
+    "Is the action still needed and still safe?"
+   ]
   }
  ]
 }

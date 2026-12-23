@@ -199,7 +199,7 @@
        ],
        [
         "Medications",
-        "Diuretics raise output. Anticholinergics and opioids can cause retention. Some drugs change urine color."
+        "Diuretics raise output. Opioids and anticholinergics can cause retention. Diphenhydramine, a common sleep and allergy drug, is an anticholinergic. Some drugs change urine color."
        ]
       ]
      },
@@ -225,7 +225,7 @@
        [
         "Polydipsia",
         "Extreme thirst",
-        "Goes with polyuria; the body is replacing lost water. Do not limit fluids on your own. Find the cause."
+        "Goes with polyuria; the body is replacing lost water. Do not limit fluids on your own. Find the cause. In a client with diabetes, check blood glucose first."
        ],
        [
         "Oliguria",
@@ -679,11 +679,12 @@
      "heading": "Why is contrast dye a safety risk?",
      "keyIdea": "Contrast dye stresses the kidneys, so check metformin, allergies, and kidney labs before it is given.",
      "source": "Elimination slide 12; current metformin and contrast-allergy guidance added",
-     "body": "<p>An <b>IVP</b> uses IV contrast dye to outline the kidneys, ureters, and bladder on x-ray. The kidneys must filter the dye out. That creates two safety issues on your slides.</p><p><b>Metformin:</b> your slides say to stop it 48 hours before the test. If dye stresses the kidneys, metformin can build up and cause lactic acidosis. Newer guidelines focus more on the time after the test. Metformin is held at the time of the test and for 48 hours after. It restarts only once kidney function is rechecked and stable. Follow facility protocol.</p><p><b>Allergies:</b> ask about iodine or shellfish allergy, past dye reactions, and asthma. A past dye reaction is the strongest predictor of another one. A shellfish allergy alone does not mean the client will react, but still ask and report it.</p>",
+     "body": "<p>An <b>IVP</b> uses IV contrast dye to outline the kidneys, ureters, and bladder on x-ray. The kidneys must filter the dye out. That creates two safety issues on your slides.</p><p><b>Metformin:</b> your slides say to stop it 48 hours before the test. If dye stresses the kidneys, metformin can build up and cause lactic acidosis. Current guidance depends on kidney function. The drug label says to hold it at or before the test if the eGFR is 30 to 60. Once held, it stays off for 48 hours. It restarts only once kidney function is rechecked and stable. FDA labeling requires this mainly for clients with reduced kidney function (GFR 30–60), liver disease, heart failure, or heavy alcohol use. Many facilities hold it for everyone, so follow facility protocol.</p><p><b>Allergies:</b> ask about iodine or shellfish allergy, past dye reactions, and asthma. A past dye reaction is the strongest predictor of another one. A shellfish allergy alone does not mean the client will react, but still ask and report it.</p>",
      "bullets": [
       "Report worsening kidney labs before any study with IV contrast.",
       "During injection, itching, hives, wheezing, or a tight throat means a reaction. Stop the infusion if able, stay with the client, and call for help.",
-      "After the test, encourage fluids (if allowed) to help flush the dye."
+      "After the test, encourage fluids (if allowed) to help flush the dye.",
+      "<b>Other reasons to hold metformin:</b> liver disease, heart failure, alcohol use disorder, or dye given into an artery (drug label). Radiology (ACR) guidance holds it for acute kidney injury, an eGFR under 30, or some artery studies. Always report metformin use and follow the order."
      ],
      "example": "<b>At the bedside:</b> A client scheduled for an IVP tomorrow took his metformin with breakfast. He says he broke out in hives after eating shrimp. The nurse holds further doses and confirms his allergy history. The nurse notifies the provider and radiology so they can decide whether to proceed."
     },
@@ -892,7 +893,7 @@
     "Independent care: fluids, intake and output, catheter care, teaching, and incontinence care. Aseptic technique is essential.",
     "Keep the drainage bag below the bladder. Ask every day if the catheter is still needed.",
     "Ditropan (anticholinergic) calms the bladder. Avoid in glaucoma. Watch for retention, constipation, and confusion.",
-    "Urecholine (cholinergic) helps the bladder empty. It can raise liver and pancreatic enzymes.",
+    "Urecholine (cholinergic) helps the bladder empty. Do not give it with asthma, a peptic ulcer, or blocked urine flow.",
     "Pyridium treats pain only and turns urine orange-red. The antibiotic must be finished.",
     "Lasix, HCTZ, Aldactone: check BUN, creatinine, K⁺, and Na⁺. Aldactone keeps potassium, so no salt substitutes.",
     "Hemodialysis filters blood in a machine. Peritoneal dialysis uses solution placed in the abdomen.",
@@ -1032,7 +1033,7 @@
      "source": "Elimination slide 15 (I&O steps added for the NCLEX)",
      "body": "<p>I&O shows whether fluid going in matches fluid coming out. It is often where kidney problems, dehydration, or fluid overload first show up. It must be <b>complete and accurate</b>.</p>",
      "steps": [
-      "<b>Count all intake</b>: oral fluids, foods liquid at room temperature (ice chips, gelatin, ice cream, soup), IV fluids, and tube feedings.",
+      "<b>Count all intake</b>: oral fluids, foods liquid at room temperature (ice chips, gelatin, ice cream, soup), IV fluids, and tube feedings. Record ice chips as half their volume, because ice melts down.",
       "<b>Count all output</b>: urine, vomit, liquid stool, and drainage from tubes or wounds.",
       "<b>Measure, do not guess.</b> Use a graduated container, not bag or urinal markings. Read it at eye level.",
       "<b>Teach the client and family</b> to save urine in the hat, urinal, or bedpan and to report what they drink.",
@@ -1044,7 +1045,7 @@
      "heading": "Which drugs calm or empty the bladder?",
      "keyIdea": "Anticholinergics block the \"squeeze\" signal and calm the bladder; cholinergics boost it and help the bladder empty.",
      "source": "Elimination slide 17",
-     "body": "<p>The bladder's \"empty now\" signal travels on nerves that use <b>acetylcholine</b>. That makes two opposite drug groups easy to sort.</p><p><b>Anticholinergics block</b> the signal, so the bladder relaxes. Too much causes the opposite problem: retention. The same blocking dries the mouth, slows the gut, blurs vision, and can raise eye pressure. That is why they are avoided in glaucoma.</p><p><b>Cholinergics boost</b> the signal, so the bladder squeezes. They help when the bladder will not empty. Success is good voiding with a low residual. Before the first dose, report asthma, a blockage of urine flow, high liver enzymes, or a slow heart rate.</p>",
+     "body": "<p>The bladder's \"empty now\" signal travels on nerves that use <b>acetylcholine</b>. That makes two opposite drug groups easy to sort.</p><p><b>Anticholinergics block</b> the signal, so the bladder relaxes. Too much causes the opposite problem: retention. The same blocking dries the mouth, slows the gut, blurs vision, and can raise eye pressure. That is why they are avoided in glaucoma.</p><p><b>Cholinergics boost</b> the signal, so the bladder squeezes. They help when the bladder will not empty. Success is good voiding with a low residual. Before the first dose, report asthma, a peptic ulcer, a blockage of urine flow, low BP, or a slow heart rate.</p>",
      "table": {
       "headers": [
        "Class",
@@ -1060,7 +1061,7 @@
        [
         "Cholinergic",
         "Promote urination in retention",
-        "Urecholine (bethanechol): can raise liver and pancreatic enzymes. Not for a blocked outflow. Watch for sweating, drooling, flushing, cramps, slow pulse, low BP. Avoid in asthma."
+        "Urecholine (bethanechol): not for a blocked outflow, asthma, or a peptic ulcer. Watch for sweating, drooling, flushing, cramps, slow pulse, low BP, and wheezing. Your slides add that it can raise liver and pancreatic enzymes; the FDA label does not list this."
        ],
        [
         "Antibiotics",
@@ -1074,8 +1075,8 @@
        ],
        [
         "Urinary antispasmodic",
-        "Treat bladder spasms",
-        "Myrbetriq (mirabegron), which relaxes the bladder: significant side effects. It can raise BP, so monitor it."
+        "Treat overactive bladder (urgency, frequency)",
+        "Myrbetriq (mirabegron), which relaxes the bladder: can raise BP, so check it regularly. Report trouble emptying the bladder."
        ]
       ]
      },
@@ -1162,7 +1163,10 @@
        ]
       ]
      },
-     "analogy": "Hemodialysis is like taking a car's oil out, running it through an outside filter, and pouring it back. Peritoneal dialysis is like pouring cleaning solution into the engine, letting it soak up grime, and draining it out."
+     "analogy": "Hemodialysis is like taking a car's oil out, running it through an outside filter, and pouring it back. Peritoneal dialysis is like pouring cleaning solution into the engine, letting it soak up grime, and draining it out.",
+     "bullets": [
+      "<b>Peritoneal drain is short:</b> less fluid came out than went in. Check the tubing for kinks, make sure the drain bag is below the abdomen, and turn the client side to side. Mild fullness during the dwell is expected."
+     ]
     },
     {
      "heading": "What habits prevent urinary problems?",
@@ -1400,7 +1404,7 @@
      "bullets": [
       "Healthy newborns void within the first 24 hours.",
       "Make sure the newborn voids within 48 hours after delivery. If not, report it.",
-      "If a newborn has not voided, assess fluid intake, bladder distention, restlessness, and pain.",
+      "If a newborn has not voided, assess first: fluid intake, bladder distention, restlessness, and pain. Then report what you found.",
       "Voiding is more frequent than in older children, since the bladder is small and urine is not concentrated.",
       "Urine may be cloudy in the newborn. It becomes straw-colored in early infancy."
      ],
@@ -1425,7 +1429,7 @@
        [
         "Nocturnal enuresis (bedwetting)",
         "Wetting during sleep. Common in deep sleepers, who do not wake to a full bladder.",
-        "Not a problem until after age 7. Your exemplar slides say it is not diagnosed until age 7, because night control takes longer. It is more common in boys."
+        "Not a problem until after age 7. Your exemplar slides say it is not diagnosed until age 7, because night control takes longer. Some references diagnose it from age 5. An alarm may be tried at 5 to 7 if the child is motivated; medicine usually waits until 7. It is more common in boys."
        ],
        [
         "Diurnal enuresis (daytime wetting)",
@@ -1449,7 +1453,7 @@
      "heading": "How does pregnancy change urination?",
      "keyIdea": "Frequency comes and goes with the position of the uterus, and higher GFR can spill glucose into the urine.",
      "source": "Elimination slide 21",
-     "body": "<p>Pregnancy changes urination in two ways: <b>pressure</b> and <b>kidney workload</b>. The growing uterus presses on the bladder, so the client voids more often. The steps show the pattern on your slides.</p><p>Beginning in the <b>second trimester</b>, GFR rises by <b>as much as 50%</b>. It stays high until birth. To keep up, the tubules take back more. But when too much glucose is filtered, some spills into the urine. That is <b>glycosuria</b>. It may be normal, or it may signal <b>gestational diabetes</b>. Report it so blood glucose can be checked.</p><p>Teach the warning signs of a UTI, such as burning, urgency, fever, or flank pain.</p>",
+     "body": "<p>Pregnancy changes urination in two ways: <b>pressure</b> and <b>kidney workload</b>. The growing uterus presses on the bladder, so the client voids more often. The steps show the pattern on your slides.</p><p>GFR starts to rise early in pregnancy. By the <b>second trimester</b> it is up by <b>as much as 50%</b>. It stays high until birth. To keep up, the tubules take back more. But when too much glucose is filtered, some spills into the urine. That is <b>glycosuria</b>. It may be normal, or it may signal <b>gestational diabetes</b>. Report it so blood glucose can be checked.</p><p>Teach the warning signs of a UTI, such as burning, urgency, fever, or flank pain.</p>",
      "steps": [
       "First trimester: the uterus is still in the pelvis, against the bladder, so frequency rises.",
       "Second trimester: the uterus rises into the abdomen, so frequency eases.",

@@ -272,7 +272,7 @@
      "heading": "Four clients: name the loss and why",
      "keyIdea": "Match each cue to the path: a blocked canal or middle-ear fluid means conductive; aging or a drug that harms the cochlea means sensorineural.",
      "source": "Sensory Perception and Hearing Loss Worksheet, Part IV; Unit 3 slides, Hearing Impairment (Exemplar 18.A), slides 48–50 and 52–53; cerumen care added for the NCLEX",
-     "body": "<p>Work each client the same way. Find the cue, place it on the hearing path, name the type, and pick the nursing action.</p><p><b>Cerumen safety:</b> soften wax with drops first. Irrigate only with an order, using body-temperature water. Cold or hot water can set off vertigo. Never irrigate if the eardrum may be torn or ear tubes are in place. Teach clients not to use cotton swabs, which push wax deeper.</p>",
+     "body": "<p>Work each client the same way. Find the cue, place it on the hearing path, name the type, and pick the nursing action.</p><p><b>Cerumen safety:</b> soften wax with drops first. Irrigate only with an order, using body-temperature water. Cold or hot water can set off vertigo. Never irrigate if the eardrum may be torn or ear tubes are in place. Ear pain that suddenly stops, followed by drainage, suggests a torn eardrum. Teach clients not to use cotton swabs, which push wax deeper.</p>",
      "table": {
       "headers": [
        "Client",
@@ -320,7 +320,8 @@
      "bullets": [
       "<b>Warning signs after noise:</b> trouble hearing someone 3 feet away, muffled hearing, tinnitus, or ear pain.",
       "<b>Prevention:</b> avoid loud places, wear earplugs or earmuffs, and keep earbud volume low.",
-      "<b>Double hit:</b> ototoxic drugs plus noise do more damage than either alone. Illness and older age add risk."
+      "<b>Double hit:</b> ototoxic drugs plus noise do more damage than either alone. Illness and older age add risk.",
+      "<b>Quick check:</b> if you must shout to be heard at arm’s length, the noise is too loud."
      ],
      "check": {
       "q": "A 19-year-old mows lawns all day with earbuds at full volume. What do you teach?",
@@ -381,7 +382,7 @@
      "heading": "Tinnitus and the hearing tests",
      "keyIdea": "Tinnitus is sound with no outside source; the otoscope and tympanogram check the middle ear, and audiometry shows how much loss at each pitch.",
      "source": "Unit 3 slides, Hearing Impairment (Exemplar 18.A), slides 53–54 and 63; audiometry and tinnitus therapy added for the NCLEX",
-     "body": "<p><b>Tinnitus</b> is hearing noise when there is no outside sound. Clients call it buzzing, roaring, ringing, or pulsing. Causes include noise damage, ototoxic drugs, cerumen, presbycusis, infection, otosclerosis, and Ménière disease. It can bring stress, anxiety, poor sleep, and depression, so ask about mood and sleep. Tinnitus in one ear only, or with a pulsing beat, needs a provider’s exam.</p><p>No drug cures tinnitus. Sound therapy helps, such as white or pink noise maskers. So do hearing aids and cognitive behavioral therapy.</p><p>The nurse explains each test and why it is done.</p>",
+     "body": "<p><b>Tinnitus</b> is hearing noise when there is no outside sound. Clients call it buzzing, roaring, ringing, or pulsing. Causes include noise damage, ototoxic drugs, cerumen, presbycusis, infection, otosclerosis, and Ménière disease. It can bring stress, anxiety, poor sleep, and depression, so ask about mood and sleep. If the client sounds hopeless, ask directly about thoughts of suicide. Tinnitus in one ear only, or with a pulsing beat, needs a provider’s exam.</p><p>No drug cures tinnitus. Sound therapy helps, such as white or pink noise maskers. So do hearing aids and cognitive behavioral therapy.</p><p>The nurse explains each test and why it is done.</p>",
      "table": {
       "headers": [
        "Test",
@@ -425,7 +426,7 @@
      "heading": "Surgery, medicines, and post-op teaching",
      "keyIdea": "Surgery fixes many conductive losses and a cochlear implant bypasses a damaged cochlea; after middle-ear surgery, protect the repair from pressure.",
      "source": "Unit 3 slides, Hearing Impairment (Exemplar 18.A), slides 55–57; post-op teaching and tube care added for the NCLEX",
-     "body": "<p>Middle-ear repairs are delicate. Sudden pressure from the nose or throat can shift a graft or a new stapes. Teach the client to protect the ear until the surgeon clears them. Hearing may seem worse at first because of packing and swelling.</p><p><b>Medicines</b> treat causes, not permanent loss. Antihistamines and decongestants help when colds or allergies block the ear. Antibiotics treat bacterial otitis media. Corticosteroids, such as prednisone, treat sudden sensorineural loss. Sudden loss in one ear is urgent. Steroids work best started early, ideally within 2 weeks. No drug restores permanent hearing loss.</p><p>Care is a team effort: provider, nurse, audiologist, speech, occupational, and physical therapists, social worker, and family.</p>",
+     "body": "<p>Middle-ear repairs are delicate. Sudden pressure from the nose or throat can shift a graft or a new stapes. Teach the client to protect the ear until the surgeon clears them. Hearing may seem worse at first because of packing and swelling. Mild dizziness is also common early on.</p><p><b>Medicines</b> treat causes, not permanent loss. Antihistamines and decongestants help when colds or allergies block the ear. Antibiotics treat bacterial otitis media. Corticosteroids, such as prednisone, treat sudden sensorineural loss. Sudden loss in one ear is urgent. Steroids work best started early, ideally within 2 weeks. No drug restores permanent hearing loss.</p><p>Care is a team effort: provider, nurse, audiologist, speech, occupational, and physical therapists, social worker, and family.</p>",
      "table": {
       "headers": [
        "Procedure",
@@ -436,7 +437,7 @@
        [
         "Stapedectomy",
         "Otosclerosis: stapes replaced with a prosthesis",
-        "No nose blowing or straining; sneeze or cough with the mouth open; move the head slowly; keep the ear dry; no flying until cleared; report vertigo, drainage, or facial weakness"
+        "No nose blowing or straining; sneeze or cough with the mouth open; move the head slowly; no bending or heavy lifting; keep the ear dry; no flying until cleared; report vertigo, drainage, or facial weakness"
        ],
        [
         "Tympanoplasty",
@@ -495,7 +496,8 @@
       "<b>Batteries:</b> pull the tab and wait about a minute before inserting. Open the battery door at night.",
       "<b>Button batteries are dangerous if swallowed.</b> Keep them from children and pets; swallowing is an emergency.",
       "<b>No sound?</b> Check that it is on, the battery, and wax in the tip. Whistling means poor fit, high volume, or wax.",
-      "<b>In the hospital:</b> document the aids and store them in a labeled case, never on a meal tray."
+      "<b>In the hospital:</b> document the aids and store them in a labeled case, never on a meal tray.",
+      "<b>Nurse aide may:</b> insert, remove, clean, and store the aids. The nurse assesses hearing changes, teaches, and evaluates."
      ],
      "check": {
       "q": "An 84-year-old with arthritis and low vision is choosing a hearing aid. Which style is easiest for her?",

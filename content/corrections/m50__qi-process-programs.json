@@ -1,0 +1,307 @@
+[
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>An audit finds a gap that could hurt a client now?</b> Check that client first. Record, report, and coach afterward. This holds even if the client has gone home: call today.",
+   "section": "What is intraprofessional assessment?"
+  },
+  "why": "m50-x1-032, -037, -039, -042 and pro-016 all key client first; it was only a red flag."
+ },
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>You find missed clot prevention?</b> Call the surgeon to clarify. Do not start the drug without an order.",
+   "section": "What are interprofessional assessment and utilization review?"
+  },
+  "why": "m50-x1-033 keys this."
+ },
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Work out a rate:</b> events ÷ device days × 1,000. Example: 4 infections ÷ 2,000 catheter days × 1,000 = 2.0. Match the benchmark’s denominator.",
+   "section": "How do benchmarks and the Donabedian model work?"
+  },
+  "why": "m50-x1-050 needs this calculation; not taught."
+ },
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Benchmark missed after a change?</b> Look backward before adding steps. Were the steps done? Did staff and supplies support them?",
+   "section": "How do benchmarks and the Donabedian model work?"
+  },
+  "why": "m50-x1-035 keys this."
+ },
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A test never outranks a client.</b> If the new script delays insulin, give the insulin on time and log the delay.",
+   "section": "How does a PDSA cycle work?"
+  },
+  "why": "m50-x1-036 keys this."
+ },
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Which Act choice?</b> Goal met: adopt. Mostly working with one clear barrier: adapt and retest. Results got worse: stop and plan a revised test.",
+   "section": "How does a PDSA cycle work?"
+  },
+  "why": "m50-x1-041 and -046 turn on this choice."
+ },
+ {
+  "lesson": "m50/qi-process-programs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Lean cuts waste, never safety.</b> Keep barcode scanning, hand hygiene, and medication reconciliation. If a safety step drops after a redesign, find out why first.",
+   "section": "Quality assurance and sorting the programs"
+  },
+  "why": "m50-x1-040 and -055 key this."
+ },
+ {
+  "id": "m50-x1-032",
+  "set": {
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "Check that client first. Record, report, and coach afterward."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-037",
+  "set": {
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "Check that client first. Record, report, and coach afterward."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-039",
+  "set": {
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "Check that client first. Record, report, and coach afterward."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-042",
+  "set": {
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "This holds even if the client has gone home: call today."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-016",
+  "set": {
+   "guide": [
+    "qi-process-programs|Worked case: Mrs. Davison’s dressing",
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "assess the client: the wound, bleeding, signs of infection, and hand movement and feeling."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-033",
+  "set": {
+   "guide": [
+    "qi-process-programs|What are interprofessional assessment and utilization review?"
+   ],
+   "hl": [
+    "Call the surgeon to clarify. Do not start the drug without an order.",
+    "missed VTE (clot) prevention"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-050",
+  "set": {
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "events ÷ device days × 1,000.",
+    "Match the benchmark’s denominator."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-035",
+  "set": {
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?",
+    "qi-process-programs|Quality assurance and sorting the programs"
+   ],
+   "hl": [
+    "Look backward before adding steps. Were the steps done?",
+    "If the standard is not met, QI continues."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-036",
+  "set": {
+   "guide": [
+    "qi-process-programs|How does a PDSA cycle work?"
+   ],
+   "hl": [
+    "If the new script delays insulin, give the insulin on time and log the delay."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-041",
+  "set": {
+   "guide": [
+    "qi-process-programs|How does a PDSA cycle work?"
+   ],
+   "hl": [
+    "Results got worse: stop and plan a revised test."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-046",
+  "set": {
+   "guide": [
+    "qi-process-programs|How does a PDSA cycle work?"
+   ],
+   "hl": [
+    "Mostly working with one clear barrier: adapt and retest."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-040",
+  "set": {
+   "guide": [
+    "qi-process-programs|Quality assurance and sorting the programs"
+   ],
+   "hl": [
+    "If a safety step drops after a redesign, find out why first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-055",
+  "set": {
+   "guide": [
+    "qi-process-programs|Quality assurance and sorting the programs"
+   ],
+   "hl": [
+    "remove workflow waste, such as walking, waiting, and duplication",
+    "Keep barcode scanning, hand hygiene, and medication reconciliation."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-045",
+  "set": {
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "A good one is measurable, objective (two people get the same number), and sensitive"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-044",
+  "set": {
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "Outcome standards",
+    "pediatric IV infiltrations"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-024",
+  "set": {
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "When several indicators miss, target the biggest harmful gap first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-056",
+  "set": {
+   "guide": [
+    "qi-process-programs|Worked case: falls on an orthopedic unit",
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "Look backward: assessment is done, but the alarm step is not",
+    "report the skill-mix gap to the manager.",
+    "Pick indicators: percent of high-risk clients with an active alarm at night"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-049",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Names a program from its taught clue."
+ },
+ {
+  "id": "m50-x1-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One calculation against a benchmark."
+ },
+ {
+  "id": "m50-x1-060",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the taught definition of QA."
+ },
+ {
+  "id": "m50-x1-061",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the three taught indicator tests."
+ }
+]

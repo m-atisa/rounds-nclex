@@ -1,0 +1,88 @@
+{
+ "center": "Discomfort and pain assessment",
+ "note": "The client’s report is the best evidence. Fit the tool to the person.",
+ "branches": [
+  {
+   "title": "Core triad",
+   "link": "centers on",
+   "kind": "concept",
+   "points": [
+    "Pain, fatigue, and poor sleep feed each other",
+    "Acute pain: fast pulse, high BP, sweating",
+    "Chronic pain: vital signs often normal"
+   ]
+  },
+  {
+   "title": "Other alterations",
+   "link": "also includes",
+   "kind": "sign",
+   "points": [
+    "Dyspnea: nasal flaring, extra muscles",
+    "Nausea, hunger, sleep problems",
+    "Anxiety, lost faith, caregiver strain",
+    "Unsafe home; noisy hospital room"
+   ]
+  },
+  {
+   "title": "Interview and tests",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Look first, then ask open questions",
+    "Current problem, history, lifestyle",
+    "Hemoglobin for fatigue; sleep study for apnea"
+   ]
+  },
+  {
+   "title": "Pick the pain tool",
+   "link": "is measured with",
+   "kind": "test",
+   "points": [
+    "Numbers: about age 8 and up",
+    "FACES: age 3 and up; client points",
+    "FLACC: 2 months to 7 years",
+    "PAINAD: dementia. CPOT: ventilator, over 2"
+   ]
+  },
+  {
+   "title": "Cannot self-report",
+   "link": "needs these steps:",
+   "kind": "action",
+   "points": [
+    "Try yes or no questions first",
+    "Look for a painful cause",
+    "Score behavior, then ask family",
+    "Try an analgesic and rescore"
+   ]
+  },
+  {
+   "title": "Act on danger",
+   "link": "must not miss",
+   "kind": "danger",
+   "points": [
+    "Breathing comes before pain",
+    "Shoulder ache plus fatigue: think heart",
+    "Hopeless words: ask about suicide",
+    "Hidden bruises: interview alone, then report"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "pain needs a tool the client can use"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "no self-report means watch and score behavior"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "labored breathing is treated first"
+  }
+ ],
+ "nclex": "Assess before you act, believe the rating, and reassess: IV in 15–30 minutes, oral in 30–60 minutes."
+}

@@ -65,7 +65,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-planning-care-plans|Planning: from diagnosis to goal",
+    "np-planning-care-plans|Building a goal: five questions, four parts"
+   ],
+   "hl": [
+    "They plan with the client and support persons.",
+    "Last, ask whether the client values the goal."
+   ]
   },
   {
    "id": "m36-pl-003",
@@ -264,9 +272,15 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-planning-care-plans|Building a goal: five questions, four parts"
+   ],
+   "hl": [
+    "How well must he do it? Cough up secretions on his own, SpO2 92% or higher, within 48 hours."
+   ]
   },
   {
    "id": "m36-pl-009",
@@ -297,7 +311,16 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "np-planning-care-plans|Building a goal: five questions, four parts",
+    "np-planning-care-plans|Planning: from diagnosis to goal"
+   ],
+   "hl": [
+    "Last, ask whether the client values the goal.",
+    "Goals with personal meaning motivate.",
+    "Goals set without the client may not matter to him, so he may not work toward them."
+   ]
   },
   {
    "id": "m36-pl-010",
@@ -504,7 +527,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "np-planning-care-plans|Keeping the plan accessible and well written"
+   ],
+   "hl": [
+    "Date and sign the plan.",
+    "Use category headings, approved abbreviations, and key words, not full sentences. Never use banned ones: write “daily,” not “QD,”",
+    "Refer to the procedure manual instead of copying every step."
+   ]
   },
   {
    "id": "m36-pl-016",
@@ -802,7 +833,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
    "bestAnswer": true
   },
@@ -964,7 +995,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
    "bestAnswer": true
   },
@@ -1194,7 +1225,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
    "bestAnswer": true
   },

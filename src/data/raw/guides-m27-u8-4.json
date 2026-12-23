@@ -167,7 +167,10 @@
      "check": {
       "q": "A dying client on morphine says, “Not too much. I don’t want to get hooked.” What is the best reply?",
       "a": "Explain that addiction is rare when opioids treat pain at the end of life. The dose is adjusted to keep him comfortable."
-     }
+     },
+     "bullets": [
+      "<b>Watch sedation after each dose change.</b> A client who is asleep but easy to wake still needs the scheduled dose. Hard to wake: assess breathing and tell the provider."
+     ]
     },
     {
      "heading": "Food, fluids, and feeding tubes near death",
@@ -177,7 +180,8 @@
      "bullets": [
       "Offer sips, ice chips, or a moist swab if the client can swallow safely.",
       "Keep the mouth clean and moist, and apply lip balm often.",
-      "Teach the family mouth care. It gives them a loving way to help."
+      "Teach the family mouth care. It gives them a loving way to help.",
+      "<b>Avoid lemon-glycerin swabs.</b> They dry the mouth. Use water or a saliva substitute."
      ],
      "check": {
       "q": "A son asks for a feeding tube because his mother “can’t just starve.” What is the best response?",
@@ -222,7 +226,10 @@
         "Pain medicine before turning if needed"
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Time nausea medicine.</b> Give it before a known trigger, such as meals. Keep the head raised after eating."
+     ]
     },
     {
      "heading": "Psychosocial needs: anticipatory grief and goodbyes",
@@ -292,7 +299,8 @@
      "bullets": [
       "A client who lives past 6 months keeps hospice if recertified.",
       "A client may leave hospice at any time and enroll again later.",
-      "Medicare still covers care for problems unrelated to the terminal illness."
+      "Medicare still covers care for problems unrelated to the terminal illness.",
+      "<b>New, treatable problem in hospice, such as a bladder infection:</b> ask the client what they want and tell the hospice provider. Hospice does not mean “nothing to treat.”"
      ],
      "table": {
       "headers": [

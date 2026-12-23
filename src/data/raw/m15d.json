@@ -34,9 +34,9 @@
    "optionRationales": [
     "Correct. New restlessness is an early sign of hypoxia — the brain is the first organ to signal low oxygen.",
     "Correct. Speaking only a few words per breath signals severe airflow obstruction and distress.",
-    "A midline trachea and equal chest expansion are normal and make a pneumothorax unlikely.",
+    "Incorrect. A midline trachea and equal chest expansion are normal and make a pneumothorax unlikely.",
     "Correct. Accessory neck muscle use means the normal relaxed breathing muscles are no longer enough — increased work of breathing that signals severe distress.",
-    "Purulent sputum is an expected, unchanged finding of her known pneumonia and is not a new change.",
+    "Incorrect. Purulent sputum is an expected, unchanged finding of her known pneumonia and is not a new change.",
     "Correct. An SpO₂ of 88% is a drop from yesterday and shows worsening hypoxemia."
    ],
    "rationale": "This item links three pieces of the module. Assessment: new restlessness is an early hypoxia cue, and few-word speech plus sternocleidomastoid use show severe distress and a high work of breathing. Pathophysiology: bronchospasm plus consolidated alveoli worsen the V/Q mismatch, so SpO₂ falls. Findings that are unchanged (sputum from known pneumonia) or normal (midline trachea) do not need immediate action.",
@@ -144,9 +144,9 @@
     "Correct. Albuterol is the rescue bronchodilator; it relaxes bronchiole smooth muscle within minutes.",
     "Correct. Oxygen is titrated to the prescribed target; an SpO₂ of 88% is below the goal.",
     "Correct. Upright positioning lowers the diaphragm and eases lung expansion.",
-    "Restlessness here is a sign of hypoxia. A sedative can depress breathing and hide deterioration.",
+    "Incorrect. Restlessness here is a sign of hypoxia. A sedative can depress breathing and hide deterioration.",
     "Correct. Worsening distress and falling SpO₂ need prompt, structured communication with the provider.",
-    "The systemic corticosteroid treats the airway inflammation driving the attack; holding it would worsen control."
+    "Incorrect. The systemic corticosteroid treats the airway inflammation driving the attack; holding it would worsen control."
    ],
    "rationale": "Acute asthma care follows sit up → O₂ → SABA → steroid → reassess. The nurse connects the cues (restlessness, few-word speech, accessory muscles) to hypoxia, uses the rescue drug (albuterol) rather than a controller or sedative, titrates oxygen to the prescribed target, and escalates with SBAR. Lorazepam treats the symptom while suppressing the drive to breathe, and holding the steroid removes anti-inflammatory therapy.",
    "takeaway": "Restlessness in an asthmatic is hypoxia — bronchodilate, oxygenate, sit up, and report; never sedate.",
@@ -187,7 +187,15 @@
    "focus": "Prioritization",
    "hintContent": "What a \"silent chest\" means, the late signs of hypoxia, and what it means when SpO₂ falls despite more oxygen.",
    "hintStrategy": "Decide whether the client is improving or failing before choosing; then pick the action that gets help fastest.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?",
+    "asthma-copd-pneumonia|Worked case: M.L. Part 2, the night she collapsed"
+   ],
+   "hl": [
+    "Failing: decreased or absent breath sounds (silent chest), slowing and shallow breathing, drowsiness, cyanosis.",
+    "This is not improvement. Call the rapid response team and stay."
+   ]
   },
   {
    "id": "m15d-006",
@@ -387,12 +395,12 @@
     4
    ],
    "optionRationales": [
-    "High-concentration oxygen aimed at 100% in a chronic CO₂ retainer can raise the PaCO₂ further and deepen CO₂ narcosis.",
+    "Incorrect. High-concentration oxygen aimed at 100% in a chronic CO₂ retainer can raise the PaCO₂ further and deepen CO₂ narcosis.",
     "Correct. Oxygen is needed (SpO₂ 86%, PaO₂ 52) but is titrated to 88%–92% for a client who retains CO₂.",
-    "Morphine depresses breathing and would worsen CO₂ retention in a drowsy client.",
+    "Incorrect. Morphine depresses breathing and would worsen CO₂ retention in a drowsy client.",
     "Correct. A SABA plus an anticholinergic relaxes airway smooth muscle during a COPD exacerbation.",
     "Correct. Increasing drowsiness with a PaCO₂ of 72 suggests CO₂ narcosis; LOC and repeat ABGs show whether it is improving.",
-    "Lying flat pushes the abdominal organs against the diaphragm and increases work of breathing."
+    "Incorrect. Lying flat pushes the abdominal organs against the diaphragm and increases work of breathing."
    ],
    "rationale": "The ABG shows acute respiratory acidosis on top of chronic retention (pH 7.28, PaCO₂ 72, elevated HCO₃⁻ from long-standing compensation), and the drowsiness suggests CO₂ narcosis. The plan links oxygen therapy (give it, but titrate to 88%–92%), medications (bronchodilators; avoid respiratory depressants), and monitoring (LOC and repeat ABG). Positioning upright supports the breathing muscles.",
    "takeaway": "COPD exacerbation with CO₂ retention: titrate O₂ to 88%–92%, bronchodilate, keep upright, avoid sedatives, and trend LOC and ABGs.",
@@ -467,10 +475,10 @@
     5
    ],
    "optionRationales": [
-    "Strong pedal pulses reflect peripheral circulation, not airway clearance.",
+    "Incorrect. Strong pedal pulses reflect peripheral circulation, not airway clearance.",
     "Correct. Low IS volumes show shallow breathing that lets alveoli collapse.",
     "Correct. Basilar crackles that do not clear and diminished sounds indicate collapsed or fluid-filled alveoli.",
-    "A well-approximated incision reflects wound healing, not the lungs.",
+    "Incorrect. A well-approximated incision reflects wound healing, not the lungs.",
     "Correct. A low-grade fever with tachypnea and a falling SpO₂ on POD 1–2 is the classic picture of postoperative atelectasis.",
     "Correct. Dehydration thickens secretions, making them harder to clear."
    ],
@@ -577,10 +585,10 @@
    "optionRationales": [
     "Correct. Adequate hydration thins secretions so they can be coughed up; there is no fluid restriction.",
     "Correct. Walking deepens breathing and helps move mucus toward the larger airways.",
-    "Suppressing a productive cough traps infected secretions in the lungs.",
+    "Incorrect. Suppressing a productive cough traps infected secretions in the lungs.",
     "Correct. Humidification keeps secretions moist, and oxygen treats the hypoxemia from consolidated alveoli.",
-    "Lying flat limits lung expansion and lets secretions pool.",
-    "Antihistamines dry and thicken secretions, making them harder to clear."
+    "Incorrect. Lying flat limits lung expansion and lets secretions pool.",
+    "Incorrect. Antihistamines dry and thicken secretions, making them harder to clear."
    ],
    "rationale": "Pneumonia fills alveoli with exudate and produces thick sputum that blocks airways and worsens the V/Q mismatch. Airway-clearance care thins the mucus (fluids, humidified oxygen), moves it (ambulation, coughing, upright position), and never traps it (no scheduled suppressants or antihistamines). Humidified oxygen also addresses the hypoxemia.",
    "takeaway": "Thin it, move it, cough it out — fluids, humidity, and walking; never suppress a productive cough.",
@@ -743,9 +751,9 @@
    ],
    "optionRationales": [
     "Correct. Albuterol is a SABA that relaxes bronchiole smooth muscle within minutes — the rescue drug for a yellow-zone reading.",
-    "Fluticasone is an inhaled corticosteroid that reduces inflammation over days; it is a daily controller.",
-    "Extended-release theophylline is a scheduled controller and does not act quickly.",
-    "The LABA/ICS combination is a daily controller; extra doses are never the answer to a flare.",
+    "Incorrect. Fluticasone is an inhaled corticosteroid that reduces inflammation over days; it is a daily controller.",
+    "Incorrect. Extended-release theophylline is a scheduled controller and does not act quickly.",
+    "Incorrect. The LABA/ICS combination is a daily controller; extra doses are never the answer to a flare.",
     "Correct. Nebulized albuterol is the same rescue SABA in a different form."
    ],
    "rationale": "A reading of 260 L/min is 65% of her personal best — the yellow zone, where the action plan adds quick-relief medicine. Only the SABA (albuterol, by MDI or nebulizer) opens the airways within minutes. Inhaled steroids, LABA/ICS combinations, and theophylline are controllers taken on a schedule.",
@@ -844,10 +852,10 @@
    ],
    "optionRationales": [
     "Correct. Removal is painful; premedicating lets the analgesic take effect.",
-    "Inhaling as the tube comes out can draw air into the pleural space.",
+    "Incorrect. Inhaling as the tube comes out can draw air into the pleural space.",
     "Correct. Holding a breath or bearing down raises intrathoracic pressure so air is not pulled in through the opening.",
     "Correct. An airtight dressing seals the site immediately.",
-    "Clamping is done only when specifically prescribed, not as a routine step.",
+    "Incorrect. Clamping is done only when specifically prescribed, not as a routine step.",
     "Correct. Dyspnea, falling SpO₂, or diminished breath sounds can mean the pneumothorax has recurred."
    ],
    "rationale": "Safe removal protects the pleural seal: premedicate for pain, remove during a held breath or Valsalva, seal the site at once, and watch for signs that air has re-entered the pleural space.",
@@ -921,9 +929,9 @@
     "Correct. Elevation reduces reflux and pooling of secretions that could be aspirated.",
     "Correct. A swallow screen identifies unsafe swallowing before anything is given by mouth.",
     "Correct. Oral care reduces the bacteria that can be aspirated into the lungs.",
-    "Straws deliver fluid quickly and increase aspiration risk with dysphagia.",
+    "Incorrect. Straws deliver fluid quickly and increase aspiration risk with dysphagia.",
     "Correct. Upright positioning with a chin tuck helps protect the airway during swallowing.",
-    "Lying flat after meals increases reflux and aspiration."
+    "Incorrect. Lying flat after meals increases reflux and aspiration."
    ],
    "rationale": "Older adults have a weaker cough and gag reflex, and a stroke adds dysphagia, so aspiration risk is high. Aspirated material and oral bacteria reach the alveoli and cause pneumonia. Prevention connects lifespan changes, airway protection (positioning, swallow screen), and infection control (oral care).",
    "takeaway": "Aspiration prevention: swallow screen first, upright with chin tuck, HOB ≥ 30°, oral care, no straws, no lying flat after meals.",
@@ -1022,10 +1030,10 @@
    "optionRationales": [
     "Correct. Hand placement lets the client feel whether the abdomen, not the chest, is moving.",
     "Correct. The belly rises as the diaphragm descends, shifting work away from the accessory muscles.",
-    "Raising the shoulders uses the accessory muscles the technique is meant to rest.",
-    "Long breath-holds are not part of the technique and increase breathlessness.",
+    "Incorrect. Raising the shoulders uses the accessory muscles the technique is meant to rest.",
+    "Incorrect. Long breath-holds are not part of the technique and increase breathlessness.",
     "Correct. A slow exhale with gentle abdominal tightening helps empty trapped air.",
-    "Forced exhalation collapses small airways in COPD and traps more air."
+    "Incorrect. Forced exhalation collapses small airways in COPD and traps more air."
    ],
    "rationale": "In COPD, damaged airways trap air and the client relies on neck and shoulder muscles. Diaphragmatic breathing moves the work back to the diaphragm, and a slow, gentle exhale (like pursed-lip breathing) keeps small airways open. Forced or breath-holding techniques worsen air trapping.",
    "takeaway": "Diaphragmatic breathing: belly rises on a slow nasal breath in, gentle abdominal squeeze on a slow breath out — never forced.",
@@ -1098,7 +1106,15 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "hintContent": "Respiratory changes of pregnancy, the SpO₂ that needs follow-up in pregnancy, and safe positioning.",
-   "hintStrategy": "Reject any option that lowers oxygen delivery to the fetus or delays team involvement."
+   "hintStrategy": "Reject any option that lowers oxygen delivery to the fetus or delays team involvement.",
+   "guide": [
+    "asthma-copd-pneumonia|How do you treat an asthma attack?",
+    "lifespan-considerations|How do you care for a pregnant client?"
+   ],
+   "hl": [
+    "Keep SpO₂ at 95% or higher, keep her off her back, and check each drug for safety in pregnancy.",
+    "Check every medicine before giving it. Some are not safe in pregnancy."
+   ]
   },
   {
    "id": "m15d-042",
@@ -1135,8 +1151,8 @@
     "Correct. The SpO₂ is below this client's baseline of 91% on the same oxygen flow.",
     "Correct. Using albuterol 5 times since yesterday, compared with about twice weekly, shows worsening airflow.",
     "Correct. More sputum that is thick and green suggests infection triggering an exacerbation.",
-    "A barrel chest is a chronic finding from long-standing air trapping.",
-    "Pursed-lip breathing is a learned, chronic coping technique.",
+    "Incorrect. A barrel chest is a chronic finding from long-standing air trapping.",
+    "Incorrect. Pursed-lip breathing is a learned, chronic coping technique.",
     "Correct. Stopping twice on a short walk shows reduced activity tolerance compared with baseline."
    ],
    "rationale": "An exacerbation is judged against the client's own baseline. The assessment separates chronic COPD findings (barrel chest, clubbing, pursed-lip breathing) from changes: lower SpO₂, more rescue-inhaler use, purulent sputum, and reduced activity tolerance.",
@@ -1156,7 +1172,7 @@
     "oxygen-therapy"
    ],
    "ref": "Module 15 · Oxygenation · Asthma, COPD & Pneumonia",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A 22-year-old client arrives in the emergency department with an acute asthma exacerbation: speaking in phrases, RR 30/min, diffuse wheezes, SpO₂ 89% on room air. The client is lying back on the stretcher. The provider prescribes oxygen, albuterol by nebulizer, and prednisone 50 mg PO. Which action should the nurse take first?",
    "options": [
@@ -1241,8 +1257,8 @@
     "Correct. Pneumococcal vaccination is recommended for people with chronic lung disease.",
     "Correct. Vaccinating household contacts keeps the virus out of the home.",
     "Correct. Hand hygiene and avoiding sick contacts reduce transmission.",
-    "Chronic lung disease is a reason to vaccinate, not a reason to avoid vaccines.",
-    "Influenza vaccination must be repeated every year."
+    "Incorrect. Chronic lung disease is a reason to vaccinate, not a reason to avoid vaccines.",
+    "Incorrect. Influenza vaccination must be repeated every year."
    ],
    "rationale": "Respiratory infections inflame airways and fill alveoli, and in COPD they are a common trigger of exacerbations and hospitalization. Vaccination and infection-control teaching (for the client and household) prevent the infections that tip a client with chronic lung disease into crisis.",
    "takeaway": "COPD: yearly flu vaccine for the client and household, ask about pneumococcal vaccine, and practice hand hygiene.",
@@ -1308,11 +1324,11 @@
     3
    ],
    "optionRationales": [
-    "Checking the AQI and staying in on poor days limits pollution exposure; this is correct.",
+    "Incorrect. Checking the AQI and staying in on poor days limits pollution exposure; this is correct.",
     "Correct. Wood smoke is an airborne irritant that inflames the airways and can trigger an exacerbation.",
-    "A HEPA filter reduces airborne particles; this is correct.",
+    "Incorrect. A HEPA filter reduces airborne particles; this is correct.",
     "Correct. Aerosol chemicals are airborne irritants that can cause bronchospasm and inflammation.",
-    "Keeping smoke out of the home and car reduces irritant exposure; this is correct."
+    "Incorrect. Keeping smoke out of the home and car reduces irritant exposure; this is correct."
    ],
    "rationale": "Airborne irritants trigger an inflammatory response — swelling, mucus, and bronchospasm — in airways already damaged by COPD. Managing air quality means removing smoke (tobacco and wood) and chemical sprays, filtering indoor air, and avoiding poor outdoor air days.",
    "takeaway": "Wood smoke and aerosol sprays are airborne irritants — teach clients with COPD to avoid them.",

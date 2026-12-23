@@ -1,0 +1,384 @@
+[
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "When thinking skills break down",
+   "field": "bullets",
+   "value": "<b>Signs of poor attention:</b> loses track of a short question, turns to every noise, or cannot finish counting backward."
+  },
+  "why": "x1-022 tests this; no examples were given."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "When thinking skills break down",
+   "field": "bullets",
+   "value": "<b>Circumstantiality:</b> gives long, extra detail but does reach the answer. <b>Tangentiality:</b> wanders off and never returns to the point."
+  },
+  "why": "final-229 tests this; it was not taught here."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "When thinking skills break down",
+   "field": "bullets",
+   "value": "<b>Loose associations:</b> jumps between ideas that do not connect. <b>Poverty of speech:</b> says very little."
+  },
+  "why": "These are the other options in final-229."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "Speaking, understanding, and moving",
+   "field": "bullets",
+   "value": "<b>Helping with apraxia:</b> show the movement, give short cues, or start it with the client’s hand. Do not take over."
+  },
+  "why": "x1-023 tests this."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "Speaking, understanding, and moving",
+   "field": "bullets",
+   "value": "<b>Understands but cannot speak?</b> Offer a picture board and ask yes-or-no questions."
+  },
+  "why": "x1-008 tests this."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "How do you set a baseline?",
+   "field": "bullets",
+   "value": "For a child, use tasks that fit the age. Talk with the child, and ask the parent about history."
+  },
+  "why": "x1-017 tests this; it was not taught."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "What do screening tools tell you?",
+   "field": "bullets",
+   "value": "Client in pain, upset, or tearful? Pause. Treat the pain or respond to the feeling, then go on or repeat the screen later."
+  },
+  "why": "x1-003 and x1-007 test this."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "What do screening tools tell you?",
+   "field": "bullets",
+   "value": "Client uses another language? Get a qualified medical interpreter. Do not use family, and never a child."
+  },
+  "why": "x1-010 tests this."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "What do screening tools tell you?",
+   "field": "bullets",
+   "value": "Chart the tool, time, setting, any help you gave, and any limits, such as missing hearing aids."
+  },
+  "why": "x1-020 tests this; it was not taught."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "Sudden change: what comes first?",
+   "field": "bullets",
+   "value": "New confusion with sweating or shaking in a client on insulin? Check blood glucose right away."
+  },
+  "why": "x1-009 tests this; glucose was not mentioned."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "Sudden change: what comes first?",
+   "field": "bullets",
+   "value": "New unsteady walking? Keep the client in bed and do a focused neuro exam before you offer a walker."
+  },
+  "why": "x1-004 tests this."
+ },
+ {
+  "lesson": "m23/cognition-assessment",
+  "append": {
+   "section": "How do you support strengths?",
+   "field": "bullets",
+   "value": "If an AP reports a new change in thinking, go assess the client yourself."
+  },
+  "why": "x1-002 tests this."
+ },
+ {
+  "id": "m23-u6-001",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case."
+ },
+ {
+  "id": "m23-u6-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats the worked case."
+ },
+ {
+  "id": "m23-x1-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact."
+ },
+ {
+  "id": "m23-x1-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the taught first checks."
+ },
+ {
+  "id": "m23-u6-002",
+  "set": {
+   "hl": [
+    "Motor and executive function: how we plan, organize, and carry out actions.",
+    "Cannot sequence medication tasks",
+    "Check if self-managing medicines is safe."
+   ]
+  },
+  "why": "Adds the exact match in the table."
+ },
+ {
+  "id": "m23-u6-003",
+  "set": {
+   "hl": [
+    "Hearing aids or glasses missing or not working.",
+    "The client’s language and how well they speak the test language.",
+    "Education and cultural background.",
+    "Pain, fatigue, or medication effects."
+   ]
+  },
+  "why": "Covers every correct option."
+ },
+ {
+  "id": "m23-u6-016",
+  "set": {
+   "guide": [
+    "cognition-assessment|What do screening tools tell you?",
+    "cognition-assessment|Common traps"
+   ],
+   "hl": [
+    "Hearing aids or glasses missing or not working.",
+    "Fix the hearing aids, then retest."
+   ]
+  },
+  "why": "Opens the rule instead of the sample question."
+ },
+ {
+  "id": "m23-x1-002",
+  "set": {
+   "hl": [
+    "If an AP reports a new change in thinking, go assess the client yourself.",
+    "RN keeps: assessing, interpreting changes, teaching, and evaluating."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m23-x1-003",
+  "set": {
+   "hl": [
+    "Pain, fatigue, or medication effects.",
+    "Client in pain, upset, or tearful? Pause."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m23-x1-004",
+  "set": {
+   "guide": [
+    "cognition-assessment|Sudden change: what comes first?",
+    "cognition-assessment|Speaking, understanding, and moving"
+   ],
+   "hl": [
+    "New unsteady walking? Keep the client in bed and do a focused neuro exam before you offer a walker.",
+    "Assess fall risk and any new neurologic change."
+   ]
+  },
+  "why": "Highlights the priority."
+ },
+ {
+  "id": "m23-x1-005",
+  "set": {
+   "guide": [
+    "cognition-assessment|Sudden change: what comes first?",
+    "cognition-assessment|How do you set a baseline?"
+   ],
+   "hl": [
+    "A quiet, sleepy change matters as much as agitation.",
+    "New confusion, drowsiness, or inattention may be a medical emergency, so assess the body first."
+   ]
+  },
+  "why": "Opens the urgent change section first."
+ },
+ {
+  "id": "m23-x1-007",
+  "set": {
+   "guide": [
+    "cognition-assessment|What do screening tools tell you?",
+    "cognition-assessment|How does memory work?"
+   ],
+   "hl": [
+    "Client in pain, upset, or tearful? Pause.",
+    "Asking the same question again and again can upset a client and make results worse."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m23-x1-008",
+  "set": {
+   "hl": [
+    "Offer a picture board and ask yes-or-no questions.",
+    "A client who cannot speak may still follow directions and point to a picture board."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m23-x1-009",
+  "set": {
+   "guide": [
+    "cognition-assessment|Sudden change: what comes first?"
+   ],
+   "hl": [
+    "New confusion with sweating or shaking in a client on insulin? Check blood glucose right away."
+   ]
+  },
+  "why": "The old highlights never mentioned glucose."
+ },
+ {
+  "id": "m23-x1-010",
+  "set": {
+   "hl": [
+    "Get a qualified medical interpreter.",
+    "The client’s language and how well they speak the test language."
+   ]
+  },
+  "why": "The old highlights never mentioned language."
+ },
+ {
+  "id": "m23-x1-011",
+  "set": {
+   "hl": [
+    "These layers can fail separately.",
+    "A client may recall childhood clearly but forget this morning’s teaching."
+   ]
+  },
+  "why": "Highlights the deciding line."
+ },
+ {
+  "id": "m23-x1-014",
+  "set": {
+   "hl": [
+    "Use the official tool and follow its exact steps."
+   ]
+  },
+  "why": "Highlights only the broken rule."
+ },
+ {
+  "id": "m23-x1-015",
+  "set": {
+   "guide": [
+    "cognition-assessment|What do screening tools tell you?",
+    "cognition-assessment|Common traps"
+   ],
+   "hl": [
+    "Hearing aids or glasses missing or not working.",
+    "A client who says “What?” may simply not hear."
+   ]
+  },
+  "why": "Highlights the hearing cause."
+ },
+ {
+  "id": "m23-x1-016",
+  "set": {
+   "guide": [
+    "cognition-assessment|What is cognition?",
+    "cognition-assessment|When thinking skills break down"
+   ],
+   "hl": [
+    "Attention and executive function",
+    "Executive function is controlled by the frontal cortex.",
+    "Poor judgment and decisions"
+   ]
+  },
+  "why": "Highlights judgment, the failed skill."
+ },
+ {
+  "id": "m23-x1-017",
+  "set": {
+   "guide": [
+    "cognition-assessment|How do you set a baseline?"
+   ],
+   "hl": [
+    "For a child, use tasks that fit the age. Talk with the child, and ask the parent about history."
+   ]
+  },
+  "why": "The old highlights were about delirium history."
+ },
+ {
+  "id": "m23-x1-020",
+  "set": {
+   "hl": [
+    "Chart the tool, time, setting, any help you gave, and any limits, such as missing hearing aids."
+   ]
+  },
+  "why": "Highlights what to chart."
+ },
+ {
+  "id": "m23-x1-022",
+  "set": {
+   "guide": [
+    "cognition-assessment|When thinking skills break down"
+   ],
+   "hl": [
+    "Signs of poor attention: loses track of a short question, turns to every noise, or cannot finish counting backward."
+   ]
+  },
+  "why": "Opens the attention section."
+ },
+ {
+  "id": "m23-x1-023",
+  "set": {
+   "hl": [
+    "Helping with apraxia: show the movement, give short cues, or start it with the client’s hand.",
+    "That client needs cues and supervision, not a pep talk to “try harder.”"
+   ]
+  },
+  "why": "Highlights each correct action."
+ },
+ {
+  "id": "m23-x1-024",
+  "set": {
+   "hl": [
+    "A screening score flags a concern; it does not name the cause or prove the client is safe.",
+    "Hearing aids or glasses missing or not working.",
+    "Pain, fatigue, or medication effects."
+   ]
+  },
+  "why": "Covers each correct statement."
+ },
+ {
+  "id": "nur111-final-229",
+  "set": {
+   "guide": [
+    "cognition-assessment|When thinking skills break down"
+   ],
+   "hl": [
+    "Circumstantiality: gives long, extra detail but does reach the answer.",
+    "Tangentiality: wanders off and never returns to the point."
+   ]
+  },
+  "why": "The old highlights did not define either term."
+ }
+]

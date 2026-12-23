@@ -1,0 +1,90 @@
+{
+ "center": "Infection cues, stages, and sepsis",
+ "note": "Infection can stay local, spread through the body, or trigger sepsis that damages organs.",
+ "branches": [
+  {
+   "title": "Local or whole-body cues",
+   "link": "shows as",
+   "kind": "sign",
+   "points": [
+    "Local: redness, heat, swelling, pain at one site",
+    "Whole body: fever, chills, fast pulse, fatigue",
+    "Darker skin: feel for warmth and firmness",
+    "Red streaks or chills: infection is spreading"
+   ]
+  },
+  {
+   "title": "Stages of infection",
+   "link": "moves through",
+   "kind": "concept",
+   "points": [
+    "Incubation: no symptoms yet",
+    "Prodromal: vague aches, already spreading; stay home",
+    "Illness: specific signs at their peak",
+    "Convalescent: slow recovery; finish the antibiotic"
+   ]
+  },
+  {
+   "title": "Labs and cultures",
+   "link": "is confirmed by",
+   "kind": "test",
+   "points": [
+    "More neutrophils and bands: acute bacterial infection",
+    "More lymphocytes: viral; more eosinophils: parasites or allergy",
+    "Cultures before the first antibiotic, two sites",
+    "Lactate above 2 mmol/L: poor perfusion"
+   ]
+  },
+  {
+   "title": "Spot sepsis early",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "New confusion, breathing 22 or more, systolic 100 or less",
+    "Temperature above 38°C or below 36°C",
+    "Urine under 0.5 mL/kg/hr",
+    "Older adults may have no fever at all"
+   ]
+  },
+  {
+   "title": "First-hour sepsis care",
+   "link": "is treated by",
+   "kind": "action",
+   "points": [
+    "Call rapid response: situation first, say sepsis",
+    "Cultures and lactate, then antibiotic within 1 hour",
+    "Fluids, often 30 mL/kg; recheck after each bolus",
+    "MAP still under 65: norepinephrine by pump"
+   ]
+  },
+  {
+   "title": "Fever care and teaching",
+   "link": "is supported by",
+   "kind": "teach",
+   "points": [
+    "Shivering: light blanket. Sweating: dry linens, fluids",
+    "No aspirin for children or teens",
+    "Under 3 months, 38°C or higher: seen now",
+    "After sepsis: tired for months; report new infection early"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Whole-body cues plus organ changes suggest sepsis"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "In shock, never delay the antibiotic for a hard draw"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Escalate first; bedside comfort tasks come after"
+  }
+ ],
+ "nclex": "New confusion with fast breathing or low BP in a client with infection is sepsis until proven otherwise. Escalate first."
+}

@@ -1,0 +1,89 @@
+{
+ "center": "End-of-life care",
+ "note": "When cure is no longer the goal, comfort, dignity, and the client’s wishes guide every step.",
+ "branches": [
+  {
+   "title": "Palliative or hospice",
+   "link": "is delivered through",
+   "kind": "concept",
+   "points": [
+    "Palliative: any stage, alongside treatment",
+    "Hospice: likely 6 months or less, comfort focus",
+    "A client can leave hospice and return",
+    "Children on Medicaid can get both"
+   ]
+  },
+  {
+   "title": "Expected changes",
+   "link": "brings",
+   "kind": "sign",
+   "points": [
+    "Cool, blotchy hands, feet, and knees",
+    "Breathing with pauses; gurgling sounds",
+    "Low intake, dark urine, falling blood pressure",
+    "Hearing may last, so keep talking"
+   ]
+  },
+  {
+   "title": "Ease symptoms",
+   "link": "puts first",
+   "kind": "action",
+   "points": [
+    "Morphine for pain and air hunger",
+    "Scheduled dose, breakthrough dose, and laxative",
+    "Gurgling: turn to side, no deep suction",
+    "Dry mouth: mouth care, not IV fluids"
+   ]
+  },
+  {
+   "title": "Restless client",
+   "link": "must check for",
+   "kind": "danger",
+   "points": [
+    "Look for pain, full bladder, constipation, low oxygen",
+    "Medicine if still unsafe after checking",
+    "Avoid wrist restraints"
+   ]
+  },
+  {
+   "title": "Wishes and the law",
+   "link": "must follow",
+   "kind": "danger",
+   "points": [
+    "No DNR order means start CPR",
+    "DNR means no CPR, not no care",
+    "Stopping refused treatment is allowed",
+    "Never give a lethal dose"
+   ]
+  },
+  {
+   "title": "Family and after death",
+   "link": "ends with",
+   "kind": "teach",
+   "points": [
+    "Encourage goodbyes; include teens in talks",
+    "Give private time and honor customs",
+    "Injury death: leave tubes, call medical examiner",
+    "Body flat, pillow under head, eyes closed"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Restlessness can be a problem you can fix"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "Comfort care goes on with a DNR"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Knowing what is normal lowers fear"
+  }
+ ],
+ "nclex": "Relieve suffering, look for a fixable cause, honor the client’s wishes, and tell the family the truth."
+}

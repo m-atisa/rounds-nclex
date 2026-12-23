@@ -138,7 +138,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "dressings-drains-npwt|Wet-to-moist: why saline gauze heals",
+    "dressings-drains-npwt|Removing the old dressing without harm"
+   ],
+   "hl": [
+    "Moisten it with sterile saline before removal, and tell the provider. More frequent changes may be needed.",
+    "Moisten any stuck gauze with sterile saline."
+   ]
   },
   {
    "id": "m21-ddn-005",
@@ -243,7 +251,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -734,14 +742,14 @@
    "stem": "A client is 8 hours post-op after a total knee replacement with a Hemovac drain. The drain collected 60 mL in the first 6 hours. In the last hour it collected 200 mL of bright red drainage. The client’s pulse has risen from 84 to 112. Which action should the nurse take first?",
    "options": [
     "Empty the drain and recompress it so suction continues",
-    "Notify the surgeon right away about the drainage and the pulse change",
+    "Recheck the drain in 1 hour to see whether the bleeding slows",
     "Check the client’s blood pressure, dressing, and mental status",
     "Document the drain output on the intake and output record"
    ],
    "answer": 2,
    "optionRationales": [
     "Incorrect. Emptying is part of routine drain care, but it does nothing for a client who may be bleeding and could add more suction.",
-    "Incorrect. The surgeon must be called quickly. A brief assessment of blood pressure and mental status first gives the surgeon what is needed to act.",
+    "Incorrect. Waiting an hour is unsafe. A sudden rise in bright red output with a rising pulse suggests active bleeding now.",
     "Correct. A sudden rise in bright red output with a rising pulse suggests hemorrhage. A quick check of blood pressure, the dressing, and mental status comes first, then an urgent call.",
     "Incorrect. The output must be recorded, but charting before assessing a possible hemorrhage delays care."
    ],
@@ -1129,7 +1137,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "dressings-drains-npwt|Negative pressure wound therapy: run it safely"
+   ],
+   "hl": [
+    "A working dressing looks firm and collapsed, like a raisin.",
+    "compare the pump’s pressure and mode with the order every shift.",
+    "a soft, puffy dressing or a hissing sound means a leak.",
+    "Never run it under the client, because it can cause a pressure injury."
+   ]
   },
   {
    "id": "m21-ddn-034",
@@ -1261,9 +1278,15 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "dressings-drains-npwt|Negative pressure wound therapy: run it safely"
+   ],
+   "hl": [
+    "untreated bone infection, black dead tissue (eschar), cancer in the wound, an unexplored fistula, or exposed vessels or organs."
+   ]
   },
   {
    "id": "m21-ddn-038",
@@ -1336,7 +1359,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "guide": [
+    "dressings-drains-npwt|Pressure injury wound care and documentation"
+   ],
+   "hl": [
+    "very 2 hours in bed and every 1 hour in a chair. Teach weight shifts every 15 minutes.",
+    "Avoid cornstarch and powder.",
+    "Do not massage bony prominences. Keep the head of the bed at 30° or lower when you can."
+   ]
   },
   {
    "id": "m21-ddn-040",
@@ -1438,7 +1469,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "dressings-drains-npwt|Worked case: an open abdominal wound with a JP",
+    "dressings-drains-npwt|Reading drain output: what to report",
+    "dressings-drains-npwt|Securing dressings: tape edges and Montgomery straps"
+   ],
+   "hl": [
+    "the bulb stays flat, output is lighter and smaller, pain is 3 out of 10, and the packing is still moist at the next check.",
+    "The amount goes down day by day."
+   ]
   }
  ]
 }

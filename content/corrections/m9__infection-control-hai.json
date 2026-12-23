@@ -1,0 +1,126 @@
+[
+ {
+  "lesson": "m9/infection-control-hai",
+  "append": {
+   "section": "Devices and procedures: the four big HAIs",
+   "field": "bullets",
+   "value": "<b>What does not prevent CLABSI:</b> replacing central lines on a routine schedule, or putting antibiotic ointment on most insertion sites."
+  },
+  "why": "Q004 tests this; not taught"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "append": {
+   "section": "Devices and procedures: the four big HAIs",
+   "field": "bullets",
+   "value": "<b>What raises VAP risk:</b> lying flat, even for turning, and putting saline down the tube before suctioning. Both can wash germs into the lungs."
+  },
+  "why": "Q005 tests this; not taught"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "find": "Examples are measles (rubeola), varicella (including disseminated zoster), and TB.",
+  "replace": "Examples are measles (rubeola), varicella (including disseminated zoster), and TB. Chickenpox and disseminated zoster lesions also spread by touch, so add a gown and gloves.",
+  "why": "Q017 needs contact plus airborne for disseminated zoster"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "append": {
+   "section": "Sterile technique: the details that trip students",
+   "field": "bullets",
+   "value": "<b>Unattended field:</b> a sterile field that is left alone or out of view is unsterile, even if it looks untouched. Discard it and set up a new one."
+  },
+  "why": "Q042 and Q034 test this; line was missing"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "append": {
+   "section": "Sterile technique: the details that trip students",
+   "field": "bullets",
+   "value": "<b>Off the field:</b> an item that rolls or falls past the edge is unsterile and never goes back on."
+  },
+  "why": "Q034 tests this; line was missing"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "append": {
+   "section": "History, oversight, and staff safety",
+   "field": "bullets",
+   "value": "<b>After a needlestick:</b> first wash the site with soap and water. Then report it at once, because source testing and HIV medicine should start within hours."
+  },
+  "why": "Q039 asks the first action; lesson gave only the risk numbers"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "append": {
+   "section": "History, oversight, and staff safety",
+   "field": "bullets",
+   "value": "<b>Inhalation anthrax clue:</b> fever, chest pain, and a wide mediastinum on x-ray in several people from one place. It does not spread from person to person, so standard precautions fit."
+  },
+  "why": "Q040 depends on this recognition"
+ },
+ {
+  "id": "m9-hai-042",
+  "set": {
+   "guide": [
+    "infection-control-hai|Sterile technique: the details that trip students"
+   ],
+   "hl": [
+    "a sterile field that is left alone or out of view is unsterile, even if it looks untouched"
+   ]
+  },
+  "why": "point to the deciding line"
+ },
+ {
+  "id": "m9-hai-034",
+  "set": {
+   "guide": [
+    "infection-control-hai|Sterile technique: the details that trip students"
+   ],
+   "hl": [
+    "a wet drape wicks germs up from below",
+    "an item that rolls or falls past the edge is unsterile and never goes back on"
+   ]
+  },
+  "why": "point to both deciding lines"
+ },
+ {
+  "id": "m9-hai-039",
+  "set": {
+   "guide": [
+    "infection-control-hai|History, oversight, and staff safety"
+   ],
+   "hl": [
+    "first wash the site with soap and water. Then report it at once"
+   ]
+  },
+  "why": "point to the first action"
+ },
+ {
+  "id": "m9-hai-040",
+  "set": {
+   "guide": [
+    "infection-control-hai|History, oversight, and staff safety"
+   ],
+   "hl": [
+    "fever, chest pain, and a wide mediastinum on x-ray in several people from one place",
+    "Report a cluster of unusual illness at once"
+   ]
+  },
+  "why": "point to the recognition cue and action"
+ },
+ {
+  "id": "m9-hai-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies two sterile-field rules; one step"
+ },
+ {
+  "id": "m9-hai-004",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "recall and apply a bundle; no competing cues"
+ }
+]

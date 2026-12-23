@@ -1,0 +1,94 @@
+[
+ {
+  "lesson": "m21/wound-healing-complications",
+  "append": {
+   "section": "How do you spot hidden bleeding?",
+   "field": "bullets",
+   "value": "<b>After neck surgery</b>, trapped blood can press on the airway. Check behind the neck for blood. Noisy breathing, a tight feeling, or trouble swallowing means call for help now."
+  },
+  "why": "High-risk bleeding site used in m21f-034; the lesson did not teach the airway danger."
+ },
+ {
+  "lesson": "m21/wound-healing-complications",
+  "append": {
+   "section": "Wound infection: what are the signs?",
+   "field": "bullets",
+   "value": "<b>Infection spreading to the body (sepsis):</b> new confusion, fast pulse, fast breathing, and low blood pressure. This is an emergency."
+  },
+  "why": "Missing red flag for wound infection."
+ },
+ {
+  "id": "m21f-003",
+  "set": {
+   "guide": [
+    "wound-healing-complications|Wound infection: what are the signs?",
+    "wound-healing-complications|Hemorrhage: when and why does it bleed?"
+   ],
+   "hl": [
+    "Infection is a wound getting worse around POD 3–5, with more pain, spreading redness, pus, fever, and a rising WBC.",
+    "Clients with high glucose, poor nutrition, or smoking also need a close watch."
+   ]
+  },
+  "why": "Guide opened treatment; recognizing infection decides."
+ },
+ {
+  "id": "m21f-007",
+  "set": {
+   "guide": [
+    "wound-healing-complications|How do you spot hidden bleeding?",
+    "wound-healing-complications|Hemorrhage: when and why does it bleed?"
+   ],
+   "hl": [
+    "Restlessness and a rising heart rate are early cues of bleeding; falling blood pressure is a late sign.",
+    "Stay with the client and notify the surgeon promptly."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21f-008",
+  "set": {
+   "guide": [
+    "wound-healing-complications|Dehiscence: what if the wound reopens?",
+    "wound-healing-complications|Evisceration: what do you do first?"
+   ],
+   "hl": [
+    "Place the client in low Fowler's with the knees bent. This relaxes the belly muscles and takes tension off the wound.",
+    "edges partly apart."
+   ]
+  },
+  "why": "Guide opened evisceration; no organs are visible."
+ },
+ {
+  "id": "m21-x5-082",
+  "set": {
+   "guide": [
+    "wound-healing-complications|Dehiscence: what if the wound reopens?"
+   ],
+   "hl": [
+    "Place the client in low Fowler's with the knees bent. This relaxes the belly muscles and takes tension off the wound."
+   ]
+  },
+  "why": "Guide opened evisceration; no organs are visible."
+ },
+ {
+  "id": "nur111-final-209",
+  "set": {
+   "guide": [
+    "wound-healing-complications|Wound infection: what are the signs?"
+   ],
+   "hl": [
+    "pain that grows, redness that spreads, and drainage that turns to pus.",
+    "Signs of infection are more pain, redness, drainage, odor, fever, and a rising WBC."
+   ]
+  },
+  "why": "Guide opened treatment; signs of infection decide."
+ },
+ {
+  "id": "m21f-043",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught list."
+ }
+]

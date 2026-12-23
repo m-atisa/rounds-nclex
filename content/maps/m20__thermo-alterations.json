@@ -1,0 +1,90 @@
+{
+  "center": "Too hot or too cold",
+  "note": "Find the cause and check the brain. Then cool fast, or warm the trunk first.",
+  "branches": [
+    {
+      "title": "Fever or overheating?",
+      "link": "starts by asking",
+      "kind": "concept",
+      "points": [
+        "Fever: thermostat set higher by infection",
+        "Overheating: thermostat normal, heat wins",
+        "Fever medicine helps only fever",
+        "Overheating needs physical cooling"
+      ]
+    },
+    {
+      "title": "Heat exhaustion or stroke?",
+      "link": "is sorted by",
+      "kind": "sign",
+      "points": [
+        "Exhaustion: sweaty, dizzy, thinking stays clear",
+        "Stroke: confusion, seizure, or coma",
+        "Stroke is usually above 40°C (104°F)",
+        "Sweating does not rule out stroke"
+      ]
+    },
+    {
+      "title": "Cool heat stroke fast",
+      "link": "is treated by",
+      "kind": "action",
+      "points": [
+        "Ice-water tub, or ice at neck, armpits, groin",
+        "Core probe: rectal or esophageal",
+        "Stop near 38.9°C (102°F)",
+        "Nothing by mouth if confused"
+      ]
+    },
+    {
+      "title": "Surgery heat crisis",
+      "link": "can strike as",
+      "kind": "danger",
+      "points": [
+        "Malignant hyperthermia: inherited; set off by anesthesia",
+        "First signs: rising exhaled CO2, stiff jaw, fast pulse",
+        "Stop the gas; call for help",
+        "Give dantrolene; watch potassium"
+      ]
+    },
+    {
+      "title": "Warm the cold client",
+      "link": "is reversed by",
+      "kind": "action",
+      "points": [
+        "Remove wet clothes; keep flat; move gently",
+        "Warm trunk first, never limbs first",
+        "No shivering plus drowsy means worse",
+        "Frostbite: 37 to 39°C water; never rub"
+      ]
+    },
+    {
+      "title": "Teach families",
+      "link": "is prevented by",
+      "kind": "teach",
+      "points": [
+        "Under 3 months: 38°C needs care now",
+        "Sip fluids often; watch wet diapers",
+        "No aspirin, alcohol rubs, or cold baths",
+        "Check the back seat; call 911"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": 1,
+      "to": 2,
+      "label": "Confusion after heat means cool right now"
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "label": "Here too, fever medicine does not help"
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "label": "In both, brain changes mean danger"
+    }
+  ],
+  "nclex": "In heat stroke, cooling comes first. In hypothermia, stop heat loss, handle gently, and warm the trunk. Aides measure; the nurse decides."
+}

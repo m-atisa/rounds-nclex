@@ -1,0 +1,354 @@
+[
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "Who on the team owns which problem?",
+   "field": "bullets",
+   "value": "Owning a problem does not mean waiting. If a mask leaks and oxygen falls, reseat it and assess the client yourself while someone calls the respiratory therapist."
+  },
+  "why": "x1-023 tests this; the lesson only matched problems to roles."
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "Who on the team owns which problem?",
+   "field": "bullets",
+   "value": "Herbs and supplements can interact with drugs. Ginkgo may raise bleeding risk with warfarin. Ask the pharmacist and provider before the client starts one."
+  },
+  "why": "x1-013 tests this; it was not taught."
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "What can the RN hand off?",
+   "field": "bullets",
+   "value": "When an aide reports a change, thank them and go assess the client yourself first. Then call the provider or the expert."
+  },
+  "why": "Five items test this order (x1-002, 020, 025, pro-010, x1-014)."
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "What can the RN hand off?",
+   "field": "bullets",
+   "value": "A new symptom makes a client unstable, even if the task is routine. Example: lip tingling after thyroid surgery may mean low calcium."
+  },
+  "why": "x1-001 tests this."
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "What can the RN hand off?",
+   "field": "bullets",
+   "value": "If an aide has never done a task, do it yourself now and arrange training before you delegate it."
+  },
+  "why": "x1-010 tests this."
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "What can the RN hand off?",
+   "field": "bullets",
+   "value": "The first 15 minutes of a blood transfusion stay with the RN."
+  },
+  "why": "pro-003 tests this."
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "append": {
+   "section": "Team care outside the hospital",
+   "field": "bullets",
+   "value": "The plan for heart failure is working when weight falls, the lungs clear, and the client can name low-sodium foods."
+  },
+  "why": "pro-011 tests this; it was only in a self-check."
+ },
+ {
+  "id": "m37-pro-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m37-pro-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches the taught case."
+ },
+ {
+  "id": "m37-x1-008",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one scope rule."
+ },
+ {
+  "id": "m37-x1-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the taught five rights."
+ },
+ {
+  "id": "m37-pro-003",
+  "set": {
+   "hl": [
+    "Delegate tasks, never the nursing process",
+    "Right circumstance: the client is stable and predictable.",
+    "The first 15 minutes of a blood transfusion stay with the RN."
+   ]
+  },
+  "why": "Adds the transfusion rule."
+ },
+ {
+  "id": "m37-pro-010",
+  "set": {
+   "guide": [
+    "nurse-collaborator|What can the RN hand off?",
+    "nurse-collaborator|How the NCLEX tests this"
+   ],
+   "hl": [
+    "When an aide reports a change, thank them and go assess the client yourself first.",
+    "If an option said “assess breathing,” that would come first."
+   ]
+  },
+  "why": "Highlights why assessment comes first."
+ },
+ {
+  "id": "m37-pro-011",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Team care outside the hospital"
+   ],
+   "hl": [
+    "The plan for heart failure is working when weight falls, the lungs clear, and the client can name low-sodium foods."
+   ]
+  },
+  "why": "Highlights the outcome cues."
+ },
+ {
+  "id": "m37-pro-012",
+  "set": {
+   "hl": [
+    "Work within your scope; act as team member or leader as fits; ask for help; clarify roles; use others’ input",
+    "Follow best practices to lower risk during handoffs"
+   ]
+  },
+  "why": "Highlights the skills themselves."
+ },
+ {
+  "id": "m37-pro-014",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Worked case: Mr. Hainsley goes home (Example A)",
+    "nurse-collaborator|Team care outside the hospital"
+   ],
+   "hl": [
+    "They meet with Mr. Hainsley and his spouse.",
+    "The case manager sets up home health, and the PT does a home-safety check."
+   ]
+  },
+  "why": "Opens the matching worked case."
+ },
+ {
+  "id": "m37-x1-001",
+  "set": {
+   "hl": [
+    "A new symptom makes a client unstable, even if the task is routine. Example: lip tingling after thyroid surgery may mean low calcium.",
+    "Right circumstance: the client is stable and predictable."
+   ]
+  },
+  "why": "Adds the deciding cue."
+ },
+ {
+  "id": "m37-x1-002",
+  "set": {
+   "guide": [
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "When an aide reports a change, thank them and go assess the client yourself first."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m37-x1-005",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Common traps: look-alike roles and ideas",
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "“Arrange home health” vs. “can’t afford”",
+    "Can’t afford, caregiver strain, abuse"
+   ]
+  },
+  "why": "The old guide opened community settings."
+ },
+ {
+  "id": "m37-x1-007",
+  "set": {
+   "hl": [
+    "Work within scope, ask for help, clarify roles",
+    "working within her scope and asking for help when needed."
+   ]
+  },
+  "why": "Highlights the skill."
+ },
+ {
+  "id": "m37-x1-010",
+  "set": {
+   "hl": [
+    "Right person: the worker is competent and allowed by policy.",
+    "If an aide has never done a task, do it yourself now and arrange training before you delegate it."
+   ]
+  },
+  "why": "Highlights the deciding right."
+ },
+ {
+  "id": "m37-x1-011",
+  "set": {
+   "hl": [
+    "Right directions: what, when, and what to report.",
+    "Tell me right away if he is dizzy or his pulse is over 110."
+   ]
+  },
+  "why": "Highlights the deciding right."
+ },
+ {
+  "id": "m37-x1-013",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "Ginkgo may raise bleeding risk with warfarin. Ask the pharmacist and provider before the client starts one."
+   ]
+  },
+  "why": "Opens the section that now teaches it."
+ },
+ {
+  "id": "m37-x1-014",
+  "set": {
+   "guide": [
+    "nurse-collaborator|How the NCLEX tests this",
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "coughing and a wet voice with water after a stroke signal aspiration",
+    "If an option said “assess breathing,” that would come first."
+   ]
+  },
+  "why": "Trims to the deciding lines."
+ },
+ {
+  "id": "m37-x1-015",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Team care outside the hospital",
+    "nurse-collaborator|What does the profession expect of you?"
+   ],
+   "hl": [
+    "Team: nurses, teachers, school administrators, counselors",
+    "Set mutually agreed-on goals."
+   ]
+  },
+  "why": "The old highlight was about nursing school education."
+ },
+ {
+  "id": "m37-x1-016",
+  "set": {
+   "hl": [
+    "Speech and swallowing",
+    "Daily tasks, adaptive devices",
+    "Mobility, gait, strength, pain",
+    "They also avoid doing the same work twice."
+   ]
+  },
+  "why": "Covers each discipline’s goal."
+ },
+ {
+  "id": "m37-x1-020",
+  "set": {
+   "hl": [
+    "Right supervision: check the result and reassess the client yourself.",
+    "When an aide reports a change, thank them and go assess the client yourself first."
+   ]
+  },
+  "why": "Highlights the deciding right."
+ },
+ {
+  "id": "m37-x1-021",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Common traps: look-alike roles and ideas",
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "Coordinates services vs. coping, money, protection",
+    "Coordinates care across settings"
+   ]
+  },
+  "why": "Opens the case manager and social worker comparison."
+ },
+ {
+  "id": "m37-x1-023",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "If a mask leaks and oxygen falls, reseat it and assess the client yourself while someone calls the respiratory therapist."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m37-x1-024",
+  "set": {
+   "hl": [
+    "Delegation hands a task to a competent person, but the RN still owns the outcome.",
+    "Assignment gives care to staff whose own scope covers it."
+   ]
+  },
+  "why": "Highlights the comparison."
+ },
+ {
+  "id": "m37-x1-025",
+  "set": {
+   "guide": [
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "When an aide reports a change, thank them and go assess the client yourself first."
+   ]
+  },
+  "why": "Opens the delegation section."
+ },
+ {
+  "id": "m37-x1-028",
+  "set": {
+   "guide": [
+    "nurse-collaborator|Worked case: Mr. Hainsley goes home (Example A)",
+    "nurse-collaborator|Team care outside the hospital"
+   ],
+   "hl": [
+    "The case manager sets up home health, and the PT does a home-safety check.",
+    "Money and resource problems belong to social work, not the nurse alone."
+   ]
+  },
+  "why": "Opens the matching worked case."
+ },
+ {
+  "id": "m37-x1-088",
+  "set": {
+   "hl": [
+    "Is the nurse describing something (K), doing something (S), or valuing something (A)?",
+    "Accept that care transitions are risky"
+   ]
+  },
+  "why": "Highlights the attitude itself."
+ }
+]

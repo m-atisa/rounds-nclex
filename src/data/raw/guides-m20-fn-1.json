@@ -42,7 +42,7 @@
     },
     {
      "term": "Normothermia",
-     "def": "Normal body temperature: heat made equals heat lost. Course range 36.0–38.5 °C; traditional value 37 °C (98.6 °F)."
+     "def": "Normal body temperature: heat made equals heat lost. Traditional value 37 °C (98.6 °F). Your course lists 36.0–38.5 °C, but 38.0 °C or higher is a fever on the NCLEX."
     },
     {
      "term": "Hypothalamus (preoptic area)",
@@ -348,8 +348,8 @@
        ],
        [
         "Normothermia",
-        "36.0 to 38.5 (course)",
-        "96.8 to 101.3",
+        "36.0 to 37.9 (course lists up to 38.5)",
+        "96.8 to 100.3",
         "Heat made equals heat lost."
        ],
        [
@@ -376,7 +376,13 @@
      "check": {
       "q": "A client found outdoors has a core temperature of 30 °C. He has stopped shivering. Is that a good sign?",
       "a": "No. At 30 °C he has moderate hypothermia. Shivering fades as the body runs out of fuel and control. Expect a slow pulse and low blood pressure; handle him gently."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Confusion during heat exhaustion care:</b> treat it as heatstroke now. Check a core temperature, cool faster, protect the airway, and call for help.",
+       "<b>Stopped shivering and drowsy:</b> worse, not better. Keep the client flat, handle gently, and start a heart monitor."
+      ]
+     ]
     },
     {
      "heading": "Focused assessment: look beyond the number",
@@ -461,7 +467,13 @@
      "check": {
       "q": "A client receiving chemotherapy has an absolute neutrophil count of 400/mm³. The nursing assistant plans a rectal temperature. What do you say?",
       "a": "Stop. Rectal readings are avoided in neutropenia because they can injure the lining and let gut bacteria into tissue. Use an oral or other noninvasive site."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Fast cooling:</b> stop at the target using the esophageal reading. The rectal reading lags, so waiting for it can overcool the client.",
+       "<b>Infant rectal reading:</b> use a digital thermometer with water-soluble lubricant. Insert it only ½ to 1 inch, hold the baby still, and never force it. Keep that thermometer for rectal use only."
+      ]
+     ]
     },
     {
      "heading": "Noninvasive sites: oral, axillary, tympanic, temporal",
@@ -500,7 +512,10 @@
      "check": {
       "q": "A client finished iced tea 5 minutes ago. The oral reading is 36.0 °C. What do you do?",
       "a": "Wait 15 to 30 minutes and recheck orally, or use another site now. The cold drink cooled the mouth, so the reading is falsely low."
-     }
+     },
+     "bullets": [
+      "<b>Tympanic tips:</b> use a new probe cover each time. Skip the ear the client was just lying on; it can read high."
+     ]
     },
     {
      "heading": "Choosing a site and delegating the task",

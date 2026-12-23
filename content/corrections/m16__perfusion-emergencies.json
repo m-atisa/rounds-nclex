@@ -1,0 +1,496 @@
+[
+ {
+  "lesson": "m16/perfusion-emergencies",
+  "add": {
+   "after": "What is a stroke and its signs?",
+   "section": {
+    "heading": "Which artery, which stroke signs?",
+    "keyIdea": "The blocked artery decides the signs, the aphasia type decides how you talk with the client, and a TIA is a warning.",
+    "body": "<p>Each brain artery feeds its own area. <b>Contralateral</b> means the side of the body opposite the stroke. <b>Ipsilateral</b> means the same side.</p><p>A <b>transient ischemic attack (TIA)</b> causes stroke signs that go away, often within minutes. It is still an emergency. About one third of people who have one go on to have a full stroke within a year if they are not treated. The risk is highest in the first 2 days.</p>",
+    "table": {
+     "caption": "Artery blocked and what you see",
+     "headers": [
+      "Artery",
+      "Expected signs"
+     ],
+     "rows": [
+      [
+       "Middle cerebral (most common)",
+       "Opposite face and arm weakness and numbness; loss of the same half of vision in both eyes (homonymous hemianopia); aphasia if the dominant side; may be drowsy or in a coma"
+      ],
+      [
+       "Anterior cerebral",
+       "Opposite leg weakness; trouble starting actions or making decisions (abulia); urinary incontinence"
+      ],
+      [
+       "Vertebral",
+       "Same-side face numbness, poor balance (ataxia), trouble swallowing"
+      ]
+     ]
+    },
+    "bullets": [
+     "<b>Receptive (Wernicke) aphasia:</b> cannot understand spoken or written words. Speech is smooth but makes no sense. Use gestures and pictures.",
+     "<b>Expressive (Broca) aphasia:</b> understands, but speaks in short, hard-won phrases. Give time and use yes-or-no questions.",
+     "<b>Global aphasia:</b> loses both. <b>Dysarthria:</b> words make sense but are slurred from weak muscles.",
+     "<b>Trouble starting actions:</b> use a set toileting schedule and simple, one-step prompts. Avoid open-ended choices.",
+     "<b>TIA:</b> needs evaluation right away, even when the signs are gone.",
+     "<b>High pressure in the skull:</b> keep the head of the bed at 30 degrees and the head in a straight line. Limit each suction pass to 10 seconds (the general limit is 15 seconds)."
+    ],
+    "source": "NUR 111 final practice test (stroke items); aphasia care added for the NCLEX"
+   }
+  },
+  "why": "Course-test items 081, 174, 240, 271, 288 test these facts; no lesson taught them."
+ },
+ {
+  "lesson": "m16/perfusion-emergencies",
+  "add": {
+   "after": "What happens in heart failure?",
+   "section": {
+    "heading": "Angina, heart attack, and complications after",
+    "keyIdea": "Chest pain at rest, more often, or lasting longer is unstable; after a heart attack, the day and the sign point to the complication.",
+    "body": "<p><b>Angina</b> is chest pain from too little blood to the heart muscle. The muscle is not yet dead. In a <b>heart attack (myocardial infarction, MI)</b>, heart muscle dies. Dead muscle is weak for days before a firm scar forms, so new problems can appear.</p>",
+    "table": {
+     "caption": "Angina types and complications after a heart attack",
+     "headers": [
+      "Problem",
+      "Clue"
+     ],
+     "rows": [
+      [
+       "Stable angina",
+       "Comes with effort; eases with rest or nitroglycerin. Cause: fixed plaque."
+      ],
+      [
+       "Unstable angina",
+       "Occurs at rest, more often, or lasts longer. Emergency: high risk of a heart attack."
+      ],
+      [
+       "Variant (Prinzmetal) angina",
+       "Occurs at rest, often at night; exercise may be fine. Cause: spasm of a coronary artery."
+      ],
+      [
+       "Silent ischemia",
+       "Low blood flow without pain."
+      ],
+      [
+       "Pericarditis, about day 2 to 3",
+       "Sharp pain, worse with a deep breath; friction rub."
+      ],
+      [
+       "Heart muscle rupture, often day 4 to 7 (can be day 1 to 10)",
+       "Sudden low BP, bulging neck veins, short breath. Get help now."
+      ],
+      [
+       "Papillary muscle damage",
+       "New loud murmur, often with sudden fluid in the lungs."
+      ],
+      [
+       "Ventricular aneurysm",
+       "Thin wall bulges; blood pools and clots. Check neuro status and peripheral pulses for a traveling clot."
+      ],
+      [
+       "Dressler syndrome, days to weeks or months later",
+       "Immune reaction with fever and fluid around the heart."
+      ]
+     ]
+    },
+    "bullets": [
+     "<b>See first:</b> new or changing pain, pain at rest, or sudden low BP. Predictable pain that eases with rest can wait."
+    ],
+    "source": "NUR 111 final practice test (heart attack and angina items)"
+   }
+  },
+  "why": "Course-test items 027, 094, 148, 198, 233 test these facts; guides opened unrelated parts."
+ },
+ {
+  "lesson": "m16/perfusion-emergencies",
+  "add": {
+   "after": "How do you spot falling perfusion early?",
+   "section": {
+    "heading": "What are the types of shock?",
+    "keyIdea": "Shock means tissues get too little oxygen; ask whether the problem is the volume, the pump, the vessels, or a blockage.",
+    "body": "<p>All shock can cause low BP, confusion, and low urine output. The skin, pulse, and neck veins help you tell the types apart.</p><p>At first the body <b>compensates</b>: the heart speeds up and BP still looks normal. When this <b>fails</b>, BP drops, the pulse and breathing climb higher, urine nearly stops, and the client becomes confused.</p>",
+    "table": {
+     "caption": "Shock types and how to tell them apart",
+     "headers": [
+      "Type",
+      "Cause",
+      "Clues"
+     ],
+     "rows": [
+      [
+       "Hypovolemic (volume)",
+       "Bleeding, dehydration, burns",
+       "Fast pulse, cool skin, flat neck veins, clear lungs"
+      ],
+      [
+       "Cardiogenic (pump)",
+       "Heart attack, severe heart failure",
+       "Fast pulse, cool skin, bulging neck veins, crackles"
+      ],
+      [
+       "Obstructive (blockage)",
+       "Massive pulmonary embolism, tension pneumothorax, pericardial tamponade",
+       "Blood cannot fill or leave the heart; often bulging neck veins"
+      ],
+      [
+       "Distributive (vessels too wide)",
+       "Sepsis, anaphylaxis, spinal cord injury",
+       "Often warm, flushed skin early"
+      ],
+      [
+       "Neurogenic (a distributive type)",
+       "Spinal cord injury",
+       "Low BP with a slow pulse and warm, pink skin"
+      ]
+     ]
+    },
+    "bullets": [
+     "<b>Pump or volume?</b> Crackles and bulging neck veins mean the pump failed. Flat neck veins and clear lungs mean low volume.",
+     "<b>Failing compensation:</b> low BP, confusion, and urine under 30 mL/hr. Get help now."
+    ],
+    "source": "NUR 111 final practice test (shock items)"
+   }
+  },
+  "why": "Course-test items 064, 185, 193, 218 test shock types; no lesson taught them."
+ },
+ {
+  "lesson": "m16/perfusion-emergencies",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Two ways to get heart failure:</b> the heart works too hard for too long (high BP, a narrowed valve, chronic anemia, heart defects from birth), or the muscle itself is damaged (cardiomyopathy, rheumatic fever, heart attack).",
+   "section": "What happens in heart failure?"
+  },
+  "why": "Course-test item 119 tests this."
+ },
+ {
+  "lesson": "m16/perfusion-emergencies",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Is treatment working?</b> Weight falls, crackles shrink, oxygen level rises, and the client can rest lower in bed. A faster pulse or new confusion after a large diuresis is not improvement: report it.",
+   "section": "What happens in heart failure?"
+  },
+  "why": "Item 090 needs this."
+ },
+ {
+  "id": "nur111-final-081",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "Opposite face and arm weakness and numbness; loss of the same half of vision in both eyes",
+    "Opposite leg weakness; trouble starting actions or making decisions (abulia); urinary incontinence"
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-240",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "Opposite leg weakness; trouble starting actions or making decisions (abulia); urinary incontinence",
+    "use a set toileting schedule and simple, one-step prompts."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-271",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "About one third of people who have one go on to have a full stroke",
+    "needs evaluation right away, even when the signs are gone."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-288",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "cannot understand spoken or written words. Speech is smooth but makes no sense."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-174",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "keep the head of the bed at 30 degrees and the head in a straight line. Limit each suction pass to 10 seconds"
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-027",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Thin wall bulges; blood pools and clots. Check neuro status and peripheral pulses for a traveling clot."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-094",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Heart muscle rupture, often day 4 to 7 (can be day 1 to 10)",
+    "Sudden low BP, bulging neck veins, short breath. Get help now."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-148",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Occurs at rest, more often, or lasts longer. Emergency: high risk of a heart attack.",
+    "Comes with effort; eases with rest or nitroglycerin."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-198",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Occurs at rest, often at night; exercise may be fine. Cause: spasm of a coronary artery."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-233",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Sharp pain, worse with a deep breath; friction rub."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-064",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?"
+   ],
+   "hl": [
+    "Massive pulmonary embolism, tension pneumothorax, pericardial tamponade",
+    "Sepsis, anaphylaxis, spinal cord injury"
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-185",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?"
+   ],
+   "hl": [
+    "Low BP with a slow pulse and warm, pink skin"
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-193",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?"
+   ],
+   "hl": [
+    "BP drops, the pulse and breathing climb higher, urine nearly stops, and the client becomes confused."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-218",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?",
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "Crackles and bulging neck veins mean the pump failed."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-119",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "the heart works too hard for too long (high BP, a narrowed valve, chronic anemia, heart defects from birth)"
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "m16-x2-090",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "Weight falls, crackles shrink, oxygen level rises, and the client can rest lower in bed."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-014",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "Do not start anticoagulants or antiplatelets for 24 hours."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-215",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "new nausea and vomiting, worse weakness, a falling level of consciousness, or a sharp rise in BP may mean a brain bleed."
+   ]
+  },
+  "why": "Guide opened a part that does not teach the deciding fact."
+ },
+ {
+  "id": "nur111-final-294",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What is a stroke and its signs?"
+   ],
+   "hl": [
+    "Blood pools in the quivering atria and clots.",
+    "goes up the carotid artery, and lodges in the brain."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m16-x2-091",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What is a stroke and its signs?",
+    "perfusion-emergencies|B.E., Part 1: collapse at home"
+   ],
+   "hl": [
+    "sudden loss of balance or coordination.",
+    "sudden vision loss or double vision.",
+    "call 911 or a stroke alert now. Note the time last known well."
+   ]
+  },
+  "why": "Balance and Eyes lines decide the answer."
+ },
+ {
+  "id": "m16c-006",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What are pulmonary edema and hypertensive emergency?",
+    "perfusion-emergencies|Worked case: B.E., day 4 on the ventilator"
+   ],
+   "hl": [
+    "Rising creatinine, falling urine output",
+    "Still grimacing or very low urine = still needs follow-up."
+   ]
+  },
+  "why": "Highlight missed the evaluation line."
+ },
+ {
+  "id": "m16-031",
+  "set": {
+   "guide": [
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "Left backs into the Lungs",
+    "Crackles, cough, pink frothy sputum (severe)",
+    "In an adult with heart failure, a new S3 means volume overload."
+   ]
+  },
+  "why": "Highlight showed a mixed row only."
+ },
+ {
+  "id": "m16-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: ask last known well."
+ },
+ {
+  "id": "m16-x2-087",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: lower BP gradually."
+ },
+ {
+  "id": "m16-x2-089",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught mechanism."
+ },
+ {
+  "id": "nur111-final-119",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts causes into two taught groups."
+ },
+ {
+  "id": "nur111-final-198",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one pattern to one cause."
+ },
+ {
+  "id": "nur111-final-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: no antiplatelets for 24 hours."
+ }
+]

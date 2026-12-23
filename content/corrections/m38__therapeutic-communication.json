@@ -1,0 +1,257 @@
+[
+ {
+  "lesson": "m38/therapeutic-communication",
+  "append": {
+   "section": "How do I read nonverbal cues?",
+   "field": "bullets",
+   "value": "If the cue points to danger, such as hard breathing with low oxygen, treat that first. Explore the words after the client is safe."
+  },
+  "why": "x1-001 tests this order; the lesson only taught exploring."
+ },
+ {
+  "lesson": "m38/therapeutic-communication",
+  "append": {
+   "section": "Which replies are therapeutic?",
+   "field": "bullets",
+   "value": "For sudden stroke signs, ask the family, “When was the client last seen acting normally?” That time guides treatment."
+  },
+  "why": "x1-009 tests this."
+ },
+ {
+  "lesson": "m38/therapeutic-communication",
+  "append": {
+   "section": "Which replies are therapeutic?",
+   "field": "bullets",
+   "value": "Angry and in pain? Name the feeling, then act on the need right away: “You’ve waited and you’re hurting. Let me check your pain now.”"
+  },
+  "why": "x1-006 tests this."
+ },
+ {
+  "lesson": "m38/therapeutic-communication",
+  "append": {
+   "section": "What does an assertive nurse do?",
+   "field": "bullets",
+   "value": "Harm about to happen? Say “Stop” or “Wait,” name the risk, and state what must happen now. Teach or report later."
+  },
+  "why": "x1-002 and x1-008 test this."
+ },
+ {
+  "lesson": "m38/therapeutic-communication",
+  "append": {
+   "section": "What does an assertive nurse do?",
+   "field": "bullets",
+   "value": "If the client gets worse after the provider delays, call the rapid response team. Do not wait for a call back."
+  },
+  "why": "x1-003 tests this."
+ },
+ {
+  "lesson": "m38/therapeutic-communication",
+  "append": {
+   "section": "Which channel fits the message?",
+   "field": "bullets",
+   "value": "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm, or fever and chills after chemotherapy."
+  },
+  "why": "u6-026, x1-004, and x1-010 test these."
+ },
+ {
+  "id": "m38-u6-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught example."
+ },
+ {
+  "id": "m38-u6-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case."
+ },
+ {
+  "id": "m38-x1-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear emergency among routine messages."
+ },
+ {
+  "id": "m38-x1-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught style."
+ },
+ {
+  "id": "m38-u6-002",
+  "set": {
+   "guide": [
+    "therapeutic-communication|Which replies are therapeutic?",
+    "therapeutic-communication|Which replies block communication?"
+   ],
+   "hl": [
+    "Open questions let the client describe a concern in their own words.",
+    "“Tell me what is most frightening.”"
+   ]
+  },
+  "why": "Opens the technique table first."
+ },
+ {
+  "id": "m38-u6-004",
+  "set": {
+   "hl": [
+    "Read each cue in context, and ask instead of assuming.",
+    "Consider other cues that back it up, the setting, the expressions of others there, and cultural background."
+   ]
+  },
+  "why": "Drops a line that seemed to support assuming."
+ },
+ {
+  "id": "m38-u6-026",
+  "set": {
+   "hl": [
+    "The nurse contacts the client directly right away and follows the emergency protocol.",
+    "Messages that need a phone call now: lip or tongue swelling"
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m38-u6-027",
+  "set": {
+   "hl": [
+    "“Let’s talk about lunch.” It avoids the concern.",
+    "It promises what you cannot guarantee.",
+    "It replaces the client’s values with yours."
+   ]
+  },
+  "why": "Covers all three barriers."
+ },
+ {
+  "id": "m38-x1-001",
+  "set": {
+   "hl": [
+    "If the cue points to danger, such as hard breathing with low oxygen, treat that first."
+   ]
+  },
+  "why": "The old highlight said to explore first."
+ },
+ {
+  "id": "m38-x1-002",
+  "set": {
+   "guide": [
+    "therapeutic-communication|What does an assertive nurse do?",
+    "therapeutic-communication|Passive, aggressive, or assertive?"
+   ],
+   "hl": [
+    "Say “Stop” or “Wait,” name the risk, and state what must happen now."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m38-x1-003",
+  "set": {
+   "guide": [
+    "therapeutic-communication|What does an assertive nurse do?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "If the client gets worse after the provider delays, call the rapid response team. Do not wait for a call back."
+   ]
+  },
+  "why": "Opens the rule in this lesson first."
+ },
+ {
+  "id": "m38-x1-004",
+  "set": {
+   "hl": [
+    "The nurse contacts the client directly right away and follows the emergency protocol.",
+    "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm"
+   ]
+  },
+  "why": "Adds the cue."
+ },
+ {
+  "id": "m38-x1-006",
+  "set": {
+   "hl": [
+    "Angry and in pain? Name the feeling, then act on the need right away"
+   ]
+  },
+  "why": "The old highlights were about stroke-type timing questions."
+ },
+ {
+  "id": "m38-x1-008",
+  "set": {
+   "guide": [
+    "therapeutic-communication|What does an assertive nurse do?"
+   ],
+   "hl": [
+    "Say “Stop” or “Wait,” name the risk, and state what must happen now. Teach or report later."
+   ]
+  },
+  "why": "Removes unrelated sections."
+ },
+ {
+  "id": "m38-x1-009",
+  "set": {
+   "hl": [
+    "“When was the client last seen acting normally?” That time guides treatment.",
+    "A focused closed question gets one fact fast."
+   ]
+  },
+  "why": "Highlights the exact question."
+ },
+ {
+  "id": "m38-x1-010",
+  "set": {
+   "hl": [
+    "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm, or fever and chills after chemotherapy."
+   ]
+  },
+  "why": "Highlights the cue."
+ },
+ {
+  "id": "m38-x1-011",
+  "set": {
+   "guide": [
+    "therapeutic-communication|Which replies are therapeutic?"
+   ],
+   "hl": [
+    "Reflection. Names the feeling and invites detail."
+   ]
+  },
+  "why": "Removes unrelated sections."
+ },
+ {
+  "id": "m38-x1-015",
+  "set": {
+   "hl": [
+    "Negative assertion: agree with valid criticism without anger, then focus on the positive."
+   ]
+  },
+  "why": "Highlights the technique only."
+ },
+ {
+  "id": "m38-x1-019",
+  "set": {
+   "hl": [
+    "It promises what you cannot guarantee.",
+    "“Why did you do that?” can sound like blame.",
+    "It avoids the concern.",
+    "It replaces the client’s values with yours."
+   ]
+  },
+  "why": "Covers all four barriers."
+ },
+ {
+  "id": "m38-x1-026",
+  "set": {
+   "hl": [
+    "Unwarranted or false reassurance: “Don’t worry, it will be fine.” It promises what you cannot guarantee.",
+    "Open questions let the client describe a concern in their own words."
+   ]
+  },
+  "why": "Adds the helpful replies."
+ }
+]

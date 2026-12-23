@@ -360,7 +360,8 @@
      "bullets": [
       "In a marked shift to the left, even younger cells called myelocytes (normally 0%) appear in the blood (Figure 9.4).",
       "Table 9.7 ranges are for adults. Young children normally have a higher share of lymphocytes, so compare with age-based ranges.",
-      "<b>Added for the NCLEX:</b> absolute neutrophil count (ANC) = WBC × (% segs + % bands). Below 1,500/mm³ is neutropenia; below 500/mm³ is severe."
+      "<b>Added for the NCLEX:</b> absolute neutrophil count (ANC) = WBC × (% segs + % bands). Below 1,500/mm³ is neutropenia; below 500/mm³ is severe.",
+      "<b>Steroids hide infection:</b> a client on prednisone may have only a low-grade fever and slight pinkness. Leukocytosis with bands is enough reason to call the provider."
      ],
      "check": {
       "q": "WBC 16,500/mm³, neutrophils 82%, bands 12%. What does this show?",
@@ -388,7 +389,7 @@
      "heading": "Serology, rapid antigen tests, procalcitonin, and drug levels",
      "keyIdea": "Serology finds antibodies, antigen tests find the organism itself, procalcitonin flags bacterial infection, and peak and trough levels keep antibiotics effective but not toxic.",
      "source": "Textbook reading, The Concept of Infection, pp. 614–615; Unit 2 slides, The Concept of Infection, slide 34 (procalcitonin); Infection Worksheet (diagnostic tests); procalcitonin details added for the NCLEX",
-     "body": "<p><b>Serologic testing</b> is indirect. It finds <b>antibodies</b> to an organism. A titer that rises in the acute phase and falls in recovery supports the diagnosis. It is less accurate than culture but helps with hard-to-grow organisms, such as hepatitis B and HIV. Early on, antibodies may not exist yet.</p><p><b>Direct antigen tests</b> find the organism itself. They are fast, accurate, and done at the bedside or clinic. Examples are rapid strep, flu, and COVID-19 tests.</p><p><b>Procalcitonin (PCT)</b> rises within hours in bacterial infection and sepsis but stays low in most viral illness. Trends help decide when to start or stop antibiotics. Surgery, trauma, and burns also raise it.</p><p><b>Peak and trough levels</b> keep a drug in its <b>therapeutic range</b>: high enough to work, not so high it harms.</p>",
+     "body": "<p><b>Serologic testing</b> is indirect. It finds <b>antibodies</b> to an organism. One positive test may only show an old infection or a vaccine. A clear rise (fourfold) between two samples taken 2 to 4 weeks apart points to a recent infection. It is less accurate than culture but helps with hard-to-grow organisms, such as hepatitis B and HIV. Early on, antibodies may not exist yet.</p><p><b>Direct antigen tests</b> find the organism itself. They are fast, accurate, and done at the bedside or clinic. Examples are rapid strep, flu, and COVID-19 tests.</p><p><b>Procalcitonin (PCT)</b> rises within hours in bacterial infection and sepsis but stays low in most viral illness. Trends help decide when to start or stop antibiotics. Surgery, trauma, and burns also raise it.</p><p><b>Peak and trough levels</b> keep a drug in its <b>therapeutic range</b>: high enough to work, not so high it harms.</p>",
      "table": {
       "headers": [
        "Level",
@@ -436,7 +437,7 @@
        [
         "Lumbar puncture",
         "CSF for meningitis or encephalitis",
-        "Empty bladder; side-lying knees to chest or sitting bent forward; watch the site and for headache; send tubes fast"
+        "Empty bladder; side-lying knees to chest or sitting bent forward; watch the site and for headache; label tubes and send them fast; never hold antibiotics for the results if meningitis is suspected"
        ],
        [
         "Ultrasound (echocardiogram, renal)",
@@ -531,7 +532,8 @@
       "Treat fever for the child’s comfort, not the number. Never give aspirin to children.",
       "Children with leukemia, HIV, cystic fibrosis, sickle cell disease, or heart defects need extra steps to avoid exposure.",
       "Prevention: hand hygiene, vaccines, nutrition, fluids, rest, and handwashing in child care and school.",
-      "Exam tips: warm your hands, explain first, let a parent hold the child, and distract with a toy."
+      "Exam tips: warm your hands, explain first, let a parent hold the child, and distract with a toy.",
+      "<b>During or after a seizure:</b> turn the child onto the side and check airway and breathing first. Fever medicine and teaching come after."
      ],
      "check": {
       "q": "A 5-week-old is 36.1°C (97°F), feeding poorly, and hard to wake. Could this be infection?",
@@ -674,7 +676,7 @@
       "Covers pp. 604–605 (risk factors, health promotion, vaccines), pp. 612–617 (assessment, interview, Infection Assessment feature, Table 9.7, Figure 9.4, tests, independent and psychosocial care), pp. 624–627 and 636–637 (therapies, lifespan, Table 9.8, older adults), the Mr. Werner case, slides 11–14, 22, 24, 34–36, and the worksheet items. Chain of infection, sepsis, and isolation are in sibling lessons.",
       "Your course materials say pneumococcal vaccine is for older adults “last vaccinated more than 5 years previously.” Current standard: CDC advises it for all adults 50 and older and adults 19 to 49 with risk conditions; one dose of PCV20 or PCV21 completes it.",
       "Your course materials say flu vaccine is “highly” recommended for older adults. Current standard: yearly for everyone 6 months and older; high-dose, adjuvanted, or recombinant vaccine preferred at 65 and older.",
-      "Your course materials give 24 to 48 hours for culture growth. Current standard: sensitivities often take 48 to 72 hours and blood cultures about 5 days. Never delay antibiotics in septic shock (Surviving Sepsis Campaign, 2021).",
+      "Your course materials give 24 to 48 hours for culture growth. Current standard: sensitivities often take 48 to 72 hours and blood cultures about 5 days. Never delay antibiotics in septic shock (Surviving Sepsis Campaign, 2026).",
       "Your course materials time the IV peak “30 minutes after IV administration.” Current standard: time it from the end of the infusion, per pharmacy protocol.",
       "Your course materials use serology for hepatitis B and HIV. Current standard: these tests now detect antigens as well as antibodies. The slide’s “CTpr” is usually written PCT.",
       "Echinacea not shortening colds matches current evidence (Cochrane review; NCCIH finds no proven benefit). For nasal lavage, the FDA allows distilled, sterile, or boiled (3 to 5 minutes) and cooled water.",

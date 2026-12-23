@@ -1,0 +1,346 @@
+[
+ {
+  "lesson": "m47/healthcare-financing",
+  "setSection": "Who do Medicaid, CHIP, and other programs cover?",
+  "set": {
+   "table": {
+    "caption": "Public programs at a glance",
+    "headers": [
+     "Program",
+     "Who qualifies",
+     "Run by"
+    ],
+    "rows": [
+     [
+      "Medicare",
+      "65+, certain disabilities, ESRD, ALS",
+      "Federal (CMS)"
+     ],
+     [
+      "Medicaid",
+      "Lower-income people and families, older adults, people with disabilities who meet eligibility rules",
+      "Federal and state jointly"
+     ],
+     [
+      "CHIP",
+      "Children under 19 above Medicaid limits",
+      "Federal plus state match"
+     ],
+     [
+      "SSI",
+      "Aged, blind, or disabled with little or no income (cash for food, clothing, housing)",
+      "Federal general taxes"
+     ],
+     [
+      "TRICARE",
+      "Military members and families",
+      "Department of Defense (Defense Health Program)"
+     ],
+     [
+      "VA",
+      "Eligible veterans",
+      "Department of Veterans Affairs"
+     ],
+     [
+      "FEHB",
+      "Federal employees",
+      "Federal government"
+     ]
+    ]
+   }
+  },
+  "why": "The VA row appeared twice."
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "append": {
+   "section": "How do people get private coverage?",
+   "field": "bullets",
+   "value": [
+    "<b>Hidden cost signs:</b> leftover pills past the refill date, tablets cut to last longer, or choosing between food and medicine.",
+    "<b>“I make my pills last”:</b> first ask which medicines changed and how each one is taken. Then call the prescriber."
+   ]
+  },
+  "why": "m47-x2-011 and m47-x2-030 test these."
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "append": {
+   "section": "How the NCLEX tests this",
+   "field": "bullets",
+   "value": [
+    "<b>Treat first, money second.</b> Low glucose: 15 g of fast sugar if the client can swallow. Low oxygen: the ordered inhaled treatment.",
+    "<b>Fast, deep breathing with fruity breath after cutting insulin:</b> this is an emergency.",
+    "<b>Very high blood pressure:</b> check for headache, chest pain, vision change, or weakness. If any is present, tell the provider at once.",
+    "<b>Pregnant with high blood pressure and headache:</b> check for vision change, upper belly pain, and swelling. Notify the provider before any referral.",
+    "<b>Which client first?</b> The one who has no blood thinner comes before clients with paperwork questions."
+   ]
+  },
+  "why": "Several items (pro-045, 051, x2-001, 002, 005, 008, 009, 010) turn on these cues."
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "append": {
+   "section": "North Carolina practice note",
+   "field": "bullets",
+   "value": "<b>Update:</b> North Carolina expanded Medicaid to more low-income adults in December 2023. Its CHIP program, NC Health Choice, moved into Medicaid in April 2023."
+  },
+  "why": "Current NC coverage rules."
+ },
+ {
+  "id": "m47-pro-045",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|How restrictive is each private plan?"
+   ],
+   "hl": [
+    "check for headache, chest pain, vision change, or weakness.",
+    "clients may skip care before meeting the deductible"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-pro-051",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "check for vision change, upper belly pain, and swelling. Notify the provider before any referral."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-pro-052",
+  "set": {
+   "guide": [
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Age 65 or older",
+    "Younger people after 24 months of Social Security disability benefits",
+    "ALS: coverage starts with disability benefits, no 24-month wait"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-001",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The one who has no blood thinner comes before clients with paperwork questions."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-002",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|How restrictive is each private plan?"
+   ],
+   "hl": [
+    "Fast, deep breathing with fruity breath after cutting insulin: this is an emergency.",
+    "clients may skip care before meeting the deductible"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-005",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|What did the Affordable Care Act change?"
+   ],
+   "hl": [
+    "Treat first, money second.",
+    "Low oxygen: the ordered inhaled treatment.",
+    "Dependents may stay on a parent’s plan until 26"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-008",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Low glucose: 15 g of fast sugar if the client can swallow."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-009",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|How restrictive is each private plan?"
+   ],
+   "hl": [
+    "If any is present, tell the provider at once.",
+    "A PCP acts as gatekeeper, so specialists need a referral."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-010",
+  "set": {
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The one who has no blood thinner comes before clients with paperwork questions."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-011",
+  "set": {
+   "guide": [
+    "healthcare-financing|How do people get private coverage?"
+   ],
+   "hl": [
+    "first ask which medicines changed and how each one is taken."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-013",
+  "set": {
+   "guide": [
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Inpatient, short-term skilled SNF, hospice, home health"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-018",
+  "set": {
+   "guide": [
+    "healthcare-financing|Common traps: money words that sound alike",
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Part C replaces Original Medicare. Medigap fills its gaps. Not used together."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-pro-047",
+  "set": {
+   "guide": [
+    "healthcare-financing|Common traps: money words that sound alike",
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Part C replaces Original Medicare. Medigap fills its gaps. Not used together.",
+    "Private plan bundling A and B (usually D), often extras"
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-023",
+  "set": {
+   "guide": [
+    "healthcare-financing|Worked case: Mrs. Greene goes home"
+   ],
+   "hl": [
+    "before discharge, confirm she can get, afford, and explain each drug."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-028",
+  "set": {
+   "guide": [
+    "healthcare-financing|Who do Medicaid, CHIP, and other programs cover?",
+    "agencies-accreditation|Which federal agency handles what?"
+   ],
+   "hl": [
+    "Military members and families",
+    "Eligible veterans",
+    "Care for American Indian and Alaska Native peoples"
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-030",
+  "set": {
+   "guide": [
+    "healthcare-financing|How do people get private coverage?"
+   ],
+   "hl": [
+    "leftover pills past the refill date, tablets cut to last longer, or choosing between food and medicine."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x2-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught coverage rule."
+ },
+ {
+  "id": "m47-x2-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught coverage rule."
+ },
+ {
+  "id": "m47-x2-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught coverage rule."
+ },
+ {
+  "id": "m47-x2-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught coverage rule."
+ },
+ {
+  "id": "m47-x2-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught coverage rule."
+ },
+ {
+  "id": "m47-x2-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught coverage rule."
+ }
+]

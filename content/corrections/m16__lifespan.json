@@ -1,0 +1,256 @@
+[
+  {
+    "lesson": "m16/lifespan",
+    "find": "Per your course, a child's diastolic is the start of muffling (phase IV). Current AAP/AHA guidance uses phase V in children too.",
+    "replace": "A child’s diastolic is the point where the sounds disappear (phase V), the same as in adults. The course slides use the start of muffling (phase IV), which is older guidance.",
+    "why": "AAP 2017 guideline uses phase V in children; standard first, course note second."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "find": "The slides give a normal systolic formula based on <b>2 × age in years</b>. Many references add a baseline, like about 90 + 2 × age. Follow the version taught in class.",
+    "replace": "For a quick estimate of a typical systolic from age 1 to 10, use <b>90 + (2 × age in years)</b>. A 5-year-old is about 100. The slides show only the 2 × age part.",
+    "why": "2 × age alone gives an impossible systolic (10 for a 5-year-old)."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>BP of 140/90 or higher</b> in pregnancy is not normal. Report it.",
+      "section": "How does pregnancy change circulation?"
+    },
+    "why": "Items 045 and x3-034 need the cutoff."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Swollen, painful calf plus new shortness of breath:</b> a clot may have reached the lungs. See this client first.",
+      "section": "How does pregnancy change circulation?"
+    },
+    "why": "Item x3-024."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Child with cyanotic heart disease who is sick:</b> do not restrict fluids unless prescribed. Offer sips often, give IV fluids as prescribed, track intake and output, and report new weakness, seizure, or a change in alertness.",
+      "section": "How do children react to low oxygen?"
+    },
+    "why": "Item x3-020 needs the care, which was only in a self-check."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>Breathe first, then compress:</b> if the heart rate stays under 60 with poor perfusion even with good ventilation and oxygen, start chest compressions.",
+      "section": "How do children react to low oxygen?"
+    },
+    "why": "Explains why ventilation comes first in item c-047."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>New agitation or confusion:</b> check vital signs, oxygen level, and skin first. Do not blame dementia or give a calming drug before you assess.",
+      "section": "How do older adults show heart problems?"
+    },
+    "why": "Item x3-028 needs the action."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>New slow pulse with dizziness is not just aging.</b> Hold a drug that slows the heart, such as metoprolol, check BP and alertness, then notify the provider.",
+      "section": "What changes in the aging body?"
+    },
+    "why": "Item x3-031 needs the action, which was only in a self-check."
+  },
+  {
+    "lesson": "m16/lifespan",
+    "append": {
+      "field": "bullets",
+      "value": "<b>IV fluids in an older adult:</b> do not speed the rate. Listen for crackles, weigh daily, and track intake and output.",
+      "section": "What changes in the aging body?"
+    },
+    "why": "Item x3-030 needs the care."
+  },
+  {
+    "id": "m16-045",
+    "set": {
+      "guide": [
+        "lifespan|How does pregnancy change circulation?"
+      ],
+      "hl": [
+        "BP of 140/90 or higher in pregnancy is not normal. Report it.",
+        "One calf swollen, warm, and painful (possible clot)",
+        "An S3 may be normal in the third trimester."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-x3-034",
+    "set": {
+      "guide": [
+        "lifespan|How does pregnancy change circulation?"
+      ],
+      "hl": [
+        "BP of 140/90 or higher in pregnancy is not normal. Report it.",
+        "Because plasma rises more, the hematocrit drops slightly",
+        "fibrin, fibrinogen, and factors VII, VIII, IX, and X rise."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-x3-024",
+    "set": {
+      "guide": [
+        "lifespan|How does pregnancy change circulation?"
+      ],
+      "hl": [
+        "a clot may have reached the lungs. See this client first."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-x3-020",
+    "set": {
+      "guide": [
+        "lifespan|How do children react to low oxygen?"
+      ],
+      "hl": [
+        "do not restrict fluids unless prescribed. Offer sips often",
+        "If the child gets dehydrated, blood gets even thicker."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16c-048",
+    "set": {
+      "guide": [
+        "lifespan|How do children react to low oxygen?"
+      ],
+      "hl": [
+        "If the child gets dehydrated, blood gets even thicker. The risk of clots, including clots in the brain, rises."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16c-047",
+    "set": {
+      "guide": [
+        "lifespan|How do children react to low oxygen?"
+      ],
+      "hl": [
+        "A slowing heart rate in a hypoxic child is not improvement. Arrest is near.",
+        "Start bag-mask ventilation with 100% oxygen and call for help."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-x3-028",
+    "set": {
+      "guide": [
+        "lifespan|How do older adults show heart problems?"
+      ],
+      "hl": [
+        "check vital signs, oxygen level, and skin first."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-x3-031",
+    "set": {
+      "guide": [
+        "lifespan|What changes in the aging body?"
+      ],
+      "hl": [
+        "Hold a drug that slows the heart, such as metoprolol, check BP and alertness, then notify the provider."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-x3-030",
+    "set": {
+      "guide": [
+        "lifespan|What changes in the aging body?"
+      ],
+      "hl": [
+        "do not speed the rate. Listen for crackles, weigh daily, and track intake and output.",
+        "GFR down 30–50% by age 80; water retention; less able to concentrate urine"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-037",
+    "set": {
+      "guide": [
+        "lifespan|What changes in the aging body?",
+        "lifespan|Checking pulse and BP in older adults"
+      ],
+      "hl": [
+        "Slightly lower PaO₂ is expected; a high PaCO₂ is disease",
+        "Expect the pulse to take longer to settle after exercise."
+      ]
+    },
+    "why": "Adds the slower pulse recovery fact."
+  },
+  {
+    "id": "m16-x3-022",
+    "set": {
+      "guide": [
+        "lifespan|Checking a child's pulse and BP"
+      ],
+      "hl": [
+        "Under age 1, arm and thigh pressures are equal.",
+        "In infants and young children, use the apical pulse.",
+        "if you can’t hear it with a stethoscope or Doppler, use palpation."
+      ]
+    },
+    "why": "Highlight showed the over-1 rule; this infant is under 1."
+  },
+  {
+    "id": "nur111-final-239",
+    "set": {
+      "guide": [
+        "lifespan|Why is a child's heart easily stressed?",
+        "lifespan|How do children react to low oxygen?"
+      ],
+      "hl": [
+        "It is more sensitive to volume and pressure overload.",
+        "Stress, exercise, fever, and respiratory distress all add to the heart’s work.",
+        "Congenital heart disease is the leading cause of death in the first year"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m16-037",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Sorts findings against one taught table."
+  },
+  {
+    "id": "m16-025",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One taught cue set and first action."
+  },
+  {
+    "id": "m16-x3-030",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught care list."
+  }
+]

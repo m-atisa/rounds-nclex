@@ -1,0 +1,85 @@
+{
+ "center": "Clinical judgment and nursing process",
+ "note": "Turn cues into safe care, then check whether the client got better.",
+ "branches": [
+  {
+   "title": "Solve the problem",
+   "link": "can be approached by",
+   "kind": "concept",
+   "points": [
+    "Nursing process: the standard for most client care.",
+    "Trial and error: only low-risk problems with time.",
+    "Intuition: a cue to assess, never proof.",
+    "Scientific method: research, not daily bedside choices."
+   ]
+  },
+  {
+   "title": "Assess first",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Subjective: what the client says, including pain scores.",
+    "Objective: what you see, hear, measure, or test.",
+    "Recheck any reading that does not fit."
+   ]
+  },
+  {
+   "title": "Name and plan",
+   "link": "then moves to",
+   "kind": "action",
+   "points": [
+    "Diagnosis: problem, cause, and signs. Not the disease.",
+    "Risk diagnosis: list risk factors, not symptoms.",
+    "Outcome: \"The client will,\" measurable, with a deadline."
+   ]
+  },
+  {
+   "title": "Act and evaluate",
+   "link": "is completed by",
+   "kind": "action",
+   "points": [
+    "Recheck the client right before each action.",
+    "Document the care and the response.",
+    "Met, partly met, or not met? Not met: reassess first."
+   ]
+  },
+  {
+   "title": "Six exam steps",
+   "link": "is tested through",
+   "kind": "teach",
+   "points": [
+    "Recognize cues, then analyze what they could mean.",
+    "Prioritize the likely causes, then generate solutions.",
+    "Take action, then evaluate outcomes."
+   ]
+  },
+  {
+   "title": "Unsafe thinking",
+   "link": "breaks down with",
+   "kind": "danger",
+   "points": [
+    "Trying out doses, oxygen settings, or transfers.",
+    "Ignoring new confusion or \"something seems off.\"",
+    "Charting the task done as if it were the result."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Assessment data become the cues"
+  },
+  {
+   "from": 3,
+   "to": 1,
+   "label": "Evaluation sends you back to assessment"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Trial and error is unsafe when harm is possible"
+  }
+ ],
+ "nclex": "Label each option by phase. The earliest phase the client needs now usually wins, except in an emergency."
+}

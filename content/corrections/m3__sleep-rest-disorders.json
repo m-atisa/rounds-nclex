@@ -1,0 +1,172 @@
+[
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "append": {
+   "section": "Sleep disorders: types, causes, and cues",
+   "field": "bullets",
+   "value": "Drowsy driving comes first. A client who dozes at stoplights or nearly crashes should not drive while sleepy. Arrange a ride and report it the same day."
+  },
+  "why": "sd-014 and sd-030 test this for any sleep disorder; only taught for narcolepsy."
+ },
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "append": {
+   "section": "CPAP, BiPAP, and other OSA care",
+   "field": "bullets",
+   "value": "Oxygen does not hold the airway open. If oxygen is ordered, add it to the CPAP. Do not take the CPAP off."
+  },
+  "why": "sd-040 tests this; not taught."
+ },
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "append": {
+   "section": "Restless legs and periodic limb movements",
+   "field": "bullets",
+   "value": "Iron tablets: take with vitamin C, not with tea, coffee, milk, or antacids."
+  },
+  "why": "sd-020 tests this; not taught."
+ },
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "append": {
+   "section": "Nursing process for sleep–rest disorders",
+   "field": "bullets",
+   "value": "Delegation: assistive personnel can watch for and report snoring with pauses or an oxygen alarm. The RN assesses sedation, teaches CPAP care, and decides about medicines."
+  },
+  "why": "sd-037 tests this; not taught."
+ },
+ {
+  "id": "m3-sd-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught contraindication."
+ },
+ {
+  "id": "m3-sd-004",
+  "set": {
+   "hl": [
+    "Central apnea means the brain does not send the signal to breathe. It is linked to heart failure, stroke, and opioids.",
+    "no effort because the brain does not signal"
+   ]
+  },
+  "why": "Highlights the cue that decides it."
+ },
+ {
+  "id": "m3-sd-012",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Sleep medicines: choices, cautions, and teaching",
+    "pain-medications|Sedation before breathing: POSS and naloxone"
+   ],
+   "hl": [
+    "With opioids or alcohol: slowed breathing, death.",
+    "Often drowsy; drifts off mid-conversation",
+    "Sedation comes before respiratory depression."
+   ]
+  },
+  "why": "Opens this lesson’s drug table first."
+ },
+ {
+  "id": "m3-sd-014",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Sleep disorders: types, causes, and cues",
+    "sleep-rest-disorders|Across the lifespan: teens, pregnancy, older adults"
+   ],
+   "hl": [
+    "Drowsy driving comes first.",
+    "The teen cannot fall asleep or wake when desired."
+   ]
+  },
+  "why": "Highlights the priority."
+ },
+ {
+  "id": "m3-sd-020",
+  "set": {
+   "hl": [
+    "Comfort measures: walking, stretching, leg massage, a warm bath, and mentally engaging tasks in the evening.",
+    "sedating antihistamines such as diphenhydramine",
+    "take with vitamin C, not with tea, coffee, milk, or antacids"
+   ]
+  },
+  "why": "Covers every option."
+ },
+ {
+  "id": "m3-sd-022",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Restless legs and periodic limb movements",
+    "sleep-rest-disorders|Across the lifespan: teens, pregnancy, older adults"
+   ],
+   "hl": [
+    "Check ferritin and iron first.",
+    "RLS gets worse; check iron."
+   ]
+  },
+  "why": "Adds the pregnancy line."
+ },
+ {
+  "id": "m3-sd-030",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Sleep disorders: types, causes, and cues",
+    "sleep-rest-disorders|Diagnostic tests: sleep study, home test, and tools"
+   ],
+   "hl": [
+    "Drowsy driving comes first.",
+    "Above 10 suggests excessive sleepiness."
+   ]
+  },
+  "why": "Highlights the priority."
+ },
+ {
+  "id": "m3-sd-033",
+  "set": {
+   "hl": [
+    "Ask what bothers them.",
+    "a feeling of being smothered"
+   ]
+  },
+  "why": "Highlights assess first."
+ },
+ {
+  "id": "m3-sd-037",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Nursing process for sleep–rest disorders"
+   ],
+   "hl": [
+    "assistive personnel can watch for and report snoring with pauses or an oxygen alarm"
+   ]
+  },
+  "why": "Highlights the delegation rule."
+ },
+ {
+  "id": "m3-sd-040",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Worked case: Mr. Okafor after knee surgery",
+    "sleep-rest-disorders|CPAP, BiPAP, and other OSA care"
+   ],
+   "hl": [
+    "Use continuous pulse oximetry. Keep the head up or him on his side.",
+    "If oxygen is ordered, add it to the CPAP.",
+    "Alcohol and sedatives relax the throat, so avoid them."
+   ]
+  },
+  "why": "Covers the other options; drops an unrelated section."
+ },
+ {
+  "id": "m3-sd-042",
+  "set": {
+   "guide": [
+    "sleep-rest-disorders|Sleep disorders: types, causes, and cues"
+   ],
+   "hl": [
+    "Teach a steady schedule, blackout curtains, and limited caffeine late in the shift."
+   ]
+  },
+  "why": "Highlights the teaching itself."
+ }
+]

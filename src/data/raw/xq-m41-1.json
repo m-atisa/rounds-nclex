@@ -60,10 +60,16 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "a trained peer who lives well with the same condition shows the skill and shows that normal life is possible."
+   ]
   },
   {
    "id": "m41-x1-003",
@@ -195,7 +201,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|Nurses as teachers and learners"
+   ],
+   "hl": [
+    "say you want to be accurate, check with the pharmacist or provider, and come back with the answer.",
+    "Do not improvise."
+   ]
   },
   {
    "id": "m41-x1-006",
@@ -232,7 +245,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
+    "General praise like “Great job!” gives nothing specific to repeat.",
+    "coach the one missed step now"
+   ]
   },
   {
    "id": "m41-x1-007",
@@ -263,7 +284,13 @@
    "difficulty": 3,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|What are the three learning domains?"
+   ],
+   "hl": [
+    "when the client does the behavior for a personal reason, such as daily weights to keep gardening."
+   ]
   },
   {
    "id": "m41-x1-008",
@@ -294,7 +321,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|Common traps",
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "Seeing a demonstration or video is not the same as doing it.",
+    "Watching alone is not enough when the client must do a skill alone."
+   ]
   },
   {
    "id": "m41-x1-009",
@@ -322,10 +357,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "give a real problem, such as chest tightness at work, and ask how the client would use the plan."
+   ]
   },
   {
    "id": "m41-x1-010",
@@ -360,7 +401,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "learning-theories|What do the other learning theories say?",
+    "learning-theories|How do I build a teaching sequence?"
+   ],
+   "hl": [
+    "Give praise or encouragement with each attempt or at each phase.",
+    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
+    "Acknowledge the learner’s prior learning experiences and build on them.",
+    "Present information from simple to complex."
+   ]
   },
   {
    "id": "m41-x1-011",
@@ -393,7 +444,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|Nurses as teachers and learners"
+   ],
+   "hl": [
+    "A UAP can play a video, but the nurse must watch the client do the skill."
+   ]
   },
   {
    "id": "m41-x1-012",
@@ -461,7 +518,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|Do intelligence types and learning styles matter?"
+   ],
+   "hl": [
+    "But do not assume everyone learns the way you do.",
+    "Match methods to the task, too, and check the results."
+   ]
   },
   {
    "id": "m41-x1-014",
@@ -494,7 +558,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|How do I build a teaching sequence?"
+   ],
+   "hl": [
+    "If a client coughs with each bite, stop the meal and assess breathing. Reteach later."
+   ]
   },
   {
    "id": "m41-x1-015",
@@ -525,7 +595,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|What are the three learning domains?"
+   ],
+   "hl": [
+    "Using it beats reciting it.",
+    "“If I get shaky at work, I’ll check my sugar and drink juice”"
+   ]
   },
   {
    "id": "m41-x1-016",
@@ -556,7 +633,14 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|How do adults learn best?"
+   ],
+   "hl": [
+    "Past experience may not fit new equipment.",
+    "Respect it, then explain why the new step matters."
+   ]
   },
   {
    "id": "m41-x1-017",
@@ -620,7 +704,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|How do I build a teaching sequence?"
+   ],
+   "hl": [
+    "teach the life-saving action first.",
+    "when and how to use the autoinjector, then call 911."
+   ]
   },
   {
    "id": "m41-x1-019",
@@ -688,7 +779,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "name what was done right, coach the one missed step now, and watch again."
+   ]
   },
   {
    "id": "m41-x1-020",
@@ -825,7 +922,14 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
+    "Do not embarrass a learner in front of a group."
+   ]
   },
   {
    "id": "m41-x1-024",
@@ -928,7 +1032,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "Stop teaching. Assess breathing, sedation, orientation, and vital signs, then call the provider."
+   ]
   },
   {
    "id": "m41-x1-026",
@@ -961,7 +1071,13 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "ask what role the client wants and what matters most to them before you chart a refusal."
+   ]
   },
   {
    "id": "m41-x1-027",
@@ -1030,7 +1146,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "First find out why they are not following the plan.",
+    "Cost or insurance problems.",
+    "Side effects.",
+    "Misunderstanding."
+   ]
   },
   {
    "id": "m41-x1-029",
@@ -1097,7 +1222,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|How do I document and plan for discharge?"
+   ],
+   "hl": [
+    "The essential skill with the most risk and the least time."
+   ]
   },
   {
    "id": "m41-x1-030",
@@ -1130,7 +1261,14 @@
    "difficulty": 3,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|How do I write a measurable goal?"
+   ],
+   "hl": [
+    "If a physical limit prevents the task, the goal may involve a trained caregiver or adapted equipment.",
+    "A strong objective names an observable action and when you will check it."
+   ]
   },
   {
    "id": "m41-x1-031",
@@ -1192,7 +1330,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "ask about it before you correct it.",
+    "Beliefs and values."
+   ]
   },
   {
    "id": "m41-x1-033",
@@ -1223,7 +1368,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|Client statements that need reteaching",
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "Call 911 if chest pain is not better 5 minutes after the first tablet.",
+    "Reteach that point now, in new words. Then have the client explain it again."
+   ]
   },
   {
    "id": "m41-x1-034",
@@ -1256,7 +1409,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "Help the client put in hearing aids, cut the noise, and face them. Shouting does not help."
+   ]
   },
   {
    "id": "m41-x1-035",
@@ -1355,7 +1514,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|How do I document and plan for discharge?"
+   ],
+   "hl": [
+    "No safe, cool place to store insulin is a problem for the case manager before discharge."
+   ]
   },
   {
    "id": "m41-x1-037",
@@ -1386,7 +1551,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "say what was right, name the missed step and why it matters, and practice it now."
+   ]
   },
   {
    "id": "m41-x1-038",
@@ -1417,7 +1588,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "this is a change in condition, not a teaching problem.",
+    "Assess breathing, sedation, orientation, and vital signs, then call the provider."
+   ]
   },
   {
    "id": "m41-x1-039",
@@ -1448,7 +1626,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|How do I document and plan for discharge?"
+   ],
+   "hl": [
+    "the RN assesses learning needs, writes the plan, and evaluates learning. An LPN can reinforce the RN’s teaching with a stable client."
+   ]
   },
   {
    "id": "m41-x1-040",
@@ -1479,7 +1663,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "sit with the client, name the distress, and ask what they need now."
+   ]
   },
   {
    "id": "m41-x1-041",
@@ -1507,10 +1697,16 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "Then work with the provider on medicine timing and glucose checks."
+   ]
   },
   {
    "id": "m41-x1-042",
@@ -1627,7 +1823,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?",
+    "learning-theories|What are the three learning domains?"
+   ],
+   "hl": [
+    "Watch the client perform with real or training equipment.",
+    "if the learner must physically do it, it is psychomotor."
+   ]
   },
   {
    "id": "m41-x1-045",
@@ -1664,7 +1868,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "teaching-plan|Client statements that need reteaching"
+   ],
+   "hl": [
+    "take it as prescribed, not only when the infection looks worse. Do not stop early without asking the provider. Call about a fever."
+   ]
   },
   {
    "id": "m41-x1-046",
@@ -1697,7 +1907,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "Skill on the hospital glucose meter does not prove skill on another brand."
+   ]
   },
   {
    "id": "m41-x1-047",
@@ -1734,7 +1950,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "teaching-plan|Client statements that need reteaching"
+   ],
+   "hl": [
+    "it is used every day, even when breathing is fine. It does not stop sudden symptoms. The rescue inhaler does. Rinse and spit after each dose."
+   ]
   },
   {
    "id": "m41-x1-048",
@@ -1772,7 +1994,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "teaching-plan|How do teach-back and return demonstration work?"
+   ],
+   "hl": [
+    "say what was right, name the missed step and why it matters, and practice it now.",
+    "Reteach the gap with different words or a different method."
+   ]
   },
   {
    "id": "m41-x1-049",
@@ -1803,7 +2032,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "let the child practice with real equipment and simple words.",
+    "Give feedback, praise, and encouragement."
+   ]
   },
   {
    "id": "m41-x1-050",
@@ -1831,10 +2067,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "A 10-year-old can check glucose while an adult oversees the insulin dose."
+   ]
   },
   {
    "id": "m41-x1-051",
@@ -1896,7 +2138,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "she must practice while you watch. The mother’s skill does not count for her."
+   ]
   },
   {
    "id": "m41-x1-052",
@@ -1934,7 +2182,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "lifespan-digital-learning|How do I teach adolescents?"
+   ],
+   "hl": [
+    "give the teen some time alone with you. Explain what you can and cannot keep private. Never promise total secrecy.",
+    "Involve the teen in the teaching."
+   ]
   },
   {
    "id": "m41-x1-053",
@@ -1964,7 +2219,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "Do not finish the client’s sentences.",
+    "Allow enough time to process information, and repeat key points."
+   ]
   },
   {
    "id": "m41-x1-054",
@@ -1997,7 +2259,14 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "check for harm first, then call the provider.",
+    "stopping apixaban raises stroke risk, so assess for stroke signs."
+   ]
   },
   {
    "id": "m41-x1-055",
@@ -2025,7 +2294,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
    "bestAnswer": true
@@ -2066,7 +2335,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "Consider the author’s credentials.",
+    "Reliable references you can trace.",
+    "Sales or sponsorship can bias content.",
+    "Relevance to the actual care plan.",
+    "personal stories, many shares, a high search rank, or a doctor’s photo."
+   ]
   },
   {
    "id": "m41-x1-057",
@@ -2097,7 +2376,14 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "first ask what they read or saw and what worries them. Then share the facts and tell the provider.",
+    "Shaming makes future sharing less likely."
+   ]
   },
   {
    "id": "m41-x1-058",
@@ -2128,7 +2414,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "Show the real login steps and have the client show you.",
+    "Offer print or in-person follow-up when needed."
+   ]
   },
   {
    "id": "m41-x1-059",
@@ -2236,7 +2529,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "use a picture schedule of each step. Do the care at the same time and place each day."
+   ]
   },
   {
    "id": "m41-x1-061",
@@ -2274,7 +2573,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "use short sessions and repeat key points. Watch the client fill a weekly pill organizer.",
+    "Include significant others or primary caregivers. Including them does not replace teaching the older adult."
+   ]
   },
   {
    "id": "m41-x1-062",
@@ -2305,7 +2611,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I teach adolescents?"
+   ],
+   "hl": [
+    "this is a social barrier. Ask about it and plan a discreet option, such as insulin in the school nurse’s office."
+   ]
   },
   {
    "id": "m41-x1-063",
@@ -2336,7 +2648,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "name the feeling and ask what support would help them feel safe."
+   ]
   },
   {
    "id": "m41-x1-064",
@@ -2374,7 +2692,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "find a private space, test the camera, have medicine bottles nearby, and keep a backup phone number.",
+    "Returning chest pain needs the immediate direct action the client was taught"
+   ]
   },
   {
    "id": "m41-x1-065",
@@ -2405,7 +2730,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "the best proof is the caregiver drawing up the right mL in an oral syringe."
+   ]
   },
   {
    "id": "m41-x1-066",
@@ -2438,7 +2769,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I teach adults?",
+    "teaching-plan|How do I handle literacy and language?"
+   ],
+   "hl": [
+    "arrange a qualified American Sign Language interpreter. Do not rely on a spouse, written notes, or lip reading.",
+    "use a qualified interpreter."
+   ]
   },
   {
    "id": "m41-x1-067",
@@ -2471,7 +2810,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "what the client could do and what still blocks them, such as “cannot open the pill organizer.”"
+   ]
   },
   {
    "id": "m41-x1-068",
@@ -2502,7 +2847,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "first ask what they read or saw and what worries them.",
+    "Shaming makes future sharing less likely."
+   ]
   },
   {
    "id": "m41-x1-069",
@@ -2540,7 +2892,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "Check four things: willing, able to show the skill, has time, and can get supplies."
+   ]
   },
   {
    "id": "m41-x1-070",
@@ -2577,7 +2935,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "Commercial sponsorship calls for caution. It does not prove every claim is false. A polished page or a recent date alone does not prove reliability.",
+    "personal stories, many shares, a high search rank, or a doctor’s photo."
+   ]
   },
   {
    "id": "m41-x1-071",
@@ -2643,10 +3008,17 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "check what the client can see. Then try aids",
+    "A magnifier can help with an insulin pen’s dose window."
+   ]
   }
  ]
 }

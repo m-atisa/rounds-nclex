@@ -1,0 +1,162 @@
+[
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "It may be normal in children, well-conditioned athletes, and healthy older adults.",
+  "replace": "It may be normal in well-conditioned athletes and healthy older adults, but not in a child.",
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "It may be normal in <b>children, well-conditioned athletes, and healthy older adults</b>.",
+  "replace": "It may be normal in <b>well-conditioned adult athletes and healthy older adults</b>. It is not a normal finding in a child, even an athletic one. Report it.",
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "Children, well-conditioned athletes, healthy older adults",
+  "replace": "Well-conditioned adult athletes, healthy older adults; not children",
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "<b>Expected:</b> S4 in a symptom-free child, well-conditioned athlete, or healthy older adult.",
+  "replace": "<b>Expected:</b> S4 in a symptom-free, well-conditioned adult athlete or healthy older adult.",
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Follow-up:</b> any S4 in an infant or child, even without symptoms. <b>Course source:</b> slide 6 lists children among those who may have a normal S4. Current pediatric sources do not, so report it.",
+   "section": "When is an extra sound expected?"
+  },
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "Children, well-conditioned athletes, and healthy older adults, if they have no symptoms.",
+  "replace": "Well-conditioned adult athletes and healthy older adults, if they have no symptoms. Not children.",
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "Expected. Your slides list children among those in whom an S4 may be normal. Follow up if symptoms appear.",
+  "replace": "Follow-up. An S3 can be normal in a child, but an S4 is not. Report it, even though the child is athletic and feels well.",
+  "why": "Mainstream pediatric cardiology sources: an S4 is not a normal finding in a child. Lesson contradicted questions 028 and 043."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "Your slides say a split S2 is <b>normal</b> when it is caused by the <b>increase in intrathoracic (chest) pressure during inspiration</b>. Many physiology texts describe the chest pressure change differently. The key point is the same: a split that comes and goes with breathing is normal.",
+  "replace": "Your slides say chest pressure rises during inspiration. It actually <b>falls</b>, and that is what pulls more blood into the right heart. The key point does not change: a split that <b>comes and goes with breathing</b> is normal.",
+  "why": "Source error: intrathoracic pressure becomes more negative on inspiration. The lesson only hinted at it."
+ },
+ {
+  "lesson": "m16/heart-sounds",
+  "find": "poor feeding, cyanosis (blue color), or low SpO₂.",
+  "replace": "poor feeding, sweating or tiring during feeds, cyanosis (blue color), or low SpO₂.",
+  "why": "Item 046 keys sweating and tiring with feeds."
+ },
+ {
+  "id": "m16c-020",
+  "set": {
+   "rationale": "The meaning of an extra heart sound depends on the client. S3 may be normal in children, young adults, and pregnant clients in the third trimester. S4 may be normal in well-conditioned athletes and healthy older adults, but not in children. A new S3 in an older adult with signs of fluid overload suggests heart failure. Physiologic S2 splitting and innocent newborn murmurs are expected, but a new murmur with symptoms warrants evaluation."
+  },
+  "why": "Rationale said S4 may be normal in children; this contradicted items 028 and 043."
+ },
+ {
+  "id": "m16c-020",
+  "set": {
+   "guide": [
+    "heart-sounds|When is an extra sound expected?",
+    "heart-sounds|What is a murmur?"
+   ],
+   "hl": [
+    "This means fluid overload.",
+    "S4 in a symptom-free, well-conditioned adult athlete or healthy older adult.",
+    "a new loud murmur with dizziness, chest pain, or shortness of breath."
+   ]
+  },
+  "why": "Highlight text changed with the lesson fix."
+ },
+ {
+  "id": "m16-x1-028",
+  "set": {
+   "guide": [
+    "heart-sounds|What are S3 and S4?",
+    "heart-sounds|When is an extra sound expected?"
+   ],
+   "hl": [
+    "It is not a normal finding in a child, even an athletic one. Report it."
+   ]
+  },
+  "why": "Highlight now shows the corrected deciding line."
+ },
+ {
+  "id": "m16-x1-043",
+  "set": {
+   "guide": [
+    "heart-sounds|What are S3 and S4?"
+   ],
+   "hl": [
+    "comes right after S2",
+    "comes just before S1",
+    "It is not a normal finding in a child, even an athletic one.",
+    "Listen with the bell at the apex."
+   ]
+  },
+  "why": "Highlight now covers every option."
+ },
+ {
+  "id": "m16-x1-048",
+  "set": {
+   "guide": [
+    "heart-sounds|When is an extra sound expected?"
+   ],
+   "hl": [
+    "an S3 or S4 with fainting, chest pain, or unusual shortness of breath"
+   ]
+  },
+  "why": "Old highlight text was edited."
+ },
+ {
+  "id": "m16-x1-035",
+  "set": {
+   "guide": [
+    "heart-sounds|What is a murmur?",
+    "heart-sounds|When is an extra sound expected?"
+   ],
+   "hl": [
+    "a new loud murmur with dizziness, chest pain, or shortness of breath."
+   ]
+  },
+  "why": "Guide opened S3/S4; the deciding cue is a new murmur with fainting."
+ },
+ {
+  "id": "m16-x1-034",
+  "set": {
+   "guide": [
+    "heart-sounds|When is an extra sound expected?",
+    "heart-sounds|Worked case: a new gallop in heart failure"
+   ],
+   "hl": [
+    "a new S3 with crackles, orthopnea, weight gain, or JVD.",
+    "Assess lungs and SpO₂, then report the new S3 with the weight gain."
+   ]
+  },
+  "why": "Highlight now shows the next action."
+ },
+ {
+  "id": "nur111-final-036",
+  "set": {
+   "guide": [
+    "heart-sounds|When is an extra sound expected?",
+    "heart-sounds|What are S3 and S4?"
+   ],
+   "hl": [
+    "a new S3 with crackles, orthopnea, weight gain, or JVD. This means fluid overload.",
+    "S3 in a symptom-free child, young adult, or third-trimester pregnant client."
+   ]
+  },
+  "why": "Highlight now shows the deciding line."
+ }
+]

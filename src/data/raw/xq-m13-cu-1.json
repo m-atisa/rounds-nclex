@@ -197,7 +197,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "Walking, stair climbing, dancing, and lifting weights count. Swimming and cycling build fitness but put little load on bone.",
+    "When blood calcium drops, the parathyroid glands release parathyroid hormone (PTH)"
+   ]
   },
   {
    "id": "m13-dx-007",
@@ -398,7 +402,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Ask about past metal work such as welding. A metal sliver in the eye can move and cause blindness.",
+    "Many joint replacements are safe, but the MRI team must check each one."
+   ]
   },
   {
    "id": "m13-dx-013",
@@ -496,7 +504,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -629,7 +637,10 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Report fever or rising redness, warmth, or swelling."
+   ]
   },
   {
    "id": "m13-dx-020",
@@ -799,7 +810,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "a very high CK with dark, cola-colored urine",
+    "Start the prescribed IV fluids right away and measure urine output every hour"
+   ]
   },
   {
    "id": "m13-dx-025",
@@ -966,7 +981,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hl": [
+    "Keeps joints mobile and prevents contractures in a client who is unconscious or paralyzed. Does not build strength.",
+    "For weak clients. Builds toward active ROM.",
+    "Keeps strength when a joint is in a cast or traction",
+    "Do not exercise a hot, swollen, or newly injured joint without an order."
+   ]
   },
   {
    "id": "m13-dx-030",
@@ -1171,7 +1192,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -1206,7 +1227,12 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "If delivery stops, early signs are itching, low blood pressure, tingling, and return of spasms.",
+    "Later come high fever, confusion, and rigid muscles.",
+    "Notify the provider now and arrange urgent pump care."
+   ]
   },
   {
    "id": "m13-dx-037",
@@ -1270,7 +1296,10 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A slow rate or dozing mid-sentence means hold both and report."
+   ]
   },
   {
    "id": "m13-dx-039",
@@ -1366,7 +1395,10 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Black, sticky stools on an NSAID or aspirin suggest GI bleeding."
+   ]
   },
   {
    "id": "m13-dx-042",
@@ -1397,7 +1429,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A late period with no pregnancy test? Report it before an x-ray or CT.",
+    "Shellfish or iodine allergy is not a specific risk"
+   ]
   }
  ]
 }

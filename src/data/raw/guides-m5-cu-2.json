@@ -187,7 +187,7 @@
      "heading": "Medicated, carminative, and return-flow enemas",
      "keyIdea": "Medicated enemas deliver a drug and must be retained; carminative and return-flow enemas are given to release trapped gas, not to empty the bowel.",
      "source": "Unit 5 slides, Elimination Lab, slide 13; Kayexalate labeling (added for the NCLEX)",
-     "body": "<p>A <b>medicated enema</b> is a drug order, not just a comfort measure. Check the order, the dose, and the client’s labs like any other medicine.</p><ul><li><b>Sodium polystyrene sulfonate (Kayexalate):</b> lowers a high potassium. The resin trades sodium for potassium in the colon. Give it as a retention enema and have the client hold it as long as possible. A non-sodium cleansing enema then removes the resin. Recheck potassium afterward.</li><li><b>Antibiotic enema (such as neomycin):</b> lowers gut bacteria, per protocol only.</li><li><b>Steroid enema:</b> calms an inflamed rectum, as in proctitis.</li></ul><p>Two more types relieve gas.</p><ul><li><b>Carminative enema:</b> helps expel gas. An example is MGW: magnesium sulfate, glycerin, and water.</li><li><b>Return-flow enema (Harris flush):</b> run a small volume in. Then lower the bag below the rectum so fluid and gas flow back out. Repeat this several times until the gas and swelling ease.</li></ul>",
+     "body": "<p>A <b>medicated enema</b> is a drug order, not just a comfort measure. Check the order, the dose, and the client’s labs like any other medicine.</p><ul><li><b>Sodium polystyrene sulfonate (Kayexalate):</b> lowers a high potassium. The resin trades sodium for potassium in the colon. Give it as a retention enema and have the client hold it as long as possible. A non-sodium cleansing enema then removes the resin. Recheck potassium afterward.</li><li><b>Antibiotic enema (such as neomycin):</b> lowers gut bacteria, per protocol only.</li><li><b>Steroid enema:</b> calms an inflamed rectum, as in proctitis. Use it at bedtime, lying on the left side, and hold it as long as possible, ideally all night.</li></ul><p>Two more types relieve gas.</p><ul><li><b>Carminative enema:</b> helps expel gas. An example is MGW: magnesium sulfate, glycerin, and water.</li><li><b>Return-flow enema (Harris flush):</b> run a small volume in. Then lower the bag below the rectum so fluid and gas flow back out. Repeat this several times until the gas and swelling ease.</li></ul>",
      "check": {
       "q": "A client with a potassium of 6.4 mEq/L receives a Kayexalate retention enema. What outcome shows it worked?",
       "a": "A lower repeat potassium level, not just a bowel movement. Also watch the heart rhythm and for low potassium after repeated doses."
@@ -222,7 +222,7 @@
       "Open the clamp slowly. If the client cramps, clamp briefly, slow the rate, and coach deep breathing.",
       "If you feel resistance, stop. Do not force the tube. Notify the provider if it does not pass.",
       "Remove the tube and ask the client to hold the solution as ordered. Oil-retention is held 30–60 minutes.",
-      "Help the client to the commode or bathroom. Give perineal care.",
+      "Help the client to the commode or bathroom. Give perineal care. If a client has weak sphincter control and cannot hold the fluid, give the enema with the client on a bedpan.",
       "Document type, volume, time retained, stool results, tolerance, and teaching."
      ],
      "example": "<p><b>Order “enemas until clear”:</b> the goal is return with no solid stool. Many policies limit this to three enemas. If the return is still not clear after three, check with the provider before giving more. Repeated enemas can drain fluid and electrolytes.</p>"
@@ -293,7 +293,8 @@
      "bullets": [
       "<b>After TURP:</b> often done for BPH that causes retention or overflow incontinence.",
       "<b>After TURBT</b> or other bladder surgery with a bleeding risk.",
-      "<b>Gross hematuria with clots</b>, such as from radiation cystitis or hemorrhagic cystitis."
+      "<b>Gross hematuria with clots</b>, such as from radiation cystitis or hemorrhagic cystitis.",
+      "<b>TURP syndrome:</b> fluid used during the surgery can be absorbed and dilute sodium. Look for new confusion, restlessness, vomiting, high BP, and a slow pulse. Notify the provider at once and expect a stat sodium level."
      ],
      "check": {
       "q": "The supply room is out of 3-L saline irrigation bags. A coworker suggests hanging sterile water. What do you say?",
@@ -355,10 +356,10 @@
      "heading": "Bladder spasms and BPH medicines",
      "keyIdea": "Treat a spasm by first ruling out a blocked catheter, then give antispasmodics as ordered; alpha-blockers for BPH relax smooth muscle and can drop blood pressure.",
      "source": "Unit 5 slides, Elimination Lab, slides 20–21; Module 5 Elimination Exemplars, slide 17; Unit 5 slides, Elimination, slide 17",
-     "body": "<p><b>Bladder spasms</b> are common after TURP. The client feels a sudden, cramping urge to void. Urine may leak around the catheter. Clots are a common trigger, so check that the catheter drains first. Then give an antispasmodic as ordered. Oxybutynin or a belladonna and opium suppository may be ordered. Oxybutynin is anticholinergic. Watch older adults for confusion and dry mouth.</p><p><b>Alpha-blockers</b>, such as tamsulosin and doxazosin, relax smooth muscle in the prostate and bladder neck. Urine then flows more easily. They also relax blood vessels. That can cause dizziness or fainting when the client stands, called <b>orthostatic hypotension</b>.</p>",
+     "body": "<p><b>Bladder spasms</b> are common after TURP. The client feels a sudden, cramping urge to void. Urine may leak around the catheter. Clots are a common trigger, so check that the catheter drains first. Then give an antispasmodic as ordered. Oxybutynin or a belladonna and opium suppository may be ordered. Oxybutynin is anticholinergic. Watch older adults for confusion and dry mouth. For new confusion, hold the next dose and notify the provider.</p><p><b>Alpha-blockers</b>, such as tamsulosin and doxazosin, relax smooth muscle in the prostate and bladder neck. Urine then flows more easily. They also relax blood vessels. That can cause dizziness or fainting when the client stands, called <b>orthostatic hypotension</b>.</p>",
      "bullets": [
       "Rise slowly: sit on the edge of the bed, then stand. Sit back down if dizzy.",
-      "Take the first dose at bedtime if prescribed. Avoid driving until the client knows how the drug affects them.",
+      "Take the first dose at bedtime if prescribed. Terazosin is always started this way. Avoid driving until the client knows how the drug affects them.",
       "Limit alcohol and hot showers, which also lower blood pressure.",
       "Tell the provider about any erectile dysfunction drug. The combination lowers blood pressure more.",
       "Tell the eye surgeon before cataract surgery. These drugs can affect the iris during surgery."

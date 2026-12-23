@@ -32,7 +32,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary.",
+    "Disease may be silent."
+   ]
   },
   {
    "id": "m46-x1-002",
@@ -69,7 +76,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "Vaccines, healthy-habit teaching",
+    "A screening test or self-exam is secondary."
+   ]
   },
   {
    "id": "m46-x1-003",
@@ -129,9 +143,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|Is primary care the same as primary prevention?"
+   ],
+   "hl": [
+    "hospitals, rehab centers, and extended care facilities",
+    "Every setting can deliver all three levels."
+   ]
   },
   {
    "id": "m46-x1-005",
@@ -162,7 +183,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A new breast lump or other possible cancer sign comes before a routine vaccine"
+   ]
   },
   {
    "id": "m46-x1-006",
@@ -262,7 +289,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "Tell me how you will take this tomorrow morning."
+   ]
   },
   {
    "id": "m46-x1-009",
@@ -396,7 +429,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "prevention-settings|What are ACEs, and what builds resiliency?"
+   ],
+   "hl": [
+    "parents divorcing, seeing violence at home, and a brother or sister in detention.",
+    "a parent with addiction or mental illness."
+   ]
   },
   {
    "id": "m46-x1-013",
@@ -427,7 +467,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|North Carolina practice note"
+   ],
+   "hl": [
+    "anyone with reasonable cause to believe a disabled adult needs protective services must report"
+   ]
   },
   {
    "id": "m46-x1-014",
@@ -458,7 +504,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|Is primary care the same as primary prevention?"
+   ],
+   "hl": [
+    "fits a stable client with a willing helper, even for weeks of IV antibiotics."
+   ]
   },
   {
    "id": "m46-x1-015",
@@ -489,7 +541,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|How are people and technology changing care?"
+   ],
+   "hl": [
+    "Check two identifiers, print a new band, scan it, and report the problem."
+   ]
   },
   {
    "id": "m46-x1-016",
@@ -549,7 +607,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -585,8 +643,15 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
-   "clientNeed": "Health Promotion and Maintenance"
+   "difficulty": 2,
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "focus on symptom control and the highest quality of life.",
+    "PT, rehab, palliative care."
+   ]
   },
   {
    "id": "m46-x1-019",
@@ -647,7 +712,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "give an oral syringe marked in mL. Have the parent draw up the dose."
+   ]
   },
   {
    "id": "m46-x1-021",
@@ -682,7 +753,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A flu shot for a client with COPD is still primary.",
+    "cardiac rehab",
+    "Hospice and palliative symptom care",
+    "Mammogram"
+   ]
   },
   {
    "id": "m46-x1-022",
@@ -713,7 +793,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|What are ACEs, and what builds resiliency?"
+   ],
+   "hl": [
+    "Ask directly about thoughts of killing themselves before any referral."
+   ]
   },
   {
    "id": "m46-x1-023",
@@ -750,7 +836,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary."
+   ]
   },
   {
    "id": "m46-x1-024",
@@ -781,7 +873,14 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|How are people and technology changing care?"
+   ],
+   "hl": [
+    "Hold the dose and assess.",
+    "check the apical pulse and BP, then call the provider."
+   ]
   },
   {
    "id": "m46-x1-025",
@@ -818,7 +917,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary."
+   ]
   },
   {
    "id": "m46-x1-026",
@@ -856,7 +961,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "You cannot judge it by looks or schooling.",
+    "Teach 2–3 key points, safety first.",
+    "Written sheets back up, never replace, teaching."
+   ]
   },
   {
    "id": "m46-x1-027",
@@ -887,7 +1000,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|Course Table 46.1: every example by level"
+   ],
+   "hl": [
+    "Teach employers and workers about job safety."
+   ]
   },
   {
    "id": "m46-x1-028",
@@ -918,7 +1037,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|How the NCLEX tests this"
+   ],
+   "hl": [
+    "New numbness, slurred speech, or chest pain is an emergency."
+   ]
   },
   {
    "id": "m46-x1-029",
@@ -951,7 +1076,13 @@
    "focus": "Client Teaching",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "Discharge is not safe yet. Tell the provider and case manager."
+   ]
   },
   {
    "id": "m46-x1-030",
@@ -982,7 +1113,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "Check the body first, then tell the provider, then call social work.",
+    "plus nausea, belly pain, and deep, fast breathing suggest ketoacidosis."
+   ]
   },
   {
    "id": "m46-x1-031",
@@ -1013,7 +1151,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?",
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "Payment questions never delay screening.",
+    "needs to be examined now."
+   ]
   },
   {
    "id": "m46-x1-032",
@@ -1044,7 +1190,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "EMTALA (a law, not insurance)",
+    "sliding fee scale"
+   ]
   },
   {
    "id": "m46-x1-033",
@@ -1075,7 +1228,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The health department gives them at low or no cost."
+   ]
   },
   {
    "id": "m46-x1-034",
@@ -1112,7 +1271,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "care-models-access|What are the three frameworks of care?",
+    "care-models-access|What does a case manager do?"
+   ],
+   "hl": [
+    "Arranging services and follow-up across settings",
+    "Evaluate outcomes such as readmissions"
+   ]
   },
   {
    "id": "m46-x1-035",
@@ -1205,7 +1372,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|What are the three frameworks of care?"
+   ],
+   "hl": [
+    "The competent client still decides who joins those decisions."
+   ]
   },
   {
    "id": "m46-x1-038",
@@ -1399,7 +1572,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "It does not pay for long-term custodial care.",
+    "long-term nursing home care"
+   ]
   },
   {
    "id": "m46-x1-044",
@@ -1434,7 +1614,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "sliding fee scale"
+   ]
   },
   {
    "id": "m46-x1-045",
@@ -1465,7 +1651,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "chest pressure, sudden one-sided weakness, or bleeding that will not stop.",
+    "Some wait too long with chest pressure."
+   ]
   },
   {
    "id": "m46-x1-046",
@@ -1533,7 +1726,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "chest pressure, sudden one-sided weakness, or bleeding that will not stop.",
+    "Colds and refills go to the clinic."
+   ]
   },
   {
    "id": "m46-x1-048",
@@ -1633,7 +1833,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "Check the body first, then tell the provider, then call social work.",
+    "Fast weight gain after halving heart pills suggests fluid buildup.",
+    "Never label the client noncompliant."
+   ]
   },
   {
    "id": "m46-x1-051",
@@ -1694,7 +1902,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "plans that follow the ACA cannot refuse a client because of one."
+   ]
   },
   {
    "id": "m46-x1-053",
@@ -1761,7 +1975,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?"
+   ],
+   "hl": [
+    "Call 911, even if the drive is long."
+   ]
   },
   {
    "id": "m46-x1-055",
@@ -1794,7 +2014,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|What does access to care mean?",
+    "prevention-settings|How are people and technology changing care?"
+   ],
+   "hl": [
+    "Rural areas lack specialists",
+    "brings specialists to rural and remote areas"
+   ]
   },
   {
    "id": "m46-x1-056",
@@ -1860,7 +2088,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "care-models-access|What are the three frameworks of care?"
+   ],
+   "hl": [
+    "The competent client still decides who joins those decisions."
+   ]
   },
   {
    "id": "m46-x1-058",
@@ -1891,7 +2125,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "it pays for short-term skilled care after a qualifying hospital stay."
+   ]
   },
   {
    "id": "m46-x1-059",
@@ -1926,7 +2166,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The hospital must give a medical screening exam regardless of ability to pay.",
+    "arrange a proper transfer. Payment questions never delay screening."
+   ]
   },
   {
    "id": "m46-x1-060",
@@ -2086,7 +2333,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "never assume another nurse saw a change. Report it to the responsible RN right away."
+   ]
   },
   {
    "id": "m46-x1-064",
@@ -2214,9 +2467,16 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "check in at a set time, read each result, and reassess any abnormal one.",
+    "The RN stays accountable either way."
+   ]
   },
   {
    "id": "m46-x1-068",
@@ -2253,7 +2513,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "Aide reports new confusion, chest pressure, or a falling SpO2?",
+    "The RN goes to assess now"
+   ]
   },
   {
    "id": "m46-x1-069",
@@ -2291,7 +2558,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "check in at a set time, read each result, and reassess any abnormal one."
+   ]
   },
   {
    "id": "m46-x1-070",
@@ -2322,7 +2595,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "Accept, and explain your unit"
+   ]
   },
   {
    "id": "m46-x1-071",
@@ -2353,7 +2632,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "Frequent daily assignment changes reduce continuity"
+   ]
   },
   {
    "id": "m46-x1-072",
@@ -2384,7 +2669,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "Pick the client in danger now, such as one climbing out of bed"
+   ]
   },
   {
    "id": "m46-x1-073",
@@ -2452,7 +2743,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "give it to the client with suspected tuberculosis"
+   ]
   },
   {
    "id": "m46-x1-075",
@@ -2481,7 +2778,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -2545,7 +2842,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "Do the task yourself, or train and watch the aide first."
+   ]
   },
   {
    "id": "m46-x1-078",
@@ -2645,7 +2948,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "State the clinical need, then go up the chain of command if the answer is still no.",
+    "never by status"
+   ]
   },
   {
    "id": "m46-x1-081",
@@ -2788,9 +3098,15 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|North Carolina practice note"
+   ],
+   "hl": [
+    "human error gets support and a system fix."
+   ]
   },
   {
    "id": "m46-x1-084",
@@ -2821,7 +3137,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "See the client with heart failure who gained 3 lb since yesterday."
+   ]
   },
   {
    "id": "m46-x1-085",
@@ -2850,7 +3172,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -2922,7 +3244,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "High continuity; strong nurse-client relationship",
+    "Needs more RNs"
+   ]
   },
   {
    "id": "m46-x1-088",
@@ -2953,7 +3282,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "one whose coma score is falling. Pleasant behavior does not count."
+   ]
   },
   {
    "id": "m46-x1-089",
@@ -2987,7 +3322,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "Take it to leaders or lawmakers without client names."
+   ]
   },
   {
    "id": "m46-x1-090",
@@ -3018,7 +3359,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "review the data, find the cause, test one change, and measure again."
+   ]
   },
   {
    "id": "m46-x1-091",
@@ -3058,7 +3405,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "EMTALA, scope of practice, delegation rules",
+    "Pushing for an interpreter",
+    "Giving a scarce bed by need, not insurance"
+   ]
   },
   {
    "id": "m46-x1-092",
@@ -3091,7 +3446,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "Take it to leaders or lawmakers without client names."
+   ]
   }
  ]
 }

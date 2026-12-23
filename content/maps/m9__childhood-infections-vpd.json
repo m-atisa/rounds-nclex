@@ -1,0 +1,90 @@
+{
+ "center": "Vaccine-preventable childhood infections",
+ "note": "Serious airway, brain, toxin, and gut infections that vaccines prevent but nurses must still recognize.",
+ "branches": [
+  {
+   "title": "Airway infections",
+   "link": "can block breathing through",
+   "kind": "concept",
+   "points": [
+    "Pertussis: infants stop breathing instead of whooping",
+    "Epiglottitis: drooling, tripod, muffled voice; never look with tongue blade",
+    "Diphtheria: gray throat membrane; never scrape it",
+    "New stridor: airway is narrowing, get help"
+   ]
+  },
+  {
+   "title": "Brain and blood infections",
+   "link": "can spread to",
+   "kind": "concept",
+   "points": [
+    "Fever with spots that do not blanch is an emergency",
+    "Spots merging, low BP, oozing: shock and clotting failure",
+    "Infant meningitis: bulging fontanel, poor feeding, irritable",
+    "No spleen or sickle cell: any fever is urgent"
+   ]
+  },
+  {
+   "title": "Toxin and nerve diseases",
+   "link": "can paralyze through",
+   "kind": "concept",
+   "points": [
+    "Tetanus: locked jaw, painful spasms; dark, quiet room",
+    "Polio: short phrases and weak cough mean failing breathing",
+    "The child is awake: explain and calm",
+    "Having tetanus gives no immunity; vaccinate"
+   ]
+  },
+  {
+   "title": "Precautions and end points",
+   "link": "is contained by",
+   "kind": "action",
+   "points": [
+    "Meningococcal and Hib: droplet, 24 hours of antibiotics",
+    "Pertussis: droplet, 5 days of antibiotics",
+    "Rotavirus: contact, soap and water, bleach",
+    "Start on suspicion; do not wait for cultures"
+   ]
+  },
+  {
+   "title": "Treat and protect contacts",
+   "link": "is treated with",
+   "kind": "med",
+   "points": [
+    "Meningococcal contacts: antibiotic, ideally within 24 hours",
+    "Dirty wound: booster if 5 or more years",
+    "Under 3 doses plus dirty wound: immune globulin too",
+    "Rotavirus: 5 mL oral rehydration every 1 to 2 minutes"
+   ]
+  },
+  {
+   "title": "Vaccines and family talks",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Tdap every pregnancy at 27 to 36 weeks",
+    "Flu yearly from 6 months; no aspirin",
+    "Hesitant family: ask, listen, recommend clearly",
+    "Poor access: rides, evening clinics, free vaccines"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Pertussis spreads most when it looks like a cold"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Give antibiotics fast, then treat close contacts"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Vaccine doses decide whether immune globulin is needed"
+  }
+ ],
+ "nclex": "A changing airway or spots that do not blanch with poor perfusion come first. Isolate on suspicion, then culture and treat."
+}

@@ -34,7 +34,13 @@
    "takeaway": "When an infant is losing fluid, assess hydration status first; infants can become dehydrated within hours.",
    "hintContent": "Think about why an infant’s fluid balance changes faster than an adult’s and which data show how much has been lost.",
    "hintStrategy": "With no emergency described, choose the option that assesses before the nurse teaches or intervenes.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "weigh the infant and check the soft spot, mouth, and wet diapers before you teach or test."
+   ]
   },
   {
    "id": "m6-x1-002",
@@ -291,7 +297,14 @@
    "takeaway": "Rapid blood loss threatens circulation most because the intravascular compartment holds only about 5 L.",
    "hintContent": "Recall the size of the intravascular compartment and where each fluid comes from.",
    "hintStrategy": "When volumes are equal, compare how fast each loss occurred and which compartment it drains.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-body-fluids|How does fluid reach the cells?",
+    "fe-body-fluids|Where does body fluid live?"
+   ],
+   "hl": [
+    "Speed matters: losing 1 L of blood in 30 minutes, about 20% of blood volume"
+   ]
   },
   {
    "id": "m6-x1-009",
@@ -324,7 +337,13 @@
    "takeaway": "Advocate early for fluids when an older adult’s NPO period is extended; comfort measures do not replace intake.",
    "hintContent": "Consider how long an older adult can safely go without intake and who can change an NPO order.",
    "hintStrategy": "When an order blocks a needed action, the best choice is usually to contact the provider rather than ignore the order or follow it passively.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "Call the surgeon to clarify the order and ask for IV fluids. Do not give sips against an NPO order."
+   ]
   },
   {
    "id": "m6-x1-010",
@@ -355,7 +374,13 @@
    "takeaway": "Support cultural practices with a safe plan; older adults should drink on a schedule, not by thirst.",
    "hintContent": "Combine what you know about older adults’ thirst sense with respect for the client’s beliefs.",
    "hintStrategy": "Eliminate answers that override the client’s choice when a safe, culturally respectful option exists.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "plan steady drinking between sunset and dawn. Break the fast for dizziness or confusion."
+   ]
   },
   {
    "id": "m6-x1-011",
@@ -738,7 +763,16 @@
    "rationale": "Older adults are at higher risk for dehydration for three linked reasons: a decreased thirst sensation, lower muscle mass (so less total body water, about 45–50%), and reduced renal reserve from fewer working nephrons. Together, these mean an older adult can become dehydrated without feeling thirsty and with little reserve to absorb the loss. The fat option is tempting because fat seems like a storage tissue, but fat holds very little water. This is why nurses offer fluids to older adults on a schedule rather than waiting for them to ask.",
    "takeaway": "Older adults lose thirst, muscle-held water, and kidney reserve, so dehydration can develop silently.",
    "hintContent": "Recall the three age-related changes that raise an older adult’s risk for dehydration.",
-   "hintStrategy": "Evaluate each option as true or false on its own; watch for options that reverse a known age-related change."
+   "hintStrategy": "Evaluate each option as true or false on its own; watch for options that reverse a known age-related change.",
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?",
+    "fe-body-fluids|How does body water change with age?"
+   ],
+   "hl": [
+    "Their thirst sense is weaker.",
+    "They have less muscle, so less water.",
+    "because they have fewer working nephrons"
+   ]
   },
   {
    "id": "m6-x1-022",
@@ -1214,7 +1248,14 @@
    "takeaway": "High capillary pressure pushes fluid into the tissues; when it reaches the lungs, breathing comes first.",
    "hintContent": "Ask where the filtered fluid is causing the greatest threat to the ABCs.",
    "hintStrategy": "Compare today with yesterday; a new change in breathing outranks stable findings.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-fluid-movement|Why does edema form?",
+    "fe-fluid-movement|How does filtration push fluid out?"
+   ],
+   "hl": [
+    "If fluid builds up in the lungs, breathing becomes the priority."
+   ]
   },
   {
    "id": "m6-x1-033",
@@ -1247,7 +1288,14 @@
    "takeaway": "Only isotonic 0.9% sodium chloride touches red cells; a dilute fluid makes them swell and burst.",
    "hintContent": "Predict what happens to a red blood cell placed in a fluid that acts like water.",
    "hintStrategy": "When a setup error could harm the client, correct the error before starting, even if it takes time.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?"
+   ],
+   "hl": [
+    "Only 0.9% sodium chloride is hung with a blood transfusion.",
+    "If the tubing was primed with anything else, replace it first."
+   ]
   },
   {
    "id": "m6-x1-034",
@@ -1631,7 +1679,14 @@
    "takeaway": "Hypertonic fluid pulls water out of cells; hypotonic fluid pushes water into them.",
    "hintContent": "Decide which side of the cell membrane has more solute once the fluid is infused.",
    "hintStrategy": "For tonicity items, first decide where solute is higher, then send water there.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?"
+   ],
+   "hl": [
+    "A hypertonic fluid can be ordered on purpose to pull water out of swollen brain cells.",
+    "Water moves OUT of cells"
+   ]
   },
   {
    "id": "m6-x1-046",
@@ -2097,7 +2152,13 @@
    "rationale": "Dependent ankle swelling comes from filtration: when blood pools in the lower legs, hydrostatic pressure in those capillaries rises and pushes more fluid into the tissues. Measures that lower that pressure, such as elevating the legs, moving and flexing the ankles, and lying on the left side, help fluid return. Drinking less water is tempting because it seems to reduce fluid, but the problem is pressure, not intake, and pregnant clients need adequate fluids. Tight bands and crossed legs trap blood below the point of pressure.",
    "takeaway": "Dependent edema responds to lowering leg capillary pressure, not to drinking less.",
    "hintContent": "Think about what raises or lowers pressure in the capillaries of the lower legs.",
-   "hintStrategy": "Select options that reduce the driving pressure; reject those that restrict intake or squeeze vessels."
+   "hintStrategy": "Select options that reduce the driving pressure; reject those that restrict intake or squeeze vessels.",
+   "guide": [
+    "fe-fluid-movement|Why does edema form?"
+   ],
+   "hl": [
+    "raise the legs, move the ankles often, and rest on the left side in pregnancy. Do not cross the legs or wear tight bands."
+   ]
   },
   {
    "id": "m6-x1-059",
@@ -2293,7 +2354,14 @@
    "takeaway": "During any fluid infusion in an older adult, new crackles or dyspnea outrank expected site changes.",
    "hintContent": "Recall how fluid given by hypodermoclysis reaches the bloodstream.",
    "hintStrategy": "Separate expected effects of the route from unexpected findings that threaten breathing.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-intake-output|How does fluid get in?",
+    "fe-volume-excess|First-do priorities: RESTRICT"
+   ],
+   "hl": [
+    "Soft swelling and coolness at the site are expected. Crackles or trouble breathing are not."
+   ]
   },
   {
    "id": "m6-x1-064",
@@ -2398,7 +2466,14 @@
    "takeaway": "Heat and sweat losses: stop the loss and replace fluid; dark, scant urine shows ADH conserving water.",
    "hintContent": "Interpret his urine using what ADH does when body fluids are concentrated.",
    "hintStrategy": "When a client is alert and losing fluid, choose the least invasive action that stops the loss and replaces it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-intake-output|What makes a person thirsty?",
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "move to a cool place and drink fluids first. Skip salt tablets"
+   ]
   },
   {
    "id": "m6-x1-066",
@@ -2493,7 +2568,13 @@
    "takeaway": "ADH comes from the pituitary; large volumes of very dilute urine suggest ADH is missing.",
    "hintContent": "Recall where ADH comes from and what the kidneys do without it.",
    "hintStrategy": "Link the surgery site to the hormone it affects, then predict the output.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "Large amounts of very dilute urine suggest ADH is missing. Report it promptly"
+   ]
   },
   {
    "id": "m6-x1-069",
@@ -3082,7 +3163,15 @@
    "rationale": "Strict I&O depends on accurate measurement and complete recording. All intake (oral, tube, IV, medications, irrigations) and all measurable output (urine, stool, emesis, drainage, bleeding) are recorded using measured volumes. Insensible losses from the skin and lungs are not recorded because they cannot be measured, but the nurse keeps them in mind. Recording the ordered IV rate is tempting because it is quick, but the actual infused volume is what entered the client.",
    "takeaway": "Measure, don’t estimate; record all intake and all measurable output, but not insensible losses.",
    "hintContent": "Recall what counts as intake, what counts as measurable output, and what is left off.",
-   "hintStrategy": "Look for options that use estimates or partial recording; those are the errors."
+   "hintStrategy": "Look for options that use estimates or partial recording; those are the errors.",
+   "guide": [
+    "fe-intake-output|How does fluid get in?",
+    "fe-intake-output|Sensible vs insensible: which losses count?"
+   ],
+   "hl": [
+    "Read the container at eye level, and record the IV volume that actually went in.",
+    "count every source"
+   ]
   }
  ]
 }

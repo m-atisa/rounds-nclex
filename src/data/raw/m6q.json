@@ -37,8 +37,8 @@
     "Correct. Body fluids carry heat and make sweating possible. With too little water the body cannot cool itself — especially dangerous in hot weather.",
     "Correct. Water inside and around cells helps them keep their normal shape and structure; when water is lost, cells cannot maintain it.",
     "Correct. Fluid is the transport medium for oxygen, nutrients, and wastes. Low volume slows delivery and waste removal.",
-    "The body does not store potassium — it must be taken in every day. This is not a function of body water.",
-    "Bicarbonate is produced by the body and regulated by the kidneys; it is not obtained from the diet, and producing it is not a function of body water.",
+    "Incorrect. The body does not store potassium — it must be taken in every day. This is not a function of body water.",
+    "Incorrect. Bicarbonate is produced by the body and regulated by the kidneys; it is not obtained from the diet, and producing it is not a function of body water.",
     "Correct. Body fluids such as cerebrospinal fluid and joint fluid act as a shock absorber and insulator."
    ],
    "rationale": "Body fluids maintain body temperature, help cells keep their shape and structure, transport nutrients, oxygen, and wastes, and act as a shock absorber and insulator. This client is doubly at risk: older adults have a decreased thirst sensation and less total body water, and a high environmental temperature increases fluid loss through sweating. The two distractors are facts about electrolytes (potassium is not stored; bicarbonate is made by the body), not jobs that water performs.",
@@ -77,7 +77,15 @@
    "takeaway": "Bleeding empties the vessels first; the interstitial space is the nearest reserve to refill them.",
    "hintContent": "Connect the three parts of the ECF with their size and location relative to the capillaries, and recall how filtration moves fluid between blood and tissues.",
    "hintStrategy": "First decide which compartment blood belongs to, then eliminate options that name the wrong compartment or a reserve too small to matter.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-body-fluids|How does fluid reach the cells?",
+    "fe-body-fluids|Where does body fluid live?"
+   ],
+   "hl": [
+    "When a client bleeds, the blood vessels empty first.",
+    "The interstitial space is the nearest reserve to refill them."
+   ]
   },
   {
    "id": "m6q-003",
@@ -140,9 +148,9 @@
     "Correct. A large body and lung surface area relative to size allows rapid fluid exchange and greater insensible loss through the skin and breathing.",
     "Correct. Immature kidneys cannot conserve water well, so losses are not offset.",
     "Correct. Infants cannot communicate thirst except by crying and rely completely on caregivers to provide fluids.",
-    "The opposite is true: a newborn is about 75% water (a premature infant about 90%) versus about 60% in adults. The higher percentage does not protect the infant because that water turns over quickly.",
-    "Muscle mass is not the reason; infants have relatively little muscle. Their risk comes from surface area, immature kidneys, and dependence on caregivers.",
-    "A decreased thirst sensation is an older-adult change. Infants feel thirst but can express it only by crying."
+    "Incorrect. The opposite is true: a newborn is about 75% water (a premature infant about 90%) versus about 60% in adults. The higher percentage does not protect the infant because that water turns over quickly.",
+    "Incorrect. Muscle mass is not the reason; infants have relatively little muscle. Their risk comes from surface area, immature kidneys, and dependence on caregivers.",
+    "Incorrect. A decreased thirst sensation is an older-adult change. Infants feel thirst but can express it only by crying."
    ],
    "rationale": "Neonates and infants are at higher risk for fluid loss because they cannot communicate thirst except by crying, depend on caregivers for intake, have a large body and lung surface area that allows rapid fluid exchange, and have immature kidneys with limited reserve. Fluid balance can change within hours, so the nurse monitors intake, output, and weight closely.",
    "takeaway": "Infants: big surface area, small kidney reserve, no words for thirst — balance can change in hours.",
@@ -181,7 +189,14 @@
    "takeaway": "The smaller the client and the more ongoing the loss, the faster the imbalance — see the infant first.",
    "hintContent": "Connect infant lifespan risk factors with abnormal output routes and what fewer wet diapers means for output.",
    "hintStrategy": "Ask which client has both the least fluid reserve and evidence that losses are still happening.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "Few wet diapers with sleepiness, poor feeding, or ongoing vomiting or diarrhea means the infant is seen today.",
+    "Their fluid balance can change quickly."
+   ]
   },
   {
    "id": "m6q-006",
@@ -276,9 +291,9 @@
     "Correct. Balance occurs when intake ≈ output. Intake slightly above recorded output is expected because insensible losses from the skin and lungs are not counted in the output total.",
     "Correct. A stable daily weight under the same conditions means no net gain or loss of fluid (1 kg ≈ 1 L).",
     "Correct. Normal serum osmolality is 280–300 mOsm/kg, showing a normal concentration of body fluid.",
-    "Above the normal 1.005–1.030 range. Very concentrated urine suggests the kidneys are conserving water.",
-    "Minimum output is 0.5 mL/kg/hr × 70 kg = 35 mL/hr. 28 mL/hr is below the expected amount.",
-    "Above 145 mEq/L is hypernatremia. Sodium level depends largely on how much water is in the body, so this suggests a concentration problem."
+    "Incorrect. Above the normal 1.005–1.030 range. Very concentrated urine suggests the kidneys are conserving water.",
+    "Incorrect. Minimum output is 0.5 mL/kg/hr × 70 kg = 35 mL/hr. 28 mL/hr is below the expected amount.",
+    "Incorrect. Above 145 mEq/L is hypernatremia. Sodium level depends largely on how much water is in the body, so this suggests a concentration problem."
    ],
    "rationale": "Fluid and electrolyte balance means the right amount of fluid (volume), the right concentration (osmolality), and the right electrolyte levels. Volume is reflected by intake ≈ output and a stable daily weight; concentration by serum osmolality (280–300 mOsm/kg) and urine specific gravity (1.005–1.030); electrolytes by serum values such as sodium (135–145 mEq/L). Urine output should be at least 0.5 mL/kg/hr.",
    "takeaway": "Balance looks like intake ≈ output, a stable weight, adequate urine output, and labs inside their normal ranges.",
@@ -314,9 +329,9 @@
    "optionRationales": [
     "Correct. Intracellular fluid makes up most body fluid (about 40% of body weight versus about 20% for ECF).",
     "Correct. The fluid surrounding cells is the largest portion of the ECF.",
-    "Body fluid is water plus the substances dissolved in it.",
-    "Blood samples reflect the extracellular fluid. Intracellular levels cannot be measured directly.",
-    "All body fluids contain electrolytes, but the amounts vary by location — for example, potassium is mainly intracellular and sodium mainly extracellular.",
+    "Incorrect. Body fluid is water plus the substances dissolved in it.",
+    "Incorrect. Blood samples reflect the extracellular fluid. Intracellular levels cannot be measured directly.",
+    "Incorrect. All body fluids contain electrolytes, but the amounts vary by location — for example, potassium is mainly intracellular and sodium mainly extracellular.",
     "Correct. Electrolytes are ions such as Na⁺, K⁺, Ca²⁺, Mg²⁺, HCO₃⁻, and PO₄³⁻."
    ],
    "rationale": "Most body fluid is intracellular; the ECF is divided into interstitial (largest), intravascular, and transcellular fluid. Fluid is water plus dissolved substances, and electrolytes are charged particles whose amounts differ by compartment. Because blood tests sample the ECF, serum electrolyte values show what is happening outside the cells, not inside them.",
@@ -419,8 +434,8 @@
     "Correct. Diffusion is the movement of solutes from high to low concentration until balance is reached.",
     "Correct. Water moves from low solute concentration to high solute concentration across a semipermeable membrane.",
     "Correct. Pressure pushes fluid out at the arterial end of the capillary, and fluid moves back in at the venous end.",
-    "Active transport moves particles against the concentration gradient and requires energy (ATP).",
-    "Diffusion describes solute movement. Water moves toward the side with more solute, not away from it.",
+    "Incorrect. Active transport moves particles against the concentration gradient and requires energy (ATP).",
+    "Incorrect. Diffusion describes solute movement. Water moves toward the side with more solute, not away from it.",
     "Correct. High solute = less water; low solute = more water. That is why water moves toward higher solute."
    ],
    "rationale": "Filtration: pressure pushes fluid from capillaries into tissues at the arterial end, and fluid returns at the venous end. Osmosis: water crosses a semipermeable membrane toward the higher solute concentration. Diffusion: solutes move from high to low concentration. Active transport: particles move against the gradient using ATP, as in the Na⁺/K⁺ pump.",
@@ -459,9 +474,9 @@
     "Correct. This keeps sodium mainly in the ECF and potassium mainly in the ICF.",
     "Correct. The pump is an example of active transport, which requires ATP.",
     "Correct. Moving particles against the gradient is what makes energy necessary.",
-    "Diffusion is passive movement from high to low concentration. The pump is active transport.",
+    "Incorrect. Diffusion is passive movement from high to low concentration. The pump is active transport.",
     "Correct. Magnesium activates the sodium/potassium pump, one reason it is called the stabilizer electrolyte.",
-    "The pump moves potassium into the cell, which is why potassium is the main intracellular electrolyte."
+    "Incorrect. The pump moves potassium into the cell, which is why potassium is the main intracellular electrolyte."
    ],
    "rationale": "Sometimes the body must move particles against their concentration gradient, which requires energy (ATP). The Na⁺/K⁺ pump moves sodium out of the cell and potassium into the cell, maintaining normal cell function and the different electrolyte make-up of the ICF and ECF. Magnesium is needed to activate the pump.",
    "takeaway": "Na⁺ out, K⁺ in, ATP required — and magnesium switches the pump on.",
@@ -498,7 +513,14 @@
    "rationale": "Filtration moves fluid between blood vessels and tissues: pressure pushes fluid out at the arterial end of the capillary, and fluid moves back in at the venous end. Heart failure is a chronic condition listed as a risk factor because raised pressure in the capillaries shifts that balance — more fluid leaves than returns, and it accumulates in the tissues.",
    "takeaway": "Think “pressure pushes fluid”: when capillary pressure rises, fluid piles up in the tissues.",
    "hintContent": "Connect the filtration process at the arterial and venous ends of a capillary with what happens when pressure in the vessels rises.",
-   "hintStrategy": "Identify which process is driven by pressure, then eliminate options that misname what moves or where it goes."
+   "hintStrategy": "Identify which process is driven by pressure, then eliminate options that misname what moves or where it goes.",
+   "guide": [
+    "fe-fluid-movement|Why does edema form?",
+    "fe-fluid-movement|How does filtration push fluid out?"
+   ],
+   "hl": [
+    "Pressure goes up: more push forces more fluid into the tissues."
+   ]
   },
   {
    "id": "m6q-015",
@@ -564,7 +586,14 @@
    "takeaway": "Where sodium goes, water follows — cutting sodium is how you cut retained fluid.",
    "hintContent": "Connect the key idea of osmosis (“water follows sodium”) with sodium’s dietary sources and what salt substitutes contain.",
    "hintStrategy": "Find the option that corrects the client’s specific misunderstanding; then rule out options that are unsafe or true but beside the point.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ],
+   "hl": [
+    "Cutting sodium is how you cut retained fluid.",
+    "water follows sodium"
+   ]
   },
   {
    "id": "m6q-017",
@@ -596,9 +625,9 @@
     "Correct. Filtration is pressure-driven movement between blood and tissues that delivers oxygen and nutrients.",
     "Correct. Osmosis moves water toward the higher solute concentration across a semipermeable membrane.",
     "Correct. Movement against a gradient that uses ATP is active transport (the Na⁺/K⁺ pump).",
-    "Albumin is a large protein that stays in the vessels and pulls water into the bloodstream, not out into the tissues.",
-    "Diffusion is solute movement from high to low concentration; water moves toward the side with more solute.",
-    "Fluid returning at the venous end is part of filtration and capillary exchange; it does not use ATP."
+    "Incorrect. Albumin is a large protein that stays in the vessels and pulls water into the bloodstream, not out into the tissues.",
+    "Incorrect. Diffusion is solute movement from high to low concentration; water moves toward the side with more solute.",
+    "Incorrect. Fluid returning at the venous end is part of filtration and capillary exchange; it does not use ATP."
    ],
    "rationale": "Each process has a signature. Filtration: pressure moves fluid between capillaries and tissues (out at the arterial end, back in at the venous end). Osmosis: water moves toward higher solute. Diffusion: solutes move from high to low. Active transport: particles move against the gradient using ATP. Albumin keeps water inside the vessels through oncotic pressure.",
    "takeaway": "Ask what moves (water or solute), which way, and whether it costs energy — the answer names the process.",
@@ -667,16 +696,24 @@
    ],
    "optionRationales": [
     "Correct. Water moves from the lower solute concentration (the dilute ECF) toward the higher solute concentration (inside the cells).",
-    "This would occur if the ECF were more concentrated than the cells; here it is more dilute.",
+    "Incorrect. This would occur if the ECF were more concentrated than the cells; here it is more dilute.",
     "Correct. Water crossing a semipermeable membrane toward higher solute concentration is osmosis.",
-    "Osmosis is water movement; sodium is kept mainly outside the cells by the Na⁺/K⁺ pump.",
-    "Osmosis is passive and needs no energy. ATP is used for active transport of particles.",
-    "Diluting the ECF with plain water lowers serum osmolality; it does not raise it."
+    "Incorrect. Osmosis is water movement; sodium is kept mainly outside the cells by the Na⁺/K⁺ pump.",
+    "Incorrect. Osmosis is passive and needs no energy. ATP is used for active transport of particles.",
+    "Incorrect. Diluting the ECF with plain water lowers serum osmolality; it does not raise it."
    ],
    "rationale": "In osmosis, water moves across a semipermeable membrane from low solute concentration to high solute concentration until balance is reached. Plain water dilutes the ECF and lowers its osmolality, so water moves into the more concentrated cells. No energy is required — only active transport uses ATP.",
    "takeaway": "Dilute ECF sends water into the cells; concentrated ECF pulls it out — osmosis, no ATP needed.",
    "hintContent": "Recall the direction water moves in osmosis and how adding plain water changes serum osmolality.",
-   "hintStrategy": "Identify the more concentrated side first; every true statement will be consistent with water moving toward it."
+   "hintStrategy": "Identify the more concentrated side first; every true statement will be consistent with water moving toward it.",
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?",
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ],
+   "hl": [
+    "Too much plain water dilutes the ECF and swells cells.",
+    "Water moves INTO cells"
+   ]
   },
   {
    "id": "m6q-020",
@@ -773,8 +810,8 @@
     "Correct. Urine is a sensible (measurable) loss and the primary route of output.",
     "Correct. Drainage from tubes is an abnormal, measurable loss and is recorded as output.",
     "Correct. Wound drainage is a sensible loss included in output.",
-    "Water lost through the lungs is an insensible loss. It cannot be measured directly and is not included in I&O totals, even though it affects hydration.",
-    "Evaporation through the skin is an insensible loss and is not included in I&O totals.",
+    "Incorrect. Water lost through the lungs is an insensible loss. It cannot be measured directly and is not included in I&O totals, even though it affects hydration.",
+    "Incorrect. Evaporation through the skin is an insensible loss and is not included in I&O totals.",
     "Correct. Stool is a measurable output route and is recorded."
    ],
    "rationale": "Sensible losses are measurable — urine, stool, wound drainage, and drainage from tubes — and are recorded as output. Insensible losses through the skin and lungs cannot be measured directly and are not included in I&O totals, although they still affect hydration and increase with fever, heat, and rapid or deep breathing.",
@@ -907,10 +944,10 @@
    "optionRationales": [
     "Correct. Aldosterone retains sodium and water, increasing blood volume and maintaining the ECF.",
     "Correct. ANF promotes loss of sodium and water, increasing urine output.",
-    "ADH conserves water when body fluids are concentrated, producing less urine, not more.",
-    "ADH controls water only; it does not regulate sodium excretion.",
-    "That describes aldosterone. ANF does the opposite.",
-    "Aldosterone maintains and increases ECF volume by retaining sodium and water."
+    "Incorrect. ADH conserves water when body fluids are concentrated, producing less urine, not more.",
+    "Incorrect. ADH controls water only; it does not regulate sodium excretion.",
+    "Incorrect. That describes aldosterone. ANF does the opposite.",
+    "Incorrect. Aldosterone maintains and increases ECF volume by retaining sodium and water."
    ],
    "rationale": "The kidneys control most fluid output, and hormones guide them. Aldosterone keeps sodium and water (raising blood volume and maintaining ECF); ANF opposes aldosterone (losing sodium and water, increasing urine output); ADH controls water only and conserves it when fluids are concentrated, producing less urine.",
    "takeaway": "Aldosterone keeps Na⁺ + water; ANF dumps them; ADH holds water only.",
@@ -981,9 +1018,9 @@
     "Correct. IV fluids enter the bloodstream immediately and bypass the GI tract.",
     "Correct. Fluid is absorbed from the subcutaneous tissue into the circulation without passing through the GI tract.",
     "Correct. Fluid enters the bone marrow and from there the circulation, bypassing the GI tract.",
-    "NG fluids still enter the GI tract and depend on GI absorption.",
-    "The rectum is part of the GI tract, so this route still relies on GI absorption.",
-    "Oral intake depends entirely on GI absorption, which is impaired here."
+    "Incorrect. NG fluids still enter the GI tract and depend on GI absorption.",
+    "Incorrect. The rectum is part of the GI tract, so this route still relies on GI absorption.",
+    "Incorrect. Oral intake depends entirely on GI absorption, which is impaired here."
    ],
    "rationale": "Oral intake is the most common route, but other intake routes include IV fluids, NG or feeding tubes, rectal or body-cavity instillation, subcutaneous infusion (hypodermoclysis), and intraosseous infusion. Absorption happens mainly in the GI tract; fluid that is not absorbed stays in the GI tract and leaves in the stool. When the GI tract is not absorbing, the nurse anticipates a route that bypasses it.",
    "takeaway": "If the gut isn’t absorbing, think IV, subcutaneous, or intraosseous — routes that skip the GI tract.",
@@ -1183,10 +1220,10 @@
    "optionRationales": [
     "Correct. Albumin is a colloid — a large plasma protein that stays in the vascular space.",
     "Correct. Albumin creates oncotic pressure that pulls fluid into the vascular space, supporting blood volume.",
-    "Normal saline is a crystalloid with small particles that move between compartments; albumin is a colloid.",
+    "Incorrect. Normal saline is a crystalloid with small particles that move between compartments; albumin is a colloid.",
     "Correct. The module lists a risk of anaphylaxis for colloid solutions (emphasized with the artificial colloid dextran 40), so the nurse watches for any allergic reaction during a colloid infusion.",
-    "Pulling fluid into the vessels increases blood volume, so fluid overload remains a concern.",
-    "Dextrose solutions provide energy support. Albumin is given to expand blood volume."
+    "Incorrect. Pulling fluid into the vessels increases blood volume, so fluid overload remains a concern.",
+    "Incorrect. Dextrose solutions provide energy support. Albumin is given to expand blood volume."
    ],
    "rationale": "Colloids contain large molecules that stay in the blood vessels and pull fluid into the vascular space. Albumin (5% or 25%) is used in shock and burns and reduces third spacing. The nursing consideration listed for colloids is the risk of anaphylaxis — emphasized with the artificial colloid dextran 40 — so the nurse watches for an allergic reaction during any colloid infusion. Because albumin raises intravascular volume, the nurse also watches for fluid overload.",
    "takeaway": "Albumin stays in the vessels and pulls fluid in — watch the volume, and watch for a reaction as with any colloid.",
@@ -1201,7 +1238,7 @@
     "fe-electrolytes"
    ],
    "ref": "Module 6 · Fluids & Electrolytes · IV Solutions: Crystalloids, Colloids & Albumin",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
@@ -1225,13 +1262,21 @@
     "Correct. Isotonic crystalloids expand vascular and ECF volume and support circulation.",
     "Correct. LR is a balanced electrolyte solution containing sodium, potassium, calcium, and lactate.",
     "Correct. The lactate converts to bicarbonate, a buffer, which helps correct metabolic acidosis.",
-    "That is how colloids work. Crystalloids have small particles that move easily between compartments.",
-    "Normal saline contains sodium chloride and water only; dextrose solutions such as D5W provide energy."
+    "Incorrect. That is how colloids work. Crystalloids have small particles that move easily between compartments.",
+    "Incorrect. Normal saline contains sodium chloride and water only; dextrose solutions such as D5W provide energy."
    ],
    "rationale": "Normal saline and LR are isotonic crystalloids: similar in concentration to blood, they cause no major fluid shift, increase vascular and ECF volume, replace sodium, and support circulation. LR also contains potassium, calcium, and lactate, which converts to bicarbonate to help correct metabolic acidosis. Nursing considerations include the risk of fluid overload (especially in older adults) and dilution of the hematocrit.",
    "takeaway": "NS and LR are isotonic volume expanders; LR adds K⁺, Ca²⁺, and lactate → bicarbonate.",
    "hintContent": "Recall what isotonic crystalloids do and what is in lactated Ringer’s.",
-   "hintStrategy": "Separate crystalloid properties from colloid and dextrose properties, then check each statement."
+   "hintStrategy": "Separate crystalloid properties from colloid and dextrose properties, then check each statement.",
+   "guide": [
+    "fe-iv-solutions|What do normal saline and LR do?",
+    "fe-iv-solutions|What makes lactated Ringer's special?"
+   ],
+   "hl": [
+    "They raise vessel and ECF volume, replace sodium, and support circulation.",
+    "It has sodium, potassium, calcium, and lactate in amounts close to plasma."
+   ]
   },
   {
    "id": "m6q-036",
@@ -1389,10 +1434,10 @@
    "optionRationales": [
     "Correct. Dextrose solutions are used for hydration.",
     "Correct. Dextrose solutions such as D5W and D5½NS are used for hydration and energy support.",
-    "D5½NS has no large protein molecules; it is not a colloid.",
-    "Lactate is a component of lactated Ringer’s, not D5½NS.",
-    "Pulling fluid from the tissues into the vessels is the role of colloids such as albumin.",
-    "The risk of anaphylaxis is the nursing consideration listed for colloids, including dextran 40."
+    "Incorrect. D5½NS has no large protein molecules; it is not a colloid.",
+    "Incorrect. Lactate is a component of lactated Ringer’s, not D5½NS.",
+    "Incorrect. Pulling fluid from the tissues into the vessels is the role of colloids such as albumin.",
+    "Incorrect. The risk of anaphylaxis is the nursing consideration listed for colloids, including dextran 40."
    ],
    "rationale": "Dextrose solutions (D5W, D5½NS) are used for hydration and energy support, which suits a client who cannot eat. Lactate belongs to LR; pulling fluid from tissues and the risk of anaphylaxis belong to colloids, especially the artificial colloid dextran 40.",
    "takeaway": "Dextrose solutions = hydration plus a little energy.",
@@ -1465,7 +1510,14 @@
    "takeaway": "Fluids fixed the volume, not the potassium — check every lab against its normal range.",
    "hintContent": "Recall the normal ranges for potassium, serum osmolality, and urine output, and what normal saline does and does not contain.",
    "hintStrategy": "Classify each finding as expected, normal, or abnormal; the abnormal one is the answer.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-solutions|What do normal saline and LR do?",
+    "fe-electrolytes|How do you name an abnormal lab value?"
+   ],
+   "hl": [
+    "fluids can fix volume while a lab like potassium stays abnormal. Check every lab."
+   ]
   },
   {
    "id": "m6q-043",
@@ -1497,8 +1549,8 @@
     "Correct. Older adults have reduced renal reserve (fewer functioning nephrons) and are specifically named as at risk for fluid overload with isotonic fluids.",
     "Correct. Heart failure is a chronic condition that limits the body’s ability to handle extra volume.",
     "Correct. The kidneys control most fluid output; kidney disease limits excretion of extra fluid.",
-    "This client has a fluid deficit and healthy kidneys; isotonic fluid is replacing losses.",
-    "This client’s vascular volume is depleted; isotonic fluid supports circulation."
+    "Incorrect. This client has a fluid deficit and healthy kidneys; isotonic fluid is replacing losses.",
+    "Incorrect. This client’s vascular volume is depleted; isotonic fluid supports circulation."
    ],
    "rationale": "Isotonic fluids increase vascular and ECF volume, and their main nursing consideration is the risk of fluid overload, especially in older adults. Clients whose hearts or kidneys cannot handle or excrete extra volume — older adults, heart failure, kidney disease — are at greatest risk. Young clients replacing a real deficit are not.",
    "takeaway": "Overload risk = a heart or kidneys that can’t keep up: older adults, heart failure, kidney disease.",
@@ -1537,7 +1589,14 @@
    "takeaway": "Older adult + heart failure + overnight weight gain + fast isotonic rate = clarify first.",
    "hintContent": "Connect overload risk factors, the daily-weight rule 1 kg ≈ 1 L, and the purpose of each IV solution.",
    "hintStrategy": "For each order, ask whether the solution and rate match this client’s current fluid status.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-solutions|What if overload or a reaction starts?",
+    "fe-iv-solutions|What do normal saline and LR do?"
+   ],
+   "hl": [
+    "If a fast fluid rate is ordered for a client like him, clarify it before starting."
+   ]
   },
   {
    "id": "m6q-045",
@@ -1570,9 +1629,9 @@
     "Correct. Pulling fluid into the vascular space increases blood volume and blood pressure.",
     "Correct. Better blood volume improves kidney perfusion, so the kidneys produce more urine.",
     "Correct. Albumin draws fluid out of the tissues back into the vessels, reducing third spacing.",
-    "Albumin moves fluid that is already in the body from the tissues into the vessels; a rising weight suggests added fluid, not improvement.",
-    "A rising heart rate suggests worsening circulation or another problem, not an improved blood volume.",
-    "Drawing fluid into the vessels dilutes the blood, so hematocrit would be expected to fall, not rise."
+    "Incorrect. Albumin moves fluid that is already in the body from the tissues into the vessels; a rising weight suggests added fluid, not improvement.",
+    "Incorrect. A rising heart rate suggests worsening circulation or another problem, not an improved blood volume.",
+    "Incorrect. Drawing fluid into the vessels dilutes the blood, so hematocrit would be expected to fall, not rise."
    ],
    "rationale": "Albumin acts like a magnet for water, pulling fluid from the tissues into the vascular space. When it works, blood volume and blood pressure rise, kidney perfusion and urine output improve, and edema decreases. Rising weight, faster heart rate, or a higher hematocrit do not match fluid moving into the vessels.",
    "takeaway": "Albumin working = BP up, urine up, edema down.",

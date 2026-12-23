@@ -1,0 +1,63 @@
+[
+ {
+  "lesson": "m5/urinary-physiology-alterations",
+  "find": "Do not limit fluids on your own. Find the cause.",
+  "replace": "Do not limit fluids on your own. Find the cause. In a client with diabetes, check blood glucose first.",
+  "why": "m5-x1-005 needs the first action."
+ },
+ {
+  "lesson": "m5/urinary-physiology-alterations",
+  "find": "Anticholinergics and opioids can cause retention.",
+  "replace": "Opioids and anticholinergics can cause retention. Diphenhydramine, a common sleep and allergy drug, is an anticholinergic.",
+  "why": "m5-x1-014 keys diphenhydramine; lesson never linked it to anticholinergics."
+ },
+ {
+  "id": "m5q-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts one list into two groups; no weighing of competing cues."
+ },
+ {
+  "id": "m5q-004",
+  "set": {
+   "guide": [
+    "urinary-physiology-alterations|Worked case: low output the day after surgery",
+    "urinary-physiology-alterations|How much urine is enough?"
+   ],
+   "hl": [
+    "Rule out a blocked catheter first, then report low output with rising kidney labs to the provider.",
+    "The client is below it.",
+    "Low output with rising kidney labs may signal kidney injury."
+   ]
+  },
+  "why": "Highlight missed the reason to report."
+ },
+ {
+  "id": "m5-x1-005",
+  "set": {
+   "guide": [
+    "urinary-physiology-alterations|Too much urine or too little?"
+   ],
+   "hl": [
+    "Causes include uncontrolled diabetes, diuretics, and large intake.",
+    "Do not limit fluids on your own. Find the cause.",
+    "In a client with diabetes, check blood glucose first."
+   ]
+  },
+  "why": "Highlight missed the cause (glucose) that decides the item."
+ },
+ {
+  "id": "m5-x1-013",
+  "set": {
+   "guide": [
+    "urinary-physiology-alterations|Too much urine or too little?",
+    "urinary-physiology-alterations|Why do healthy kidneys matter?"
+   ],
+   "hl": [
+    "When the kidneys make almost nothing, fluid and electrolytes build up. Expect weight gain, edema, high blood pressure, and a high potassium level."
+   ]
+  },
+  "why": "Adds the cause line."
+ }
+]

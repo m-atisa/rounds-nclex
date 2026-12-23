@@ -1,0 +1,412 @@
+[
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "Who gets delirium, and why?",
+   "field": "bullets",
+   "value": "<b>Also raises risk:</b> dementia or mild cognitive impairment, needing help with daily care, and major surgery, such as hip repair."
+  },
+  "why": "x1-063 and x1-072 test these; they were not taught."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "What does the nurse do first?",
+   "field": "bullets",
+   "value": "<b>Low oxygen?</b> Raise the head of the bed and give oxygen as ordered or per protocol. Do this before any screen."
+  },
+  "why": "x1-053 tests this."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "What does the nurse do first?",
+   "field": "bullets",
+   "value": "<b>Restless?</b> Check pain, oxygen, and the bladder before any sedative. No urine since the catheter came out? Do a bladder scan."
+  },
+  "why": "x1-050 and x1-052 test this."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "What does the nurse do first?",
+   "field": "bullets",
+   "value": "<b>Keep safe without restraints:</b> a sitter, a low locked bed, a clear floor, a familiar person, and short sentences."
+  },
+  "why": "x1-070 tests this."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "How do you prevent and support it?",
+   "field": "bullets",
+   "value": "<b>Day and night:</b> open the blinds and keep the client active by day. Keep the room dark and quiet at night."
+  },
+  "why": "x1-064 and final-260 test this."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "Can medicines help or harm?",
+   "field": "bullets",
+   "value": "<b>After haloperidol,</b> report new stiff muscles, a shuffling walk, or a client who is hard to wake."
+  },
+  "why": "x1-065 tests this; the signs were not named."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "Delirium across the lifespan",
+   "field": "bullets",
+   "value": "<b>Pregnant or just gave birth:</b> new confusion, above all with a headache, is an emergency. Check blood pressure and mental status, and get the provider now."
+  },
+  "why": "u6-033 and x1-054 test this; the possible blood pressure cause was not taught."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "Delirium across the lifespan",
+   "field": "bullets",
+   "value": "<b>Child waking from anesthesia</b> who thrashes or does not know a parent: protect from injury, then check airway, oxygen, and pain."
+  },
+  "why": "x1-051 tests this."
+ },
+ {
+  "id": "m23-u6-011",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|What does delirium look like?"
+   ],
+   "hl": [
+    "Then assess airway, breathing, circulation, vital signs, oxygen level, and a focused neuro exam.",
+    "Withdrawn, drowsy, slow to answer, drifts off mid-conversation"
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Opens the first action."
+ },
+ {
+  "id": "m23-u6-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case or applies one taught rule."
+ },
+ {
+  "id": "m23-u6-014",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "delirium|Can medicines help or harm?"
+   ],
+   "hl": [
+    "Nondrug calming and safety steps come first when they fit.",
+    "A prescriber uses them short-term only for severe distress or danger."
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Trims to the deciding lines."
+ },
+ {
+  "id": "m23-u6-015",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "delirium|Common traps",
+    "delirium|Nursing diagnoses, goals, and recovery"
+   ],
+   "hl": [
+    "Recovery means better attention and function. Harder to wake is a new problem.",
+    "“Client calm” is not enough if the client is now too sedated to engage."
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Highlights the danger sign."
+ },
+ {
+  "id": "m23-u6-033",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "delirium|Delirium across the lifespan",
+    "delirium|Common traps"
+   ],
+   "hl": [
+    "Check blood pressure and mental status, and get the provider now.",
+    "New disorientation after birth is urgent until proven otherwise."
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Opens the postpartum lines."
+ },
+ {
+  "id": "m23-u6-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case or applies one taught rule."
+ },
+ {
+  "id": "m23-x1-052",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|Who gets delirium, and why?"
+   ],
+   "hl": [
+    "No urine since the catheter came out? Do a bladder scan.",
+    "no urine in 8 hours after catheter removal"
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Highlights the bladder check."
+ },
+ {
+  "id": "m23-x1-053",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "delirium|What does the nurse do first?"
+   ],
+   "hl": [
+    "Low oxygen? Raise the head of the bed and give oxygen as ordered or per protocol. Do this before any screen."
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Highlights the first action."
+ },
+ {
+  "id": "m23-x1-065",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "report new stiff muscles, a shuffling walk, or a client who is hard to wake."
+   ]
+  },
+  "why": "Repeats a taught case or applies one taught rule. Highlights the signs to report."
+ },
+ {
+  "id": "m23-u6-013",
+  "set": {
+   "hl": [
+    "Glasses, hearing aids, and other assistive devices available",
+    "support normal sleep-wake cycles",
+    "Adequate pain management",
+    "familiar items without clutter"
+   ]
+  },
+  "why": "Covers each correct option."
+ },
+ {
+  "id": "m23-u6-034",
+  "set": {
+   "guide": [
+    "delirium|Nursing diagnoses, goals, and recovery"
+   ],
+   "hl": [
+    "Recovery means no injury, orientation, clear communication, and ADLs back toward baseline, not just calm behavior.",
+    "The client speaks clearly and moves logically between topics",
+    "The client performs ADLs"
+   ]
+  },
+  "why": "The old highlights described getting worse."
+ },
+ {
+  "id": "m23-x1-050",
+  "set": {
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|Can medicines help or harm?"
+   ],
+   "hl": [
+    "Restless? Check pain, oxygen, and the bladder before any sedative.",
+    "Benzodiazepines are another; they are usually saved for alcohol or benzodiazepine withdrawal."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m23-x1-051",
+  "set": {
+   "guide": [
+    "delirium|Delirium across the lifespan"
+   ],
+   "hl": [
+    "protect from injury, then check airway, oxygen, and pain.",
+    "Willful or oppositional behavior"
+   ]
+  },
+  "why": "Highlights the child lines."
+ },
+ {
+  "id": "m23-x1-054",
+  "set": {
+   "guide": [
+    "delirium|Delirium across the lifespan"
+   ],
+   "hl": [
+    "Pregnant or just gave birth: new confusion, above all with a headache, is an emergency.",
+    "A serious clinical sign; may mean a life-threatening condition."
+   ]
+  },
+  "why": "The old highlights were about a client pulling an IV line."
+ },
+ {
+  "id": "m23-x1-057",
+  "set": {
+   "guide": [
+    "delirium|Common traps",
+    "delirium|What does delirium look like?"
+   ],
+   "hl": [
+    "Sundowning only describes evening timing. It does not explain why.",
+    "Always compare with how the client was before."
+   ]
+  },
+  "why": "Highlights the trap."
+ },
+ {
+  "id": "m23-x1-059",
+  "set": {
+   "hl": [
+    "A negative screen does not erase a decline you saw.",
+    "Delirium comes and goes, so a short talk can miss it. Reassess over time."
+   ]
+  },
+  "why": "Highlights both actions."
+ },
+ {
+  "id": "m23-x1-063",
+  "set": {
+   "hl": [
+    "Also raises risk: dementia or mild cognitive impairment, needing help with daily care, and major surgery, such as hip repair.",
+    "Vision and hearing loss",
+    "Older age"
+   ]
+  },
+  "why": "Highlights the risks."
+ },
+ {
+  "id": "m23-x1-064",
+  "set": {
+   "guide": [
+    "delirium|How do you prevent and support it?",
+    "delirium|Common traps"
+   ],
+   "hl": [
+    "open the blinds and keep the client active by day. Keep the room dark and quiet at night.",
+    "It can worsen delirium in older adults."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m23-x1-066",
+  "set": {
+   "hl": [
+    "Strongly anticholinergic drugs, like diphenhydramine, are one group.",
+    "Benzodiazepines are another; they are usually saved for alcohol or benzodiazepine withdrawal.",
+    "Haloperidol needs special caution with Parkinson disease or Lewy body dementia."
+   ]
+  },
+  "why": "Covers all three orders."
+ },
+ {
+  "id": "m23-x1-067",
+  "set": {
+   "hl": [
+    "Withdrawn, drowsy, slow to answer, drifts off mid-conversation",
+    "A quiet client who stops eating and sleeps through talks is easy to miss.",
+    "A resting client can be awakened and follows a talk."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m23-x1-068",
+  "set": {
+   "guide": [
+    "delirium|Who gets delirium, and why?",
+    "delirium|What does delirium look like?"
+   ],
+   "hl": [
+    "Ask what changed: a new drug, a procedure, missing hearing aids, poor intake, untreated pain, or a room move.",
+    "Ask family when the client last seemed like themselves.",
+    "Substance use or withdrawal (alcohol, drugs, medicines)"
+   ]
+  },
+  "why": "Covers each correct option."
+ },
+ {
+  "id": "m23-x1-069",
+  "set": {
+   "guide": [
+    "delirium|Nursing diagnoses, goals, and recovery"
+   ],
+   "hl": [
+    "Recovery means no injury, orientation, clear communication, and ADLs back toward baseline, not just calm behavior.",
+    "Sleep-wake pattern restored",
+    "“Client calm” is not enough if the client is now too sedated to engage."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m23-x1-070",
+  "set": {
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|How do you prevent and support it?"
+   ],
+   "hl": [
+    "Keep safe without restraints: a sitter, a low locked bed, a clear floor, a familiar person, and short sentences.",
+    "Restraints and sedation are not the first step."
+   ]
+  },
+  "why": "Covers each measure."
+ },
+ {
+  "id": "m23-x1-072",
+  "set": {
+   "hl": [
+    "Also raises risk: dementia or mild cognitive impairment, needing help with daily care, and major surgery, such as hip repair.",
+    "Vision and hearing loss",
+    "Older age"
+   ]
+  },
+  "why": "Highlights the risks."
+ },
+ {
+  "id": "nur111-final-121",
+  "set": {
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|Who gets delirium, and why?"
+   ],
+   "hl": [
+    "Check other quick tests your protocol calls for, such as a bedside glucose.",
+    "Then assess airway, breathing, circulation, vital signs, oxygen level, and a focused neuro exam.",
+    "Restraints and sedation are not the first step."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "nur111-final-260",
+  "set": {
+   "hl": [
+    "Same caregivers; activities at the same time each day",
+    "Glasses, hearing aids, and other assistive devices available",
+    "Calendars, clocks, and signs; familiar items without clutter; visits from loved ones",
+    "open the blinds and keep the client active by day."
+   ]
+  },
+  "why": "Covers each correct option."
+ },
+ {
+  "lesson": "m23/delirium",
+  "append": {
+   "section": "Can medicines help or harm?",
+   "field": "bullets",
+   "value": "The haloperidol label says not to use it in Parkinson disease. Hold the dose and call the prescriber."
+  },
+  "why": "FDA label lists Parkinson disease as a contraindication."
+ }
+]

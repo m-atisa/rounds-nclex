@@ -1,0 +1,90 @@
+{
+ "center": "Managing care and delegation",
+ "note": "Use people, time, and money so every client gets safe care.",
+ "branches": [
+  {
+   "title": "Managed care plans",
+   "link": "is paid through",
+   "kind": "concept",
+   "points": [
+    "Goals: less cost, less waste, better outcomes",
+    "HMO: primary provider refers; lower cost in network",
+    "PPO: see specialists directly; costs more",
+    "Emergencies: nearest hospital, any plan"
+   ]
+  },
+  {
+   "title": "Care models",
+   "link": "is organized by",
+   "kind": "concept",
+   "points": [
+    "Case method: one nurse, one shift",
+    "Primary nursing: one RN plans the whole stay",
+    "Team: RN leads LPNs and UAP",
+    "Functional: split by task; care is broken up"
+   ]
+  },
+  {
+   "title": "Who does what",
+   "link": "is divided by",
+   "kind": "concept",
+   "points": [
+    "RN: assess, plan, teach, evaluate, unstable clients",
+    "LPN: stable clients, routine treatments, reinforce teaching",
+    "UAP: basic care and routine vital signs",
+    "New or changing client goes back to the RN"
+   ]
+  },
+  {
+   "title": "Five rights of delegation",
+   "link": "is made safe by",
+   "kind": "action",
+   "points": [
+    "Right task and right circumstance",
+    "Right person: trained and checked",
+    "Right directions: what, when, what to report",
+    "Right supervision: follow up and evaluate"
+   ]
+  },
+  {
+   "title": "Handoffs and short staffing",
+   "link": "is protected by",
+   "kind": "teach",
+   "points": [
+    "Written record plus a spoken report",
+    "SBAR: situation, background, assessment, recommendation",
+    "Short staffed: call the supervisor first",
+    "Never give RN-only work to UAP"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "is threatened by",
+   "kind": "danger",
+   "points": [
+    "New breathing or alertness change: see first",
+    "Coughing while being fed: stop and assess",
+    "Impaired coworker: tell the charge nurse now",
+    "Unsafe request: explain risk, offer a safe option"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Roles decide what can be delegated"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "If the client changes, stop delegating and assess"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Every model depends on a clear handoff"
+  }
+ ],
+ "nclex": "Cross out assess, teach, and evaluate. Then cross out new or unstable clients. What is left can be delegated."
+}

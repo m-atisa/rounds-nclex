@@ -1,0 +1,84 @@
+{
+ "center": "Religion in client care",
+ "note": "Common practices are clues. Ask each client, then plan care around the answer.",
+ "branches": [
+  {
+   "title": "Ask first",
+   "link": "starts when you",
+   "kind": "action",
+   "points": [
+    "Same faith, different practices",
+    "Ask about diet, prayer, dress, and rituals",
+    "Never act on a label alone"
+   ]
+  },
+  {
+   "title": "Holy days and prayer",
+   "link": "makes room for",
+   "kind": "concept",
+   "points": [
+    "Move tests that can safely wait",
+    "Never delay urgent care",
+    "Fasting with diabetes needs a provider plan"
+   ]
+  },
+  {
+   "title": "Diet and medicines",
+   "link": "shapes",
+   "kind": "med",
+   "points": [
+    "Kosher: no pork, shellfish, or meat with dairy",
+    "Halal: no pork or alcohol",
+    "Heparin and gelatin may come from pigs"
+   ]
+  },
+  {
+   "title": "Items and modesty",
+   "link": "protects",
+   "kind": "action",
+   "points": [
+    "Keep religious items safe and close",
+    "Ask before removing a head covering",
+    "Offer a same-gender caregiver when possible"
+   ]
+  },
+  {
+   "title": "Refusing treatment",
+   "link": "respects",
+   "kind": "danger",
+   "points": [
+    "Capable adults may refuse care",
+    "Witnesses: ask about each blood product privately",
+    "Child in danger: tell the provider now"
+   ]
+  },
+  {
+   "title": "Birth and death",
+   "link": "guides",
+   "kind": "teach",
+   "points": [
+    "Muslims and Jews: burial, ideally within 24 hours",
+    "Hindus usually choose cremation",
+    "Catholics may want a priest when seriously ill"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Ask what the client will accept"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Fasting changes medicine safety"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Ask about rites before they are needed"
+  }
+ ],
+ "nclex": "Ask the client first, then accommodate. Delay only what can safely wait. Urgent safety needs come before rituals."
+}

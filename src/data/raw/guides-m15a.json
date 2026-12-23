@@ -170,7 +170,11 @@
      "check": {
       "q": "Is pneumonia with fluid-filled alveoli an airflow or a blood-flow problem?",
       "a": "Airflow. Fluid and inflammation keep fresh air out of the alveoli, even though blood still flows past. Lung-expansion care helps airflow problems. Anticoagulants treat clot (blood-flow) problems."
-     }
+     },
+     "bullets": [
+      "<b>The ratio in words:</b> your course uses about 0.8 as a normal V/Q, meaning air and blood nearly match. Blocked airflow gives a <b>low V/Q</b> (blood passes poorly ventilated alveoli; with no air at all, it is a shunt). Blocked blood flow, such as a clot, gives a <b>high V/Q</b> (too little blood for the air; with no blood flow at all, it is dead space).",
+      "<b>Fluid in the alveoli:</b> new crackles and low SpO₂ while IV fluids run fast mean fluid overload. Sit the client up, slow the infusion, and call the provider."
+     ]
     },
     {
      "heading": "What controls how fast we breathe?",
@@ -272,6 +276,10 @@
        [
         "Slow breathing after panic",
         "Low CO₂ weakens the drive to breathe. Slow breathing for a short time is expected; keep monitoring."
+       ],
+       [
+        "Normal SpO₂ vs. enough breathing",
+        "On oxygen, SpO₂ can stay normal while slow breathing lets CO₂ build up. After opioids, trust the rate and alertness."
        ]
       ]
      }
@@ -501,7 +509,7 @@
       "Cough and sputum: when it happens, dry or productive, and the sputum's color, amount, and thickness. Thick mucus can block airways. A color change can mean infection.",
       "Chest pain: where it is, and whether breathing or coughing makes it worse (pleuritic pain).",
       "Risk factors: smoking and secondhand smoke, irritants, recent illness, immobility, surgery. Pack-years = packs per day × years smoked.",
-      "Medicines: how often the rescue inhaler is used, plus opioids and sedatives, which slow breathing.",
+      "Medicines: how often the rescue inhaler is used (every day means poor control, so report it), plus opioids and sedatives, which slow breathing.",
       "Sleep: trouble breathing lying flat (orthopnea). Ask how many pillows the client needs."
      ],
      "check": {
@@ -598,7 +606,7 @@
      "heading": "What do normal breath sounds sound like?",
      "keyIdea": "Each normal breath sound belongs in one place; a normal sound in the wrong place is abnormal.",
      "source": "Oxygenation slide 7",
-     "body": "<p>Normal lungs make three kinds of sounds. Each belongs in a certain spot. Listen on bare skin with the diaphragm of the stethoscope. Compare side to side. Listen through a full breath in and out at each spot.</p>",
+     "body": "<p>Normal lungs make three kinds of sounds. Each belongs in a certain spot. Ask the client to breathe slowly and deeply through the mouth. Listen on bare skin with the diaphragm of the stethoscope. Compare side to side. Listen through a full breath in and out at each spot.</p>",
      "table": {
       "caption": "Normal breath sounds",
       "headers": [
@@ -674,7 +682,7 @@
        ],
        [
         "<b>Friction rub</b>",
-        "Grating, like leather rubbing; in and out; one spot",
+        "Grating, like leather rubbing; in and out; one spot; stops when the breath is held",
         "Inflamed pleura rubbing; sharp pain with breathing",
         "No"
        ]
@@ -866,7 +874,7 @@
     },
     {
      "term": "Hypoventilation",
-     "def": "An abnormally slow breathing rate. Too little oxygen reaches the lungs, and CO₂ is retained (respiratory acidosis)."
+     "def": "Breathing too slowly or too shallowly. Too little oxygen reaches the lungs, and CO₂ is retained (respiratory acidosis)."
     },
     {
      "term": "Apnea",
@@ -942,7 +950,8 @@
      "bullets": [
       "Thick sputum can block large and small airways.",
       "Inflammation from infection swells the airway lining and narrows it.",
-      "Airway obstruction is the main cause of atelectasis. Air trapped behind the block is absorbed, and alveoli collapse."
+      "Airway obstruction is the main cause of atelectasis. Air trapped behind the block is absorbed, and alveoli collapse.",
+      "<b>Smoke inhalation:</b> facial burns, singed nasal hair, hoarseness, or black (sooty) sputum after a fire mean the airway may swell shut fast. Give high-flow oxygen, call the provider now, and prepare for early intubation. Burn care waits."
      ],
      "steps": [
       "Something reduces deep breathing or blocks an airway: pain after surgery, anesthesia, immobility, or mucus.",
@@ -957,7 +966,7 @@
      "heading": "Rate words: too fast, too slow, none",
      "keyIdea": "Hyperventilation blows off CO₂ (alkalosis); hypoventilation keeps CO₂ in (acidosis).",
      "source": "Oxygenation slide 11; CO₂ effects and examples added",
-     "body": "<p>Your slides use under 10 as the cutoff for bradypnea. Some textbooks use under 12. Use your course's number on exams.</p><p>Never assume fast breathing is just anxiety. Rule out low oxygen first.</p>",
+     "body": "<p>Your slides use under 10 as the cutoff for bradypnea. Some textbooks use under 12. Use your course's number on exams.</p><p>Never assume fast breathing is just anxiety. Rule out low oxygen first. Do not use a paper bag. If the cause is asthma or a clot, rebreathing air lowers oxygen even more.</p>",
      "table": {
       "caption": "Rate and depth changes",
       "headers": [
@@ -987,7 +996,7 @@
        ],
        [
         "<b>Hypoventilation</b>",
-        "Abnormally slow rate. Too little O₂ reaches the lungs, and CO₂ is retained.",
+        "Breathing too slowly or too shallowly. Too little O₂ reaches the lungs, and CO₂ is retained.",
         "Rises (kept in) → respiratory acidosis",
         "Opioids, sedatives, fatigue, COPD"
        ],
@@ -1142,7 +1151,7 @@
       "Notice: RR 8, hard to wake, low SpO₂, flat in bed, recent opioid, sleep apnea.",
       "Name it: bradypnea and hypoventilation. CO₂ is building up (respiratory acidosis).",
       "Act first: rouse the client and support the airway. Raise the head of the bed.",
-      "Then: give oxygen as ordered and notify the provider. Hold further opioid doses until reassessed.",
+      "Then: give oxygen and naloxone as ordered or per protocol, and notify the provider. Hold further opioid doses until reassessed.",
       "Evaluate: rate above 10, easier to wake, SpO₂ improving."
      ],
      "check": {
@@ -1394,7 +1403,8 @@
       "After the puncture, hold firm, direct pressure for at least 5 minutes.",
       "Hold 10 minutes or more if the client takes an anticoagulant.",
       "Check the site for bleeding or swelling.",
-      "Check the hand: color, warmth, capillary refill, and pulse. Report pallor, coolness, numbness, or slow refill promptly."
+      "Check the hand: color, warmth, capillary refill, and pulse. Report pallor, coolness, numbness, or slow refill promptly.",
+      "<b>Before</b> a radial draw, do the modified Allen test: press both wrist arteries, then release the ulnar side. Color should return to the hand within about 10 seconds (cutoffs vary by facility). If it does not, choose another site."
      ],
      "check": {
       "q": "A client on an anticoagulant just had a radial ABG. How long do you hold pressure?",
@@ -1723,7 +1733,7 @@
         "<b>Nasal cannula</b>",
         "1–6 L/min",
         "24–44%",
-        "Client can eat and talk. Still works with mouth breathing. Humidify higher flows per policy. Check skin behind ears and at the nostrils."
+        "Client can eat and talk. Still works with mouth breathing. Add humidity above 4 L/min, or per policy. Check skin behind ears and at the nostrils."
        ],
        [
         "<b>Simple face mask</b>",
@@ -1742,6 +1752,18 @@
         "Set by the adapter",
         "24–50%, precise",
         "<b>Most precise.</b> Color-coded adapters mix a fixed amount of room air. Good for COPD with CO₂ retention. Keep side ports open."
+       ],
+       [
+        "<b>Partial rebreather</b>",
+        "6–15 L/min",
+        "About 40–70% (sources vary)",
+        "Reservoir bag without all the one-way valves. The bag should stay at least one-third to one-half full when the client breathes in."
+       ],
+       [
+        "<b>High-flow nasal cannula</b>",
+        "Up to 60 L/min",
+        "21–100%",
+        "Heated, humidified oxygen through wide prongs. Adds mild positive airway pressure. Used when standard devices are not enough."
        ]
       ]
      },
@@ -2029,7 +2051,8 @@
       "Respiratory distress may cause retractions.",
       "Children under 6 breathe mainly with the diaphragm. The belly rises more than the chest. That is normal.",
       "Higher risk of airway blockage from objects and infection. Young children put things in their mouths.",
-      "Upper respiratory infections are common in children but usually not serious."
+      "Upper respiratory infections are common in children but usually not serious.",
+      "The cartilage around a child's airway is soft. Bending the neck too far may narrow the airway."
      ],
      "analogy": "Picture a drinking straw and a garden hose. Coat each inside with the same thin layer of mud. The hose still carries water, but the straw is nearly blocked. A child's airway is the straw."
     },
@@ -2046,7 +2069,7 @@
       ],
       "rows": [
        [
-        "Rate in range: infant 30–60, toddler 20–40, preschool 20–35",
+        "Rate in range: infant 30–60, toddler 20–40, preschool 20–35, school age 16–22, teen 12–20",
         "Rate well above the range for age"
        ],
        [
@@ -2070,7 +2093,9 @@
      "bullets": [
       "Infants: check for pectus carinatum or excavatum. Watch the face and cry during palpation; a grimace can mean tenderness. Feel fremitus while the infant cries.",
       "Newborns: feel near the collarbones for crepitus, which can mean a clavicle broken during a hard delivery.",
-      "Toddlers to school age: check for pectus deformities again. No barrel chest after age 6, and no retractions. For fremitus, have the child repeat words or numbers."
+      "Toddlers to school age: check for pectus deformities again. No barrel chest after age 6, and no retractions. For fremitus, have the child repeat words or numbers.",
+      "<b>Slow heart rate</b>: an infant whose fast heart rate drops, or who turns quiet or dusky, is running out of oxygen. This is not rest. Support breathing with oxygen, and call for emergency help.",
+      "The rate ranges here are your course's numbers. Other charts differ by a few breaths, so use your facility's chart at the bedside."
      ],
      "example": "A 2-year-old with a respiratory infection breathes 32/min while playing. You also see head bobbing, belly breathing, retractions, stridor while calm, and grunting. Act on the head bobbing, retractions, stridor at rest, and grunting. A rate of 32 is in the toddler range. Belly breathing is normal at this age.",
      "check": {
@@ -2088,10 +2113,13 @@
       "Hold the infant face down on your forearm, head lower than chest. Support the head and jaw.",
       "Give up to 5 firm back blows between the shoulder blades with the heel of your hand.",
       "Turn the infant face up, supporting the head, head still lower than the body.",
-      "Give up to 5 chest thrusts on the lower half of the breastbone, just below the nipple line.",
-      "Repeat until the object comes out or the infant becomes unresponsive. Then begin CPR per protocol."
+      "Give up to 5 chest thrusts with the heel of one hand on the lower half of the breastbone, just below the nipple line.",
+      "Repeat until the object comes out or the infant becomes unresponsive. Then begin CPR per protocol. Never sweep the mouth blindly; remove an object only if you can see it."
      ],
-     "example": "A 2-year-old coughed and gagged suddenly while eating trail mix 3 hours ago. No fever. Now the child has an on-and-off cough, wheezing only on the right, and diminished sounds in the right lower lobe. SpO₂ 95%. Suspect an inhaled object in the right bronchus. The child needs imaging and removal, even though they look stable. Teach families to avoid nuts, whole grapes, popcorn, and balloons for toddlers."
+     "example": "A 2-year-old coughed and gagged suddenly while eating trail mix 3 hours ago. No fever. Now the child has an on-and-off cough, wheezing only on the right, and diminished sounds in the right lower lobe. SpO₂ 95%. Suspect an inhaled object in the right bronchus. The child needs imaging and removal, even though they look stable. Teach families to avoid nuts, whole grapes, popcorn, and balloons for toddlers.",
+     "bullets": [
+      "Child over 1 year (and adults) who cannot cough, cry, or speak: 5 back blows, then 5 abdominal thrusts. Repeat. This is the 2025 American Heart Association sequence."
+     ]
     },
     {
      "heading": "How does pregnancy change breathing?",
@@ -2160,7 +2188,8 @@
       "More respiratory infections",
       "More sleep apnea",
       "Changes to the cough reflex, so more choking",
-      "More GERD, so more aspiration"
+      "More GERD, so more aspiration",
+      "Stiffer chest wall, so breaths may be shallower"
      ],
      "table": {
       "caption": "Assessing the older adult",
@@ -2193,7 +2222,7 @@
      "heading": "Caring for and teaching the older adult",
      "keyIdea": "Clear secretions, keep lungs expanded, and prevent aspiration by staying upright during and after meals.",
      "source": "Oxygenation slides 29–30; aspiration precautions added",
-     "body": "<p>Watch for changes in medicines, fluids and nutrition, and thinking. Any of these can be an early clue to an oxygen problem or make one worse.</p><p>Your slides say vesicular sounds with a longer breathing-in phase may reflect an obstructive problem, such as COPD or asthma. Many textbooks say obstruction lengthens breathing out instead. Follow your course materials. The main idea is the same: a change in the normal sound pattern needs a closer look.</p><p>If a client keeps being readmitted, assess barriers before you teach. Cost, memory, and inhaler technique are common ones.</p>",
+     "body": "<p>Watch for changes in medicines, fluids and nutrition, and thinking. Any of these can be an early clue to an oxygen problem or make one worse.</p><p>Name the level of the airway. Narrow <b>lower</b> airways, as in asthma, bronchiolitis, or COPD, make breathing <b>out</b> longer, often with a wheeze. A narrow <b>upper</b> airway, as in croup or epiglottitis, makes breathing <b>in</b> longer, often with stridor. Your slides link asthma and COPD to a longer breath in, but the standard finding is a longer breath out. Any change from this client's usual sounds needs a closer look.</p><p>If a client keeps being readmitted, assess barriers before you teach. Cost, memory, and inhaler technique are common ones.</p>",
      "bullets": [
       "Suction more often if needed, since gag and cough reflexes are weaker.",
       "Teach better coughing: slow, deep breaths before a strong cough.",

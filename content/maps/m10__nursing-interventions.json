@@ -1,0 +1,90 @@
+{
+ "center": "Nursing care: calm, feed, teach",
+ "note": "Help the repair crew finish, and catch trouble early.",
+ "branches": [
+  {
+   "title": "Calm the swelling",
+   "link": "starts with",
+   "kind": "action",
+   "points": [
+    "Rest, ice, compress, elevate above the heart",
+    "Ice: cloth barrier, 15 to 20 minutes, first 24 to 48 hours",
+    "Heat: later healing or chronic stiffness",
+    "Pale, cool, tingling toes: loosen wrap, remove ice"
+   ]
+  },
+  {
+   "title": "Feed the repair",
+   "link": "needs",
+   "kind": "action",
+   "points": [
+    "Protein builds tissue; vitamin C builds collagen",
+    "Fluids replace fever losses",
+    "Change position; protect granulation tissue",
+    "Fever: antipyretic, fluids, dry linens, recheck"
+   ]
+  },
+  {
+   "title": "Prevent flares",
+   "link": "is lowered by",
+   "kind": "teach",
+   "points": [
+    "Avoid triggers; wash hands",
+    "Eat fish, produce, whole grains, olive oil",
+    "Can change: smoking, weight, diet, glucose, BP",
+    "Cannot change: genes, age, family history"
+   ]
+  },
+  {
+   "title": "Teach and delegate",
+   "link": "is shared through",
+   "kind": "action",
+   "points": [
+    "UAP: elevate, apply prescribed ice, vital signs",
+    "RN: assess, teach, evaluate",
+    "Teach drugs, nutrition, wound care, activity limits",
+    "Refer: dietitian, physical therapist"
+   ]
+  },
+  {
+   "title": "Before surgery",
+   "link": "may need",
+   "kind": "danger",
+   "points": [
+    "NPO rests the organ; IV fluids",
+    "Give pain medicine as prescribed",
+    "Appendicitis: no heat, laxatives, or enemas",
+    "Sudden relief then rigid belly: burst, call surgeon"
+   ]
+  },
+  {
+   "title": "After surgery",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Treat pain first, then breathe deeply and walk",
+    "Falling CRP and normal WBC show progress",
+    "Judge the wound separately from the labs",
+    "Report spreading redness or cloudy drainage"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Give the UAP clear ice limits and what to report"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Pain control lets the client move and breathe"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Protein and vitamin C close the incision"
+  }
+ ],
+ "nclex": "If you can remove the cause now, do it before calling (loosen the wrap). If you cannot fix it (rigid belly), notify the surgeon first."
+}

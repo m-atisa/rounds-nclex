@@ -1,0 +1,173 @@
+[
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "stretched by too much volume.",
+  "replace": "stretched by too much volume. It is also called ANP. A partner hormone, BNP, comes from stretched ventricles and does the same job.",
+  "why": "course-test 065 tests BNP; not taught"
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "Potassium is let go in the urine.",
+  "replace": "Potassium is let go in the urine. In bleeding, low blood flow to the kidneys triggers renin, then aldosterone. ADH rises too. Strong stress also raises both, so urine falls and BP rises.",
+  "why": "course-test 093 and 140; not taught"
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "Large amounts of very dilute urine suggest ADH is missing.",
+  "replace": "Large amounts of very dilute urine suggest ADH is missing. Report it promptly, and do not cut the client's fluids.",
+  "why": "x1-068 action"
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "Give them a clear number that means “tell me right away.”",
+  "replace": "Give them a clear number that means “tell me right away.” With continuous bladder irrigation, true urine equals total drainage minus the irrigant that went in.",
+  "why": "course-test 254; not taught"
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "Measure; do not estimate.",
+  "replace": "Measure; do not estimate. Read the container at eye level, and record the IV volume that actually went in.",
+  "why": "x1-084"
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "Fluid infused slowly under the skin.",
+  "replace": "Fluid infused slowly under the skin. Soft swelling and coolness at the site are expected. Crackles or trouble breathing are not.",
+  "why": "x1-063"
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "append": {
+   "section": "What makes a person thirsty?",
+   "field": "bullets",
+   "value": "<b>Dizzy after working in the heat but alert:</b> move to a cool place and drink fluids first. Skip salt tablets; they make the blood more concentrated."
+  },
+  "why": "x1-065 action"
+ },
+ {
+  "id": "m6-x1-063",
+  "set": {
+   "guide": [
+    "fe-intake-output|How does fluid get in?",
+    "fe-volume-excess|First-do priorities: RESTRICT"
+   ],
+   "hl": [
+    "Soft swelling and coolness at the site are expected. Crackles or trouble breathing are not."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-065",
+  "set": {
+   "guide": [
+    "fe-intake-output|What makes a person thirsty?",
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "move to a cool place and drink fluids first. Skip salt tablets"
+   ]
+  },
+  "why": "HL was about missing ADH"
+ },
+ {
+  "id": "m6-x1-068",
+  "set": {
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "Large amounts of very dilute urine suggest ADH is missing. Report it promptly"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-084",
+  "set": {
+   "guide": [
+    "fe-intake-output|How does fluid get in?",
+    "fe-intake-output|Sensible vs insensible: which losses count?"
+   ],
+   "hl": [
+    "Read the container at eye level, and record the IV volume that actually went in.",
+    "count every source"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-046",
+  "set": {
+   "guide": [
+    "fe-intake-output|How does fluid get in?"
+   ],
+   "hl": [
+    "count every source: oral fluids, tube feedings and water flushes, IV fluids, IV medications, and irrigations"
+   ]
+  },
+  "why": "GUIDE opened daily output table"
+ },
+ {
+  "id": "nur111-final-065",
+  "set": {
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "A partner hormone, BNP, comes from stretched ventricles and does the same job.",
+    "Aldosterone keeps sodium and water, ANF releases them, and ADH keeps water only."
+   ]
+  },
+  "why": "deciding lines"
+ },
+ {
+  "id": "nur111-final-093",
+  "set": {
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "In bleeding, low blood flow to the kidneys triggers renin, then aldosterone."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-140",
+  "set": {
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "Strong stress also raises both, so urine falls and BP rises."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-254",
+  "set": {
+   "guide": [
+    "fe-intake-output|How do I check urine output?"
+   ],
+   "hl": [
+    "true urine equals total drainage minus the irrigant that went in"
+   ]
+  },
+  "why": "HL was about obligatory urine"
+ },
+ {
+  "id": "nur111-final-220",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Who does what: weighing versus assessing",
+    "fe-intake-output|How do I check urine output?"
+   ],
+   "hl": [
+    "The UAP may weigh, measure intake and output, and take vital signs; the RN assesses, interprets trends, teaches, and evaluates."
+   ]
+  },
+  "why": "delegation part answers it"
+ }
+]

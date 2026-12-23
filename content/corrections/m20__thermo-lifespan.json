@@ -1,0 +1,251 @@
+[
+  {
+    "lesson": "m20/thermo-lifespan",
+    "append": {
+      "section": "Newborns: why they chill fast and how they warm",
+      "field": "bullets",
+      "value": "<b>Cold stress has cleared when:</b> axillary temperature is 36.5–37.5°C, breathing is 30–60 a minute, and glucose is in the goal range. Warm skin or a quiet baby is not enough."
+    },
+    "why": "m20-tl-005 tests this."
+  },
+  {
+    "lesson": "m20/thermo-lifespan",
+    "append": {
+      "section": "Fever teaching: treat comfort, not the number",
+      "field": "bullets",
+      "value": [
+        "<b>Never give a dose early,</b> even if the fever is still there. Let a sleeping, comfortable child rest.",
+        "<b>No cough and cold products</b> for young children.",
+        "<b>No bundling.</b> Extra blankets trap heat."
+      ]
+    },
+    "why": "m20-tl-010, 011, and 039 test these."
+  },
+  {
+    "lesson": "m20/thermo-lifespan",
+    "append": {
+      "section": "Febrile seizures: frightening, usually harmless",
+      "field": "bullets",
+      "value": [
+        "<b>Seizure precautions in the hospital:</b> suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
+        "<b>Epilepsy risk</b> rises only slightly after a simple febrile seizure. Daily seizure medicine is not advised.",
+        "<b>Who needs the seizure plan:</b> parents, the school nurse, the teacher or child care staff, and the provider."
+      ]
+    },
+    "why": "m20-tl-015, 017, and 018 test these; the lesson did not teach them."
+  },
+  {
+    "lesson": "m20/thermo-lifespan",
+    "append": {
+      "section": "Hypothermia rescue: stages, labs, and CPR",
+      "field": "bullets",
+      "value": "<b>High CK with dark urine:</b> give IV fluids as ordered and track urine every hour. Muscle breakdown can injure the kidneys."
+    },
+    "why": "m20-tl-034 tests this."
+  },
+  {
+    "lesson": "m20/thermo-lifespan",
+    "append": {
+      "section": "ADPIE for hyperthermia and hypothermia",
+      "field": "bullets",
+      "value": "<b>Hydration goal met:</b> moist mouth, tears with crying, and enough urine. That is about 1 mL/kg/hr in a young child and 0.5 mL/kg/hr in an adult."
+    },
+    "why": "m20-tl-038 tests this."
+  },
+  {
+    "id": "m20-tl-005",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Newborns: why they chill fast and how they warm"
+      ],
+      "hl": [
+        "axillary temperature is 36.5–37.5°C, breathing is 30–60 a minute, and glucose is in the goal range."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-010",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Fever teaching: treat comfort, not the number"
+      ],
+      "hl": [
+        "dosed by weight with the device that comes with it.",
+        "No ibuprofen under 6 months",
+        "No cough and cold products",
+        "No aspirin"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-011",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Fever teaching: treat comfort, not the number"
+      ],
+      "hl": [
+        "Never give a dose early, even if the fever is still there.",
+        "Let a sleeping, comfortable child rest."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-013",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Febrile seizures: frightening, usually harmless"
+      ],
+      "hl": [
+        "Focal (one side or one part)",
+        "Under 15 minutes",
+        "Once in 24 hours"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-015",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Febrile seizures: frightening, usually harmless"
+      ],
+      "hl": [
+        "Simple febrile seizures do not cause brain damage.",
+        "rises only slightly after a simple febrile seizure. Daily seizure medicine is not advised."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-017",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Febrile seizures: frightening, usually harmless",
+        "thermo-lifespan|Fever teaching: treat comfort, not the number"
+      ],
+      "hl": [
+        "suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
+        "weight-based medicines"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-018",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Febrile seizures: frightening, usually harmless"
+      ],
+      "hl": [
+        "parents, the school nurse, the teacher or child care staff, and the provider."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-032",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Hypothermia rescue: stages, labs, and CPR"
+      ],
+      "hl": [
+        "Acidosis and ventilation",
+        "Potassium shifts, kidney injury",
+        "Cold slows clotting, even when results look normal",
+        "Rhabdomyolysis; watch for dark urine",
+        "Cardiac injury; slow rhythms"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-034",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Hypothermia rescue: stages, labs, and CPR"
+      ],
+      "hl": [
+        "give IV fluids as ordered and track urine every hour."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-038",
+    "set": {
+      "guide": [
+        "thermo-lifespan|ADPIE for hyperthermia and hypothermia"
+      ],
+      "hl": [
+        "moist mouth, tears with crying, and enough urine. That is about 1 mL/kg/hr in a young child"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-039",
+    "set": {
+      "guide": [
+        "thermo-lifespan|Fever teaching: treat comfort, not the number"
+      ],
+      "hl": [
+        "Extra blankets trap heat.",
+        "many cold products contain acetaminophen, so doses can double up.",
+        "No cough and cold products"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-040",
+    "set": {
+      "guide": [
+        "thermo-lifespan|ADPIE for hyperthermia and hypothermia"
+      ],
+      "hl": [
+        "No shivering or goosebumps; normal core temperature, heart function, pulses, urine output; client explains prevention"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-tl-022",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One taught rule applied."
+  },
+  {
+    "id": "m20-tl-023",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One taught rule applied."
+  },
+  {
+    "id": "m20-tl-029",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One taught rule applied."
+  },
+  {
+    "id": "m20-tl-033",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One taught rule applied."
+  },
+  {
+    "lesson": "m20/thermo-lifespan",
+    "append": {
+      "section": "Fever teaching: treat comfort, not the number",
+      "field": "bullets",
+      "value": "<b>Dose limits for children:</b> acetaminophen every 4 hours if needed, no more than 5 doses in 24 hours. Ibuprofen every 6 to 8 hours. Under age 2, call the provider before giving acetaminophen."
+    },
+    "why": "AAP dosing limits, needed to teach parents safely."
+  }
+]

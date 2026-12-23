@@ -102,7 +102,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "cultural-variations|Communication: words, meanings, and nonverbal cues",
+    "cultural-variations|Personal space and touch"
+   ],
+   "hl": [
+    "New slurred speech, new confusion, or stopping to catch a breath needs urgent assessment in every client.",
+    "Respect for authority, modesty",
+    "Respect, thinking it over"
+   ]
   },
   {
    "id": "m24-cv-004",
@@ -612,7 +621,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "cultural-variations|Time: past, present, and future views"
+   ],
+   "hl": [
+    "Explain which times truly matter, such as insulin with meals or antibiotics on schedule.",
+    "Tie doses to daily events"
+   ]
   },
   {
    "id": "m24-cv-019",
@@ -676,7 +692,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "if the client is shaky, sweaty, or irritable, check the blood glucose first."
+   ]
   },
   {
    "id": "m24-cv-021",
@@ -749,7 +771,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Heparin and enoxaparin come from pig tissue, and some capsules contain pork gelatin.",
+    "Tell the provider and pharmacist about any concern."
+   ]
   },
   {
    "id": "m24-cv-023",
@@ -780,7 +809,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Daily living: hygiene, food, and family roles",
+    "culture-foundations|When belief systems clash with the care plan"
+   ],
+   "hl": [
+    "ask about the belief and explain how cold limits swelling. Do not just switch a new sprain to heat, which can increase swelling."
+   ]
   },
   {
    "id": "m24-cv-024",
@@ -883,7 +919,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance"
   },
   {
@@ -946,7 +982,15 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Biological variations: disease risk and body build"
+   ],
+   "hl": [
+    "On average, Black adults have higher bone density.",
+    "But any woman can develop osteoporosis.",
+    "a bone density test for women 65 and older"
+   ]
   },
   {
    "id": "m24-cv-029",
@@ -1008,7 +1052,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Ethnopharmacology: same dose, different response"
+   ],
+   "hl": [
+    "call 911 and take no more doses. The airway can close."
+   ]
   },
   {
    "id": "m24-cv-031",
@@ -1039,7 +1089,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Ethnopharmacology: same dose, different response"
+   ],
+   "hl": [
+    "hold the dose and notify the provider.",
+    "Many Asian clients need lower doses because of gene variants"
+   ]
   },
   {
    "id": "m24-cv-032",
@@ -1072,7 +1129,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
   },
   {
@@ -1104,7 +1161,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Ethnopharmacology: same dose, different response"
+   ],
+   "hl": [
+    "support breathing and call for help first.",
+    "Ultrarapid metabolizers make too much morphine"
+   ]
   },
   {
    "id": "m24-cv-034",
@@ -1137,7 +1201,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Skin assessment across skin tones"
+   ],
+   "hl": [
+    "trust the client, not the number. Give oxygen per protocol and notify the provider.",
+    "They can read falsely high and hide low oxygen."
+   ]
   },
   {
    "id": "m24-cv-035",
@@ -1207,7 +1278,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cultural-variations|Skin assessment across skin tones"
+   ],
+   "hl": [
+    "early damage may not look red on dark skin.",
+    "Take pressure off the area and report it."
+   ]
   },
   {
    "id": "m24-cv-037",
@@ -1311,7 +1389,14 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "cultural-variations|Related concepts: where culture touches all care",
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Respect practices and leaders; support religious practices without judgment; do not assume your beliefs are shared"
+   ]
   },
   {
    "id": "m24-cv-040",
@@ -1389,7 +1474,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort"
   },
   {

@@ -196,7 +196,10 @@
      "check": {
       "q": "A client on bed rest has started picking at the skin on her arms. What is your first step?",
       "a": "Assess. Ask how she feels and what is bothering her. Picking can be an unhealthy way to seek comfort. Then offer healthier outlets and check her skin."
-     }
+     },
+     "bullets": [
+      "To judge whether comfort improved, use the client’s own words first. Vital signs only support them."
+     ]
     },
     {
      "heading": "Maslow’s hierarchy: which comfort need comes first",
@@ -223,7 +226,8 @@
      "bullets": [
       "<b>Face:</b> grimacing, frowning, a clenched jaw.",
       "<b>Body:</b> guarding a body part, a rigid posture, rubbing, restlessness.",
-      "<b>Behavior:</b> withdrawal, crying, irritability, poor sleep, refusing to move or eat."
+      "<b>Behavior:</b> withdrawal, crying, irritability, poor sleep, refusing to move or eat.",
+      "New, sudden, or different pain with SNS signs, such as crushing chest pain and sweating, may be an emergency. Stay, check vital signs and oxygen, and call for help."
      ],
      "check": {
       "q": "A client with long-standing back pain rates it 8/10. Pulse 74, BP 118/76, and she is reading calmly. What do you conclude?",
@@ -239,7 +243,8 @@
       "<b>Ask about traditional remedies</b> such as poultices and herbs. Some herbs interact with medicines, so tell the provider.",
       "<b>Pain expression depends on</b> trust with the care team, coping skills, and the ability to report pain.",
       "<b>Use a trained medical interpreter</b>, not family, when the client prefers another language.",
-      "<b>Respect sacred items</b> such as a pendant. Ask before moving one."
+      "<b>Respect sacred items</b> such as a pendant. Ask before moving one.",
+      "If safety means a sacred item must come off, as in an MRI, explain why first. Then ask the client how to handle it."
      ],
      "check": {
       "q": "A client who values quiet endurance denies pain but guards his incision. What do you do?",
@@ -341,7 +346,8 @@
      "body": "<p>Your course groups comfort teaching into three <b>lifestyle categories</b>:</p><ul><li>sleep hygiene</li><li>psychosocial well-being</li><li>relaxation therapy</li></ul><p>The how-to is in the Comfort Care lesson. Here, focus on <b>modifiable risk factors</b>: poor nutrition, smoking, heavy alcohol use, and poor sleep habits.</p><p><b>Quitting a substance</b> brings its own discomfort. Emotional withdrawal brings anxiety, irritability, insomnia, and low mood. Physical withdrawal brings sweating, a pounding heart, nausea, and trouble breathing. Teach healthy coping, and treat any underlying mental health disorder.</p><p>Alcohol or sedative withdrawal can cause seizures or delirium tremens. Heavy daily drinkers need medical help to stop safely.</p><p><b>Nicotine</b> withdrawal brings cravings, restlessness, and a bigger appetite. It is miserable but not dangerous. Ask the provider about nicotine replacement.</p>",
      "bullets": [
       "<b>Work and sports hazards:</b> heavy lifting, long hours, repetitive motions, team and extreme sports, and long computer work.",
-      "<b>Teach:</b> body mechanics, ergonomics such as screen height and chair support, rest breaks, and protective gear."
+      "<b>Teach:</b> body mechanics, ergonomics such as screen height and chair support, rest breaks, and protective gear.",
+      "In the hospital, a heavy drinker who becomes shaky, sweaty, and anxious within the first few days may be in withdrawal. Use a withdrawal scale and notify the provider."
      ],
      "check": {
       "q": "A client says, “I drink a fifth of vodka every day. I’m quitting cold turkey this weekend.” What is your best response?",

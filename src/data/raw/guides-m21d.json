@@ -216,7 +216,13 @@
      "check": {
       "q": "A worker 3 weeks after hernia repair says, “It looks healed, so I'll lift heavy boxes tomorrow.” What should the nurse explain?",
       "a": "A closed incision is not yet strong. The scar keeps maturing for 1–2 years and never regains full strength. Follow the surgeon's lifting limits."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Scar care once the wound is fully closed:</b> use sunscreen so the scar does not darken. Gentle massage or silicone sheets may help flatten it. Ask the surgeon when to start.",
+       "<b>Lifting:</b> follow the surgeon’s limit and date. No pain does not mean full strength."
+      ]
+     ]
     },
     {
      "heading": "Is this wound on track?",
@@ -503,7 +509,7 @@
      "bullets": [
       "Unplanned weight loss",
       "Eating 50% or less of meals",
-      "Low albumin (below 3.5 g/dL; for example, 2.8 g/dL). This means poor nutrition and a higher risk of infection and delayed healing."
+      "Low albumin (below 3.5 g/dL; for example, 2.8 g/dL). Read it with weight and intake, because illness alone can lower it. A low value goes with more infection and slow healing."
      ],
      "steps": [
       "Report the findings.",
@@ -526,7 +532,10 @@
      "check": {
       "q": "Name the two ways smoking starves a wound of oxygen.",
       "a": "Nicotine narrows blood vessels (less blood flow). Carbon monoxide takes oxygen's place on hemoglobin (less oxygen per red blood cell)."
-     }
+     },
+     "bullets": [
+      "<b>One exception:</b> a wound on the bottom of the foot needs weight kept off it. The client walks only as the provider allows, often in a special shoe or boot."
+     ]
     },
     {
      "heading": "Which medicines slow healing?",
@@ -924,7 +933,8 @@
       "<b>Cool, pale, clammy skin</b> — blood moves away from the skin. Warm, flushed skin is not typical.",
       "<b>Low urine output</b> — for example, 15 mL/hr for 2 hours.",
       "<b>Swelling, firmness, or distention</b> near the surgery site; a growing hematoma.",
-      "<b>Falling hemoglobin</b> on lab work."
+      "<b>Falling hemoglobin</b> on lab work.",
+      "<b>After neck surgery</b>, trapped blood can press on the airway. Check behind the neck for blood. Noisy breathing, a tight feeling, or trouble swallowing means call for help now."
      ],
      "steps": [
       "Assess the site and the whole client: dressing, swelling, vital signs, skin, alertness, and urine output.",
@@ -942,7 +952,8 @@
      "bullets": [
       "<b>Immunocompromised clients</b> — on chemotherapy, with leukemia, or on long-term prednisone. Their WBCs can't fight well, so signs may be subtle. A small temperature rise can be serious.",
       "<b>Contaminated wounds</b> — for example, a cut full of soil from a farm accident.",
-      "<b>GI surgery</b> — such as bowel resection or appendectomy. The bowel is full of bacteria."
+      "<b>GI surgery</b> — such as bowel resection or appendectomy. The bowel is full of bacteria.",
+      "<b>Infection spreading to the body (sepsis):</b> new confusion, fast pulse, fast breathing, and low blood pressure. This is an emergency."
      ],
      "check": {
       "q": "On POD 4 after an appendectomy, which finding most strongly suggests infection rather than normal inflammation: slight warmth, a firm ridge, or redness spreading 3 cm past the incision with pus?",

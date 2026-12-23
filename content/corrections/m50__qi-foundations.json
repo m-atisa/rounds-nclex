@@ -1,0 +1,431 @@
+[
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Read back verbal and phone orders.",
+  "replace": "Write down and read back every phone order or phoned result before acting on it.",
+  "why": "m50-x1-002 keys read-back of a critical result; the lesson named only orders."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Never the room number.",
+  "replace": "Never the room number. No band? Get a verified band before the dose. Label blood tubes at the bedside.",
+  "why": "m50-x1-001 and -026 key these; not taught."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Reconcile medications at every transition.",
+  "replace": "Reconcile medications at every transition; clarify any gap with the provider.",
+  "why": "m50-x1-027 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Screen at-risk clients for suicide risk.",
+  "replace": "Screen at-risk clients for suicide risk. If positive, observe continuously, remove harmful items, then notify the provider.",
+  "why": "m50-x1-015 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "take a time-out (Universal Protocol).",
+  "replace": "take a time-out (Universal Protocol). If the client, consent, or mark disagree, stop and call the surgeon.",
+  "why": "m50-x1-028 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Examples are discharge medications and follow-up after a stroke or MI (heart attack).",
+  "replace": "Examples are discharge medications and follow-up after a stroke or MI (heart attack). After an MI, aspirin, a statin, and a beta blocker are expected unless a reason not to give them is charted.",
+  "why": "m50-x1-011 needs the expected drugs."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A manager shames someone who reported?</b> Talk with that manager first about how blame stops reporting. Go higher only if it continues.",
+   "section": "Who leads and measures nursing quality?"
+  },
+  "why": "m50-x1-024 keys chain of command."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Heart failure at home:</b> weigh every morning. Call for a gain of 2 pounds overnight or new ankle swelling. Do not wait or take extra pills.",
+   "section": "How do laws and payment push quality?"
+  },
+  "why": "m50-x1-008 and -009 key this; only in the worked case."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Cannot afford a discharge medicine?</b> Tell the case manager and provider before the client leaves.",
+   "section": "How do laws and payment push quality?"
+  },
+  "why": "m50-x1-017 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Limited English?</b> Use a qualified medical interpreter for teaching and teach-back, never a child or relative.",
+   "section": "How do laws and payment push quality?"
+  },
+  "why": "m50-x1-007 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Adult with capacity refuses blood?</b> Support the decision, tell the provider, and explore other options. The refusal still holds if the client passes out.",
+   "section": "How do ethics, informatics, and law protect quality?"
+  },
+  "why": "m50-x1-013 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Parent refuses lifesaving care for a child?</b> Tell the provider and start the ethics and legal process at once.",
+   "section": "How do ethics, informatics, and law protect quality?"
+  },
+  "why": "m50-pro-008 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Charted care you did not give?</b> Do the assessment now. Then correct the entry per policy; never delete it.",
+   "section": "How do ethics, informatics, and law protect quality?"
+  },
+  "why": "m50-x1-021 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client reports a new allergy?</b> Hold the dose, update the record, and notify the provider.",
+   "section": "How do ethics, informatics, and law protect quality?"
+  },
+  "why": "m50-x1-096 keys this."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "(Medical Orders for Scope of Treatment).",
+  "replace": "(Medical Orders for Scope of Treatment). Put a copy in the record and tell the provider so the orders match.",
+  "why": "m50-x1-012 keys this."
+ },
+ {
+  "id": "m50-x1-001",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "No band? Get a verified band before the dose."
+   ],
+   "rationale": "The Joint Commission safety goal for identification requires two client-specific identifiers, such as full name and birth date, compared with a reliable source like the wristband, before every medication, blood product, or specimen. With no band, the nurse has nothing to verify against, so the safe first step is to restore a verified band per policy. Asking the client to state a name is the most tempting choice, but one identifier without a matching source is incomplete. Knowing the client from a prior shift is exactly the situation in which wrong-client errors occur."
+  },
+  "why": "Highlight missed the deciding line. National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-026",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Label blood tubes at the bedside.",
+    "Use two identifiers, such as name and birth date."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-002",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Write down and read back every phone order or phoned result before acting on it."
+   ],
+   "rationale": "Joint Commission safety goals require prompt reporting of critical test results. The receiver of any verbal or telephone result writes it down and reads it back. Read-back comes first because acting on a misheard value (6.6 versus 5.6, or the wrong client) can cause harm. Paging the provider is the most tempting choice, but it skips the verification step; it is the very next action. Finding the assigned nurse passes on an unverified value, and requesting a redraw delays treatment of a potassium level that can cause dysrhythmias."
+  },
+  "why": "Highlight missed the deciding line. National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-027",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Reconcile medications at every transition; clarify any gap with the provider."
+   ],
+   "rationale": "Medication reconciliation at every transition of care is a key safety practice because omissions and duplications commonly occur during transfers. Anticoagulants are high-alert drugs, and a client with atrial fibrillation who receives none is at risk for stroke. The nurse reconciles all lists and clarifies the discrepancy with the provider. Resuming warfarin from the home list is tempting because it seems to fill the gap, but the nurse cannot start a drug without a current order."
+  },
+  "why": "Highlight missed the deciding line. National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-015",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "If positive, observe continuously, remove harmful items, then notify the provider."
+   ],
+   "rationale": "Screening at-risk clients for suicide risk is a Joint Commission safety goal, and a positive screen calls for immediate action. The nurse first makes the environment safe and keeps the client under observation per policy, then notifies the provider for a full risk assessment. A no-harm contract is tempting because it feels like an intervention, but it provides no protection. Provider notification is necessary but comes after the client is safe, and family members cannot replace trained observers."
+  },
+  "why": "Highlight missed the deciding line. National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-028",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "If the client, consent, or mark disagree, stop and call the surgeon."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-011",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "After an MI, aspirin, a statin, and a beta blocker are expected unless a reason not to give them is charted."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-024",
+  "set": {
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Talk with that manager first about how blame stops reporting.",
+    "If staff fear punishment, they hide near misses"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-008",
+  "set": {
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "Call for a gain of 2 pounds overnight or new ankle swelling."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-009",
+  "set": {
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "weigh every morning. Call for a gain of 2 pounds overnight or new ankle swelling. Do not wait or take extra pills."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-017",
+  "set": {
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "Tell the case manager and provider before the client leaves."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-007",
+  "set": {
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "Use a qualified medical interpreter for teaching and teach-back, never a child or relative."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-013",
+  "set": {
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Support the decision, tell the provider, and explore other options.",
+    "An adult with capacity may refuse blood for themselves."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-008",
+  "set": {
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Tell the provider and start the ethics and legal process at once.",
+    "Some preferences are not ethical to honor, such as refusing lifesaving blood for a child."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-021",
+  "set": {
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Do the assessment now. Then correct the entry per policy; never delete it."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-096",
+  "set": {
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Hold the dose, update the record, and notify the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-012",
+  "set": {
+   "guide": [
+    "qi-foundations|North Carolina practice note",
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Put a copy in the record and tell the provider so the orders match."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-012",
+  "set": {
+   "guide": [
+    "qi-foundations|What is the National Quality Strategy?"
+   ],
+   "hl": [
+    "CLABSI bundles, fall rounds",
+    "Structured handoff to home health",
+    "Blood pressure control programs"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-008",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught exception."
+ },
+ {
+  "id": "m50-pro-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the taught abuse steps."
+ },
+ {
+  "id": "m50-x1-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recognizes fixes for one named aim."
+ },
+ {
+  "id": "m50-x1-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies the taught report-on-suspicion rule."
+ },
+ {
+  "id": "m50-x1-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts examples by one taught clue."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Yearly Joint Commission safety requirements, such as two client identifiers and prompt reporting of critical results.",
+  "replace": "Joint Commission safety requirements, such as two client identifiers and prompt reporting of critical results. For hospitals, National Performance Goals replaced them in January 2026.",
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "yearly required safety practices. Learn the behavior, not the goal number.",
+  "replace": "required safety practices. For hospitals, <b>National Performance Goals</b> replaced them in January 2026. Learn the behavior, not the goal name or number.",
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "From 2026, The Joint Commission is folding NPSGs into “National Performance Goals”; the bedside behaviors are unchanged.",
+  "replace": "You may still hear the name NPSGs. In January 2026, The Joint Commission replaced the hospital NPSGs with National Performance Goals. Using two identifiers and reporting critical results promptly are still required.",
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-pro-004",
+  "set": {
+   "stem": "The nurse is preparing to administer a unit of packed red blood cells to a client who has been on the unit for a week and is well known to the staff. Which action best meets The Joint Commission safety goal for client identification?",
+   "optionRationales[1]": "Incorrect. Having the client state his name is good practice, but one identifier does not meet the requirement for at least two.",
+   "optionRationales[2]": "Correct. Two client-specific identifiers stated by the client and matched to the wristband and the product meet the goal and prevent wrong-client transfusion.",
+   "rationale": "The safety goal for identification requires at least two client-specific identifiers, such as full name and date of birth, matched to the client’s band and to the medication or blood product. Having the client state the identifiers avoids the false agreement that a yes/no question can produce. Stating only one identifier, or matching the band to a requisition instead of the product, leaves the check incomplete, and checking the label against the prescription confirms the product, not the client. For blood, the product label is also verified against the client with a second qualified verifier per policy."
+  },
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-003",
+  "set": {
+   "rationale": "Alarm safety matters because alarm fatigue leads staff to ignore or silence alarms that turn out to be real. A client 2 days after a myocardial infarction is at real risk for bradycardia and heart block, so the nurse assesses the client first. Checking the rhythm strip from the station is tempting because it is quick, but it does not show how the client looks or feels. Reviewing alarm limits is a later, provider-guided step after the client has been assessed."
+  },
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-014",
+  "set": {
+   "stem": "A nurse working in surgical services performs these actions during one shift. Which actions meet The Joint Commission safety goals? Select all that apply.",
+   "rationale": "Joint Commission safety goals are required behaviors that target common causes of harm: client identification, communication, medication safety, alarm safety, infection prevention, risk screening, and preventing surgical mistakes. Labeling syringes on the sterile field, reconciling medications at transitions, and reading back telephone orders each meet a goal. Omitting the time-out is the tempting error, because site marking feels like enough verification, but the Universal Protocol requires verification, marking, and a time-out. Room numbers and silencing alarms without assessment violate the goals.",
+   "takeaway": "Safety goals are behaviors: two identifiers, read-back, labeling, reconciliation, answering alarms, and a full Universal Protocol.",
+   "hintContent": "Match each behavior to a safety goal theme, and watch for steps that are skipped or replaced."
+  },
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ },
+ {
+  "id": "m50-x1-018",
+  "set": {
+   "options[0]": "“This meets a Joint Commission safety goal on responding to alarms.”",
+   "optionRationales[0]": "Incorrect. Joint Commission safety goals are required bedside behaviors, not reviews of whether monitoring is indicated."
+  },
+  "why": "National Performance Goals replaced the hospital NPSGs on January 1, 2026."
+ }
+]

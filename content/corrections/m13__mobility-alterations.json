@@ -1,0 +1,350 @@
+[
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Fractures and hip fractures: immobilize, then watch closely",
+   "field": "bullets",
+   "value": "Fat embolism or lung clot with low oxygen: raise the head of the bed, give oxygen, and stay with the client while you call for rapid response."
+  },
+  "why": "ma-003 and ma-040 test the first action; only the signs were taught."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Nerve disorders: multiple sclerosis and Parkinson disease",
+   "field": "bullets",
+   "value": "Parkinson disease: take carbidopa-levodopa at the same times each day, apart from high-protein meals. Do not stop it suddenly."
+  },
+  "why": "ma-016 tests this; only “on time” was taught."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Nerve disorders: multiple sclerosis and Parkinson disease",
+   "field": "bullets",
+   "value": "Parkinson disease: coughing or a wet voice at meals means possible aspiration. Stop the meal, sit the client upright, and ask for a swallowing evaluation."
+  },
+  "why": "ma-017 tests this cue."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Nerve disorders: multiple sclerosis and Parkinson disease",
+   "field": "bullets",
+   "value": "MS relapse: high-dose IV steroids can raise blood glucose a lot. Report a high reading. A metallic taste, flushing, and poor sleep are expected."
+  },
+  "why": "ma-041 tests this; it was not taught."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Sprains, strains, and bruises: RICE to PEACE & LOVE",
+   "field": "bullets",
+   "value": "A rotator cuff tear limits lifting the arm out to the side. The client may shrug the shoulder to make up for it."
+  },
+  "why": "ma-022 tests this cue; only the key terms had it."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Amputation: residual limb care and complications",
+   "field": "bullets",
+   "value": "Bright red blood soaking the dressing is an emergency. Apply direct pressure, check vital signs, and call the surgeon."
+  },
+  "why": "ma-026 tests this; only “watch for bleeding” was taught."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Hazards of immobility, system by system",
+   "field": "bullets",
+   "value": "Possible leg clot: keep the client in bed, do not massage, and do not put a compression device on that leg. To prevent clots, keep pillows out from under the knees."
+  },
+  "why": "ma-031 and ma-032 test these points."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Hazards of immobility, system by system",
+   "field": "bullets",
+   "value": "Enoxaparin: inject into the belly at least 2 inches from the navel. Leave the air bubble in the prefilled syringe. Do not pull back or rub."
+  },
+  "why": "ma-033 tests this; it was not taught."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Hazards of immobility, system by system",
+   "field": "bullets",
+   "value": "Distended belly with no bowel sounds: hold food, drink, and oral medicines, and notify the provider."
+  },
+  "why": "ma-035 tests this; only prevention was taught."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Hazards of immobility, system by system",
+   "field": "bullets",
+   "value": "Braden score of 18 or less means risk. Keep the head of the bed as low as the client's condition allows, and float the heels. Never rub red skin or use a donut cushion."
+  },
+  "why": "ma-036 tests these points."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Hazards of immobility, system by system",
+   "field": "bullets",
+   "value": "Bone without weight bearing loses calcium into the urine. Stones can form and cause sudden flank pain that spreads to the groin."
+  },
+  "why": "ma-030 tests this link."
+ },
+ {
+  "id": "m13-ma-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught link."
+ },
+ {
+  "id": "m13-ma-031",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m13-ma-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught trigger list."
+ },
+ {
+  "id": "m13-ma-003",
+  "set": {
+   "hl": [
+    "Watch for low oxygen, confusion, and petechiae on the chest.",
+    "raise the head of the bed, give oxygen, and stay with the client while you call for rapid response"
+   ]
+  },
+  "why": "Adds the first action."
+ },
+ {
+  "id": "m13-ma-015",
+  "set": {
+   "hl": [
+    "Teach a wide stance and slow position changes.",
+    "tai chi and qigong for balance"
+   ]
+  },
+  "why": "Highlights the Parkinson teaching points."
+ },
+ {
+  "id": "m13-ma-016",
+  "set": {
+   "hl": [
+    "take carbidopa-levodopa at the same times each day, apart from high-protein meals."
+   ]
+  },
+  "why": "Highlights the exact rule."
+ },
+ {
+  "id": "m13-ma-017",
+  "set": {
+   "hl": [
+    "coughing or a wet voice at meals means possible aspiration."
+   ]
+  },
+  "why": "Highlights the cue."
+ },
+ {
+  "id": "m13-ma-019",
+  "set": {
+   "hl": [
+    "Therapies include medicines for pain and swelling, PT, gentle exercise, and weight loss.",
+    "Less stress on the joint, warm or cold compresses, and corticosteroid joint injections also help."
+   ]
+  },
+  "why": "Adds exercise and weight loss."
+ },
+ {
+  "id": "m13-ma-022",
+  "set": {
+   "hl": [
+    "A rotator cuff tear limits lifting the arm out to the side.",
+    "A strain tears a muscle or tendon, as in the low back, hamstring, or rotator cuff."
+   ]
+  },
+  "why": "Adds the cue."
+ },
+ {
+  "id": "m13-ma-026",
+  "set": {
+   "hl": [
+    "Bright red blood soaking the dressing is an emergency."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m13-ma-028",
+  "set": {
+   "hl": [
+    "Phantom limb pain is real. Never dismiss it. Assess and treat it."
+   ]
+  },
+  "why": "Highlights the deciding line."
+ },
+ {
+  "id": "m13-ma-029",
+  "set": {
+   "hl": [
+    "Do not place a pillow under a thigh or knee, and limit long sitting with hips bent.",
+    "Wrap or apply a shrinker from far to near to shape the limb for a prosthesis."
+   ]
+  },
+  "why": "Adds the pillow rule."
+ },
+ {
+  "id": "m13-ma-030",
+  "set": {
+   "hl": [
+    "Stones can form and cause sudden flank pain that spreads to the groin."
+   ]
+  },
+  "why": "Highlights the link."
+ },
+ {
+  "id": "m13-ma-031",
+  "set": {
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system"
+   ],
+   "hl": [
+    "Possible leg clot: keep the client in bed, do not massage, and do not put a compression device on that leg."
+   ]
+  },
+  "why": "Removes an unrelated section."
+ },
+ {
+  "id": "m13-ma-032",
+  "set": {
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system"
+   ],
+   "hl": [
+    "Leg exercises, early walking, fluids, compression devices, anticoagulants as prescribed.",
+    "To prevent clots, keep pillows out from under the knees."
+   ]
+  },
+  "why": "Removes unrelated sections."
+ },
+ {
+  "id": "m13-ma-033",
+  "set": {
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system"
+   ],
+   "hl": [
+    "inject into the belly at least 2 inches from the navel. Leave the air bubble in the prefilled syringe. Do not pull back or rub."
+   ]
+  },
+  "why": "The old highlights were about fractures."
+ },
+ {
+  "id": "m13-ma-035",
+  "set": {
+   "hl": [
+    "Distended belly with no bowel sounds: hold food, drink, and oral medicines, and notify the provider."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m13-ma-036",
+  "set": {
+   "hl": [
+    "Reposition often; pressure-redistributing surface; lift, don’t drag; skin checks",
+    "Keep the head of the bed as low as the client's condition allows, and float the heels. Never rub red skin or use a donut cushion."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m13-ma-040",
+  "set": {
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system",
+    "mobility-alterations|Fractures and hip fractures: immobilize, then watch closely"
+   ],
+   "hl": [
+    "A clot in the lung brings sudden dyspnea and chest pain.",
+    "give oxygen, and stay with the client while you call for rapid response"
+   ]
+  },
+  "why": "Adds the first action."
+ },
+ {
+  "id": "m13-ma-041",
+  "set": {
+   "guide": [
+    "mobility-alterations|Nerve disorders: multiple sclerosis and Parkinson disease"
+   ],
+   "hl": [
+    "high-dose IV steroids can raise blood glucose a lot. Report a high reading. A metallic taste, flushing, and poor sleep are expected."
+   ]
+  },
+  "why": "The old guide opened spinal cord injury."
+ },
+ {
+  "id": "nur111-final-133",
+  "set": {
+   "guide": [
+    "mobility-foundations|Safe patient handling and body mechanics"
+   ],
+   "hl": [
+    "put the chair on the client’s stronger side, so the strong leg leads."
+   ]
+  },
+  "why": "The old guide opened herniated disk."
+ },
+ {
+  "id": "nur111-final-143",
+  "set": {
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system",
+    "mobility-foundations|Gait, balance, and fall-risk screening"
+   ],
+   "hl": [
+    "Orthostatic hypotension: dizziness on standing",
+    "Help the client lie back down and check blood pressure."
+   ]
+  },
+  "why": "Adds the action."
+ },
+ {
+  "id": "nur111-final-170",
+  "set": {
+   "guide": [
+    "mobility-related|Canes, walkers, and crutches: fit and teach"
+   ],
+   "hl": [
+    "Pads 2 to 3 finger widths below the armpit. Weight on the hands, not the armpits, to prevent nerve damage."
+   ]
+  },
+  "why": "Removes an unrelated section."
+ },
+ {
+  "id": "nur111-final-191",
+  "set": {
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system",
+    "mobility-foundations|Physical exam: posture, inspection, and range of motion"
+   ],
+   "hl": [
+    "Range-of-motion exercise; foot support; weight bearing as allowed; calcium intake"
+   ]
+  },
+  "why": "Opens the section on footdrop."
+ }
+]

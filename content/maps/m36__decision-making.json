@@ -1,0 +1,86 @@
+{
+ "center": "Making clinical decisions",
+ "note": "Choose the safest best action now, for the client who could be harmed soonest.",
+ "branches": [
+  {
+   "title": "Five decision types",
+   "link": "are sorted into",
+   "kind": "concept",
+   "points": [
+    "Ethical and value-based: beliefs, dignity, privacy.",
+    "Prioritization: what comes first and what can wait.",
+    "Time management: arranging work. Scheduling: fixed times.",
+    "Personal and professional: career choices."
+   ]
+  },
+  {
+   "title": "Six course steps",
+   "link": "follow",
+   "kind": "action",
+   "points": [
+    "Recognize the problem, then analyze the information.",
+    "Prioritize options, then list solutions.",
+    "Act on the best one, then evaluate the result.",
+    "Watching is a decision too. Document why."
+   ]
+  },
+  {
+   "title": "Who comes first?",
+   "link": "are ranked by",
+   "kind": "sign",
+   "points": [
+    "Airway, then breathing, then circulation.",
+    "Body needs before feelings, unless safety is at immediate risk.",
+    "New, unexpected, or worsening beats old and stable."
+   ]
+  },
+  {
+   "title": "Who should do it?",
+   "link": "decide who acts",
+   "kind": "teach",
+   "points": [
+    "Registered nurse: assess, teach, evaluate, unstable clients.",
+    "Practical nurse: stable, predictable clients; reinforces teaching.",
+    "Unlicensed staff: routine tasks. The nurse stays accountable."
+   ]
+  },
+  {
+   "title": "Cues change with age",
+   "link": "adjust for",
+   "kind": "concept",
+   "points": [
+    "Child: low blood pressure is a late shock sign.",
+    "Pregnancy: stabilize the parent first.",
+    "Older adult: new confusion may mean infection or low oxygen."
+   ]
+  },
+  {
+   "title": "Stop and get help",
+   "link": "must catch",
+   "kind": "danger",
+   "points": [
+    "Never been trained or checked off on a task.",
+    "Unlicensed staff report an abnormal finding: go assess.",
+    "Calling first when raising the bed would help now."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Prioritization is the type tested most"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Unstable clients stay with the registered nurse"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "Age changes which cues are urgent"
+  }
+ ],
+ "nclex": "Several options may be right. Choose the one that is safest, most urgent, and within the nurse role."
+}

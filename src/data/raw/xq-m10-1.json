@@ -223,9 +223,15 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammation-overview|When does inflammation become harmful?"
+   ],
+   "hl": [
+    "If it reaches the breathing muscles, the client can stop breathing. See this client first."
+   ]
   },
   {
    "id": "m10-x1-007",
@@ -447,7 +453,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammation-overview|How do I spot it by name?"
+   ],
+   "hl": [
+    "Nephritis: urine output and appearance.",
+    "the first part of the word names the organ."
+   ]
   },
   {
    "id": "m10-x1-013",
@@ -590,7 +603,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "inflammation-overview|Is inflammation the same as infection?",
+    "inflammation-overview|What causes inflammation?"
+   ],
+   "hl": [
+    "A sprain, a sunburn, and a chemical burn are inflamed but not infected. They do not need antibiotics."
+   ]
   },
   {
    "id": "m10-x1-016",
@@ -621,7 +641,15 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammation-overview|What is inflammation trying to do?",
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "A small rise in the WBC count with local redness after an injury is the body doing its job.",
+    "WBC over 12,000/mm³ or more bands"
+   ]
   },
   {
    "id": "m10-x1-017",
@@ -683,7 +711,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "The client feels tired and loses appetite.",
+    "temperature above 38.5 °C (101.3 °F)"
+   ]
   },
   {
    "id": "m10-x1-019",
@@ -864,7 +899,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "inflammation-overview|When does inflammation become harmful?"
+   ],
+   "hl": [
+    "Misdirected at self (autoimmune).",
+    "Overactive chemicals cause allergic reactions and anaphylaxis."
+   ]
   },
   {
    "id": "m10-x1-024",
@@ -899,7 +941,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "inflammation-overview|What is inflammation trying to do?"
+   ],
+   "hl": [
+    "Every inflammatory response aims to neutralize the invader, clear damaged tissue, and begin repair."
+   ]
   },
   {
    "id": "m10-x1-025",
@@ -977,8 +1025,15 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "temperature above 38.5 °C (101.3 °F) or below 36 °C (96.8 °F); HR over 90; RR over 20; WBC over 12,000/mm³ or more bands",
+    "In older adults, a low temperature can be the systemic sign."
+   ]
   },
   {
    "id": "m10-x1-027",
@@ -1079,7 +1134,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "classic-signs|Why does it swell?"
+   ],
+   "hl": [
+    "Swelling of the lips, tongue, or throat can block breathing.",
+    "muffled or hoarse voice, drooling, swelling under the tongue, or noisy breathing. Act now and call for help."
+   ]
   },
   {
    "id": "m10-x1-030",
@@ -1205,7 +1267,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "bestAnswer": true
   },
@@ -1268,7 +1330,13 @@
       }
      }
     ]
-   }
+   },
+   "guide": [
+    "classic-signs|Did the care work?"
+   ],
+   "hl": [
+    "skin that stays pale and cool long after the cold is removed, even if swelling improves."
+   ]
   },
   {
    "id": "m10-x1-035",
@@ -1299,7 +1367,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "If assistive personnel report cool toes below a wrap, do your own neurovascular check before any other step."
+   ]
   },
   {
    "id": "m10-x1-036",
@@ -1330,7 +1404,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -1396,7 +1470,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "classic-signs|Common traps",
+    "classic-signs|What are the five classic signs?"
+   ],
+   "hl": [
+    "In inflammation, tumor means swelling. Calor means heat."
+   ]
   },
   {
    "id": "m10-x1-039",
@@ -1585,7 +1666,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "bestAnswer": true
   },
@@ -1626,7 +1707,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "Refill should be under 3 seconds.",
+    "If the toes or fingers are pale, cool, numb, or tingling, act now."
+   ]
   },
   {
    "id": "m10-x1-046",
@@ -1699,8 +1787,16 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "classic-signs|Why does it swell?",
+    "classic-signs|Why does it hurt and stop working?"
+   ],
+   "hl": [
+    "It also lowers pressure in the capillaries.",
+    "it narrows vessels, slows the leak, and numbs pain."
+   ]
   },
   {
    "id": "m10-x1-048",
@@ -1738,7 +1834,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "classic-signs|Why is it red and warm?"
+   ],
+   "hl": [
+    "Always compare with the same spot on the other side. Asking the client or using a thermometer on the skin is not accurate.",
+    "Outline redness with a skin marker and note the date and time."
+   ]
   },
   {
    "id": "m10-x1-049",
@@ -1774,8 +1877,15 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "classic-signs|Why is it red and warm?"
+   ],
+   "hl": [
+    "In darker skin, redness can be hard to see.",
+    "The area may look darker, purplish, or shinier. Rely more on warmth, swelling, and tenderness."
+   ]
   },
   {
    "id": "m10-x1-050",
@@ -1813,7 +1923,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "circulation, motion, and sensation. Look at color and temperature, pulses, and capillary refill."
+   ]
   },
   {
    "id": "m10-x1-051",
@@ -1851,7 +1967,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "classic-signs|What are the five classic signs?",
+    "classic-signs|Common traps"
+   ],
+   "hl": [
+    "Red and hot come from more blood flow, swelling from leaky vessels, pain from chemicals and pressure.",
+    "Loss of function is the result of the others."
+   ]
   },
   {
    "id": "m10-x1-052",
@@ -1882,7 +2006,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stages|How do I read drainage trends?"
+   ],
+   "hl": [
+    "check vital signs and the incision, apply firm pressure as appropriate, then notify the surgeon."
+   ]
   },
   {
    "id": "m10-x1-053",
@@ -2258,7 +2388,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stages|Stage 1: How do white cells get there?"
+   ],
+   "hl": [
+    "Many are young neutrophils called bands."
+   ]
   },
   {
    "id": "m10-x1-061",
@@ -2320,7 +2456,15 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stages|Stage 2: What is exudate?",
+    "stages|Stage 1: How do white cells get there?"
+   ],
+   "hl": [
+    "White cells (leukocytes) plus debris.",
+    "Dead neutrophils are a main part of pus."
+   ]
   },
   {
    "id": "m10-x1-063",
@@ -2384,7 +2528,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stages|How does a scar form?"
+   ],
+   "hl": [
+    "Over months it becomes paler and flatter.",
+    "pink and slightly raised at 3 weeks is normal."
+   ]
   },
   {
    "id": "m10-x1-065",
@@ -2413,7 +2564,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "bestAnswer": true
   },
@@ -2525,7 +2676,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "stages|What are the three stages?",
+    "stages|How does a scar form?"
+   ],
+   "hl": [
+    "Stage 1 is vascular and cellular responses, Stage 2 is exudate production, and Stage 3 is the reparative phase.",
+    "the edges draw together."
+   ]
   },
   {
    "id": "m10-x1-069",
@@ -2561,7 +2720,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {

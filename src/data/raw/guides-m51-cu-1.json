@@ -154,7 +154,7 @@
      "bullets": [
       "<b>Folic acid:</b> 400 mcg daily, starting at least 1 month before pregnancy, to prevent spinal cord defects.",
       "<b>No safe amount</b> of alcohol in pregnancy. Avoid tobacco and vaping.",
-      "<b>Medicines:</b> review all drugs with the provider. Some, such as isotretinoin and valproate, cause birth defects.",
+      "<b>Medicines:</b> review all drugs with the provider. Some, such as isotretinoin and valproate, cause birth defects. Never stop a seizure medicine suddenly; see the provider first.",
       "<b>Vaccines:</b> Tdap in every pregnancy (27–36 weeks) and a flu shot. Live vaccines, such as MMR, wait until after birth.",
       "<b>Food and infection:</b> no unpasteurized cheese or cold deli meat; someone else changes the cat litter."
      ]
@@ -185,7 +185,10 @@
      "check": {
       "q": "A mother says, “My 3-month-old rolled onto her side last night, but she sleeps so well swaddled.” Best reply?",
       "a": "“Rolling means it is time to stop swaddling. A swaddled baby who rolls to her tummy can’t push up to breathe. Try a sleep sack with her arms free.”"
-     }
+     },
+     "bullets": [
+      "<b>No wedges or positioners:</b> they are soft items that can block breathing, even when sold for safe sleep."
+     ]
     },
     {
      "heading": "Infant growth, falls, crying, and calling the HCP",
@@ -267,7 +270,8 @@
       "<b>Choking under age 4:</b> no whole grapes, hot dog rounds, nuts, popcorn, or hard candy. Quarter grapes lengthwise. Watch small toy parts and balloons.",
       "Know infant and child choking rescue and CPR.",
       "<b>Toddler and preschool visits:</b> track height, weight, BMI, and milestones such as using a cup, kicking a ball, and stacking blocks. Screen for anemia, tooth problems, bruises or other signs of abuse, and skin or gait problems.",
-      "<b>Also teach (Table 51.4):</b> tooth brushing and dental visits, more fruits and vegetables, active play, enough sleep, consistent discipline, how to call for help by phone, and how to cross streets safely."
+      "<b>Also teach (Table 51.4):</b> tooth brushing and dental visits, more fruits and vegetables, active play, enough sleep, consistent discipline, how to call for help by phone, and how to cross streets safely.",
+      "<b>Arm floats are not life jackets.</b> Swim lessons help, but they never replace an adult within reach."
      ]
     },
     {
@@ -325,7 +329,8 @@
      },
      "bullets": [
       "Also from Table 51.6: hearing loss from loud music, mouth sores from self-induced vomiting or chewing tobacco, acne, anemia, bowel and bladder habits, sunburn, sterile technique for piercing and tattoos, eating disorders, bullying and abuse, vaping, and ATVs and boats.",
-      "STI teaching covers HIV, syphilis, herpes, and HPV (genital warts), plus how to prevent them."
+      "STI teaching covers HIV, syphilis, herpes, and HPV (genital warts), plus how to prevent them.",
+      "<b>Clues to self-induced vomiting:</b> worn enamel on the back of the front teeth, mouth sores, and calluses on the fingers. Assess in private, without blame."
      ]
     },
     {

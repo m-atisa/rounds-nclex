@@ -505,7 +505,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antibiotics-pharmacology|Fluoroquinolones: tendons, QT, brain, and blood sugar"
+   ],
+   "hl": [
+    "Low blood sugar can be severe in older adults and with drugs such as glipizide"
+   ]
   },
   {
    "id": "m9-abx-016",
@@ -673,7 +679,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antibiotics-pharmacology|Aminoglycosides: ears, kidneys, nerves, and levels"
+   ],
+   "hl": [
+    "assistive personnel may measure and record urine output and report low amounts"
+   ]
   },
   {
    "id": "m9-abx-021",
@@ -811,7 +823,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antibiotics-pharmacology|50S blockers: macrolides, clindamycin, and linezolid"
+   ],
+   "hl": [
+    "a QTc over 500 ms, a big jump from baseline, low potassium, or lightheadedness can lead to torsades"
+   ]
   },
   {
    "id": "m9-abx-025",
@@ -878,7 +896,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys"
+   ],
+   "hl": [
+    "Look for negative repeat blood cultures, no fever, and a falling WBC."
+   ]
   },
   {
    "id": "m9-abx-027",
@@ -1279,7 +1303,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "antibiotics-pharmacology|Penicillins and beta-lactamase inhibitor combinations",
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys",
+    "antibiotics-pharmacology|Cephalosporins: generations, cross-reactivity, and cefotetan"
+   ],
+   "hl": [
+    "long-acting form for deep IM injection only. Never give it IV."
+   ]
   },
   {
    "id": "m9-abx-039",
@@ -1310,7 +1342,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "guide": [
+    "antibiotics-pharmacology|Cephalosporins: generations, cross-reactivity, and cefotetan"
+   ],
+   "hl": [
+    "Give it within 60 minutes before the incision"
+   ]
   },
   {
    "id": "m9-abx-040",
@@ -1372,7 +1410,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys"
+   ],
+   "hl": [
+    "Tell the pharmacist so draw times can be reset."
+   ]
   },
   {
    "id": "m9-abx-042",
@@ -1405,7 +1449,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antibiotics-pharmacology|C. diff, superinfection, adherence, and stewardship"
+   ],
+   "hl": [
+    "a swollen, distended belly with low BP, fast pulse, or lethargy can be toxic megacolon"
+   ]
   }
  ]
 }

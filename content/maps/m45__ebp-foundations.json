@@ -1,0 +1,90 @@
+{
+ "center": "Evidence, judgment, and the client together",
+ "note": "Take away one leg and the stool falls.",
+ "branches": [
+  {
+   "title": "Three legs",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Best current evidence",
+    "Your assessment and judgment",
+    "What the client values and chooses",
+    "Experience alone is not evidence"
+   ]
+  },
+  {
+   "title": "Where it came from",
+   "link": "comes from",
+   "kind": "cause",
+   "points": [
+    "Nightingale: data proved clean wards save lives",
+    "Cochrane: test care in randomized trials",
+    "Sackett: defined evidence-based medicine",
+    "National reports 2001, 2011: standardize safe care"
+   ]
+  },
+  {
+   "title": "Slow to change",
+   "link": "is slowed by",
+   "kind": "cause",
+   "points": [
+    "About 17 years from study to bedside",
+    "“We’ve always done it this way”",
+    "Ask why first, then champions and training",
+    "Pilot on one unit; measure safety"
+   ]
+  },
+  {
+   "title": "Oxygen in COPD",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Never withhold when oxygen is low",
+    "Give at SpO2 88% or less; aim 88–92%",
+    "Watch blood gases and new sleepiness",
+    "Too high: lower flow, never shut off"
+   ]
+  },
+  {
+   "title": "Client choices",
+   "link": "protects by",
+   "kind": "teach",
+   "points": [
+    "Refusal: ask why, check understanding",
+    "Tell provider, document, offer options",
+    "Cost barrier: case manager, covered option",
+    "Supplements: check drug interactions"
+   ]
+  },
+  {
+   "title": "Law and retired habits",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Standard of care follows current evidence",
+    "Do not rub red skin or shave sites",
+    "Babies sleep on their backs",
+    "Policy outdated? Take it to the council"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Honoring an informed refusal is evidence-based care"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Old habits can fall below the standard"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "New evidence replaced the hypoxic drive belief"
+  }
+ ],
+ "nclex": "Pick the option that blends evidence, assessment, and client wishes. “Always” signals tradition. Low oxygen comes before teaching a colleague."
+}

@@ -1,0 +1,90 @@
+{
+ "center": "Read the feeling, respond with safety",
+ "note": "Treat the anxiety, not the defense. Safety always comes first.",
+ "branches": [
+  {
+   "title": "Fear, anxiety, low mood",
+   "link": "is shown by",
+   "kind": "sign",
+   "points": [
+    "Fear has a source the client can name",
+    "Anxiety is vague dread, mild to panic",
+    "Depression: hopeless, no interest in activities",
+    "Mild anxiety learns well; severe cannot learn"
+   ]
+  },
+  {
+   "title": "Defenses: hide the truth",
+   "link": "protects by",
+   "kind": "concept",
+   "points": [
+    "Denial refuses; minimization shrinks",
+    "Rationalization excuses; intellectualization drops feeling",
+    "Repression cannot recall; suppression chooses to wait",
+    "No memory after a crash: check for head injury"
+   ]
+  },
+  {
+   "title": "Defenses: move or rebuild",
+   "link": "protects by",
+   "kind": "concept",
+   "points": [
+    "Displacement: safer target; projection: blames others",
+    "Reaction formation: opposite; undoing: makes up",
+    "Regression: acts younger",
+    "Compensation, sublimation, substitution often help"
+   ]
+  },
+  {
+   "title": "Severe anxiety or panic",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Stay; calm voice; one short direction",
+    "Rule out a clot, low oxygen, low glucose",
+    "Quiet space; breathe together",
+    "Teach only after anxiety drops"
+   ]
+  },
+  {
+   "title": "Rising anger",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Clues: pacing, fists, loud voice, threats",
+    "Hostility, then aggression, then violence",
+    "Keep distance and exit; call for help",
+    "Restraint is the last resort"
+   ]
+  },
+  {
+   "title": "What to say",
+   "link": "is eased by",
+   "kind": "teach",
+   "points": [
+    "Open question: “What did the doctor tell you?”",
+    "Never label the defense or argue",
+    "Hopeless words: ask directly about suicide",
+    "Wall punching at home: screen partner privately"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Gentle questions work better than facts forced"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "The level of anxiety decides the action"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Displaced anger can grow into aggression"
+  }
+ ],
+ "nclex": "Accept the client, explore the feeling, and keep care on track. Reject answers that label, argue, falsely reassure, or teach during panic."
+}

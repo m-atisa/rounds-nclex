@@ -196,7 +196,8 @@
       "Abortion or early miscarriage.",
       "A death by suicide or drug overdose.",
       "The loss of a pet.",
-      "Other losses tied to stigma, including the death of an abuser."
+      "Other losses tied to stigma, including the death of an abuser.",
+      "<b>Help families stay close before the death.</b> Invite them to share feelings, tell stories, and help with simple comfort care."
      ],
      "example": "A client’s ex-husband dies. Her friends say, “Why are you upset? You divorced him.” She stops talking about it. The nurse says, “You shared 15 years with him. It makes sense that this hurts.” Then the nurse asks who she can talk to.",
      "check": {
@@ -405,6 +406,12 @@
       "<b>Screen for safety.</b> Ask directly, “Are you having thoughts of ending your life?” Asking does not plant the idea. Ask about alcohol, drugs, and sleep pills too.",
       "<b>Refer when indicated.</b> Suicide risk, substance misuse, signs of PTSD, or grief that impairs daily life call for a mental health professional.",
       "<b>Validate hidden grief.</b> Affirm the right to grieve. Refer to a support group that recognizes the loss, and meet spiritual and cultural needs."
+     ],
+     "bullets": [
+      [
+       "<b>Suicide warning signs:</b> saving up pills, giving away belongings, goodbye letters, or “I’ll be with him soon.” See this client first and ask directly.",
+       "<b>Asked for a sleep aid?</b> First ask about sleep, mood, and alcohol. Sedatives can mask grief."
+      ]
      ]
     },
     {

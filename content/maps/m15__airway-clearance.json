@@ -1,0 +1,88 @@
+{
+ "center": "Airway clearance",
+ "note": "Keeping mucus thin and moving so air can reach open alveoli.",
+ "branches": [
+  {
+   "title": "Why mucus gets trapped",
+   "link": "fails because of",
+   "kind": "cause",
+   "points": [
+    "Pain and opioids: shallow breaths, weak cough",
+    "Lying still and dehydration thicken and pool mucus",
+    "Smoking slows the cilia that sweep mucus",
+    "Plug → collapsed alveoli → low oxygen"
+   ]
+  },
+  {
+   "title": "Signs of poor clearance",
+   "link": "shows failure as",
+   "kind": "sign",
+   "points": [
+    "Rhonchi or crackles that stay after a cough",
+    "Gurgling, weak cough, falling SpO₂, restlessness",
+    "Post-op: low spirometer volume, low fever, fast breathing"
+   ]
+  },
+  {
+   "title": "Position and breathing",
+   "link": "improves with",
+   "kind": "action",
+   "points": [
+    "Sit up first; tripod is good, flat is wrong",
+    "Treat pain, then coach coughing with a pillow splint",
+    "Spirometer: breathe in slowly, hold 3–5 seconds, 10 per hour",
+    "Pursed lips: in 2 counts, out 4 or more"
+   ]
+  },
+  {
+   "title": "Thin and drain mucus",
+   "link": "improves with",
+   "kind": "med",
+   "points": [
+    "Fluids 2–3 L a day unless limited; humidity; walking",
+    "Order: albuterol, acetylcysteine, drain and clap, cough",
+    "Clap over ribs, not spine; do it before meals",
+    "Avoid cough suppressants and antihistamines"
+   ]
+  },
+  {
+   "title": "Suctioning",
+   "link": "may require",
+   "kind": "action",
+   "points": [
+    "Only when signs show need, never by schedule",
+    "Oxygenate, insert without suction, pull out within 10–15 seconds",
+    "Tracheal is sterile; mouth suction is clean",
+    "Heart rate or SpO₂ falls: stop and give oxygen"
+   ]
+  },
+  {
+   "title": "Who does what",
+   "link": "is shared by",
+   "kind": "teach",
+   "points": [
+    "RN assesses, teaches, adjusts oxygen, and suctions the trachea",
+    "UAP repositions, walks, measures SpO₂, and reminds",
+    "Success: volumes rise and lungs sound clear"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "pain control lets the client breathe deeply"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "gurgling and falling SpO₂ mean suction is needed"
+  },
+  {
+   "from": 3,
+   "to": 2,
+   "label": "thin mucus still needs a strong cough"
+  }
+ ],
+ "nclex": "Sit the client up and remove the barrier first. If a procedure makes the client worse, stop it and give oxygen."
+}

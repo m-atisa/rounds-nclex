@@ -235,7 +235,7 @@ export function celebrate(intensity = 1) {
 /* Misc                                                                 */
 /* ------------------------------------------------------------------ */
 
-export function Html({ html, as: Tag = 'span', className }: { html: string; as?: 'span' | 'div' | 'p' | 'li'; className?: string }) {
+export function Html({ html, as: Tag = 'span', className }: { html: string; as?: 'span' | 'div' | 'p' | 'li' | 'th'; className?: string }) {
   // Content is authored in-repo (trusted) and may contain <strong>/<em>.
   return <Tag className={className} dangerouslySetInnerHTML={{ __html: html }} />;
 }

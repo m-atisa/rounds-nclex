@@ -226,9 +226,17 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-safety|After a needlestick or splash: act fast",
+    "nurse-safety|Occupational exposure: routes and risk by virus"
+   ],
+   "hl": [
+    "A nurse who is not immune gets HBIG and the vaccine as soon as possible, best within 24 hours.",
+    "After exposure, a nonimmune worker gets hepatitis B immune globulin (HBIG) plus the vaccine."
+   ]
   },
   {
    "id": "m51-ns-008",
@@ -257,9 +265,15 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-safety|After a needlestick or splash: act fast"
+   ],
+   "hl": [
+    "a nurse with proven immunity needs no hepatitis B treatment."
+   ]
   },
   {
    "id": "m51-ns-009",
@@ -288,7 +302,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
    "bestAnswer": true
   },
@@ -552,7 +566,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-safety|Occupational exposure: routes and risk by virus"
+   ],
+   "hl": [
+    "The infection-control nurse tracks all infections, teaches staff, and may run the OSHA exposure control plan."
+   ]
   },
   {
    "id": "m51-ns-018",
@@ -822,7 +842,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -890,7 +910,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 1,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "nurse-safety|Workplace violence: cues, de-escalation, and reporting"
+   ],
+   "hl": [
+    "Tuck long hair away and wear a breakaway lanyard.",
+    "Do not drape a stethoscope around your neck, because it can be grabbed.",
+    "Never let a person stand between you and the exit."
+   ]
   },
   {
    "id": "m51-ns-028",
@@ -991,7 +1019,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "nurse-safety|Hazardous drugs, chemicals, and latex"
+   ],
+   "hl": [
+    "two pairs of chemotherapy-tested gloves and a fluid-resistant disposable gown",
+    "wear the same PPE for excreta from a client who got chemotherapy in the last 48 hours.",
+    "use the labeled hazardous drug container."
+   ]
   },
   {
    "id": "m51-ns-031",
@@ -1229,7 +1265,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care"
   },
   {
@@ -1398,7 +1434,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-safety|After a needlestick or splash: act fast"
+   ],
+   "hl": [
+    "Take every HIV PEP dose for 28 days.",
+    "If nausea makes you miss doses, call employee health right away."
+   ]
   }
  ]
 }

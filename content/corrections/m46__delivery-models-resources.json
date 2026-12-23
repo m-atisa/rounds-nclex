@@ -1,0 +1,524 @@
+[
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Airborne isolation room:</b> give it to the client with suspected tuberculosis (cough, night sweats, lung cavity). It does not protect a client with neutropenia, who needs a standard private room.",
+   "section": "How are scarce resources shared fairly?"
+  },
+  "why": "m46-x1-074 keys this; not taught in this lesson."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>One sitter or one monitored bed?</b> Pick the client in danger now, such as one climbing out of bed or one whose coma score is falling. Pleasant behavior does not count.",
+   "section": "How are scarce resources shared fairly?"
+  },
+  "why": "m46-x1-072 and -088 test this."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>One home visit left?</b> See the client with heart failure who gained 3 lb since yesterday. Fast gain means fluid.",
+   "section": "How are scarce resources shared fairly?"
+  },
+  "why": "m46-x1-084 keys this; not taught."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Told to give a bed by status?</b> State the clinical need, then go up the chain of command if the answer is still no.",
+   "section": "How are scarce resources shared fairly?"
+  },
+  "why": "m46-x1-080 keys this."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Aide has never used the device?</b> The person right fails. Do the task yourself, or train and watch the aide first.",
+   "section": "How do I delegate safely?"
+  },
+  "why": "m46-x1-077 keys this; guide highlighted the supervision row."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Follow up on every delegated task:</b> check in at a set time, read each result, and reassess any abnormal one.",
+   "section": "How do I delegate safely?"
+  },
+  "why": "m46-x1-067 and -069 key these steps."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Aide reports new confusion, chest pressure, or a falling SpO2?</b> The RN goes to assess now, before calling the provider.",
+   "section": "What do team leaders and primary nurses do?"
+  },
+  "why": "m46-pro-033 and m46-x1-068 key this; it sat in a self-check."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Offered a float RN when clients are unstable?</b> Accept, and explain your unit’s needs.",
+   "section": "What do team leaders and primary nurses do?"
+  },
+  "why": "m46-x1-070 keys this."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Functional nursing danger:</b> never assume another nurse saw a change. Report it to the responsible RN right away.",
+   "section": "What are the nursing care delivery models?"
+  },
+  "why": "m46-x1-063 keys this; only in a self-check."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>How a manager responds:</b> human error gets support and a system fix. At-risk behavior gets coaching. Reckless behavior may get discipline.",
+   "section": "North Carolina practice note"
+  },
+  "why": "m46-x1-083 keys the response, which was not taught here."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Fix the system, not the client:</b> collect data on missed visits or a clinic closing. Take it to leaders or lawmakers without client names.",
+   "section": "How do systems link to other nursing concepts?"
+  },
+  "why": "m46-x1-089 and -092 key this."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Quality improvement steps:</b> review the data, find the cause, test one change, and measure again.",
+   "section": "How do systems link to other nursing concepts?"
+  },
+  "why": "m46-x1-090 keys these steps."
+ },
+ {
+  "id": "m46-x1-074",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "give it to the client with suspected tuberculosis"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-072",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "Pick the client in danger now, such as one climbing out of bed"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-088",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "one whose coma score is falling. Pleasant behavior does not count."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-084",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "See the client with heart failure who gained 3 lb since yesterday."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-080",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "State the clinical need, then go up the chain of command if the answer is still no.",
+    "never by status"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-036",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "shock after fluids means the highest risk.",
+    "never by status, insurance"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-077",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "Do the task yourself, or train and watch the aide first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-069",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "check in at a set time, read each result, and reassess any abnormal one."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-067",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "check in at a set time, read each result, and reassess any abnormal one.",
+    "The RN stays accountable either way."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-033",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "The RN goes to assess now, before calling the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-068",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "Aide reports new confusion, chest pressure, or a falling SpO2?",
+    "The RN goes to assess now"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-070",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "Accept, and explain your unit"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-063",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "never assume another nurse saw a change. Report it to the responsible RN right away."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-083",
+  "set": {
+   "guide": [
+    "delivery-models-resources|North Carolina practice note"
+   ],
+   "hl": [
+    "human error gets support and a system fix."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-089",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "Take it to leaders or lawmakers without client names."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-092",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "Take it to leaders or lawmakers without client names."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-090",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "review the data, find the cause, test one change, and measure again."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-043",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How the NCLEX tests this"
+   ],
+   "hl": [
+    "accept, prioritize, and escalate through the chain of command. Walking off is abandonment."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-044",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How the NCLEX tests this",
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "name the time, method, what to report, and by when.",
+    "is too vague."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-032",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?",
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "routine vital signs on stable clients",
+    "The RN never delegates initial assessment"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-039",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "LPNs take stable clients with predictable outcomes.",
+    "The RN keeps unstable, new, complex, and teaching clients."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-040",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?",
+    "delivery-models-resources|North Carolina practice note"
+   ],
+   "hl": [
+    "If one fails, do not delegate.",
+    "Is the client stable?",
+    "Is it in their scope, job list, and proven skill?"
+   ],
+   "rationale": "Before delegating, the RN applies the five rights: right task, right circumstance, right person, right direction, and right supervision. A task being on an aide’s list is necessary but not sufficient; the RN must also judge that the client’s current condition makes delegation safe. In North Carolina, for example, sterile dressing changes on wounds more than 48 hours old are a Nurse Aide II task, yet the RN still decides for each client. Accountability never transfers to the aide, and providers do not determine nursing delegation."
+  },
+  "why": "Highlight missed the deciding line. NCBON Nurse Aide II Module 4 covers sterile dressing changes for wounds over 48 hours old; oxygen is not a sterile task."
+ },
+ {
+  "id": "m46-pro-041",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "Clients may not know which nurse is theirs."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-071",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "Frequent daily assignment changes reduce continuity"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-087",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "High continuity; strong nurse-client relationship",
+    "Needs more RNs"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-035",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "It gives the most continuity but needs more RNs."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-072",
+  "set": {
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "One primary nurse has 24/7 authority, admission to discharge"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-031",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How the NCLEX tests this",
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "always needs more teaching.",
+    "but never the accountability"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-091",
+  "set": {
+   "guide": [
+    "delivery-models-resources|How do systems link to other nursing concepts?"
+   ],
+   "hl": [
+    "EMTALA, scope of practice, delegation rules",
+    "Pushing for an interpreter",
+    "Giving a scarce bed by need, not insurance"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls a taught weakness."
+ },
+ {
+  "id": "m46-pro-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Same example is taught."
+ },
+ {
+  "id": "m46-x1-067",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m46-x1-075",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught definition."
+ },
+ {
+  "id": "m46-x1-085",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule."
+ },
+ {
+  "id": "m46-x1-083",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule."
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "find": "NA II tasks include some sterile tasks, like sterile dressings and oxygen.",
+  "replace": "NA II tasks include oxygen setup and sterile dressing changes on wounds more than 48 hours old.",
+  "why": "NCBON Nurse Aide II Module 4 covers sterile dressing changes for wounds over 48 hours old; oxygen is not a sterile task."
+ }
+]

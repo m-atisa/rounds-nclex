@@ -138,7 +138,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Related concepts: accountability to quality improvement",
+    "safety-foundations|Safety culture: report errors and near misses"
+   ],
+   "hl": [
+    "Report and address unsafe practice",
+    "At-risk choices, such as skipping a barcode scan to save time, are met with coaching."
+   ]
   },
   {
    "id": "m51-sf-005",
@@ -169,7 +177,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Environmental assessment: hospital room and home",
+    "safety-foundations|Safety culture: report errors and near misses"
+   ],
+   "hl": [
+    "swap it for a working one, tag it out of service, and report it.",
+    "Keep a hazard reporting system that every employee can use."
+   ]
   },
   {
    "id": "m51-sf-006",
@@ -376,7 +392,15 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions",
+    "safety-foundations|Figure 51.1: three nurses, one client"
+   ],
+   "hl": [
+    "Other triggers ignored: review the whole history.",
+    "on top of a recent cold and colder weather."
+   ]
   },
   {
    "id": "m51-sf-012",
@@ -407,7 +431,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "check lips, tongue, and skin for swelling or hives; ask about nausea.",
+    "Peanut ingestion assumed: verify with objective cues."
+   ]
   },
   {
    "id": "m51-sf-013",
@@ -539,7 +570,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "Smoke on clothing can set off asthma.",
+    "private and blame-free"
+   ]
   },
   {
    "id": "m51-sf-017",
@@ -570,7 +608,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions",
+    "safety-foundations|Figure 51.1: three nurses, one client"
+   ],
+   "hl": [
+    "Nurse B fixed on peanuts without proof (premature closure)."
+   ]
   },
   {
    "id": "m51-sf-018",
@@ -601,7 +646,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "Child in distress left alone: stay and call for help.",
+    "Parent told to call the provider: the nurse calls, using SBAR.",
+    "or only a few words at a time."
+   ]
   },
   {
    "id": "m51-sf-019",
@@ -668,9 +721,16 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "Getting better: relaxed, full sentences, slower breathing, and rising SpO2.",
+    "A quiet chest in a sleepy child is a danger sign."
+   ]
   },
   {
    "id": "m51-sf-021",
@@ -707,7 +767,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions",
+    "safety-foundations|Figure 51.1: three nurses, one client"
+   ],
+   "hl": [
+    "Getting worse: faster breathing, falling SpO2, nasal flaring, pulling in at the ribs",
+    "P 112, RR 26, BP 118/82, SpO2 95% on room air."
+   ]
   },
   {
    "id": "m51-sf-022",
@@ -738,7 +806,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "Stable now is not safe later: reassess often.",
+    "Monitoring handed to a parent: the nurse keeps that duty."
+   ]
   },
   {
    "id": "m51-sf-023",
@@ -800,7 +875,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "15-minute call-light delay: answer breathing calls at once."
+   ]
   },
   {
    "id": "m51-sf-025",
@@ -831,7 +912,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Related concepts: accountability to quality improvement"
+   ],
+   "hl": [
+    "use a qualified medical interpreter, not a family member, to explain care and risks.",
+    "Give full, accurate facts in the client’s language"
+   ]
   },
   {
    "id": "m51-sf-026",
@@ -994,7 +1082,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Assessment step 2: four acute changes to act on"
+   ],
+   "hl": [
+    "An older adult suddenly has slurred speech and a drooping face. Call the stroke or rapid response team now."
+   ]
   },
   {
    "id": "m51-sf-031",
@@ -1025,7 +1119,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Assessment step 2: four acute changes to act on"
+   ],
+   "hl": [
+    "Sputum turns from clear to thick, yellow, and copious. Assess lung sounds and SpO2"
+   ]
   },
   {
    "id": "m51-sf-032",
@@ -1062,7 +1162,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {
@@ -1227,7 +1327,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Fall-risk assessment",
+    "safety-foundations|Environmental assessment: hospital room and home"
+   ],
+   "hl": [
+    "Other risk factors: age 65 or older, dizziness",
+    "Many hospital falls happen when a client gets up alone to use the bathroom."
+   ]
   },
   {
    "id": "m51-sf-038",
@@ -1294,7 +1402,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions",
+    "safety-foundations|Common traps: look-alikes and shortcuts"
+   ],
+   "hl": [
+    "keep the home and car smoke-free. Smokers change outer clothes and wash their hands before close contact.",
+    "Thirdhand: residue on clothes, hair, and surfaces"
+   ]
   },
   {
    "id": "m51-sf-040",
@@ -1325,7 +1441,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Fall-risk assessment",
+    "safety-foundations|Assessment step 2: four acute changes to act on"
+   ],
+   "hl": [
+    "confusion, urgency or incontinence, poor vision, and drugs such as sedatives",
+    "new confusion"
+   ]
   },
   {
    "id": "m51-sf-041",
@@ -1392,7 +1516,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "safety-foundations|Worked case: answering the Tammy questions"
+   ],
+   "hl": [
+    "sit the child up and give the prescribed rescue inhaler.",
+    "Then remove the trigger and report with SBAR."
+   ]
   }
  ]
 }

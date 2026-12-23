@@ -1,0 +1,141 @@
+[
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "append": {
+   "section": "What if the client can’t decide?",
+   "field": "bullets",
+   "value": "A health care agent steps in only when the client cannot decide. A named agent comes before a spouse or other relatives."
+  },
+  "why": "x1-079 and x1-080 test both points; neither was taught here."
+ },
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "find": "The emergency doctrine applies.",
+  "replace": "The emergency doctrine applies. Life-saving care goes ahead while staff keep trying to reach the parent. A coach or teacher cannot sign.",
+  "why": "x1-084 tests this."
+ },
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "append": {
+   "section": "Reporting abuse and keeping teen confidences",
+   "field": "rows",
+   "value": [
+    "Any child",
+    "Loop or belt marks, stocking-shaped burns, injuries in different stages of healing, a long delay in getting care, or a story that keeps changing."
+   ]
+  },
+  "why": "x1-075, x1-088, and u7-006 test patterned injuries; not taught here."
+ },
+ {
+  "id": "m49-x1-086",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches services to a taught list."
+ },
+ {
+  "id": "m49-x1-087",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught steps in order."
+ },
+ {
+  "id": "m49-x1-079",
+  "set": {
+   "hl": [
+    "A health care agent steps in only when the client cannot decide.",
+    "A client with early Alzheimer disease can explain why she needs cataract surgery"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-x1-080",
+  "set": {
+   "hl": [
+    "A named agent comes before a spouse or other relatives."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-x1-084",
+  "set": {
+   "hl": [
+    "Life-saving care goes ahead while staff keep trying to reach the parent. A coach or teacher cannot sign."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-x1-077",
+  "set": {
+   "hl": [
+    "Emancipation: no longer under parents’ control and managing own money, such as married or in the military."
+   ]
+  },
+  "why": "Drops lines for the opposite case."
+ },
+ {
+  "id": "m49-x1-070",
+  "set": {
+   "hl": [
+    "Consent can be withdrawn anytime.",
+    "If it is, stop, notify the provider, and document."
+   ]
+  },
+  "why": "Drops an unrelated line."
+ },
+ {
+  "id": "m49-x1-075",
+  "set": {
+   "guide": [
+    "consent-laws-lifespan|Reporting abuse and keeping teen confidences"
+   ],
+   "hl": [
+    "Loop or belt marks",
+    "Telling a supervisor may not meet your legal duty.",
+    "Report promptly; don’t wait for proof."
+   ]
+  },
+  "why": "Highlights the pattern and the duty."
+ },
+ {
+  "id": "m49-x1-088",
+  "set": {
+   "hl": [
+    "Loop or belt marks, stocking-shaped burns, injuries in different stages of healing",
+    "Spot injuries that don’t fit the story or development.",
+    "Bruising indicates physical abuse."
+   ]
+  },
+  "why": "Covers every correct finding."
+ },
+ {
+  "id": "m49-u7-006",
+  "set": {
+   "guide": [
+    "consent-laws-lifespan|Reporting abuse and keeping teen confidences",
+    "mandatory-reporting|How does a report travel?"
+   ],
+   "hl": [
+    "Make sure the report reaches the proper agency. Telling a supervisor may not meet your legal duty.",
+    "injuries in different stages of healing"
+   ]
+  },
+  "why": "Opened the state note with a line about disabled adults."
+ },
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "find": "In 2026, the DEA moved FDA-approved and state-licensed medical marijuana to Schedule III;",
+  "replace": "A federal rule effective April 28, 2026 moved FDA-approved and state-licensed medical marijuana to Schedule III;",
+  "why": "Federal Register 2026-08176: issued by the Acting Attorney General."
+ },
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "find": "in April 2026 the DEA moved FDA-approved marijuana products",
+  "replace": "a federal rule effective April 28, 2026 moved FDA-approved marijuana products",
+  "why": "Federal Register 2026-08176: issued by the Acting Attorney General."
+ }
+]

@@ -282,7 +282,15 @@
    "takeaway": "Match the IV bag label to the prescription every time; crystalloids are not interchangeable.",
    "hintContent": "Compare what LR contains and does with what D5W becomes after the dextrose is used.",
    "hintStrategy": "Safety questions about the wrong product: never give it, never change the order to fit it; get the right product.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-solutions|How do I monitor IV fluids?",
+    "fe-iv-solutions|What do dextrose fluids do?"
+   ],
+   "hl": [
+    "Match the bag label to the order.",
+    "So D5W acts like plain water and spreads into all compartments, including cells."
+   ]
   },
   {
    "id": "m6-x2-010",
@@ -534,7 +542,14 @@
    "takeaway": "Tell clients truthfully that albumin comes from human plasma, and respect their right to decide.",
    "hintContent": "Recall the difference in origin between albumin and dextran 40.",
    "hintStrategy": "For cultural or religious questions, the best answer is honest, respects autonomy, and involves the provider; avoid answers that generalize about a group.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-solutions|What are colloids, and when are they used?"
+   ],
+   "hl": [
+    "It is made from human plasma.",
+    "Tell clients this honestly, and respect their right to decide."
+   ]
   },
   {
    "id": "m6-x2-018",
@@ -557,12 +572,12 @@
    "answer": 1,
    "optionRationales": [
     "Incorrect. Albumin reflects longer-term protein status, so it changes too slowly to show a response after 5 days.",
-    "Correct. Prealbumin is a shorter-lived protein that reflects recent nutrition and changes within days.",
+    "Correct. Prealbumin is a shorter-lived protein, so it changes within days. Inflammation can also lower it, so it is not proof of nutrition by itself.",
     "Incorrect. Hematocrit reflects the concentration of red cells in the blood, not protein status.",
     "Incorrect. Serum osmolality measures how concentrated the blood is, not nutrition."
    ],
-   "rationale": "Both albumin (normal 3.5–5.0 g/dL) and prealbumin (normal 15–36 mg/dL) relate to protein status, but they answer different questions. Albumin is long-lived and reflects longer-term status, while prealbumin is shorter-lived and reflects recent nutrition, changing within days. That makes prealbumin the better test for judging a feeding started 5 days ago. Albumin is tempting because it is the better-known protein, but it lags behind.",
-   "takeaway": "Prealbumin shows recent nutrition (days); albumin shows longer-term protein status.",
+   "rationale": "The question asks which test changes soonest. Albumin lasts weeks in the blood, so it changes slowly. Prealbumin lasts only days, so it shifts sooner after feeding starts. Albumin is tempting because it is the better-known protein, but it lags behind. Current guidance (ASPEN) adds a caution: inflammation and illness lower both proteins. Neither one alone proves that nutrition is better or worse. The nurse also reports intake, weight trend, muscle, and wound healing.",
+   "takeaway": "Prealbumin changes in days and albumin in weeks, but inflammation lowers both, so check intake and weight too.",
    "hintContent": "Compare how quickly albumin and prealbumin respond to a change in intake.",
    "hintStrategy": "When the stem includes a time frame, choose the test whose speed matches it.",
    "bestAnswer": true
@@ -1781,7 +1796,15 @@
    "rationale": "Potassium must be taken in every day because the body does not store it, and the kidneys keep excreting it even when intake stops. Clients who are NPO without potassium replacement, who take potassium-wasting diuretics, or who are losing GI fluids are at risk for hypokalemia. Cell breakdown from trauma or chemotherapy, and hemolysis in the tube, push the result the other way. The crush-injury client is tempting because potassium is a concern, but the risk is a rising level.",
    "takeaway": "No intake, diuretics, and GI losses lower potassium; cell breakdown and hemolysis raise it.",
    "hintContent": "For each client, decide whether potassium is being lost or released.",
-   "hintStrategy": "Sort the options into \"potassium falling\" and \"potassium rising\" before selecting."
+   "hintStrategy": "Sort the options into \"potassium falling\" and \"potassium rising\" before selecting.",
+   "guide": [
+    "fe-electrolytes|Potassium and phosphate: inside the cell",
+    "fe-electrolytes|What does a blood test really show?"
+   ],
+   "hl": [
+    "vomiting, diarrhea, stomach suction, and diuretics such as furosemide",
+    "The kidneys keep excreting it even when intake stops."
+   ]
   },
   {
    "id": "m6-x2-051",
@@ -2254,7 +2277,14 @@
    "takeaway": "AP measure and record I&O; the nurse interprets it.",
    "hintContent": "Separate collecting data from judging data.",
    "hintStrategy": "In delegation items, choose the task that is routine and measurable, with no assessment, teaching, or interpretation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "Assistive personnel (AP) can measure and record",
+    "The nurse interprets the totals."
+   ]
   },
   {
    "id": "m6-x2-063",
@@ -2316,7 +2346,13 @@
    "rationale": "Intake includes all fluids and foods that are liquid at room temperature, such as gelatin, ice cream, and popsicles. Ice chips count as about half their volume in water because they are part air. So 120 + 240 + 150 = 510 mL. Counting ice chips at full volume is the most tempting error.",
    "takeaway": "Count foods that are liquid at room temperature, and record ice chips at half their volume.",
    "hintContent": "Recall which foods count as intake and how ice chips are converted.",
-   "hintStrategy": "List each item with its counted volume before adding, so no conversion is missed."
+   "hintStrategy": "List each item with its counted volume before adding, so no conversion is missed.",
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "foods liquid at room temperature (gelatin, ice cream, popsicles). Record ice chips as half their volume."
+   ]
   },
   {
    "id": "m6-x2-065",
@@ -2446,7 +2482,17 @@
    "rationale": "A fluid deficit shows up in many systems at once: a faster heart rate as the body compensates, dry membranes, concentrated urine (specific gravity above 1.030), and a rising hematocrit as the same red cells are packed into less fluid. Because no single clue tells the whole story, the nurse looks for findings that point the same way. Crackles and distended neck veins are tempting to select in any fluid question, but they point to excess.",
    "takeaway": "Fluid deficit: fast pulse, dry membranes, high specific gravity, and high hematocrit together.",
    "hintContent": "Sort each finding into \"too little fluid\" or \"too much fluid.\"",
-   "hintStrategy": "Decide the direction of the imbalance first, then select only findings that match it."
+   "hintStrategy": "Decide the direction of the imbalance first, then select only findings that match it.",
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|What do vital signs tell you?",
+    "fe-assessment-diagnostics|How concentrated are the body fluids?"
+   ],
+   "hl": [
+    "Dry and sticky suggests a fluid deficit.",
+    "when blood volume drops, the heart beats faster",
+    "When the body is short on water, serum osmolality, urine osmolality, and specific gravity rise together."
+   ]
   },
   {
    "id": "m6-x2-069",
@@ -2646,7 +2692,14 @@
    "rationale": "Vital signs are fluid clues, and each is compared with the client's own baseline. When volume drops, the heart rate rises and blood pressure may fall, especially on standing. Fever and fast, deep breathing increase insensible losses through the skin and lungs, which are not captured in I&O. A sitting blood pressure near baseline is tempting to select, but it does not suggest a deficit, which is why the nurse also checks the pressure on standing.",
    "takeaway": "Rising pulse, a drop in BP on standing, fever, and fast breathing all point to low volume or increasing losses.",
    "hintContent": "Compare each vital sign with the baseline and ask how it relates to volume or insensible loss.",
-   "hintStrategy": "Use the baseline given in the stem; a value is significant when it changes from the client's own normal."
+   "hintStrategy": "Use the baseline given in the stem; a value is significant when it changes from the client's own normal.",
+   "guide": [
+    "fe-assessment-diagnostics|What do vital signs tell you?"
+   ],
+   "hl": [
+    "A rising pulse, a blood pressure drop on standing, fever, and fast breathing all point to low volume",
+    "systolic BP falls 20 mm Hg or more, or diastolic falls 10 or more"
+   ]
   },
   {
    "id": "m6-x2-073",
@@ -2699,7 +2752,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "stem": "A 79-year-old client's serum osmolality is 308 mOsm/kg after several days of low fluid intake. Which responses would the nurse expect the body to make? Select all that apply.",
+   "stem": "A 45-year-old client's serum osmolality is 308 mOsm/kg after several days of low fluid intake. Which responses would the nurse expect the body to make? Select all that apply.",
    "options": [
     "Increased thirst",
     "Release of antidiuretic hormone (ADH)",
@@ -2722,7 +2775,7 @@
     "Incorrect. Dilute urine is how the body gets rid of extra water, the opposite situation.",
     "Incorrect. Sodium is the main contributor to serum osmolality; with a water deficit it tends to rise, not fall."
    ],
-   "rationale": "Serum osmolality above 300 mOsm/kg means the blood is too concentrated. The body responds by triggering thirst and releasing ADH so the kidneys hold on to water, producing a smaller volume of concentrated urine with a higher specific gravity. Older adults have a decreased thirst sensation, so this client may not drink even when the signal is present. Pale, dilute urine is tempting because the kidneys are \"responding,\" but that response belongs to excess water.",
+   "rationale": "Serum osmolality above 300 mOsm/kg means the blood is too concentrated. The body responds by triggering thirst and releasing ADH so the kidneys hold on to water, producing a smaller volume of concentrated urine with a higher specific gravity. Older adults have a decreased thirst sensation, so they may not drink enough even when the blood is concentrated. Pale, dilute urine is tempting because the kidneys are \"responding,\" but that response belongs to excess water.",
    "takeaway": "High serum osmolality: thirst plus ADH, so the kidneys save water and the urine concentrates.",
    "hintContent": "Ask what the body does to correct blood that is too concentrated.",
    "hintStrategy": "Predict the body's response first, then select the options that match your prediction."

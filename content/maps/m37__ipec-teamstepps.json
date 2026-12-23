@@ -1,0 +1,90 @@
+{
+ "center": "IPEC skills and TeamSTEPPS tools",
+ "note": "Match the tool to the message, then make sure it was heard.",
+ "branches": [
+  {
+   "title": "Four IPEC competencies",
+   "link": "rests on",
+   "kind": "concept",
+   "points": [
+    "Values and ethics: respect everyone equally",
+    "Roles: ask the right expert",
+    "Communication: clear, two-way",
+    "Teamwork: team goals first, client included"
+   ]
+  },
+  {
+   "title": "Team-centered talk",
+   "link": "sounds like",
+   "kind": "concept",
+   "points": [
+    "Use “we” and “What do you think?”",
+    "Share data, invite input",
+    "Status-based orders silence people",
+    "Pause so the family can speak"
+   ]
+  },
+  {
+   "title": "SBAR call",
+   "link": "organizes a call with",
+   "kind": "test",
+   "points": [
+    "Assess the client before you call",
+    "Situation, Background, Assessment, Recommendation",
+    "“I think…” belongs in Assessment",
+    "Always end with a clear request"
+   ]
+  },
+  {
+   "title": "Say it so it is heard",
+   "link": "is confirmed by",
+   "kind": "action",
+   "points": [
+    "Call-out: whole team hears one value",
+    "Checkback: repeat, then sender confirms",
+    "Use for verbal orders and critical results",
+    "Name one person for each task"
+   ]
+  },
+  {
+   "title": "Safe handoff",
+   "link": "passes safely with",
+   "kind": "teach",
+   "points": [
+    "I PASS THE BATON keeps the order",
+    "Safety: labs, allergies, falls, isolation",
+    "Ownership: who does each pending task",
+    "Check drips together at the bedside"
+   ]
+  },
+  {
+   "title": "Concern ignored",
+   "link": "breaks down when",
+   "kind": "danger",
+   "points": [
+    "CUS: concerned, uncomfortable, safety issue",
+    "Say it twice, then charge nurse",
+    "Hold the unsafe action",
+    "Getting worse: call rapid response now"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "respect makes people willing to speak up"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "if the call is dismissed, use CUS"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "repeat key items during handoff too"
+  }
+ ],
+ "nclex": "Never proceed, stay silent, or only document when a client is unsafe. Go up one level."
+}

@@ -1,0 +1,255 @@
+[
+ {
+  "lesson": "m10/assessment-diagnostics",
+  "append": {
+   "field": "bullets",
+   "value": "<b>New numbness, tingling, coolness, or a weak pulse</b> is not expected. Check circulation and feeling on both sides, then report it.",
+   "section": "What are the local signs?"
+  },
+  "why": "m10-x2-080 needs this; the lesson listed the checks but not the action."
+ },
+ {
+  "lesson": "m10/assessment-diagnostics",
+  "append": {
+   "field": "bullets",
+   "value": "In older adults, <b>new confusion</b> can be the first sign of a spreading infection, even without a fever.",
+   "section": "Has it spread? The systemic signs"
+  },
+  "why": "m10d-011 keys new confusion; this lesson did not teach it."
+ },
+ {
+  "id": "m10-015",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|How the NCLEX tests this",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Systemic beats local. Unstable beats stable and chronic.",
+    "Systemic signs mean the whole body is reacting: T above 38.5 °C or below 36 °C, HR above 90, RR above 20, WBC above 12,000."
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10d-026",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs",
+    "assessment-diagnostics|How the NCLEX tests this"
+   ],
+   "hl": [
+    "a low temperature counts. This is easy to miss, especially in older adults.",
+    "Systemic beats local. Unstable beats stable and chronic."
+   ]
+  },
+  "why": "Highlight quoted a different bedside case, not the rule."
+ },
+ {
+  "id": "m10-042",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|What does the WBC with differential tell you?",
+    "assessment-diagnostics|What do ESR and CRP measure?"
+   ],
+   "hl": [
+    "Bands are young neutrophils (normal about 0–5%).",
+    "A normal total WBC does not rule out infection",
+    "Men 0–15 mm/hr; women 0–20 mm/hr (slides)",
+    "Usually below about 1.0 mg/dL (check your lab)"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-045",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Systemic findings mean the problem is no longer only local. Report them promptly, especially when new or worsening."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-001",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Systemic signs mean the whole body is reacting: T above 38.5 °C or below 36 °C, HR above 90, RR above 20, WBC above 12,000.",
+    "A stress-related rise in blood glucose can also appear during acute inflammation. Note it and follow up."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-003",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|How do you put it all together?",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "steroids, NSAIDs, and older age can hide fever and redness.",
+    "Compare T, HR, RR, and WBC/bands with the systemic cutoffs."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-011",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "In older adults, new confusion can be the first sign of a spreading infection, even without a fever.",
+    "a low temperature counts. This is easy to miss, especially in older adults.",
+    "A value exactly at the cutoff, like an HR of 90, does not count."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-022",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|What do ESR and CRP measure?"
+   ],
+   "hl": [
+    "CRP falls fast when treatment works; ESR lags behind.",
+    "Rises and falls slowly; can stay high for weeks"
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10-x2-078",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|How do you put it all together?",
+    "assessment-diagnostics|What are the local signs?"
+   ],
+   "hl": [
+    "In these clients, small changes, like more pain or a slightly higher HR, may be the only clue.",
+    "Swelling and pain that increase over time"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-080",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|What are the local signs?"
+   ],
+   "hl": [
+    "New numbness, tingling, coolness, or a weak pulse is not expected. Check circulation and feeling on both sides, then report it."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-081",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|What does the WBC with differential tell you?",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "A normal total WBC does not rule out infection",
+    "Bands are young neutrophils (normal about 0–5%).",
+    "Report them promptly, especially when new or worsening."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-087",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|What do ESR and CRP measure?"
+   ],
+   "hl": [
+    "Read it against the client’s sex.",
+    "Men 0–15 mm/hr; women 0–20 mm/hr (slides)"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-089",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|Where do you start? Look and ask"
+   ],
+   "hl": [
+    "Diabetes slows healing.",
+    "Steroids and NSAIDs can hide fever and swelling.",
+    "A Western diet (fast food, sugar, low fiber) promotes inflammation.",
+    "Recent procedures or surgeries"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-090",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|What are the local signs?"
+   ],
+   "hl": [
+    "Measure the red or swollen area.",
+    "Compare with the other side, such as both ankles or both knees.",
+    "Check circulation beyond the site"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-092",
+  "set": {
+   "guide": [
+    "assessment-diagnostics|Which screening tests are on the slides?"
+   ],
+   "hl": [
+    "Skin testing identifies allergens so the client can avoid them.",
+    "Clients usually stop antihistamines for several days before testing, as the allergist directs.",
+    "epinephrine must be ready"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught pattern: high bands = left shift."
+ },
+ {
+  "id": "m10c-045",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: hold antihistamines before testing."
+ },
+ {
+  "id": "m10-x2-086",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recall of one taught use of CRP."
+ },
+ {
+  "id": "m10-x2-093",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule: three things that hide signs."
+ }
+]

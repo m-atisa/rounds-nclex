@@ -1,0 +1,90 @@
+{
+ "center": "Pressure injuries: causes and risk",
+ "note": "Steady pressure over bone stops blood flow. Spot the risk and most injuries never happen.",
+ "branches": [
+  {
+   "title": "How tissue dies",
+   "link": "starts when",
+   "kind": "cause",
+   "points": [
+    "Steady pressure squeezes tissue between bone and bed",
+    "Above about 32 mm Hg, tiny vessels close",
+    "No oxygen, then cell death, then an open sore",
+    "Damage often starts deep, near the bone"
+   ]
+  },
+  {
+   "title": "Where it forms",
+   "link": "appears over",
+   "kind": "sign",
+   "points": [
+    "On the back: head, shoulder blades, sacrum, heels",
+    "On the side: ear, shoulder, hip, knees, ankles",
+    "Sitting: sit bones and tailbone",
+    "Under tubes, masks, casts, and splints"
+   ]
+  },
+  {
+   "title": "Friction and shear",
+   "link": "gets worse with",
+   "kind": "cause",
+   "points": [
+    "Friction: rubbing scrapes the top layer",
+    "Shear: body slides, skin sticks, deep vessels tear",
+    "Head of bed 30° or lower when allowed",
+    "Lift with a draw sheet; never drag"
+   ]
+  },
+  {
+   "title": "Who is at risk",
+   "link": "is more likely with",
+   "kind": "cause",
+   "points": [
+    "Cannot feel or cannot move",
+    "Wet skin from urine, stool, or sweat",
+    "Poor nutrition, fever, older age, diabetes",
+    "More risks together means much higher risk"
+   ]
+  },
+  {
+   "title": "Braden scale",
+   "link": "is predicted by",
+   "kind": "test",
+   "points": [
+    "Six areas, total 6 to 23",
+    "Lower score means higher risk; 18 or less is at risk",
+    "A 1 in any area needs its own action",
+    "Sudden drop: step up prevention this shift"
+   ]
+  },
+  {
+   "title": "Match risk to action",
+   "link": "is prevented by",
+   "kind": "action",
+   "points": [
+    "Bedbound: turn at least every 2 hours",
+    "Wet: clean promptly, pat dry, barrier cream",
+    "Poor intake: dietitian, protein, calories",
+    "Pain: give medicine, then turn"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Each risk factor lowers the Braden score"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "The lowest area tells you what to fix"
+  },
+  {
+   "from": 2,
+   "to": 0,
+   "label": "Shear tears vessels that pressure already squeezes"
+  }
+ ],
+ "nclex": "For “greatest risk,” count the stacked factors. Give the most weight to a client who cannot feel and cannot move."
+}

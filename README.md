@@ -1,4 +1,4 @@
-# Rounds — NCLEX-RN practice for concept-based nursing
+# Rounds: NCLEX-RN practice for concept-based nursing
 
 Rounds is a static study site (study guides, flashcards, practice, and timed exams) for a concept-based nursing curriculum. It is written for a North Carolina RN student preparing for the NCLEX-RN. Its main focus is applying knowledge to questions, beyond recall.
 
@@ -24,6 +24,9 @@ The **32 course modules**, plus the **Vital Signs** and **Dosage Calculation** s
 Module 6 is Fluids & Electrolytes. **Unit 6** is a separate course grouping.
 
 - **Learn**: 204 plain-language lessons. Each opens with **Key points** (a two-minute version), then explains the topic in plain words, with key terms and short numbered parts. Every part starts with a one-sentence **key idea**. Each lesson includes *Common traps*, *How the NCLEX tests this* (a sample question reasoned step by step), a *Worked case*, NCLEX tips, red flags, and self-checks. On wide screens a side rail tracks your place in the lesson.
+- **Concept maps** (a tab on every lesson, `#/learn/<module>/<lesson>/map`): one page with the big idea in the center, six linked boxes, how the boxes connect, and the NCLEX priority. Each box has ruled lines for notes. Show it filled in or blank (to fill in from memory), type notes on screen (saved in the browser), and print on Letter or 11 × 17 with an optional lined notes page.
+- **Reveal answer** (practice, the question bank, and lesson questions; key **R**): shows the answer and why without answering. Revealed questions never count in the score or progress.
+- **Study guide beside the answer**: once an answer is shown, a right-hand panel opens the lesson part that teaches it, with the deciding lines highlighted. When a question needs more than one part, up to two extra parts appear below as short highlighted excerpts that expand on request. It opens by itself on wide screens in practice (toggle under the session header) and from a button everywhere else. On phones it is a bottom sheet.
 - **Practice**: filter by unit, module, topic, nursing skill, NCSBN clinical-judgment step, format, and difficulty. Content and strategy hints are available, and every option has its own rationale.
 - **Exam**: timed, with no hints, flag-and-review, and an optional confidence rating. The report breaks down performance and flags answers that were right but shaky.
 - **Mistake review** (after every practice session and exam): step through missed, shaky, or all questions, with your answer beside the correct one and every rationale. **Topics to work on** ranks the topics you missed, each with *Read the lesson* and *Practice this topic*. **Retake** builds a new set from only the topics you missed (unseen and previously missed questions first; exams keep their timing). The Progress page shows the same topic list across all sessions.
@@ -50,11 +53,14 @@ content/                 authored packs (window.NURSE_DATA.push({...}))
   *-cu-N.js              Course Units 1–5 packs (same layout; coverage tables in docs/coverage/unit<U>-<mod>-<N>.md)
   xq-vs-calc.js          Vital Signs numeric-entry items (temperature conversion, MAP)
   dc.js, guides-dc-*.js  Dosage Calculation: question generator (answers computed from stem numbers) and 9 lessons
-scripts/import-data.mjs  converts content/*.js → src/data/raw/*.json (runs on build)
+  corrections/*.json     reviewed fixes to lessons and questions, applied on import (format: docs/audit-2026-12.md)
+  maps/*.json            one concept map per lesson, named <module>__<lesson>.json
+scripts/import-data.mjs  converts content/*.js → src/data/raw/*.json, applying corrections and maps (runs on build; --check validates only)
 src/data/index.ts        loads packs, module colours/icons, UNITS (course order), topic order for new lessons
 src/data/types.ts        Question / Topic / Flashcard types
 src/data/data.test.ts    content-integrity tests (every question validated)
 src/pages/               Home, Learn (units, modules, topics), Practice, Exam, Session, Results (mistake review, retake), Bank, Flashcards, Progress
+src/lib/guideMatch.ts    finds the lesson part and lines that teach a question (question fields guide and hl override it)
 src/lib/retake.ts        picks retake questions from missed topics
 src/components/          Layout (sidebar grouped by unit), UnitOverview, TopicArticle, question views
 docs/                    source maps (course-units 1–5, unit-6, unit-7, unit-8, professional, fundamentals), coverage tables, content and UX review logs
@@ -78,7 +84,8 @@ npm run build     # content → typecheck → production build in dist/
 2. Write `content/mNN-<tag>.js` (topics, flashcards, questions) and `content/guides-mNN-<tag>.js` (lessons). Follow `src/data/types.ts` and use an existing pack as a model.
 3. Register the module's colour and icon in `META` and add it to a unit in `UNITS` (`src/data/index.ts`). Set `isNew: true` on the unit to highlight it, and remove the flag when it is no longer new.
 4. Add tests to `src/data/data.test.ts` if the unit has its own rules.
-5. Run `npm run content && npm test && npm run build`.
+5. Add `content/maps/<module>__<lesson>.json` for each new lesson. `npm test` fails if a lesson has no map or a question has no study-guide part.
+6. Run `npm run content && npm test && npm run build`.
 
 ### Content standards
 

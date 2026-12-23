@@ -1,0 +1,90 @@
+{
+ "center": "How health policy is made",
+ "note": "Laws, rules, and decisions set what nurses may do and what care clients can get.",
+ "branches": [
+  {
+   "title": "Who made the rule?",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Law: lawmakers write it, broad",
+    "Regulation: an agency writes it, detailed",
+    "Both have legal force",
+    "Facility policy and position statements are not law"
+   ]
+  },
+  {
+   "title": "Which rule wins?",
+   "link": "is sorted by",
+   "kind": "concept",
+   "points": [
+    "Law, regulation, facility policy, unit procedure",
+    "Lower rules may be stricter, never looser",
+    "Follow the strictest rule that fits",
+    "Compact license: follow the client’s state"
+   ]
+  },
+  {
+   "title": "Four stages",
+   "link": "moves through",
+   "kind": "action",
+   "points": [
+    "Agenda setting: raise awareness",
+    "Government response: introduce, hear, sign",
+    "Implementation: write rules, fund, train",
+    "Evaluation: compare results"
+   ]
+  },
+  {
+   "title": "A strong proposal",
+   "link": "is built on",
+   "kind": "action",
+   "points": [
+    "Who does it help?",
+    "Do benefits outweigh costs?",
+    "Who supports or opposes it?",
+    "What evidence shows it works?"
+   ]
+  },
+  {
+   "title": "Change it the right way",
+   "link": "is changed by",
+   "kind": "teach",
+   "points": [
+    "Follow current policy while you seek change",
+    "Take evidence to the practice council",
+    "Testify, comment, join an association",
+    "Never share details that identify a client"
+   ]
+  },
+  {
+   "title": "Protect your license",
+   "link": "sets limits on",
+   "kind": "danger",
+   "points": [
+    "A manager’s order does not expand scope",
+    "Expired license: give no care",
+    "RN keeps assessment, planning, and evaluation",
+    "Unsafe order: clarify, then go up"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Policy can never permit what law forbids"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Evidence opens the right door"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Laws and rules come from these stages"
+  }
+ ],
+ "nclex": "Ask who wrote the rule and how much force it has. Then choose the answer that stays legal and protects the client."
+}

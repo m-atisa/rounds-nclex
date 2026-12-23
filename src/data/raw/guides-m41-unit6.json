@@ -122,7 +122,11 @@
       ]
      },
      "example": "A nurse must teach a client to use a home infusion pump model the nurse has never used. Discharge is tomorrow afternoon. First, the nurse gets current instruction on this pump from an appropriate resource, per policy. There is still time to teach before discharge.",
-     "source": "Teaching and Learning slides 5–6 and 8"
+     "source": "Teaching and Learning slides 5–6 and 8",
+     "bullets": [
+      "<b>A client asks something you are not sure of:</b> say you want to be accurate, check with the pharmacist or provider, and come back with the answer.",
+      "<b>Teaching and checking learning are RN work.</b> A UAP can play a video, but the nurse must watch the client do the skill."
+     ]
     },
     {
      "heading": "What makes teaching effective?",
@@ -177,13 +181,14 @@
     {
      "heading": "How do adults learn best?",
      "keyIdea": "Tell adults why it matters, treat them as self-directed, and build on what they already know.",
-     "body": "<p>Your course says adult learners differ from child learners. Adults:</p><p><b>What the nurse does:</b> communicate how and why the information is important and useful. Identify the learner’s past experiences. Help them fit the new information with those experiences.</p><p>Age alone does not guarantee readiness. Acute illness, cognitive impairment, new technology, or stress can mean an adult needs more support. Correct misunderstandings respectfully.</p>",
+     "body": "<p>Your course says adult learners differ from child learners. The bullets below list how.</p><p><b>What the nurse does:</b> communicate how and why the information is important and useful. Identify the learner’s past experiences. Help them fit the new information with those experiences.</p><p>Age alone does not guarantee readiness. Acute illness, cognitive impairment, new technology, or stress can mean an adult needs more support. Correct misunderstandings respectfully.</p>",
      "bullets": [
       "Need to know why they should learn something.",
       "Prefer to be treated as capable of self-direction.",
       "Have built up experiences that can enhance current learning.",
       "Are often ready to learn what they must know to take care of themselves.",
-      "Bring a time perspective: they usually want to use what they learn soon."
+      "Bring a time perspective: they usually want to use what they learn soon.",
+      "<b>Past experience may not fit new equipment.</b> Respect it, then explain why the new step matters. Example: priming a pen removes air, so the full dose is given."
      ],
      "example": "An adult asks, “Why do I need to learn this new routine when I already manage one at home?” A good first reply: “How have you been doing it at home? Let’s see what carries over and what is different.” This shows strengths and habits that may need changing.",
      "source": "Teaching and Learning slides 11"
@@ -222,7 +227,12 @@
       ]
      },
      "example": "A client practicing with a walker moves it forward, then steps into it, as taught. Behaviorist reinforcement sounds like: “You moved the walker first, then stepped in. That keeps you steady.” General praise like “Great job!” gives nothing specific to repeat.",
-     "source": "Teaching and Learning slides 12–15 and 17"
+     "source": "Teaching and Learning slides 12–15 and 17",
+     "bullets": [
+      "<b>Social learning example:</b> a trained peer who lives well with the same condition shows the skill and shows that normal life is possible.",
+      "<b>Constructivist example:</b> give a real problem, such as chest tightness at work, and ask how the client would use the plan.",
+      "<b>After a return demonstration:</b> name what was done right, coach the one missed step now, and watch again. Do not embarrass a learner in front of a group."
+     ]
     },
     {
      "heading": "What are the three learning domains?",
@@ -253,7 +263,11 @@
       ]
      },
      "example": "A client on new home oxygen explains why it is needed and sets up the equipment without prompting. Then the client says, “I am not wearing that tubing where my coworkers can see it.” Cognitive and psychomotor goals are met. The affective concern still needs exploring.",
-     "source": "Teaching and Learning slides 13; evidence column added for the NCLEX"
+     "source": "Teaching and Learning slides 13; evidence column added for the NCLEX",
+     "bullets": [
+      "<b>Using it beats reciting it.</b> “If I get shaky at work, I’ll check my sugar and drink juice” is stronger cognitive evidence than a list of signs.",
+      "<b>An affective goal is met</b> when the client does the behavior for a personal reason, such as daily weights to keep gardening."
+     ]
     },
     {
      "heading": "Do intelligence types and learning styles matter?",
@@ -271,7 +285,7 @@
        ],
        [
         "Gardner’s dimensions",
-        "Linguistic. Musical/rhythmic. Spatial. Body/kinesthetic/movement. Personal. Symbols as intellectual strengths. Naturalist."
+        "Linguistic. Logical-mathematical (working with symbols). Musical/rhythmic. Spatial. Body/kinesthetic/movement. Personal: understanding others, and understanding yourself. Naturalist."
        ],
        [
         "Naturalist",
@@ -302,7 +316,11 @@
       "Evaluate and revise."
      ],
      "example": "A client newly diagnosed with heart failure says, “There is so much to learn that I can’t keep any of it straight.” Cognitive principles apply: organize the content, teach the most essential points first in small chunks, and build from there.",
-     "source": "Added: teaching sequence based on Teaching and Learning slides 8–9, 13, and 18"
+     "source": "Added: teaching sequence based on Teaching and Learning slides 8–9, 13, and 18",
+     "bullets": [
+      "<b>Short on time or overwhelmed client:</b> teach the life-saving action first. After anaphylaxis, that is when and how to use the autoinjector, then call 911.",
+      "<b>Physical safety comes before teaching.</b> If a client coughs with each bite, stop the meal and assess breathing. Reteach later."
+     ]
     },
     {
      "heading": "Common traps",
@@ -546,7 +564,13 @@
       ]
      },
      "example": "A client wants to learn wound care but is nauseated, exhausted, and in severe pain. Staff are providing the needed care. First, the nurse addresses comfort. A longer practice session waits until the client can focus and move.",
-     "source": "Teaching and Learning slides 18–19"
+     "source": "Teaching and Learning slides 18–19",
+     "bullets": [
+      "<b>New confusion, or hard to wake up:</b> this is a change in condition, not a teaching problem. Stop teaching. Assess breathing, sedation, orientation, and vital signs, then call the provider.",
+      "<b>Off-topic answers:</b> check hearing first. Help the client put in hearing aids, cut the noise, and face them. Shouting does not help.",
+      "<b>Just heard bad news:</b> sit with the client, name the distress, and ask what they need now. Detailed teaching can wait.",
+      "<b>“My wife handles that”:</b> ask what role the client wants and what matters most to them before you chart a refusal."
+     ]
     },
     {
      "heading": "How do I handle literacy and language?",
@@ -597,7 +621,23 @@
       "Check again, and plan reinforcement."
      ],
      "example": "During teach-back, a client says, “If I miss a dose, I will take two the next morning.” The written plan says otherwise. The nurse reteaches that one point a different way and checks again.",
-     "source": "Teaching and Learning slides 15 and 18; teach-back added from AHRQ Teach-Back Method (Tool 5)"
+     "source": "Teaching and Learning slides 15 and 18; teach-back added from AHRQ Teach-Back Method (Tool 5)",
+     "bullets": [
+      "<b>If a step is missed:</b> say what was right, name the missed step and why it matters, and practice it now.",
+      "<b>Use the exact device from home.</b> Skill on the hospital glucose meter does not prove skill on another brand."
+     ]
+    },
+    {
+     "heading": "Client statements that need reteaching",
+     "keyIdea": "A wrong statement in teach-back is a warning. Fix the most dangerous one first, then ask again.",
+     "body": "Listen for a statement that could cause harm at home. Reteach that point now, in new words. Then have the client explain it again. These examples show up often on tests.",
+     "bullets": [
+      "<b>Nitroglycerin:</b> “I’ll call in the morning if the pain stays” is unsafe. Call 911 if chest pain is not better 5 minutes after the first tablet.",
+      "<b>Inhaled corticosteroid alone:</b> it is used every day, even when breathing is fine. It does not stop sudden symptoms. The rescue inhaler does. Rinse and spit after each dose. Some combination inhalers do both jobs, so follow the written plan.",
+      "<b>Antibiotic:</b> take it as prescribed, not only when the infection looks worse. Do not stop early without asking the provider. Call about a fever.",
+      "<b>Missed dose:</b> do not double the next dose unless the written plan says so."
+     ],
+     "source": "Added for the NCLEX — not in course materials"
     },
     {
      "heading": "Compliance, adherence, and the “noncompliant” label",
@@ -609,7 +649,9 @@
       "Misunderstanding.",
       "Beliefs and values.",
       "Limited support or trouble using supplies.",
-      "Competing responsibilities, such as work or caregiving."
+      "Competing responsibilities, such as work or caregiving.",
+      "<b>Fear or belief behind a “no”:</b> ask about it before you correct it. Example: “What do you think insulin did to your uncle?”",
+      "<b>Religious fasting:</b> ask about the client’s fasting plan. Then work with the provider on medicine timing and glucose checks."
      ],
      "example": "A client has not taken a blood pressure pill for a week. Staff call the client “noncompliant.” The client says, “Those pills make me dizzy when I stand up at work.” The nurse explores this side effect and involves the provider.",
      "source": "Teaching and Learning slides 10 and 22; barrier list added for the NCLEX"
@@ -619,7 +661,12 @@
      "keyIdea": "Evaluate the teaching, reinforce as needed, and document it. Speak up before discharge if an essential skill is not verified.",
      "body": "<p>Your course ends every lifespan teaching plan the same way: evaluate the effectiveness of teaching, reinforce as needed, and document the teaching.</p><p>Record the learner, need, content, method, readiness, and language support. Say exactly what the client explained or demonstrated, and how much help they needed. “Understands” with no evidence does not guide the next nurse.</p><p>Include follow-up practice, referrals, and unsolved resource barriers. If essential learning has not happened, tell the team before discharge or transfer. One success may still need reinforcement over time.</p>",
      "example": "A client with a new colostomy is to be discharged in 1 hour. The client still needs step-by-step help to change the pouch, lives alone, and the first home health visit is in 3 days. The nurse notifies the provider and case manager about the unmet essential skill.",
-     "source": "Teaching and Learning slides 20–21 and 24; discharge escalation added for the NCLEX"
+     "source": "Teaching and Learning slides 20–21 and 24; discharge escalation added for the NCLEX",
+     "bullets": [
+      "<b>Who does what:</b> the RN assesses learning needs, writes the plan, and evaluates learning. An LPN can reinforce the RN’s teaching with a stable client.",
+      "<b>Which teaching comes first?</b> The essential skill with the most risk and the least time. Example: insulin injection not yet shown, going home in 2 hours.",
+      "<b>The plan must work where the client lives.</b> No safe, cool place to store insulin is a problem for the case manager before discharge."
+     ]
     },
     {
      "heading": "Common traps",
@@ -820,7 +867,9 @@
       "When appropriate, use props to demonstrate procedures.",
       "Give feedback, praise, and encouragement.",
       "Evaluate how well the teaching worked, and reinforce as needed.",
-      "Document the teaching."
+      "Document the teaching.",
+      "<b>School-age child:</b> let the child practice with real equipment and simple words. Share the tasks. A 10-year-old can check glucose while an adult oversees the insulin dose.",
+      "<b>Child with autism:</b> use a picture schedule of each step. Do the care at the same time and place each day."
      ],
      "source": "Teaching and Learning slides 20"
     },
@@ -829,7 +878,11 @@
      "keyIdea": "Assess the teen’s development and independence, respect their fears and feelings, and involve them directly to build trust.",
      "body": "<p>Assess the teen’s developmental level and independence from parents or caregivers. Acknowledge and respect the teen’s fears and feelings. Aim for a calm environment.</p><p>Involve the teen in the teaching. This builds a trusting nurse–patient relationship, which your course calls essential for success. A parent’s agreement does not show the teen understands or is committed.</p><p>Focus teaching on safety, consequences, and personal responsibility. Teens face environmental influences, peer pressure, and risk-taking behavior. Allow time for questions and practice, and give feedback, praise, and encouragement. Evaluate, reinforce as needed, and document.</p><p>E-health tools may be especially helpful for teens. Not every teen has a private, reliable device, so ask first. Explaining privacy limits accurately is added from current practice.</p>",
      "example": "A 15-year-old with new type 1 diabetes sits silently while a parent answers. The teen rolls their eyes and looks at a phone. First, the nurse asks the teen what they already know and what worries them most. Scare tactics often make teens more defensive.",
-     "source": "Teaching and Learning slides 21 and 28"
+     "source": "Teaching and Learning slides 21 and 28",
+     "bullets": [
+      "<b>Privacy:</b> give the teen some time alone with you. Explain what you can and cannot keep private. Never promise total secrecy.",
+      "<b>Skipping care because “everyone stares”:</b> this is a social barrier. Ask about it and plan a discreet option, such as insulin in the school nurse’s office."
+     ]
     },
     {
      "heading": "How do I teach adults?",
@@ -838,7 +891,8 @@
      "bullets": [
       "Personal demands and responsibilities.",
       "Education level and cultural influences.",
-      "Motivation to learn."
+      "Motivation to learn.",
+      "<b>Deaf client who signs:</b> arrange a qualified American Sign Language interpreter. Do not rely on a spouse, written notes, or lip reading."
      ],
      "source": "Teaching and Learning slides 22"
     },
@@ -850,7 +904,10 @@
       "Sensory changes (vision, hearing) and energy level.",
       "Physical abilities, such as hand strength.",
       "Cultural influences.",
-      "Memory, response time, and stress."
+      "Memory, response time, and stress.",
+      "<b>Poor vision:</b> check what the client can see. Then try aids, good light, and large print. A magnifier can help with an insulin pen’s dose window.",
+      "<b>Slower response:</b> pause and wait. Do not finish the client’s sentences.",
+      "<b>Mild memory problems:</b> use short sessions and repeat key points. Watch the client fill a weekly pill organizer."
      ],
      "example": "An alert 82-year-old with arthritis in both hands is learning a new inhaler. She says, “I want to keep managing my own medicines.” Her son says, “Just teach me. She is too old to learn this.” First, the nurse assesses her grip on the inhaler and asks how she wants her son involved.",
      "source": "Teaching and Learning slides 23–24"
@@ -860,7 +917,14 @@
      "keyIdea": "Before teaching, assess the home environment, support system, and developmental level. Each client’s needs shape the plan.",
      "body": "<p>Each patient’s individual needs should shape the teaching plan. One client may have a mobility or cognitive impairment. Another may have an illness affected by their environment.</p><p>Before planning individual teaching, do a complete assessment of the home environment, the support system, and the developmental level. During teaching, you may need to stress the importance of interprofessional help to meet the client’s needs.</p><p>A skill may depend on a countertop, clean water, storage, or another person. Ask what the home actually offers. Teach with the real supplies whenever possible.</p>",
      "example": "A client with left-sided weakness after a stroke needs a two-handed dressing change daily. The only trained helper, a neighbor, will be away for 2 weeks. The nurse addresses this first, for example by arranging home health, training another helper, or adapting the method.",
-     "source": "Teaching and Learning slides 25"
+     "source": "Teaching and Learning slides 25",
+     "bullets": [
+      "<b>Teach the person who will give the care.</b> If a grandmother does weekday tube feedings, she must practice while you watch. The mother’s skill does not count for her.",
+      "<b>Is the caregiver ready?</b> Check four things: willing, able to show the skill, has time, and can get supplies.",
+      "<b>A caregiver who is scared or exhausted:</b> name the feeling and ask what support would help them feel safe. Do not just reassure.",
+      "<b>Liquid medicine:</b> the best proof is the caregiver drawing up the right mL in an oral syringe.",
+      "<b>Report to the next nurse</b> what the client could do and what still blocks them, such as “cannot open the pill organizer.”"
+     ]
     },
     {
      "heading": "How do I judge online health information?",
@@ -901,7 +965,10 @@
       "Check the publication or posting date on the page. It should be current.",
       "Vet organizational websites carefully, too.",
       "View sites of private companies promoting medical products with caution.",
-      "Popular nonscientific or “wiki” websites are not quality references."
+      "Popular nonscientific or “wiki” websites are not quality references.",
+      "<b>Not proof:</b> personal stories, many shares, a high search rank, or a doctor’s photo.",
+      "<b>Client believes a harmful claim:</b> first ask what they read or saw and what worries them. Then share the facts and tell the provider.",
+      "<b>Client already stopped a medicine:</b> check for harm first, then call the provider. Example: stopping apixaban raises stroke risk, so assess for stroke signs. Teach about websites later."
      ],
      "source": "Teaching and Learning slides 26–27; warning signs added for the NCLEX"
     },
@@ -915,7 +982,8 @@
       "Some facilities have smart TVs for videos and health learning apps.",
       "Apps may include tutorials and quizzes that reinforce learning.",
       "HIPAA-compliant video conferencing can be used for individualized teaching.",
-      "E-health may be especially helpful with adolescents."
+      "E-health may be especially helpful with adolescents.",
+      "<b>Before a video visit:</b> find a private space, test the camera, have medicine bottles nearby, and keep a backup phone number."
      ],
      "source": "Teaching and Learning slides 27–28; access checks and urgent-symptom teaching added for the NCLEX"
     },

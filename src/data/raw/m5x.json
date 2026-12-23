@@ -36,9 +36,9 @@
    "optionRationales": [
     "Correct. Diuretics fill the bladder faster. A fast rise in volume raises bladder pressure until it can exceed urethral pressure, and urine escapes.",
     "Correct. Obesity adds steady abdominal pressure on the bladder and pelvic floor. This raises bladder pressure and weakens urethral support.",
-    "This is protective. Fluids should not be limited. More than 2,000 mL a day, spaced out, keeps urine dilute so it does not irritate the bladder wall.",
+    "Incorrect. This is protective. Fluids should not be limited. More than 2,000 mL a day, spaced out, keeps urine dilute so it does not irritate the bladder wall.",
     "Correct. Diabetes is a listed risk factor for urinary incontinence. It can damage the nerves that signal and control the bladder, and high glucose increases urine volume.",
-    "This is protective. A high-fiber diet prevents constipation, and constipation is itself a risk factor for incontinence.",
+    "Incorrect. This is protective. A high-fiber diet prevents constipation, and constipation is itself a risk factor for incontinence.",
     "Correct. A rectum full of hard stool presses on the bladder and urethra and strains the pelvic floor. Constipation is a listed risk factor."
    ],
    "rationale": "Incontinence happens when bladder pressure exceeds urethral pressure. Anything that adds volume (diuretics, high glucose), adds pressure (obesity, constipation), or damages control (diabetic nerve damage) raises risk. Smoking is also on her list. Adequate fluid spaced through the day and a high-fiber diet are prevention measures, not risks.",
@@ -109,7 +109,15 @@
    "takeaway": "Dribbling plus a feeling of incomplete emptying in a man with BPH = think overflow. Measure the residual first.",
    "hintContent": "Connect BPH, a weak stream, incomplete emptying, and UTIs to a type of incontinence. Recall how retained urine is measured.",
    "hintStrategy": "Name the incontinence type first. Then choose the action that assesses the underlying problem before you treat it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-types|Reflex, overflow, and functional types",
+    "urinary-incontinence-types|Common traps"
+   ],
+   "hl": [
+    "The bladder overfills and urine dribbles out.",
+    "Overflow has a firm, full bladder and constant dribbling. Scan and empty the bladder before using pads."
+   ]
   },
   {
    "id": "m5x-004",
@@ -173,9 +181,9 @@
    "optionRationales": [
     "Correct. Scheduled toileting gets her to the bathroom before urgency. She cannot reliably recognize and act on the need herself.",
     "Correct. Nonrestrictive clothing removes a barrier. Fumbling with buttons and zippers costs time she does not have.",
-    "Her bladder works normally. The problem is reaching the toilet. Anticholinergics treat an overactive detrusor and can add confusion and retention in older adults.",
+    "Incorrect. Her bladder works normally. The problem is reaching the toilet. Anticholinergics treat an overactive detrusor and can add confusion and retention in older adults.",
     "Correct. Assistive devices and environmental changes shorten the distance and effort needed to reach a toilet.",
-    "Fluids should not be limited during the day. Low intake concentrates urine, which irritates the bladder. Only nighttime fluids are reduced.",
+    "Incorrect. Fluids should not be limited during the day. Low intake concentrates urine, which irritates the bladder. Only nighttime fluids are reduced.",
     "Correct. PT/OT is listed therapy for functional incontinence. Better mobility helps her reach the toilet in time."
    ],
    "rationale": "This is functional incontinence. Her bladder works, but dementia and impaired mobility slow her response to the urge to void. Treatment removes barriers: scheduled toileting, nonrestrictive clothing, assistive devices, home or environmental changes, and PT/OT. Drugs that target the bladder and daytime fluid limits do not address the cause.",
@@ -277,8 +285,8 @@
    ],
    "optionRationales": [
     "Correct. More than 2,000 mL a day, spaced throughout the day and limited at night, prevents concentrated urine and nocturia.",
-    "Artificial sweeteners are bladder irritants. Diet soda can also contain caffeine.",
-    "Less intake makes urine more concentrated, and concentrated urine irritates the bladder wall. Daytime fluids should not be limited.",
+    "Incorrect. Artificial sweeteners are bladder irritants. Diet soda can also contain caffeine.",
+    "Incorrect. Less intake makes urine more concentrated, and concentrated urine irritates the bladder wall. Daytime fluids should not be limited.",
     "Correct. Keeping a healthy weight lowers abdominal pressure on the bladder. It is a key lifestyle change.",
     "Correct. Smoking is a risk factor, and stopping smoking is a recommended lifestyle change."
    ],
@@ -352,9 +360,9 @@
     "Correct. Without a way to call for help, she has no assistance and loses time getting to the toilet.",
     "Correct. Impaired vision makes it harder to find and reach the bathroom safely in an unfamiliar room.",
     "Correct. Lack of privacy can make older adults delay voiding until they leak.",
-    "This is adequate, appropriately spaced intake. It is not a cause of incontinence.",
+    "Incorrect. This is adequate, appropriately spaced intake. It is not a cause of incontinence.",
     "Correct. Equipment limits her mobility and slows her response to the urge to void.",
-    "These are fall-prevention measures. They make getting up safer and do not contribute to incontinence."
+    "Incorrect. These are fall-prevention measures. They make getting up safer and do not contribute to incontinence."
    ],
    "rationale": "Older adults are at risk for incontinence from limited mobility, impaired vision, dementia, lack of access to toilets, no assistance, and lack of privacy. A hospital adds new barriers: an unreachable call light, missing glasses, shared rooms, and IV equipment. Fixing these barriers is often enough to restore continence.",
    "takeaway": "New incontinence in a hospitalized older adult? Look for barriers: mobility, vision, assistance, access, privacy.",
@@ -371,7 +379,7 @@
     "urinary-incontinence-management"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Incontinence: Causes, Risks & the Five Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
@@ -427,7 +435,16 @@
    "takeaway": "Sudden worse urgency with burning and cloudy urine: check for UTI before starting bladder training.",
    "hintContent": "Connect UTI as a risk factor for incontinence with the diagnostic tests for urine and the therapies for incontinence.",
    "hintStrategy": "When symptoms suddenly change, look for a treatable cause before starting long-term behavior therapy.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-types|Common traps",
+    "urinary-incontinence-types|What is urinary incontinence?",
+    "urinary-assessment-diagnostics|How do you read a urinalysis?"
+   ],
+   "hl": [
+    "New, sudden leaking with burning, fever, or confusion in an older adult points to an acute cause such as UTI. Report it.",
+    "Because UI is a symptom, the treatment depends on the cause."
+   ]
   },
   {
    "id": "m5x-013",
@@ -459,10 +476,10 @@
    "optionRationales": [
     "Correct. Stopping the urine flow and resisting a bowel movement are how the client identifies the pelvic floor muscles.",
     "Correct. Each contraction is held for 3 to 10 seconds.",
-    "Kegels isolate the pelvic floor. Tightening the abdominal and buttock muscles raises abdominal pressure and does not train the right muscles.",
+    "Incorrect. Kegels isolate the pelvic floor. Tightening the abdominal and buttock muscles raises abdominal pressure and does not train the right muscles.",
     "Correct. She relaxes for 10 to 15 seconds between contractions and repeats the set 10 times.",
-    "Kegels are recommended during pregnancy to counter the weight of the uterus and hormonal changes on the pelvic floor.",
-    "Holding the breath bears down and raises abdominal pressure. She should breathe normally."
+    "Incorrect. Kegels are recommended during pregnancy to counter the weight of the uterus and hormonal changes on the pelvic floor.",
+    "Incorrect. Holding the breath bears down and raises abdominal pressure. She should breathe normally."
    ],
    "rationale": "Kegel exercises strengthen the pelvic floor, improving perineal muscle tone for the bladder and rectum. The client finds the muscles by stopping urine flow or resisting a bowel movement. She holds 3 to 10 seconds, relaxes 10 to 15 seconds, and repeats 10 times. Kegels are encouraged during pregnancy, when hormones and the growing uterus strain the pelvic floor and cause stress incontinence.",
    "takeaway": "Kegels: find the muscle, hold 3–10 sec, relax 10–15 sec, repeat ×10. Start during pregnancy.",
@@ -500,7 +517,14 @@
    "takeaway": "Bladder training starts with a diary, then the interval is lengthened gradually toward 3–4 hours, with Kegels to hold off the urge.",
    "hintContent": "Recall the components of bladder training: diary, schedule, gradual lengthening, and urge inhibition.",
    "hintStrategy": "Several options are parts of bladder training. Ask which one has to come before the others can work.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-management|Which bladder retraining fits which client?"
+   ],
+   "hl": [
+    "It starts with a bladder diary.",
+    "The client then lengthens the time between voids, slowly working toward every 3–4 hours."
+   ]
   },
   {
    "id": "m5x-015",
@@ -533,7 +557,14 @@
    "takeaway": "Oxybutynin (anticholinergic): avoid in glaucoma.",
    "hintContent": "Recall the anticholinergic used for urge incontinence, how it works, and the condition in which it should be avoided.",
    "hintStrategy": "Separate findings that are part of the problem being treated from findings that make the drug unsafe.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-management|Which medicines treat incontinence?"
+   ],
+   "hl": [
+    "Avoid in glaucoma.",
+    "Anticholinergics (oxybutynin [Ditropan])"
+   ]
   },
   {
    "id": "m5x-016",
@@ -564,9 +595,9 @@
    "optionRationales": [
     "Correct. Smooth-muscle relaxants used for BPH can lower blood pressure. Rising slowly prevents falls from orthostatic drops.",
     "Correct. Dizziness can signal low blood pressure and should be reported.",
-    "The drug relaxes smooth muscle at the bladder outlet to improve flow. A weaker stream would suggest the drug isn’t working and should not be expected.",
+    "Incorrect. The drug relaxes smooth muscle at the bladder outlet to improve flow. A weaker stream would suggest the drug isn’t working and should not be expected.",
     "Correct. Monitoring for decreased blood pressure is the key nursing focus with these drugs.",
-    "Fluid restriction concentrates urine, irritates the bladder, and raises UTI risk. More than 2,000 mL a day is recommended."
+    "Incorrect. Fluid restriction concentrates urine, irritates the bladder, and raises UTI risk. More than 2,000 mL a day is recommended."
    ],
    "rationale": "For BPH, smooth-muscle relaxants ease outlet obstruction so the bladder can empty. The main monitoring point is decreased blood pressure, so teaching centers on rising slowly, reporting dizziness, and checking BP. Fluid restriction is not part of incontinence or retention management.",
    "takeaway": "BPH smooth-muscle relaxants: watch for low BP. Rise slowly and report dizziness.",
@@ -650,7 +681,7 @@
     "urinary-lifespan"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Managing Urinary Incontinence: Kegels, Bladder Training, Devices & Meds",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
@@ -704,9 +735,9 @@
    "optionRationales": [
     "Correct. A pessary is inserted to support a prolapsed bladder and is a listed therapy for stress incontinence in women.",
     "Correct. Catheterization is indicated for overflow from retention or a neurogenic bladder. Intermittent ‘in and out’ catheterization empties the bladder with less infection risk than an indwelling catheter.",
-    "Indwelling catheters carry a high UTI risk. For urge incontinence, behavior therapy and medications come first, so the risk outweighs the benefit here.",
-    "Pessaries and urethral inserts are devices for women.",
-    "Anticholinergics are a known risk factor for urinary retention. They would worsen overflow from an obstructed outlet.",
+    "Incorrect. Indwelling catheters carry a high UTI risk. For urge incontinence, behavior therapy and medications come first, so the risk outweighs the benefit here.",
+    "Incorrect. Pessaries and urethral inserts are devices for women.",
+    "Incorrect. Anticholinergics are a known risk factor for urinary retention. They would worsen overflow from an obstructed outlet.",
     "Correct. Absorbent undergarments and nonrestrictive clothing are listed therapies for functional incontinence."
    ],
    "rationale": "Each therapy has to fit the mechanism. Devices for women (pessary, urethral insert) support the bladder and urethra in stress incontinence. Catheterization is for overflow from retention or a neurogenic bladder, with risk weighed against benefit. Anticholinergics treat urge incontinence but cause retention, so they are wrong for overflow from BPH.",
@@ -808,8 +839,8 @@
    "optionRationales": [
     "Correct. Kegel exercises are recommended during pregnancy to improve pelvic floor tone.",
     "Correct. Hormonal changes and the weight of the growing uterus raise bladder pressure and weaken support, a classic cause of stress incontinence.",
-    "Limiting fluids concentrates urine and irritates the bladder. Pregnant clients especially need adequate fluid.",
-    "Pregnancy-related leaking often improves with pelvic floor exercises. Trauma or prolapse after delivery can contribute, but surgery is not the expected outcome.",
+    "Incorrect. Limiting fluids concentrates urine and irritates the bladder. Pregnant clients especially need adequate fluid.",
+    "Incorrect. Pregnancy-related leaking often improves with pelvic floor exercises. Trauma or prolapse after delivery can contribute, but surgery is not the expected outcome.",
     "Correct. Avoiding bladder irritants such as caffeine and artificial sweeteners is part of lifestyle modification."
    ],
    "rationale": "In pregnancy, hormones and the weight of the uterus raise bladder pressure and weaken pelvic support, which causes stress incontinence. Teaching includes Kegel exercises during pregnancy, avoiding bladder irritants, and keeping fluid intake adequate.",
@@ -848,7 +879,16 @@
    "takeaway": "Sudden painful inability to void with a firm, dull bladder = acute retention, an emergency. Scan, then decompress.",
    "hintContent": "Connect anesthesia as a risk factor with the manifestations of acute retention and the noninvasive test that measures bladder volume.",
    "hintStrategy": "Recognize the emergency first. Then pick the action that moves fastest toward relief without causing harm.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Acute vs. chronic: which kind is it?"
+   ],
+   "hl": [
+    "Bladder scan: a handheld ultrasound that estimates the volume.",
+    "Acute retention is a sudden, painful inability to void even though the bladder is full.",
+    "You hear dullness, the flat sound of fluid"
+   ]
   },
   {
    "id": "m5x-025",
@@ -875,15 +915,24 @@
    ],
    "optionRationales": [
     "Correct. Hesitancy is a manifestation of chronic retention.",
-    "Sudden, severe pain with no output describes acute retention, which is a medical emergency.",
+    "Incorrect. Sudden, severe pain with no output describes acute retention, which is a medical emergency.",
     "Correct. A weak stream is typical of chronic retention, often from an obstructed outlet.",
     "Correct. Because the bladder never fully empties, urgency returns soon after voiding.",
-    "A firm, painful, distended bladder with inability to void describes acute retention."
+    "Incorrect. A firm, painful, distended bladder with inability to void describes acute retention."
    ],
    "rationale": "Acute retention is a sudden, painful inability to void despite a full bladder. Chronic retention is painless: the person urinates but cannot fully empty, so there is difficulty starting or maintaining the stream, a weak flow, frequency, and urgency after voiding. Telling the two apart guides how urgently the nurse acts.",
    "takeaway": "Chronic retention = painless, weak stream, hesitancy, frequency, urgency after voiding. Acute = painful and can’t void.",
    "hintContent": "Contrast the manifestations of acute and chronic urinary retention.",
-   "hintStrategy": "Sort each finding: painful and sudden, or painless and ongoing?"
+   "hintStrategy": "Sort each finding: painful and sudden, or painless and ongoing?",
+   "guide": [
+    "urinary-retention|Acute vs. chronic: which kind is it?"
+   ],
+   "hl": [
+    "Chronic retention means the client can urinate but can't fully empty.",
+    "Hard to start or keep the stream going",
+    "Weak flow",
+    "Frequency (small amounts often) and urgency after voiding"
+   ]
   },
   {
    "id": "m5x-026",
@@ -894,7 +943,7 @@
     "urinary-interventions-pharm"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Retention & Promoting Normal Voiding",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -914,9 +963,9 @@
    "optionRationales": [
     "Correct. Antihistamines, like anticholinergics, reduce detrusor contraction and are listed risk factors for retention.",
     "Correct. A mass of hard stool presses on the bladder neck and urethra. Constipation and impaction are known causes of urinary retention.",
-    "Diuretics increase urine volume and are a risk factor for incontinence, not retention.",
+    "Incorrect. Diuretics increase urine volume and are a risk factor for incontinence, not retention.",
     "Correct. An enlarged prostate narrows the urethra and blocks outflow.",
-    "Stress incontinence comes from low urethral resistance. It causes leakage, not retention."
+    "Incorrect. Stress incontinence comes from low urethral resistance. It causes leakage, not retention."
    ],
    "rationale": "Risk factors for retention either block the outlet (enlarged prostate, kidney stones, impacted stool) or weaken the push from the detrusor (anticholinergics, antihistamines, anesthesia, nerve injury, poor detrusor tone). Diuretics and weak urethral resistance lead to leakage instead.",
    "takeaway": "Retention = blocked outlet or weak detrusor. Antihistamines, impaction, and an enlarged prostate all qualify.",
@@ -1005,7 +1054,7 @@
     "urinary-interventions-pharm"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Retention & Promoting Normal Voiding",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Take Action",
    "focus": "Prioritization",
@@ -1027,7 +1076,15 @@
    "takeaway": "Catheter not draining and the bladder is full? Check the tubing and bag position first.",
    "hintContent": "Connect suprapubic fullness to where the urine is. Recall basic indwelling catheter care and drainage principles.",
    "hintStrategy": "Rule out the simplest, most fixable cause before choosing invasive or provider-level actions.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Common traps"
+   ],
+   "hl": [
+    "Look for a kinked or squeezed tube, or a bag that is not hanging below the bladder.",
+    "Check for kinks and bag position first."
+   ]
   },
   {
    "id": "m5x-029",
@@ -1060,8 +1117,8 @@
     "Correct. A typical voiding position (standing for most men) uses gravity and intra-abdominal pressure to help empty the bladder.",
     "Correct. Sensory stimuli such as running water help him relax and trigger the urge.",
     "Correct. Privacy promotes relaxation of the urinary sphincter.",
-    "Rushing him prevents relaxation. Clients need enough time to void.",
-    "Delaying voiding overstretches the bladder. Timely help to the toilet prevents delays.",
+    "Incorrect. Rushing him prevents relaxation. Clients need enough time to void.",
+    "Incorrect. Delaying voiding overstretches the bladder. Timely help to the toilet prevents delays.",
     "Correct. The Credé maneuver uses manual pressure over the bladder to help decompress it and reduce retention."
    ],
    "rationale": "Normal voiding is promoted through positioning (a typical position that uses intra-abdominal pressure), relaxation (privacy, enough time, sensory stimuli), and timing (no delays). The Credé maneuver is listed as a way to reduce retention by decompressing the bladder.",
@@ -1079,7 +1136,7 @@
     "urinary-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Retention & Promoting Normal Voiding",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
@@ -1164,9 +1221,9 @@
    "optionRationales": [
     "Correct. Physical or congenital deformities are a risk factor for retention in children.",
     "Correct. Cesarean delivery, birth trauma, and urogynecologic surgery increase retention risk.",
-    "Voiding 6 to 8 times a day is a normal pattern for a child.",
+    "Incorrect. Voiding 6 to 8 times a day is a normal pattern for a child.",
     "Correct. Genital mutilation can cause infection and scarring that obstruct urine flow.",
-    "Adequate fluid intake is not a retention risk."
+    "Incorrect. Adequate fluid intake is not a retention risk."
    ],
    "rationale": "Lifespan risk factors for retention include congenital deformities and scarring from circumcision complications or genital mutilation in children. In pregnancy they include cesarean delivery, birth trauma, and urogynecology surgery. Normal voiding patterns and adequate fluid are not risks.",
    "takeaway": "Lifespan retention risks: congenital deformity or scarring in children; cesarean, birth trauma, or urogynecology surgery in women.",
@@ -1182,7 +1239,7 @@
     "constipation-impaction"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Retention & Promoting Normal Voiding",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -1235,9 +1292,9 @@
    "optionRationales": [
     "Correct. Liquid, foul-smelling material seeps around the impaction when there is no formed stool. This is often mistaken for diarrhea.",
     "Correct. Rectal pain and nonproductive attempts to defecate are manifestations of impaction.",
-    "A daily soft, formed stool shows normal elimination and argues against impaction.",
+    "Incorrect. A daily soft, formed stool shows normal elimination and argues against impaction.",
     "Correct. Abdominal distention, cramping, and nausea or vomiting occur with impaction.",
-    "Clients with impaction are usually anorexic. An increased appetite does not fit."
+    "Incorrect. Clients with impaction are usually anorexic. An increased appetite does not fit."
    ],
    "rationale": "Fecal impaction is a mass of hardened stool in the rectum or colon. It shows up as liquid, foul-smelling stool seeping around the mass without formed stool, rectal pain, nonproductive straining, anorexia, abdominal distention, cramping, and nausea or vomiting.",
    "takeaway": "Liquid seepage with no formed stool in a constipated client = suspect impaction, not diarrhea.",
@@ -1307,7 +1364,14 @@
    "takeaway": "Manual disimpaction: watch for a vasovagal response (low HR and BP). If it happens, stop.",
    "hintContent": "Recall the procedure for manual removal of an impaction and the complication to monitor for.",
    "hintStrategy": "Identify the physiologic response from the vital signs. Then remove its cause.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "constipation-impaction|How do you remove an impaction safely?"
+   ],
+   "hl": [
+    "It causes a slow heart rate, low blood pressure, dizziness, sweating, or fainting.",
+    "Stop at once if the heart rate drops or the client feels faint."
+   ]
   },
   {
    "id": "m5x-037",
@@ -1318,7 +1382,7 @@
     "bowel-lifespan"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Constipation & Fecal Impaction",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -1339,10 +1403,10 @@
    "optionRationales": [
     "Correct. Opioids slow intestinal motility, which lets more water be absorbed from the stool.",
     "Correct. Iron is a common constipating medication. Prenatal vitamins cause constipation in pregnancy for the same reason.",
-    "Polyethylene glycol is a laxative used to treat constipation.",
+    "Incorrect. Polyethylene glycol is a laxative used to treat constipation.",
     "Correct. Antihistamines are on the list of constipating medications.",
-    "Stool softeners are used to manage constipation, not cause it.",
-    "Fiber adds bulk and is part of preventing and managing constipation."
+    "Incorrect. Stool softeners are used to manage constipation, not cause it.",
+    "Incorrect. Fiber adds bulk and is part of preventing and managing constipation."
    ],
    "rationale": "Opioids, iron, antihistamines, antacids, and antidepressants are medications that contribute to constipation. Older adults are at higher risk because they take more medications and are often less active. Laxatives, stool softeners, and fiber are treatments.",
    "takeaway": "Constipating drugs: opioids, iron, antihistamines, antacids, antidepressants.",
@@ -1411,7 +1475,15 @@
    "takeaway": "Chronic constipation = 2 or more Rome IV criteria for the last 3 months, with onset at least 6 months before diagnosis.",
    "hintContent": "Recall the definition of constipation and the Rome IV criteria for chronic constipation.",
    "hintStrategy": "Count how many criteria she meets and for how long. Compare with the required number and duration.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "constipation-impaction|Constipation or impaction: how can you tell?"
+   ],
+   "hl": [
+    "Symptoms must be present for the last 3 months, and the first signs must have started at least 6 months ago.",
+    "Lumpy or hard stool",
+    "Fewer than 3 BMs per week"
+   ]
   },
   {
    "id": "m5x-040",
@@ -1422,7 +1494,7 @@
     "bowel-interventions-prevention"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Constipation & Fecal Impaction",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -1444,8 +1516,8 @@
    "optionRationales": [
     "Correct. Older adults often have perceived constipation, the belief that a daily BM is required. Normal frequency varies.",
     "Correct. Chronic laxative use interferes with normal bowel reflexes and can cause constipation rather than relieve it.",
-    "Older adults often limit fluid because of urinary incontinence or reduced thirst, which hardens stool. Fluid should not be limited.",
-    "Laxatives should not be used when there may be a blockage. Pain with no BM for days should be reported.",
+    "Incorrect. Older adults often limit fluid because of urinary incontinence or reduced thirst, which hardens stool. Fluid should not be limited.",
+    "Incorrect. Laxatives should not be used when there may be a blockage. Pain with no BM for days should be reported.",
     "Correct. Physical activity promotes motility, and decreased activity is a risk factor in older adults.",
     "Correct. Responding to the urge, especially after meals (the gastrocolic reflex), is part of behavior management. Ignoring the urge is a risk factor."
    ],
@@ -1496,7 +1568,7 @@
     "bowel-lifespan"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Constipation & Fecal Impaction",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
@@ -1563,7 +1635,7 @@
     "fecal-incontinence"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Constipation & Fecal Impaction",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -1584,10 +1656,10 @@
    "optionRationales": [
     "Correct. A retained mass raises pressure in the colon and can reduce perfusion of the bowel wall, causing ulceration and perforation.",
     "Correct. Impaction can compress the bladder neck and urethra and cause urinary retention.",
-    "Water keeps being removed from retained stool, so it becomes harder, sometimes as hard as concrete.",
+    "Incorrect. Water keeps being removed from retained stool, so it becomes harder, sometimes as hard as concrete.",
     "Correct. Liquid seeps around the impaction, which can look like diarrhea or fecal incontinence.",
-    "Impaction affects bladder emptying, not urine production by the kidneys.",
-    "Impaction does not strengthen the anal sphincter. It stretches the rectum and causes seepage."
+    "Incorrect. Impaction affects bladder emptying, not urine production by the kidneys.",
+    "Incorrect. Impaction does not strengthen the anal sphincter. It stretches the rectum and causes seepage."
    ],
    "rationale": "In impaction, retained stool keeps losing water and hardens. Pressure in the colon can cause ulceration, perforation, and reduced perfusion. The mass can cause urinary retention, and liquid stool seeping around it can be mistaken for diarrhea or incontinence.",
    "takeaway": "Impaction hardens over time and can cause perforation, urinary retention, and seepage that looks like diarrhea.",
@@ -1623,7 +1695,14 @@
    "takeaway": "Slower transit means more water absorbed, which means harder stool.",
    "hintContent": "Recall the pathophysiology of constipation and the effects of immobility and opioids on motility.",
    "hintStrategy": "Think about what happens to stool water when transit time increases.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "constipation-impaction|What is constipation, and how does impaction form?",
+    "constipation-impaction|Who is at risk, and why?"
+   ],
+   "hl": [
+    "The colon absorbs water. Slow movement allows more water to be absorbed"
+   ]
   },
   {
    "id": "m5x-046",
@@ -1685,9 +1764,9 @@
    "optionRationales": [
     "Correct. Frequent requests for bathroom breaks can be a way of managing incontinence the client hasn’t disclosed.",
     "Correct. Fecal odor and soiled clothing are observable cues to incontinence.",
-    "A daily soft, formed stool is a normal pattern.",
+    "Incorrect. A daily soft, formed stool is a normal pattern.",
     "Correct. Distraction and anxiety may reflect embarrassment and fear of an accident, so the nurse should explore further.",
-    "Bowel sounds in all quadrants are a normal finding."
+    "Incorrect. Bowel sounds in all quadrants are a normal finding."
    ],
    "rationale": "Fecal incontinence is emotionally distressing, and clients often don’t report it. Observation picks up cues: frequent bathroom requests, fecal odor, soiled clothing, and distraction or anxiety. The interview then explores extent, onset, and duration.",
    "takeaway": "Clients often hide fecal incontinence. Watch for frequent bathroom trips, odor, soiling, and anxiety.",
@@ -1753,11 +1832,11 @@
    ],
    "optionRationales": [
     "Correct. Smoking is a listed risk factor for fecal incontinence.",
-    "Regular physical activity is a prevention measure.",
+    "Incorrect. Regular physical activity is a prevention measure.",
     "Correct. Being overweight or obese raises risk.",
-    "Female sex, not male sex, is the listed risk factor.",
+    "Incorrect. Female sex, not male sex, is the listed risk factor.",
     "Correct. Confusion and dementia interfere with recognizing and responding to the urge to defecate.",
-    "Fiber is a prevention measure because it promotes formed, controllable stool."
+    "Incorrect. Fiber is a prevention measure because it promotes formed, controllable stool."
    ],
    "rationale": "Risk factors for fecal incontinence include advanced age, female sex, smoking, and a high BMI. Causes include neurologic problems (spinal cord injury), trauma, inflammation, infection, and physiologic problems (depression, confusion, dementia). Prevention is physical activity, fiber, fluid, Kegels, avoiding straining, and treating the underlying cause. Fecal incontinence is not a normal change of aging.",
    "takeaway": "Fecal incontinence risks: older age, female, smoking, high BMI, dementia. Activity and fiber prevent it.",
@@ -1773,7 +1852,7 @@
     "bowel-physiology-alterations"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Fecal Incontinence & the Bowel Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "cjmm": "Take Action",
    "focus": "Prioritization",
@@ -1861,7 +1940,15 @@
    "takeaway": "Goal not met? Explore why before you change the plan.",
    "hintContent": "Recall the evaluation step of the nursing process for bowel elimination.",
    "hintStrategy": "All the options change or continue the plan. Pick the one that gathers the information needed to decide how.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fecal-incontinence|How do you evaluate the plan?"
+   ],
+   "hl": [
+    "explore the reasons goals are not met before changing the plan",
+    "What obstacles exist?",
+    "Are fluid intake and diet right?"
+   ]
   },
   {
    "id": "m5x-053",
@@ -1894,7 +1981,14 @@
    "takeaway": "Outcomes: client-centered, observable, measurable, and timed (for example, lists 4 high-fiber foods by discharge).",
    "hintContent": "Recall the planning outcomes listed for bowel elimination and what makes an outcome measurable.",
    "hintStrategy": "Eliminate options that describe nurse actions or use words you can’t observe.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fecal-incontinence|Which problems and goals fit?"
+   ],
+   "hl": [
+    "Each names the client, an observable result, and a number or time frame.",
+    "Client will list 4 foods high in fiber."
+   ]
   },
   {
    "id": "m5x-054",
@@ -1905,7 +1999,7 @@
     "constipation-impaction"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Fecal Incontinence & the Bowel Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -1923,10 +2017,10 @@
    ],
    "optionRationales": [
     "Correct. Kegel exercises strengthen the pelvic floor, which supports both bladder and rectal control.",
-    "Fluid is part of prevention. Limiting it hardens stool and leads to constipation and straining.",
+    "Incorrect. Fluid is part of prevention. Limiting it hardens stool and leads to constipation and straining.",
     "Correct. Avoiding straining protects the pelvic floor and anal sphincter.",
-    "Ignoring the urge leads to constipation and overflow soiling.",
-    "Daily laxatives interfere with normal bowel reflexes and can cause loose stools that are harder to control."
+    "Incorrect. Ignoring the urge leads to constipation and overflow soiling.",
+    "Incorrect. Daily laxatives interfere with normal bowel reflexes and can cause loose stools that are harder to control."
    ],
    "rationale": "Fecal incontinence prevention includes regular physical activity, fiber, fluid, Kegel exercises, avoiding straining, and treating underlying causes such as infection. The same pelvic floor exercises used for urinary incontinence improve rectal muscle tone.",
    "takeaway": "Prevent fecal incontinence with activity, fiber, fluid, Kegels, and no straining.",

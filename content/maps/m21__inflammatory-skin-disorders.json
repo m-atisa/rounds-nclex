@@ -1,0 +1,90 @@
+{
+ "center": "Inflammatory skin disorders",
+ "note": "The skin’s alarm rings too long: itching, color change, swelling, and a damaged barrier.",
+ "branches": [
+  {
+   "title": "Allergic contact dermatitis",
+   "link": "can be allergic",
+   "kind": "cause",
+   "points": [
+    "Immune reaction 1 to 3 days after contact; needs earlier exposure",
+    "Shaped like the item: watch, glove edge, plant streak",
+    "Patch test confirms it",
+    "Poison ivy: the oil spreads it, not blister fluid"
+   ]
+  },
+  {
+   "title": "Irritant contact dermatitis",
+   "link": "can be irritant",
+   "kind": "cause",
+   "points": [
+    "Direct damage from soap, chemicals, urine, or stool",
+    "Can happen on the first exposure; no item shape",
+    "Dry, cracked hands: hand rub, lukewarm water, moisturizer",
+    "Never stop hand hygiene"
+   ]
+  },
+  {
+   "title": "Eczema and psoriasis",
+   "link": "can be long-term",
+   "kind": "sign",
+   "points": [
+    "Eczema: weak barrier; cheeks in infants, skin creases in older children",
+    "Psoriasis: thick plaques, silvery scale, elbows, knees, scalp",
+    "Darker skin: look for purple, gray, or brown",
+    "Goal for psoriasis is remission, not cure"
+   ]
+  },
+  {
+   "title": "Calm the skin",
+   "link": "is calmed by",
+   "kind": "action",
+   "points": [
+    "Find the trigger and wash it off",
+    "Short lukewarm bath, pat dry, moisturize within minutes",
+    "Cool compresses, short nails, soft cotton",
+    "Avoid hot water, rubbing, and fragrance"
+   ]
+  },
+  {
+   "title": "Use medicines safely",
+   "link": "is treated with",
+   "kind": "med",
+   "points": [
+    "Benzoyl peroxide: thin layer over whole area; bleaches fabric",
+    "Acne takes several weeks to improve",
+    "Steroid cream: thin layer, only as long as ordered",
+    "Thin, shiny skin with visible vessels: report steroid damage"
+   ]
+  },
+  {
+   "title": "When to act fast",
+   "link": "can turn into",
+   "kind": "danger",
+   "points": [
+    "Hives in minutes with hoarseness: airway emergency",
+    "Warm, swollen, draining patch or fever: infection",
+    "Teen hints at disappearing: ask directly about suicide",
+    "Document latex allergy; use latex-free gloves"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Removing the allergen matters more than any cream"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Moisture repairs the weak barrier and slows itching"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Less scratching means fewer skin infections"
+  }
+ ],
+ "nclex": "Find and remove the trigger first. A delayed rash shaped like an item is dermatitis; hives within minutes with a voice change is an airway emergency."
+}

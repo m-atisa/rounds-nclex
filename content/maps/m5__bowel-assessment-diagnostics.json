@@ -1,0 +1,88 @@
+{
+ "center": "Bowel assessment and tests",
+ "note": "Finding what is normal for this client, what changed, and what each test needs.",
+ "branches": [
+  {
+   "title": "Bowel history",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Learn the client’s own usual pattern first.",
+    "Ask about laxatives, diet, fluids, activity, medicines, and stress.",
+    "Nightly laxative use is a cue. Ask how long."
+   ]
+  },
+  {
+   "title": "Abdominal exam",
+   "link": "continues with",
+   "kind": "test",
+   "points": [
+    "Order: inspect, auscultate, percuss, palpate.",
+    "Pressing first can change bowel sounds.",
+    "Listen several minutes before saying sounds are absent.",
+    "Touch the painful area last."
+   ]
+  },
+  {
+   "title": "Stool clues",
+   "link": "is explained by",
+   "kind": "sign",
+   "points": [
+    "Black and tarry: upper bleeding. Do not just blame iron.",
+    "Clay colored: bile not reaching the bowel.",
+    "Pencil-thin: something may be narrowing the bowel.",
+    "White after barium is expected for a day or two."
+   ]
+  },
+  {
+   "title": "Ostomy check",
+   "link": "may include",
+   "kind": "sign",
+   "points": [
+    "Healthy stoma: moist, pink to beefy red.",
+    "Pale, dusky, purple, or black: call the surgeon now.",
+    "Ileostomy: liquid output, high risk of dehydration.",
+    "Sigmoid colostomy: formed output."
+   ]
+  },
+  {
+   "title": "Test care",
+   "link": "is studied with",
+   "kind": "action",
+   "points": [
+    "Colonoscopy: prep is done when output is clear liquid.",
+    "EGD: nothing by mouth until the gag reflex returns.",
+    "Barium: fluids and the ordered laxative afterward.",
+    "Transit study: no laxatives."
+   ]
+  },
+  {
+   "title": "Report now",
+   "link": "warns of danger by",
+   "kind": "danger",
+   "points": [
+    "Rigid belly, severe pain, or fever after colonoscopy: perforation.",
+    "Tarry stool with fast pulse and low BP: bleeding.",
+    "Slow pulse during a rectal exam: stop the stimulation first."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Fast pulse and low urine with an ileostomy mean fluid loss"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Know the expected effect to spot the danger sign"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Barium explains white stool; missing bile explains clay stool"
+  }
+ ],
+ "nclex": "After any bowel test, sort findings into expected and not expected. Report the rigid belly, fever, heavy bleeding, or dusky stoma."
+}

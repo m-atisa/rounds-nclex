@@ -1,0 +1,86 @@
+{
+ "center": "Urinary assessment and tests",
+ "note": "Asking, examining, and testing to find where a kidney or bladder problem is.",
+ "branches": [
+  {
+   "title": "Ask directly",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "No standard screening test exists. Ask specific, private questions.",
+    "“Do you ever leak when you cough or laugh?”",
+    "Incontinence and retention are never normal aging.",
+    "New confusion may be the first infection sign in an older adult."
+   ]
+  },
+  {
+   "title": "Examine",
+   "link": "continues with",
+   "kind": "sign",
+   "points": [
+    "Firm swelling above the pubic bone: full bladder.",
+    "Fever with flank tenderness: kidney infection. Report promptly.",
+    "Check fluid status: weight, intake and output, BP, pulse, mouth."
+   ]
+  },
+  {
+   "title": "Urine tests",
+   "link": "is checked by",
+   "kind": "test",
+   "points": [
+    "Culture before the first antibiotic dose.",
+    "Residual: measure right after voiding, best by bladder scan.",
+    "24-hour urine: discard first void, save all, add last.",
+    "Clean catch: collect the middle of the stream."
+   ]
+  },
+  {
+   "title": "Kidney labs",
+   "link": "is confirmed by",
+   "kind": "test",
+   "points": [
+    "Kidney disease: BUN and creatinine rise, GFR and clearance fall.",
+    "Dehydration: high BUN and specific gravity, normal creatinine.",
+    "Normal: BUN 8–20, creatinine 0.5–1.2, specific gravity 1.005–1.030."
+   ]
+  },
+  {
+   "title": "Before dye or biopsy",
+   "link": "requires safety checks before",
+   "kind": "action",
+   "points": [
+    "Report metformin, past dye reaction, asthma, and rising creatinine.",
+    "If metformin was held, restart only after kidneys are rechecked.",
+    "Biopsy: report blood thinners or a high INR."
+   ]
+  },
+  {
+   "title": "After the test",
+   "link": "needs watching for",
+   "kind": "danger",
+   "points": [
+    "Biopsy: rising pulse and falling BP mean bleeding. Keep flat, notify.",
+    "Cystoscopy: pink urine is expected; clots, fever, no voiding are not.",
+    "Wheezing or tight throat with dye: stop the infusion first."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Weak kidneys cannot clear dye or metformin"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "A firm lower belly calls for a bladder scan"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Each check before a test prevents the danger after it"
+  }
+ ],
+ "nclex": "After any invasive test, link it to its main risk. After kidney biopsy, a rising pulse with falling BP means bleeding: keep flat and notify now."
+}

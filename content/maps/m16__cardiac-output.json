@@ -1,0 +1,89 @@
+{
+ "center": "Cardiac output",
+ "note": "The amount of blood the heart pumps each minute to feed every organ.",
+ "branches": [
+  {
+   "title": "Heart rate × stroke volume",
+   "link": "is calculated as",
+   "kind": "concept",
+   "points": [
+    "Normal output is about 4 to 8 L/min",
+    "Stroke volume: about 60 to 100 mL per beat",
+    "Ejection fraction: about 50 to 70% leaves each beat",
+    "Example: 80 × 70 mL = 5.6 L/min"
+   ]
+  },
+  {
+   "title": "Heart rate",
+   "link": "is changed by",
+   "kind": "cause",
+   "points": [
+    "Too slow: fewer beats, so output falls",
+    "Too fast: no time to fill, so output falls",
+    "A fast rate can hide a small stroke volume",
+    "Check apical pulse before rate-slowing drugs"
+   ]
+  },
+  {
+   "title": "Preload: filling",
+   "link": "is changed by",
+   "kind": "cause",
+   "points": [
+    "Stretch before the squeeze; depends on blood returning",
+    "Low: bleeding, dehydration, lying flat late in pregnancy",
+    "High: crackles, swollen neck veins, weight gain, new S3",
+    "Crackles during a bolus: stop the fluid first"
+   ]
+  },
+  {
+   "title": "Afterload: resistance",
+   "link": "is changed by",
+   "kind": "cause",
+   "points": [
+    "Tight or stiff arteries make the heart work harder",
+    "Vasodilators lower the work of the heart",
+    "Very wide vessels, as in sepsis, drop BP",
+    "Acidosis tightens lung vessels and strains the right side"
+   ]
+  },
+  {
+   "title": "Contractility: squeeze",
+   "link": "is changed by",
+   "kind": "cause",
+   "points": [
+    "Stronger with sympathetic nerve signals",
+    "Weaker with damage, low oxygen, or acidosis",
+    "Weak squeeze leaves blood behind, so it backs up"
+   ]
+  },
+  {
+   "title": "Bedside check",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Brain: new confusion or restlessness is a warning",
+    "Kidneys: report urine under 30 mL/hr",
+    "Skin: warm and dry is good; cool and clammy is bad",
+    "A rising pulse after treatment is not improvement"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 1,
+   "label": "Less filling makes the heart speed up"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "High resistance starves and weakens the muscle"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "A normal output can hide failing organs"
+  }
+ ],
+ "nclex": "Brain, kidneys, skin: if two or more look poor, output is low. Remove the cause if you can see it, then report now."
+}

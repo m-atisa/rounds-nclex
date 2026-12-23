@@ -418,7 +418,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "exhibit": {
@@ -549,7 +549,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "policy-process|What makes a policy proposal strong?"
+   ],
+   "hl": [
+    "call 911, give naloxone, and stay. It can wear off before the opioid does.",
+    "It allowed pharmacists to dispense naloxone on request, with no individual prescription."
+   ]
   },
   {
    "id": "m47-x1-017",
@@ -577,10 +584,16 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "Sterile dressing changes are on the Nurse Aide II list, not the Nurse Aide I list."
+   ]
   },
   {
    "id": "m47-x1-018",
@@ -611,7 +624,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ],
+   "hl": [
+    "New confusion or falling oxygen means you assess the client yourself."
+   ]
   },
   {
    "id": "m47-x1-019",
@@ -750,7 +769,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|How can a nurse change a policy?"
+   ],
+   "hl": [
+    "An agency drafts regulations, posts them for public comment, and finalizes them.",
+    "Comment on proposed regulations"
+   ]
   },
   {
    "id": "m47-x1-023",
@@ -781,7 +808,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ],
+   "hl": [
+    "choosing a dose is prescribing. Get the drug, dose, route, and frequency, then read it back."
+   ]
   },
   {
    "id": "m47-x1-024",
@@ -923,7 +956,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|How does policy shape your daily practice?"
+   ],
+   "hl": [
+    "If staff could not carry it out, adapt the process and test again."
+   ]
   },
   {
    "id": "m47-x1-027",
@@ -954,7 +993,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ],
+   "hl": [
+    "the law requires a report to the health department. The client’s consent is not needed."
+   ]
   },
   {
    "id": "m47-x1-028",
@@ -992,7 +1037,15 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise.",
+    "The RN may delegate tasks, not the nursing process or judgment."
+   ]
   },
   {
    "id": "m47-x1-029",
@@ -1054,7 +1107,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "The LPN reinforces teaching the RN started. New admissions, first teaching, and unstable clients stay with the RN."
+   ]
   },
   {
    "id": "m47-x1-030",
@@ -1107,7 +1166,7 @@
     "Incorrect. Declining is correct, but postponing on her own delays scheduled treatment; the RN should help find another chemo-competent nurse so care stays on track.",
     "Correct. The RN refuses a task she is not competent to perform and helps keep the client’s care on track."
    ],
-   "rationale": "Each nurse is accountable for practicing within legal scope, facility policy, and personal competence. A manager’s order or promise to take responsibility does not shift that accountability, and it would not protect the nurse’s license if harm occurred. Chemotherapy is a high-risk therapy, and the hospital requires verified competency for good reason. The documentation option is tempting because it seems to shift blame, but the nurse would still be practicing beyond verified competence.",
+   "rationale": "Each nurse is accountable for practicing within legal scope, facility policy, and personal competence. A manager’s order or promise to take responsibility does not shift that accountability, and it would not protect the nurse’s license if harm occurred. Chemotherapy is a high-risk therapy, and the hospital requires verified competency for good reason. The manager’s offer is tempting because it seems to shift blame, but the nurse would still be practicing beyond verified competence. Postponing the infusion on her own is not the nurse’s decision and could delay needed treatment.",
    "takeaway": "A manager’s order never makes it safe to perform care you are not competent or authorized to give.",
    "hintContent": "Consider whose license is at risk if the infusion goes wrong.",
    "hintStrategy": "When pressured by a supervisor, choose the option that protects the client and keeps you within your competence, while still solving the staffing problem.",
@@ -1217,7 +1276,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|How does policy shape your daily practice?"
+   ],
+   "hl": [
+    "state the rule, then meet the need. Example: no smoking on campus, but ask about nicotine replacement."
+   ]
   },
   {
    "id": "m47-x1-035",
@@ -1310,7 +1375,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "stop the drug or infusion, then assess the client. Reports to the facility, the FDA, or anyone else come later."
+   ]
   },
   {
    "id": "m47-x1-037",
@@ -1409,7 +1480,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|Which federal agency handles what?",
+    "agencies-accreditation|What do state and local agencies do?"
+   ],
+   "hl": [
+    "Treat low blood pressure or bleeding before you call any agency.",
+    "Restaurant food-poisoning cluster"
+   ]
   },
   {
    "id": "m47-x1-040",
@@ -1477,7 +1556,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What do state and local agencies do?"
+   ],
+   "hl": [
+    "a minor can consent to testing and treatment for a sexually transmitted infection. City clinics offer confidential care."
+   ]
   },
   {
    "id": "m47-x1-042",
@@ -1511,7 +1596,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1645,7 +1730,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|Which federal agency handles what?"
+   ],
+   "hl": [
+    "ask directly about suicide and a plan. Then share 988."
+   ]
   },
   {
    "id": "m47-x1-047",
@@ -1783,7 +1874,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1955,7 +2046,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "Report near misses and falls now,"
+   ]
   },
   {
    "id": "m47-x1-055",
@@ -1986,7 +2083,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "If told to wait, file the report and tell the manager."
+   ]
   },
   {
    "id": "m47-x1-056",
@@ -2076,7 +2179,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
    "exhibit": {
@@ -2105,7 +2208,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "write it down, read it back with two identifiers, and call the provider."
+   ]
   },
   {
    "id": "m47-x1-059",
@@ -2140,7 +2249,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "use name, birth date, or record number. Never use a room number or a yes-or-no question."
+   ]
   },
   {
    "id": "m47-x1-060",
@@ -2171,7 +2286,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|North Carolina practice note"
+   ],
+   "hl": [
+    "stop them from giving care and tell the charge nurse at once. The Board report follows."
+   ]
   },
   {
    "id": "m47-x1-061",
@@ -2201,7 +2322,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -2238,8 +2359,14 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "agencies-accreditation|North Carolina practice note"
+   ],
+   "hl": [
+    "console after human error and fix the system. Coach at-risk behavior. Discipline reckless behavior. Judge the behavior, not the outcome."
+   ]
   },
   {
    "id": "m47-x1-063",
@@ -2431,7 +2558,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -2496,7 +2623,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What do state and local agencies do?"
+   ],
+   "hl": [
+    "pregnancy with severe headache, seeing spots, and blood pressure of 160/110 or higher needs obstetric care now."
+   ]
   },
   {
    "id": "m47-x1-070",

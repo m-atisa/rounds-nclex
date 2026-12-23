@@ -191,7 +191,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wellness-context|What are social determinants of health?"
+   ],
+   "hl": [
+    "needs assessment and a call to the provider now. Then get social work for the cost."
+   ]
   },
   {
    "id": "m7-x1-004",
@@ -284,7 +290,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wellness-context|Disease, illness, and injury: how do they differ?"
+   ],
+   "hl": [
+    "check pain, circulation, and sensation first. Ask about loose rugs later."
+   ]
   },
   {
    "id": "m7-x1-007",
@@ -315,7 +327,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wellness-context|What are social determinants of health?"
+   ],
+   "hl": [
+    "Ask where the client will sleep tonight and contact social work before teaching."
+   ]
   },
   {
    "id": "m7-x1-008",
@@ -377,7 +395,15 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wellness-context|How the NCLEX tests this",
+    "wellness-context|What does being healthy mean?"
+   ],
+   "hl": [
+    "need a direct question about suicide first.",
+    "A normal lab value cannot measure it."
+   ]
   },
   {
    "id": "m7-x1-010",
@@ -1031,7 +1057,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "promotion-change|How do I write a SMART-EST goal?"
+   ],
+   "hl": [
+    "needs a prompt provider visit before any exercise plan, even a walking plan."
+   ]
   },
   {
    "id": "m7-x1-030",
@@ -1062,7 +1094,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "promotion-change|How do beliefs and thoughts shape choices?"
+   ],
+   "hl": [
+    "It is external when they believe outside factors control it.",
+    "“My health is in God’s hands.” Ask what that belief means for their care before building a plan."
+   ]
   },
   {
    "id": "m7-x1-031",
@@ -1340,7 +1379,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "promotion-change|How do national goals and populations guide care?",
+    "promotion-change|Common traps"
+   ],
+   "hl": [
+    "A population goal is not a personal prescription. Strategies must fit the person’s age and condition."
+   ]
   },
   {
    "id": "m7-x1-039",
@@ -1810,10 +1856,17 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|When must activity stop?"
+   ],
+   "hl": [
+    "Pregnancy warning signs: vaginal bleeding",
+    "Stop exercise and be seen the same day."
+   ]
   },
   {
    "id": "m7-x1-052",
@@ -1844,7 +1897,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|When must activity stop?"
+   ],
+   "hl": [
+    "the RN checks vital signs, pain, and dizziness on standing first.",
+    "Wanting to walk far does not prove the client is ready."
+   ]
   },
   {
    "id": "m7-x1-053",
@@ -1875,7 +1935,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|How do I assess and support activity?",
+    "fitness-exercise|How much activity is recommended?"
+   ],
+   "hl": [
+    "first ask what they can do, what they enjoy, and any restrictions."
+   ]
   },
   {
    "id": "m7-x1-054",
@@ -2030,7 +2097,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|When must activity stop?",
+    "fitness-exercise|Common traps"
+   ],
+   "hl": [
+    "Dizziness or near-fainting",
+    "New chest discomfort, severe breathlessness, dizziness, or near-fainting means stop now and assess."
+   ]
   },
   {
    "id": "m7-x1-057",
@@ -2063,7 +2138,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|How do I assess and support activity?"
+   ],
+   "hl": [
+    "A client may be strong enough to walk but afraid of falling.",
+    "Ability and confidence differ."
+   ]
   },
   {
    "id": "m7-x1-058",
@@ -2187,7 +2269,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|Worked case: function before a target"
+   ],
+   "hl": [
+    "Evaluate with details, like “walked 5 minutes with one rest, no symptoms.”"
+   ]
   },
   {
    "id": "m7-x1-062",
@@ -2249,7 +2337,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|What are fitness, activity, and exercise?"
+   ],
+   "hl": [
+    "activity can help mood, stress, and sleep. It works along with treatment and does not replace it."
+   ]
   },
   {
    "id": "m7-x1-064",
@@ -2282,7 +2376,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|How do I assess and support activity?",
+    "fitness-exercise|What are fitness, activity, and exercise?"
+   ],
+   "hl": [
+    "For gardening, practice standing up from a chair and carrying a light watering can."
+   ]
   },
   {
    "id": "m7-x1-065",

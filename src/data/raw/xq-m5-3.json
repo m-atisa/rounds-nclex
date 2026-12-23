@@ -333,28 +333,31 @@
     "urinary-interventions-pharm"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Retention & Promoting Normal Voiding",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "stem": "A 62-year-old woman with urinary retention from poor detrusor tone and no outlet obstruction started bethanechol (Urecholine) 1 week ago. Which finding should the nurse report to the provider?",
    "options": [
-    "Liver enzyme and lipase levels above the reference range",
+    "New wheezing and a pulse of 50 beats/min",
     "No palpable bladder above the pubic bone after voiding",
     "A void of 320 mL with a post-void residual of 40 mL",
     "A report that her urine stream is stronger than last week"
    ],
    "answer": 0,
    "optionRationales": [
-    "Correct. Bethanechol can raise liver and pancreatic enzyme levels, so elevated results are an adverse effect to report.",
+    "Correct. A cholinergic drug can tighten the airways and slow the heart, so these are adverse effects to report.",
     "Incorrect. A bladder that cannot be felt after voiding means it emptied, which is the goal of therapy.",
     "Incorrect. A good-sized void with a small residual shows the drug is helping the bladder empty, which is the intended effect.",
     "Incorrect. A stronger stream reflects better detrusor contraction, which is what a cholinergic drug is meant to produce."
    ],
-   "rationale": "Bethanechol is a cholinergic drug that stimulates the detrusor to contract, so it is used for retention when there is no blockage. Signs that it is working include larger voids, a small residual, a stronger stream, and a bladder that is not palpable after voiding. The drug can also raise liver and pancreatic enzyme levels, so abnormal results need to be reported. Students sometimes flag the stronger stream as a change worth reporting, but it is the expected therapeutic effect. Separating therapeutic effects from adverse effects is the key skill here.",
-   "takeaway": "Bethanechol works by making the bladder contract; better emptying is expected, and rising liver or pancreatic enzymes should be reported.",
-   "hintContent": "Three options describe the drug doing its job; one describes harm to another organ.",
-   "hintStrategy": "When asked what to report, eliminate findings that show the medication is working as intended."
+   "rationale": "Bethanechol is a cholinergic drug that stimulates the detrusor to contract, so it is used for retention when there is no blockage. Signs that it is working include larger voids, a small residual, a stronger stream, and a bladder that is not palpable after voiding. The same cholinergic action can tighten the airways, slow the pulse, and lower BP, so those findings are reported. Students sometimes flag the stronger stream as a change worth reporting, but it is the expected effect.",
+   "takeaway": "Better emptying means bethanechol is working; report wheezing, a slow pulse, or low BP.",
+   "hintContent": "Three options describe the drug doing its job; one describes harm outside the bladder.",
+   "hintStrategy": "When asked what to report, eliminate findings that show the medication is working as intended.",
+   "hl": [
+    "Report wheezing, a slow pulse, low BP, or severe cramps."
+   ]
   },
   {
    "id": "m5-x3-010",
@@ -393,7 +396,17 @@
    "rationale": "Evaluating bladder emptying combines output, assessment, and residual volume. Expected output is 0.5 mL/kg/hr, so this 80-kg client should make about 320 mL over 8 hours. A small post-void residual and a soft, nondistended lower abdomen confirm that urine is being released rather than retained. Frequent small voids can look like the bladder is working because urine keeps coming out, but frequency, a weak stream, and urgency after voiding are signs of chronic retention. Dullness above the pubis also points to a full bladder.",
    "takeaway": "Adequate emptying means expected output for weight, a small residual, and a soft, nondistended bladder; frequent small voids suggest retention.",
    "hintContent": "Calculate the expected 8-hour output from his weight before judging the volume.",
-   "hintStrategy": "In evaluation SATA, choose only findings that show the goal was met, not findings that merely show some urine is passing."
+   "hintStrategy": "In evaluation SATA, choose only findings that show the goal was met, not findings that merely show some urine is passing.",
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Output, I&O, and the 24-hour urine",
+    "urinary-retention|Acute vs. chronic: which kind is it?"
+   ],
+   "hl": [
+    "A healthy bladder leaves very little, often under about 50 mL.",
+    "The concept slides give expected output as 0.5 mL/kg/hr",
+    "Frequency (small amounts often) and urgency after voiding"
+   ]
   },
   {
    "id": "m5-x3-011",
@@ -579,7 +592,15 @@
    "takeaway": "In a restless post-op client with high intake and little output, assess the bladder before treating the behavior.",
    "hintContent": "Compare the fluid in with the urine out over the past 10 hours.",
    "hintStrategy": "When behavior changes, assess for a physical cause before choosing sedation, restraints, or reorientation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Common traps"
+   ],
+   "hl": [
+    "Palpate (feel) the lower belly. A full bladder feels firm, round, and distended.",
+    "High intake, little output, and a firm lower belly mean check the bladder first."
+   ]
   },
   {
    "id": "m5-x3-015",
@@ -775,7 +796,15 @@
    "takeaway": "A client with impaction who develops a rigid abdomen or fever may have perforated and must be seen first.",
    "hintContent": "Look for the client whose findings point to a complication rather than the problem itself.",
    "hintStrategy": "In which-client-first items, choose the unstable client with signs of a life-threatening complication.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "constipation-impaction|What is constipation, and how does impaction form?",
+    "bowel-physiology-alterations|Diverticulosis or diverticulitis: what's the difference?"
+   ],
+   "hl": [
+    "The pressure can cause ulcers, perforation (a hole), and poor blood flow to the bowel wall.",
+    "Watch for sudden worse pain, a rigid belly, and fever."
+   ]
   },
   {
    "id": "m5-x3-021",
@@ -877,7 +906,16 @@
    "takeaway": "Delegate scheduled toileting and privacy to assistive personnel; keep assessment, teaching, and disimpaction with the nurse.",
    "hintContent": "Pick the task that is routine, predictable, and carries no need for interpretation.",
    "hintStrategy": "Eliminate options that involve assessing, teaching, or a procedure with a risk that must be monitored.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "constipation-impaction|How the NCLEX tests this",
+    "constipation-impaction|How do fiber, fluid, and routine help?"
+   ],
+   "hl": [
+    "assistive personnel can help with scheduled toileting and privacy.",
+    "Assessment, teaching, and disimpaction stay with the nurse.",
+    "Toilet after meals, especially breakfast, to use the gastrocolic reflex."
+   ]
   },
   {
    "id": "m5-x3-024",
@@ -1009,7 +1047,14 @@
    "takeaway": "For constipation from prenatal iron, teach fiber, fluids, and activity and involve the provider rather than endorsing stopping the vitamin.",
    "hintContent": "Remember that pregnancy constipation has more than one cause.",
    "hintStrategy": "Choose the response that gives accurate information, offers safe self-care, and keeps the provider informed.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "constipation-impaction|Pregnancy and older adults"
+   ],
+   "hl": [
+    "Prenatal vitamins with iron harden stool.",
+    "Involve the provider instead of telling her to stop the vitamin."
+   ]
   },
   {
    "id": "m5-x3-027",
@@ -1250,7 +1295,14 @@
    "takeaway": "A rectal prolapse that turns dark red, purple, or black or becomes severely painful needs urgent provider notification.",
    "hintContent": "Ask what a dark purple color says about blood flow to the tissue.",
    "hintStrategy": "When a client's condition changes, an existing routine order may no longer apply; report the change first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fecal-incontinence|Which procedures and surgeries help?"
+   ],
+   "hl": [
+    "Tissue that turns dark red, purple, or black, or becomes very painful, may have lost its blood supply.",
+    "Notify the provider urgently."
+   ]
   },
   {
    "id": "m5-x3-034",
@@ -1281,7 +1333,13 @@
    "takeaway": "Sugar on a swollen rectal prolapse shrinks the tissue by osmosis, so less swelling shows it worked; darkening tissue must be reported.",
    "hintContent": "Think about what sugar does to water in tissue it touches.",
    "hintStrategy": "To evaluate a treatment, pick the finding that matches the result its mechanism is meant to produce.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fecal-incontinence|Which procedures and surgeries help?"
+   ],
+   "hl": [
+    "It pulls water out, the swelling shrinks, and the provider can gently push it back in."
+   ]
   },
   {
    "id": "m5-x3-035",
@@ -1312,7 +1370,15 @@
    "takeaway": "For fecal incontinence from a cognitive cause, use scheduled toileting after meals rather than sphincter exercises.",
    "hintContent": "Identify which part of bowel control this resident has lost.",
    "hintStrategy": "Choose the intervention that targets the cause named in the stem, not a general intervention for the symptom.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fecal-incontinence|Common traps",
+    "fecal-incontinence|What does daily care look like?"
+   ],
+   "hl": [
+    "Dementia with normal tone needs scheduled toileting, not sphincter exercises.",
+    "often 20–30 minutes after a meal, to use the gastrocolic reflex."
+   ]
   },
   {
    "id": "m5-x3-036",
@@ -1755,7 +1821,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Fecal Incontinence & the Bowel Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
@@ -1794,7 +1860,7 @@
    "priority": true,
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Exemplar: Bowel Incontinence, Constipation & Impaction · Fecal Incontinence & the Bowel Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",

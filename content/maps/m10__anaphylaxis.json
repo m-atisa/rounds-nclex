@@ -1,0 +1,90 @@
+{
+ "center": "Anaphylaxis: epinephrine first, fast",
+ "note": "A whole-body allergic reaction that can kill within minutes.",
+ "branches": [
+  {
+   "title": "What happens",
+   "link": "is caused by",
+   "kind": "cause",
+   "points": [
+    "First exposure: body makes IgE; no symptoms",
+    "Next exposure: mast cells release everything",
+    "Vessels widen and leak: BP falls, throat swells",
+    "Airways tighten: wheezing"
+   ]
+  },
+  {
+   "title": "Triggers",
+   "link": "is set off by",
+   "kind": "cause",
+   "points": [
+    "Foods: peanuts, shellfish, milk, eggs",
+    "Stings: bees, wasps, yellow jackets",
+    "Drugs: penicillins, NSAIDs, anesthetics",
+    "Latex; also check the same drug class"
+   ]
+  },
+  {
+   "title": "Recognize it",
+   "link": "is spotted by",
+   "kind": "sign",
+   "points": [
+    "Two or more body systems, suddenly, after a trigger",
+    "Airway trouble or low BP alone is enough",
+    "Hoarse voice, tight throat, noisy breathing, wheezing",
+    "Hives may be absent"
+   ]
+  },
+  {
+   "title": "Act in order",
+   "link": "is treated by",
+   "kind": "action",
+   "points": [
+    "1. Stop the trigger; 2. call for help",
+    "3. Epinephrine IM, outer middle thigh",
+    "4. Low BP: flat, legs up. Breathing trouble: sit up",
+    "5. Oxygen, IV fluids, monitor; other drugs later"
+   ]
+  },
+  {
+   "title": "Is it working?",
+   "link": "is checked by",
+   "kind": "test",
+   "points": [
+    "Judge by BP and breathing, not hives",
+    "Still sick: repeat every 5 to 15 minutes",
+    "Can return hours later: observe 4 to 6 hours or more",
+    "Low BP: bedpan, never walk"
+   ]
+  },
+  {
+   "title": "Teach for home",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Avoid the trigger and read labels",
+    "Carry two auto-injectors on your body, not in a car",
+    "Use epinephrine first, then always call 911",
+    "Wear medical ID; see an allergist"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Do not wait for low BP or hives to act"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Leaky, wide vessels keep BP low until reversed"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Knowing the trigger is how the next one is prevented"
+  }
+ ],
+ "nclex": "Remove the cause, then give epinephrine. Any answer that waits, watches, stands the client up, or gives an antihistamine first is a trap."
+}

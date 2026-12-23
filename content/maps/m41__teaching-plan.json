@@ -1,0 +1,90 @@
+{
+ "center": "Teaching plan from need to proof",
+ "note": "Find the barrier first. Then teach, check, and reteach a new way.",
+ "branches": [
+  {
+   "title": "Assess the learning need",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "What does the client know and believe?",
+    "Can they see, hear, grip, and remember?",
+    "What language do they prefer?",
+    "Home, support, supplies, and money"
+   ]
+  },
+  {
+   "title": "Ready to learn?",
+   "link": "depends on",
+   "kind": "sign",
+   "points": [
+    "Motivated means wanting to learn",
+    "Ready means able to learn now",
+    "Pain, nausea, fear, or fatigue block learning",
+    "Treat the symptom, then teach"
+   ]
+  },
+  {
+   "title": "Set a goal you can see",
+   "link": "is aimed by",
+   "kind": "concept",
+   "points": [
+    "Client will show, name, or describe",
+    "Say when it will be checked",
+    "“Understand” cannot be measured",
+    "Physical limit: adapt or train a caregiver"
+   ]
+  },
+  {
+   "title": "Teach and check",
+   "link": "is carried out by",
+   "kind": "action",
+   "points": [
+    "Plain language for everyone, small chunks",
+    "Teach-back: “Did I explain this clearly?”",
+    "Return demonstration for a skill",
+    "Error: reteach that gap a different way"
+   ]
+  },
+  {
+   "title": "Plan not followed? Ask why",
+   "link": "is repaired by",
+   "kind": "teach",
+   "points": [
+    "Cost, side effects, beliefs, or confusion",
+    "Do not label the client noncompliant",
+    "Match the help to the barrier",
+    "Use a qualified interpreter, not family"
+   ]
+  },
+  {
+   "title": "Stop and speak up",
+   "link": "is unsafe when",
+   "kind": "danger",
+   "points": [
+    "New confusion or hard to wake: assess now",
+    "Essential skill not shown before discharge",
+    "No safe way to store supplies",
+    "Client says a dangerous plan in teach-back"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "The barrier decides the action"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Sudden change is an emergency, not poor readiness"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Check the exact action the goal names"
+  }
+ ],
+ "nclex": "Ask first: is this really a knowledge gap? If it is pain, cost, hearing, or a side effect, more teaching is the wrong answer."
+}

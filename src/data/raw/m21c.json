@@ -152,7 +152,15 @@
    ],
    "rationale": "Aging reduces sebaceous (oil) glands, so older skin is dry and itchy, and scratching can break the barrier. Hot water, deodorant soap, and daily bathing all strip the remaining oils. The slides recommend bathing older adults every other day with lukewarm water and a mild or liquid cleanser, patting dry, and moisturizing right after the bath.",
    "takeaway": "Older adults: bathe every other day, lukewarm water, mild cleanser, moisturize.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-skin|How do you protect fragile older skin?",
+    "diagnostics-labs-nutrition|How should clients bathe and care for skin?"
+   ],
+   "hl": [
+    "Bathe every other day in lukewarm water with a mild, fragrance-free cleanser.",
+    "Moisturize right after bathing while skin is still damp."
+   ]
   },
   {
    "id": "m21c-004",
@@ -742,7 +750,15 @@
     "Incorrect. The scabicide is applied from the neck to the toes, not only to visible burrows."
    ],
    "rationale": "Scabies mites spread through prolonged skin contact and sometimes linens. The response is contact precautions, simultaneous treatment of the resident and all close contacts, even those without symptoms, whole-body application of the scabicide, and hot laundering or bagging of items. Itching may persist for weeks after cure.",
-   "takeaway": "Scabies: treat everyone at once, neck to toes, hot wash or bag, and expect lingering itch."
+   "takeaway": "Scabies: treat everyone at once, neck to toes, hot wash or bag, and expect lingering itch.",
+   "guide": [
+    "infectious-skin-disorders|How do you manage scabies?"
+   ],
+   "hl": [
+    "Start contact precautions, treat everyone at the same time from neck to toes, and expect itching to linger.",
+    "Hot-wash and dry recent bedding, clothes, and towels, or seal them in a bag for several days.",
+    "Stop contact precautions 24 hours after effective treatment, per policy. Do not wait for the itching to stop."
+   ]
   },
   {
    "id": "m21c-022",
@@ -996,7 +1012,7 @@
     "skin-therapies-pharm"
    ],
    "ref": "Module 21 · Tissue Integrity · Inflammatory Disorders & Allergy",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",

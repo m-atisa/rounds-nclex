@@ -147,13 +147,13 @@
        ],
        [
         "Local redness, heat, swelling, pain",
-        "Local immune response",
+        "Local immune response. Red streaks, fever, or chills mean it is spreading",
         "Treat the cause; drainage if ordered; mark the edges"
        ],
        [
         "Burning on urination (dysuria)",
         "Urinary tract irritation",
-        "Urine culture, then antibiotics; fluids; pain relief"
+        "Urine culture, then antibiotics; fluids; pain relief. Report fever, chills, or flank pain"
        ],
        [
         "Cough and congestion",
@@ -219,7 +219,7 @@
        ],
        [
         "Low neutrophils (neutropenia)",
-        "High infection risk; fever may be the only sign"
+        "High infection risk; fever may be the only sign. One reading of 38.3°C (100.9°F) is an emergency: call now, cultures, antibiotics within 1 hour"
        ],
        [
         "High ESR or C-reactive protein",
@@ -229,10 +229,10 @@
      },
      "bullets": [
       "<b>Cultures first:</b> collect blood, urine, sputum, or wound cultures before the first antibiotic. Antibiotics can hide the germ.",
-      "<b>Blood cultures:</b> usually two sets from two different sites, with strict aseptic technique.",
+      "<b>Blood cultures:</b> usually two sets from two different sites, with strict aseptic technique. Let the antiseptic dry, stay away from a running IV, and do not wait for a fever spike.",
       "<b>No long delay:</b> in septic shock, do not hold the antibiotic for a hard culture draw. Give it and tell the provider.",
       "<b>Sensitivity results</b> in 1 to 3 days show which drugs work, so therapy can be narrowed.",
-      "<b>Lactate</b> above 2 mmol/L suggests poor perfusion."
+      "<b>Lactate</b> above 2 mmol/L suggests poor perfusion, even when BP looks fine. At 4 or more, risk is high."
      ]
     },
     {
@@ -295,27 +295,27 @@
      "heading": "First-hour sepsis care: what the nurse does",
      "keyIdea": "Escalate fast, then help the team draw cultures and lactate, give antibiotics within an hour, give fluids for hypoperfusion, and reassess often.",
      "source": "Module 9 study guide §4 (therapies) and §5 (sepsis), pp. 591–600; Surviving Sepsis Campaign 2026 adult guidelines and CDC Hospital Sepsis Program Core Elements (current standard)",
-     "body": "<p>Time matters. For probable sepsis, or for septic shock even if only possible, the 2026 Surviving Sepsis guidelines call for antibiotics right away, ideally within 1 hour. If sepsis is only possible and there is no shock, the team may take a short time to look for the cause. If concern remains, antibiotics should start within 3 hours.</p><p>Most hospitals have a sepsis protocol and a rapid response team. CDC asks every hospital to run a sepsis program. Know your unit’s protocol.</p><p><b>Watch for fluid overload</b>, especially in heart or kidney failure. New crackles, a falling SpO2, or more shortness of breath mean stop the bolus and call the provider. For adults 65 and older in septic shock, the 2026 guidelines suggest a MAP target of 60 to 65.</p><p><b>North Carolina practice note:</b> a Nurse Aide I may measure vital signs (NCBON task list). The RN still assesses, interprets, and acts. Tell the aide exactly which values to report at once.</p>",
+     "body": "<p>Time matters. For probable sepsis, or for septic shock even if only possible, the 2026 Surviving Sepsis guidelines call for antibiotics right away, ideally within 1 hour. If sepsis is only possible and there is no shock, the team may take a short time to look for the cause. If concern remains, antibiotics should start within 3 hours.</p><p>Most hospitals have a sepsis protocol and a rapid response team. CDC asks every hospital to run a sepsis program. Know your unit’s protocol.</p><p><b>Watch for fluid overload</b>, especially in heart or kidney failure. New crackles, a falling SpO2, or more shortness of breath mean stop the bolus, sit the client upright, give oxygen, and call the provider. For adults 65 and older in septic shock, the 2026 guidelines suggest a MAP target of 60 to 65.</p><p><b>North Carolina practice note:</b> a Nurse Aide I may measure vital signs (NCBON task list). The RN still assesses, interprets, and acts. Tell the aide exactly which values to report at once.</p>",
      "steps": [
-      "Recognize and escalate. Call the provider or rapid response team per policy, using SBAR.",
+      "Recognize and escalate. Call the provider or rapid response team per policy, using SBAR. Say the situation first: who, what changed, and “I am worried about sepsis.”",
       "Support breathing. Raise the head of the bed and give oxygen as ordered.",
       "Draw lactate and two sets of blood cultures, ideally before the antibiotic.",
       "Give the broad-spectrum antibiotic as soon as it is ordered.",
       "For low blood pressure or high lactate, give crystalloid as ordered, often 30 mL/kg within 3 hours. Balanced fluids, such as lactated Ringer’s, are preferred.",
       "Reassess after each bolus: BP, MAP, heart rate, mental status, capillary refill, urine output, and lung sounds.",
-      "If MAP stays below 65, expect norepinephrine. It may start in a peripheral IV. Check the site often for leaking.",
-      "Repeat lactate if the first one was high. Track intake and output."
+      "If MAP stays below 65, expect norepinephrine. It may start in a peripheral IV. Use an IV pump and check the site often for leaking.",
+      "Repeat lactate if the first one was high. Good signs: MAP 65 or more, urine at least 0.5 mL/kg/hr, clear thinking, and falling lactate."
      ]
     },
     {
      "heading": "Complications, resistance, and prevention across the lifespan",
      "keyIdea": "Infection can leave lasting harm, from kidney and heart damage to resistant germs; prevention rests on vaccines, wise antibiotic use, and early care.",
      "source": "Module 9 study guide §5 (post-infectious sequelae; emerging and resistant pathogens), pp. 591–600; health promotion, immunization, and post-sepsis care added for the NCLEX",
-     "body": "<p><b>After the infection:</b> long or severe infection breaks down muscle for energy, called <b>catabolic muscle wasting</b>. Clients need protein, calories, and early mobility. Some infections leave immune complexes that inflame blood vessels (vasculitis) or the kidneys. About 10 days after strep throat, or up to 3 weeks after a strep skin infection, a child may develop <b>glomerulonephritis</b>: dark urine, puffy eyes, and high blood pressure. Untreated strep throat can also cause rheumatic fever, which can scar heart valves.</p><p>Infections are also suspected triggers of some autoimmune diseases, such as type 1 diabetes and celiac disease, in people at genetic risk.</p><p><b>Resistance:</b> antibiotic misuse breeds resistant germs, such as MRSA and multidrug-resistant TB. Implanted devices, such as artificial joints, catheters, and heart valves, give germs a surface to cling to. Device infections are hard to cure.</p><p><b>Sepsis survivors</b> may have fatigue, weakness, poor sleep, memory problems, anxiety, or depression for months. This is <b>post-sepsis syndrome</b>. They also face a higher risk of another infection.</p>",
+     "body": "<p><b>After the infection:</b> long or severe infection breaks down muscle for energy, called <b>catabolic muscle wasting</b>. Clients need protein, calories, and early mobility. Some infections leave immune complexes that inflame blood vessels (vasculitis) or the kidneys. About 10 days after strep throat, or up to 3 weeks after a strep skin infection, a child may develop <b>glomerulonephritis</b>: dark urine, puffy eyes, and high blood pressure. Untreated strep throat can also cause rheumatic fever, which can scar heart valves.</p><p>Infections are also suspected triggers of some autoimmune diseases, such as type 1 diabetes and celiac disease, in people at genetic risk.</p><p><b>Resistance:</b> antibiotic misuse breeds resistant germs, such as MRSA and multidrug-resistant TB. Implanted devices, such as artificial joints, catheters, and heart valves, give germs a surface to cling to. Device infections are hard to cure. New pain, warmth, or fever, even months later, needs evaluation that day.</p><p><b>Sepsis survivors</b> may have fatigue, weakness, poor sleep, memory problems, anxiety, or depression for months. This is <b>post-sepsis syndrome</b>. They also face a higher risk of another infection.</p>",
      "bullets": [
       "<b>Vaccines:</b> check the record at every visit and follow the current CDC schedule. Falling vaccine rates let measles, pertussis, and even polio return.",
       "<b>Vaccine hesitancy:</b> listen, ask about specific worries, and give clear facts. Respect the choice and keep the door open.",
-      "<b>Antibiotics:</b> take exactly as prescribed. Do not save, share, or ask for them for colds or flu.",
+      "<b>Antibiotics:</b> take exactly as prescribed. Do not save, share, or ask for them for colds or flu. Report watery diarrhea.",
       "<b>Act fast:</b> teach families the signs of sepsis and to ask, “Could this be sepsis?”"
      ]
     },

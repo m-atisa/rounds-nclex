@@ -1,0 +1,36 @@
+[
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "An abnormally slow breathing rate. Too little oxygen",
+  "replace": "Breathing too slowly or too shallowly. Too little oxygen",
+  "why": "Shallow breathing also causes hypoventilation; questions x1-047 and x1-056 rely on it."
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "Abnormally slow rate. Too little O₂",
+  "replace": "Breathing too slowly or too shallowly. Too little O₂",
+  "why": "Same fix in the table."
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "Rule out low oxygen first.",
+  "replace": "Rule out low oxygen first. Do not use a paper bag. If the cause is asthma or a clot, rebreathing air lowers oxygen even more.",
+  "why": "Question x1-053 tests this danger and no part taught it."
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "give oxygen as ordered and notify the provider. Hold further opioid doses until reassessed.",
+  "replace": "give oxygen and naloxone as ordered or per protocol, and notify the provider. Hold further opioid doses until reassessed.",
+  "why": "Reversal drug was missing from the opioid case."
+ },
+ {
+  "id": "m15-x1-053",
+  "set": {
+   "hl": [
+    "Never assume fast breathing is just anxiety. Rule out low oxygen first.",
+    "Do not use a paper bag."
+   ]
+  },
+  "why": "Highlights the deciding lines."
+ }
+]

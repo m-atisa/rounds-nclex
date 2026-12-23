@@ -1,0 +1,84 @@
+{
+ "center": "Asthma, COPD, and pneumonia",
+ "note": "Three threats to oxygen. For each one, ask: is this client tiring out?",
+ "branches": [
+  {
+   "title": "Asthma",
+   "link": "narrows airways in",
+   "kind": "concept",
+   "points": [
+    "Reversible spasm, swelling, and mucus trap air",
+    "Narrow lower airways: wheezes in all fields; long breath out",
+    "Triggers: smoke, pollen, respiratory infection"
+   ]
+  },
+  {
+   "title": "COPD",
+   "link": "permanently damages in",
+   "kind": "concept",
+   "points": [
+    "Keeps carbon dioxide; oxygen goal usually 88–92%",
+    "Barrel chest and clubbing are baseline",
+    "Flare: worse than usual, green sputum, more rescue use"
+   ]
+  },
+  {
+   "title": "Pneumonia",
+   "link": "fills alveoli in",
+   "kind": "concept",
+   "points": [
+    "Crackles over one lobe, fever, colored sputum",
+    "Older adult: confusion, maybe no fever",
+    "Dysphagia, stroke, or reflux raises aspiration risk"
+   ]
+  },
+  {
+   "title": "Acute asthma steps",
+   "link": "is treated by",
+   "kind": "action",
+   "points": [
+    "Sit up, oxygen, albuterol, steroid, reassess",
+    "Never sedate; restlessness means low oxygen",
+    "Louder wheeze with better speech means improvement"
+   ]
+  },
+  {
+   "title": "Pneumonia and COPD care",
+   "link": "is managed with",
+   "kind": "action",
+   "points": [
+    "Cultures first, then antibiotics without delay",
+    "Head up 30° or more; swallow screen first",
+    "COPD: pursed-lip breathing, paced activity, lower excess oxygen"
+   ]
+  },
+  {
+   "title": "Failure signs and zones",
+   "link": "turns deadly when",
+   "kind": "danger",
+   "points": [
+    "Silent chest, drowsy, slowing breaths: call rapid response",
+    "Normal or rising CO₂ while breathing fast means tiring",
+    "Peak flow: green 80%, yellow 50–79%, red under 50%"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "tired muscles let carbon dioxide rise"
+  },
+  {
+   "from": 2,
+   "to": 0,
+   "label": "infection can trigger an asthma flare"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "too much oxygen can make a retainer drowsy"
+  }
+ ],
+ "nclex": "The quiet, sleepy client is sicker than the loud, wheezing one. See that client first and call for help."
+}

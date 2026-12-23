@@ -195,7 +195,11 @@
      "check": {
       "q": "A client says, “I’m scared of the MRI tube. I hate tight spaces.” Is this fear or anxiety?",
       "a": "Fear. The client names a specific source. Ask what worries them most, explain what to expect, and tell the provider if the fear could stop the test."
-     }
+     },
+     "bullets": [
+      "<b>Client names a fear?</b> First ask which part worries them most. Teaching, breathing, or medicine comes after you know.",
+      "<b>A good sign:</b> vague dread or denial becomes a named fear, and the client asks to learn."
+     ]
     },
     {
      "heading": "Severe anxiety and panic: stay, simplify, keep safe",
@@ -214,7 +218,11 @@
      "check": {
       "q": "A client on day 1 after hip surgery suddenly gasps, “I can’t breathe, I’m dying!” What do you do first?",
       "a": "Stay and assess: vital signs, oxygen saturation, and lung sounds. Sudden distress after surgery may be a blood clot in the lung, not panic. Get help and notify the provider."
-     }
+     },
+     "bullets": [
+      "<b>Ready to learn?</b> The client asks a focused question and repeats a step correctly. A slower pulse or “I’m fine” is weaker proof.",
+      "<b>Too anxious for discharge teaching?</b> Pause, stay, and lower the anxiety. Then teach with teach-back."
+     ]
     },
     {
      "heading": "Anger: from displeasure to violence",
@@ -252,7 +260,8 @@
      },
      "bullets": [
       "<b>Early cues:</b> a rising voice, pacing, clenched fists, staring, a tense jaw, and swearing.",
-      "<b>Risk factors:</b> past violence (the strongest predictor), intoxication or withdrawal, confusion, pain, long waits, and feeling ignored."
+      "<b>Risk factors:</b> past violence (the strongest predictor), intoxication or withdrawal, confusion, pain, long waits, and feeling ignored.",
+      "<b>The goal is safe expression, not zero anger.</b> Success sounds like, “When I start to get mad, I tell staff and we talk.”"
      ],
      "check": {
       "q": "A client whose discharge was delayed glares and says, “You people are useless.” Which stage is this?",
@@ -276,7 +285,11 @@
      "check": {
       "q": "A client is shouting and pacing near the nurses’ station with clenched fists. What do you do first?",
       "a": "Make it safe: keep your distance and an exit, move others away, and call for help. Then speak calmly, name his anger, and set limits."
-     }
+     },
+     "bullets": [
+      "<b>Once a client throws objects or threatens someone,</b> call the crisis team and move others away. Talking alone is no longer enough.",
+      "<b>Sending an aide to a client who was violent?</b> Tell them the warning signs. If they appear, the aide steps out and reports at once."
+     ]
     },
     {
      "heading": "Depression: when stress wears a person down",
@@ -396,7 +409,11 @@
      "check": {
       "q": "A client who failed a pre-employment drug screen says, “I didn’t want that job anyway. The hours were terrible.” Which defense is this?",
       "a": "Rationalization: a good-sounding reason that covers the real one. Do not argue. Explore how the client feels about the result and about substance use."
-     }
+     },
+     "bullets": [
+      "<b>No memory after a crash?</b> Check level of consciousness and pupils first. It may be a head injury, not repression.",
+      "<b>A tidy reason for stopping a medicine?</b> Ask how the client decided before you teach. Cost, side effects, or fear may be the real reason."
+     ]
     },
     {
      "heading": "Defenses that redirect feelings",
@@ -441,7 +458,11 @@
      "check": {
       "q": "After a tense phone call with his boss, a client snaps at the nurse about cold coffee. Which defense is this?",
       "a": "Displacement. His anger at the boss lands on a safer target. Stay calm, do not take it personally, and invite him to talk about the call."
-     }
+     },
+     "bullets": [
+      "<b>Punching walls at home is a warning sign</b> for partner violence. Ask the partner in private about safety, threats, and harm.",
+      "<b>Snapped at staff, no threats?</b> Name the feeling and ask about the real cause. If it continues, set a calm limit."
+     ]
     },
     {
      "heading": "Defenses that borrow or rebuild strength",
@@ -506,7 +527,10 @@
      "check": {
       "q": "A client 1 day after a heart attack says, “It was just indigestion. I’ll be back at work Monday.” What is your best response?",
       "a": "Do not argue or label it denial. Say, “Tell me what you understand about what happened.” Then give small, honest pieces of information, and make sure he follows his medicines and activity limits."
-     }
+     },
+     "bullets": [
+      "<b>Denial during an emergency,</b> such as “just indigestion” with crushing chest pain: acknowledge the wish to leave and get the ECG now."
+     ]
     },
     {
      "heading": "Common traps: look-alikes to tell apart",

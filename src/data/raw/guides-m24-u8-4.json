@@ -260,7 +260,8 @@
       "Use an accompanying <b>adult</b> only in an emergency, or when the client asks for that adult in private. The request goes through a qualified interpreter, with the adult out of the room. The adult must agree, and it must fit the case. Document it.",
       "Bilingual staff may interpret only if they are qualified.",
       "Deaf and hard-of-hearing clients have a right to a qualified sign language interpreter under the Americans with Disabilities Act (ADA).",
-      "<b>North Carolina practice note:</b> anyone paid to interpret for deaf or hard-of-hearing people must hold a state license (G.S. Chapter 90D), except in an emergency until a licensed interpreter arrives. The federal rules apply in NC too. Document every interpreted talk."
+      "<b>North Carolina practice note:</b> anyone paid to interpret for deaf or hard-of-hearing people must hold a state license (G.S. Chapter 90D), except in an emergency until a licensed interpreter arrives. The federal rules apply in NC too. Document every interpreted talk.",
+      "<b>Emergency:</b> treat first. An adult relative may help briefly while you connect a phone or video interpreter. Then switch to the interpreter, who confirms what was said."
      ],
      "check": {
       "q": "A client’s 12-year-old daughter offers to interpret her mother’s biopsy results. What do you do?",
@@ -286,7 +287,10 @@
      "check": {
       "q": "During teaching, the client talks for two minutes. The interpreter says only, “She says okay.” What should you do?",
       "a": "Ask the interpreter to share everything the client said. Then use teach-back. Key details or questions may have been lost."
-     }
+     },
+     "bullets": [
+      "<b>Written instructions:</b> use a version prepared by a qualified translator. Do not hand out text from a translation app unless a qualified translator has checked it."
+     ]
     },
     {
      "heading": "Assessment: ask, don’t assume",
@@ -299,7 +303,9 @@
       "Beliefs and practices at specific times, such as prayer times or holy days",
       "Health beliefs: what the client thinks causes illness and what helps",
       "Preferences for care, such as the gender of caregivers",
-      "Language: preferred language, reading ability, and need for an interpreter"
+      "Language: preferred language, reading ability, and need for an interpreter",
+      "<b>Ginkgo and warfarin:</b> ginkgo may raise bleeding risk. If the INR is high or there are new bruises, check for other bleeding and report both facts.",
+      "<b>A remedy that replaced insulin is an emergency.</b> High glucose with nausea and thirst may mean diabetic ketoacidosis (DKA). Assess and call the provider now. Talk about the remedy later."
      ],
      "example": "<p><b>Minimal cultural assessment questions</b> from your study guide:</p><ul><li>What languages do you speak? How long, and where, have you lived here?</li><li>Tell me about the problem that brings you here. What do you think caused it? When and why did it start?</li><li>What does it do to you? How bad is it? What makes it better or worse?</li><li>What treatment do you think you need?</li><li>Are there religious practices we should know about?</li><li>Who is your family? Who usually makes decisions? Who can you go to for help?</li></ul>",
      "check": {
@@ -355,7 +361,9 @@
       "The client says cultural needs were met.",
       "The client explains the diagnosis and treatment plan in their own words.",
       "The client works with the team when using complementary therapies.",
-      "The client meets nutritional needs."
+      "The client meets nutritional needs.",
+      "<b>Sudden shortness of breath and chest pain after days in bed</b> may be a clot in the lung. Raise the head of the bed, give oxygen, and call the rapid response team. Explore beliefs about rest once the client is stable.",
+      "<b>A new mother who avoids bathing:</b> ask what care she will accept. Warm-water perineal care and frequent pad changes meet the safety need without a shower."
      ],
      "example": "<p><b>Open questions for the first talk</b> (study guide), to ease anxiety:</p><ul><li>“You said this is your first time in the hospital. What could I do to make you more comfortable?”</li><li>“Are there comfort foods you like to eat when you’re sick?”</li><li>“Are there cultural or religious practices you’d like to keep while you’re here?”</li><li>“What concerns do you have about your hospital stay?”</li></ul>",
      "check": {

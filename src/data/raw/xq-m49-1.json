@@ -63,7 +63,10 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "New restlessness or confusion is a symptom. Check oxygen level, pain, and need to toilet before anyone reaches for a restraint."
+   ]
   },
   {
    "id": "m49-x1-003",
@@ -187,7 +190,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Lock screens, never share passwords, and never discuss clients in public or online."
+   ]
   },
   {
    "id": "m49-x1-007",
@@ -220,7 +226,10 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Check capacity. Confusion, intoxication, or psychosis changes things; follow policy."
+   ]
   },
   {
    "id": "m49-x1-008",
@@ -251,7 +260,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?",
+    "privacy-confidentiality|Confidentiality in three actions"
+   ],
+   "hl": [
+    "never discuss clients in public or online",
+    "See or share health information only when your job needs it"
+   ]
   },
   {
    "id": "m49-x1-009",
@@ -437,7 +454,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?",
+    "privacy-confidentiality|The Privacy Rule and Security Rule"
+   ],
+   "hl": [
+    "Clients may see and get copies of their own record."
+   ]
   },
   {
    "id": "m49-x1-015",
@@ -713,7 +737,11 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "It is the federal minimum. A stricter state law or policy wins.",
+    "A job description or policy can narrow it, never widen it."
+   ]
   },
   {
    "id": "m49-x1-023",
@@ -932,7 +960,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -1157,7 +1185,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them"
+   ],
+   "hl": [
+    "If a drug or infusion is causing the harm, stop it first and keep the IV open."
+   ]
   },
   {
    "id": "m49-x1-034",
@@ -1285,7 +1319,11 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Hold it and clarify. Never change the dose yourself.",
+    "go up the chain of command: charge nurse, supervisor, then medical director or rapid response"
+   ]
   },
   {
    "id": "m49-x1-037",
@@ -1367,7 +1405,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Box 49.1: four ways nurses are negligent"
+   ],
+   "hl": [
+    "Supervise: not monitoring supervised staff closely enough.",
+    "Knows the aide’s skills and follows up"
+   ]
   },
   {
    "id": "m49-x1-038",
@@ -1398,7 +1443,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Negligence vs. malpractice: whose standard?"
+   ],
+   "hl": [
+    "Floated or given a task you are not trained to do? Tell the charge nurse."
+   ]
   },
   {
    "id": "m49-x1-039",
@@ -1460,7 +1511,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|What must be proven? The six elements"
+   ],
+   "hl": [
+    "Duty ends only when you hand off to another qualified nurse. Leaving before that is abandonment."
+   ]
   },
   {
    "id": "m49-x1-041",
@@ -1491,7 +1548,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them"
+   ],
+   "hl": [
+    "Telephone order: write it down, read it back, and get the prescriber to confirm."
+   ]
   },
   {
    "id": "m49-x1-042",
@@ -1584,7 +1647,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A nurse who seems impaired: remove the nurse from client care first."
+   ]
   },
   {
    "id": "m49-x1-045",
@@ -1615,7 +1681,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Documentation and liability insurance"
+   ],
+   "hl": [
+    "Chart the real time care was given."
+   ]
   },
   {
    "id": "m49-x1-046",
@@ -1646,7 +1718,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Documentation and liability insurance"
+   ],
+   "hl": [
+    "If you forgot to chart, add a late entry. Label it with the current time and the time the care happened."
+   ]
   },
   {
    "id": "m49-x1-047",
@@ -1737,7 +1815,11 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "The injury resulted directly from the breach.",
+    "Malpractice needs all six elements."
+   ]
   },
   {
    "id": "m49-x1-050",
@@ -1889,7 +1971,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -2213,7 +2295,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -2497,7 +2579,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Consent can be withdrawn anytime.",
+    "If it is, stop, notify the provider, and document."
+   ]
   },
   {
    "id": "m49-x1-071",
@@ -2717,7 +2803,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "consent-laws-lifespan|Reporting abuse and keeping teen confidences"
+   ],
+   "hl": [
+    "Loop or belt marks",
+    "Telling a supervisor may not meet your legal duty.",
+    "Report promptly; don’t wait for proof."
+   ]
   },
   {
    "id": "m49-x1-076",
@@ -2778,7 +2872,10 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Emancipation: no longer under parents’ control and managing own money, such as married or in the military."
+   ]
   },
   {
    "id": "m49-x1-078",
@@ -2839,7 +2936,11 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A health care agent steps in only when the client cannot decide.",
+    "A client with early Alzheimer disease can explain why she needs cataract surgery"
+   ]
   },
   {
    "id": "m49-x1-080",
@@ -2869,7 +2970,10 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "A named agent comes before a spouse or other relatives."
+   ]
   },
   {
    "id": "m49-x1-081",
@@ -2992,7 +3096,10 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Life-saving care goes ahead while staff keep trying to reach the parent. A coach or teacher cannot sign."
+   ]
   },
   {
    "id": "m49-x1-085",
@@ -3059,7 +3166,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3097,7 +3204,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3136,7 +3243,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "Loop or belt marks, stocking-shaped burns, injuries in different stages of healing",
+    "Spot injuries that don’t fit the story or development.",
+    "Bruising indicates physical abuse."
+   ]
   },
   {
    "id": "m49-x1-089",
@@ -3446,7 +3558,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },

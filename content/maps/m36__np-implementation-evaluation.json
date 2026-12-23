@@ -1,0 +1,86 @@
+{
+ "center": "Implementing and evaluating care",
+ "note": "Do the right action safely, then judge the client response, not the task.",
+ "branches": [
+  {
+   "title": "Who may start it?",
+   "link": "sorts actions by",
+   "kind": "concept",
+   "points": [
+    "Independent: assess, teach, turn, comfort.",
+    "Dependent: needs an order or protocol, such as giving drugs.",
+    "Collaborative: shared with therapy, diet, or other team members."
+   ]
+  },
+  {
+   "title": "Choose and write",
+   "link": "uses",
+   "kind": "action",
+   "points": [
+    "Safe, realistic, evidence-based, fits the client's beliefs.",
+    "State what, how much, how often, and when.",
+    "Aim at the cause of the problem."
+   ]
+  },
+  {
+   "title": "Carry it out",
+   "link": "follows the order",
+   "kind": "action",
+   "points": [
+    "Recheck the client. Still needed? Still safe?",
+    "Get help or a lift before you start.",
+    "Do it, delegate what is suitable, then document.",
+    "Client refuses: find out why first."
+   ]
+  },
+  {
+   "title": "Delegate safely",
+   "link": "may involve",
+   "kind": "teach",
+   "points": [
+    "Give the task, never your accountability.",
+    "Stable client, trained person, clear directions, then follow up.",
+    "Keep assessment, teaching, judgment, and evaluation with the nurse."
+   ]
+  },
+  {
+   "title": "Evaluate the goal",
+   "link": "ends with",
+   "kind": "test",
+   "points": [
+    "Met, partly met, or not met by the set time.",
+    "Write date, time, conclusion, and client data.",
+    "No problem yet does not mean no risk.",
+    "Not met: review data, goal, actions, and timing."
+   ]
+  },
+  {
+   "title": "Stop and act",
+   "link": "must stop when",
+   "kind": "danger",
+   "points": [
+    "New chest tightness, dizziness, or a swollen, painful calf.",
+    "Unsafe order: hold it and call the prescriber.",
+    "Never chart care before you give it."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 5,
+   "label": "The recheck catches changes before harm"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "A task can move; judging the outcome cannot"
+  },
+  {
+   "from": 4,
+   "to": 1,
+   "label": "Find the weak link before choosing new actions"
+  }
+ ],
+ "nclex": "Good evaluation shows what the client did, using the same measure as the goal. \"Done as ordered\" is never proof."
+}

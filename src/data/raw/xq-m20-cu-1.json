@@ -166,7 +166,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|Newborns: why they chill fast and how they warm"
+   ],
+   "hl": [
+    "axillary temperature is 36.5–37.5°C, breathing is 30–60 a minute, and glucose is in the goal range."
+   ]
   },
   {
    "id": "m20-tl-006",
@@ -341,7 +347,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "thermo-lifespan|Fever teaching: treat comfort, not the number"
+   ],
+   "hl": [
+    "dosed by weight with the device that comes with it.",
+    "No ibuprofen under 6 months",
+    "No cough and cold products",
+    "No aspirin"
+   ]
   },
   {
    "id": "m20-tl-011",
@@ -374,7 +389,14 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|Fever teaching: treat comfort, not the number"
+   ],
+   "hl": [
+    "Never give a dose early, even if the fever is still there.",
+    "Let a sleeping, comfortable child rest."
+   ]
   },
   {
    "id": "m20-tl-012",
@@ -436,7 +458,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|Febrile seizures: frightening, usually harmless"
+   ],
+   "hl": [
+    "Focal (one side or one part)",
+    "Under 15 minutes",
+    "Once in 24 hours"
+   ]
   },
   {
    "id": "m20-tl-014",
@@ -504,7 +534,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|Febrile seizures: frightening, usually harmless"
+   ],
+   "hl": [
+    "Simple febrile seizures do not cause brain damage.",
+    "rises only slightly after a simple febrile seizure. Daily seizure medicine is not advised."
+   ]
   },
   {
    "id": "m20-tl-016",
@@ -573,7 +610,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "thermo-lifespan|Febrile seizures: frightening, usually harmless",
+    "thermo-lifespan|Fever teaching: treat comfort, not the number"
+   ],
+   "hl": [
+    "suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
+    "weight-based medicines"
+   ]
   },
   {
    "id": "m20-tl-018",
@@ -604,7 +649,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|Febrile seizures: frightening, usually harmless"
+   ],
+   "hl": [
+    "parents, the school nurse, the teacher or child care staff, and the provider."
+   ]
   },
   {
    "id": "m20-tl-019",
@@ -734,7 +785,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "bestAnswer": true
   },
@@ -765,7 +816,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -962,7 +1013,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -1074,7 +1125,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "thermo-lifespan|Hypothermia rescue: stages, labs, and CPR"
+   ],
+   "hl": [
+    "Acidosis and ventilation",
+    "Potassium shifts, kidney injury",
+    "Cold slows clotting, even when results look normal",
+    "Rhabdomyolysis; watch for dark urine",
+    "Cardiac injury; slow rhythms"
+   ]
   },
   {
    "id": "m20-tl-033",
@@ -1105,7 +1166,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -1138,7 +1199,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|Hypothermia rescue: stages, labs, and CPR"
+   ],
+   "hl": [
+    "give IV fluids as ordered and track urine every hour."
+   ]
   },
   {
    "id": "m20-tl-035",
@@ -1280,7 +1347,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-lifespan|ADPIE for hyperthermia and hypothermia"
+   ],
+   "hl": [
+    "moist mouth, tears with crying, and enough urine. That is about 1 mL/kg/hr in a young child"
+   ]
   },
   {
    "id": "m20-tl-039",
@@ -1316,7 +1389,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "guide": [
+    "thermo-lifespan|Fever teaching: treat comfort, not the number"
+   ],
+   "hl": [
+    "Extra blankets trap heat.",
+    "many cold products contain acetaminophen, so doses can double up.",
+    "No cough and cold products"
+   ]
   },
   {
    "id": "m20-tl-040",
@@ -1352,7 +1433,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "thermo-lifespan|ADPIE for hyperthermia and hypothermia"
+   ],
+   "hl": [
+    "No shivering or goosebumps; normal core temperature, heart function, pulses, urine output; client explains prevention"
+   ]
   },
   {
    "id": "m20-tl-041",

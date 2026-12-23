@@ -1,0 +1,89 @@
+{
+ "center": "What helps healing and what drainage means",
+ "note": "Healing needs oxygen, food, and a clean wound. Drainage shows if it is on track.",
+ "branches": [
+  {
+   "title": "Food that builds tissue",
+   "link": "is built from",
+   "kind": "concept",
+   "points": [
+    "Protein, plus enough calories to spare it",
+    "Vitamin C for collagen; vitamin A for new skin",
+    "Iron carries oxygen; zinc and copper help build",
+    "Fluids, unless a limit is ordered"
+   ]
+  },
+  {
+   "title": "Habits and body size",
+   "link": "is changed by",
+   "kind": "cause",
+   "points": [
+    "Walking brings blood to the wound",
+    "Smoking and vaping narrow vessels",
+    "Low intake or weight loss: no building blocks",
+    "Obesity: poor blood supply, pull on the stitches"
+   ]
+  },
+  {
+   "title": "Medicines",
+   "link": "is slowed by",
+   "kind": "med",
+   "points": [
+    "Steroids block needed inflammation",
+    "Aspirin affects clotting and inflammation",
+    "Chemotherapy kills new cells",
+    "Long-term antibiotics: resistant infections"
+   ]
+  },
+  {
+   "title": "High blood glucose",
+   "link": "is also slowed by",
+   "kind": "cause",
+   "points": [
+    "Weakens white cells",
+    "Harms blood vessels over time",
+    "Check, treat as ordered, report lasting highs"
+   ]
+  },
+  {
+   "title": "Read the drainage",
+   "link": "is tracked by",
+   "kind": "sign",
+   "points": [
+    "Clear and watery: serous",
+    "Red: bloody; pale pink: serosanguineous",
+    "Thick, cloudy, colored: pus",
+    "Normal course: red, pink, clear, and less"
+   ]
+  },
+  {
+   "title": "Report now",
+   "link": "needs help for",
+   "kind": "danger",
+   "points": [
+    "Bright red returns with a fast pulse: press, call",
+    "Pus, odor, or fever: infection",
+    "Weight loss with low albumin: nutrition consult",
+    "Ask about aspirin before surgery; do not just stop it"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Drainage going backward is the warning"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "High glucose raises infection risk"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Poor intake leaves nothing to build with"
+  }
+ ],
+ "nclex": "For “greatest risk,” count stacked factors. High glucose, smoking, and poor intake together outrank one mild factor."
+}

@@ -1,0 +1,90 @@
+{
+ "center": "How we sense, and what breaks",
+ "note": "A stimulus must reach the brain and gain meaning.",
+ "branches": [
+  {
+   "title": "Sensory process",
+   "link": "works through",
+   "kind": "concept",
+   "points": [
+    "Stimulus, receptor, impulse, perception",
+    "Reception receives; perception gives meaning",
+    "Perception needs an alert brain",
+    "Adaptation: the brain tunes out constant input"
+   ]
+  },
+  {
+   "title": "Cranial nerves",
+   "link": "is tested by",
+   "kind": "test",
+   "points": [
+    "I smell, II sight, VIII hearing and balance",
+    "III, IV, VI move eyes; III also lid and pupil",
+    "V feels the face; VII moves it",
+    "IX, X swallow and gag; XI shrug; XII tongue"
+   ]
+  },
+  {
+   "title": "Deficit, deprivation, overload",
+   "link": "goes wrong as",
+   "kind": "concept",
+   "points": [
+    "Deficit: a damaged sense or nerve",
+    "Deprivation: too little or dull input",
+    "Overload: more input than the brain can handle",
+    "Quiet isolation room versus noisy ICU"
+   ]
+  },
+  {
+   "title": "Balance the input",
+   "link": "is helped by",
+   "kind": "action",
+   "points": [
+    "Overload: dim, quiet, cluster care, explain alarms",
+    "Deprivation: clock, daylight, music, visits",
+    "Meaningful input beats a TV left on",
+    "Glasses and hearing aids in and working"
+   ]
+  },
+  {
+   "title": "Do not miss",
+   "link": "can signal",
+   "kind": "danger",
+   "points": [
+    "Wet voice, weak gag, cough: keep NPO",
+    "New dilated pupil with droopy lid: report now",
+    "Sudden hallucinations: light, vital signs, oxygen",
+    "Marked taste or smell loss needs a workup"
+   ]
+  },
+  {
+   "title": "Teach for safety",
+   "link": "needs",
+   "kind": "teach",
+   "points": [
+    "Smell loss: smoke and gas detectors, dated food",
+    "Color blind: read labels, not colors",
+    "Numb feet: thermometer, daily look, shoes",
+    "Diabetes: dilated eye exam every year"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Too little: add meaning. Too much: subtract."
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Failed nerve tests reveal airway and brain danger"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "A break anywhere on the path changes perception"
+  }
+ ],
+ "nclex": "Before you call a client confused, fix the glasses, hearing aids, light, and noise. If a nerve finding threatens the airway, stop oral intake first."
+}

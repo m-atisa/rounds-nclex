@@ -1,0 +1,227 @@
+[
+ {
+  "lesson": "m10/nursing-interventions",
+  "append": {
+   "field": "steps",
+   "value": "If the area beyond the ice or wrap turns <b>pale, cool, numb, or tingly</b>, loosen the wrap and remove the ice first. Then reassess, and notify the provider if it does not improve.",
+   "section": "How do you reduce swelling and pain?"
+  },
+  "why": "m10-x3-020 keys this action; it was only in a self-check."
+ },
+ {
+  "lesson": "m10/nursing-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Compress</b> with a snug, not tight, elastic wrap. It limits swelling in a fresh sprain. Check the fingers or toes often.",
+   "section": "How do you reduce swelling and pain?"
+  },
+  "why": "RICE compression was tested (m10-x3-031) but missing from this part."
+ },
+ {
+  "lesson": "m10/nursing-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Sudden pain relief, then belly-wide pain and a rigid abdomen</b> suggests the appendix has burst. Notify the surgeon at once.",
+   "section": "What does the nurse do before surgery?"
+  },
+  "why": "m10d-005 rule was only inside a bedside case."
+ },
+ {
+  "id": "m10c-006",
+  "set": {
+   "rationale": "Evaluating outcomes means judging each finding. The falling CRP, normal WBC and bands, and normal vital signs show the inflammation is resolving, and the port sites look healthy. The remaining problem is the client’s plan to eat fast food daily, a modifiable risk factor for inflammation, so diet teaching is the priority before discharge."
+  },
+  "why": "Rationale cited shoulder pain that is not in the stem."
+ },
+ {
+  "id": "m10-x3-020",
+  "set": {
+   "guide": [
+    "nursing-interventions|How do you reduce swelling and pain?"
+   ],
+   "hl": [
+    "If the area beyond the ice or wrap turns pale, cool, numb, or tingly, loosen the wrap and remove the ice first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-031",
+  "set": {
+   "guide": [
+    "nursing-interventions|How do you reduce swelling and pain?",
+    "nursing-interventions|Ice or heat: which one, when?"
+   ],
+   "hl": [
+    "Elevate the part above the heart.",
+    "Compress with a snug, not tight, elastic wrap.",
+    "Always put a cloth barrier between the ice and the skin",
+    "15–20 minutes at a time",
+    "On a fresh, swollen injury or a suspected inflamed appendix"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-023",
+  "set": {
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?"
+   ],
+   "hl": [
+    "apply a prescribed ice pack, elevate and reposition a limb, measure vital signs, and report findings.",
+    "RN only: assessment, teaching, and evaluation."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-030",
+  "set": {
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?"
+   ],
+   "hl": [
+    "apply a prescribed ice pack, elevate and reposition a limb, measure vital signs, and report findings.",
+    "RN only: assessment, teaching, and evaluation."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-032",
+  "set": {
+   "guide": [
+    "nursing-interventions|How do you help prevent inflammation?"
+   ],
+   "hl": [
+    "No smoking",
+    "Control of high BP and diabetes",
+    "Family history, such as a parent with RA"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-004",
+  "set": {
+   "guide": [
+    "nursing-interventions|What does the nurse do before surgery?"
+   ],
+   "hl": [
+    "In cholecystitis, eating makes the gallbladder contract",
+    "Holding pain medicine “so it won’t mask symptoms” is outdated.",
+    "In clients with diabetes who are NPO, check glucose and hold oral diabetes drugs as prescribed.",
+    "Watch for worsening systemic signs"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-005",
+  "set": {
+   "guide": [
+    "nursing-interventions|What does the nurse do before surgery?"
+   ],
+   "hl": [
+    "Sudden pain relief, then belly-wide pain and a rigid abdomen suggests the appendix has burst. Notify the surgeon at once."
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10d-006",
+  "set": {
+   "guide": [
+    "nursing-interventions|What happens after surgery?"
+   ],
+   "hl": [
+    "Judge each separately. Labs can improve while a wound infection starts.",
+    "Report wound changes: spreading redness, cloudy drainage, or more pain."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-037",
+  "set": {
+   "guide": [
+    "nursing-interventions|Ice or heat: which one, when?"
+   ],
+   "hl": [
+    "heat later, or for chronic stiffness without redness or warmth.",
+    "Later healing and chronic stiffness, such as RA morning stiffness"
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10-x3-026",
+  "set": {
+   "guide": [
+    "nursing-interventions|How do you help prevent inflammation?"
+   ],
+   "hl": [
+    "avoid food and drink triggers. For ulcers, NSAIDs are a trigger too."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-024",
+  "set": {
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?",
+    "nursing-interventions|How do you help prevent inflammation?"
+   ],
+   "hl": [
+    "hand hygiene before and after every dressing change.",
+    "Hand hygiene is the key to preventing infection"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-032",
+  "set": {
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?",
+    "nursing-interventions|What happens after surgery?"
+   ],
+   "hl": [
+    "finish the full course, even when feeling better.",
+    "Follow activity limits until cleared.",
+    "A plan to eat mostly fast food needs more teaching."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-023",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One delegation rule."
+ },
+ {
+  "id": "m10d-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One ice-or-heat rule."
+ },
+ {
+  "id": "m10-x3-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One ice-or-heat rule."
+ },
+ {
+  "id": "m10-x3-032",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught discharge rules one at a time."
+ }
+]

@@ -30,9 +30,17 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sensory-perception-foundations|External and internal senses",
+    "sensory-perception-foundations|The sensory process: reception, then perception"
+   ],
+   "hl": [
+    "Names an object by touch alone (size, shape, texture)",
+    "Perception is the brain organizing that input into meaning."
+   ]
   },
   {
    "id": "m18-sp-002",
@@ -63,7 +71,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sensory-perception-foundations|The sensory process: reception, then perception"
+   ],
+   "hl": [
+    "it depends on level of consciousness",
+    "So check the skin under any heat or cold pack often, and limit the time."
+   ]
   },
   {
    "id": "m18-sp-003",
@@ -200,7 +215,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sensory-perception-foundations|What changes how a client perceives",
+    "sensory-perception-foundations|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "Check that glasses are clean and hearing aids are in and working.",
+    "Fix aids, noise, and light first, then judge cognition"
+   ]
   },
   {
    "id": "m18-sp-007",
@@ -326,9 +349,16 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sensory-perception-foundations|Cranial nerve clusters the NCLEX loves"
+   ],
+   "hl": [
+    "a weak gag, hoarse or wet voice, or coughing with sips means aspiration risk. Keep the client NPO until a swallow screen is done.",
+    "Treat it as an aspiration risk."
+   ]
   },
   {
    "id": "m18-sp-011",
@@ -433,8 +463,16 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "difficulty": 2,
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "sensory-perception-foundations|The 12 cranial nerves and their bedside tests"
+   ],
+   "hl": [
+    "Most eye movement; lifts the upper lid; constricts the pupil",
+    "Moves the eye outward (lateral rectus)",
+    "Face, scalp, and cornea feeling; chewing"
+   ]
   },
   {
    "id": "m18-sp-014",
@@ -465,7 +503,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "guide": [
+    "sensory-perception-foundations|Cranial nerve clusters the NCLEX loves",
+    "sensory-perception-foundations|The 12 cranial nerves and their bedside tests"
+   ],
+   "hl": [
+    "A deviated tongue points toward the weak side of CN XII.",
+    "Tongue movement for speech and swallowing"
+   ]
   },
   {
    "id": "m18-sp-015",
@@ -591,7 +637,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sensory-perception-foundations|What changes how a client perceives"
+   ],
+   "hl": [
+    "turn on the light and stay. Check vital signs and oxygen, because low oxygen, infection, or pain may be the cause."
+   ]
   },
   {
    "id": "m18-sp-019",
@@ -854,7 +906,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -896,7 +948,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "sensory-perception-foundations|Who is at risk: prevalence, genes, and disparities",
+    "sensory-perception-foundations|Systemic illness and related concepts"
+   ],
+   "hl": [
+    "Prematurity, low birth weight, prenatal rubella or toxoplasmosis, Treacher Collins syndrome, Down syndrome",
+    "Maternal diabetes can cause infant hearing loss."
+   ]
   },
   {
    "id": "m18-sp-028",
@@ -1000,7 +1060,15 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "eye-disorders-injuries|Diabetic retinopathy and who carries the burden",
+    "sensory-perception-foundations|Systemic illness and related concepts"
+   ],
+   "hl": [
+    "Teach every client with diabetes to get a dilated eye exam every year",
+    "Uncontrolled diabetes causes diabetic retinopathy"
+   ]
   },
   {
    "id": "m18-sp-031",
@@ -1202,7 +1270,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sensory-perception-foundations|Common traps: look-alikes to tell apart",
+    "sensory-perception-foundations|What changes how a client perceives"
+   ],
+   "hl": [
+    "Fix aids, noise, and light first, then judge cognition",
+    "Missing, broken, or dead-battery aids recreate the deficit."
+   ]
   },
   {
    "id": "m18-sp-037",
@@ -1384,7 +1460,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {

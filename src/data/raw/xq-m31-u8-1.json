@@ -71,7 +71,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "Dilated pupils",
+    "Cool, pale, sweaty skin",
+    "Digestion is put on hold",
+    "Glucose released from the liver for quick energy"
+   ]
   },
   {
    "id": "m31-sr-003",
@@ -104,7 +113,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data",
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "rising HR with falling BP after surgery suggests bleeding.",
+    "Heart rate and blood pressure rise to push oxygen to tissues."
+   ]
   },
   {
    "id": "m31-sr-004",
@@ -166,7 +183,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "check ketones and look for infection, then report.",
+    "Glucose: rises with epinephrine and cortisol"
+   ]
   },
   {
    "id": "m31-sr-006",
@@ -271,7 +295,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data",
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "Stay, name the fear, ask what worries the client, and coach slow breathing.",
+    "Cool, pale, sweaty skin"
+   ]
   },
   {
    "id": "m31-sr-009",
@@ -338,7 +370,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {
@@ -401,7 +433,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "bestAnswer": true
   },
@@ -507,7 +539,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data",
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "Stay, name the fear, ask what worries the client, and coach slow breathing.",
+    "Cool, pale, sweaty skin"
+   ]
   },
   {
    "id": "m31-sr-016",
@@ -572,7 +612,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data",
+    "stress-response|Homeostasis: the body’s steady state"
+   ],
+   "hl": [
+    "Numbers returning to baseline are the best proof. A trend over weeks beats one reading",
+    "Homeostasis keeps vital signs, glucose, fluids, and acid-base in normal ranges"
+   ]
   },
   {
    "id": "m31-sr-018",
@@ -605,7 +653,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Worked case: Darnell after a layoff",
+    "stress-response|Why chronic stress raises illness risk"
+   ],
+   "hl": [
+    "Ask about chest pain, headache, and vision changes.",
+    "BP creeping up over several visits"
+   ]
   },
   {
    "id": "m31-sr-019",
@@ -708,7 +764,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "Numbers returning to baseline are the best proof. A trend over weeks beats one reading"
+   ]
   },
   {
    "id": "m31-sr-022",
@@ -748,7 +810,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stress-response|Allostasis and allostatic load: the price of adapting",
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "ask how the client handles stress.",
+    "Sleep: trouble falling or staying asleep, waking unrested.",
+    "Immune: frequent colds or infections, slow wound healing."
+   ]
   },
   {
    "id": "m31-sr-023",
@@ -779,7 +850,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|GAS stage 1: the alarm reaction"
+   ],
+   "hl": [
+    "If the client is pale and limp, lay them flat and raise the legs first to prevent a faint."
+   ]
   },
   {
    "id": "m31-sr-024",
@@ -982,7 +1059,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "stress-response|Resistance, exhaustion, and diseases of adaptation"
+   ],
+   "hl": [
+    "protect rest by grouping care, offer small nutritious meals, and watch closely for infection."
+   ]
   },
   {
    "id": "m31-sr-030",
@@ -1044,7 +1127,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "rising HR with falling BP after surgery suggests bleeding."
+   ]
   },
   {
    "id": "m31-sr-032",
@@ -1152,7 +1241,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "Chest tightness in heart disease needs an ECG first.",
+    "Rule out physical causes before you label a finding"
+   ]
   },
   {
    "id": "m31-sr-035",
@@ -1219,7 +1315,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "Low SpO₂ needs oxygen first.",
+    "Rule out physical causes before you label a finding"
+   ]
   },
   {
    "id": "m31-sr-037",
@@ -1322,7 +1425,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data"
+   ],
+   "hl": [
+    "headache can mean carbon monoxide poisoning. SpO₂ can read falsely normal, so give 100% oxygen per protocol."
+   ]
   },
   {
    "id": "m31-sr-040",
@@ -1356,7 +1465,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data",
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "Stay, name the fear, ask what worries the client, and coach slow breathing.",
+    "Cool, pale, sweaty skin"
+   ]
   },
   {
    "id": "m31-sr-041",
@@ -1389,7 +1506,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-response|Physiologic indicators: reading the client’s data",
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "Numbers returning to baseline are the best proof. A trend over weeks beats one reading",
+    "Cool, pale, sweaty skin"
+   ]
   },
   {
    "id": "m31-sr-042",

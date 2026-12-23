@@ -1,0 +1,88 @@
+{
+ "center": "Bowel care and prevention",
+ "note": "What nurses do first to keep the bowel healthy, and when a drug is or is not safe.",
+ "branches": [
+  {
+   "title": "Fluid and fiber first",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Fiber holds water, so it needs fluid to work.",
+    "Raise fiber slowly. Goal: 25 g women, 38 g men.",
+    "Check for a fluid limit first (heart failure, kidney disease)."
+   ]
+  },
+  {
+   "title": "Bowel training",
+   "link": "builds a habit through",
+   "kind": "action",
+   "points": [
+    "Same time daily, after a meal, often breakfast.",
+    "Upright, feet supported, leaning forward, private, unhurried.",
+    "Assistive personnel can help with toileting; the nurse evaluates.",
+    "A pattern may take weeks."
+   ]
+  },
+  {
+   "title": "Protect skin and stoma",
+   "link": "protects skin with",
+   "kind": "action",
+   "points": [
+    "Clean gently after every stool, pat dry, apply a barrier.",
+    "Empty the pouch at one-third to one-half full.",
+    "Cut the opening only slightly larger than the stoma.",
+    "Upset client: listen first, teach after."
+   ]
+  },
+  {
+   "title": "Bowel medicines",
+   "link": "sometimes needs",
+   "kind": "med",
+   "points": [
+    "Bulk-formers (psyllium): take with a full glass of water.",
+    "Docusate prevents straining; it is not for fast relief.",
+    "Opioid constipation usually needs a stimulant added.",
+    "Loperamide: check first if fever or bloody stool."
+   ]
+  },
+  {
+   "title": "Prevent and screen",
+   "link": "is improved by",
+   "kind": "teach",
+   "points": [
+    "Do not ignore the urge. Stay active. Do not smoke.",
+    "No standard screening test: ask directly and kindly.",
+    "Travel: treated water, well-cooked food, clean hands.",
+    "Leaking is never normal aging."
+   ]
+  },
+  {
+   "title": "Hold and report",
+   "link": "is unsafe when",
+   "kind": "danger",
+   "points": [
+    "Distention, vomiting, no gas: hold laxatives and notify.",
+    "Diarrhea with fever or blood: call before an antidiarrheal.",
+    "New agitation in dementia: check the bowel before a sedative."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Lifestyle steps come before drugs"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "A laxative against a blockage can perforate the bowel"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Answering the urge prevents hard stool"
+  }
+ ],
+ "nclex": "Before any bowel drug, ask two things: is there a sign of obstruction or infection, and does this drug match the cause?"
+}

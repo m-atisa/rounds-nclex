@@ -1,0 +1,87 @@
+[
+ {
+  "lesson": "m21/wound-healing-factors-exudate",
+  "find": "Low albumin (below 3.5 g/dL; for example, 2.8 g/dL). This means poor nutrition and a higher risk of infection and delayed healing.",
+  "replace": "Low albumin (below 3.5 g/dL; for example, 2.8 g/dL). Read it with weight and intake, because illness alone can lower it. A low value goes with more infection and slow healing.",
+  "why": "Albumin alone does not prove malnutrition (ASPEN)."
+ },
+ {
+  "lesson": "m21/wound-healing-factors-exudate",
+  "append": {
+   "section": "How do exercise and smoking affect healing?",
+   "field": "bullets",
+   "value": "<b>One exception:</b> a wound on the bottom of the foot needs weight kept off it. The client walks only as the provider allows, often in a special shoe or boot."
+  },
+  "why": "Walking advice needs the off-loading limit for foot wounds (m21-x5-073)."
+ },
+ {
+  "id": "m21f-009",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "wound-healing-factors-exudate|Which medicines slow healing?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?",
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?"
+   ],
+   "hl": [
+    "Block the inflammation a wound needs to start healing",
+    "Kills fast-dividing cells, including new wound cells, and lowers WBCs",
+    "nicotine causes vasoconstriction, so less blood reaches the wound.",
+    "Eating 50% or less of meals"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x5-074",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "wound-healing-factors-exudate|Which medicines slow healing?",
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?"
+   ],
+   "hl": [
+    "Block the inflammation a wound needs to start healing",
+    "Interferes with platelets (clotting) and with inflammation",
+    "Relieves pain without the anti-platelet or anti-inflammatory effects above",
+    "Fat tissue has a poor blood supply, so less oxygen and fewer WBCs reach the wound."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21b-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one fact or pattern."
+ },
+ {
+  "id": "m21-x5-057",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one fact or pattern."
+ },
+ {
+  "id": "m21-x5-061",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one fact or pattern."
+ },
+ {
+  "id": "m21-x5-066",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one fact or pattern."
+ },
+ {
+  "id": "m21-x5-071",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one fact or pattern."
+ }
+]

@@ -1174,7 +1174,7 @@
     "skin-assessment-lesions"
    ],
    "ref": "Module 21 · Tissue Integrity · Infectious Skin Disorders",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
@@ -1315,7 +1315,7 @@
     "skin-structure-function"
    ],
    "ref": "Module 21 · Tissue Integrity · Diagnostics, Labs & Nursing Care",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
@@ -1562,7 +1562,7 @@
     "diagnostics-labs-nutrition"
    ],
    "ref": "Module 21 · Tissue Integrity · Inflammatory Disorders & Allergy",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
@@ -1601,7 +1601,7 @@
     "skin-assessment-lesions"
    ],
    "ref": "Module 21 · Tissue Integrity · Skin Cancer, Screening & Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
@@ -1736,7 +1736,7 @@
    "topic": "wound-types-classification",
    "alsoTests": [],
    "ref": "Module 21 · Tissue Integrity · Wound Types & Classification",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1865,7 +1865,7 @@
     "wound-healing-intention-phases"
    ],
    "ref": "Module 21 · Tissue Integrity · Diagnostics, Labs & Nursing Care",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1957,7 +1957,15 @@
     "Correct. This needs more teaching. Scrubbing irritates the skin and worsens inflammation. The face should be washed gently twice a day."
    ],
    "rationale": "In adolescents, hormones increase sebum, which combines with dead cells to plug follicles, and skin bacteria then cause inflammation. Benzoyl peroxide targets two steps (bacteria and plugged ducts), and salicylic acid exfoliates and calms inflammation. Scrubbing increases irritation and is always the wrong answer.",
-   "takeaway": "Acne: ↑ sebum + dead cells + bacteria; wash gently, never scrub."
+   "takeaway": "Acne: ↑ sebum + dead cells + bacteria; wash gently, never scrub.",
+   "guide": [
+    "skin-therapies-pharm|How do acne medicines work?",
+    "inflammatory-skin-disorders|How is acne treated?"
+   ],
+   "hl": [
+    "Never scrub, and don't pick or squeeze pimples.",
+    "Benzoyl peroxide kills bacteria and unplugs ducts; salicylic acid peels away dead skin and calms redness."
+   ]
   },
   {
    "id": "m21a-033",
@@ -1999,7 +2007,7 @@
     "skin-assessment-lesions"
    ],
    "ref": "Module 21 · Tissue Integrity · Tissue Integrity Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "clientNeed": "Health Promotion and Maintenance",

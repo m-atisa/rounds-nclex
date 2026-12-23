@@ -1,0 +1,210 @@
+[
+ {
+  "lesson": "m47/policy-process",
+  "append": {
+   "section": "Law, regulation, policy: which rule wins?",
+   "field": "bullets",
+   "value": [
+    "<b>Before you delegate:</b> the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise. New confusion or falling oxygen means you assess the client yourself.",
+    "<b>Reportable disease, such as measles:</b> the law requires a report to the health department. The client’s consent is not needed. Share only what the law requires.",
+    "<b>“Give whatever dose you think”:</b> choosing a dose is prescribing. Get the drug, dose, route, and frequency, then read it back."
+   ]
+  },
+  "why": "m47-x1-018, 023, 027, 028 test these."
+ },
+ {
+  "lesson": "m47/policy-process",
+  "append": {
+   "section": "What makes a policy proposal strong?",
+   "field": "bullets",
+   "value": "<b>Teach naloxone users:</b> call 911, give naloxone, and stay. It can wear off before the opioid does. Naloxone nasal spray is also sold over the counter."
+  },
+  "why": "m47-x1-016 tests this; over-the-counter sale has been approved since 2023."
+ },
+ {
+  "lesson": "m47/policy-process",
+  "append": {
+   "section": "How does policy shape your daily practice?",
+   "field": "bullets",
+   "value": [
+    "<b>After a PDSA test:</b> study why it worked or failed. If staff could not carry it out, adapt the process and test again.",
+    "<b>When a policy limits a client:</b> state the rule, then meet the need. Example: no smoking on campus, but ask about nicotine replacement."
+   ]
+  },
+  "why": "m47-x1-026 and m47-x1-034 test these."
+ },
+ {
+  "lesson": "m47/policy-process",
+  "append": {
+   "section": "North Carolina practice note",
+   "field": "bullets",
+   "value": [
+    "<b>Nurse Aide I and Nurse Aide II</b> have separate task lists. Sterile dressing changes are on the Nurse Aide II list, not the Nurse Aide I list.",
+    "<b>LPN assignment:</b> stable clients with predictable outcomes. The LPN reinforces teaching the RN started. New admissions, first teaching, and unstable clients stay with the RN."
+   ]
+  },
+  "why": "m47-x1-017 and m47-x1-029 test these."
+ },
+ {
+  "id": "m47-x1-031",
+  "set": {
+   "rationale": "Each nurse is accountable for practicing within legal scope, facility policy, and personal competence. A manager’s order or promise to take responsibility does not shift that accountability, and it would not protect the nurse’s license if harm occurred. Chemotherapy is a high-risk therapy, and the hospital requires verified competency for good reason. The manager’s offer is tempting because it seems to shift blame, but the nurse would still be practicing beyond verified competence. Postponing the infusion on her own is not the nurse’s decision and could delay needed treatment."
+  },
+  "why": "Rationale described a documentation option that is not in the item."
+ },
+ {
+  "id": "m47-pro-001",
+  "set": {
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "Follow the law; do not do it; tell the manager",
+    "Policy cannot expand legal scope",
+    "The RN is accountable for assessment, planning, evaluation, delegation, and assignment."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-016",
+  "set": {
+   "guide": [
+    "policy-process|What makes a policy proposal strong?"
+   ],
+   "hl": [
+    "call 911, give naloxone, and stay. It can wear off before the opioid does.",
+    "It allowed pharmacists to dispense naloxone on request, with no individual prescription."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-017",
+  "set": {
+   "guide": [
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "Sterile dressing changes are on the Nurse Aide II list, not the Nurse Aide I list."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-018",
+  "set": {
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ],
+   "hl": [
+    "New confusion or falling oxygen means you assess the client yourself."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-022",
+  "set": {
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|How can a nurse change a policy?"
+   ],
+   "hl": [
+    "An agency drafts regulations, posts them for public comment, and finalizes them.",
+    "Comment on proposed regulations"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-023",
+  "set": {
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ],
+   "hl": [
+    "choosing a dose is prescribing. Get the drug, dose, route, and frequency, then read it back."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-026",
+  "set": {
+   "guide": [
+    "policy-process|How does policy shape your daily practice?"
+   ],
+   "hl": [
+    "If staff could not carry it out, adapt the process and test again."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-027",
+  "set": {
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ],
+   "hl": [
+    "the law requires a report to the health department. The client’s consent is not needed."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-028",
+  "set": {
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise.",
+    "The RN may delegate tasks, not the nursing process or judgment."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-029",
+  "set": {
+   "guide": [
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "The LPN reinforces teaching the RN started. New admissions, first teaching, and unstable clients stay with the RN."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-x1-034",
+  "set": {
+   "guide": [
+    "policy-process|How does policy shape your daily practice?"
+   ],
+   "hl": [
+    "state the rule, then meet the need. Example: no smoking on campus, but ask about nicotine replacement."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m47-pro-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m47-x1-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ }
+]

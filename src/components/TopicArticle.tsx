@@ -1,92 +1,34 @@
-import { AnimatePresence, motion } from 'motion/react';
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { readingMinutes } from '../data';
-import type { SelfCheck, TableData, Topic } from '../data/types';
-import { cx } from '../lib/util';
+import { useEffect, useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { CONCEPT_MAPS, readingMinutes } from '../data';
+import type { Question, Topic } from '../data/types';
+import { statusOf } from '../lib/analytics';
+import { questionsByPart } from '../lib/guide';
+import { createSession } from '../lib/session';
+import { useProgress } from '../store/progress';
 import { Icon } from './Icon';
+import { CheckCard, LessonTable, SectionContent, tidyHtml } from './LessonSection';
+import { SingleQuestion } from './question/SingleQuestion';
 import { Html } from './ui';
 
 export const sectionId = (i: number) => `sec-${i}`;
 
-/** Turns run-on "(1) … (2) … (3) …" sentences into real lists so dense paragraphs scan easily. */
-export function tidyHtml(html: string) {
-  const wrapped = /<p[\s>]/.test(html) ? html : `<p>${html}</p>`;
-  return wrapped.replace(/<p>([\s\S]*?)<\/p>/g, (m, inner: string) => {
-    if (!/\(1\)[\s\S]*\(2\)/.test(inner)) return m;
-    const parts = inner.split(/\s*\((\d{1,2})\)\s+/);
-    const lead = parts[0].trim();
-    const items: string[] = [];
-    for (let i = 2; i < parts.length; i += 2) items.push(parts[i].trim().replace(/[;,]\s*(and|or)?\s*$/i, ''));
-    if (items.length < 2) return m;
-    return (lead ? `<p>${lead}</p>` : '') + `<ol class="inline-list">${items.map((x) => `<li>${x}</li>`).join('')}</ol>`;
-  });
+/** Which bank questions each part teaches. Worked out after first paint so the lesson opens instantly. */
+function usePartQuestions(moduleId: string, topicId: string) {
+  const [by, setBy] = useState<Map<number, Question[]> | null>(null);
+  useEffect(() => {
+    setBy(null);
+    const t = setTimeout(() => setBy(questionsByPart(moduleId, topicId)), 120);
+    return () => clearTimeout(t);
+  }, [moduleId, topicId]);
+  return by;
 }
 
-function Table({ t }: { t: TableData }) {
-  return (
-    <div className="table-wrap">
-      <table>
-        {t.caption && <caption>{t.caption}</caption>}
-        <thead>
-          <tr>
-            {t.headers.map((h) => (
-              <th key={h}>{h}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {t.rows.map((r, i) => (
-            <tr key={i}>
-              {r.map((c, j) => (
-                <td key={j}>
-                  <Html html={c} />
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
-
-/** Tap-to-reveal self-check. */
-export function CheckCard({ c, label = 'Quick check' }: { c: SelfCheck; label?: string }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className={cx('check-card', open && 'open')}>
-      <div className="check-q">
-        <span className="check-label">{label}</span>
-        <Html as="p" html={c.q} />
-      </div>
-      <AnimatePresence initial={false} mode="wait">
-        {open ? (
-          <motion.div
-            key="a"
-            className="check-a"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.3 }}
-          >
-            <Icon name="check" />
-            <Html as="p" html={c.a} />
-          </motion.div>
-        ) : (
-          <motion.button key="b" type="button" className="btn btn-sm check-reveal" onClick={() => setOpen(true)} exit={{ opacity: 0 }}>
-            Think it through, then reveal <Icon name="eye" />
-          </motion.button>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
-
-export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; topic: Topic; compact?: boolean }) {
+export function TopicArticle({ moduleId, topic }: { moduleId: string; topic: Topic }) {
   const mins = readingMinutes(topic);
   const sections = topic.sections ?? [];
   const parts = sections.filter((s) => s.heading).length;
+  const byPart = usePartQuestions(moduleId, topic.id);
   return (
     <article className="article lesson">
       <div className="article-meta">
@@ -95,7 +37,7 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
           {mins} min read{parts ? ` · ${parts} parts` : ''}
         </span>
       </div>
-      {compact ? <h2 className="article-title">{topic.title}</h2> : <h1>{topic.title}</h1>}
+      <h1>{topic.title}</h1>
       {topic.summary && <Html as="p" className="summary" html={topic.summary} />}
 
       {!!topic.recap?.length && (
@@ -111,18 +53,40 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
         </section>
       )}
 
+      {!!topic.redFlags?.length && (
+        <section className="callout red red-first" id="sec-red" aria-label="Red flags">
+          <h2>
+            <Icon name="alert" /> Red flags: act now
+          </h2>
+          <ul>
+            {topic.redFlags.map((p, i) => (
+              <Html as="li" key={i} html={p} />
+            ))}
+          </ul>
+        </section>
+      )}
+
       {topic.bigPicture && (
         <section className="big-picture">
-          <span className="eyebrow">In plain words</span>
+          <h2 className="bp-title">In plain words</h2>
           <Html as="div" html={tidyHtml(topic.bigPicture)} />
         </section>
       )}
 
+      {CONCEPT_MAPS[`${moduleId}:${topic.id}`] && (
+        <Link className="map-card" to={`/learn/${moduleId}/${topic.id}/map`}>
+          <MapGlyph />
+          <span>
+            <b>See the concept map</b>
+            <small>How the ideas in this lesson connect, on one page. Print it and write your own notes on it.</small>
+          </span>
+          <Icon name="arrowRight" />
+        </Link>
+      )}
+
       {!!topic.objectives?.length && (
         <details className="lesson-details">
-          <summary>
-            What you’ll be able to do
-          </summary>
+          <summary>What you’ll be able to do</summary>
           <ul>
             {topic.objectives.map((o, i) => (
               <Html as="li" key={i} html={o.replace(/^After this lesson you can\s*/i, '').replace(/^./, (c) => c.toUpperCase())} />
@@ -131,35 +95,7 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
         </details>
       )}
 
-      {!!topic.keyTerms?.length && !compact && (
-        <section className="vocab" aria-label="Key terms">
-          <h2 className="vocab-title">
-            Key terms <span>{topic.keyTerms.length} words to know</span>
-          </h2>
-          <VocabCards terms={topic.keyTerms} />
-          <Link className="btn btn-sm vocab-practice" to={`/vocab?module=${moduleId}&topic=${topic.id}`}>
-            Practice these terms
-          </Link>
-        </section>
-      )}
-
-      {!!topic.keyTerms?.length && compact && (
-        <details className="lesson-details key-terms">
-          <summary>
-            Key terms <span className="faint">({topic.keyTerms.length})</span>
-          </summary>
-          <dl>
-            {topic.keyTerms.map((k) => (
-              <div key={k.term}>
-                <dt>{k.term}</dt>
-                <Html as="span" className="dd" html={k.def} />
-              </div>
-            ))}
-          </dl>
-        </details>
-      )}
-
-      {!compact && parts > 2 && (
+      {parts > 2 && (
         <details className="lesson-details outline-sm">
           <summary>
             In this lesson <span className="faint">({parts} parts)</span>
@@ -168,7 +104,13 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
             {sections.map((s, i) =>
               s.heading ? (
                 <li key={i}>
-                  <a href={`#${sectionId(i)}`} onClick={(e) => { e.preventDefault(); document.getElementById(sectionId(i))?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>
+                  <a
+                    href={`#${sectionId(i)}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById(sectionId(i))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }}
+                  >
                     {s.heading}
                   </a>
                 </li>
@@ -178,70 +120,42 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
         </details>
       )}
 
+      {!!topic.keyTerms?.length && (
+        <section className="vocab" aria-label="Key terms">
+          <h2 className="vocab-title">
+            Key terms <span>{topic.keyTerms.length} words to know</span>
+          </h2>
+          <VocabCards key={topic.id} terms={topic.keyTerms} />
+          <Link className="btn btn-sm vocab-practice" to={`/vocab?module=${moduleId}&topic=${topic.id}`}>
+            Practice these terms
+          </Link>
+        </section>
+      )}
+
       {sections.map((s, i) => (
         <section key={i} id={sectionId(i)} className="lesson-section">
           {s.heading && (
             <>
-              <span className="part-no">Part {sections.slice(0, i + 1).filter((x) => x.heading).length}</span>
+              <span className="part-no">
+                Part {sections.slice(0, i + 1).filter((x) => x.heading).length} of {parts}
+              </span>
               <h2>{s.heading}</h2>
             </>
           )}
-          {s.keyIdea && <Html as="p" className="key-idea" html={s.keyIdea} />}
-          {s.body && <Html as="div" className="prose" html={tidyHtml(s.body)} />}
-          {s.bullets && (
-            <ul>
-              {s.bullets.map((b, j) => (
-                <Html as="li" key={j} html={b} />
-              ))}
-            </ul>
-          )}
-          {s.steps && (
-            <ol className="steps">
-              {s.steps.map((b, j) => (
-                <li key={j}>
-                  <span className="step-n">{j + 1}</span>
-                  <Html html={b} />
-                </li>
-              ))}
-            </ol>
-          )}
-          {s.table && <Table t={s.table} />}
-          {s.analogy && (
-            <div className="callout analogy">
-              <h3>
-                Think of it like this
-              </h3>
-              <Html as="p" html={s.analogy} />
-            </div>
-          )}
-          {s.example && (
-            <div className="callout example">
-              <h3>
-                At the bedside
-              </h3>
-              <Html as="div" html={tidyHtml(s.example.replace(/^\s*<strong>\s*At the bedside:?\s*<\/strong>:?\s*/i, ''))} />
-            </div>
-          )}
-          {s.check && <CheckCard c={s.check} />}
-          {s.source && (
-            <p className="part-source">
-              <span>Source:</span> {s.source}
-            </p>
-          )}
+          <SectionContent s={s} />
+          {byPart?.get(i)?.length ? <PartPractice key={`${topic.id}:${i}`} qs={byPart.get(i)!} heading={s.heading ?? topic.title} /> : null}
         </section>
       ))}
 
       {topic.table && (
         <div id="sec-table">
-          <Table t={topic.table} />
+          <LessonTable t={topic.table} />
         </div>
       )}
 
       {!!topic.mnemonics?.length && (
         <div className="callout mnemonic">
-          <h3>
-            Memory aids
-          </h3>
+          <h3>Memory aids</h3>
           {topic.mnemonics.map((m) => (
             <div key={m.name} className="mnemonic-row">
               <b>{m.name}</b>
@@ -253,24 +167,9 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
 
       {!!topic.pearls?.length && (
         <div className="callout pearl" id="sec-pearls">
-          <h3>
-            NCLEX tips
-          </h3>
+          <h3>NCLEX tips</h3>
           <ul>
             {topic.pearls.map((p, i) => (
-              <Html as="li" key={i} html={p} />
-            ))}
-          </ul>
-        </div>
-      )}
-
-      {!!topic.redFlags?.length && (
-        <div className="callout red" id="sec-red">
-          <h3>
-            Red flags — act now
-          </h3>
-          <ul>
-            {topic.redFlags.map((p, i) => (
               <Html as="li" key={i} html={p} />
             ))}
           </ul>
@@ -280,7 +179,7 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
       {!!topic.checks?.length && (
         <section className="self-checks">
           <h2>Check your understanding</h2>
-          <p className="muted small">Answer each one in your head first — pulling it from memory is what makes it stick.</p>
+          <p className="muted small">Answer each one in your head first. Pulling it from memory is what makes it stick.</p>
           <div className="stack">
             {topic.checks.map((c, i) => (
               <CheckCard key={i} c={c} label={`Question ${i + 1}`} />
@@ -292,9 +191,58 @@ export function TopicArticle({ moduleId, topic, compact }: { moduleId: string; t
   );
 }
 
+/** One NCLEX question on the part just read, plus a short set of the rest. */
+function PartPractice({ qs, heading }: { qs: Question[]; heading: string }) {
+  const [open, setOpen] = useState(false);
+  const attempts = useProgress((s) => s.attempts);
+  const { active, startSession } = useProgress();
+  const navigate = useNavigate();
+  // Picked once: unseen first, then a mid-difficulty single-answer item, so the first try is fair.
+  const [q] = useState(() => {
+    const rank = (x: Question) => (statusOf(attempts, x.id) === 'new' ? 0 : 10) + (x.type === 'mcq' ? 0 : 2) + Math.abs(x.difficulty - 2) + (x.exhibit ? 1 : 0);
+    return [...qs].sort((a, b) => rank(a) - rank(b))[0];
+  });
+  const start = () => {
+    if (active && !window.confirm('You have a session in progress. Start this one instead?')) return;
+    startSession(createSession(qs, { mode: 'practice', title: heading.replace(/<[^>]+>/g, '') }));
+    navigate('/session');
+  };
+  return (
+    <div className={open ? 'part-practice open' : 'part-practice'}>
+      <div className="pp-bar">
+        <span>
+          <b>Try it NCLEX-style</b>
+          <small>
+            {qs.length} question{qs.length === 1 ? '' : 's'} on this part
+          </small>
+        </span>
+        <button type="button" className="btn btn-sm" onClick={() => setOpen(!open)} aria-expanded={open}>
+          {open ? 'Hide question' : 'Answer one now'}
+        </button>
+        {qs.length > 1 && (
+          <button type="button" className="btn btn-sm btn-ghost" onClick={start}>
+            Practice all {qs.length}
+          </button>
+        )}
+      </div>
+      {open && <SingleQuestion q={q} inLesson />}
+    </div>
+  );
+}
+
+function MapGlyph() {
+  return (
+    <svg className="map-glyph" viewBox="0 0 72 48" aria-hidden="true">
+      <path d="M36 24 14 9M36 24V9M36 24 58 9M36 24 14 39M36 24v15M36 24l22 15" />
+      {[14, 36, 58].flatMap((x) => [9, 39].map((y) => <rect key={`${x}-${y}`} x={x - 8} y={y - 5} width="16" height="10" rx="2" />))}
+      <rect className="c" x="25" y="18" width="22" height="12" rx="3" />
+    </svg>
+  );
+}
+
 function VocabCards({ terms }: { terms: { term: string; def: string }[] }) {
-  const LIMIT = 9;
-  const [all, setAll] = useState(terms.length <= LIMIT + 3);
+  const LIMIT = 6;
+  const [all, setAll] = useState(terms.length <= LIMIT + 2);
   const shown = all ? terms : terms.slice(0, LIMIT);
   return (
     <>

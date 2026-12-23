@@ -96,7 +96,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Watch for low oxygen, confusion, and petechiae on the chest.",
+    "raise the head of the bed, give oxygen, and stay with the client while you call for rapid response"
+   ]
   },
   {
    "id": "m13-ma-004",
@@ -358,7 +362,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {
@@ -500,7 +504,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hl": [
+    "Teach a wide stance and slow position changes.",
+    "tai chi and qigong for balance"
+   ]
   },
   {
    "id": "m13-ma-016",
@@ -531,7 +539,10 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "take carbidopa-levodopa at the same times each day, apart from high-protein meals."
+   ]
   },
   {
    "id": "m13-ma-017",
@@ -562,7 +573,10 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "coughing or a wet voice at meals means possible aspiration."
+   ]
   },
   {
    "id": "m13-ma-018",
@@ -632,7 +646,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hl": [
+    "Therapies include medicines for pain and swelling, PT, gentle exercise, and weight loss.",
+    "Less stress on the joint, warm or cold compresses, and corticosteroid joint injections also help."
+   ]
   },
   {
    "id": "m13-ma-020",
@@ -729,7 +747,11 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A rotator cuff tear limits lifting the arm out to the side.",
+    "A strain tears a muscle or tendon, as in the low back, hamstring, or rotator cuff."
+   ]
   },
   {
    "id": "m13-ma-023",
@@ -863,7 +885,10 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Bright red blood soaking the dressing is an emergency."
+   ]
   },
   {
    "id": "m13-ma-027",
@@ -925,7 +950,10 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Phantom limb pain is real. Never dismiss it. Assess and treat it."
+   ]
   },
   {
    "id": "m13-ma-029",
@@ -965,7 +993,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hl": [
+    "Do not place a pillow under a thigh or knee, and limit long sitting with hips bent.",
+    "Wrap or apply a shrinker from far to near to shape the limb for a prosthesis."
+   ]
   },
   {
    "id": "m13-ma-030",
@@ -994,9 +1026,12 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Stones can form and cause sudden flank pain that spreads to the groin."
+   ]
   },
   {
    "id": "m13-ma-031",
@@ -1025,9 +1060,15 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system"
+   ],
+   "hl": [
+    "Possible leg clot: keep the client in bed, do not massage, and do not put a compression device on that leg."
+   ]
   },
   {
    "id": "m13-ma-032",
@@ -1066,7 +1107,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system"
+   ],
+   "hl": [
+    "Leg exercises, early walking, fluids, compression devices, anticoagulants as prescribed.",
+    "To prevent clots, keep pillows out from under the knees."
+   ]
   },
   {
    "id": "m13-ma-033",
@@ -1097,7 +1145,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system"
+   ],
+   "hl": [
+    "inject into the belly at least 2 inches from the navel. Leave the air bubble in the prefilled syringe. Do not pull back or rub."
+   ]
   },
   {
    "id": "m13-ma-034",
@@ -1159,7 +1213,10 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Distended belly with no bowel sounds: hold food, drink, and oral medicines, and notify the provider."
+   ]
   },
   {
    "id": "m13-ma-036",
@@ -1196,7 +1253,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hl": [
+    "Reposition often; pressure-redistributing surface; lift, don’t drag; skin checks",
+    "Keep the head of the bed as low as the client's condition allows, and float the heels. Never rub red skin or use a donut cushion."
+   ]
   },
   {
    "id": "m13-ma-037",
@@ -1330,7 +1391,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system",
+    "mobility-alterations|Fractures and hip fractures: immobilize, then watch closely"
+   ],
+   "hl": [
+    "A clot in the lung brings sudden dyspnea and chest pain.",
+    "give oxygen, and stay with the client while you call for rapid response"
+   ]
   },
   {
    "id": "m13-ma-041",
@@ -1361,7 +1430,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-alterations|Nerve disorders: multiple sclerosis and Parkinson disease"
+   ],
+   "hl": [
+    "high-dose IV steroids can raise blood glucose a lot. Report a high reading. A metallic taste, flushing, and poor sleep are expected."
+   ]
   },
   {
    "id": "m13-ma-042",

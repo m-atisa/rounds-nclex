@@ -1,0 +1,220 @@
+[
+ {
+  "lesson": "m37/conflict-management",
+  "append": {
+   "section": "What is conflict, and what are its levels?",
+   "field": "bullets",
+   "value": "Torn between helping the team and being too tired to work safely? Client safety decides. Tell the supervisor you are too fatigued and decline the extra hours."
+  },
+  "why": "x1-083 tests this; the lesson only named the conflict type."
+ },
+ {
+  "lesson": "m37/conflict-management",
+  "append": {
+   "section": "How do you manage conflict in progress?",
+   "field": "bullets",
+   "value": "During an emergency, the team leader decides who does what right now. Save the talk about roles until the client is safe."
+  },
+  "why": "x1-061 tests this."
+ },
+ {
+  "lesson": "m37/conflict-management",
+  "append": {
+   "section": "How do you manage conflict in progress?",
+   "field": "bullets",
+   "value": "When a client refuses care, find the reason first. If it is pain, treat it, then let the client choose the time."
+  },
+  "why": "x1-074 tests this."
+ },
+ {
+  "lesson": "m37/conflict-management",
+  "append": {
+   "section": "What are incivility and bullying?",
+   "field": "bullets",
+   "value": "Overt bullying is open: name-calling, belittling, cliques, or open gossip. Covert bullying is hidden: failing to help on purpose, unfair or divisive assignments, or unspoken hostility."
+  },
+  "why": "final-080 tests this split; it was not taught."
+ },
+ {
+  "id": "m37-pro-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught style."
+ },
+ {
+  "id": "m37-x1-065",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught rule."
+ },
+ {
+  "id": "m37-x1-075",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught risk."
+ },
+ {
+  "id": "m37-x1-081",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught list."
+ },
+ {
+  "id": "m37-pro-036",
+  "set": {
+   "hl": [
+    "Anger is often fear in disguise. Involving them in decisions restores autonomy and calms things down.",
+    "“You’re worried about your dad. Let’s step into the family room.”"
+   ]
+  },
+  "why": "Highlights the reason and the model reply."
+ },
+ {
+  "id": "m37-pro-040",
+  "set": {
+   "guide": [
+    "conflict-management|Common traps: look-alike styles and terms",
+    "conflict-management|How do you manage conflict in progress?"
+   ],
+   "hl": [
+    "Win–win that fully meets both vs. each gives something up",
+    "Agree on who does what and when you will check back."
+   ]
+  },
+  "why": "The old highlight was about CRM."
+ },
+ {
+  "id": "m37-x1-061",
+  "set": {
+   "guide": [
+    "conflict-management|How do you manage conflict in progress?",
+    "conflict-management|Which conflict style fits the situation?"
+   ],
+   "hl": [
+    "During an emergency, the team leader decides who does what right now.",
+    "Takes time; not for emergencies"
+   ]
+  },
+  "why": "Highlights the emergency rule."
+ },
+ {
+  "id": "m37-x1-062",
+  "set": {
+   "guide": [
+    "conflict-management|What causes conflict, and how to prevent it"
+   ],
+   "hl": [
+    "Unclear (ambiguous) roles, scope-of-practice issues, organizational structure and workflow, work environment, scarce resources"
+   ]
+  },
+  "why": "Removes an unrelated section."
+ },
+ {
+  "id": "m37-x1-074",
+  "set": {
+   "guide": [
+    "conflict-management|How do you manage conflict in progress?"
+   ],
+   "hl": [
+    "When a client refuses care, find the reason first. If it is pain, treat it, then let the client choose the time."
+   ]
+  },
+  "why": "The old guide opened the style table."
+ },
+ {
+  "id": "m37-x1-079",
+  "set": {
+   "guide": [
+    "conflict-management|How do you manage conflict in progress?",
+    "conflict-management|What causes conflict, and how to prevent it"
+   ],
+   "hl": [
+    "State the issue objectively, with facts.",
+    "Use team-centered “we” language",
+    "Address issues as they come up."
+   ]
+  },
+  "why": "Highlights the wording rules."
+ },
+ {
+  "id": "m37-x1-080",
+  "set": {
+   "hl": [
+    "Anger is often fear in disguise.",
+    "The nurse listens, admits the delay, and checks the client.",
+    "“What would help him feel safer tonight? We could do hourly rounds.”"
+   ]
+  },
+  "why": "Highlights each step."
+ },
+ {
+  "id": "m37-x1-083",
+  "set": {
+   "guide": [
+    "conflict-management|What is conflict, and what are its levels?"
+   ],
+   "hl": [
+    "Tell the supervisor you are too fatigued and decline the extra hours.",
+    "Intrapersonal conflict needs self-reflection and support."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "nur111-final-048",
+  "set": {
+   "guide": [
+    "conflict-management|What are incivility and bullying?",
+    "ipec-teamstepps|How do you speak up when ignored?"
+   ],
+   "hl": [
+    "Address it early when safe, document specifics, and report through the chain of command and policy."
+   ]
+  },
+  "why": "Adds the CUS section instead of the state rules."
+ },
+ {
+  "id": "nur111-final-067",
+  "set": {
+   "guide": [
+    "conflict-management|Overt vs. covert conflict",
+    "conflict-management|How do you manage conflict in progress?"
+   ],
+   "hl": [
+    "Reactive or avoidant behaviors: complaining, gossiping, and passive-aggressive comments.",
+    "State the issue objectively, with facts.",
+    "Use active listening."
+   ]
+  },
+  "why": "Opens covert conflict first."
+ },
+ {
+  "id": "nur111-final-080",
+  "set": {
+   "guide": [
+    "conflict-management|What are incivility and bullying?",
+    "conflict-management|Overt vs. covert conflict"
+   ],
+   "hl": [
+    "Overt bullying is open: name-calling, belittling, cliques, or open gossip.",
+    "Covert bullying is hidden: failing to help on purpose, unfair or divisive assignments, or unspoken hostility."
+   ],
+   "note": "Watch the word “openly.” Whispered gossip is a sign of covert conflict, but this item says the gossip is open, so the course counts it as overt bullying."
+  },
+  "why": "The lesson lists gossip as covert conflict, which seems to clash with this key."
+ },
+ {
+  "id": "nur111-final-169",
+  "set": {
+   "hl": [
+    "Meets the other person’s concerns while neglecting one’s own (self-sacrifice)",
+    "Sidesteps the issue vs. gives in to the other"
+   ]
+  },
+  "why": "Highlights only the deciding row."
+ }
+]

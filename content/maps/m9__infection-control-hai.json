@@ -1,0 +1,89 @@
+{
+ "center": "Healthcare-associated infections (HAIs)",
+ "note": "Infections linked to care, usually starting after 48 hours in a facility or after discharge.",
+ "branches": [
+  {
+   "title": "Where HAIs come from",
+   "link": "starts with",
+   "kind": "cause",
+   "points": [
+    "Most are endogenous: the client’s own flora",
+    "Exogenous germs come from hands, equipment, or the environment",
+    "Devices, surgery, steroids, and antibiotics raise the risk",
+    "Germs or signs present on admission usually are not HAIs"
+   ]
+  },
+  {
+   "title": "Four device and procedure infections",
+   "link": "often appears as",
+   "kind": "concept",
+   "points": [
+    "CAUTI: no catheter just for incontinence; closed system, bag low",
+    "CLABSI: scrub the hub; ask daily if the line is needed",
+    "SSI: clip hair, never shave",
+    "VAP: head of bed 30 to 45 degrees, oral care"
+   ]
+  },
+  {
+   "title": "Clues to notice and report",
+   "link": "is suspected with",
+   "kind": "sign",
+   "points": [
+    "New fever, cloudy urine, or confusion with a catheter or central line",
+    "Several same infections on one unit: tell infection control",
+    "Isolated client hallucinating: check for delirium first"
+   ]
+  },
+  {
+   "title": "Match precaution to route",
+   "link": "is contained by",
+   "kind": "action",
+   "points": [
+    "Contact: MRSA, VRE, CRE, C. diff; gown and gloves",
+    "Droplet: influenza, pertussis; mask on room entry",
+    "Airborne: TB, measles, chickenpox; negative pressure room, fit-tested N95",
+    "Transport: surgical mask on an airborne or droplet client"
+   ]
+  },
+  {
+   "title": "Clean, disinfect, or sterilize",
+   "link": "is prevented by",
+   "kind": "action",
+   "points": [
+    "C. diff: soap and water for hands, bleach for surfaces",
+    "Remove visible blood first, then disinfect",
+    "Boiling disinfects; it does not kill spores",
+    "Doubt about sterility means it is not sterile"
+   ]
+  },
+  {
+   "title": "Protect client and staff",
+   "link": "also requires",
+   "kind": "teach",
+   "points": [
+    "Isolation can cause boredom, sadness, and low self-esteem; visit often",
+    "Needlestick: wash first, then report at once",
+    "Never recap needles; hypoallergenic latex still has latex",
+    "Use no more PPE than the route needs"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Each device gives the client’s own germs a way in"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Start precautions on suspicion; do not wait for the culture"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Extra precautions add loneliness, not safety"
+  }
+ ],
+ "nclex": "Find how the germ spreads, then choose the action that blocks that route for the most people first."
+}

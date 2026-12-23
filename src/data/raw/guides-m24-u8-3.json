@@ -194,7 +194,10 @@
      "check": {
       "q": "After discharge teaching, a client nods and says “yes” to every question but never asks one. What is the best next step?",
       "a": "Ask the client to explain the plan in their own words or show the skill (teach-back). A nod may be politeness, not understanding."
-     }
+     },
+     "bullets": [
+      "<b>Never blame culture for a sign of illness.</b> New slurred speech, new confusion, or stopping to catch a breath needs urgent assessment in every client."
+     ]
     },
     {
      "heading": "Environmental control: who controls health?",
@@ -322,13 +325,17 @@
         "Identify the spokesperson; verify the legal agent; respect the client’s autonomy"
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Fasting on a diabetes medicine:</b> if the client is shaky, sweaty, or irritable, check the blood glucose first. Treat a low per protocol. Adjust the timing with the provider later.",
+      "<b>Refusing an ice pack:</b> ask about the belief and explain how cold limits swelling. Do not just switch a new sprain to heat, which can increase swelling. Offer elevation, and plan with the provider."
+     ]
     },
     {
      "heading": "Biological variations: disease risk and body build",
      "keyIdea": "Some diseases are more common in certain ancestries, so screen wisely, but take a family history rather than guessing from appearance.",
      "source": "Culture and Diversity slide 34; Module 24 study guide, pp. 1814–1818 (Table 24.2); examples added for the NCLEX",
-     "body": "<p><b>Biological variations</b> are differences in susceptibility to disease and response to it. Your slide says certain ethnic groups or races are at higher risk for specific diseases. Many of these risks follow <b>ancestry</b>, passed down in genes. Others reflect living conditions, stress, and access to care.</p><p>Race is a social category, not a precise biological one. A client’s appearance does not tell you their ancestry. Sickle cell disease, for example, also occurs in people of Hispanic, Middle Eastern, Indian, and Mediterranean descent. So ask about family history and ancestry, and screen by the actual risk.</p><p>Body build varies too. On average, Black adults have higher bone density. White and Asian women have higher osteoporosis risk. But any woman can develop osteoporosis. Follow standard screening and fall-prevention teaching for everyone.</p>",
+     "body": "<p><b>Biological variations</b> are differences in susceptibility to disease and response to it. Your slide says certain ethnic groups or races are at higher risk for specific diseases. Many of these risks follow <b>ancestry</b>, passed down in genes. Others reflect living conditions, stress, and access to care.</p><p>Race is a social category, not a precise biological one. A client’s appearance does not tell you their ancestry. Sickle cell disease, for example, also occurs in people of Hispanic, Middle Eastern, Indian, and Mediterranean descent. So ask about family history and ancestry, and screen by the actual risk.</p><p>Body build varies too. On average, Black adults have higher bone density. White and Asian women have higher osteoporosis risk. But any woman can develop osteoporosis. Follow standard screening for everyone, including a bone density test for women 65 and older. Teach fall prevention to all.</p>",
      "table": {
       "headers": [
        "Condition",
@@ -408,13 +415,18 @@
        ]
       ]
      },
-     "example": "<p>Your study guide says a thiazide or calcium channel blocker is often started first in Black clients, since an ACE inhibitor alone may lower blood pressure less. The 2025 AHA/ACC guideline dropped this race-based choice. First-line drugs are now chosen by other conditions and client factors.</p>"
+     "example": "<p>Your study guide says a thiazide or calcium channel blocker is often started first in Black clients, since an ACE inhibitor alone may lower blood pressure less. The 2025 AHA/ACC guideline dropped this race-based choice. First-line drugs are now chosen by other conditions and client factors.</p>",
+     "bullets": [
+      "<b>Lip, tongue, or throat swelling on an ACE inhibitor:</b> call 911 and take no more doses. The airway can close.",
+      "<b>Very sleepy with slow breathing after codeine:</b> support breathing and call for help first. Look for a genetic cause later.",
+      "<b>INR above goal with bleeding on warfarin:</b> hold the dose and notify the provider."
+     ]
     },
     {
      "heading": "Skin assessment across skin tones",
      "keyIdea": "On darker skin, look where melanin is lowest, use good light, and palpate, because redness, pallor, and cyanosis are easy to miss.",
      "source": "Culture and Diversity slide 34; Module 24 study guide, pp. 1814–1818; pulse oximetry and pressure injury notes added for the NCLEX",
-     "body": "<p>Your slide gives two rules. Do not make assumptions based on skin color. And darker skin needs <b>closer inspection and better lighting</b>. Use natural light or a bright exam light. Learn each client’s baseline color.</p><p>Look where melanin is lowest. These sites are the oral mucosa, conjunctivae, nail beds, lips, palms, soles, and sclera. When redness is hidden, palpate. Feel for warmth, swelling, firmness, and tenderness, and compare with nearby skin.</p><p><b>Pressure injuries:</b> early damage may not look red on dark skin. It may look darker, purplish, or shiny. Changes in temperature, firmness, or sensation can come before any color change.</p><p><b>Pulse oximetry:</b> the FDA warns that pulse oximeters may be less accurate on darker skin. They can read falsely high and hide low oxygen. Look at the whole client. Report a mismatch between the reading and signs such as rising respiratory rate or confusion.</p><p>Skin tone affects some statistics. Skin cancer is less common in darker skin, but melanoma there often appears on palms, soles, or nails and is found later.</p>",
+     "body": "<p>Your slide gives two rules. Do not make assumptions based on skin color. And darker skin needs <b>closer inspection and better lighting</b>. Use natural light or a bright exam light. Learn each client’s baseline color.</p><p>Look where melanin is lowest. These sites are the oral mucosa, conjunctivae, nail beds, lips, palms, soles, and sclera. When redness is hidden, palpate. Feel for warmth, swelling, firmness, and tenderness, and compare with nearby skin.</p><p><b>Pressure injuries:</b> early damage may not look red on dark skin. It may look darker, purplish, or shiny. Changes in temperature, firmness, or sensation can come before any color change. Take pressure off the area and report it.</p><p><b>Pulse oximetry:</b> the FDA warns that pulse oximeters may be less accurate on darker skin. They can read falsely high and hide low oxygen. Look at the whole client. If the client is struggling to breathe or newly confused, trust the client, not the number. Give oxygen per protocol and notify the provider.</p><p>Skin tone affects some statistics. Skin cancer is less common in darker skin, but melanoma there often appears on palms, soles, or nails and is found later.</p>",
      "table": {
       "headers": [
        "Finding",

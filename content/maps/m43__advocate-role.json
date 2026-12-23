@@ -1,0 +1,90 @@
+{
+ "center": "The nurse as client advocate",
+ "note": "Can this client decide right now? That answer tells you which job to do.",
+ "branches": [
+  {
+   "title": "Why it is a duty",
+   "link": "is required by",
+   "kind": "concept",
+   "points": [
+    "Nursing codes of ethics require it",
+    "Protect rights, health, and safety",
+    "Morals are personal; ethics guide you at work",
+    "Give no approval or disapproval"
+   ]
+  },
+  {
+   "title": "Can the client decide?",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Understands, weighs options, states a choice",
+    "Competence is legal; capacity is right now",
+    "Delirium, sedation, or alcohol can remove it",
+    "A mental illness alone does not remove it"
+   ]
+  },
+  {
+   "title": "Job 1: protect the choice",
+   "link": "acts by",
+   "kind": "action",
+   "points": [
+    "Capable adult decides, even if others disagree",
+    "Ask first what the client understands",
+    "Then teach, tell the provider, and document",
+    "Leaving is allowed if the choice is informed"
+   ]
+  },
+  {
+   "title": "Job 2: speak for the client",
+   "link": "acts by",
+   "kind": "action",
+   "points": [
+    "Use known wishes, not your own",
+    "Show written refusals to the provider first",
+    "Involve the health care agent",
+    "Sedated client says stop: speak up now"
+   ]
+  },
+  {
+   "title": "Job 3: fix the system",
+   "link": "acts by",
+   "kind": "teach",
+   "points": [
+    "Many clients, one cause: report the pattern",
+    "Lead, mold, carbon monoxide, unsafe work",
+    "Work with health departments and lawmakers",
+    "Success: the gap in care gets smaller"
+   ]
+  },
+  {
+   "title": "Watch for these",
+   "link": "is blocked by",
+   "kind": "danger",
+   "points": [
+    "Family asks you to hide results",
+    "Threats or pressure to get a yes",
+    "No interpreter for a big decision",
+    "Treatment that goes against a directive"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Yes, can decide: protect the choice"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "No, cannot decide: voice known wishes"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Unfair access can be one client or many"
+  }
+ ],
+ "nclex": "Pick the answer that checks understanding and respects a capable client. Ask privately, with an interpreter, whom the client wants involved."
+}

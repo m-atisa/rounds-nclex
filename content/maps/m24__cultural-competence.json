@@ -1,0 +1,90 @@
+{
+ "center": "Culturally competent nursing care",
+ "note": "Ask, adapt, and keep learning. Good care fits the client and is still safe.",
+ "branches": [
+  {
+   "title": "What it is",
+   "link": "is built on",
+   "kind": "concept",
+   "points": [
+    "A lifelong process, never finished",
+    "Look at your own culture and biases",
+    "Humility: the client is the expert",
+    "Fairness: speak up when language help is missing"
+   ]
+  },
+  {
+   "title": "Assess first",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Preferred language, and can they read it?",
+    "What caused this? What will help?",
+    "Foods, prayer times, remedies, caregiver gender",
+    "Who helps you make decisions?"
+   ]
+  },
+  {
+   "title": "Use an interpreter",
+   "link": "is made clear by",
+   "kind": "action",
+   "points": [
+    "Free and qualified; phone or video is fine",
+    "Face the client: “How is your pain?”",
+    "Short sentences, no slang, normal volume",
+    "Child: only in an emergency, until help connects"
+   ]
+  },
+  {
+   "title": "Plan together",
+   "link": "use",
+   "kind": "action",
+   "points": [
+    "LEARN: listen, explain, acknowledge, recommend, negotiate",
+    "Harmless practice: keep it",
+    "Can fit: adjust it with the dietitian or pharmacist",
+    "Harmful practice: explain the risk, change it together"
+   ]
+  },
+  {
+   "title": "Safety comes first",
+   "link": "can be missed in",
+   "kind": "danger",
+   "points": [
+    "Open flame near oxygen: put it out",
+    "Tea instead of insulin: check for ketoacidosis",
+    "Ginkgo with warfarin: watch for bleeding",
+    "Sudden chest pain after bed rest: get help now"
+   ]
+  },
+  {
+   "title": "Prove it worked",
+   "link": "is shown by",
+   "kind": "teach",
+   "points": [
+    "“Yes” or a nod is not proof",
+    "Client explains or shows it through the interpreter",
+    "Eats and moves in a way that fits beliefs",
+    "Chart the interpreter ID and language"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "You can only negotiate a plan you understand"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Teach-back goes through the interpreter"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "Once stable, return to beliefs and planning"
+  }
+ ],
+ "nclex": "For consent, results, or teaching: get the qualified interpreter, speak to the client, include family if the client agrees, then teach-back."
+}

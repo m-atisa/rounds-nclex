@@ -115,7 +115,10 @@
         "Enforced, such as consent and reporting laws. Breaking it brings legal or license penalties."
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Your morals block you from helping?</b> Ask the charge nurse for reassignment as early as you can. Keep giving care until another nurse takes over."
+     ]
     },
     {
      "heading": "What are the three jobs of an advocate?",
@@ -155,7 +158,8 @@
       "Mobilize agency and community resources for clients.",
       "Work through groups like the ANA at state and national levels.",
       "Speak in public or write for newspapers.",
-      "Lobby lawmakers or run for political office."
+      "Lobby lawmakers or run for political office.",
+      "<b>Did your advocacy work?</b> One client: the client states a goal and takes part in the decision. A group: the gap gets smaller, such as fewer missed visits. A full schedule or a signed form does not prove it."
      ],
      "analogy": "With a capable client, you are a <b>bodyguard</b> for their choices. With a client who cannot speak, you are an <b>interpreter</b> of their known wishes. With a community, you are an <b>organizer</b> who changes the rules.",
      "check": {
@@ -212,7 +216,11 @@
      "check": {
       "q": "A capable client declines a flu shot. The nurse says, “I’d get it if I were you.” What is wrong?",
       "a": "It shows disapproval and pushes personal values. Confirm understanding, respect the choice, and document."
-     }
+     },
+     "bullets": [
+      "<b>A diagnosis does not remove capacity.</b> A client with schizophrenia or mild memory loss may still decide. Look for three things: explains it in own words, weighs options against own goals, and gives the same choice each time.",
+      "<b>Ask before you teach.</b> When a client refuses, first ask what they understand could happen. Then teach, tell the provider, and document."
+     ]
     },
     {
      "heading": "Speaking for a client who cannot decide",
@@ -230,7 +238,13 @@
      "check": {
       "q": "A client’s advance directive refuses a breathing machine. During sedation, her oxygen drops and a resident prepares to intubate. What does the nurse do?",
       "a": "State the directive to the team right away and escalate to the attending provider. Other care she did not refuse continues."
-     }
+     },
+     "bullets": [
+      "<b>Drunk, confused, or delirious and wants to leave:</b> stay with the client and keep them safe. Call the provider to check capacity now. If there is a health care agent, involve that person.",
+      "<b>Sedated client says “stop”:</b> tell the provider right away. Sedation does not cancel the right to refuse. The same goes for an exam the client never agreed to.",
+      "<b>Written refusal in an emergency:</b> implied consent works only when wishes are unknown. Show the provider the card or order first.",
+      "<b>Child in pain, parent says no medicine:</b> check pain with a faces scale first. Then treat and teach the parent."
+     ]
     },
     {
      "heading": "Exemplar 43.A: Why does the environment matter?",
@@ -538,7 +552,10 @@
       "Monitor care continuously, and evaluate agency policies that protect client rights.",
       "Intervene if another provider disregards a competent client’s stated preferences or values."
      ],
-     "example": "Donna Taylor, 60, has well-controlled depression and a first seizure. The ED physician orders a seizure drug that interacts with her antidepressant and tells her to stop it. She fears her depression will return. The nurse validates her concern. Then the nurse asks about a seizure drug without this interaction, or a specialist or pharmacist consult. Stopping a psychiatric drug abruptly risks withdrawal and relapse."
+     "example": "Donna Taylor, 60, has well-controlled depression and a first seizure. The ED physician orders a seizure drug that interacts with her antidepressant and tells her to stop it. She fears her depression will return. The nurse validates her concern. Then the nurse asks about a seizure drug without this interaction, or a specialist or pharmacist consult. Stopping a psychiatric drug abruptly risks withdrawal and relapse.",
+     "bullets": [
+      "<b>Memory problems:</b> do not rely on the client’s list alone. Check the medicines with the person who fills the pillbox and with pharmacy records."
+     ]
     },
     {
      "heading": "What makes consent valid?",
@@ -578,7 +595,12 @@
      "check": {
       "q": "A client about to sign says, “I’m not sure what they’re removing, but the doctor is busy.” What does the nurse do?",
       "a": "Do not witness yet. Tell the surgeon the client needs more explanation, and document. The nurse does not explain the surgery in the surgeon’s place."
-     }
+     },
+     "bullets": [
+      "<b>Client changes their mind after signing:</b> stop the preparations and tell the surgeon. Do not give a calming drug first.",
+      "<b>Client feels pushed by family:</b> ask what the client wants, in private. If they do not want the surgery, do not witness. Tell the surgeon.",
+      "<b>Research study:</b> a client may leave a study at any time and keep regular care. No permission is needed."
+     ]
     },
     {
      "heading": "Which laws protect clients’ rights?",
@@ -657,7 +679,10 @@
      "check": {
       "q": "A client with advanced dementia needs a non-emergency procedure. No agent, guardian, or family is found. A roommate offers to sign. What does the nurse do?",
       "a": "Decline the roommate’s signature. Notify the provider and social services that no legal surrogate exists, and document."
-     }
+     },
+     "bullets": [
+      "<b>Client has a guardian and is upset:</b> ask in simple words what the worry is. Share it with the guardian and the provider before going on."
+     ]
     },
     {
      "heading": "How do you empower a client?",
@@ -669,7 +694,8 @@
       "Self-awareness: knowing my body, values, and triggers.",
       "Confidence.",
       "Coping skills.",
-      "Health literacy: finding, understanding, and using health information."
+      "Health literacy: finding, understanding, and using health information.",
+      "<b>Empowerment is working</b> when the client spots a problem, acts on the plan, and calls when needed. Letting someone else handle it all is not enough."
      ],
      "table": {
       "caption": "Tools that support empowerment",
@@ -714,7 +740,8 @@
       "<b>NAMI</b> (National Alliance on Mental Illness): hundreds of local affiliates and state organizations. They give support, education, awareness, and advocacy for people and families affected by mental illness.",
       "<b>PAIMI agencies</b>: federally mandated nonprofit advocacy agencies. They investigate abuse and neglect and protect the rights of people with mental illness or disabilities. Examples: Disability Rights North Carolina, Disability Rights Ohio.",
       "<b>Military and veterans</b>: deployed personnel are at high risk for PTSD. The Psychological Health Center of Excellence set baseline pre-deployment and post-deployment screening standards. The VA and DoD publish clinical guidelines for PTSD and acute stress reaction.",
-      "<b>Professional and public advocacy</b>: the ANA advocates at state and national levels. Nurses advocate alone or through associations by speaking in public, writing for the popular press, lobbying lawmakers, and running for office."
+      "<b>Professional and public advocacy</b>: the ANA advocates at state and national levels. Nurses advocate alone or through associations by speaking in public, writing for the popular press, lobbying lawmakers, and running for office.",
+      "<b>“Everyone would be better off without me”:</b> ask directly about suicide first. Screening for PTSD and support groups come after the client is safe."
      ],
      "example": "A client with schizophrenia says group-home staff keep his money and cigarettes. The nurse tells her direct supervisor. She also gives him the number for Disability Rights North Carolina, the state PAIMI agency, which investigates abuse and protects his rights."
     },
@@ -726,7 +753,8 @@
      "bullets": [
       "Assess the family’s needs, resources, and health literacy, and the child’s developmental level.",
       "Mediate between family and provider when the family situation is complex or resources are limited. Intervene to prevent real or potential harm.",
-      "Serve on policy, practice guideline, and facility modernization committees. Make sure children’s developmental and psychosocial needs (play time, rest, nutrition) are met."
+      "Serve on policy, practice guideline, and facility modernization committees. Make sure children’s developmental and psychosocial needs (play time, rest, nutrition) are met.",
+      "<b>Family “not following the plan”:</b> ask what makes it hard before you reteach or label them."
      ],
      "table": {
       "caption": "Table 43-1: Community advocacy actions",
@@ -765,7 +793,8 @@
       "<b>Research subjects</b> with strict NIH advocacy protections: pregnant women, human fetuses and neonates (newborns), children, and prisoners.",
       "Course disability statistics (ACLU, 2020): 70% of students secluded or physically restrained in public schools have disabilities.",
       "60% of people in jail have a mental disability.",
-      "48% have a personal annual income of $15,000 or less."
+      "48% have a personal annual income of $15,000 or less.",
+      "<b>Cannot pay or get a ride?</b> Call the case manager before discharge. A list of taxis does not solve the cost of medicine."
      ],
      "table": {
       "caption": "Rights of clients in mental health settings",
@@ -1139,7 +1168,10 @@
      "bullets": [
       "When you report or document, state what you saw: “slurred speech, alcohol odor at 0705.”",
       "Avoid labels like “she is obviously an alcoholic.”",
-      "Never write “incident report filed” in the client’s chart."
+      "Never write “incident report filed” in the client’s chart.",
+      "<b>Unsafe order and the provider will not change it:</b> hold the dose and go to the charge nurse now. Do not give it, and do not change the dose yourself.",
+      "<b>Care was charted but not done:</b> assess the client now, then report the false charting to your supervisor. Never edit another person’s entries.",
+      "<b>After an impaired coworker is relieved:</b> reassess the clients that person cared for. Arrange a safe ride home. Write facts on the incident report. Do not discuss it with the whole unit."
      ],
      "table": {
       "caption": "Who to tell",
@@ -1215,7 +1247,11 @@
      "check": {
       "q": "A nurse returns two days after her father’s sudden death. She has made two medication errors and is crying. What should a coworker do first?",
       "a": "Notify the supervisor, such as the charge nurse, right away so her clients are covered and she can be relieved. Grief can impair practice just as substances can. Respond with compassion."
-     }
+     },
+     "bullets": [
+      "<b>A coworker asks you to keep it secret:</b> “I care about you, and I must report this so clients are safe and you get help.”",
+      "<b>The report worked</b> when clients were rechecked and are safe, and the coworker is in monitored treatment. A quiet move to another unit is not a fix."
+     ]
     },
     {
      "heading": "Where is the line with boundaries?",
@@ -1254,7 +1290,10 @@
      "check": {
       "q": "A client says, “You’re the only one who understands me. Can we keep in touch after I go home?” Best response?",
       "a": "Acknowledge the bond, explain the relationship is professional and ends at discharge, and connect the client with ongoing support."
-     }
+     },
+     "bullets": [
+      "<b>Warning signs of a violation:</b> special privileges, a private phone number, visits on days off, secrets, or a costly gift. Refuse the gift kindly, even on discharge day."
+     ]
     },
     {
      "heading": "Worked case: William Johnson was restrained",
@@ -1373,7 +1412,10 @@
      "check": {
       "q": "A nurse gives metoprolol to the wrong client. Two clients with similar names were moved next door to each other, and the scanner has been broken for a week. She reports it at once. How is this classified?",
       "a": "Human error made likely by the system. Console her, monitor the client, notify the provider, file an incident report, and fix the scanner and name alerts."
-     }
+     },
+     "bullets": [
+      "<b>After a medication error:</b> check the client first, such as heart rate and blood pressure after a beta blocker. Then call the provider, and file the incident report."
+     ]
     },
     {
      "heading": "Worked case: Heather Adams asks you to decide",

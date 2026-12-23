@@ -1,0 +1,84 @@
+{
+ "center": "Accountability in nursing",
+ "note": "You answer for what you do, decide, and fail to do.",
+ "branches": [
+  {
+   "title": "Key words",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Responsibility: the duty; a task can be handed off",
+    "Accountability: answering for results; stays with you",
+    "Omissions count too"
+   ]
+  },
+  {
+   "title": "Who sets the rules",
+   "link": "is guided by",
+   "kind": "concept",
+   "points": [
+    "State practice act sets legal scope",
+    "Policy may be stricter, never looser",
+    "ANA writes the ethics code and practice standards"
+   ]
+  },
+  {
+   "title": "Autonomy and governance",
+   "link": "gives nurses",
+   "kind": "concept",
+   "points": [
+    "Profession regulates itself through state boards",
+    "Each nurse acts independently within scope",
+    "Practice councils change unit policy"
+   ]
+  },
+  {
+   "title": "Five components",
+   "link": "rests on",
+   "kind": "teach",
+   "points": [
+    "Education and body of knowledge",
+    "Service to others and code of ethics",
+    "Autonomy and professional organization"
+   ]
+  },
+  {
+   "title": "Accountable response",
+   "link": "is shown by",
+   "kind": "action",
+   "points": [
+    "Assess the client first",
+    "Tell the provider and chart the truth",
+    "File an event report; follow up"
+   ]
+  },
+  {
+   "title": "Breaks in accountability",
+   "link": "is broken by",
+   "kind": "danger",
+   "points": [
+    "Charting care not done or back-timing",
+    "Co-signing what you did not see",
+    "Letting an impaired coworker give care"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Freedom to act ends at legal scope"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Ethics and evidence guide each action"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Honesty separates the two"
+  }
+ ],
+ "nclex": "Pick the answer that protects the client first, stays in scope, tells the truth, and keeps ownership."
+}

@@ -1,0 +1,96 @@
+[
+ {
+  "lesson": "m5/bowel-interventions-prevention",
+  "find": "Avoid prolonged use. Avoid them for simple constipation, because they interfere with normal bowel reflexes.",
+  "replace": "Try fluid, fiber, and activity first for simple constipation. Avoid prolonged use, because daily laxatives can interfere with normal bowel reflexes.",
+  "why": "\"Avoid them for simple constipation\" contradicts current practice; short-term use after lifestyle measures is accepted."
+ },
+ {
+  "lesson": "m5/bowel-interventions-prevention",
+  "find": "Watch for constipation and bloating. Keep replacing fluids.",
+  "replace": "If stool stops and the belly bloats, the drug has done too much: assess and report. Keep replacing fluids.",
+  "why": "m5-x2-034 needs the action."
+ },
+ {
+  "id": "m5q-055",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-052",
+  "set": {
+   "guide": [
+    "bowel-interventions-prevention|Bowel medications: when to give, when to hold",
+    "bowel-interventions-prevention|Common traps"
+   ],
+   "hl": [
+    "Never give a laxative when obstruction is suspected",
+    "Hold it and notify the provider. These are signs of possible obstruction. A laxative raises pressure behind the block and the risk of perforation."
+   ]
+  },
+  "why": "Highlight missed the action and reason."
+ },
+ {
+  "id": "m5q-054",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "bowel-interventions-prevention|How does bowel training work?",
+    "bowel-interventions-prevention|Pelvic floor exercises and hygiene"
+   ],
+   "hl": [
+    "ideally after a meal, often breakfast.",
+    "They help both fecal and urinary incontinence.",
+    "Clean the perineal area gently after every stool and pat it dry."
+   ]
+  },
+  "why": "This lesson teaches all three keyed actions."
+ },
+ {
+  "id": "m5-x2-022",
+  "set": {
+   "guide": [
+    "bowel-interventions-prevention|Why start with fluid and fiber?"
+   ],
+   "hl": [
+    "Go slow: raise fiber gradually to limit gas and bloating.",
+    "Check first: a client with heart failure or kidney disease may have a fluid limit. Follow orders."
+   ]
+  },
+  "why": "Highlight missed the fluid-limit line that decides the item."
+ },
+ {
+  "id": "m5-x2-034",
+  "set": {
+   "guide": [
+    "bowel-interventions-prevention|Bowel medications: when to give, when to hold"
+   ],
+   "hl": [
+    "If stool stops and the belly bloats, the drug has done too much: assess and report."
+   ]
+  },
+  "why": "Points to the action."
+ },
+ {
+  "lesson": "m5/bowel-interventions-prevention",
+  "find": "Teach bottled or treated water and well-cooked food.",
+  "replace": "Teach bottled or treated water and well-cooked food. Avoid ice and raw produce.",
+  "why": "m5q-051 needs this."
+ }
+]

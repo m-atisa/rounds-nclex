@@ -1,0 +1,135 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-wound-care-debridement",
+  "find": "Stage III",
+  "replace": "Stage 3",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-wound-care-debridement",
+  "find": "Stage IV",
+  "replace": "Stage 4",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-wound-care-debridement",
+  "append": {
+   "section": "Five ways to debride, and who does each",
+   "field": "bullets",
+   "value": [
+    "<b>Who may cut?</b> On exams, sharp debridement belongs to the surgeon. In some places a specially trained wound nurse may do limited sharp debridement under state rules and facility policy. A staff nurse does not.",
+    "<b>Wet-to-dry is used less today</b> because it hurts and pulls off healthy tissue. You will still see it on exams, so know when to question it."
+   ]
+  },
+  "why": "Current practice context (conservative sharp debridement by trained nurses; wet-to-dry falling out of use) without changing the course answer."
+ },
+ {
+  "id": "m21-x5-002",
+  "set": {
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Why question a wet-to-dry order?",
+    "pressure-injuries-nursing-process|How do you measure and describe a wound?"
+   ],
+   "hl": [
+    "Removal also hurts.",
+    "use a pain scale, including during dressing changes."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x5-014",
+  "set": {
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Why question a wet-to-dry order?",
+    "pressure-injuries-wound-care-debridement|Black wounds: debride"
+   ],
+   "hl": [
+    "Wet-to-dry pulls off everything it sticks to, so it only belongs in wounds that contain dead tissue.",
+    "It acts as a natural cover."
+   ]
+  },
+  "why": "Guide opened eschar care; the wet-to-dry order decides."
+ },
+ {
+  "id": "m21-x5-017",
+  "set": {
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Why must dead tissue go?",
+    "pressure-injuries-wound-care-debridement|Black wounds: debride"
+   ],
+   "hl": [
+    "It hides how deep the wound really is.",
+    "Once the dead tissue is removed, the wound often turns yellow, then red."
+   ]
+  },
+  "why": "Guide opened infection watch; hidden depth decides."
+ },
+ {
+  "id": "m21-x5-019",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Who does what on the team?",
+    "pressure-injuries-wound-care-debridement|The nurse's role and watching for infection"
+   ],
+   "hl": [
+    "Turn and reposition, bathe, give incontinence care, help with meals, report redness or changes",
+    "Assess, stage, plan care, write the teaching plan, evaluate"
+   ]
+  },
+  "why": "Guide opened wound steps; delegation decides."
+ },
+ {
+  "id": "m21b-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches wound color to one rule."
+ },
+ {
+  "id": "m21e-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches wound color to one rule."
+ },
+ {
+  "id": "m21-x5-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches wound color to one rule."
+ },
+ {
+  "id": "m21-x5-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches wound color to one rule."
+ },
+ {
+  "id": "m21-x5-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches wound color to one rule."
+ },
+ {
+  "id": "m21-x5-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches wound color to one rule."
+ },
+ {
+  "id": "m21-x5-018",
+  "set": {
+   "hl": [
+    "is the black and yellow shrinking and the red growing?"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ }
+]

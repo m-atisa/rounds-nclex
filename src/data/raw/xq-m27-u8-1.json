@@ -402,7 +402,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "saving up pills, giving away belongings, goodbye letters, or “I’ll be with him soon.” See this client first and ask directly."
+   ]
   },
   {
    "id": "m27-lg-013",
@@ -440,7 +446,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -505,7 +511,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "Suicide warning signs:",
+    "“I’ll be with him soon.” See this client first and ask directly.",
+    "If a client may be suicidal, stay with them"
+   ]
   },
   {
    "id": "m27-lg-016",
@@ -567,7 +581,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -666,7 +680,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -738,7 +752,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "loss-and-grief|Anticipatory and disenfranchised grief"
+   ],
+   "hl": [
+    "Invite them to share feelings, tell stories, and help with simple comfort care.",
+    "Anticipatory grief does not always lessen grief after the death."
+   ]
   },
   {
    "id": "m27-lg-023",
@@ -771,7 +792,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Worked case: Mr. Ellis, four months a widower",
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "Self-neglect and hopelessness suggest depression.",
+    "Ask directly, “Are you having thoughts of ending your life?”"
+   ]
   },
   {
    "id": "m27-lg-024",
@@ -868,7 +897,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -1134,7 +1163,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "First ask about sleep, mood, and alcohol. Sedatives can mask grief."
+   ]
   },
   {
    "id": "m27-lg-035",
@@ -1231,7 +1266,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "loss-and-grief|Loss: more than death",
+    "loss-and-grief|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A runner after a below-knee amputation loses a body part, a body image, and a way of life.",
+    "choose the response that accepts the feeling and invites the client to talk."
+   ]
   },
   {
    "id": "m27-lg-038",
@@ -1296,7 +1339,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "loss-and-grief|Other models: dual process and Worden’s tasks",
+    "loss-and-grief|Using the stages wisely: Kessler’s sixth stage"
+   ],
+   "hl": [
+    "Find an enduring connection while starting a new life.",
+    "Creating memorials, such as a garden, a scholarship, or a memory walk."
+   ]
   },
   {
    "id": "m27-lg-040",
@@ -1374,7 +1425,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {

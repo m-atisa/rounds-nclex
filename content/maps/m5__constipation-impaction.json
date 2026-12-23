@@ -1,0 +1,85 @@
+{
+ "center": "Constipation and fecal impaction",
+ "note": "The longer stool sits, the harder it gets. Keep it moving, or remove it safely.",
+ "branches": [
+  {
+   "title": "How stool gets stuck",
+   "link": "happens when",
+   "kind": "cause",
+   "points": [
+    "Slow stool loses water and turns hard and dry.",
+    "Opioids, iron, antihistamines, antacids, antidepressants constipate.",
+    "Bed rest, low fluid, no privacy, ignoring the urge."
+   ]
+  },
+  {
+   "title": "Constipation signs",
+   "link": "shows up as",
+   "kind": "sign",
+   "points": [
+    "Fewer than 3 stools a week, hard stool, straining.",
+    "Judge by a change from the client's usual pattern.",
+    "3 a day to 3 a week can be normal."
+   ]
+  },
+  {
+   "title": "Impaction signs",
+   "link": "can become",
+   "kind": "sign",
+   "points": [
+    "Liquid, foul seepage with no formed stool.",
+    "Rectal pain, urges with no result, poor appetite, nausea.",
+    "Can also block urine flow."
+   ]
+  },
+  {
+   "title": "Prevent and teach",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Fiber: 25 g women, 38 g men, always with fluid.",
+    "Toilet after breakfast, feet up, lean forward, no rush.",
+    "Child holding stool: toilet routine, never punish, consider abuse."
+   ]
+  },
+  {
+   "title": "Treat it safely",
+   "link": "is treated with",
+   "kind": "med",
+   "points": [
+    "Try fiber, fluid, and activity before laxatives.",
+    "Opioid constipation: add a stimulant such as senna.",
+    "Manual removal: small pieces, check the pulse, nurse only."
+   ]
+  },
+  {
+   "title": "Stop and report",
+   "link": "is dangerous when",
+   "kind": "danger",
+   "points": [
+    "Vomiting, distention, no gas: hold laxatives and notify.",
+    "Rigid belly and fever: possible hole in the bowel.",
+    "Pulse drops during removal: stop, lay flat, monitor.",
+    "Lasting change in habits: refer to the provider."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 5,
+   "label": "An antidiarrheal makes an impaction worse"
+  },
+  {
+   "from": 3,
+   "to": 1,
+   "label": "Fiber without fluid makes stool harder"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "A softener alone cannot overcome opioid slowing"
+  }
+ ],
+ "nclex": "Liquid stool after days without a formed stool is impaction until proven otherwise. Assess before giving any bowel drug."
+}

@@ -1,13 +1,12 @@
 import { AnimatePresence, motion } from 'motion/react';
-import { useState } from 'react';
-import { MODULE_BY_ID, getTopic, modTag } from '../../data';
+import { getTopic } from '../../data';
 import type { Question } from '../../data/types';
+import { guideFor, useGuidePanel } from '../../lib/guide';
 import type { Confidence, Score } from '../../lib/scoring';
 import type { HintKind } from '../../store/progress';
 import { cx } from '../../lib/util';
 import { Icon } from '../Icon';
-import { TopicArticle } from '../TopicArticle';
-import { Html, Modal } from '../ui';
+import { Html } from '../ui';
 
 /* ------------------------------------------------------------------ */
 /* Hints                                                                */
@@ -100,12 +99,27 @@ export function ConfidencePicker({ value, onChange }: { value: Confidence | null
 /* Feedback / rationale                                                 */
 /* ------------------------------------------------------------------ */
 
-export function Feedback({ q, score, extra }: { q: Question; score: Score; extra?: React.ReactNode }) {
-  const [topicOpen, setTopicOpen] = useState(false);
-  const kind = score.correct ? 'ok' : score.score > 0 ? 'part' : 'no';
-  const head = score.correct ? 'Correct' : score.score > 0 ? 'Partially correct' : 'Not quite';
-  const topic = getTopic(q.moduleId, q.topic);
-  const m = MODULE_BY_ID[q.moduleId];
+export function Feedback({
+  q,
+  score,
+  extra,
+  revealedOnly,
+  hideGuide,
+}: {
+  q: Question;
+  score: Score;
+  extra?: React.ReactNode;
+  /** The student revealed the answer without answering: teach, don't grade. */
+  revealedOnly?: boolean;
+  /** Inside a lesson the study guide is already on the page. */
+  hideGuide?: boolean;
+}) {
+  const panel = useGuidePanel();
+  const kind = revealedOnly ? 'seen' : score.correct ? 'ok' : score.score > 0 ? 'part' : 'no';
+  const head = revealedOnly ? 'Answer revealed' : score.correct ? 'Correct' : score.score > 0 ? 'Partially correct' : 'Not quite';
+  const guide = hideGuide ? null : guideFor(q);
+  const part = guide && getTopic(q.moduleId, guide.main.topicId)?.sections?.[guide.main.sec];
+  const isOpen = panel.q?.id === q.id;
   return (
     <motion.div
       className={cx('feedback', kind)}
@@ -120,51 +134,48 @@ export function Feedback({ q, score, extra }: { q: Question; score: Score; extra
           animate={{ scale: 1 }}
           transition={{ type: 'spring', stiffness: 500, damping: 18, delay: 0.1 }}
         >
-          <Icon name={score.correct ? 'check' : score.score > 0 ? 'minus' : 'x'} />
+          <Icon name={revealedOnly ? 'eye' : score.correct ? 'check' : score.score > 0 ? 'minus' : 'x'} />
         </motion.span>
         {head}
-        {score.possible > 1 && (
+        {revealedOnly && <span className="fb-score">Not counted in your score</span>}
+        {!revealedOnly && score.possible > 1 && (
           <span className="fb-score">
             {score.earned}/{score.possible} pts
           </span>
         )}
       </div>
       {extra}
-      {q.bestAnswer && !score.correct && (
-        <p className="fb-best">Every choice here was partly right. The question asks for the <b>best</b> one: read why each choice falls short below.</p>
+      {q.bestAnswer && !score.correct && !revealedOnly && (
+        <p className="fb-best">Every choice here was partly right. The question asks for the <b>best</b> one: read why each choice falls short above.</p>
       )}
-      <h4 className="fb-sub">Rationale</h4>
+      <h4 className="fb-sub">Why</h4>
       <Html as="p" html={q.rationale} />
+      {q.note && (
+        <div className="fb-note">
+          <b>Clinical note</b> <Html html={q.note} />
+        </div>
+      )}
       {q.takeaway && (
         <div className="takeaway">
-          <Icon name="sparkle" />
+          <Icon name="bulb" />
           <div>
             <b>Takeaway</b> <Html html={q.takeaway} />
           </div>
         </div>
       )}
-      <div className="fb-links">
-        <span className="faint fb-cats">
-          {q.cjmm} · {q.focus} · {q.clientNeed}
-        </span>
-        {topic && (
-          <button type="button" className="btn btn-sm" onClick={() => setTopicOpen(true)}>
-            <Icon name="book" /> Review: {topic.title}
-          </button>
-        )}
-      </div>
-      {topic && (
-        <Modal
-          open={topicOpen}
-          onClose={() => setTopicOpen(false)}
-          wide
-          title={<span className="eyebrow">{modTag(m)} · {m?.title}</span>}
-        >
-          <div style={{ ['--mc' as string]: m?.color }}>
-            <TopicArticle moduleId={q.moduleId} topic={topic} compact />
-          </div>
-        </Modal>
+      {part && (
+        <button type="button" className="fb-guide" onClick={() => (isOpen ? panel.close() : panel.open(q))} aria-expanded={isOpen}>
+          <Icon name="book" />
+          <span>
+            <b>{isOpen ? 'Hide the study guide' : 'See it in the study guide'}</b>
+            <small>{part.heading}</small>
+          </span>
+          <Icon name="chevronRight" />
+        </button>
       )}
+      <p className="faint fb-cats">
+        {q.cjmm} · {q.focus} · {q.clientNeed}
+      </p>
     </motion.div>
   );
 }

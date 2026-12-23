@@ -215,7 +215,10 @@
      "check": {
       "q": "Digoxin is due. The radial pulse feels irregular at about 64. What do you do before giving it?",
       "a": "Count the apical pulse yourself for a full 60 seconds. Compare it with the hold parameters and the last reading. Report a new irregular rhythm."
-     }
+     },
+     "bullets": [
+      "<b>Pulse deficit:</b> two nurses count the apical and radial pulses at the same time. Apical 108 minus radial 88 is a deficit of 20. Some beats are too weak to reach the wrist. Chart it and tell the provider. The radial rate is never higher than the apical rate."
+     ]
     },
     {
      "heading": "Normal rates by age, and brady- versus tachy-",
@@ -232,23 +235,23 @@
       "rows": [
        [
         "Newborn and infant",
-        "100–170 (course); about 120–160 in many references",
-        "30–60 newborn (course); about 30–50 infant"
+        "100–170 (course); up to about 190 awake in PALS tables",
+        "30–60 newborn (course); about 30–53 infant"
        ],
        [
         "Toddler",
-        "About 90–140",
-        "About 25–32"
+        "About 98–140 awake",
+        "About 22–37"
        ],
        [
         "Child",
         "70–110 (course)",
-        "About 20–30"
+        "About 18–28"
        ],
        [
         "Adolescent",
-        "About 60–90",
-        "About 16–20"
+        "60–100",
+        "12–20"
        ],
        [
         "Adult, any age",
@@ -404,7 +407,10 @@
      "check": {
       "q": "A client’s pulse rose from 78 to 108 after she walked back from the bathroom. What do you do?",
       "a": "Let her rest about 5 minutes and recount. If it stays high at rest, look for fever, pain, bleeding, or a rhythm change, and report it."
-     }
+     },
+     "bullets": [
+      "<b>Fast, weak pulse with bleeding:</b> press firmly on the wound first. If no wound shows, check the dressing, drains, skin, and mental status."
+     ]
     },
     {
      "heading": "Predict the pulse: six practice cases",
@@ -593,7 +599,15 @@
      "check": {
       "q": "A client with four rib fractures breathes 26 times a minute, shallowly, with pain at 8 out of 10. What helps most?",
       "a": "Give the prescribed pain medicine, then coach deep breathing and incentive spirometry. Recheck rate, depth, and SpO₂."
-     }
+     },
+     "bullets": [
+      [
+       "<b>After an opioid, slow but easy to wake:</b> stay, keep the client awake, and coach deep breaths. Hold more opioid, raise the head of the bed, and call the provider.",
+       "<b>Hard to wake or barely breathing:</b> support breathing, give prescribed naloxone, and call for help.",
+       "<b>Drowsy and vomiting:</b> turn the client on the side first, with suction close by.",
+       "<b>Rib pain plan is working:</b> slower, deeper breaths, spirometer goal met, and steady SpO₂."
+      ]
+     ]
     },
     {
      "heading": "Pulse oximetry: get a reading you can trust",
@@ -612,7 +626,13 @@
      "check": {
       "q": "The oximeter reads 82%. The client is talking comfortably with pink lips. The oximeter shows a pulse of 48, but her radial pulse is 88. What is going on?",
       "a": "The reading is probably false; the sensor is missing beats. Warm the hand or change sites, and recheck before acting on 82%."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Movement or shivering</b> also breaks the signal.",
+       "<b>Low hemoglobin:</b> SpO₂ can be normal while the tissues still lack oxygen. It shows the percent of hemoglobin that is full, not how much hemoglobin there is."
+      ]
+     ]
     },
     {
      "heading": "Common traps with pulse, breathing, and SpO₂",
@@ -654,7 +674,7 @@
       "Your course materials define orthopnea as “inability to breathe sitting horizontal.” Current standard: breathlessness lying flat, relieved by sitting or standing up.",
       "Your course materials say to turn the client onto the left side for the apical pulse. Current standard: lying on the back or sitting is routine; the left side helps faint sounds but shifts the apex.",
       "Your course materials pair the bell with “murmurs/bruits.” Current standard: the bell is for low-pitched sounds; many murmurs are high-pitched and heard with the diaphragm.",
-      "Your course materials give infant 100–170 and child 70–110 bpm. Current standard: references vary (many list 120–160 for newborns). Use the course range on course exams.",
+      "Your course materials give infant 100–170 and child 70–110 bpm. Current standard: references vary (PALS, pediatric advanced life support, lists up to about 190 awake for infants). Use the course range on course exams.",
       "Your course materials cite a skills-book table for breathing rates that was not available. This lesson uses the common adult range of 12–20. Bradypnea cutoffs vary (under 10 or under 12).",
       "Your course materials define hyperventilation as deep and hypoventilation as shallow. Current standard: both compare breathing with the body’s need and its effect on CO₂.",
       "Your course materials say pulse oximetry fails on cold, dirty, or polished fingers. Added: artificial nails block light too, and the FDA cautions about falsely high readings on darker skin.",

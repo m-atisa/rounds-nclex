@@ -1,0 +1,205 @@
+[
+ {
+  "lesson": "m51/med-safety-admin",
+  "append": {
+   "section": "The six rights and the check for each",
+   "field": "bullets",
+   "value": "<b>The client questions a pill:</b> stop. Recheck the label, order, and MAR before you explain anything."
+  },
+  "why": "m51-ma-008 tests this first step."
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "append": {
+   "section": "Timing, crushing, PRN follow-up, and refusals",
+   "field": "bullets",
+   "value": [
+    "<b>Late meal:</b> hold rapid-acting mealtime insulin until the food is there and the client can eat.",
+    "<b>Good response to an opioid:</b> less pain, awake and talking, and normal breathing. Low pain in a client who is hard to wake is danger, not success."
+   ]
+  },
+  "why": "m51-ma-018 and m51-ma-042 test these."
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "Examples: scanning a spare armband taped to the cart, or overriding an alert without checking.",
+  "replace": "Examples: scanning a spare armband taped to the cart, scanning one vial for several doses, or overriding an alert without checking. If an armband will not scan, print a new one and scan it on the client.",
+  "why": "m51-ma-019 and m51-ma-020 test these."
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "append": {
+   "section": "Diverse clients, settings, cost, and ethics",
+   "field": "bullets",
+   "value": "<b>Codeine and genes:</b> it gives some people little relief and others too much effect. Report a personal or family history of either one before surgery."
+  },
+  "why": "m51-ma-041 tests this."
+ },
+ {
+  "id": "m51-ma-002",
+  "set": {
+   "guide": [
+    "med-safety-admin|Order types and unclear orders",
+    "med-safety-admin|How the NCLEX tests this"
+   ],
+   "hl": [
+    "STAT",
+    "Given immediately, and only once",
+    "rank by risk to the client, then by order type."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-008",
+  "set": {
+   "guide": [
+    "med-safety-admin|The six rights and the check for each"
+   ],
+   "hl": [
+    "stop. Recheck the label, order, and MAR before you explain anything.",
+    "Compare the label with the order three times."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-010",
+  "set": {
+   "guide": [
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "Ask why the client refuses. Explain the purpose and the risks of skipping it.",
+    "Chart the refusal and notify the prescriber."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-013",
+  "set": {
+   "guide": [
+    "med-safety-admin|Error-prone abbreviations: write it out"
+   ],
+   "hl": [
+    "Read as 0 or 4, so “10U” looks like 100",
+    "Mixed up with each other or with QID",
+    "Morphine and magnesium sulfate confused"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-018",
+  "set": {
+   "guide": [
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "hold rapid-acting mealtime insulin until the food is there and the client can eat."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-019",
+  "set": {
+   "guide": [
+    "med-safety-admin|Barcode scanning and look-alike, sound-alike drugs"
+   ],
+   "hl": [
+    "If an armband will not scan, print a new one and scan it on the client.",
+    "At the bedside, you scan the client’s armband and then each drug."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-020",
+  "set": {
+   "guide": [
+    "med-safety-admin|Barcode scanning and look-alike, sound-alike drugs"
+   ],
+   "hl": [
+    "scanning a spare armband taped to the cart, scanning one vial for several doses, or overriding an alert without checking."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-032",
+  "set": {
+   "guide": [
+    "med-safety-admin|Teaching clients to manage their own medicines"
+   ],
+   "hl": [
+    "Never share prescriptions or take someone else’s. Never stop a drug without the prescriber.",
+    "storage in a cool, dry place away from food.",
+    "starting, taking, adding, reviewing, and stopping a medicine."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-037",
+  "set": {
+   "guide": [
+    "med-safety-admin|Teaching clients to manage their own medicines",
+    "med-safety-admin|Lifespan and home safety"
+   ],
+   "hl": [
+    "Mixed pills in one bottle: unsafe.",
+    "Use one pharmacy. Keep a current list."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-039",
+  "set": {
+   "guide": [
+    "med-safety-admin|Diverse clients, settings, cost, and ethics"
+   ],
+   "hl": [
+    "People experiencing homelessness may lack insurance, storage, or routines.",
+    "Ask open questions: “Tell me more about why you stopped the medicine.”"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-041",
+  "set": {
+   "guide": [
+    "med-safety-admin|Diverse clients, settings, cost, and ethics"
+   ],
+   "hl": [
+    "it gives some people little relief and others too much effect. Report a personal or family history of either one before surgery.",
+    "Pharmacogenetics studies how genes change drug response."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-042",
+  "set": {
+   "guide": [
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "less pain, awake and talking, and normal breathing.",
+    "recheck pain within about 30 to 60 minutes."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ma-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught timing rule."
+ }
+]

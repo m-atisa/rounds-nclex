@@ -1,0 +1,90 @@
+{
+ "center": "Cultural variations in care",
+ "note": "A cultural pattern is a clue to ask about. It is never a rule about one person.",
+ "branches": [
+  {
+   "title": "Communication",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Looking down or silence may show respect",
+    "A nod may mean “I hear you,” not “yes”",
+    "Check with teach-back or a return demonstration",
+    "New confusion or slurred speech is never cultural"
+   ]
+  },
+  {
+   "title": "Space and time",
+   "link": "is shaped by",
+   "kind": "concept",
+   "points": [
+    "Explain and ask before you touch",
+    "Same-gender caregiver when possible",
+    "Late? Ask why, then plan together",
+    "Tie medicine times to daily events"
+   ]
+  },
+  {
+   "title": "Skin and oxygen checks",
+   "link": "are checked by",
+   "kind": "test",
+   "points": [
+    "Dark skin: look at mouth, eyelid lining, nail beds, palms",
+    "Feel for warmth, swelling, and firmness",
+    "Pulse oximeter may read falsely high",
+    "Hard palate shows yellow color best"
+   ]
+  },
+  {
+   "title": "Who controls health",
+   "link": "is matched by",
+   "kind": "teach",
+   "points": [
+    "“I control it”: give logs, goals, choices",
+    "“God or fate”: link faith with treatment",
+    "“The doctor decides”: involve the trusted person",
+    "A belief is not noncompliance"
+   ]
+  },
+  {
+   "title": "Food, faith, family",
+   "link": "is honored by",
+   "kind": "action",
+   "points": [
+    "Ask about diet laws, fasting, and washing",
+    "Heparin and enoxaparin come from pigs: be honest",
+    "Shaky while fasting: check glucose first",
+    "Family may speak; confirm the legal decision-maker"
+   ]
+  },
+  {
+   "title": "Genes and drug safety",
+   "link": "can cause",
+   "kind": "danger",
+   "points": [
+    "Carbamazepine: check the gene test; report any rash",
+    "Warfarin: may need less; watch bleeding",
+    "Codeine: too sleepy, slow breathing: help first",
+    "ACE inhibitor: lip or tongue swelling, call 911"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Ask what the client believes before you teach"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Diet, fasting, and genes all change medicine safety"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Trust the client's signs over one number"
+  }
+ ],
+ "nclex": "Safety comes before culture questions. Once the client is stable, ask the person, not the group."
+}

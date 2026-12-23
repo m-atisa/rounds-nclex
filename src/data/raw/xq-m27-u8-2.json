@@ -238,7 +238,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-nursing-care|Normal or concerning? Reading your findings"
+   ],
+   "hl": [
+    "Report a plan, hopeless statements, or giving away belongings right away.",
+    "Screen all grieving older adults for depression"
+   ]
   },
   {
    "id": "m27-gc-008",
@@ -269,7 +276,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-nursing-care|Age, sex, culture, and substance use"
+   ],
+   "hl": [
+    "But sex alone does not predict a grief reaction. Ask; do not assume.",
+    "Some cultures discourage men from crying."
+   ]
   },
   {
    "id": "m27-gc-009",
@@ -611,7 +625,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "grief-nursing-care|Assessing the grieving client"
+   ],
+   "hl": [
+    "cuts, weight loss, poor hygiene, and headaches or stomach pain with no clear cause.",
+    "Look for signs of self-harm and self-neglect."
+   ]
   },
   {
    "id": "m27-gc-019",
@@ -708,7 +729,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1141,7 +1162,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -1202,7 +1223,7 @@
     "Incorrect. Overworking is avoidance worth discussing, but this question gives advice before assessing safety."
    ],
    "priority": true,
-   "rationale": "This client has several risk factors: the sudden, devastating loss of a child, weak support, avoidance coping through overwork, weight loss, and new insomnia triggered by the holidays. Further questions should cover suicidal thoughts, substance or alcohol use, daily nutrition, and support. Safety comes first, so the nurse asks directly about suicidal thoughts, then assesses nutrition and supports. At 3 months, her intense grief is still within the expected window, but she is at high risk if untreated.",
+   "rationale": "This client has several risk factors: the death of a child, weak support, avoidance coping through overwork, weight loss, and new insomnia triggered by the holidays. Further questions should cover suicidal thoughts, substance or alcohol use, daily nutrition, and support. Safety comes first, so the nurse asks directly about suicidal thoughts, then assesses nutrition and supports. At 3 months, her intense grief is still within the expected window, but she is at high risk if untreated.",
    "takeaway": "In a high-risk grieving client, ask about suicide first, then nutrition, substance use, and support.",
    "hintContent": "Which question could reveal an immediate threat to her life?",
    "hintStrategy": "Rank assessment questions by risk: safety, then physiological needs, then relationships and coping.",
@@ -1212,7 +1233,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-nursing-care|Worked case: Josie, three months after Tasha",
+    "grief-nursing-care|Normal or concerning? Reading your findings"
+   ],
+   "hl": [
+    "Safety comes first: ask about suicidal thoughts and alcohol or drug use.",
+    "screen every grieving client for suicidal thoughts and substance use."
+   ]
   },
   {
    "id": "m27-gc-037",
@@ -1352,7 +1381,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1385,7 +1414,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-nursing-care|Assessing the grieving client"
+   ],
+   "hl": [
+    "New chest tightness or trouble breathing is never “just grief.” Assess it first as a possible heart or lung emergency."
+   ]
   },
   {
    "id": "m27-gc-042",

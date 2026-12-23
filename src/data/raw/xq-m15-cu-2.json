@@ -429,7 +429,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {
@@ -896,7 +896,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oxygenation-perfusion-judgment|0910: “Something doesn’t feel right”",
+    "oxygenation-perfusion-judgment|Why heart rate rises and urine output falls"
+   ],
+   "hl": [
+    "Add the perfusion cues: BP fell from 104/66 to 98/60 while HR climbed to 108.",
+    "A falling BP with a rising HR adds more concern."
+   ]
   },
   {
    "id": "m15-opj-027",
@@ -1004,7 +1012,7 @@
    "id": "m15-opj-030",
    "topic": "oxygenation-perfusion-judgment",
    "type": "sata",
-   "stem": "Thirty minutes after prescribed therapy, the nurse reassesses a post-op client who had SpO₂ 87%, RR 30, and HR 108. Which findings indicate improvement? Select all that apply.",
+   "stem": "One hour after prescribed therapy, the nurse reassesses a post-op client who had SpO₂ 87%, RR 30, HR 108, and urine output of 25 mL/h. Which findings indicate improvement? Select all that apply.",
    "options": [
     "Heart rate 92",
     "Speaks in complete sentences",
@@ -1219,7 +1227,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": false
   },
@@ -1316,7 +1324,11 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Quitting is one of the best things he can do for his lungs, heart, and healing.",
+    "Then respect his choice: “The decision is yours. If you want help, we can make a plan together.”"
+   ]
   },
   {
    "id": "m15-opj-040",

@@ -1,0 +1,190 @@
+[
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "and zero it as the policy directs.",
+  "replace": "and zero it as the policy directs. Relevel after every position change. Too low reads falsely high; too high reads falsely low.",
+  "why": "Q024 and Q038 test this; not taught"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "and absent breath sounds on one side.",
+  "replace": "and absent breath sounds on one side. Give oxygen, stay, and call the provider now.",
+  "why": "Q025 action"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "Spread a fluid limit over the day, and count ice chips.",
+  "replace": "Spread a fluid limit over the day. Count anything liquid at room temperature: ice chips, gelatin, soup, and ice cream.",
+  "why": "Q040 tests gelatin"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "check BP, potassium, and urine output.",
+  "replace": "check BP, potassium (normal 3.5–5.0 mEq/L), and urine output. If the client gets dizzy after a diuretic, help them sit or lie down first, then check BP.",
+  "why": "Q034 and Q039 facts"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "Older adults and young children have the least reserve.",
+  "replace": "Older adults and young children have the least reserve. Before any bolus, listen to the lungs and check the neck veins.",
+  "why": "Q035 deciding fact"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "The RN also reviews and trends the weight.",
+  "replace": "The RN also reviews and trends the weight. If the UAP reports a big gain, assess lungs, edema, and vital signs, then call the provider.",
+  "why": "Q028 order of actions"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "append": {
+   "section": "Weight math: 1 kg equals 1 liter",
+   "field": "bullets",
+   "value": "<b>At home:</b> a fast gain with trouble lying flat needs a call the same day. Clients do not change a water pill dose unless the provider gave a written plan."
+  },
+  "why": "Q029 and Q032"
+ },
+ {
+  "id": "m6-fve-005",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Weight math: 1 kg equals 1 liter"
+   ],
+   "hl": [
+    "Daily weight is the best fluid measure.",
+    "So a fast change in weight is a change in fluid."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fve-020",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Common traps: look-alikes to tell apart",
+    "fe-volume-excess|Why fluid builds up: causes and mechanisms"
+   ],
+   "hl": [
+    "Mostly water kept, low sodium, little edema vs sodium and water kept, with edema",
+    "Sodium of 126 mEq/L with concentrated urine"
+   ]
+  },
+  "why": "the comparison row answers it"
+ },
+ {
+  "id": "m6-fve-023",
+  "set": {
+   "guide": [
+    "fe-volume-excess|CVP: the right heart’s filling pressure",
+    "fe-volume-excess|Third spacing: a wet body with dry vessels"
+   ],
+   "hl": [
+    "Hypovolemia: bleeding, fluid loss, or fluid lost to a third space"
+   ]
+  },
+  "why": "HL missed the low CVP row"
+ },
+ {
+  "id": "m6-fve-024",
+  "set": {
+   "guide": [
+    "fe-volume-excess|CVP: the right heart’s filling pressure",
+    "fe-volume-excess|Measuring CVP and keeping the line safe"
+   ],
+   "hl": [
+    "Hypervolemia, or a weak pump (poor contractility, right heart failure)",
+    "High means too much volume or a weak right heart"
+   ]
+  },
+  "why": "deciding row"
+ },
+ {
+  "id": "m6-fve-028",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Who does what: weighing versus assessing",
+    "fe-volume-excess|Weight math: 1 kg equals 1 liter"
+   ],
+   "hl": [
+    "If the UAP reports a big gain, assess lungs, edema, and vital signs, then call the provider."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fve-029",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Weight math: 1 kg equals 1 liter",
+    "fe-volume-excess|Labs go down, assessments go up"
+   ],
+   "hl": [
+    "a fast gain with trouble lying flat needs a call the same day."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fve-034",
+  "set": {
+   "guide": [
+    "fe-volume-excess|First-do priorities: RESTRICT"
+   ],
+   "hl": [
+    "If the client gets dizzy after a diuretic, help them sit or lie down first, then check BP."
+   ]
+  },
+  "why": "GUIDE opened the labs part"
+ },
+ {
+  "id": "m6-fve-035",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Why fluid builds up: causes and mechanisms",
+    "fe-volume-excess|Labs go down, assessments go up"
+   ],
+   "hl": [
+    "Before any bolus, listen to the lungs and check the neck veins."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fve-038",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Measuring CVP and keeping the line safe"
+   ],
+   "hl": [
+    "Relevel after every position change."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fve-040",
+  "set": {
+   "guide": [
+    "fe-volume-excess|First-do priorities: RESTRICT"
+   ],
+   "hl": [
+    "Count anything liquid at room temperature: ice chips, gelatin, soup, and ice cream."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-164",
+  "set": {
+   "guide": [
+    "fe-volume-excess|Third spacing: a wet body with dry vessels",
+    "fe-volume-excess|Too much fluid: hypervolemia vs third spacing"
+   ],
+   "hl": [
+    "Third-spaced fluid is in the body but useless to circulation.",
+    "So the client may show deficit signs: a fast, weak pulse, low BP, and low urine output."
+   ]
+  },
+  "why": "HL described heart failure"
+ }
+]

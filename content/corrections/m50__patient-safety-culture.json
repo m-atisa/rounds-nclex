@@ -1,0 +1,465 @@
+[
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "Assess the client first: vital signs and the drug’s effects.",
+  "replace": "Drug or blood still running? Stop it. Then assess the client first: vital signs and the drug’s effects.",
+  "why": "m50-x1-062 and -063 key stopping the infusion; the steps said only assess."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "Disclose to the client per policy, usually with the provider.",
+  "replace": "Disclose to the client per policy, usually with the provider. If the client asks you directly, answer honestly and say how you are watching them.",
+  "why": "m50-x1-070 keys an honest answer."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Transfusion reaction:</b> chills, fever, back pain, or dark urine. Stop the blood, keep the vein open with normal saline through new tubing, then call the provider and blood bank.",
+   "section": "Medication errors: what are they, and what next?"
+  },
+  "why": "m50-x1-063 keys this; the guide opened unrelated text."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client says a pill looks wrong?</b> Hold it and check the order and pharmacy record. A good scan does not prove the order is right.",
+   "section": "Medication errors: what are they, and what next?"
+  },
+  "why": "m50-x1-071 keys this."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Chart it like this:</b> “10 units given; 4 units prescribed. Glucose 62. Juice given; provider notified.” No reasons, no blame.",
+   "section": "Medication errors: what are they, and what next?"
+  },
+  "why": "m50-x1-073 tests factual charting."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client on the floor?</b> Check for injury, including the head, before moving them. Blood thinners raise bleeding risk.",
+   "section": "What are breach of care and risk management?"
+  },
+  "why": "m50-x1-072 keys this; not taught here."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Door alarm broken and a resident is exit-seeking?</b> Assign constant observation now. Then report the alarm. Checks every 15 minutes leave gaps.",
+   "section": "What are breach of care and risk management?"
+  },
+  "why": "m50-x1-067 keys this."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client getting worse?</b> Assign an RN. LPNs and aides fit stable clients with expected outcomes.",
+   "section": "How do staffing and personal habits affect safety?"
+  },
+  "why": "m50-x1-064 keys this assignment change."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Floated or asked beyond your skill?</b> Tell the charge nurse or instructor about the gap and ask for a suitable task. Do not accept it, and do not walk out.",
+   "section": "How do staffing and personal habits affect safety?"
+  },
+  "why": "m50-x1-065 and m50-pro-044 key this."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A colleague tells you in secret about taking drugs?</b> Say you care, that you must report it, and that treatment programs exist.",
+   "section": "North Carolina practice note"
+  },
+  "why": "m50-x1-077 keys this response."
+ },
+ {
+  "id": "m50-x1-062",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Drug or blood still running? Stop it."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-063",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Stop the blood, keep the vein open with normal saline through new tubing, then call the provider and blood bank."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-070",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "If the client asks you directly, answer honestly and say how you are watching them."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-071",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Hold it and check the order and pharmacy record."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-073",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "10 units given; 4 units prescribed.",
+    "Chart the facts, without mentioning the incident report."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-034",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Then assess the client first: vital signs and the drug’s effects."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-084",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?",
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Then assess the client first: vital signs and the drug’s effects.",
+    "Notify the provider and charge nurse; follow new orders.",
+    "Chart the facts, without mentioning the incident report.",
+    "Complete the incident report."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-076",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "A late dose with no effect is an error with no harm."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-072",
+  "set": {
+   "guide": [
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Check for injury, including the head, before moving them."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-067",
+  "set": {
+   "guide": [
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Assign constant observation now. Then report the alarm."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-064",
+  "set": {
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "Assign an RN. LPNs and aides fit stable clients with expected outcomes.",
+    "RNs spot early decline and act."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-065",
+  "set": {
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "Tell the charge nurse or instructor about the gap and ask for a suitable task.",
+    "Never perform an act you are uncertain how to perform."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-044",
+  "set": {
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "Tell the charge nurse or instructor about the gap and ask for a suitable task.",
+    "Never perform an act you are uncertain how to perform."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-077",
+  "set": {
+   "guide": [
+    "patient-safety-culture|North Carolina practice note"
+   ],
+   "hl": [
+    "Say you care, that you must report it, and that treatment programs exist."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-089",
+  "set": {
+   "guide": [
+    "patient-safety-culture|Common traps: look-alike terms",
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Reached client with serious harm → sentinel. Caught in time → near miss."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-030",
+  "set": {
+   "guide": [
+    "patient-safety-culture|What is a sentinel event?",
+    "patient-safety-culture|Sentinel events: course wording vs. current rules"
+   ],
+   "hl": [
+    "Invasive procedure on the wrong client or wrong site",
+    "Unintended retention of a foreign object",
+    "suicide 2 days after psychiatric discharge"
+   ],
+   "optionRationales[1]": "Correct. Suicide within 7 days of discharge from inpatient care is a sentinel event.",
+   "rationale": "The Joint Commission defines a sentinel event as a patient safety event, not primarily related to the natural course of the client’s illness, that reaches the client and results in death, severe harm, or permanent harm. It also lists events that always qualify, including retained foreign objects, wrong-site procedures, and suicide within 7 days of discharge from inpatient care. These require immediate investigation and a comprehensive root cause analysis. The near misses and the late dose should still be reported because they reveal system weaknesses, but they did not reach the client with serious harm. The barcode near miss is tempting because a wrong-client error is serious, but scanning caught it before it reached the client."
+  },
+  "why": "Highlight missed the deciding line. Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "id": "m50-x1-075",
+  "set": {
+   "guide": [
+    "patient-safety-culture|What is a sentinel event?",
+    "patient-safety-culture|Sentinel events: course wording vs. current rules"
+   ],
+   "hl": [
+    "suicide 2 days after psychiatric discharge",
+    "If not, it is a near miss."
+   ],
+   "optionRationales[3]": "Correct. Suicide within 7 days of discharge from inpatient care is on the sentinel event list.",
+   "rationale": "A sentinel event is a safety event, not primarily related to the client’s illness, that reaches the client and causes death, severe harm, or permanent harm, and certain events always count. Suicide in a health care setting or within 7 days of discharge is on that list. The wrong-site procedure is tempting because wrong-site surgery is a sentinel event, but this one was caught at the time-out and did not reach the client, making it a near miss. A stage 2 pressure injury is a quality concern but does not meet sentinel event criteria."
+  },
+  "why": "Highlight missed the deciding line. Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "id": "m50-x1-087",
+  "set": {
+   "guide": [
+    "patient-safety-culture|What is a sentinel event?",
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Save equipment and packaging.",
+    "protect and assess the client, and notify the provider and supervisor.",
+    "Chart the facts and complete the incident report."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-107",
+  "set": {
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "skilled communication",
+    "True collaboration",
+    "Appropriate staffing",
+    "Meaningful recognition"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-x1-085",
+  "set": {
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "skilled communication",
+    "Effective decision-making",
+    "Appropriate staffing",
+    "Meaningful recognition"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m50-pro-032",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Taught list of good fixes."
+ },
+ {
+  "id": "m50-pro-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Taught example."
+ },
+ {
+  "id": "m50-pro-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Taught example and response."
+ },
+ {
+  "id": "m50-pro-038",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts by one taught test."
+ },
+ {
+  "id": "m50-pro-045",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught distinction."
+ },
+ {
+  "id": "m50-x1-069",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught RCA rule."
+ },
+ {
+  "id": "m50-x1-075",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches the taught list."
+ },
+ {
+  "id": "m50-x1-088",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches the taught list."
+ },
+ {
+  "id": "m50-x1-090",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule on Beers drugs."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "death, permanent harm, or severe temporary harm",
+  "replace": "death, severe harm, or permanent harm",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours.",
+  "all": true
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "The 72-hour window. Your",
+  "replace": "The discharge window. Your",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "Current standard: the 72-hour window applies to suicide. Abduction, rape, assault, and homicide count when they happen on site.",
+  "replace": "Current standard: the window is <b>7 days</b>, and it applies to suicide. Abduction, rape, assault, and homicide count when they happen while the client is under the facility’s care.",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "Suicide in a 24-hour staffed setting or within 72 hours of discharge (including from the ED); the others count on site",
+  "replace": "Suicide in a health care setting or within 7 days of discharge (including from the ED); the others count while under the facility’s care",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "A client attempts suicide 2 days after discharge from an inpatient psychiatric unit and has permanent harm.",
+  "replace": "A client dies by suicide 2 days after discharge from an inpatient psychiatric unit.",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "Yes. Suicide or attempt with serious harm within 72 hours of discharge from a 24-hour setting counts in both the course and current versions.",
+  "replace": "Yes. Two days is inside both windows: 72 hours in the course guide and 7 days in the current policy.",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "Current: the 72-hour window applies to suicide; the others count on site.",
+  "replace": "Current: suicide counts within 7 days of discharge; the others count while the client is under the facility’s care. From January 2027, suicide attempts count too.",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ },
+ {
+  "lesson": "m50/patient-safety-culture",
+  "find": "72-hour window",
+  "replace": "Discharge window",
+  "why": "Joint Commission sentinel event policy (July 2026 manual): death, severe harm, or permanent harm; suicide window is 7 days, not 72 hours."
+ }
+]

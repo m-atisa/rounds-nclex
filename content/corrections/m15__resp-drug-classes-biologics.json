@@ -1,0 +1,91 @@
+[
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "cannot make the Ellipta inhaler “click” in her mouth and coughs when she tries a fast breath",
+  "replace": "cannot pull a fast, deep breath through her Ellipta inhaler and coughs each time she tries",
+  "why": "The Ellipta clicks when the cover opens, not when the client inhales."
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "can follow any dose, even after a year of use, and can start hours later.",
+  "replace": "can follow any dose, even after a year of use, and can start hours later. Throat tightness, hives, hoarseness, or low blood pressure: give IM epinephrine first, then call for help.",
+  "why": "Questions 018 and 031 need the first action, which no part taught."
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "The provider tapers them slowly.",
+  "replace": "Weeks of steroids quiet the adrenal glands, so a sudden stop can cause a crisis. The provider tapers them slowly.",
+  "why": "Teaches why, needed for question 021."
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "Hold the dose, get a level, and report.",
+  "replace": "Hold the oral dose or stop the infusion first. Then get a level and report.",
+  "why": "Question 009 asks about a running infusion."
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "TSLP, an alarm signal from airway lining cells",
+  "replace": "TSLP, an alarm signal from airway lining cells; approved for any type of severe asthma, no IgE or eosinophil marker needed",
+  "why": "Question 033 needs this fact."
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "Slow mist lasts about 1.5 seconds; steps are turn, open, press",
+  "replace": "Slow mist lasts about 1.5 seconds; steps are turn, open, press. Twisting the base takes hand strength",
+  "why": "Question 022 depends on this limit."
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "An ICS is added mainly for repeated flare-ups with high blood eosinophils.",
+  "replace": "An ICS is added mainly for repeated flare-ups with high blood eosinophils (about 300 cells/µL or more).",
+  "why": "Gives the number used in questions 015 and 042."
+ },
+ {
+  "id": "m15-rdc-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matching each drug to its target is recall with simple application, not analysis."
+ },
+ {
+  "id": "m15-rdc-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recall of which labels carry the boxed warning; not multi-cue analysis."
+ },
+ {
+  "id": "m15-rdc-030",
+  "set": {
+   "guide": [
+    "resp-drug-classes-biologics|Common traps: fixing the memory hooks",
+    "resp-drug-classes-biologics|The eight-class map: rescue, control, special watch"
+   ],
+   "hl": [
+    "Ipratropium is slower than albuterol",
+    "A SABA (or prescribed ICS-formoterol) comes first. Ipratropium is a COPD reliever or an add-on in severe attacks."
+   ]
+  },
+  "why": "Opened the combination inhaler part, not the rescue rule."
+ },
+ {
+  "id": "m15-rdc-038",
+  "set": {
+   "hl": [
+    "Give it slowly by infusion pump. A fast push can cause a dangerous heart rhythm, low blood pressure, or seizures."
+   ]
+  },
+  "why": "The highlight missed the infusion-rate line that decides the item."
+ },
+ {
+  "id": "m15-rdc-014",
+  "set": {
+   "hl": [
+    "Using one ICS-formoterol inhaler daily and as needed is called MART.",
+    "The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11."
+   ]
+  },
+  "why": "The highlight missed the daily puff limit."
+ }
+]

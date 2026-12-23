@@ -1,0 +1,90 @@
+{
+ "center": "Enemas and bladder irrigation",
+ "note": "Two skills that run fluid into the body by tube: into the bowel or into the bladder.",
+ "branches": [
+  {
+   "title": "Pick the right enema",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Tap water is hypotonic: never repeat it. Water intoxication lowers sodium.",
+    "Normal saline is isotonic: safest large volume, also for children.",
+    "Sodium phosphate: about 120 mL, only one in 24 hours.",
+    "Oil-retention: 150–200 mL, held 30–60 minutes."
+   ]
+  },
+  {
+   "title": "Do not give an enema",
+   "link": "is unsafe with",
+   "kind": "danger",
+   "points": [
+    "Bowel obstruction, perforation, or severe belly pain of unknown cause.",
+    "Recent rectal or colon surgery.",
+    "Very low neutrophils or platelets.",
+    "Sodium phosphate with kidney disease, dehydration, or older age."
+   ]
+  },
+  {
+   "title": "Give the enema",
+   "link": "is done by",
+   "kind": "action",
+   "points": [
+    "Left Sims position, right knee flexed. Lukewarm fluid.",
+    "Insert 3–4 inches toward the umbilicus. Bag 12–18 inches above the anus.",
+    "Cramping: clamp, slow down, breathe deeply, then restart.",
+    "Pale, sweaty, slow pulse: stop. This is a vagal response."
+   ]
+  },
+  {
+   "title": "Run bladder irrigation",
+   "link": "also includes",
+   "kind": "action",
+   "points": [
+    "3-way catheter, sterile normal saline only, closed system.",
+    "Goal: light pink to clear urine.",
+    "Darker red with good outflow: increase the inflow as ordered.",
+    "True urine output = outflow minus inflow. Expect at least 30 mL/hour."
+   ]
+  },
+  {
+   "title": "Blocked catheter",
+   "link": "can go wrong as",
+   "kind": "sign",
+   "points": [
+    "Outflow less than inflow, firm bladder, severe pain, leaking.",
+    "First: stop the inflow.",
+    "Then check kinks, hand-irrigate per policy, and notify.",
+    "Spasms: check that the catheter drains before giving medicine."
+   ]
+  },
+  {
+   "title": "After prostate surgery",
+   "link": "needs watching for",
+   "kind": "danger",
+   "points": [
+    "Hemorrhage: bright red, large clots, fast pulse, falling BP.",
+    "Low sodium: confusion, vomiting, high BP, slow pulse.",
+    "Alpha-blockers drop BP on standing. Sit first, rise slowly.",
+    "Oxybutynin can confuse older adults: hold and notify."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "A negative urine output means fluid is trapped"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Absorbed water lowers sodium in both skills"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Assess the abdomen and labs before inserting"
+  }
+ ],
+ "nclex": "When bladder irrigation outflow stops and the bladder is firm, stop the inflow first. Then check for kinks, hand-irrigate per policy, and notify the provider."
+}

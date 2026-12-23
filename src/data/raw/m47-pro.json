@@ -313,7 +313,16 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|North Carolina practice note"
+   ],
+   "hl": [
+    "Follow the law; do not do it; tell the manager",
+    "Policy cannot expand legal scope",
+    "The RN is accountable for assessment, planning, evaluation, delegation, and assignment."
+   ]
   },
   {
    "id": "m47-pro-002",
@@ -704,7 +713,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -1278,7 +1287,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|North Carolina practice note"
+   ],
+   "hl": [
+    "Anyone who suspects a juvenile (under 18) is abused, neglected, or dependent must report to county DSS.",
+    "Report suspicion; do not wait for proof."
+   ]
   },
   {
    "id": "m47-pro-031",
@@ -1410,7 +1426,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "agencies-accreditation|What does The Joint Commission expect?"
+   ],
+   "hl": [
+    "stop the drug or infusion, then assess the client.",
+    "use name, birth date, or record number."
+   ]
   },
   {
    "id": "m47-pro-035",
@@ -1812,7 +1835,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|How restrictive is each private plan?"
+   ],
+   "hl": [
+    "check for headache, chest pain, vision change, or weakness.",
+    "clients may skip care before meeting the deductible"
+   ]
   },
   {
    "id": "m47-pro-046",
@@ -1877,9 +1908,17 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "healthcare-financing|Common traps: money words that sound alike",
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Part C replaces Original Medicare. Medigap fills its gaps. Not used together.",
+    "Private plan bundling A and B (usually D), often extras"
+   ]
   },
   {
    "id": "m47-pro-048",
@@ -2007,7 +2046,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "check for vision change, upper belly pain, and swelling. Notify the provider before any referral."
+   ]
   },
   {
    "id": "m47-pro-052",
@@ -2044,7 +2089,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Age 65 or older",
+    "Younger people after 24 months of Social Security disability benefits",
+    "ALS: coverage starts with disability benefits, no 24-month wait"
+   ]
   }
  ]
 }

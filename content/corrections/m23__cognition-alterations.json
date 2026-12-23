@@ -1,0 +1,479 @@
+[
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What are neurocognitive disorders?",
+   "field": "bullets",
+   "value": "<b>Compare the pattern:</b> Alzheimer disease declines slowly and steadily. Vascular dementia drops, levels off, then drops again."
+  },
+  "why": "final-060 tests this contrast."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What are neurocognitive disorders?",
+   "field": "bullets",
+   "value": "Sudden one-sided weakness or slurred speech is a possible stroke, not “the next step.” Assess and get emergency help."
+  },
+  "why": "x1-028 tests this; it was not taught here."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "How do you care for dementia confusion?",
+   "field": "bullets",
+   "value": "<b>Worn-out caregiver?</b> Ask about sleep, stress, and help at home. Offer respite care, adult day programs, and social work."
+  },
+  "why": "x1-027 and x1-047 test this."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "How do you care for dementia confusion?",
+   "field": "bullets",
+   "value": "Before discharge, ask who will be there during the day. Have the caregiver set up the medicines and explain them back."
+  },
+  "why": "x1-047 tests this."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "Learning vs. intellectual disability",
+   "field": "bullets",
+   "value": "<b>Child with an intellectual disability:</b> ask how the child shows pain or hunger, what help is usual, which aids are used, and what calms the child."
+  },
+  "why": "x1-043 tests this; it was not taught."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What is psychosis?",
+   "field": "bullets",
+   "value": "<b>Hints about dying?</b> Ask directly: “Are you thinking about killing yourself?” Asking does not plant the idea."
+  },
+  "why": "x1-026 and x1-032 test this."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What is psychosis?",
+   "field": "bullets",
+   "value": "<b>New hallucinations in the hospital:</b> check vital signs, oxygen, attention, new medicines, and the last alcoholic drink."
+  },
+  "why": "x1-030 and x1-048 test this."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What is psychosis?",
+   "field": "bullets",
+   "value": "Shaking, sweating, and a fast pulse in the first hours to 3 days after the last drink suggest alcohol withdrawal. Tell the provider now."
+  },
+  "why": "x1-030 tests this; it was not taught."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What is psychosis?",
+   "field": "bullets",
+   "value": "High-dose steroids, such as prednisone, can cause psychosis. Report it. Do not stop or taper the drug yourself."
+  },
+  "why": "x1-041 tests this; it was not taught."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "Three ways to target prevention",
+   "field": "bullets",
+   "value": "Long-term nightly diphenhydramine is linked to a higher risk of dementia. Suggest a provider review, not a sudden stop."
+  },
+  "why": "final-015 tests this; it was not taught."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What is normal at each age?",
+   "field": "bullets",
+   "value": "<b>Teens:</b> explain privacy and its limits, then talk with the teen alone. Ask about mood, sleep, self-harm, substances, head injury, and support."
+  },
+  "why": "x1-040 and x1-046 test this."
+ },
+ {
+  "lesson": "m23/cognition-alterations",
+  "append": {
+   "section": "What is normal at each age?",
+   "field": "bullets",
+   "value": "<b>Normal with age:</b> pausing for a name, using a calendar, learning an app slowly. <b>Not normal:</b> getting lost on a known route or not paying bills."
+  },
+  "why": "x1-042 tests this."
+ },
+ {
+  "id": "m23-u6-006",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "A client with dementia can get delirium from an infection.",
+    "A change over hours, with inattention, is delirium until proven otherwise.",
+    "Delirium is an acute, sudden onset of confusion or mental status change."
+   ],
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|Common traps"
+   ]
+  },
+  "why": "Repeats a taught pattern: pick the new, sudden change or the classic picture. Highlights delirium on top of dementia."
+ },
+ {
+  "id": "m23-u6-009",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "cognition-alterations|What is normal at each age?",
+    "cognition-assessment|Sudden change: what comes first?"
+   ],
+   "hl": [
+    "A sudden drop, new psychotic signs, or self-harm risk needs action.",
+    "A new change in thinking is never just “bad behavior” or “old age.”",
+    "Do not delay care to finish a long memory test."
+   ]
+  },
+  "why": "Repeats a taught pattern: pick the new, sudden change or the classic picture. Opens the new-change rule instead of the delirium table."
+ },
+ {
+  "id": "m23-u6-024",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|Common traps"
+   ],
+   "hl": [
+    "Depression also starts gradually. Attention may be decreased, but orientation is usually intact, and it is usually reversible.",
+    "Clients often answer “I don’t know.”"
+   ]
+  },
+  "why": "Repeats a taught pattern: pick the new, sudden change or the classic picture. Highlights the depression pattern."
+ },
+ {
+  "id": "m23-x1-025",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "Teach families to report any sudden change."
+   ]
+  },
+  "why": "Repeats a taught pattern: pick the new, sudden change or the classic picture. Removes an unrelated line."
+ },
+ {
+  "id": "m23-x1-031",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "Separate the slow trend from today’s new change, and treat the new change first.",
+    "Assess vital signs, oxygen level, medicines, substances, illness, and other triggers."
+   ]
+  },
+  "why": "Repeats a taught pattern: pick the new, sudden change or the classic picture. Highlights the first action."
+ },
+ {
+  "id": "m23-u6-010",
+  "set": {
+   "hl": [
+    "Universal targets everyone, selective targets high-risk groups, and indicated targets people with early signs.",
+    "Public campaigns for seat-belt and helmet use"
+   ]
+  },
+  "why": "Adds the helmet example."
+ },
+ {
+  "id": "m23-u6-025",
+  "set": {
+   "hl": [
+    "Teach families to report any sudden change.",
+    "It is not lying on purpose.",
+    "A client may need help sorting pills but can still choose meals and clothes.",
+    "Keep days predictable."
+   ]
+  },
+  "why": "Covers each correct statement."
+ },
+ {
+  "id": "m23-u6-028",
+  "set": {
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "Delirium is an acute, sudden onset of confusion or mental status change.",
+    "Delirium, illness, drugs, withdrawal, and medicines can cause similar signs."
+   ]
+  },
+  "why": "Opens the rule instead of the sample question."
+ },
+ {
+  "id": "m23-u6-029",
+  "set": {
+   "hl": [
+    "Avoid alcohol throughout pregnancy. No amount is known to be safe.",
+    "Go to prenatal care and screening, and take folic acid as advised.",
+    "Use a correctly installed car seat and a helmet for wheeled sports.",
+    "Keep the child’s immunizations up to date."
+   ]
+  },
+  "why": "Covers every correct option."
+ },
+ {
+  "id": "m23-x1-026",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is psychosis?",
+    "cognition-alterations|What is normal at each age?"
+   ],
+   "hl": [
+    "Hints about dying? Ask directly: “Are you thinking about killing yourself?”",
+    "A sudden drop, new psychotic signs, or self-harm risk needs action."
+   ]
+  },
+  "why": "The old highlights were about voices."
+ },
+ {
+  "id": "m23-x1-027",
+  "set": {
+   "hl": [
+    "Worn-out caregiver? Ask about sleep, stress, and help at home. Offer respite care, adult day programs, and social work.",
+    "Assess the caregiver’s ability and stress level, too."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m23-x1-028",
+  "set": {
+   "guide": [
+    "cognition-alterations|What are neurocognitive disorders?",
+    "cognition-assessment|Sudden change: what comes first?"
+   ],
+   "hl": [
+    "Sudden one-sided weakness or slurred speech is a possible stroke, not “the next step.”",
+    "New word-finding trouble with weakness on one side is never normal aging."
+   ]
+  },
+  "why": "Highlights the stroke signs."
+ },
+ {
+  "id": "m23-x1-029",
+  "set": {
+   "hl": [
+    "A new change in thinking is never just “bad behavior” or “old age.”",
+    "Children have small reserves, so illness or dehydration can confuse them."
+   ],
+   "guide": [
+    "cognition-alterations|What is normal at each age?"
+   ]
+  },
+  "why": "Trims to the deciding lines."
+ },
+ {
+  "id": "m23-x1-030",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "Shaking, sweating, and a fast pulse in the first hours to 3 days after the last drink suggest alcohol withdrawal.",
+    "Delirium, illness, drugs, withdrawal, and medicines can cause similar signs."
+   ]
+  },
+  "why": "Highlights withdrawal."
+ },
+ {
+  "id": "m23-x1-032",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is psychosis?",
+    "cognition-alterations|Delirium, dementia, or depression?"
+   ],
+   "hl": [
+    "Hints about dying? Ask directly: “Are you thinking about killing yourself?”",
+    "Mood, safety, function, evaluation"
+   ]
+  },
+  "why": "The old highlights were about schizophrenia."
+ },
+ {
+  "id": "m23-x1-034",
+  "set": {
+   "hl": [
+    "Do not argue about a belief or pretend to share it. Name the feeling and stay calm."
+   ]
+  },
+  "why": "Highlights the response."
+ },
+ {
+  "id": "m23-x1-035",
+  "set": {
+   "hl": [
+    "Visual cues, schedules, and demonstrations help. Then check that the person can do the task.",
+    "A learning disability means normal intelligence but trouble processing information."
+   ]
+  },
+  "why": "Highlights the teaching method."
+ },
+ {
+  "id": "m23-x1-036",
+  "set": {
+   "hl": [
+    "Major NCD means significant decline and loss of independence.",
+    "Dementia is a chronic, progressive loss of cognitive function."
+   ]
+  },
+  "why": "Highlights the pattern."
+ },
+ {
+  "id": "m23-x1-038",
+  "set": {
+   "hl": [
+    "Individuals with early (prodromal) symptoms",
+    "Universal targets everyone, selective targets high-risk groups, and indicated targets people with early signs."
+   ]
+  },
+  "why": "Highlights indicated prevention."
+ },
+ {
+  "id": "m23-x1-040",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is normal at each age?"
+   ],
+   "hl": [
+    "Teens: explain privacy and its limits, then talk with the teen alone.",
+    "Respect privacy and stay nonjudgmental."
+   ]
+  },
+  "why": "Highlights privacy."
+ },
+ {
+  "id": "m23-x1-041",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "High-dose steroids, such as prednisone, can cause psychosis. Report it. Do not stop or taper the drug yourself."
+   ]
+  },
+  "why": "The old guide opened teen development."
+ },
+ {
+  "id": "m23-x1-042",
+  "set": {
+   "hl": [
+    "Normal with age: pausing for a name, using a calendar, learning an app slowly.",
+    "Not normal: getting lost on a known route or not paying bills.",
+    "Moderate or severe decline is not."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m23-x1-043",
+  "set": {
+   "guide": [
+    "cognition-alterations|Learning vs. intellectual disability"
+   ],
+   "hl": [
+    "ask how the child shows pain or hunger, what help is usual, which aids are used, and what calms the child.",
+    "One IQ number is not a full nursing assessment."
+   ]
+  },
+  "why": "Highlights what to ask."
+ },
+ {
+  "id": "m23-x1-044",
+  "set": {
+   "hl": [
+    "Care includes clear talk, a calm setting, help with daily needs, and watching ordered treatment.",
+    "Do not argue about a belief or pretend to share it.",
+    "Also check distress, alertness, function, safety, and side effects."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m23-x1-045",
+  "set": {
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|Common traps"
+   ],
+   "hl": [
+    "The client may swing between agitation and lethargy.",
+    "Signs include inattention, disorientation, disorganized thinking, a disrupted sleep-wake cycle, mood changes, and perceptual disturbances.",
+    "A change over hours, with inattention, is delirium until proven otherwise."
+   ]
+  },
+  "why": "Highlights each sign."
+ },
+ {
+  "id": "m23-x1-046",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is normal at each age?"
+   ],
+   "hl": [
+    "Ask about mood, sleep, self-harm, substances, head injury, and support."
+   ]
+  },
+  "why": "Highlights the topics."
+ },
+ {
+  "id": "m23-x1-047",
+  "set": {
+   "guide": [
+    "cognition-alterations|How do you care for dementia confusion?"
+   ],
+   "hl": [
+    "Before discharge, ask who will be there during the day. Have the caregiver set up the medicines and explain them back.",
+    "Offer respite care, adult day programs, and social work.",
+    "Teach families to report any sudden change."
+   ]
+  },
+  "why": "Covers each correct action."
+ },
+ {
+  "id": "m23-x1-048",
+  "set": {
+   "guide": [
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "New hallucinations in the hospital: check vital signs, oxygen, attention, new medicines, and the last alcoholic drink.",
+    "Diagnosis requires ruling out medical or substance causes."
+   ]
+  },
+  "why": "Highlights the data to collect."
+ },
+ {
+  "id": "nur111-final-015",
+  "set": {
+   "guide": [
+    "cognition-alterations|Three ways to target prevention"
+   ],
+   "hl": [
+    "Long-term nightly diphenhydramine is linked to a higher risk of dementia. Suggest a provider review, not a sudden stop."
+   ]
+  },
+  "why": "The old highlights were about delirium."
+ },
+ {
+  "id": "nur111-final-060",
+  "set": {
+   "hl": [
+    "Decline often follows a “stair-step” pattern.",
+    "Vascular dementia drops, levels off, then drops again."
+   ]
+  },
+  "why": "Highlights the pattern."
+ }
+]

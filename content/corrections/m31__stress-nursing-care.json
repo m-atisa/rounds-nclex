@@ -1,0 +1,328 @@
+[
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Caregiver hurt the person in their care?</b> This outranks fatigue or crying. Check for injury, arrange urgent respite, and report. In NC, call the county Department of Social Services.",
+   "section": "When coping breaks down"
+  },
+  "why": "m31-nc-007 keys this; the reporting duty was not taught."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>In panic,</b> let another staff member bring the medicine so you can stay.",
+   "section": "Levels of anxiety: match the action"
+  },
+  "why": "m31-nc-002 turns on not leaving."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A nurse aide may</b> dim lights, keep the room quiet, and report what they see. The RN teaches, asks about self-harm, and judges improvement.",
+   "section": "Levels of anxiety: match the action"
+  },
+  "why": "m31-nc-025 tests delegation; not taught."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Plan, means, and leaving now?</b> Stay with the client and have a coworker alert the provider and security. Paperwork and phone numbers come after.",
+   "section": "Screening for suicide and substance use"
+  },
+  "why": "m31-nc-041 keys this."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Caller’s teen talks of ending it?</b> Someone stays with the teen, locks up guns and pills, and gets an evaluation today. New agitation on an antidepressant adds risk.",
+   "section": "Screening for suicide and substance use"
+  },
+  "why": "m31-nc-029 keys this."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Serotonin syndrome signs:</b> agitation, fever, sweating, and muscle twitching. Report them right away.",
+   "section": "Collaborative therapies and medicine safety"
+  },
+  "why": "m31-nc-026 tests the signs; the lesson named the syndrome only."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>CBT is working</b> when the client checks a fear against the facts alone. Avoiding feared places keeps anxiety going.",
+   "section": "Collaborative therapies and medicine safety"
+  },
+  "why": "m31-nc-030 tests this outcome."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Benzodiazepine ordered for an older adult</b> who drinks or uses a walker? Call the provider about safer options before giving it.",
+   "section": "Collaborative therapies and medicine safety"
+  },
+  "why": "m31-nc-028 keys this."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "find": "Check for physical causes.",
+  "replace": "Check vital signs, oxygen saturation, and recent medicine changes first.",
+  "why": "m31-nc-042 needs the specific first check."
+ },
+ {
+  "id": "m31-nc-007",
+  "set": {
+   "guide": [
+    "stress-nursing-care|When coping breaks down"
+   ],
+   "hl": [
+    "Check for injury, arrange urgent respite, and report.",
+    "Ask about safety for both"
+   ],
+   "rationale": "Every finding fits caregiver role strain. The priority is safety. Shaking a dependent older adult may be abuse and puts the mother at immediate risk. The nurse assesses the mother for injury, supports the daughter without judgment, arranges urgent respite, and reports suspected abuse of a disabled adult as state law requires. In North Carolina, suspected abuse of a disabled adult is reported to the county department of social services. The other cues are then addressed with support groups, a social worker, and screening."
+  },
+  "why": "Highlight missed the deciding line. The new label names could not be confirmed in an official NANDA-I source, so the claim is softened."
+ },
+ {
+  "id": "m31-nc-002",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Levels of anxiety: match the action"
+   ],
+   "hl": [
+    "let another staff member bring the medicine so you can stay.",
+    "firm, simple directions"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-025",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Levels of anxiety: match the action"
+   ],
+   "hl": [
+    "dim lights, keep the room quiet, and report what they see.",
+    "The RN teaches, asks about self-harm, and judges improvement."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-041",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Screening for suicide and substance use",
+    "stress-nursing-care|Crisis: types and crisis intervention"
+   ],
+   "hl": [
+    "Stay with the client and have a coworker alert the provider and security.",
+    "anyone who knows the facts can petition a magistrate or clerk"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-029",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Screening for suicide and substance use",
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "Someone stays with the teen, locks up guns and pills, and gets an evaluation today.",
+    "Watch for new suicidal thoughts under age 25"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-026",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "agitation, fever, sweating, and muscle twitching.",
+    "Take weeks to work.",
+    "Don’t stop suddenly."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-030",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "when the client checks a fear against the facts alone. Avoiding feared places keeps anxiety going."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-028",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety",
+    "stress-nursing-care|Lifespan: children, teens, and older adults"
+   ],
+   "hl": [
+    "Call the provider about safer options before giving it.",
+    "because they raise fall and confusion risk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-042",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Lifespan: children, teens, and older adults"
+   ],
+   "hl": [
+    "new confusion may be delirium, not just stress.",
+    "Check vital signs, oxygen saturation, and recent medicine changes first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-032",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Crisis: types and crisis intervention"
+   ],
+   "hl": [
+    "Safety comes first: ask about suicide and harm to others."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-033",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Crisis: types and crisis intervention"
+   ],
+   "hl": [
+    "Safety comes first: ask about suicide and harm to others.",
+    "Then focus on the current problem, not childhood history.",
+    "Mobilize supports and set small, concrete steps."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-010",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Health promotion: preventing stress-related illness",
+    "stress-nursing-care|Teaching relaxation skills"
+   ],
+   "hl": [
+    "caffeine, alcohol, and nicotine. They do not relieve stress for long.",
+    "no caffeine late"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-009",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Health promotion: preventing stress-related illness",
+    "stress-nursing-care|Teaching relaxation skills"
+   ],
+   "hl": [
+    "adults need at least 150 minutes of moderate activity a week",
+    "adults need 7 or more hours a night.",
+    "family, friends, faith community, and groups buffer stress."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-012",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Health promotion: preventing stress-related illness"
+   ],
+   "hl": [
+    "It brings cynicism and a sense of not achieving anything.",
+    "Warning signs include dread before shifts, numbness, irritability, and errors."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-020",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Teaching relaxation skills"
+   ],
+   "hl": [
+    "Skip injured or painful areas.",
+    "Notice its sights, sounds, smells, and feel.",
+    "Practice makes them work better, so teach them before the client needs them."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-035",
+  "set": {
+   "guide": [
+    "stress-nursing-care|Anxiety disorders and OCD: recognize and respond"
+   ],
+   "hl": [
+    "Early on, do not block rituals. Anxiety will spike.",
+    "limit rituals gradually by agreement."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-nc-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule: ask directly. Same task as D2 items on suicide cues."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "find": " NANDA-I 2024–2026 calls it maladaptive coping.",
+  "replace": "",
+  "why": "The new label names could not be confirmed in an official NANDA-I source, so the claim is softened."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "find": " NANDA-I 2024–2026 calls it excessive caregiving burden.",
+  "replace": "",
+  "why": "The new label names could not be confirmed in an official NANDA-I source, so the claim is softened."
+ },
+ {
+  "lesson": "m31/stress-nursing-care",
+  "find": "Current standard: NANDA-I 2024–2026 renamed them maladaptive coping, excessive caregiving burden, and excessive anxiety. The NCLEX",
+  "replace": "Newer NANDA-I editions change some label names. Use the list your course gives you. The NCLEX",
+  "why": "The new label names could not be confirmed in an official NANDA-I source, so the claim is softened."
+ },
+ {
+  "id": "m31-nc-005",
+  "set": {
+   "rationale": "Ineffective coping means the person’s efforts are not managing the stressor. Cues include statements of inability to cope, failure to meet role or self-care demands, harmful coping such as heavy drinking, and withdrawal from support. Job seeking, a retraining class, and open talk with his wife are healthy problem-focused and support-seeking efforts. Feeling angry some days is a normal reaction to loss. Heavy drinking also calls for screening for substance misuse and suicide risk."
+  },
+  "why": "The new label names could not be confirmed in an official NANDA-I source, so the claim is softened."
+ }
+]

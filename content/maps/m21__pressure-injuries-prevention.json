@@ -1,0 +1,88 @@
+{
+ "center": "Preventing pressure injuries",
+ "note": "Each step fights one cause: feed tissue, keep skin dry, turn on time, spread the weight.",
+ "branches": [
+  {
+   "title": "Check risk and skin",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Braden score on admission; 18 or less is at risk",
+    "Hospital: inspect bony spots twice a day",
+    "Home: weekly, or daily if bedbound or high risk",
+    "Trend weight, intake, albumin, hemoglobin"
+   ]
+  },
+  {
+   "title": "Feed the tissue",
+   "link": "depends on",
+   "kind": "concept",
+   "points": [
+    "Protein and calories build padding and repair skin",
+    "Vitamin C, vitamin A, zinc, iron, and fluids",
+    "Poor intake: supplements between meals and a dietitian"
+   ]
+  },
+  {
+   "title": "Clean, dry, protected skin",
+   "link": "also needs",
+   "kind": "action",
+   "points": [
+    "Mild cleanser, warm water, pat dry",
+    "Barrier cream where skin gets wet; lotion on dry skin",
+    "One breathable pad, smooth sheets"
+   ]
+  },
+  {
+   "title": "Turn on time",
+   "link": "relieves pressure when you",
+   "kind": "action",
+   "points": [
+    "Bed: at least every 2 hours",
+    "Chair: every hour; shift weight every 15 minutes",
+    "30° side tilt; never onto a red area",
+    "Turn by the clock, not by feel"
+   ]
+  },
+  {
+   "title": "Stop friction and shear",
+   "link": "also means you",
+   "kind": "action",
+   "points": [
+    "Head of bed 30° or lower when allowed",
+    "Raise the knees slightly to stop sliding",
+    "Lift with a draw sheet and two staff",
+    "Short of breath: raise the head first"
+   ]
+  },
+  {
+   "title": "Devices and danger habits",
+   "link": "must avoid",
+   "kind": "danger",
+   "points": [
+    "Float heels with a pillow under the calves",
+    "Special beds never replace turning",
+    "Never use ring cushions or massage red bony areas",
+    "No hot water, powder, or cornstarch"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "A higher risk score sets how hard you push prevention"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "Keep turning even on a special mattress"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "Dragging scrapes skin that moisture has softened"
+  }
+ ],
+ "nclex": "When a helper’s action needs correction, look for a ring cushion, massage, rubbing, hot water, powder, stacked pads, or less turning."
+}

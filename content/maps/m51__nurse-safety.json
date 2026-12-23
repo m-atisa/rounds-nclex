@@ -1,0 +1,89 @@
+{
+ "center": "Keeping the nurse safe at work",
+ "note": "A safe nurse can give safe care. Use equipment, act fast, and report every event.",
+ "branches": [
+  {
+   "title": "Main hazards",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Lifting injuries are the most common",
+    "Sharps, germs, chemicals, violence, stress",
+    "Vaccines, clean hands, stay home when sick"
+   ]
+  },
+  {
+   "title": "Who protects you",
+   "link": "is backed by",
+   "kind": "concept",
+   "points": [
+    "OSHA: makes and enforces workplace rules",
+    "NIOSH: studies hazards and advises",
+    "Board of Nursing: protects the public",
+    "OSHA protects workers who report hazards"
+   ]
+  },
+  {
+   "title": "Prevent injury",
+   "link": "depends on",
+   "kind": "action",
+   "points": [
+    "Never recap by hand; container within reach",
+    "Shield the needle, drop it in yourself",
+    "Use a lift: over 35 lb is unsafe",
+    "Chemotherapy: two pairs of gloves and a gown"
+   ]
+  },
+  {
+   "title": "After a needlestick",
+   "link": "needs fast care for",
+   "kind": "action",
+   "points": [
+    "Wash with soap and water; do not squeeze",
+    "Flush eyes at once after a splash",
+    "Report, test source and self",
+    "HIV medicine within hours, by 72 hours"
+   ]
+  },
+  {
+   "title": "Rising anger",
+   "link": "watches for",
+   "kind": "danger",
+   "points": [
+    "Cues: pacing, shouting, threats",
+    "Keep space and a clear exit",
+    "Calm low voice, set limits, call backup",
+    "Report threats too, not only injuries"
+   ]
+  },
+  {
+   "title": "Strain and impairment",
+   "link": "includes care of",
+   "kind": "danger",
+   "points": [
+    "Burnout builds slowly; compassion fatigue numbs",
+    "Use counseling, rest, and debriefing",
+    "Impaired coworker: tell charge nurse now",
+    "Clients come first; help follows"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Shielded sharps prevent most needlesticks"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Facilities must hear of every incident"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Long stress wears nurses down"
+  }
+ ],
+ "nclex": "If every option is a real step, put them in order: first aid to the site, report, get tested, document."
+}

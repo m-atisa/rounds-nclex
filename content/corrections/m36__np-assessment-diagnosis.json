@@ -1,0 +1,118 @@
+[
+ {
+  "lesson": "m36/np-assessment-diagnosis",
+  "find": "Only the client can confirm them. Pain,",
+  "replace": "Only the client can confirm them. For pain, the client’s report is the most reliable measure, even when vital signs look normal. Pain,",
+  "why": "m36-ad-034 turns on this; it was only in the tips."
+ },
+ {
+  "lesson": "m36/np-assessment-diagnosis",
+  "find": "It just comes from a secondary source.",
+  "replace": "It just comes from a secondary source. When sources disagree, stop and resolve it before you act. If the chart says “no allergies” but the client reports hives, hold the drug.",
+  "why": "m36-ad-039 needs this rule."
+ },
+ {
+  "id": "m36-ad-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-ad-034",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Subjective and objective data and their sources"
+   ],
+   "hl": [
+    "Only the client can confirm them. For pain, the client’s report is the most reliable measure, even when vital signs look normal."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m36-ad-039",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Subjective and objective data and their sources",
+    "np-assessment-diagnosis|Analyzing data: standards, clusters, and gaps"
+   ],
+   "hl": [
+    "When sources disagree, stop and resolve it before you act. If the chart says “no allergies” but the client reports hives, hold the drug."
+   ]
+  },
+  "why": "Highlight was unrelated to conflicting sources."
+ },
+ {
+  "id": "m36-ad-007",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Analyzing data: standards, clusters, and gaps",
+    "np-assessment-diagnosis|Subjective and objective data and their sources"
+   ],
+   "hl": [
+    "Find gaps and inconsistencies. Ask what is missing or does not fit.",
+    "Secondary sources include family, other team members, the medical record, and past office visit records."
+   ]
+  },
+  "why": "Leads with the gap step."
+ },
+ {
+  "id": "m36-ad-017",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Worked case: Mrs. Hart, from cues to diagnoses",
+    "np-assessment-diagnosis|Writing one-, two-, and three-part statements"
+   ],
+   "hl": [
+    "Airway clearance comes first.",
+    "Ineffective airway clearance related to thick secretions"
+   ]
+  },
+  "why": "Points to the priority line."
+ },
+ {
+  "id": "m36-ad-030",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Analyzing data: standards, clusters, and gaps",
+    "np-assessment-diagnosis|Assessment across the lifespan"
+   ],
+   "hl": [
+    "Find gaps and inconsistencies. Ask what is missing or does not fit.",
+    "A change in mental status may signal infection, low oxygen, low blood sugar, dehydration, or a medicine effect."
+   ]
+  },
+  "why": "Adds low blood sugar as the cause to check."
+ },
+ {
+  "id": "m36-ad-035",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Avoiding errors in diagnostic statements",
+    "np-assessment-diagnosis|Writing one-, two-, and three-part statements"
+   ],
+   "hl": [
+    "Writing a need, goal, or nursing action as the diagnosis (“needs suctioning”).",
+    "Restating the problem as its own cause (“Acute pain related to discomfort”).",
+    "Using a medical diagnosis as the label or the only etiology (“related to stroke”).",
+    "Adding signs and symptoms to a risk diagnosis."
+   ]
+  },
+  "why": "Shows every error the item tests."
+ },
+ {
+  "id": "m36-ad-036",
+  "set": {
+   "guide": [
+    "np-assessment-diagnosis|Assessment across the lifespan",
+    "np-assessment-diagnosis|Avoiding errors in diagnostic statements"
+   ],
+   "hl": [
+    "Use one only when the cues truly support it.",
+    "Base diagnoses on trends and patterns, not isolated occurrences."
+   ]
+  },
+  "why": "Adds the pattern rule."
+ }
+]

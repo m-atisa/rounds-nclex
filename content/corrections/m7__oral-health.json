@@ -1,0 +1,331 @@
+[
+ {
+  "lesson": "m7/oral-health",
+  "find": "Permanent teeth replace them by about age 6–7.",
+  "replace": "Permanent teeth start to replace them at about age 6–7.",
+  "why": "replacement starts at 6 to 7 and takes years; the old line said it was finished"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "Why does the mouth matter?",
+   "field": "bullets",
+   "value": "<b>Why dry mouth harms teeth:</b> saliva rinses away food and bacteria. With less saliva, acid stays on the teeth longer and decay risk rises."
+  },
+  "why": "x2-016 not taught"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "Plaque, tartar, cavities, or gum disease?",
+   "field": "bullets",
+   "value": "<b>What raises cavity risk:</b> sipping sweet drinks all day, little fluoride (such as some well water), dry mouth, and poor brushing."
+  },
+  "why": "x2-020 not taught"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "Plaque, tartar, cavities, or gum disease?",
+   "field": "bullets",
+   "value": "<b>Chalky white bands or brown spots</b> near the gumline of a young child are signs of decay. Arrange a dental visit now."
+  },
+  "why": "x2-008 not taught"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "What should the oral assessment include?",
+   "field": "bullets",
+   "value": "<b>Look at the timing.</b> Dry mouth that starts after a new medicine, such as oxybutynin or an antihistamine, points to the drug. Report it and the start date to the provider."
+  },
+  "why": "x2-010, u6-050"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "What changes in pregnancy and older age?",
+   "field": "bullets",
+   "value": "<b>Fluid restriction:</b> ice chips count as fluid. Try mouth care and a saliva substitute first."
+  },
+  "why": "x2-006 not taught"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "What changes in pregnancy and older age?",
+   "field": "bullets",
+   "value": "<b>Denture safety:</b> use a labeled cup, never a napkin or meal tray. Clean dentures over a sink lined with a towel or partly filled with water, so they do not break."
+  },
+  "why": "x2-024 not taught"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "What changes in pregnancy and older age?",
+   "field": "bullets",
+   "value": "<b>After vomiting:</b> rinse with water, or with 1 teaspoon of baking soda in a cup of water. Do not brush right away, because acid softens enamel. Wait at least 30 minutes; some guides say an hour."
+  },
+  "why": "completes the pregnancy teaching; wait time varies by source"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "How do I give oral care safely?",
+   "field": "bullets",
+   "value": "<b>Dementia:</b> choose a calm, regular time. Set up the brush, give one step at a time, and show each step. If the client refuses, try again later. Do not skip care or switch to foam swabs, which clean poorly."
+  },
+  "why": "x2-018, x2-004 not taught"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "Who does oral care, and did it work?",
+   "field": "bullets",
+   "value": "<b>Airway emergency:</b> facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing. Get help right away."
+  },
+  "why": "x2-007 and u6-050; only in red flags"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "append": {
+   "section": "Who does oral care, and did it work?",
+   "field": "bullets",
+   "value": "<b>New stroke with no swallow screen yet:</b> the RN does the first oral care, because the choking risk is unknown."
+  },
+  "why": "x2-009"
+ },
+ {
+  "id": "m7-u6-020",
+  "set": {
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "Persistent sores, tooth pain, swelling, pus, unexplained bleeding, or loose teeth need evaluation.",
+    "facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing."
+   ]
+  },
+  "why": "adds urgent line"
+ },
+ {
+  "id": "m7-u6-050",
+  "set": {
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing. Get help right away."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-007",
+  "set": {
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing. Get help right away."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-008",
+  "set": {
+   "guide": [
+    "oral-health|Plaque, tartar, cavities, or gum disease?",
+    "oral-health|How do I protect teeth from infancy to adulthood?"
+   ],
+   "hl": [
+    "are signs of decay. Arrange a dental visit now."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-010",
+  "set": {
+   "guide": [
+    "oral-health|What should the oral assessment include?"
+   ],
+   "hl": [
+    "Report it and the start date to the provider.",
+    "Never stop a prescribed drug on your own."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-006",
+  "set": {
+   "guide": [
+    "oral-health|What changes in pregnancy and older age?"
+   ],
+   "hl": [
+    "ice chips count as fluid. Try mouth care and a saliva substitute first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-016",
+  "set": {
+   "guide": [
+    "oral-health|Why does the mouth matter?"
+   ],
+   "hl": [
+    "With less saliva, acid stays on the teeth longer and decay risk rises."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-020",
+  "set": {
+   "guide": [
+    "oral-health|Plaque, tartar, cavities, or gum disease?"
+   ],
+   "hl": [
+    "sipping sweet drinks all day, little fluoride (such as some well water), dry mouth, and poor brushing."
+   ]
+  },
+  "why": "GUIDE opened pregnancy and aging"
+ },
+ {
+  "id": "m7-x2-018",
+  "set": {
+   "guide": [
+    "oral-health|How do I give oral care safely?"
+   ],
+   "hl": [
+    "Set up the brush, give one step at a time, and show each step.",
+    "Do not skip care or switch to foam swabs, which clean poorly."
+   ]
+  },
+  "why": "GUIDE opened pregnancy and aging"
+ },
+ {
+  "id": "m7-x2-009",
+  "set": {
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "the RN does the first oral care, because the choking risk is unknown.",
+    "The RN can delegate routine oral care for stable clients to unlicensed assistive personnel (UAP)."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-024",
+  "set": {
+   "guide": [
+    "oral-health|What changes in pregnancy and older age?"
+   ],
+   "hl": [
+    "use a labeled cup, never a napkin or meal tray.",
+    "A red, sore spot under a denture needs inspection and a fit check."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-023",
+  "set": {
+   "guide": [
+    "oral-health|Who does oral care, and did it work?",
+    "oral-health|Common traps"
+   ],
+   "hl": [
+    "Can the client eat or speak more easily?",
+    "Ask about comfort. Look for less debris and dryness."
+   ]
+  },
+  "why": "GUIDE opened anatomy"
+ },
+ {
+  "id": "m7-u6-052",
+  "set": {
+   "guide": [
+    "oral-health|Who does oral care, and did it work?",
+    "oral-health|Common traps"
+   ],
+   "hl": [
+    "The outcome is the client using it, with less pain and healthier tissue.",
+    "Ask about comfort. Look for less debris and dryness."
+   ]
+  },
+  "why": "drops unrelated child part"
+ },
+ {
+  "id": "m7-x2-003",
+  "set": {
+   "guide": [
+    "oral-health|Worked case: poor intake starts in the mouth",
+    "oral-health|Why does the mouth matter?"
+   ],
+   "hl": [
+    "Mouth pain may stop her from eating.",
+    "When intake drops and the mouth hurts, treat the mouth problem as a possible cause."
+   ]
+  },
+  "why": "closest teaching"
+ },
+ {
+  "id": "m7-x2-014",
+  "set": {
+   "guide": [
+    "wellness-context|What are social determinants of health?"
+   ],
+   "hl": [
+    "Then match each barrier to a resource, such as social work or a low-cost pharmacy program."
+   ]
+  },
+  "why": "HL included unrelated rows"
+ },
+ {
+  "id": "m7-x2-022",
+  "set": {
+   "guide": [
+    "oral-health|What should the oral assessment include?"
+   ],
+   "hl": [
+    "At risk: after oral surgery or radiation therapy.",
+    "At risk: chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders."
+   ]
+  },
+  "why": "adds second deciding line"
+ },
+ {
+  "id": "m7-u6-016",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied; no trend or competing cues"
+ },
+ {
+  "id": "m7-x2-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied; no trend or competing cues"
+ },
+ {
+  "id": "m7-x2-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied; no trend or competing cues"
+ },
+ {
+  "id": "m7-x2-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one rule applied; no trend or competing cues"
+ }
+]

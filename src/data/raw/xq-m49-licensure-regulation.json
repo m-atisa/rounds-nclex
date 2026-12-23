@@ -125,7 +125,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them",
+    "licensure-regulation|Your roles as a student nurse"
+   ],
+   "hl": [
+    "Assess the client first.",
+    "Act to limit harm and notify the provider."
+   ]
   },
   {
    "id": "m49-lr-005",
@@ -414,7 +422,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "licensure-regulation|Your roles as a student nurse"
+   ],
+   "hl": [
+    "Know facility and program policies before your assignment."
+   ]
   },
   {
    "id": "m49-lr-013",
@@ -607,7 +621,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "licensure-regulation|What does the NCSBN do?",
+    "licensure-regulation|What does the Board of Nursing do?"
+   ],
+   "hl": [
+    "Employers and the public can use it to check a nurse’s license and public discipline."
+   ]
   },
   {
    "id": "m49-lr-018",
@@ -759,7 +780,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -825,7 +846,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "licensure-regulation|What is a Nurse Practice Act?",
+    "licensure-regulation|Common traps"
+   ],
+   "hl": [
+    "An employer can narrow your scope but never widen it beyond the NPA.",
+    "Policy can narrow scope, never widen it past the NPA."
+   ]
   },
   {
    "id": "m49-lr-025",
@@ -1292,7 +1321,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {

@@ -163,7 +163,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Very high or very low: when to act now"
+   ],
+   "hl": [
+    "help the client sit or lie down first.",
+    "Orthostatic hypotension is a drop of 20 or more systolic, or 10 or more diastolic"
+   ]
   },
   {
    "id": "vs-bp-006",
@@ -231,7 +238,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance"
   },
   {
@@ -270,7 +277,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "vs-blood-pressure-map|Infants and children: different normal numbers",
+    "vs-blood-pressure-map|Cuff size, position, and the right limb"
+   ],
+   "hl": [
+    "low BP is the late, dangerous sign",
+    "From age 13, the adult categories apply.",
+    "record phase V as the diastolic, as in adults.",
+    "the bladder should wrap 80–100% of the way around."
+   ]
   },
   {
    "id": "vs-bp-009",
@@ -332,7 +349,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Very high or very low: when to act now"
+   ],
+   "hl": [
+    "lowering BP by no more than about 25% in the first hour.",
+    "slow the infusion per protocol and call the provider now."
+   ]
   },
   {
    "id": "vs-bp-011",
@@ -430,7 +454,16 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review",
+    "vs-blood-pressure-map|What sets blood pressure, and what changes it"
+   ],
+   "hl": [
+    "No caffeine, smoking, or exercise for 30 minutes.",
+    "Then sit quietly for 5 minutes.",
+    "raise BP for a while. Note them with the reading."
+   ]
   },
   {
    "id": "vs-bp-014",
@@ -530,7 +563,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "vs-blood-pressure-map|Cuff size, position, and the right limb",
+    "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+   ],
+   "hl": [
+    "A cuff too small reads falsely high",
+    "An arm below the heart reads high.",
+    "talking, crossed legs, no back support, a full bladder"
+   ]
   },
   {
    "id": "vs-bp-017",
@@ -565,7 +607,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "vs-blood-pressure-map|Cuff size, position, and the right limb",
+    "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+   ],
+   "hl": [
+    "A cuff too large reads falsely low",
+    "An arm above the heart reads low.",
+    "Too fast reads the systolic low and the diastolic high."
+   ]
   },
   {
    "id": "vs-bp-018",
@@ -656,7 +707,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -691,7 +742,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+   ],
+   "hl": [
+    "Do still measure it. Pain can hide a real problem",
+    "Record the pain score with the reading, and recheck once pain is controlled."
+   ]
   },
   {
    "id": "vs-bp-022",
@@ -792,7 +850,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Repeat, average, and compare both arms"
+   ],
+   "hl": [
+    "use the arm with the higher reading",
+    "A systolic difference over 10 mm Hg that holds on repeat should be reported."
+   ]
   },
   {
    "id": "vs-bp-025",
@@ -823,7 +888,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Repeat, average, and compare both arms"
+   ],
+   "hl": [
+    "A large new difference with sudden tearing chest or back pain may mean an aortic dissection.",
+    "stay with the client and call the rapid response team."
+   ]
   },
   {
    "id": "vs-bp-026",
@@ -854,7 +926,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Manual vs automated readings"
+   ],
+   "hl": [
+    "when a reading does not fit how the client looks.",
+    "Do not just press “start” again and again."
+   ]
   },
   {
    "id": "vs-bp-027",
@@ -1005,7 +1084,7 @@
     "Incorrect. Monitoring is needed, but 74 is not the MAP for this reading, and the low urine output already shows poor perfusion."
    ],
    "priority": true,
-   "rationale": "MAP = DBP + 1/3 (SBP − DBP). For 88/46, the pulse pressure is 42, one third is 14, and the MAP is 60. Below about 60–65 mm Hg, organs are underperfused. The Surviving Sepsis Campaign recommends an initial MAP target of 65 or more for clients on vasopressors. This client’s low urine output and fast pulse support poor perfusion. The nurse reports at once and expects fluids and possibly vasopressors.",
+   "rationale": "MAP = DBP + 1/3 (SBP − DBP). For 88/46, the pulse pressure is 42, one third is 14, and the MAP is 60. Below about 60–65 mm Hg, organs are underperfused. The Surviving Sepsis Campaign starts most adults in septic shock at a MAP of 65. From age 65, the goal may be 60 to 65. This client’s low urine output and fast pulse support poor perfusion. The nurse reports at once and expects fluids and possibly vasopressors.",
    "takeaway": "In sepsis, keep MAP at 65 or above; a MAP of 60 with low urine output needs action now.",
    "hintContent": "Calculate the MAP before choosing the action.",
    "hintStrategy": "Check both parts of a two-part option; the math and the action must both be right.",
@@ -1178,7 +1257,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "bestAnswer": true
   },
@@ -1318,7 +1397,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-blood-pressure-map|Worked case: putting a full vital sign set together"
+   ],
+   "hl": [
+    "Read every vital sign together and against the baseline"
+   ]
   },
   {
    "id": "vs-bp-041",
@@ -1355,7 +1440,16 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "vs-blood-pressure-map|Cuff size, position, and the right limb",
+    "vs-basics-temperature|Who measures, who decides, who reports"
+   ],
+   "hl": [
+    "Avoid an arm with an IV line, a dialysis fistula or graft",
+    "Use the size lines printed on the cuff.",
+    "Name the values to report right away."
+   ]
   },
   {
    "id": "vs-bp-042",

@@ -1,0 +1,198 @@
+[
+ {
+  "lesson": "m24/cultural-competence",
+  "append": {
+   "section": "Language access: federal law and North Carolina",
+   "field": "bullets",
+   "value": "<b>Emergency:</b> treat first. An adult relative may help briefly while you connect a phone or video interpreter. Then switch to the interpreter, who confirms what was said."
+  },
+  "why": "cc-017 first action"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "append": {
+   "section": "Using an interpreter well",
+   "field": "bullets",
+   "value": "<b>Written instructions:</b> use a version prepared by a qualified translator. Do not hand out text from a translation app unless a qualified translator has checked it."
+  },
+  "why": "cc-022; not taught"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "append": {
+   "section": "Assessment: ask, don’t assume",
+   "field": "bullets",
+   "value": "<b>Ginkgo and warfarin:</b> ginkgo may raise bleeding risk. If the INR is high or there are new bruises, check for other bleeding and report both facts."
+  },
+  "why": "cc-028"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "append": {
+   "section": "Assessment: ask, don’t assume",
+   "field": "bullets",
+   "value": "<b>A remedy that replaced insulin is an emergency.</b> High glucose with nausea and thirst may mean diabetic ketoacidosis (DKA). Assess and call the provider now. Talk about the remedy later."
+  },
+  "why": "cc-030 first action; not taught"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "append": {
+   "section": "Implementation and evaluation",
+   "field": "bullets",
+   "value": "<b>Sudden shortness of breath and chest pain after days in bed</b> may be a clot in the lung. Raise the head of the bed, give oxygen, and call the rapid response team. Explore beliefs about rest once the client is stable."
+  },
+  "why": "cc-034 first action; not taught"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "append": {
+   "section": "Implementation and evaluation",
+   "field": "bullets",
+   "value": "<b>A new mother who avoids bathing:</b> ask what care she will accept. Warm-water perineal care and frequent pad changes meet the safety need without a shower."
+  },
+  "why": "cc-035; not taught"
+ },
+ {
+  "id": "m24-cc-017",
+  "set": {
+   "guide": [
+    "cultural-competence|Language access: federal law and North Carolina"
+   ],
+   "hl": [
+    "treat first. An adult relative may help briefly while you connect a phone or video interpreter."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cc-022",
+  "set": {
+   "guide": [
+    "cultural-competence|Using an interpreter well",
+    "cultural-competence|Diagnosis and planning with the client"
+   ],
+   "hl": [
+    "use a version prepared by a qualified translator.",
+    "Use teach-back.",
+    "the interpreter’s name or ID number and the language used"
+   ]
+  },
+  "why": "covers each correct option"
+ },
+ {
+  "id": "m24-cc-028",
+  "set": {
+   "guide": [
+    "cultural-competence|Assessment: ask, don’t assume"
+   ],
+   "hl": [
+    "If the INR is high or there are new bruises, check for other bleeding and report both facts."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cc-030",
+  "set": {
+   "guide": [
+    "cultural-competence|Assessment: ask, don’t assume"
+   ],
+   "hl": [
+    "High glucose with nausea and thirst may mean diabetic ketoacidosis (DKA). Assess and call the provider now."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cc-034",
+  "set": {
+   "guide": [
+    "cultural-competence|Implementation and evaluation"
+   ],
+   "hl": [
+    "Raise the head of the bed, give oxygen, and call the rapid response team."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-cc-035",
+  "set": {
+   "guide": [
+    "cultural-competence|Implementation and evaluation",
+    "cultural-variations|Daily living: hygiene, food, and family roles"
+   ],
+   "hl": [
+    "Warm-water perineal care and frequent pad changes meet the safety need without a shower."
+   ]
+  },
+  "why": "HL was unrelated"
+ },
+ {
+  "id": "m24-cc-008",
+  "set": {
+   "guide": [
+    "cultural-competence|The LEARN model for cross-cultural talks"
+   ],
+   "hl": [
+    "Use the steps in order.",
+    "the differences and likenesses between the two views"
+   ]
+  },
+  "why": "HL missed the Acknowledge step"
+ },
+ {
+  "id": "m24-cc-021",
+  "set": {
+   "guide": [
+    "cultural-competence|Implementation and evaluation",
+    "cultural-competence|Using an interpreter well"
+   ],
+   "hl": [
+    "The client explains the diagnosis and treatment plan in their own words."
+   ]
+  },
+  "why": "HL missed the outcome"
+ },
+ {
+  "id": "m24-cc-024",
+  "set": {
+   "guide": [
+    "cultural-competence|Language access: federal law and North Carolina"
+   ],
+   "hl": [
+    "One is to protect the client’s privacy. The other is to guard against errors and misunderstanding."
+   ]
+  },
+  "why": "second reason was missing"
+ },
+ {
+  "id": "m24-cc-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies a rule to a client, not recall"
+ },
+ {
+  "id": "m24-cc-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies a rule to a client, not recall"
+ },
+ {
+  "id": "m24-cc-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies a rule to a client, not recall"
+ },
+ {
+  "id": "m24-cc-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies a rule to a client, not recall"
+ }
+]

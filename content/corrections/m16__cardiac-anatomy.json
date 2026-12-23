@@ -1,0 +1,154 @@
+[
+ {
+  "lesson": "m16/cardiac-anatomy",
+  "find": "The <b>right coronary artery</b> gives off the <b>posterior descending artery</b>.",
+  "replace": "The <b>right coronary artery</b> gives off the <b>posterior descending artery</b>. It feeds the right ventricle, the bottom (inferior) wall of the left ventricle, and the back of the septum. In most people it also feeds the SA node, the heart’s pacemaker.",
+  "why": "Item final-105 (inferior ischemia) and m16c-012 (SA node) need this; no part taught it."
+ },
+ {
+  "lesson": "m16/cardiac-anatomy",
+  "find": "A blocked LAD damages the left ventricle.",
+  "replace": "A blocked LAD damages the front (anterior) wall of the left ventricle.",
+  "why": "Item 014 uses \"anterior wall\" infarction."
+ },
+ {
+  "lesson": "m16/cardiac-anatomy",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Chest pain with activity:</b> stop the activity first, stay with the client, and assess. At home, chest pressure that does not ease within minutes of rest means call 911. Do not drive.",
+   "section": "How does the heart feed itself?"
+  },
+  "why": "Items 003, 007, 017, and 026 need the action; it was only in tips."
+ },
+ {
+  "id": "nur111-final-105",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "It feeds the right ventricle, the bottom (inferior) wall of the left ventricle, and the back of the septum."
+   ]
+  },
+  "why": "Highlight the line that decides the key."
+ },
+ {
+  "id": "nur111-final-105",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One-step match of a wall to its artery."
+ },
+ {
+  "id": "m16c-012",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "Together they feed much of the left ventricle, so a left main blockage is very dangerous.",
+    "In most people it also feeds the SA node"
+   ]
+  },
+  "why": "Adds the line that rules out the SA node option."
+ },
+ {
+  "id": "m16-x1-003",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "A fast heart rate also shortens diastole.",
+    "stop the activity first, stay with the client, and assess."
+   ]
+  },
+  "why": "Highlight now shows the action."
+ },
+ {
+  "id": "m16-x1-007",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "A fast heart rate also shortens diastole.",
+    "With narrowed arteries, the muscle then gets too little oxygen and hurts."
+   ]
+  },
+  "why": "Old highlight (posterior descending artery) was unrelated."
+ },
+ {
+  "id": "m16-x1-020",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "A fast heart rate also shortens diastole.",
+    "With narrowed arteries, the muscle then gets too little oxygen and hurts."
+   ]
+  },
+  "why": "Old highlight (posterior descending artery) was unrelated."
+ },
+ {
+  "id": "m16-x1-017",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "stop the activity first, stay with the client, and assess.",
+    "With narrowed arteries, the muscle then gets too little oxygen and hurts."
+   ]
+  },
+  "why": "Highlight now shows the action."
+ },
+ {
+  "id": "m16-x1-026",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "At home, chest pressure that does not ease within minutes of rest means call 911. Do not drive."
+   ]
+  },
+  "why": "Highlight now shows the deciding rule."
+ },
+ {
+  "id": "m16c-015",
+  "set": {
+   "guide": [
+    "cardiac-anatomy|What is the pericardium?",
+    "diagnostics|What is pericardiocentesis?"
+   ],
+   "hl": [
+    "BP is falling, heart rate is rising, and the neck veins are distended.",
+    "The fluid is squeezing the heart, so it cannot fill. Report this right away."
+   ]
+  },
+  "why": "Highlight showed only where fluid sits, not the danger signs."
+ },
+ {
+  "id": "m16-x1-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One inference from blood-flow order."
+ },
+ {
+  "id": "m16-x1-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One fact about the endocardium applied to one client."
+ },
+ {
+  "id": "m16-x1-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One hand-position rule applied once."
+ }
+]

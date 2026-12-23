@@ -1,0 +1,90 @@
+{
+ "center": "Giving medicines safely",
+ "note": "The nurse is the last check before the drug reaches the client. Verify, never guess.",
+ "branches": [
+  {
+   "title": "Read the order",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Standing, single, as needed, or now (STAT)",
+    "Needs drug, dose, route, frequency, signature",
+    "Unclear or unsafe: hold and call",
+    "Phone order: write it, read it back"
+   ]
+  },
+  {
+   "title": "Six rights",
+   "link": "is checked by",
+   "kind": "action",
+   "points": [
+    "Patient: two identifiers, never room number",
+    "Drug, dose, time, and route",
+    "Document right after, never before",
+    "Client questions a pill: stop and recheck"
+   ]
+  },
+  {
+   "title": "Avoid mix-ups",
+   "link": "is made safer by",
+   "kind": "action",
+   "points": [
+    "Write “unit,” “daily,” and “mcg”",
+    "0.5 mg, not .5; 5 mg, not 5.0",
+    "Scan armband and drug at the bedside",
+    "Every alert means stop"
+   ]
+  },
+  {
+   "title": "High-alert drugs",
+   "link": "takes extra care with",
+   "kind": "danger",
+   "points": [
+    "Insulin, blood thinners, opioids, potassium",
+    "Second nurse checks alone, then compares",
+    "Never push IV potassium",
+    "Late meal: hold mealtime insulin"
+   ]
+  },
+  {
+   "title": "After an error",
+   "link": "responds with",
+   "kind": "danger",
+   "points": [
+    "Assess the client first",
+    "Tell prescriber and charge nurse; monitor",
+    "Be honest with the client",
+    "Chart facts; report stays out of chart"
+   ]
+  },
+  {
+   "title": "Teach for home",
+   "link": "continues with",
+   "kind": "teach",
+   "points": [
+    "Name, purpose, time, side effects, storage",
+    "Never share, stop alone, or mix bottles",
+    "Compare the full drug list at every move",
+    "Child: marked syringe, not a kitchen spoon"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "One misread dose can be deadly here"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "A missed check is a common cause"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "The order is what each right is checked against"
+  }
+ ],
+ "nclex": "If you must guess, call the prescriber. If the wrong drug was given, assess the client before anything else."
+}

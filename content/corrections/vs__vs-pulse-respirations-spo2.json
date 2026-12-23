@@ -1,0 +1,313 @@
+[
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "append": {
+      "section": "The apical pulse: location, position, and stethoscope",
+      "field": "bullets",
+      "value": "<b>Pulse deficit:</b> two nurses count the apical and radial pulses at the same time. Apical 108 minus radial 88 is a deficit of 20. Some beats are too weak to reach the wrist. Chart it and tell the provider. The radial rate is never higher than the apical rate."
+    },
+    "why": "nur111-final-010 needs this; the lesson only pointed to another module."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "append": {
+      "section": "What changes the pulse rate, and why",
+      "field": "bullets",
+      "value": "<b>Fast, weak pulse with bleeding:</b> press firmly on the wound first. If no wound shows, check the dressing, drains, skin, and mental status."
+    },
+    "why": "vs-pr-002 and vs-pr-003 test this."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "append": {
+      "section": "What changes breathing: predict the rate",
+      "field": "bullets",
+      "value": [
+        "<b>After an opioid, slow but easy to wake:</b> stay, keep the client awake, and coach deep breaths. Hold more opioid, raise the head of the bed, and call the provider.",
+        "<b>Hard to wake or barely breathing:</b> support breathing, give prescribed naloxone, and call for help.",
+        "<b>Drowsy and vomiting:</b> turn the client on the side first, with suction close by.",
+        "<b>Rib pain plan is working:</b> slower, deeper breaths, spirometer goal met, and steady SpO₂."
+      ]
+    },
+    "why": "vs-pr-008, vs-pr-010, and vs-pr-039 test these."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "append": {
+      "section": "Pulse oximetry: get a reading you can trust",
+      "field": "bullets",
+      "value": [
+        "<b>Movement or shivering</b> also breaks the signal.",
+        "<b>Low hemoglobin:</b> SpO₂ can be normal while the tissues still lack oxygen. It shows the percent of hemoglobin that is full, not how much hemoglobin there is."
+      ]
+    },
+    "why": "vs-pr-027 and vs-pr-033 test these."
+  },
+  {
+    "id": "vs-pr-002",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Common traps with pulse, breathing, and SpO₂",
+        "vs-pulse-respirations-spo2|What changes the pulse rate, and why"
+      ],
+      "hl": [
+        "treating a normal number as a stable client. Better: read the trend.",
+        "check the dressing, drains, skin, and mental status."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-003",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|What changes the pulse rate, and why",
+        "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number"
+      ],
+      "hl": [
+        "press firmly on the wound first.",
+        "A pulse that is weak everywhere points to a whole-body problem"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-004",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number",
+        "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses"
+      ],
+      "hl": [
+        "A pulse that is weak on one side points to a local problem",
+        "Check color, warmth, capillary refill",
+        "Check perfusion: capillary refill, color"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-008",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+      ],
+      "hl": [
+        "stay, keep the client awake, and coach deep breaths.",
+        "Opioids, sedatives, and alcohol depress the breathing center and slow it."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-010",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+      ],
+      "hl": [
+        "turn the client on the side first, with suction close by."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-012",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Pulse oximetry: get a reading you can trust",
+        "vs-pulse-respirations-spo2|Common traps with pulse, breathing, and SpO₂"
+      ],
+      "hl": [
+        "They may read falsely high and hide low oxygen.",
+        "check breathing effort, color, and mental status"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-016",
+    "set": {
+      "stem": "An 82-year-old client’s resting radial pulse is 92, regular, and 2+. Her last three readings were 88 to 94. A nursing student says, “That’s tachycardia for someone her age.” How should the nurse respond?"
+    },
+    "why": "Grammar: \"An 82-year-old\"."
+  },
+  {
+    "id": "vs-pr-023",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses"
+      ],
+      "hl": [
+        "Use a Doppler for any pulse you cannot feel before you chart it as absent."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-027",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Pulse oximetry: get a reading you can trust",
+        "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+      ],
+      "hl": [
+        "It shows the percent of hemoglobin that is full, not how much hemoglobin there is.",
+        "A low hemoglobin means less oxygen is carried"
+      ],
+      "difficulty": 2
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-028",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Respirations: what you count and how",
+        "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+      ],
+      "hl": [
+        "Irregular or abnormal breathing, or an infant: count a full 60 seconds.",
+        "Recount when the child is calm or asleep."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-033",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Pulse oximetry: get a reading you can trust"
+      ],
+      "hl": [
+        "Dirt, dark nail polish, and artificial nails can block the light.",
+        "Carbon monoxide and severe anemia also fool the device.",
+        "Movement or shivering",
+        "Cold fingers have tight vessels and a weak signal.",
+        "Do not use the same arm as a blood pressure cuff."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-038",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Pulse sites: pick the site that fits the question"
+      ],
+      "hl": [
+        "Adult and child CPR checks",
+        "infant CPR check",
+        "child CPR",
+        "you check the femoral site and the pulses below it",
+        "Gently, one side only."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-039",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+      ],
+      "hl": [
+        "slower, deeper breaths, spirometer goal met, and steady SpO₂."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-pr-041",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses",
+        "vs-pulse-respirations-spo2|What changes breathing: predict the rate",
+        "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number"
+      ],
+      "hl": [
+        "A new absent pulse",
+        "Hard to wake or barely breathing",
+        "Report it if it is new.",
+        "Thready beats are weak and fade with light pressure, as in blood loss"
+      ],
+      "difficulty": 2
+    },
+    "why": "Guide opened a trap list that covers only part of this item."
+  },
+  {
+    "id": "nur111-final-010",
+    "set": {
+      "guide": [
+        "vs-pulse-respirations-spo2|The apical pulse: location, position, and stethoscope"
+      ],
+      "hl": [
+        "Apical 108 minus radial 88 is a deficit of 20.",
+        "The radial rate is never higher than the apical rate."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "nur111-final-280",
+    "set": {
+      "note": "The printed rationale lists anemia as a cause of a falsely low reading. Anemia more often leaves SpO₂ normal while total oxygen is low. The key is still right: check the sensor and the client first."
+    },
+    "why": "Printed rationale misstates the effect of anemia on SpO2."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "100–170 (course); about 120–160 in many references",
+    "replace": "100–170 (course); up to about 190 awake in PALS tables",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "30–60 newborn (course); about 30–50 infant",
+    "replace": "30–60 newborn (course); about 30–53 infant",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "About 90–140",
+    "replace": "About 98–140 awake",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "About 25–32",
+    "replace": "About 22–37",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "About 20–30",
+    "replace": "About 18–28",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "About 60–90",
+    "replace": "60–100",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "About 16–20",
+    "replace": "12–20",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "lesson": "vs/vs-pulse-respirations-spo2",
+    "find": "(many list 120–160 for newborns)",
+    "replace": "(PALS, pediatric advanced life support, lists up to about 190 awake for infants)",
+    "why": "Matched to published PALS vital sign ranges."
+  },
+  {
+    "id": "vs-pr-017",
+    "set": {
+      "rationale": "Normal heart rates are much faster in infants than adults, because their small hearts pump little blood per beat. Ranges vary by reference, from about 100 up to 170 or 190 beats per minute when awake. A regular rate of 148 in a calm infant is expected. The apical pulse, counted for a full minute, is the right method for infants. Always compare with age-based ranges, not adult ones."
+    },
+    "why": "Matched to PALS ranges."
+  }
+]

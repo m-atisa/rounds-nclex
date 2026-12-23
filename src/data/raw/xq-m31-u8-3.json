@@ -63,7 +63,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Fear vs anxiety: can the client name it?"
+   ],
+   "hl": [
+    "First ask which part worries them most."
+   ]
   },
   {
    "id": "m31-dm-003",
@@ -166,7 +172,15 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Severe anxiety and panic: stay, simplify, keep safe",
+    "anxiety-defenses|Fear vs anxiety: can the client name it?"
+   ],
+   "hl": [
+    "The client asks a focused question and repeats a step correctly.",
+    "Alert, wide focus; learns well"
+   ]
   },
   {
    "id": "m31-dm-006",
@@ -336,7 +350,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Safety first with an angry client"
+   ],
+   "hl": [
+    "call the crisis team and move others away. Talking alone is no longer enough.",
+    "Seclusion or restraint is a last resort."
+   ]
   },
   {
    "id": "m31-dm-011",
@@ -367,7 +388,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Anger: from displeasure to violence"
+   ],
+   "hl": [
+    "The goal is safe expression, not zero anger.",
+    "Displeasure put into words, leading to conflict resolution"
+   ]
   },
   {
    "id": "m31-dm-012",
@@ -501,7 +529,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -541,7 +569,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "anxiety-defenses|Cognitive indicators: how clients think through stress"
+   ],
+   "hl": [
+    "Becomes avoiding the problem",
+    "Ignoring feelings and not seeking help"
+   ]
   },
   {
    "id": "m31-dm-017",
@@ -605,7 +640,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Responding therapeutically to a defense"
+   ],
+   "hl": [
+    "acknowledge the wish to leave and get the ECG now.",
+    "Do not argue, label, or say"
+   ]
   },
   {
    "id": "m31-dm-019",
@@ -671,8 +713,18 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "difficulty": 2,
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "anxiety-defenses|Common traps: look-alikes to tell apart",
+    "anxiety-defenses|Defenses that block or bend reality",
+    "anxiety-defenses|Defenses that redirect feelings"
+   ],
+   "hl": [
+    "Conscious choice to set aside vs unconscious blocking from awareness",
+    "Feeling moved to a safer target vs blame put on others for one’s own fault",
+    "Refuses the fact vs admits the act but shrinks its importance"
+   ]
   },
   {
    "id": "m31-dm-021",
@@ -703,7 +755,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Defenses that redirect feelings"
+   ],
+   "hl": [
+    "Name the feeling and ask about the real cause.",
+    "Feelings go to a less dangerous target."
+   ]
   },
   {
    "id": "m31-dm-022",
@@ -765,7 +824,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -836,7 +895,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -969,7 +1028,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -1003,8 +1062,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "difficulty": 2,
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "anxiety-defenses|Defenses that borrow or rebuild strength"
+   ],
+   "hl": [
+    "copies an instructor’s nurturing way with clients",
+    "repeating adults’ rule",
+    "A person with strong sexual drives invests that energy"
+   ]
   },
   {
    "id": "m31-dm-031",
@@ -1066,7 +1133,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Defenses that block or bend reality"
+   ],
+   "hl": [
+    "Ask how the client decided before you teach.",
+    "Rationalization gives a good-sounding excuse."
+   ]
   },
   {
    "id": "m31-dm-033",
@@ -1099,7 +1173,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Defenses that block or bend reality"
+   ],
+   "hl": [
+    "Check level of consciousness and pupils first. It may be a head injury, not repression."
+   ]
   },
   {
    "id": "m31-dm-034",
@@ -1138,7 +1218,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "anxiety-defenses|Defenses that redirect feelings",
+    "anxiety-defenses|Responding therapeutically to a defense"
+   ],
+   "hl": [
+    "Onto someone else as blame: projection",
+    "To a safer target: displacement",
+    "Into the opposite behavior: reaction formation"
+   ]
   },
   {
    "id": "m31-dm-035",
@@ -1169,7 +1258,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Defenses that redirect feelings"
+   ],
+   "hl": [
+    "Ask the partner in private about safety, threats, and harm."
+   ]
   },
   {
    "id": "m31-dm-036",
@@ -1202,7 +1297,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Fear vs anxiety: can the client name it?",
+    "anxiety-defenses|Defenses that block or bend reality"
+   ],
+   "hl": [
+    "vague dread or denial becomes a named fear, and the client asks to learn."
+   ]
   },
   {
    "id": "m31-dm-037",
@@ -1271,7 +1373,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Anger: from displeasure to violence"
+   ],
+   "hl": [
+    "Threats, shouting, pacing, slamming doors, moving into your space",
+    "intoxication or withdrawal"
+   ]
   },
   {
    "id": "m31-dm-039",
@@ -1302,7 +1411,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Severe anxiety and panic: stay, simplify, keep safe"
+   ],
+   "hl": [
+    "Pause, stay, and lower the anxiety. Then teach with teach-back."
+   ]
   },
   {
    "id": "m31-dm-040",
@@ -1333,7 +1448,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anxiety-defenses|Safety first with an angry client",
+    "anxiety-defenses|Anger: from displeasure to violence"
+   ],
+   "hl": [
+    "If they appear, the aide steps out and reports at once."
+   ]
   },
   {
    "id": "m31-dm-041",

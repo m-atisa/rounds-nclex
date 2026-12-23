@@ -63,7 +63,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Why question a wet-to-dry order?",
+    "pressure-injuries-nursing-process|How do you measure and describe a wound?"
+   ],
+   "hl": [
+    "Removal also hurts.",
+    "use a pain scale, including during dressing changes."
+   ]
   },
   {
    "id": "m21-x5-003",
@@ -308,7 +316,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
    "bestAnswer": true
@@ -341,7 +349,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false
   },
@@ -484,7 +492,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Why question a wet-to-dry order?",
+    "pressure-injuries-wound-care-debridement|Black wounds: debride"
+   ],
+   "hl": [
+    "Wet-to-dry pulls off everything it sticks to, so it only belongs in wounds that contain dead tissue.",
+    "It acts as a natural cover."
+   ]
   },
   {
    "id": "m21-x5-015",
@@ -579,7 +595,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Why must dead tissue go?",
+    "pressure-injuries-wound-care-debridement|Black wounds: debride"
+   ],
+   "hl": [
+    "It hides how deep the wound really is.",
+    "Once the dead tissue is removed, the wound often turns yellow, then red."
+   ]
   },
   {
    "id": "m21-x5-018",
@@ -653,7 +677,10 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "is the black and yellow shrinking and the red growing?"
+   ]
   },
   {
    "id": "m21-x5-019",
@@ -690,7 +717,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "pressure-injuries-nursing-process|Who does what on the team?",
+    "pressure-injuries-wound-care-debridement|The nurse's role and watching for infection"
+   ],
+   "hl": [
+    "Turn and reposition, bathe, give incontinence care, help with meals, report redness or changes",
+    "Assess, stage, plan care, write the teaching plan, evaluate"
+   ]
   },
   {
    "id": "m21-x5-020",
@@ -766,7 +801,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {
@@ -873,7 +908,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1121,7 +1156,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wound-healing-intention-phases|How does a wound close?"
+   ],
+   "hl": [
+    "There is more scarring and a higher infection risk.",
+    "Longer healing; more scarring; higher infection risk"
+   ]
   },
   {
    "id": "m21-x5-030",
@@ -1277,7 +1319,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "bestAnswer": true
@@ -1351,7 +1393,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
    "bestAnswer": true
@@ -1505,7 +1547,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false,
    "bestAnswer": true
@@ -1714,7 +1756,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
   },
   {
@@ -1791,7 +1833,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
   },
   {
@@ -1864,7 +1906,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {
@@ -2079,7 +2121,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
    "bestAnswer": true
@@ -2241,7 +2283,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
    "bestAnswer": true
@@ -2397,7 +2439,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false
   },
@@ -2585,7 +2627,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
   },
   {
@@ -2749,8 +2791,18 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "wound-healing-factors-exudate|Which medicines slow healing?",
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?"
+   ],
+   "hl": [
+    "Block the inflammation a wound needs to start healing",
+    "Interferes with platelets (clotting) and with inflammation",
+    "Relieves pain without the anti-platelet or anti-inflammatory effects above",
+    "Fat tissue has a poor blood supply, so less oxygen and fewer WBCs reach the wound."
+   ]
   },
   {
    "id": "m21-x5-075",
@@ -3096,7 +3148,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wound-healing-complications|Dehiscence: what if the wound reopens?"
+   ],
+   "hl": [
+    "Place the client in low Fowler's with the knees bent. This relaxes the belly muscles and takes tension off the wound."
+   ]
   },
   {
    "id": "m21-x5-083",

@@ -1,0 +1,182 @@
+[
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "append": {
+   "section": "Diuretics and potassium: lost or kept?",
+   "field": "bullets",
+   "value": "<b>Signs of low potassium:</b> muscle cramps, weakness, and an uneven heartbeat. Check the level before the next dose."
+  },
+  "why": "course-test 152"
+ },
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "append": {
+   "section": "Diuretics and potassium: lost or kept?",
+   "field": "bullets",
+   "value": "<b>HCTZ can also lower sodium.</b> Report low sodium or potassium before the next dose, and check for dehydration."
+  },
+  "why": "course-test 037; not taught"
+ },
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "append": {
+   "section": "Diuretics and potassium: lost or kept?",
+   "field": "bullets",
+   "value": "<b>IV furosemide:</b> monitor blood pressure, intake and output, daily weight, potassium, and magnesium. Give it slowly. Fast or high doses can harm hearing, so report ringing or hearing loss."
+  },
+  "why": "course-test 232; not taught"
+ },
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "append": {
+   "section": "Diuretics and potassium: lost or kept?",
+   "field": "bullets",
+   "value": "<b>Dizzy when standing on a diuretic:</b> help the client back to bed first. Then check lying and standing blood pressure, and report it."
+  },
+  "why": "course-test 190; not taught"
+ },
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "find": "Each kilogram lost is about 1 L to replace.",
+  "replace": "Each kilogram lost is about 1 L to replace. Heavy sweating loses salt too, so water alone may not be enough. An electrolyte drink can help.",
+  "why": "course-test 054; not taught"
+ },
+ {
+  "id": "nur111-final-037",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "HCTZ can also lower sodium. Report low sodium or potassium before the next dose, and check for dehydration."
+   ]
+  },
+  "why": "GUIDE opened general care"
+ },
+ {
+  "id": "nur111-final-054",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|What should clients learn to prevent imbalance?"
+   ],
+   "hl": [
+    "Heavy sweating loses salt too, so water alone may not be enough. An electrolyte drink can help."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-152",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "Furosemide and HCTZ make the body lose potassium",
+    "Signs of low potassium: muscle cramps, weakness, and an uneven heartbeat."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-190",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "help the client back to bed first. Then check lying and standing blood pressure, and report it."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-232",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "monitor blood pressure, intake and output, daily weight, potassium, and magnesium",
+    "Fast or high doses can harm hearing"
+   ]
+  },
+  "why": "HL was about antacids"
+ },
+ {
+  "id": "nur111-final-003",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "Cause sodium and water retention",
+    "so they add K⁺.",
+    "Magnesium-, bicarbonate-, or calcium-based. Overuse adds that electrolyte.",
+    "Raise fluid and electrolyte loss in stool."
+   ]
+  },
+  "why": "HL missed steroids and laxatives"
+ },
+ {
+  "id": "m6r-042",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Which medications change fluid balance?",
+    "fe-risk-interventions|What should clients learn to prevent imbalance?"
+   ],
+   "hl": [
+    "Raise fluid and electrolyte loss in stool. Daily use is a preventable risk."
+   ]
+  },
+  "why": "HL led with a magnesium line"
+ },
+ {
+  "id": "m6r-044",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|How do you give IV fluids safely?"
+   ],
+   "hl": [
+    "Watch for hives, wheezing, or throat tightness in the first minutes."
+   ]
+  },
+  "why": "own lesson has the deciding line"
+ },
+ {
+  "id": "m6-x3-017",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|What should clients learn to prevent imbalance?",
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "avoid salt substitutes and potassium supplements unless the provider approves. With kidney disease, also avoid magnesium antacids."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x3-019",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Who is at risk?",
+    "fe-risk-interventions|Why are infants and older adults at risk?",
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "High blood glucose pulls extra water out in the urine.",
+    "Poor intake, plus losses from vomiting or laxative misuse.",
+    "They may be dehydrated without feeling thirsty."
+   ]
+  },
+  "why": "deciding lines"
+ },
+ {
+  "id": "m6r-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one-step use of two drug effects"
+ }
+]

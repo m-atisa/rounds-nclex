@@ -65,7 +65,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "If an AP reports a new change in thinking, go assess the client yourself.",
+    "RN keeps: assessing, interpreting changes, teaching, and evaluating."
+   ]
   },
   {
    "id": "m23-x1-003",
@@ -96,7 +100,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Pain, fatigue, or medication effects.",
+    "Client in pain, upset, or tearful? Pause."
+   ]
   },
   {
    "id": "m23-x1-004",
@@ -127,7 +135,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|Sudden change: what comes first?",
+    "cognition-assessment|Speaking, understanding, and moving"
+   ],
+   "hl": [
+    "New unsteady walking? Keep the client in bed and do a focused neuro exam before you offer a walker.",
+    "Assess fall risk and any new neurologic change."
+   ]
   },
   {
    "id": "m23-x1-005",
@@ -191,7 +207,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|Sudden change: what comes first?",
+    "cognition-assessment|How do you set a baseline?"
+   ],
+   "hl": [
+    "A quiet, sleepy change matters as much as agitation.",
+    "New confusion, drowsiness, or inattention may be a medical emergency, so assess the body first."
+   ]
   },
   {
    "id": "m23-x1-006",
@@ -253,7 +277,15 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|What do screening tools tell you?",
+    "cognition-assessment|How does memory work?"
+   ],
+   "hl": [
+    "Client in pain, upset, or tearful? Pause.",
+    "Asking the same question again and again can upset a client and make results worse."
+   ]
   },
   {
    "id": "m23-x1-008",
@@ -284,7 +316,11 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Offer a picture board and ask yes-or-no questions.",
+    "A client who cannot speak may still follow directions and point to a picture board."
+   ]
   },
   {
    "id": "m23-x1-009",
@@ -317,7 +353,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|Sudden change: what comes first?"
+   ],
+   "hl": [
+    "New confusion with sweating or shaking in a client on insulin? Check blood glucose right away."
+   ]
   },
   {
    "id": "m23-x1-010",
@@ -348,7 +390,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Get a qualified medical interpreter.",
+    "The client’s language and how well they speak the test language."
+   ]
   },
   {
    "id": "m23-x1-011",
@@ -379,7 +425,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "These layers can fail separately.",
+    "A client may recall childhood clearly but forget this morning’s teaching."
+   ]
   },
   {
    "id": "m23-x1-012",
@@ -438,7 +488,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
    "bestAnswer": true
@@ -471,7 +521,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "hl": [
+    "Use the official tool and follow its exact steps."
+   ]
   },
   {
    "id": "m23-x1-015",
@@ -502,7 +555,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|What do screening tools tell you?",
+    "cognition-assessment|Common traps"
+   ],
+   "hl": [
+    "Hearing aids or glasses missing or not working.",
+    "A client who says “What?” may simply not hear."
+   ]
   },
   {
    "id": "m23-x1-016",
@@ -533,7 +594,16 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|What is cognition?",
+    "cognition-assessment|When thinking skills break down"
+   ],
+   "hl": [
+    "Attention and executive function",
+    "Executive function is controlled by the frontal cortex.",
+    "Poor judgment and decisions"
+   ]
   },
   {
    "id": "m23-x1-017",
@@ -564,7 +634,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|How do you set a baseline?"
+   ],
+   "hl": [
+    "For a child, use tasks that fit the age. Talk with the child, and ask the parent about history."
+   ]
   },
   {
    "id": "m23-x1-018",
@@ -674,7 +750,10 @@
    "cjmm": "Take Action",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Chart the tool, time, setting, any help you gave, and any limits, such as missing hearing aids."
+   ]
   },
   {
    "id": "m23-x1-021",
@@ -713,7 +792,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {
@@ -749,7 +828,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "cognition-assessment|When thinking skills break down"
+   ],
+   "hl": [
+    "Signs of poor attention: loses track of a short question, turns to every noise, or cannot finish counting backward."
+   ]
   },
   {
    "id": "m23-x1-023",
@@ -784,7 +869,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hl": [
+    "Helping with apraxia: show the movement, give short cues, or start it with the client’s hand.",
+    "That client needs cues and supervision, not a pep talk to “try harder.”"
+   ]
   },
   {
    "id": "m23-x1-024",
@@ -819,7 +908,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "A screening score flags a concern; it does not name the cause or prove the client is safe.",
+    "Hearing aids or glasses missing or not working.",
+    "Pain, fatigue, or medication effects."
+   ]
   },
   {
    "id": "m23-x1-025",
@@ -849,10 +943,13 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Teach families to report any sudden change."
+   ]
   },
   {
    "id": "m23-x1-026",
@@ -883,7 +980,15 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What is psychosis?",
+    "cognition-alterations|What is normal at each age?"
+   ],
+   "hl": [
+    "Hints about dying? Ask directly: “Are you thinking about killing yourself?”",
+    "A sudden drop, new psychotic signs, or self-harm risk needs action."
+   ]
   },
   {
    "id": "m23-x1-027",
@@ -914,7 +1019,11 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Worn-out caregiver? Ask about sleep, stress, and help at home. Offer respite care, adult day programs, and social work.",
+    "Assess the caregiver’s ability and stress level, too."
+   ]
   },
   {
    "id": "m23-x1-028",
@@ -945,7 +1054,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What are neurocognitive disorders?",
+    "cognition-assessment|Sudden change: what comes first?"
+   ],
+   "hl": [
+    "Sudden one-sided weakness or slurred speech is a possible stroke, not “the next step.”",
+    "New word-finding trouble with weakness on one side is never normal aging."
+   ]
   },
   {
    "id": "m23-x1-029",
@@ -976,7 +1093,14 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A new change in thinking is never just “bad behavior” or “old age.”",
+    "Children have small reserves, so illness or dehydration can confuse them."
+   ],
+   "guide": [
+    "cognition-alterations|What is normal at each age?"
+   ]
   },
   {
    "id": "m23-x1-030",
@@ -1009,7 +1133,14 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "Shaking, sweating, and a fast pulse in the first hours to 3 days after the last drink suggest alcohol withdrawal.",
+    "Delirium, illness, drugs, withdrawal, and medicines can cause similar signs."
+   ]
   },
   {
    "id": "m23-x1-031",
@@ -1039,7 +1170,7 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "exhibit": {
@@ -1069,7 +1200,11 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Separate the slow trend from today’s new change, and treat the new change first.",
+    "Assess vital signs, oxygen level, medicines, substances, illness, and other triggers."
+   ]
   },
   {
    "id": "m23-x1-032",
@@ -1100,7 +1235,15 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What is psychosis?",
+    "cognition-alterations|Delirium, dementia, or depression?"
+   ],
+   "hl": [
+    "Hints about dying? Ask directly: “Are you thinking about killing yourself?”",
+    "Mood, safety, function, evaluation"
+   ]
   },
   {
    "id": "m23-x1-033",
@@ -1164,7 +1307,10 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Do not argue about a belief or pretend to share it. Name the feeling and stay calm."
+   ]
   },
   {
    "id": "m23-x1-035",
@@ -1195,7 +1341,11 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Visual cues, schedules, and demonstrations help. Then check that the person can do the task.",
+    "A learning disability means normal intelligence but trouble processing information."
+   ]
   },
   {
    "id": "m23-x1-036",
@@ -1226,7 +1376,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Major NCD means significant decline and loss of independence.",
+    "Dementia is a chronic, progressive loss of cognitive function."
+   ]
   },
   {
    "id": "m23-x1-037",
@@ -1287,7 +1441,11 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Individuals with early (prodromal) symptoms",
+    "Universal targets everyone, selective targets high-risk groups, and indicated targets people with early signs."
+   ]
   },
   {
    "id": "m23-x1-039",
@@ -1349,7 +1507,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What is normal at each age?"
+   ],
+   "hl": [
+    "Teens: explain privacy and its limits, then talk with the teen alone.",
+    "Respect privacy and stay nonjudgmental."
+   ]
   },
   {
    "id": "m23-x1-041",
@@ -1380,7 +1545,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "High-dose steroids, such as prednisone, can cause psychosis. Report it. Do not stop or taper the drug yourself."
+   ]
   },
   {
    "id": "m23-x1-042",
@@ -1417,7 +1588,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "Normal with age: pausing for a name, using a calendar, learning an app slowly.",
+    "Not normal: getting lost on a known route or not paying bills.",
+    "Moderate or severe decline is not."
+   ]
   },
   {
    "id": "m23-x1-043",
@@ -1453,7 +1629,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "cognition-alterations|Learning vs. intellectual disability"
+   ],
+   "hl": [
+    "ask how the child shows pain or hunger, what help is usual, which aids are used, and what calms the child.",
+    "One IQ number is not a full nursing assessment."
+   ]
   },
   {
    "id": "m23-x1-044",
@@ -1491,7 +1674,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "Care includes clear talk, a calm setting, help with daily needs, and watching ordered treatment.",
+    "Do not argue about a belief or pretend to share it.",
+    "Also check distress, alertness, function, safety, and side effects."
+   ]
   },
   {
    "id": "m23-x1-045",
@@ -1528,7 +1716,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|Common traps"
+   ],
+   "hl": [
+    "The client may swing between agitation and lethargy.",
+    "Signs include inattention, disorientation, disorganized thinking, a disrupted sleep-wake cycle, mood changes, and perceptual disturbances.",
+    "A change over hours, with inattention, is delirium until proven otherwise."
+   ]
   },
   {
    "id": "m23-x1-046",
@@ -1564,7 +1761,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "cognition-alterations|What is normal at each age?"
+   ],
+   "hl": [
+    "Ask about mood, sleep, self-harm, substances, head injury, and support."
+   ]
   },
   {
    "id": "m23-x1-047",
@@ -1602,7 +1805,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "cognition-alterations|How do you care for dementia confusion?"
+   ],
+   "hl": [
+    "Before discharge, ask who will be there during the day. Have the caregiver set up the medicines and explain them back.",
+    "Offer respite care, adult day programs, and social work.",
+    "Teach families to report any sudden change."
+   ]
   },
   {
    "id": "m23-x1-048",
@@ -1640,7 +1851,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "New hallucinations in the hospital: check vital signs, oxygen, attention, new medicines, and the last alcoholic drink.",
+    "Diagnosis requires ruling out medical or substance causes."
+   ]
   },
   {
    "id": "m23-x1-049",
@@ -1702,7 +1920,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|Can medicines help or harm?"
+   ],
+   "hl": [
+    "Restless? Check pain, oxygen, and the bladder before any sedative.",
+    "Benzodiazepines are another; they are usually saved for alcohol or benzodiazepine withdrawal."
+   ]
   },
   {
    "id": "m23-x1-051",
@@ -1733,7 +1959,14 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Delirium across the lifespan"
+   ],
+   "hl": [
+    "protect from injury, then check airway, oxygen, and pain.",
+    "Willful or oppositional behavior"
+   ]
   },
   {
    "id": "m23-x1-052",
@@ -1761,10 +1994,18 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|Who gets delirium, and why?"
+   ],
+   "hl": [
+    "No urine since the catheter came out? Do a bladder scan.",
+    "no urine in 8 hours after catheter removal"
+   ]
   },
   {
    "id": "m23-x1-053",
@@ -1792,10 +2033,16 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|What does the nurse do first?"
+   ],
+   "hl": [
+    "Low oxygen? Raise the head of the bed and give oxygen as ordered or per protocol. Do this before any screen."
+   ]
   },
   {
    "id": "m23-x1-054",
@@ -1826,7 +2073,14 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Delirium across the lifespan"
+   ],
+   "hl": [
+    "Pregnant or just gave birth: new confusion, above all with a headache, is an emergency.",
+    "A serious clinical sign; may mean a life-threatening condition."
+   ]
   },
   {
    "id": "m23-x1-055",
@@ -1921,7 +2175,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Common traps",
+    "delirium|What does delirium look like?"
+   ],
+   "hl": [
+    "Sundowning only describes evening timing. It does not explain why.",
+    "Always compare with how the client was before."
+   ]
   },
   {
    "id": "m23-x1-058",
@@ -2014,7 +2276,11 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A negative screen does not erase a decline you saw.",
+    "Delirium comes and goes, so a short talk can miss it. Reassess over time."
+   ]
   },
   {
    "id": "m23-x1-060",
@@ -2137,7 +2403,12 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Also raises risk: dementia or mild cognitive impairment, needing help with daily care, and major surgery, such as hip repair.",
+    "Vision and hearing loss",
+    "Older age"
+   ]
   },
   {
    "id": "m23-x1-064",
@@ -2168,7 +2439,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|How do you prevent and support it?",
+    "delirium|Common traps"
+   ],
+   "hl": [
+    "open the blinds and keep the client active by day. Keep the room dark and quiet at night.",
+    "It can worsen delirium in older adults."
+   ]
   },
   {
    "id": "m23-x1-065",
@@ -2196,10 +2475,13 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "report new stiff muscles, a shuffling walk, or a client who is hard to wake."
+   ]
   },
   {
    "id": "m23-x1-066",
@@ -2269,7 +2551,12 @@
       }
      }
     ]
-   }
+   },
+   "hl": [
+    "Strongly anticholinergic drugs, like diphenhydramine, are one group.",
+    "Benzodiazepines are another; they are usually saved for alcohol or benzodiazepine withdrawal.",
+    "Haloperidol needs special caution with Parkinson disease or Lewy body dementia."
+   ]
   },
   {
    "id": "m23-x1-067",
@@ -2304,7 +2591,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hl": [
+    "Withdrawn, drowsy, slow to answer, drifts off mid-conversation",
+    "A quiet client who stops eating and sleeps through talks is easy to miss.",
+    "A resting client can be awakened and follows a talk."
+   ]
   },
   {
    "id": "m23-x1-068",
@@ -2340,7 +2632,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "delirium|Who gets delirium, and why?",
+    "delirium|What does delirium look like?"
+   ],
+   "hl": [
+    "Ask what changed: a new drug, a procedure, missing hearing aids, poor intake, untreated pain, or a room move.",
+    "Ask family when the client last seemed like themselves.",
+    "Substance use or withdrawal (alcohol, drugs, medicines)"
+   ]
   },
   {
    "id": "m23-x1-069",
@@ -2375,7 +2676,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "delirium|Nursing diagnoses, goals, and recovery"
+   ],
+   "hl": [
+    "Recovery means no injury, orientation, clear communication, and ADLs back toward baseline, not just calm behavior.",
+    "Sleep-wake pattern restored",
+    "“Client calm” is not enough if the client is now too sedated to engage."
+   ]
   },
   {
    "id": "m23-x1-070",
@@ -2413,7 +2722,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|How do you prevent and support it?"
+   ],
+   "hl": [
+    "Keep safe without restraints: a sitter, a low locked bed, a clear floor, a familiar person, and short sentences.",
+    "Restraints and sedation are not the first step."
+   ]
   },
   {
    "id": "m23-x1-071",
@@ -2484,7 +2801,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hl": [
+    "Also raises risk: dementia or mild cognitive impairment, needing help with daily care, and major surgery, such as hip repair.",
+    "Vision and hearing loss",
+    "Older age"
+   ]
   }
  ]
 }

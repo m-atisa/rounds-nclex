@@ -1,0 +1,331 @@
+[
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Habits evidence has retired:</b> rubbing red skin, shaving a surgical site with a razor, tummy or side sleeping for babies, holding feedings for small residuals.",
+   "section": "Why does new evidence take 17 years?"
+  },
+  "why": "Several items (m45-x1-013, -014, -030, pro-013) test these; only two were taught."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Do this instead:</b> offload red skin; use clippers just before surgery; put babies on their backs to lower sudden infant death risk.",
+   "section": "Why does new evidence take 17 years?"
+  },
+  "why": "Same items need the current practice."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Staff not following a new protocol?</b> First ask what makes it hard. Then pick the fix, such as a champion, training, or supplies.",
+   "section": "Why does new evidence take 17 years?"
+  },
+  "why": "m45-x1-009 keys this."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Policy conflicts with strong new evidence?</b> Take it to the manager or practice council. Do not switch methods alone.",
+   "section": "How does EBP link to other concepts?"
+  },
+  "why": "m45-pro-015 keys this; it sat in a self-check."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client says no?</b> First ask why and what they understand of the risks. Then tell the provider, document, and offer options.",
+   "section": "How do client choices shape the plan?"
+  },
+  "why": "m45-x1-005 and -007 key asking first."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Stopped a proven treatment for a “natural” cure?</b> Follow up first and tell the provider. High glucose, nausea, and fruity breath after stopping insulin is an emergency.",
+   "section": "How do client choices shape the plan?"
+  },
+  "why": "m45-x1-004 and -006 key this."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Ginkgo with warfarin</b> raises bleeding risk. Ask about all supplements, tell the provider and pharmacist, and teach bleeding signs.",
+   "section": "How do client choices shape the plan?"
+  },
+  "why": "m45-x1-029 tests this."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Religious fasting with diabetes?</b> Do not forbid it. Work with the provider on medicine timing, and teach low-glucose signs.",
+   "section": "How do client choices shape the plan?"
+  },
+  "why": "m45-x1-011 keys this."
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "find": "New sleepiness is a warning sign, so report it promptly.",
+  "replace": "New sleepiness is a warning sign, so report it promptly. If SpO2 is above target, lower the flow into range first. Do not shut oxygen off.",
+  "why": "m45-x1-002 keys this; the lesson taught only the low side."
+ },
+ {
+  "id": "m45-x1-002",
+  "set": {
+   "guide": [
+    "ebp-foundations|Box 45.1: Oxygen for clients with COPD"
+   ],
+   "hl": [
+    "If SpO2 is above target, lower the flow into range first. Do not shut oxygen off."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-008",
+  "set": {
+   "guide": [
+    "ebp-foundations|Box 45.1: Oxygen for clients with COPD"
+   ],
+   "hl": [
+    "titrate (adjust) to about 88–92%, or the range the provider orders.",
+    "Titrate to a target saturation, not a fixed flow"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-009",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "First ask what makes it hard. Then pick the fix"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-013",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "put babies on their backs to lower sudden infant death risk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-014",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "use clippers just before surgery"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-003",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?",
+    "ebp-foundations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "offload red skin",
+    "rubbing red skin"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-013",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?",
+    "ebp-foundations|What is evidence-based practice?"
+   ],
+   "hl": [
+    "rubbing red skin"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-030",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?",
+    "ebp-foundations|Box 45.1: Oxygen for clients with COPD"
+   ],
+   "hl": [
+    "rubbing red skin",
+    "holding feedings for small residuals"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-010",
+  "set": {
+   "guide": [
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "routine holding at low residuals causes underfeeding without reducing aspiration"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-015",
+  "set": {
+   "guide": [
+    "ebp-foundations|How does EBP link to other concepts?"
+   ],
+   "hl": [
+    "Take it to the manager or practice council. Do not switch methods alone."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-005",
+  "set": {
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "First ask why and what they understand of the risks."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-007",
+  "set": {
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "First ask why and what they understand of the risks."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-004",
+  "set": {
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "High glucose, nausea, and fruity breath after stopping insulin is an emergency."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-006",
+  "set": {
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Follow up first and tell the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-029",
+  "set": {
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Ask about all supplements, tell the provider and pharmacist, and teach bleeding signs."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-011",
+  "set": {
+   "guide": [
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Work with the provider on medicine timing, and teach low-glucose signs."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-016",
+  "set": {
+   "guide": [
+    "ebp-foundations|Common traps: look-alikes in this topic"
+   ],
+   "hl": [
+    "QI uses local data to improve one setting. EBP brings in outside evidence."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-023",
+  "set": {
+   "guide": [
+    "ebp-foundations|Common traps: look-alikes in this topic",
+    "ebp-foundations|What is evidence-based practice?"
+   ],
+   "hl": [
+    "Studies show"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-002",
+  "set": {
+   "guide": [
+    "ebp-foundations|What is evidence-based practice?",
+    "ebp-foundations|How do client choices shape the plan?"
+   ],
+   "hl": [
+    "Your assessment says if this client fits. The client says if the plan is acceptable.",
+    "Respecting a refusal is not a failure of EBP."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Names the skipped step in a taught list."
+ },
+ {
+  "id": "m45-x1-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recognizes taught retired habits."
+ }
+]

@@ -1,0 +1,169 @@
+[
+ {
+  "lesson": "m27/end-of-life-care",
+  "append": {
+   "section": "Easing dyspnea and pain",
+   "field": "bullets",
+   "value": "<b>Watch sedation after each dose change.</b> A client who is asleep but easy to wake still needs the scheduled dose. Hard to wake: assess breathing and tell the provider."
+  },
+  "why": "m27-eol-008 tests this."
+ },
+ {
+  "lesson": "m27/end-of-life-care",
+  "append": {
+   "section": "Food, fluids, and feeding tubes near death",
+   "field": "bullets",
+   "value": "<b>Avoid lemon-glycerin swabs.</b> They dry the mouth. Use water or a saliva substitute."
+  },
+  "why": "m27-eol-005 tests this."
+ },
+ {
+  "lesson": "m27/end-of-life-care",
+  "append": {
+   "section": "Nausea, restlessness, and other symptoms",
+   "field": "bullets",
+   "value": "<b>Time nausea medicine.</b> Give it before a known trigger, such as meals. Keep the head raised after eating."
+  },
+  "why": "m27-eol-011 tests this."
+ },
+ {
+  "lesson": "m27/end-of-life-care",
+  "append": {
+   "section": "Palliative care vs hospice care",
+   "field": "bullets",
+   "value": "<b>New, treatable problem in hospice, such as a bladder infection:</b> ask the client what they want and tell the hospice provider. Hospice does not mean “nothing to treat.”"
+  },
+  "why": "m27-eol-013 tests this."
+ },
+ {
+  "id": "m27-eol-005",
+  "set": {
+   "guide": [
+    "end-of-life-care|Food, fluids, and feeding tubes near death"
+   ],
+   "hl": [
+    "They dry the mouth. Use water or a saliva substitute.",
+    "Moistening the mouth and lips usually relieves dry mouth, whatever the hydration status.",
+    "Never force food or fluids, which can cause choking or aspiration."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-008",
+  "set": {
+   "guide": [
+    "end-of-life-care|Easing dyspnea and pain"
+   ],
+   "hl": [
+    "A client who is asleep but easy to wake still needs the scheduled dose.",
+    "Opioid constipation does not fade, so start a scheduled laxative with the opioid."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-011",
+  "set": {
+   "guide": [
+    "end-of-life-care|Nausea, restlessness, and other symptoms"
+   ],
+   "hl": [
+    "Small meals, fresh air, no strong smells, mouth care",
+    "Give it before a known trigger, such as meals. Keep the head raised after eating."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-013",
+  "set": {
+   "guide": [
+    "end-of-life-care|Palliative care vs hospice care"
+   ],
+   "hl": [
+    "ask the client what they want and tell the hospice provider. Hospice does not mean “nothing to treat.”",
+    "Medicare still covers care for problems unrelated to the terminal illness."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-015",
+  "set": {
+   "guide": [
+    "end-of-life-care|The nursing process at the end of life",
+    "end-of-life-care|Psychosocial needs: anticipatory grief and goodbyes"
+   ],
+   "hl": [
+    "Use open questions, such as “What do you think is happening?”",
+    "ask the client how much they want to know."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-018",
+  "set": {
+   "guide": [
+    "end-of-life-care|Advance directives, DNR orders, and CPR"
+   ],
+   "hl": [
+    "It means no CPR. It does not mean “do not treat.”",
+    "Pain relief, oxygen, and nursing care all continue."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-026",
+  "set": {
+   "guide": [
+    "end-of-life-care|Euthanasia, aid in dying, and withdrawing treatment"
+   ],
+   "hl": [
+    "Giving a lethal dose of medication",
+    "Giving enough opioid to relieve suffering is not euthanasia either. The intent is comfort",
+    "Today it is called forgoing treatment or allowing natural death"
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-041",
+  "set": {
+   "guide": [
+    "end-of-life-care|Easing dyspnea and pain",
+    "end-of-life-care|The nursing process at the end of life"
+   ],
+   "hl": [
+    "Pain management is the client’s primary concern.",
+    "Assess the client’s pain level."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-eol-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m27-eol-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m27-eol-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ }
+]

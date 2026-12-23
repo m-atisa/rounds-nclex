@@ -1,0 +1,130 @@
+[
+ {
+  "lesson": "m16/peripheral-assessment",
+  "find": "For hard-to-assess pulses, use a Doppler ultrasound stethoscope.",
+  "replace": "For hard-to-assess pulses, use a Doppler ultrasound stethoscope. In an unresponsive adult, check the carotid on one side only. It stays strong longest because it is close to the heart.",
+  "why": "Item 075 needs the emergency pulse site."
+ },
+ {
+  "id": "m16-x2-075",
+  "set": {
+   "guide": [
+    "peripheral-assessment|How do you assess a pulse?",
+    "peripheral-assessment|What do you feel, tap, and hear?"
+   ],
+   "hl": [
+    "In an unresponsive adult, check the carotid on one side only.",
+    "Pressing both can cut blood flow to the brain and slow the heart."
+   ]
+  },
+  "why": "Guide now opens the deciding rule."
+ },
+ {
+  "lesson": "m16/peripheral-assessment",
+  "append": {
+   "field": "bullets",
+   "value": "<b>New JVD with crackles or falling oxygen:</b> raise the head of the bed higher first, then notify the provider. Expect to slow or stop IV fluids. Lying flat makes breathing worse.",
+   "section": "What does JVD tell you?"
+  },
+  "why": "Item 071 needs the action."
+ },
+ {
+  "id": "m16-x2-071",
+  "set": {
+   "guide": [
+    "peripheral-assessment|What does JVD tell you?"
+   ],
+   "hl": [
+    "More than about 3–4 cm above it is abnormal.",
+    "raise the head of the bed higher first, then notify the provider."
+   ]
+  },
+  "why": "Highlight now shows the action."
+ },
+ {
+  "lesson": "m16/peripheral-assessment",
+  "append": {
+   "field": "rows",
+   "value": [
+    "Poor artery flow vs. a clot in a leg vein",
+    "Artery: cool, pale, sparse hair, weak pulse. Vein clot: warm, red, swollen calf."
+   ],
+   "section": "Common traps in cardiovascular assessment"
+  },
+  "why": "Item 081 uses this contrast; no part taught it."
+ },
+ {
+  "id": "m16-x2-081",
+  "set": {
+   "guide": [
+    "peripheral-assessment|What does a normal inspection look like?",
+    "peripheral-assessment|Common traps in cardiovascular assessment"
+   ],
+   "hl": [
+    "A cool, hairless leg on one side suggests poor arterial flow to that leg.",
+    "Artery: cool, pale, sparse hair, weak pulse. Vein clot: warm, red, swollen calf."
+   ]
+  },
+  "why": "Adds the look-alike."
+ },
+ {
+  "id": "m16-x2-064",
+  "set": {
+   "guide": [
+    "peripheral-assessment|What do you feel, tap, and hear?"
+   ],
+   "hl": [
+    "Feel the carotid pulses one side at a time.",
+    "Pressing both can cut blood flow to the brain and slow the heart."
+   ]
+  },
+  "why": "This part explains why; the old one only listed the step."
+ },
+ {
+  "id": "m16-x2-065",
+  "set": {
+   "guide": [
+    "peripheral-assessment|When do you need the apical pulse?",
+    "peripheral-assessment|What do you feel, tap, and hear?"
+   ],
+   "hl": [
+    "The apical pulse is heard at the 5th ICS, left midclavicular line."
+   ]
+  },
+  "why": "Guide opened valve areas; the item is about the apical pulse site."
+ },
+ {
+  "id": "m16d-042",
+  "set": {
+   "guide": [
+    "peripheral-assessment|Capillary refill and the Doppler"
+   ],
+   "hl": [
+    "Put ultrasound gel where you expect the pulse. Gel helps the sound waves travel.",
+    "Hold the probe at about 45° and move it slowly until you hear a pulsing signal."
+   ]
+  },
+  "why": "Highlight missed the keyed step (gel first)."
+ },
+ {
+  "id": "m16d-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies knowledge to a client situation and picks a first action."
+ },
+ {
+  "id": "m16-x2-074",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One percussion landmark applied once."
+ },
+ {
+  "id": "m16-x2-068",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: radial cannot exceed apical."
+ }
+]

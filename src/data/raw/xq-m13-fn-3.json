@@ -61,9 +61,13 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "each daughter has a 50 percent chance of being a carrier.",
+    "Offer genetic counseling."
+   ]
   },
   {
    "id": "m13-mr-003",
@@ -101,7 +105,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "mobility-related|Muscular dystrophy: muscles that weaken over time"
+   ],
+   "hl": [
+    "Keep function: daily stretching and night splints to prevent contractures. Avoid long bed rest.",
+    "Protect breathing and the heart: cough exercises, prompt care of chest infections, and regular heart checks.",
+    "Low-impact activity such as swimming helps. Heavy weight training harms weak muscle."
+   ]
   },
   {
    "id": "m13-mr-004",
@@ -163,7 +175,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Heart rhythm problems and cataracts are common.",
+    "Fainting or near fainting in myotonic MD"
+   ]
   },
   {
    "id": "m13-mr-006",
@@ -295,7 +311,10 @@
    "focus": "Pathophysiology",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Collapsed lung: sudden sharp pain on one side with no breath sounds there. Aortic tear: ripping pain that goes through to the back."
+   ]
   },
   {
    "id": "m13-mr-010",
@@ -392,7 +411,10 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Most clients keep their thinking and memory. Some develop changes in thinking or behavior, so watch for them."
+   ]
   },
   {
    "id": "m13-mr-013",
@@ -423,7 +445,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Planning: talk about advance directives and goals of care early.",
+    "Early talks let the client decide while speech and strength allow"
+   ]
   },
   {
    "id": "m13-mr-014",
@@ -553,7 +579,10 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "hl": [
+    "Pavlik harness: leave the straps as set, put the diaper under them, check the skin daily, and skip lotion and powder."
+   ]
   },
   {
    "id": "m13-mr-018",
@@ -722,9 +751,12 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Most sciatica improves in weeks. MRI is used when symptoms persist, surgery or an injection is planned, or red flags appear"
+   ]
   },
   {
    "id": "m13-mr-023",
@@ -829,7 +861,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-related|Worked case: Mr. Hayes goes back to work"
+   ],
+   "hl": [
+    "Lie on his back with pillows under bent knees, or on his side with a pillow between the knees."
+   ]
   },
   {
    "id": "m13-mr-026",
@@ -860,7 +898,11 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A reading of 138/84 falls in the stage 1 hypertension range.",
+    "NSAIDs such as ibuprofen can raise blood pressure and strain the kidneys."
+   ]
   },
   {
    "id": "m13-mr-027",
@@ -893,7 +935,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Asking does not plant the idea. If the risk is real, stay with the client and start suicide precautions.",
+    "ask directly about suicide"
+   ]
   },
   {
    "id": "m13-mr-028",
@@ -996,7 +1042,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-related|Six concepts linked to mobility"
+   ],
+   "hl": [
+    "Teach clients to alternate activity with rest.",
+    "Weaker muscles tire faster, and fatigue lowers balance and control."
+   ]
   },
   {
    "id": "m13-mr-031",
@@ -1100,7 +1153,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "mobility-related|Team care and discharge teaching",
+    "mobility-alterations|Fractures and hip fractures: immobilize, then watch closely"
+   ],
+   "hl": [
+    "Weight-bearing and activity limits",
+    "Care of splints, braces, or casts",
+    "Never push objects inside."
+   ]
   },
   {
    "id": "m13-mr-034",
@@ -1234,7 +1296,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Pads 2 to 3 finger widths below the armpit. Weight on the hands, not the armpits, to prevent nerve damage."
+   ]
   },
   {
    "id": "m13-mr-038",
@@ -1267,7 +1332,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Three-point gait for one injured leg: both crutches and the injured leg forward, then the strong leg.",
+    "two-point and four-point need some weight on both legs."
+   ]
   },
   {
    "id": "m13-mr-039",
@@ -1338,7 +1407,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hl": [
+    "Infants: stair gates, a car seat every ride, and no baby walkers on wheels.",
+    "anchor furniture and TVs to the wall, stay within arm’s reach in the bath, and use a crib for sleep"
+   ]
   },
   {
    "id": "m13-mr-041",
@@ -1409,8 +1482,12 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Health Promotion and Maintenance"
+   "difficulty": 2,
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "Family: carrier mothers need heart checks too.",
+    "palpitations or swelling in a carrier, may mean heart disease"
+   ]
   }
  ]
 }

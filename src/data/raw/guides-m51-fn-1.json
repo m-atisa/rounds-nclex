@@ -235,7 +235,10 @@
      "check": {
       "q": "Before teaching, a nurse checks a client’s vision, hearing, balance, and signs of neglect. Which related concept is this?",
       "a": "Clinical decision making. The nurse weighs safety in every step of the nursing process, then teaches based on what she found."
-     }
+     },
+     "bullets": [
+      "<b>Language:</b> use a qualified medical interpreter, not a family member, to explain care and risks."
+     ]
     },
     {
      "heading": "Assessment step 1: interview and observation",
@@ -371,7 +374,10 @@
      "check": {
       "q": "You enter a high-fall-risk client’s room. The bed is in high position and the call light is on the floor. What do you do?",
       "a": "Lower and lock the bed and put the call light in the client’s hand. Check footwear and the path to the bathroom before you leave."
-     }
+     },
+     "bullets": [
+      "<b>Broken equipment:</b> swap it for a working one, tag it out of service, and report it. Never tape a damaged cord."
+     ]
     },
     {
      "heading": "Figure 51.1: three nurses, one client",
@@ -436,7 +442,13 @@
       "Peanut ingestion assumed: verify with objective cues.",
       "Other triggers ignored: review the whole history.",
       "Staff exposures missed: screen staff and visitors for irritants.",
-      "15-minute call-light delay: answer breathing calls at once."
+      "15-minute call-light delay: answer breathing calls at once.",
+      [
+       "<b>Breathing distress, in order:</b> sit the child up and give the prescribed rescue inhaler. Stay and call for help. Then remove the trigger and report with SBAR.",
+       "<b>Getting worse:</b> faster breathing, falling SpO2, nasal flaring, pulling in at the ribs, or only a few words at a time. A quiet chest in a sleepy child is a danger sign.",
+       "<b>Getting better:</b> relaxed, full sentences, slower breathing, and rising SpO2.",
+       "<b>Teach families:</b> keep the home and car smoke-free. Smokers change outer clothes and wash their hands before close contact."
+      ]
      ],
      "example": "<p><b>North Carolina practice note:</b> In NC, nurse aides (Nurse Aide I and II) work as UAP. The RN delegates tasks to them, supervises their work, and stays accountable for assessment and evaluation (21 NCAC 36 .0224 and .0401). Vital signs are on the Board’s Nurse Aide I task list; interpreting them is not. Assessment cannot be handed to a UAP or a parent. Moving a UAP to protect a client is part of that supervision.</p>",
      "check": {

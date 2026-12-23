@@ -246,7 +246,7 @@ export function ProgressPage() {
         <div className="section-head">
           <div>
             <span className="eyebrow">Skills</span>
-            <h2>Where you’re strong — and where to aim</h2>
+            <h2>Where you’re strong and where to aim</h2>
           </div>
           <div className="seg" role="tablist">
             {DIMS.map((d) => (
@@ -277,7 +277,7 @@ export function ProgressPage() {
           </div>
           <div className="stack">
             {sessions.map((s) => {
-              const rows = buildRows(s);
+              const rows = buildRows(s).filter((r) => !r.revealed);
               const sc = rows.length ? rows.reduce((a, r) => a + r.score, 0) / rows.length : 0;
               return (
                 <Link key={s.id} to={`/results/${s.id}`} className="review-item">

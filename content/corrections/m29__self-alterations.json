@@ -1,0 +1,299 @@
+[
+ {
+  "lesson": "m29/self-alterations",
+  "find": "Do not rely on a promise to stay safe.",
+  "replace": "Do not rely on a promise to stay safe. Saving up pills is a warning sign. Never agree to keep self-harm a secret.",
+  "why": "x1-029 and x1-034 test these; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "Mood and affect:</b> low self-esteem raises the risk of depression.",
+  "replace": "Mood and affect:</b> low self-esteem raises the risk of depression. Signs include calling oneself useless or a burden, pulling away, and stopping usual self-care.",
+  "why": "x1-046 tests these cues; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "Team consistency should support a care plan, not punish.",
+  "replace": "Team consistency should support a care plan, not punish. If a client threatens you, keep a safe distance, stay near the exit, and call for help.",
+  "why": "x1-030 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "In charting, describe what happened instead of using labels.",
+  "replace": "A label never explains away a new symptom. Restlessness with low oxygen is a breathing problem. Raise the head of the bed and give oxygen per protocol. In charting, describe what happened instead of using labels.",
+  "why": "x1-033 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "A phosphorus of 1.8 mg/dL two days into refeeding needs immediate follow-up.",
+  "replace": "A phosphorus of 1.8 mg/dL two days into refeeding needs immediate follow-up. So does new weakness or trouble breathing.",
+  "why": "x1-028 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "and dizziness on standing (orthostatic changes).",
+  "replace": "and dizziness on standing (orthostatic changes). If a client gets dizzy, help them sit or lie down first. Stay with them, then report it.",
+  "why": "x1-027 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "needs assessment for hazards such as lead exposure.",
+  "replace": "needs assessment for hazards such as lead exposure. In pregnancy, eating ice or starch can go with iron-deficiency anemia. Ask how much, and report it.",
+  "why": "x1-035 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "It is not a character flaw.",
+  "replace": "It is not a character flaw. Families lock up food and keep set meals and portions.",
+  "why": "x1-036 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-alterations",
+  "find": "Do not demand instant positive feelings about the body.",
+  "replace": "Do not demand instant positive feelings about the body. After a body change, signs of progress are looking at the area, touching it during care, and planning ahead.",
+  "why": "x1-050 tests this; not taught"
+ },
+ {
+  "id": "m29-u6-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear danger cue or definition; no close competing options"
+ },
+ {
+  "id": "m29-u6-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear danger cue or definition; no close competing options"
+ },
+ {
+  "id": "m29-u6-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear danger cue or definition; no close competing options"
+ },
+ {
+  "id": "m29-x1-038",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear danger cue or definition; no close competing options"
+ },
+ {
+  "id": "m29-x1-047",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear danger cue or definition; no close competing options"
+ },
+ {
+  "id": "nur111-final-212",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One clear danger cue or definition; no close competing options"
+ },
+ {
+  "id": "m29-u6-006",
+  "set": {
+   "guide": [
+    "self-alterations|Why are the body risks urgent?"
+   ],
+   "hl": [
+    "Do not blame dizziness, weakness, palpitations, or fainting on anxiety.",
+    "Risk can be high even when body size looks typical."
+   ],
+   "difficulty": 2
+  },
+  "why": "One clear danger cue; guide fits better"
+ },
+ {
+  "id": "m29-u6-008",
+  "set": {
+   "guide": [
+    "self-alterations|Which eating pattern is it?",
+    "self-alterations|Alterations in self: can you see them?",
+    "self-alterations|How do you use the SCOFF screen?"
+   ],
+   "hl": [
+    "eating nonfood items, such as chalk, paper, or dirt.",
+    "Current criteria also count fasting or excess exercise as ways to “undo” a binge in bulimia.",
+    "Body-image concerns happen at any size, age, gender, or health status.",
+    "A negative screen does not erase worrying symptoms."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-027",
+  "set": {
+   "guide": [
+    "self-alterations|Why are the body risks urgent?"
+   ],
+   "hl": [
+    "If a client gets dizzy, help them sit or lie down first.",
+    "Stay with them, then report it."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-028",
+  "set": {
+   "guide": [
+    "self-alterations|Why are the body risks urgent?"
+   ],
+   "hl": [
+    "So does new weakness or trouble breathing.",
+    "It is most dangerous in the first few days.",
+    "Phosphate, potassium, and magnesium can drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-029",
+  "set": {
+   "guide": [
+    "self-alterations|How self links to mood, coping, and safety"
+   ],
+   "hl": [
+    "Talk of hopelessness, wanting to die, or self-injury needs a direct safety assessment.",
+    "Never agree to keep self-harm a secret."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-030",
+  "set": {
+   "guide": [
+    "self-alterations|Personality patterns and difficult behavior"
+   ],
+   "hl": [
+    "If a client threatens you, keep a safe distance, stay near the exit, and call for help."
+   ]
+  },
+  "why": "Old highlight was about symptom care"
+ },
+ {
+  "id": "m29-x1-031",
+  "set": {
+   "guide": [
+    "self-alterations|How self links to mood, coping, and safety"
+   ],
+   "hl": [
+    "Talk of hopelessness, wanting to die, or self-injury needs a direct safety assessment.",
+    "Signs include calling oneself useless or a burden, pulling away, and stopping usual self-care."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-033",
+  "set": {
+   "guide": [
+    "self-alterations|Personality patterns and difficult behavior"
+   ],
+   "hl": [
+    "A label never explains away a new symptom.",
+    "Restlessness with low oxygen is a breathing problem.",
+    "Raise the head of the bed and give oxygen per protocol."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-034",
+  "set": {
+   "guide": [
+    "self-alterations|How self links to mood, coping, and safety"
+   ],
+   "hl": [
+    "Saving up pills is a warning sign.",
+    "Some statements change the priority right away."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-035",
+  "set": {
+   "guide": [
+    "self-alterations|Which eating pattern is it?"
+   ],
+   "hl": [
+    "In pregnancy, eating ice or starch can go with iron-deficiency anemia.",
+    "Ask how much, and report it."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-036",
+  "set": {
+   "guide": [
+    "self-alterations|Which eating pattern is it?"
+   ],
+   "hl": [
+    "It is not a character flaw.",
+    "Families lock up food and keep set meals and portions."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-040",
+  "set": {
+   "guide": [
+    "self-alterations|How do you use the SCOFF screen?"
+   ],
+   "hl": [
+    "Ask the questions as written, in a private place.",
+    "Do not make up questions and report a formal score."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-042",
+  "set": {
+   "guide": [
+    "self-alterations|How self links to mood, coping, and safety"
+   ],
+   "hl": [
+    "Signs include calling oneself useless or a burden, pulling away, and stopping usual self-care.",
+    "Do not assume one cause behind a statement.",
+    "Ask open questions in private."
+   ]
+  },
+  "why": "Old highlight was about partner safety"
+ },
+ {
+  "id": "m29-x1-046",
+  "set": {
+   "guide": [
+    "self-alterations|How self links to mood, coping, and safety"
+   ],
+   "hl": [
+    "Signs include calling oneself useless or a burden, pulling away, and stopping usual self-care."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-050",
+  "set": {
+   "guide": [
+    "self-alterations|Nursing care for alterations in self"
+   ],
+   "hl": [
+    "After a body change, signs of progress are looking at the area, touching it during care, and planning ahead.",
+    "Do not demand instant positive feelings about the body."
+   ]
+  },
+  "why": "Old highlights were about refeeding and thyroid tests"
+ }
+]

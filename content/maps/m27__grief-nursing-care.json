@@ -1,0 +1,90 @@
+{
+ "center": "Caring for a grieving client",
+ "note": "What surrounds the loss decides how hard grief is. Find the risks, listen, and connect to help.",
+ "branches": [
+  {
+   "title": "What shapes grief",
+   "link": "depends on",
+   "kind": "cause",
+   "points": [
+    "Sudden or violent loss is harder",
+    "Weak support, illness, or money stress",
+    "Past losses or past depression",
+    "Culture and faith guide how it shows"
+   ]
+  },
+  {
+   "title": "Losses to notice",
+   "link": "can come from",
+   "kind": "concept",
+   "points": [
+    "Many losses close together overwhelm coping",
+    "Miscarriage, pet, ex-spouse: real losses",
+    "Name the loss; never minimize it",
+    "Ask about every loss, not only the newest"
+   ]
+  },
+  {
+   "title": "Assess the client",
+   "link": "begins with",
+   "kind": "sign",
+   "points": [
+    "Sleep, eating, support, alcohol, past losses",
+    "Weight, hygiene, cuts, unexplained pain",
+    "New chest tightness: rule out heart trouble",
+    "No daily function for 6 months: assess more"
+   ]
+  },
+  {
+   "title": "Safety first",
+   "link": "always includes",
+   "kind": "danger",
+   "points": [
+    "Ask every client directly about suicide",
+    "Saved pills or hopeless words: stay, report",
+    "Sudden stop in heavy drinking: check withdrawal",
+    "Violent or unexplained death: call medical examiner"
+   ]
+  },
+  {
+   "title": "Give care",
+   "link": "is eased by",
+   "kind": "action",
+   "points": [
+    "Listen at eye level; offer silence",
+    "No false reassurance or unasked advice",
+    "Ask, never assume, about customs",
+    "Ask the client how much to share"
+   ]
+  },
+  {
+   "title": "Treatment and support",
+   "link": "improves with",
+   "kind": "med",
+   "points": [
+    "Counseling and support groups come first",
+    "Antidepressants treat depression, not grief",
+    "Avoid sedatives; try sleep habits first",
+    "Nurses grieve too: debrief, take breaks"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Risk factors tell you what to ask"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "One warning sign changes the priority"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Unseen losses need someone to listen"
+  }
+ ],
+ "nclex": "When every choice is kind, pick safety first, then listening and validating, then teaching or referral."
+}

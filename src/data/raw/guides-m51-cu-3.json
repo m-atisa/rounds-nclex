@@ -233,7 +233,13 @@
      "check": {
       "q": "A nurse is stuck with a used needle 4 hours before the end of her shift. She wants to finish her shift first. Best advice?",
       "a": "Wash the site now, report it, and go for evaluation now. HIV PEP works best started within hours. Another nurse can take her clients."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Hepatitis B exposure:</b> a nurse with proven immunity needs no hepatitis B treatment. A nurse who is not immune gets HBIG and the vaccine as soon as possible, best within 24 hours.",
+       "<b>Take every HIV PEP dose for 28 days.</b> Missed doses lower protection. If nausea makes you miss doses, call employee health right away."
+      ]
+     ]
     },
     {
      "heading": "Hazardous drugs, chemicals, and latex",
@@ -261,7 +267,8 @@
       "<b>Repositioning up in bed:</b> friction-reducing sheet, bed flat, and at least two staff.",
       "<b>Client cannot bear weight:</b> full-body mechanical lift.",
       "<b>Client bears some weight and follows directions:</b> sit-to-stand lift or a transfer aid.",
-      "<b>Before any move:</b> lock the wheels and raise the bed to your waist height."
+      "<b>Before any move:</b> lock the wheels and raise the bed to your waist height.",
+      "<b>Back belts</b> do not prevent injury. Use the equipment instead."
      ],
      "example": "<p><b>Law check:</b> your textbook describes the Nurse and Health Care Worker Protection Act of 2015 as if it set a standard. It was only proposed and never became law. OSHA has no federal safe-patient-handling standard. About 10 states, such as New York, Texas, and Washington, have their own laws. North Carolina does not, so facility policy sets the rules.</p>",
      "check": {
@@ -273,7 +280,7 @@
      "heading": "Workplace violence: cues, de-escalation, and reporting",
      "keyIdea": "Spot escalation early, de-escalate with a calm voice, space, and limits, call backup before the peak, watch the recovery stage, and report every incident.",
      "source": "Textbook reading, Exemplar 51.C, pp. 2891–2892 (workplace violence protection, Figure 51.13); Unit 2 slides, Safety, slide 28; NC law (added for the NCLEX)",
-     "body": "<p>NIOSH defines <b>workplace violence</b> as any physical assault, threatening behavior, or verbal abuse at work. It can come from clients, families, visitors, coworkers who bully, or a personal relationship. Risk is highest in emergency and mental health units, but no unit is immune. Weak security and roaming visitors raise risk.</p><p>Prepare before trouble starts. Tuck long hair away and wear a breakaway lanyard. Notice changes around you. Never let a person stand between you and the exit. Many facilities train staff to manage aggression, and NIOSH tracks violence data to guide prevention.</p><p>Figure 51.13 shows three stages, with the explosive peak between the second and third. Step in early so the peak never comes.</p>",
+     "body": "<p>NIOSH defines <b>workplace violence</b> as any physical assault, threatening behavior, or verbal abuse at work. It can come from clients, families, visitors, coworkers who bully, or a personal relationship. Risk is highest in emergency and mental health units, but no unit is immune. Weak security and roaming visitors raise risk.</p><p>Prepare before trouble starts. Tuck long hair away and wear a breakaway lanyard. Do not drape a stethoscope around your neck, because it can be grabbed. Notice changes around you. Never let a person stand between you and the exit. Many facilities train staff to manage aggression, and NIOSH tracks violence data to guide prevention.</p><p>Figure 51.13 shows three stages, with the explosive peak between the second and third. Step in early so the peak never comes.</p>",
      "table": {
       "headers": [
        "Stage",

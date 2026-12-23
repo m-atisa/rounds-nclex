@@ -401,7 +401,12 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Delegate tasks, never the nursing process",
+    "Right circumstance: the client is stable and predictable.",
+    "The first 15 minutes of a blood transfusion stay with the RN."
+   ]
   },
   {
    "id": "m37-pro-004",
@@ -625,10 +630,18 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|What can the RN hand off?",
+    "nurse-collaborator|How the NCLEX tests this"
+   ],
+   "hl": [
+    "When an aide reports a change, thank them and go assess the client yourself first.",
+    "If an option said “assess breathing,” that would come first."
+   ]
   },
   {
    "id": "m37-pro-011",
@@ -665,7 +678,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "nurse-collaborator|Team care outside the hospital"
+   ],
+   "hl": [
+    "The plan for heart failure is working when weight falls, the lungs clear, and the client can name low-sodium foods."
+   ]
   },
   {
    "id": "m37-pro-012",
@@ -704,7 +723,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Work within your scope; act as team member or leader as fits; ask for help; clarify roles; use others’ input",
+    "Follow best practices to lower risk during handoffs"
+   ]
   },
   {
    "id": "m37-pro-013",
@@ -765,10 +788,18 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|Worked case: Mr. Hainsley goes home (Example A)",
+    "nurse-collaborator|Team care outside the hospital"
+   ],
+   "hl": [
+    "They meet with Mr. Hainsley and his spouse.",
+    "The case manager sets up home health, and the PT does a home-safety check."
+   ]
   },
   {
    "id": "m37-pro-015",
@@ -922,7 +953,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
    "bestAnswer": true
@@ -1026,7 +1057,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "priority": false
+   "priority": false,
+   "hl": [
+    "Do not save it for when you are unsure.",
+    "The receiver repeats it, and the sender confirms."
+   ]
   },
   {
    "id": "m37-pro-022",
@@ -1088,7 +1123,10 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Critical result with no owner at handoff? Act on it first. A low potassium with digoxin or a diuretic can cause dangerous rhythms."
+   ]
   },
   {
    "id": "m37-pro-023",
@@ -1191,7 +1229,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "bestAnswer": true
@@ -1301,7 +1339,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|How do you make an SBAR call?"
+   ],
+   "hl": [
+    "Before you call, assess the client yourself.",
+    "Review recent vital signs, labs, medicines, allergies, and code status."
+   ]
   },
   {
    "id": "m37-pro-029",
@@ -1470,7 +1515,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "bestAnswer": true
@@ -1568,7 +1613,11 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Anger is often fear in disguise. Involving them in decisions restores autonomy and calms things down.",
+    "“You’re worried about your dad. Let’s step into the family room.”"
+   ]
   },
   {
    "id": "m37-pro-037",
@@ -1697,7 +1746,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conflict-management|Common traps: look-alike styles and terms",
+    "conflict-management|How do you manage conflict in progress?"
+   ],
+   "hl": [
+    "Win–win that fully meets both vs. each gives something up",
+    "Agree on who does what and when you will check back."
+   ]
   },
   {
    "id": "m37-pro-041",

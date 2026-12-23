@@ -9,7 +9,8 @@ import { CaseLayout } from '../components/question/Exhibit';
 import { QuestionBody, QuestionMeta } from '../components/question/QuestionView';
 import { ConfidencePicker, Feedback, Hints } from '../components/question/Support';
 import { Modal, celebrate, toast } from '../components/ui';
-import { classify, fragileReasons, isAnswered, isSlow, scoreResponse, type Confidence } from '../lib/scoring';
+import { guideFitsBeside, useGuidePanel } from '../lib/guide';
+import { classify, emptyResponse, fragileReasons, isAnswered, isSlow, scoreResponse, type Confidence } from '../lib/scoring';
 import { cx, fmtClock, fmtDuration } from '../lib/util';
 import { useLive } from '../store/prefs';
 import { useProgress, type HintKind, type Session, type SessionItem } from '../store/progress';
@@ -158,7 +159,7 @@ function Runner({ session }: { session: Session }) {
       toast('5 minutes remaining');
     }
     if (remaining <= 0) {
-      toast('Time is up — your exam has been submitted');
+      toast('Time is up. Your exam has been submitted');
       finish();
     }
   }, [remaining, finish, session.timeLimitSec]);
@@ -197,6 +198,14 @@ function Runner({ session }: { session: Session }) {
     }
   };
 
+  /** Practice: show the answer and why without answering. Nothing is scored or recorded. */
+  const reveal = () => {
+    if (item.locked) return;
+    flush();
+    patchItem(qid, { locked: true, revealed: true, response: emptyResponse(q) });
+    setRunStreak(0);
+  };
+
   /** Exam with answers shown: lock this answer and reveal right/wrong and the rationale. */
   const check = () => {
     if (item.locked || !isAnswered(item.response)) return;
@@ -231,6 +240,7 @@ function Runner({ session }: { session: Session }) {
         else if (isExam && live.answers && !item.locked && isAnswered(item.response)) check();
         else next();
       }
+      if (e.key.toLowerCase() === 'r' && !isExam && !item.locked && !e.altKey) reveal();
       const n = Number(e.key);
       if (n >= 1 && n <= 9 && !item.locked && (q.type === 'mcq' || q.type === 'sata')) {
         const orig = item.perm[n - 1];
@@ -245,6 +255,15 @@ function Runner({ session }: { session: Session }) {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
+
+  // Study guide beside the question: follows the current question, opens by itself only where both fit.
+  const { open: openGuide, close: closeGuide } = useGuidePanel();
+  const showNow = !!item?.locked && (live.answers || !!item?.revealed);
+  useEffect(() => {
+    if (q && showNow && live.guide && guideFitsBeside()) openGuide(q);
+    else closeGuide();
+  }, [q, showNow, live.guide, openGuide, closeGuide]);
+  useEffect(() => closeGuide, [closeGuide]);
 
   if (!q || !item) {
     return (
@@ -266,10 +285,10 @@ function Runner({ session }: { session: Session }) {
   const answeredCount = session.qids.filter((id) => (isExam ? isAnswered(session.items[id].response) : session.items[id].locked)).length;
   const m = MODULE_BY_ID[q.moduleId];
   const answered = isAnswered(item.response);
-  const revealed = live.answers && item.locked;
+  const revealed = item.locked && (live.answers || !!item.revealed);
   const sc = revealed ? scoreResponse(q, item.response) : null;
   // Running score: practice counts submitted questions; exam counts every answered one.
-  const doneIds = session.qids.filter((id) => (isExam ? isAnswered(session.items[id].response) : session.items[id].locked));
+  const doneIds = session.qids.filter((id) => (isExam ? isAnswered(session.items[id].response) : session.items[id].locked && !session.items[id].revealed));
   const doneScores = doneIds.map((id) => scoreResponse(QUESTION_BY_ID[id], session.items[id].response));
   const runPct = doneScores.length ? doneScores.reduce((s, x) => s + x.score, 0) / doneScores.length : null;
   const wide = !!q.exhibit?.tabs?.length;
@@ -312,6 +331,12 @@ function Runner({ session }: { session: Session }) {
             <input type="checkbox" checked={live.score} onChange={(e) => live.set({ score: e.target.checked })} />
             <span>
               Score <span className="hide-sm">so far</span>
+            </span>
+          </label>
+          <label className="toggle toggle-sm" title="Open the matching part of the study guide beside each answered question">
+            <input type="checkbox" checked={live.guide} onChange={(e) => live.set({ guide: e.target.checked })} />
+            <span>
+              Study guide <span className="hide-sm">beside answers</span>
             </span>
           </label>
           <div className="spacer" />
@@ -367,7 +392,7 @@ function Runner({ session }: { session: Session }) {
 
                 {isExam && item.locked && !live.answers && <p className="faint small">Answer checked and locked. Turn on “Answers” to see it.</p>}
 
-                {revealed && sc && <Feedback q={q} score={sc} extra={<PaceNote q={q} item={item} correct={sc.correct} />} />}
+                {revealed && sc && <Feedback q={q} score={sc} revealedOnly={item.revealed} extra={item.revealed ? undefined : <PaceNote q={q} item={item} correct={sc.correct} />} />}
               </div>
             </CaseLayout>
           </motion.div>
@@ -394,6 +419,14 @@ function Runner({ session }: { session: Session }) {
           {isExam && live.answers && !item.locked && (
             <button className="btn btn-lg" onClick={check} disabled={!answered}>
               <Icon name="check" /> Check<span className="hide-sm"> answer</span>
+            </button>
+          )}
+          {!isExam && !item.locked && (
+            <button type="button" className="btn btn-lg reveal-btn" onClick={reveal} title="See the answer and why (R). It won’t count in your score.">
+              <Icon name="eye" />
+              <span>
+                Reveal<span className="hide-sm"> answer</span>
+              </span>
             </button>
           )}
           {!isExam && !item.locked ? (
@@ -518,7 +551,7 @@ function PaceNote({ q, item, correct }: { q: Question; item: SessionItem; correc
           <Icon name="bulb" /> {item.hints.length} hint{item.hints.length > 1 ? 's' : ''} used
         </span>
       )}
-      {correct && reasons.length > 0 && <span className="faint small">Correct with support — this one will come back for another rep.</span>}
+      {correct && reasons.length > 0 && <span className="faint small">Correct with support. This one will come back for another rep.</span>}
     </div>
   );
 }

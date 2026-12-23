@@ -1,0 +1,97 @@
+[
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "Stay during fits. Position to drain mucus, suction gently, and give oxygen as ordered.",
+  "replace": "Stay during fits. Position to drain mucus, suction gently, and give oxygen. If breathing stops: suction the mouth and nose, stimulate, give oxygen, and use the bag-valve mask if breaths do not return.",
+  "why": "Q001 asks the first action in apnea"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "append": {
+   "section": "Pertussis care: monitor, stay close, protect contacts",
+   "field": "bullets",
+   "value": "<b>Is care working?</b> Coughing fits may go on for weeks. Success is no apnea or slow heart rate, SpO2 that recovers after fits, and steady weight."
+  },
+  "why": "Q036 asks for best evidence; not taught"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "append": {
+   "section": "Tetanus: spasms, a dark quiet room, and wound rules",
+   "field": "bullets",
+   "value": "<b>Cord care:</b> ask every family what they plan to put on the cord stump and what it means to them. Then teach clean, dry cord care."
+  },
+  "why": "Q041 needs this; only in the source notes"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "IPV for unvaccinated adults. Paralytic polio is reportable.",
+  "replace": "IPV for unvaccinated adults. There are three types of poliovirus, and having one does not protect against the others. Paralytic polio is reportable.",
+  "why": "Q040 option 5"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "Clean surfaces with bleach.",
+  "replace": "Clean surfaces with bleach. Wear gloves for diapers. The child stays out of child care until the diarrhea stops.",
+  "why": "Q019 options; exclusion not taught",
+  "all": true
+ },
+ {
+  "id": "m9-ped2-001",
+  "set": {
+   "guide": [
+    "childhood-infections-vpd|Pertussis care: monitor, stay close, protect contacts",
+    "childhood-infections-vpd|Pertussis: three stages, and infants who stop breathing"
+   ],
+   "hl": [
+    "If breathing stops: suction the mouth and nose, stimulate, give oxygen, and use the bag-valve mask if breaths do not return."
+   ]
+  },
+  "why": "action is in the care part"
+ },
+ {
+  "id": "m9-ped2-036",
+  "set": {
+   "guide": [
+    "childhood-infections-vpd|Pertussis care: monitor, stay close, protect contacts"
+   ],
+   "hl": [
+    "Success is no apnea or slow heart rate, SpO2 that recovers after fits, and steady weight.",
+    "Antibiotics shorten spread more than they shorten the cough."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ped2-038",
+  "set": {
+   "guide": [
+    "childhood-infections-vpd|Precautions and reporting at a glance",
+    "infection-control-hai|Droplet and contact: the fine print"
+   ],
+   "hl": [
+    "Droplet (course adds contact)",
+    "7 days, or 24 h after fever and symptoms end if longer"
+   ]
+  },
+  "why": "own lesson table answers it"
+ },
+ {
+  "id": "m9-ped2-041",
+  "set": {
+   "guide": [
+    "childhood-infections-vpd|Tetanus: spasms, a dark quiet room, and wound rules"
+   ],
+   "hl": [
+    "ask every family what they plan to put on the cord stump and what it means to them"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "A federal court paused that change in March 2026, and an appeal is pending.",
+  "replace": "A federal court paused that change in March 2026, and CDC went back to its earlier schedule. As of December 2026, an appeal is still pending.",
+  "why": "updated status"
+ }
+]

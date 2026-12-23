@@ -1,0 +1,349 @@
+[
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "How do I find the real barrier?",
+   "field": "bullets",
+   "value": "Pain blocks learning. Assess and treat severe pain first, then teach."
+  },
+  "why": "x1-044 tests this; it was not taught."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "What speech and thinking changes should I note?",
+   "field": "bullets",
+   "value": "Receptive aphasia: speech may flow easily but make little sense, and the client does not follow requests. Use gestures, pictures, and simple concrete cues."
+  },
+  "why": "x1-038 tests this; only expressive aphasia was taught."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "Which fix fits which barrier?",
+   "field": "bullets",
+   "value": "Expressive aphasia: ask yes-or-no questions, wait, and do not finish the client’s sentences. Louder speech does not help."
+  },
+  "why": "x1-048 and final-291 test this."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "Which fix fits which barrier?",
+   "field": "bullets",
+   "value": "Breathing tube in place? If oxygen is steady and no alarm sounds, ask yes-or-no questions such as “Are you in pain?” before you sedate or suction."
+  },
+  "why": "x1-027 tests this."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "How do I talk with children and teens?",
+   "field": "bullets",
+   "value": "Infant: turning away, arching, or hiccupping can mean too much stimulation. Pause and lower the light, noise, and handling."
+  },
+  "why": "x1-033 tests these cues; they were not named."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "How do I talk with children and teens?",
+   "field": "bullets",
+   "value": "Toddler or preschooler: show it on a stuffed animal, offer one small choice, and let the child sit on the caregiver’s lap."
+  },
+  "why": "x1-031 and x1-046 test this."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "How do I talk with children and teens?",
+   "field": "bullets",
+   "value": "School-age: let the child see or handle supplies. Say what it may feel like, and offer a way to cope, such as squeezing your hand."
+  },
+  "why": "u6-033 and x1-032 test this."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "What about adults, pregnancy, and family?",
+   "field": "bullets",
+   "value": "Screen for partner violence only when the client is alone. Do not wait until the next visit."
+  },
+  "why": "x1-039 tests this; it was not taught."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "How do I talk with older adults?",
+   "field": "bullets",
+   "value": "Age-related hearing loss (presbycusis) takes high pitches first. Use a normal, low-pitched voice and clear consonants. Do not shout or raise your pitch."
+  },
+  "why": "final-247 tests this; it was not taught."
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "append": {
+   "section": "How do I use interpreters and aids?",
+   "field": "bullets",
+   "value": "American Sign Language is its own language. Ask a Deaf client’s preferred method and get a qualified ASL interpreter. Notes and lip-reading are not enough for clinical teaching."
+  },
+  "why": "x1-035 and x1-049 test this."
+ },
+ {
+  "id": "m38-u6-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught scenario."
+ },
+ {
+  "id": "m38-x1-043",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m38-u6-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case."
+ },
+ {
+  "id": "m38-x1-038",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught pattern."
+ },
+ {
+  "id": "m38-u6-008",
+  "set": {
+   "hl": [
+    "Speak directly to the client, not to the interpreter.",
+    "Talk in short segments, and pause for interpretation.",
+    "Verify understanding through the interpreted exchange, such as teach-back.",
+    "Avoid using children as interpreters."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m38-u6-033",
+  "set": {
+   "hl": [
+    "School-age: let the child see or handle supplies.",
+    "Answer honestly in words they understand."
+   ]
+  },
+  "why": "Highlights the approach."
+ },
+ {
+  "id": "m38-x1-027",
+  "set": {
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|Worked case: protect the client’s voice"
+   ],
+   "hl": [
+    "If oxygen is steady and no alarm sounds, ask yes-or-no questions such as “Are you in pain?” before you sedate or suction."
+   ]
+  },
+  "why": "Opens the section that teaches this step."
+ },
+ {
+  "id": "m38-x1-029",
+  "set": {
+   "hl": [
+    "Speak directly to the client, not to the interpreter.",
+    "Talk in short segments, and pause for interpretation."
+   ]
+  },
+  "why": "Adds the deciding line."
+ },
+ {
+  "id": "m38-x1-031",
+  "set": {
+   "hl": [
+    "show it on a stuffed animal, offer one small choice",
+    "Give simple answers and one-step directions, because attention spans are short."
+   ]
+  },
+  "why": "Highlights the approach."
+ },
+ {
+  "id": "m38-x1-032",
+  "set": {
+   "hl": [
+    "Say what it may feel like, and offer a way to cope, such as squeezing your hand.",
+    "Saying “it won’t hurt.”"
+   ]
+  },
+  "why": "Highlights the approach."
+ },
+ {
+  "id": "m38-x1-033",
+  "set": {
+   "guide": [
+    "communication-adaptations|How do I talk with children and teens?"
+   ],
+   "hl": [
+    "turning away, arching, or hiccupping can mean too much stimulation. Pause and lower the light, noise, and handling."
+   ]
+  },
+  "why": "Highlights the cues."
+ },
+ {
+  "id": "m38-x1-035",
+  "set": {
+   "guide": [
+    "communication-adaptations|How do I use interpreters and aids?"
+   ],
+   "hl": [
+    "Ask a Deaf client’s preferred method and get a qualified ASL interpreter. Notes and lip-reading are not enough for clinical teaching."
+   ]
+  },
+  "why": "Highlights the ASL rule."
+ },
+ {
+  "id": "m38-x1-038",
+  "set": {
+   "guide": [
+    "communication-adaptations|What speech and thinking changes should I note?"
+   ],
+   "hl": [
+    "Receptive aphasia: speech may flow easily but make little sense, and the client does not follow requests."
+   ]
+  },
+  "why": "Highlights the pattern."
+ },
+ {
+  "id": "m38-x1-039",
+  "set": {
+   "hl": [
+    "Screen for partner violence only when the client is alone. Do not wait until the next visit.",
+    "Speak to the pregnant client directly."
+   ]
+  },
+  "why": "Adds the deciding rule."
+ },
+ {
+  "id": "m38-x1-044",
+  "set": {
+   "guide": [
+    "communication-adaptations|How do I find the real barrier?",
+    "therapeutic-communication|What makes a message clear?"
+   ],
+   "hl": [
+    "Pain blocks learning. Assess and treat severe pain first, then teach.",
+    "Timing and relevance: choose a moment when the client can listen"
+   ]
+  },
+  "why": "The old guide opened chest pain timing questions."
+ },
+ {
+  "id": "m38-x1-046",
+  "set": {
+   "hl": [
+    "show it on a stuffed animal, offer one small choice, and let the child sit on the caregiver’s lap.",
+    "Give simple answers and one-step directions, because attention spans are short."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m38-x1-048",
+  "set": {
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|Worked case: protect the client’s voice"
+   ],
+   "hl": [
+    "Expressive aphasia: ask yes-or-no questions, wait, and do not finish the client’s sentences. Louder speech does not help.",
+    "Offer paper and pencil, a communication board, a tablet, or pictures, as appropriate."
+   ]
+  },
+  "why": "Highlights the strategies."
+ },
+ {
+  "id": "m38-x1-049",
+  "set": {
+   "guide": [
+    "communication-adaptations|How do I use interpreters and aids?",
+    "communication-adaptations|Which fix fits which barrier?"
+   ],
+   "hl": [
+    "get a qualified ASL interpreter. Notes and lip-reading are not enough for clinical teaching.",
+    "Speak directly to the client, not to the interpreter.",
+    "Avoid using children as interpreters."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "m38-x1-050",
+  "set": {
+   "guide": [
+    "communication-adaptations|How do I find the real barrier?"
+   ],
+   "hl": [
+    "Look for any language or communication barriers.",
+    "Separate sensory access from language and thinking.",
+    "Ask what has helped before."
+   ]
+  },
+  "why": "Highlights assessment, not one example."
+ },
+ {
+  "id": "m38-x1-051",
+  "set": {
+   "guide": [
+    "communication-adaptations|Worked case: protect the client’s voice",
+    "communication-adaptations|How do I plan and evaluate communication care?"
+   ],
+   "hl": [
+    "Document the method and help needed, and name it in handoff.",
+    "Verify that yes and no and other choices are reliable."
+   ]
+  },
+  "why": "Opens the handoff step."
+ },
+ {
+  "id": "m38-x1-052",
+  "set": {
+   "hl": [
+    "Face the client, reduce noise, check that hearing aids work.",
+    "Can the client restate the message accurately?"
+   ]
+  },
+  "why": "Highlights the row by cell."
+ },
+ {
+  "id": "nur111-final-247",
+  "set": {
+   "guide": [
+    "communication-adaptations|How do I talk with older adults?",
+    "communication-adaptations|Which fix fits which barrier?"
+   ],
+   "hl": [
+    "Use a normal, low-pitched voice and clear consonants. Do not shout or raise your pitch."
+   ]
+  },
+  "why": "The old guide opened interpreters."
+ },
+ {
+  "id": "nur111-final-291",
+  "set": {
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|Common traps"
+   ],
+   "hl": [
+    "ask yes-or-no questions, wait, and do not finish the client’s sentences. Louder speech does not help."
+   ],
+   "note": "Expressive aphasia is a language problem from brain injury. It is not muscle weakness of speech, which is dysarthria. Understanding is mostly spared, so yes-or-no questions and time still fit best."
+  },
+  "why": "The course rationale calls it a “motor speech deficit,” which is imprecise."
+ }
+]

@@ -1,0 +1,85 @@
+[
+ {
+  "lesson": "m36/np-planning-care-plans",
+  "find": "Use category headings, approved abbreviations, and key words, not full sentences.",
+  "replace": "Use category headings, approved abbreviations, and key words, not full sentences. Never use banned ones: write “daily,” not “QD,” and “units,” not “U.”",
+  "why": "m36-pl-015 tests this do-not-use abbreviation."
+ },
+ {
+  "id": "m36-pl-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-pl-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-pl-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-pl-002",
+  "set": {
+   "guide": [
+    "np-planning-care-plans|Planning: from diagnosis to goal",
+    "np-planning-care-plans|Building a goal: five questions, four parts"
+   ],
+   "hl": [
+    "They plan with the client and support persons.",
+    "Last, ask whether the client values the goal."
+   ]
+  },
+  "why": "Highlight was unrelated to asking the client first."
+ },
+ {
+  "id": "m36-pl-008",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "np-planning-care-plans|Building a goal: five questions, four parts"
+   ],
+   "hl": [
+    "How well must he do it? Cough up secretions on his own, SpO2 92% or higher, within 48 hours."
+   ]
+  },
+  "why": "Points to the fifth question. One-step match, so D2."
+ },
+ {
+  "id": "m36-pl-009",
+  "set": {
+   "guide": [
+    "np-planning-care-plans|Building a goal: five questions, four parts",
+    "np-planning-care-plans|Planning: from diagnosis to goal"
+   ],
+   "hl": [
+    "Last, ask whether the client values the goal.",
+    "Goals with personal meaning motivate.",
+    "Goals set without the client may not matter to him, so he may not work toward them."
+   ]
+  },
+  "why": "Removes an unrelated line."
+ },
+ {
+  "id": "m36-pl-015",
+  "set": {
+   "guide": [
+    "np-planning-care-plans|Keeping the plan accessible and well written"
+   ],
+   "hl": [
+    "Date and sign the plan.",
+    "Use category headings, approved abbreviations, and key words, not full sentences. Never use banned ones: write “daily,” not “QD,”",
+    "Refer to the procedure manual instead of copying every step."
+   ]
+  },
+  "why": "Adds the abbreviation and dating rules."
+ }
+]

@@ -1,0 +1,89 @@
+{
+ "center": "Antivirals, antifungals, and antiparasitic drugs",
+ "note": "Drugs for viruses, fungi, worms, and protozoa, each with one main danger to watch for.",
+ "branches": [
+  {
+   "title": "Herpes antivirals",
+   "link": "controls viruses with",
+   "kind": "med",
+   "points": [
+    "Acyclovir and valacyclovir shorten outbreaks but never cure",
+    "Start at first tingle; shingles within 72 hours",
+    "IV acyclovir: over 1 hour, hydrate, watch creatinine",
+    "New confusion or tremor: hold and call"
+   ]
+  },
+  {
+   "title": "Influenza antivirals",
+   "link": "treats flu with",
+   "kind": "med",
+   "points": [
+    "Best within 48 hours; treat hospitalized or high-risk clients anytime",
+    "Zanamivir is inhaled: avoid with asthma or COPD",
+    "Baloxavir: one dose, apart from dairy and calcium"
+   ]
+  },
+  {
+   "title": "Hepatitis B and C drugs",
+   "link": "treats the liver with",
+   "kind": "med",
+   "points": [
+    "Test for hepatitis B before hepatitis C drugs",
+    "Never stop hepatitis B drugs suddenly: severe flare",
+    "Interferon: depression, low blood counts; ask about suicide",
+    "Newborn exposed to hepatitis B: immune globulin and vaccine within 12 hours"
+   ]
+  },
+  {
+   "title": "Antifungals",
+   "link": "fights fungus with",
+   "kind": "med",
+   "points": [
+    "Amphotericin B: check the product twice; lipid and conventional doses differ",
+    "Watch creatinine, potassium, and magnesium; chills are expected",
+    "Fluconazole raises INR on warfarin and lengthens QT",
+    "Nystatin: swish, hold, swallow; take dentures out"
+   ]
+  },
+  {
+   "title": "Antiparasitic drugs",
+   "link": "kills parasites with",
+   "kind": "med",
+   "points": [
+    "Metronidazole: metallic taste; no alcohol until 3 days after",
+    "Pinworms: treat the household, repeat in 2 weeks",
+    "Primaquine: test for G6PD deficiency first",
+    "Dark urine on primaquine may mean red cells are breaking down"
+   ]
+  },
+  {
+   "title": "Teach to stop spread",
+   "link": "is supported by teaching",
+   "kind": "teach",
+   "points": [
+    "Yearly flu vaccine; antivirals never replace it",
+    "Trichomonas: treat partners, no sex until both finish",
+    "Pregnant: avoid cat litter, cook meat well",
+    "Malaria: repellent, bed nets, and pills after return"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Acyclovir and amphotericin B can both injure the kidneys"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Screen first: hepatitis B or G6PD test before the dose"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Treating contacts stops reinfection"
+  }
+ ],
+ "nclex": "Look for the one drug-specific danger in the stem, and clarify the order before giving or teaching the drug."
+}

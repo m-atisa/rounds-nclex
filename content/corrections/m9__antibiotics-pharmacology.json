@@ -1,0 +1,184 @@
+[
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "It is not a DNA drug, as your textbook table says.",
+  "replace": "Your textbook table calls it a DNA drug; that is an error.",
+  "why": "ambiguous sentence read as if the textbook were right"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "append": {
+   "section": "Vancomycin: slow drip, levels, and kidneys",
+   "field": "bullets",
+   "value": "<b>Is it working?</b> Look for negative repeat blood cultures, no fever, and a falling WBC. An in-range drug level only shows the dose is safe."
+  },
+  "why": "Q026 asks for evidence of effectiveness; not taught"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "append": {
+   "section": "Vancomycin: slow drip, levels, and kidneys",
+   "field": "bullets",
+   "value": "<b>Late infusion?</b> Tell the pharmacist so draw times can be reset. Draw levels from a site not used for the infusion, or the result reads falsely high."
+  },
+  "why": "Q041 needs this"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "append": {
+   "section": "Aminoglycosides: ears, kidneys, nerves, and levels",
+   "field": "bullets",
+   "value": "<b>Delegation:</b> assistive personnel may measure and record urine output and report low amounts. The RN assesses hearing and balance, teaches, and judges the response to the drug."
+  },
+  "why": "Q020 tests this; not taught"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "such as loop diuretics, vancomycin, and amphotericin B.",
+  "replace": "such as loop diuretics, vancomycin, NSAIDs, and amphotericin B.",
+  "why": "Q036 keys an NSAID"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "Also watch for QT prolongation, low or high blood sugar, and photosensitivity.",
+  "replace": "Also watch for QT prolongation, low or high blood sugar, and photosensitivity. Low blood sugar can be severe in older adults and with drugs such as glipizide, so a confused, sweaty client needs a glucose check and treatment now.",
+  "why": "Q015 depends on this"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "append": {
+   "section": "50S blockers: macrolides, clindamycin, and linezolid",
+   "field": "bullets",
+   "value": "<b>QT danger zone:</b> a QTc over 500 ms, a big jump from baseline, low potassium, or lightheadedness can lead to torsades. Hold every QT-prolonging drug, such as ondansetron, and call."
+  },
+  "why": "Q024 depends on this threshold"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "append": {
+   "section": "50S blockers: macrolides, clindamycin, and linezolid",
+   "field": "bullets",
+   "value": "<b>Linezolid and decongestants:</b> avoid pseudoephedrine, because it can raise blood pressure sharply."
+  },
+  "why": "Q016 option; not taught"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "It is the usual choice to prevent surgical site infection.",
+  "replace": "It is the usual choice to prevent surgical site infection. Give it within 60 minutes before the incision, so the drug is already in the tissue.",
+  "why": "Q039 asks timing; not taught"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "Monitor potassium, CBC, and platelets.",
+  "replace": "Monitor potassium, CBC, and platelets. Tell clients to avoid salt substitutes, which contain potassium.",
+  "why": "Q022 option"
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "append": {
+   "section": "C. diff, superinfection, adherence, and stewardship",
+   "field": "bullets",
+   "value": "<b>Danger:</b> a swollen, distended belly with low BP, fast pulse, or lethargy can be toxic megacolon. The diarrhea may <b>stop</b> because the bowel has stopped moving. Call the rapid response team."
+  },
+  "why": "Q042 depends on this; not taught"
+ },
+ {
+  "id": "m9-abx-015",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|Fluoroquinolones: tendons, QT, brain, and blood sugar"
+   ],
+   "hl": [
+    "Low blood sugar can be severe in older adults and with drugs such as glipizide"
+   ]
+  },
+  "why": "highlight decided nothing"
+ },
+ {
+  "id": "m9-abx-020",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|Aminoglycosides: ears, kidneys, nerves, and levels"
+   ],
+   "hl": [
+    "assistive personnel may measure and record urine output and report low amounts"
+   ]
+  },
+  "why": "GUIDE opened vancomycin facts, not delegation"
+ },
+ {
+  "id": "m9-abx-024",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|50S blockers: macrolides, clindamycin, and linezolid"
+   ],
+   "hl": [
+    "a QTc over 500 ms, a big jump from baseline, low potassium, or lightheadedness can lead to torsades"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-abx-026",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys"
+   ],
+   "hl": [
+    "Look for negative repeat blood cultures, no fever, and a falling WBC."
+   ]
+  },
+  "why": "GUIDE opened gentamicin part"
+ },
+ {
+  "id": "m9-abx-038",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|Penicillins and beta-lactamase inhibitor combinations",
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys",
+    "antibiotics-pharmacology|Cephalosporins: generations, cross-reactivity, and cefotetan"
+   ],
+   "hl": [
+    "long-acting form for deep IM injection only. Never give it IV."
+   ]
+  },
+  "why": "add vancomycin rate part"
+ },
+ {
+  "id": "m9-abx-039",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|Cephalosporins: generations, cross-reactivity, and cefotetan"
+   ],
+   "hl": [
+    "Give it within 60 minutes before the incision"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-abx-041",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys"
+   ],
+   "hl": [
+    "Tell the pharmacist so draw times can be reset."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-abx-042",
+  "set": {
+   "guide": [
+    "antibiotics-pharmacology|C. diff, superinfection, adherence, and stewardship"
+   ],
+   "hl": [
+    "a swollen, distended belly with low BP, fast pulse, or lethargy can be toxic megacolon"
+   ]
+  },
+  "why": "deciding line"
+ }
+]

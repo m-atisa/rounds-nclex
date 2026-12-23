@@ -44,7 +44,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the slide risk factors (immobility, nutrition, moisture, mental status, sensation, heat, age, chronic illness, shear) and which labs the slides use to monitor nutrition.",
-   "hintStrategy": "Test each option on its own: does this finding reduce tissue tolerance, add shear, or impair the client's ability to feel or move? If not, leave it unselected."
+   "hintStrategy": "Test each option on its own: does this finding reduce tissue tolerance, add shear, or impair the client's ability to feel or move? If not, leave it unselected.",
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Worked case: a frail client with pneumonia",
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed"
+   ],
+   "hl": [
+    "Risk: higher oxygen demand, so tissue starves sooner.",
+    "Risk: poor nutrition, less padding, poor repair.",
+    "Risk: low mental status and reluctance to move.",
+    "Risk: shear over the sacrum."
+   ]
   },
   {
    "id": "m21e-002",
@@ -112,7 +122,17 @@
    "hintContent": "Recall the Braden range and its direction, the depth of tissue loss in each stage, and when the slide diagnoses change from potential to actual.",
    "hintStrategy": "Add the subscales yourself, stage the wound from its description, then pick the option in which all three parts are correct. Any single wrong part eliminates an option.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-staging|Stage 2: shallow, partial skin loss",
+    "pressure-injuries-nursing-process|Which nursing diagnosis fits?"
+   ],
+   "hl": [
+    "Very high risk",
+    "Stage 2 is a clear-fluid blister or a shallow, pink, moist wound with no fat showing.",
+    "The first question is whether the skin is still intact: at risk is “potential for,” and any injury is “impaired.”"
+   ]
   },
   {
    "id": "m21e-004",
@@ -125,9 +145,9 @@
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Prevention",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "stem": "An 81-year-old client with dysphagia after a stroke receives a pureed diet with an order for the head of the bed at 30° or higher during meals and for 1 hour afterward. The client is incontinent, has a Stage 1 sacral pressure injury, eats about 30% of meals, and has a serum albumin of 2.9 g/dL. Which interventions should the nurse include in the plan of care? Select all that apply.",
+   "stem": "An 81-year-old client with dysphagia after a stroke receives a pureed diet with an order to sit fully upright for meals and keep the head of the bed at 30° or higher for 1 hour afterward. The client is incontinent, has a Stage 1 sacral pressure injury, eats about 30% of meals, and has a serum albumin of 2.9 g/dL. Which interventions should the nurse include in the plan of care? Select all that apply.",
    "options": [
-    "Keep the head of the bed at 30° with the knee gatch slightly raised during and after meals",
+    "Sit the client upright for meals, then keep the head of the bed at 30° with the knee gatch slightly raised",
     "Massage the reddened sacral area at each turn to bring blood back to the tissue",
     "Cleanse with a mild cleanser, pat dry, and apply a barrier cream after each incontinent episode",
     "Turn the client to a 90° side-lying position to keep all weight off the sacrum",
@@ -141,15 +161,15 @@
     5
    ],
    "optionRationales": [
-    "Correct. Thirty degrees meets the aspiration-prevention order while limiting sacral shear; raising the knee gatch keeps the client from sliding down.",
+    "Correct. Sitting upright protects the airway while eating. After meals, 30° meets the order and limits sacral shear, and the knee gatch keeps the client from sliding.",
     "Incorrect. Massage over reddened bony prominences breaks fragile capillaries and worsens deep damage.",
     "Correct. Urine and stool bring moisture and enzymes that macerate skin; gentle cleansing and a barrier product protect it.",
     "Incorrect. A 90° side-lying position loads the greater trochanter; a 30° lateral tilt with pillows takes weight off the sacrum and the hip.",
     "Correct. Poor intake and low albumin show nutritional compromise; supplements and trending nutrition markers support skin integrity.",
     "Correct. The heels are high-risk prominences in a bed-bound client; floating them offloads pressure."
    ],
-   "rationale": "This plan must balance competing needs. The dysphagia order requires the head of the bed at 30° or higher, and the slides call for 30° or lower to reduce shear, so 30° with the knee gatch meets both. Each remaining intervention targets one of the client's risk factors: moisture (barrier cream), poor nutrition (supplements, trending albumin), and pressure on the heels (floating). Massage and 90° side-lying cause harm.",
-   "takeaway": "Aspiration risk and shear meet at 30° with the knee gatch; then target each risk factor the client has.",
+   "rationale": "This plan must balance competing needs. A client with dysphagia sits fully upright to eat. After meals the order requires 30° or higher, and shear prevention calls for 30° or lower, so 30° with the knee gatch meets both. Each remaining intervention targets one of the client's risk factors: moisture (barrier cream), poor nutrition (supplements, trending albumin), and pressure on the heels (floating). Massage and 90° side-lying cause harm.",
+   "takeaway": "Dysphagia: upright to eat, then 30° with the knee gatch. Target each other risk factor the client has.",
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Recall the HOB rule for shear, the positioning angle that spares the hip, and how moisture and low albumin raise risk.",
@@ -481,7 +501,7 @@
     "wound-healing-factors-exudate"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · RYB Wound Care & Debridement",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "The nurse is comparing this week's assessment of a client's Stage 3 sacral pressure injury with last week's documentation. Which findings indicate the wound is progressing toward healing? Select all that apply.",
    "options": [
@@ -620,7 +640,7 @@
     "diagnostics-labs-nutrition"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pathophysiology & Risk Factors",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "stem": "The nurse is reviewing data for an 88-year-old resident of a long-term care facility who has advanced dementia. Which findings increase this resident's risk for pressure injury? Select all that apply.",
    "options": [
@@ -649,7 +669,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the Braden subscales and the nutrition values (weight, hemoglobin, albumin, lymphocytes) the slides say to monitor.",
-   "hintStrategy": "Decide whether each value is normal or abnormal, then whether it maps to a risk factor. Normal values and activity are not risks."
+   "hintStrategy": "Decide whether each value is normal or abnormal, then whether it maps to a risk factor. Normal values and activity are not risks.",
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed",
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?"
+   ],
+   "hl": [
+    "Weight loss and muscle atrophy remove padding.",
+    "urine and stool bring moisture, enzymes, and urea to the skin.",
+    "A client who cannot move cannot relieve pressure."
+   ]
   },
   {
    "id": "m21e-016",
@@ -765,7 +794,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "stem": "The RN is observing an LPN provide perineal care and repositioning for a client at high risk for pressure injury. Which action by the LPN requires the RN to intervene?",
    "options": [
@@ -831,7 +860,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Prevention",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "stem": "The RN is supervising a UAP who is providing morning care to a client with a Braden score of 12 on a low-air-loss mattress. Which actions by the UAP require the RN to intervene? Select all that apply.",
    "options": [
@@ -848,19 +877,28 @@
     4
    ],
    "optionRationales": [
-    "Intervene. Hot water dries and damages the skin; use warm water and mild cleansers.",
-    "Intervene. Multiple linen layers block the airflow and pressure redistribution of a low-air-loss surface.",
-    "Appropriate. A lift sheet with two people prevents friction and shear.",
-    "Appropriate. Dimethicone barrier products protect skin from moisture.",
-    "Intervene. Powders and cornstarch clump with moisture and irritate the skin.",
-    "Appropriate. Persistent redness should be reported so the RN can assess it."
+    "Correct. Intervene. Hot water dries and damages the skin; use warm water and mild cleansers.",
+    "Correct. Intervene. Multiple linen layers block the airflow and pressure redistribution of a low-air-loss surface.",
+    "Incorrect. Appropriate. A lift sheet with two people prevents friction and shear.",
+    "Incorrect. Appropriate. Dimethicone barrier products protect skin from moisture.",
+    "Correct. Intervene. Powders and cornstarch clump with moisture and irritate the skin.",
+    "Incorrect. Appropriate. Persistent redness should be reported so the RN can assess it."
    ],
    "rationale": "The RN keeps accountability for care delegated to the UAP and must correct unsafe practice. Hot water dries and damages fragile skin. Stacked pads create ridges and block the air flow of a low-air-loss surface. Cornstarch clumps and irritates skin in folds. Lifting with a sheet, applying dimethicone, and reporting redness that does not fade are correct actions.",
    "takeaway": "No hot water, no stacked pads, no powder — and praise UAPs who report redness that doesn't fade.",
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "hintContent": "Recall the skin-hygiene avoid list and how a low-air-loss surface should be used.",
-   "hintStrategy": "You are selecting UNSAFE actions. Judge each action separately as safe or unsafe."
+   "hintStrategy": "You are selecting UNSAFE actions. Judge each action separately as safe or unsafe.",
+   "guide": [
+    "pressure-injuries-prevention|What should never go on the skin?",
+    "pressure-injuries-prevention|How do you prevent friction and shear?"
+   ],
+   "hl": [
+    "strip natural oils and damage fragile skin",
+    "clump when wet and make a gritty paste in skin folds.",
+    "Use one breathable pad, not several."
+   ]
   },
   {
    "id": "m21e-023",
@@ -1006,7 +1044,7 @@
     "pressure-injuries-pathophysiology-risk"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "stem": "A 75-year-old client on bed rest after a stroke has a Braden score of 12, eats about 50% of meals, and has a body mass index (BMI) of 23. The skin is intact, and all reddened areas blanch and fade after turning. Which nursing diagnosis is most accurate for this client?",
    "options": [
@@ -1039,7 +1077,7 @@
     "skin-structure-function"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "The nurse is reviewing skin findings recorded for several clients. Which findings should be classified as a Stage 2 pressure injury? Select all that apply.",
    "options": [
@@ -1212,7 +1250,7 @@
    "topic": "pressure-injuries-nursing-process",
    "alsoTests": [],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "stem": "The nurse is writing expected outcomes for a client who uses a wheelchair and has a Stage 3 sacral pressure injury. Which outcome statements are correctly written? Select all that apply.",
    "options": [

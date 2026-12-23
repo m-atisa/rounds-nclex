@@ -1,0 +1,272 @@
+[
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "What makes consent valid?",
+   "field": "bullets",
+   "value": "<b>Client changes their mind after signing:</b> stop the preparations and tell the surgeon. Do not give a calming drug first."
+  },
+  "why": "x1-035 not taught"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "What makes consent valid?",
+   "field": "bullets",
+   "value": "<b>Client feels pushed by family:</b> ask what the client wants, in private. If they do not want the surgery, do not witness. Tell the surgeon."
+  },
+  "why": "x1-032; only in self-checks"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "What makes consent valid?",
+   "field": "bullets",
+   "value": "<b>Research study:</b> a client may leave a study at any time and keep regular care. No permission is needed."
+  },
+  "why": "x1-044 not taught"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "Who decides when the client cannot?",
+   "field": "bullets",
+   "value": "<b>Client has a guardian and is upset:</b> ask in simple words what the worry is. Share it with the guardian and the provider before going on."
+  },
+  "why": "x1-038; only in self-checks"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "Who else can help the client?",
+   "field": "bullets",
+   "value": "<b>“Everyone would be better off without me”:</b> ask directly about suicide first. Screening for PTSD and support groups come after the client is safe."
+  },
+  "why": "x1-039 not taught"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "What does an advocate do, step by step?",
+   "field": "bullets",
+   "value": "<b>Memory problems:</b> do not rely on the client’s list alone. Check the medicines with the person who fills the pillbox and with pharmacy records."
+  },
+  "why": "x1-049 not taught in detail"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "How do you empower a client?",
+   "field": "bullets",
+   "value": "<b>Empowerment is working</b> when the client spots a problem, acts on the plan, and calls when needed. Letting someone else handle it all is not enough."
+  },
+  "why": "x1-047, x1-052 not taught"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "How do you protect vulnerable clients?",
+   "field": "bullets",
+   "value": "<b>Cannot pay or get a ride?</b> Call the case manager before discharge. A list of taxis does not solve the cost of medicine."
+  },
+  "why": "x1-040 not taught"
+ },
+ {
+  "lesson": "m43/advocacy-interventions",
+  "append": {
+   "section": "How do nurses advocate for children and families?",
+   "field": "bullets",
+   "value": "<b>Family “not following the plan”:</b> ask what makes it hard before you reteach or label them."
+  },
+  "why": "x1-041, pro-027"
+ },
+ {
+  "id": "m43-x1-035",
+  "set": {
+   "guide": [
+    "advocacy-interventions|What makes consent valid?"
+   ],
+   "hl": [
+    "stop the preparations and tell the surgeon. Do not give a calming drug first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-032",
+  "set": {
+   "guide": [
+    "advocacy-interventions|What makes consent valid?"
+   ],
+   "hl": [
+    "ask what the client wants, in private. If they do not want the surgery, do not witness."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-044",
+  "set": {
+   "guide": [
+    "advocacy-interventions|What makes consent valid?"
+   ],
+   "hl": [
+    "a client may leave a study at any time and keep regular care. No permission is needed."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-038",
+  "set": {
+   "guide": [
+    "advocacy-interventions|Who decides when the client cannot?"
+   ],
+   "hl": [
+    "ask in simple words what the worry is. Share it with the guardian and the provider before going on."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-039",
+  "set": {
+   "guide": [
+    "advocacy-interventions|Who else can help the client?"
+   ],
+   "hl": [
+    "ask directly about suicide first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-049",
+  "set": {
+   "guide": [
+    "advocacy-interventions|What does an advocate do, step by step?"
+   ],
+   "hl": [
+    "Check the medicines with the person who fills the pillbox and with pharmacy records."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-047",
+  "set": {
+   "guide": [
+    "advocacy-interventions|How do you empower a client?"
+   ],
+   "hl": [
+    "when the client spots a problem, acts on the plan, and calls when needed."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-052",
+  "set": {
+   "guide": [
+    "advocacy-interventions|How do you empower a client?"
+   ],
+   "hl": [
+    "when the client spots a problem, acts on the plan, and calls when needed. Letting someone else handle it all is not enough."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-040",
+  "set": {
+   "guide": [
+    "advocacy-interventions|How do you protect vulnerable clients?",
+    "advocacy-interventions|Who else can help the client?"
+   ],
+   "hl": [
+    "Call the case manager before discharge."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-041",
+  "set": {
+   "guide": [
+    "advocacy-interventions|How do nurses advocate for children and families?"
+   ],
+   "hl": [
+    "ask what makes it hard before you reteach or label them."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-pro-027",
+  "set": {
+   "guide": [
+    "advocacy-interventions|How do nurses advocate for children and families?"
+   ],
+   "hl": [
+    "ask what makes it hard before you reteach or label them.",
+    "Mediate between family and provider when the family situation is complex or resources are limited."
+   ]
+  },
+  "why": "adds deciding line"
+ },
+ {
+  "id": "m43-pro-015",
+  "set": {
+   "guide": [
+    "advocacy-interventions|What makes consent valid?",
+    "advocacy-interventions|How the NCLEX tests this"
+   ],
+   "hl": [
+    "she tells the physician the dose time and the client’s state.",
+    "Tell the provider."
+   ]
+  },
+  "why": "HL showed the surrogate row"
+ },
+ {
+  "id": "m43-pro-022",
+  "set": {
+   "guide": [
+    "advocacy-interventions|Worked case: Lois Potter goes home on miglitol",
+    "advocacy-interventions|Course source & clinical clarification"
+   ],
+   "hl": [
+    "timing with meals (first bite of each main meal), side effects (gas, loose stools), and the digoxin interaction.",
+    "treat lows with glucose, not table sugar"
+   ]
+  },
+  "why": "adds the low-glucose line"
+ },
+ {
+  "id": "m43-x1-054",
+  "set": {
+   "guide": [
+    "advocacy-interventions|North Carolina practice note"
+   ],
+   "hl": [
+    "minors may consent to care for sexually transmitted and other reportable diseases.",
+    "They may also consent to pregnancy care (not sterilization or abortion), substance or alcohol abuse care, and care for emotional disturbance."
+   ]
+  },
+  "why": "adds the second deciding line"
+ },
+ {
+  "id": "m43-pro-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "checks teaching facts"
+ },
+ {
+  "id": "m43-x1-054",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies one rule"
+ }
+]

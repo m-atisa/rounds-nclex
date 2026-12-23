@@ -32,7 +32,10 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "If the cue points to danger, such as hard breathing with low oxygen, treat that first."
+   ]
   },
   {
    "id": "m38-x1-002",
@@ -63,7 +66,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "therapeutic-communication|What does an assertive nurse do?",
+    "therapeutic-communication|Passive, aggressive, or assertive?"
+   ],
+   "hl": [
+    "Say “Stop” or “Wait,” name the risk, and state what must happen now."
+   ]
   },
   {
    "id": "m38-x1-003",
@@ -128,7 +138,14 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "therapeutic-communication|What does an assertive nurse do?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "If the client gets worse after the provider delays, call the rapid response team. Do not wait for a call back."
+   ]
   },
   {
    "id": "m38-x1-004",
@@ -159,7 +176,11 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "The nurse contacts the client directly right away and follows the emergency protocol.",
+    "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm"
+   ]
   },
   {
    "id": "m38-x1-005",
@@ -221,7 +242,10 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Angry and in pain? Name the feeling, then act on the need right away"
+   ]
   },
   {
    "id": "m38-x1-007",
@@ -283,7 +307,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "therapeutic-communication|What does an assertive nurse do?"
+   ],
+   "hl": [
+    "Say “Stop” or “Wait,” name the risk, and state what must happen now. Teach or report later."
+   ]
   },
   {
    "id": "m38-x1-009",
@@ -316,7 +346,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "“When was the client last seen acting normally?” That time guides treatment.",
+    "A focused closed question gets one fact fast."
+   ]
   },
   {
    "id": "m38-x1-010",
@@ -380,10 +414,13 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm, or fever and chills after chemotherapy."
+   ]
   },
   {
    "id": "m38-x1-011",
@@ -414,7 +451,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "therapeutic-communication|Which replies are therapeutic?"
+   ],
+   "hl": [
+    "Reflection. Names the feeling and invites detail."
+   ]
   },
   {
    "id": "m38-x1-012",
@@ -542,7 +585,10 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Negative assertion: agree with valid criticism without anger, then focus on the positive."
+   ]
   },
   {
    "id": "m38-x1-016",
@@ -672,7 +718,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "It promises what you cannot guarantee.",
+    "“Why did you do that?” can sound like blame.",
+    "It avoids the concern.",
+    "It replaces the client’s values with yours."
+   ]
   },
   {
    "id": "m38-x1-020",
@@ -745,7 +797,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -930,7 +982,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "Unwarranted or false reassurance: “Don’t worry, it will be fine.” It promises what you cannot guarantee.",
+    "Open questions let the client describe a concern in their own words."
+   ]
   },
   {
    "id": "m38-x1-027",
@@ -998,7 +1054,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|Worked case: protect the client’s voice"
+   ],
+   "hl": [
+    "If oxygen is steady and no alarm sounds, ask yes-or-no questions such as “Are you in pain?” before you sedate or suction."
+   ]
   },
   {
    "id": "m38-x1-028",
@@ -1089,7 +1152,11 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Speak directly to the client, not to the interpreter.",
+    "Talk in short segments, and pause for interpretation."
+   ]
   },
   {
    "id": "m38-x1-030",
@@ -1151,7 +1218,11 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "show it on a stuffed animal, offer one small choice",
+    "Give simple answers and one-step directions, because attention spans are short."
+   ]
   },
   {
    "id": "m38-x1-032",
@@ -1182,7 +1253,11 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Say what it may feel like, and offer a way to cope, such as squeezing your hand.",
+    "Saying “it won’t hurt.”"
+   ]
   },
   {
    "id": "m38-x1-033",
@@ -1213,7 +1288,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "communication-adaptations|How do I talk with children and teens?"
+   ],
+   "hl": [
+    "turning away, arching, or hiccupping can mean too much stimulation. Pause and lower the light, noise, and handling."
+   ]
   },
   {
    "id": "m38-x1-034",
@@ -1275,7 +1356,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "communication-adaptations|How do I use interpreters and aids?"
+   ],
+   "hl": [
+    "Ask a Deaf client’s preferred method and get a qualified ASL interpreter. Notes and lip-reading are not enough for clinical teaching."
+   ]
   },
   {
    "id": "m38-x1-036",
@@ -1396,10 +1483,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "communication-adaptations|What speech and thinking changes should I note?"
+   ],
+   "hl": [
+    "Receptive aphasia: speech may flow easily but make little sense, and the client does not follow requests."
+   ]
   },
   {
    "id": "m38-x1-039",
@@ -1430,7 +1523,11 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Screen for partner violence only when the client is alone. Do not wait until the next visit.",
+    "Speak to the pregnant client directly."
+   ]
   },
   {
    "id": "m38-x1-040",
@@ -1553,7 +1650,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
    "bestAnswer": true
@@ -1589,7 +1686,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "communication-adaptations|How do I find the real barrier?",
+    "therapeutic-communication|What makes a message clear?"
+   ],
+   "hl": [
+    "Pain blocks learning. Assess and treat severe pain first, then teach.",
+    "Timing and relevance: choose a moment when the client can listen"
+   ]
   },
   {
    "id": "m38-x1-045",
@@ -1663,7 +1768,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "show it on a stuffed animal, offer one small choice, and let the child sit on the caregiver’s lap.",
+    "Give simple answers and one-step directions, because attention spans are short."
+   ]
   },
   {
    "id": "m38-x1-047",
@@ -1735,7 +1844,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|Worked case: protect the client’s voice"
+   ],
+   "hl": [
+    "Expressive aphasia: ask yes-or-no questions, wait, and do not finish the client’s sentences. Louder speech does not help.",
+    "Offer paper and pencil, a communication board, a tablet, or pictures, as appropriate."
+   ]
   },
   {
    "id": "m38-x1-049",
@@ -1770,7 +1887,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "communication-adaptations|How do I use interpreters and aids?",
+    "communication-adaptations|Which fix fits which barrier?"
+   ],
+   "hl": [
+    "get a qualified ASL interpreter. Notes and lip-reading are not enough for clinical teaching.",
+    "Speak directly to the client, not to the interpreter.",
+    "Avoid using children as interpreters."
+   ]
   },
   {
    "id": "m38-x1-050",
@@ -1808,7 +1934,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "communication-adaptations|How do I find the real barrier?"
+   ],
+   "hl": [
+    "Look for any language or communication barriers.",
+    "Separate sensory access from language and thinking.",
+    "Ask what has helped before."
+   ]
   },
   {
    "id": "m38-x1-051",
@@ -1845,7 +1979,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "communication-adaptations|Worked case: protect the client’s voice",
+    "communication-adaptations|How do I plan and evaluate communication care?"
+   ],
+   "hl": [
+    "Document the method and help needed, and name it in handoff.",
+    "Verify that yes and no and other choices are reliable."
+   ]
   },
   {
    "id": "m38-x1-052",
@@ -1883,7 +2025,11 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "Face the client, reduce noise, check that hearing aids work.",
+    "Can the client restate the message accurately?"
+   ]
   },
   {
    "id": "m38-x1-053",
@@ -1945,7 +2091,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "documentation|Why does the record matter?",
+    "documentation|What goes into a good note?"
+   ],
+   "hl": [
+    "Check for injury before you move them.",
+    "Documentation comes promptly afterward."
+   ]
   },
   {
    "id": "m38-x1-055",
@@ -1976,7 +2130,10 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "draw one line through the error so it stays readable. Then label, date, time, and initial it per policy."
+   ]
   },
   {
    "id": "m38-x1-056",
@@ -2038,7 +2195,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "documentation|How do I protect privacy?"
+   ],
+   "hl": [
+    "Access is limited to health care professionals involved in that client’s care.",
+    "Do not open a coworker’s, friend’s, or relative’s chart."
+   ]
   },
   {
    "id": "m38-x1-058",
@@ -2226,7 +2390,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "documentation|How do I protect privacy?"
+   ],
+   "hl": [
+    "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first. Then report it per policy."
+   ]
   },
   {
    "id": "m38-x1-063",
@@ -2317,7 +2487,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "documentation|Why does the record matter?",
+    "documentation|Which charting systems will I see?"
+   ],
+   "hl": [
+    "Client about to faint? Have them sit or lie down. Chart after they are safe.",
+    "A variance is an unexpected response that affects the plan of care."
+   ]
   },
   {
    "id": "m38-x1-065",
@@ -2379,7 +2557,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "documentation|How do I protect privacy?"
+   ],
+   "hl": [
+    "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first. Then report it per policy."
+   ]
   },
   {
    "id": "m38-x1-067",
@@ -2471,7 +2655,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -2502,7 +2686,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "bestAnswer": true
@@ -2614,7 +2798,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Do not discuss clients in elevators or the cafeteria.",
+    "Do not open a coworker’s, friend’s, or relative’s chart.",
+    "Log off the computer when you are not actively using it."
+   ]
   },
   {
    "id": "m38-x1-074",
@@ -2725,7 +2914,10 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hl": [
+    "After a fall, chart the time found, the position, the client’s own words, your findings, who you told, and the orders. Do not blame the client or give opinions about staffing."
+   ]
   },
   {
    "id": "m38-x1-077",
@@ -2800,7 +2992,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Use access only for those purposes.",
+    "Do not take home papers with client names.",
+    "Use only your own login."
+   ]
   }
  ]
 }

@@ -339,7 +339,9 @@
       "<b>Alarms:</b> respond to leak, blockage, full-canister, and battery alarms. Check for kinks.",
       "<b>Bright red blood</b> in the tubing or canister: stop therapy, leave the dressing on, apply pressure, and get help at once.",
       "<b>Off about 2 hours?</b> Labeling says not to leave the dressing on without suction longer. Follow policy: often a new VAC or a wet-to-moist dressing.",
-      "<b>Document:</b> pressure, mode, seal, drainage, and foam pieces removed. A retained piece can cause infection."
+      "<b>Document:</b> pressure, mode, seal, drainage, and foam pieces removed. A retained piece can cause infection.",
+      "<b>Report before starting:</b> untreated bone infection, black dead tissue (eschar), cancer in the wound, an unexplored fistula, or exposed vessels or organs. NPWT is not safe until these are addressed.",
+      "<b>Tubing:</b> keep it free of kinks. Never run it under the client, because it can cause a pressure injury."
      ],
      "check": {
       "q": "The canister of a client’s wound VAC suddenly fills with bright red blood. What do you do first?",

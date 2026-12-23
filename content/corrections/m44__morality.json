@@ -1,0 +1,131 @@
+[
+ {
+  "lesson": "m44/morality",
+  "find": "and be honest with the client per the facility’s disclosure policy.",
+  "replace": "and be honest with the client per the facility’s disclosure policy. Do not mention the event report in the chart.",
+  "why": "m44-x1-077 needs this."
+ },
+ {
+  "id": "m44-pro-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pro-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pro-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-x1-075",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-x1-076",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-u7-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-x1-059",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "morality|Where morals come from, and spotting moral issues"
+   ],
+   "hl": [
+    "ask the client what he understands and tell the surgeon he may lack full information before signing."
+   ]
+  },
+  "why": "The lesson teaches this case; highlight now gives the action."
+ },
+ {
+  "id": "m44-x1-071",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "morality|Common traps: look-alikes to tell apart",
+    "morality|Outcome thinking vs duty thinking"
+   ],
+   "hl": [
+    "Triage score = utility; same criteria for all = justice"
+   ]
+  },
+  "why": "Matches one clue; highlight now names it."
+ },
+ {
+  "id": "m44-x1-062",
+  "set": {
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?",
+    "morality|Moral distress and strategies for ethical practice"
+   ],
+   "hl": [
+    "intentionally causing death is not",
+    "they must not abandon the client."
+   ]
+  },
+  "why": "Points to staying present."
+ },
+ {
+  "id": "m44-x1-066",
+  "set": {
+   "guide": [
+    "ethical-dilemmas|HIV and genetic testing: whose information?",
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "Results are private",
+    "Standard precautions protect you."
+   ]
+  },
+  "why": "Points to privacy and precautions."
+ },
+ {
+  "id": "m44-x1-068",
+  "set": {
+   "guide": [
+    "morality|North Carolina practice note"
+   ],
+   "hl": [
+    "Suspected abuse or neglect of a disabled adult needing protective services is reported to county DSS"
+   ]
+  },
+  "why": "Removes the child-abuse line."
+ },
+ {
+  "id": "m44-x1-077",
+  "set": {
+   "guide": [
+    "morality|Fidelity, accountability, and responsibility"
+   ],
+   "hl": [
+    "Notify the provider and follow new orders.",
+    "Document the facts in the record.",
+    "Do not mention the event report in the chart."
+   ]
+  },
+  "why": "Covers each action tested."
+ }
+]

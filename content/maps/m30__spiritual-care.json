@@ -1,0 +1,89 @@
+{
+ "center": "Spiritual care and the nursing process",
+ "note": "Explore first, then support, then refer. The client chooses.",
+ "branches": [
+  {
+   "title": "Assess",
+   "link": "starts with",
+   "kind": "sign",
+   "points": [
+    "Screen every client on admission",
+    "HOPE, FICA, SPIRIT: spiritual history tools",
+    "Ask about diet, prayer, objects, refused care"
+   ]
+  },
+  {
+   "title": "Outcomes",
+   "link": "is planned with",
+   "kind": "concept",
+   "points": [
+    "Write what the client will do or say",
+    "Prays, states hope, eats allowed foods",
+    "Staff tasks are not outcomes"
+   ]
+  },
+  {
+   "title": "Presence and support",
+   "link": "is given through",
+   "kind": "action",
+   "points": [
+    "Sit, listen, and offer choices",
+    "Protect prayer time and religious items",
+    "No false reassurance or pushing beliefs"
+   ]
+  },
+  {
+   "title": "Resources",
+   "link": "is shared with",
+   "kind": "teach",
+   "points": [
+    "Chaplain serves any faith or none",
+    "Faith community nurse helps after discharge",
+    "Get consent before contacting a faith group"
+   ]
+  },
+  {
+   "title": "Across the lifespan",
+   "link": "changes",
+   "kind": "concept",
+   "points": [
+    "Preschooler may think illness is punishment",
+    "Teen may question family faith",
+    "Older adult values lifelong routines"
+   ]
+  },
+  {
+   "title": "Safety and rights",
+   "link": "must protect",
+   "kind": "danger",
+   "points": [
+    "Hopeless words: screen for suicide",
+    "A capable client’s refusal still stands",
+    "Keep choices private from relatives"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Findings shape client goals"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Listening shows who should be called"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Listen for hopeless words and refused treatments"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "Fit support to age"
+  }
+ ],
+ "nclex": "Best response: explore the client’s meaning first. If hopeless, ask about suicide. If the client asks for clergy, call."
+}

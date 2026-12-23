@@ -32,7 +32,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -67,7 +67,15 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Louder in the better ear",
+    "Air beats bone, but both are shorter",
+    "Consonants such as s, f, and th blur, so speech sounds mumbled."
+   ]
   },
   {
    "id": "m18-hi-003",
@@ -100,7 +108,16 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Louder in the affected ear",
+    "Bone equals or beats air in the affected ear",
+    "Often speaks softly",
+    "Cerumen, swelling, narrow canal, tumor"
+   ]
   },
   {
    "id": "m18-hi-004",
@@ -131,7 +148,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Four clients: name the loss and why"
+   ],
+   "hl": [
+    "Never irrigate if the eardrum may be torn or ear tubes are in place. Ear pain that suddenly stops, followed by drainage, suggests a torn eardrum."
+   ]
   },
   {
    "id": "m18-hi-005",
@@ -290,9 +313,16 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Surgery, medicines, and post-op teaching"
+   ],
+   "hl": [
+    "Mild dizziness is also common early on.",
+    "report vertigo, drainage, or facial weakness"
+   ]
   },
   {
    "id": "m18-hi-010",
@@ -602,7 +632,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "hearing-impairment|Surgery, medicines, and post-op teaching"
+   ],
+   "hl": [
+    "sneeze or cough with the mouth open",
+    "no bending or heavy lifting; keep the ear dry",
+    "report vertigo, drainage, or facial weakness"
+   ]
   },
   {
    "id": "m18-hi-019",
@@ -673,7 +711,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation"
   },
   {
@@ -711,7 +749,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Sound is softer, but once it is loud enough, words are clear.",
+    "Louder in the affected ear",
+    "Bone equals or beats air in the affected ear"
+   ]
   },
   {
    "id": "m18-hi-022",
@@ -822,7 +868,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "hearing-impairment|Hearing aids: styles, OTC aids, care, batteries"
+   ],
+   "hl": [
+    "Adults 18 and older with perceived mild to moderate loss can buy them without an exam or fitting.",
+    "See a provider first for ear pain, drainage, sudden loss, loss in one ear, or dizziness."
+   ]
   },
   {
    "id": "m18-hi-025",
@@ -855,8 +908,17 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "difficulty": 2,
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table",
+    "hearing-impairment|Hearing aids: styles, OTC aids, care, batteries"
+   ],
+   "hl": [
+    "Louder is not clearer, and noise makes it worse.",
+    "In sensorineural loss they also amplify noise, so speech in noise stays hard.",
+    "It does not restore normal hearing."
+   ]
   },
   {
    "id": "m18-hi-026",
@@ -890,7 +952,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "hearing-impairment|Hearing aids: styles, OTC aids, care, batteries"
+   ],
+   "hl": [
+    "Nurse aide may: insert, remove, clean, and store the aids. The nurse assesses hearing changes, teaches, and evaluates.",
+    "store them in a labeled case, never on a meal tray."
+   ]
   },
   {
    "id": "m18-hi-027",
@@ -929,7 +998,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "hearing-impairment|Nursing process for hearing loss",
+    "hearing-impairment|Talking with a client who has hearing loss"
+   ],
+   "hl": [
+    "Flag the hearing loss per policy and show how the call light works.",
+    "A client who cannot hear may miss a fire alarm, a call-system reply, or a car.",
+    "Rephrase or write key points"
+   ]
   },
   {
    "id": "m18-hi-028",
@@ -991,7 +1069,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Tinnitus and the hearing tests"
+   ],
+   "hl": [
+    "If the client sounds hopeless, ask directly about thoughts of suicide."
+   ]
   },
   {
    "id": "m18-hi-030",
@@ -1022,7 +1106,16 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Ototoxic drugs: watch, monitor, and report",
+    "hearing-impairment|Surgery, medicines, and post-op teaching"
+   ],
+   "hl": [
+    "New symptom: report before the next dose, assess hearing and balance, and prevent falls.",
+    "Harm hearing and balance; often permanent.",
+    "Mild dizziness is also common early on."
+   ]
   },
   {
    "id": "m18-hi-031",
@@ -1334,7 +1427,16 @@
    "focus": "Nursing Interventions",
    "difficulty": 1,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Talking with a client who has hearing loss",
+    "hearing-impairment|Nursing process for hearing loss"
+   ],
+   "hl": [
+    "Use teach-back",
+    "Accept a nod to “Do you understand?”",
+    "the client communicates with the chosen method"
+   ]
   },
   {
    "id": "m18-hi-041",
@@ -1398,7 +1500,14 @@
    "focus": "Client Teaching",
    "difficulty": 1,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hearing-impairment|Presbycusis, congenital loss, and noise-induced loss"
+   ],
+   "hl": [
+    "if you must shout to be heard at arm’s length, the noise is too loud.",
+    "Damaged hair cells do not grow back."
+   ]
   }
  ]
 }

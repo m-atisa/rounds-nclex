@@ -1,0 +1,85 @@
+{
+ "center": "Ethical dilemmas across the lifespan",
+ "note": "Two good things conflict. Put the client first, know the law, use the team.",
+ "branches": [
+  {
+   "title": "What a dilemma is",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Two rights or duties clash. No perfect answer.",
+    "Classic pair: client choice versus doing good.",
+    "Causes: technology, social change, divided loyalties."
+   ]
+  },
+  {
+   "title": "Private results",
+   "link": "raises",
+   "kind": "teach",
+   "points": [
+    "HIV and genetic results belong to the client.",
+    "Urge sharing with those at risk. Never force it.",
+    "Health insurers cannot use genetic results. Life insurers may."
+   ]
+  },
+  {
+   "title": "Brain death and donation",
+   "link": "includes",
+   "kind": "test",
+   "points": [
+    "Brain death is legal death. A vegetative state is not.",
+    "Call the organ agency for every death or imminent death.",
+    "Trained staff, not the bedside nurse, ask the family."
+   ]
+  },
+  {
+   "title": "End of life",
+   "link": "is common at",
+   "kind": "action",
+   "points": [
+    "Do-not-resuscitate means no CPR. All other care continues.",
+    "Stopping treatment equals never starting it, ethically.",
+    "Give enough opioid for relief, with relief as the intent."
+   ]
+  },
+  {
+   "title": "Age and stage",
+   "link": "changes with",
+   "kind": "concept",
+   "points": [
+    "Child: parents decide, but not against life or safety.",
+    "Teen: private care, unless there is danger or abuse.",
+    "Pregnant: a capable client may refuse treatment.",
+    "Older adult: assume capacity; assess for each decision."
+   ]
+  },
+  {
+   "title": "Never acceptable",
+   "link": "stops at",
+   "kind": "danger",
+   "points": [
+    "A fake or slow code.",
+    "Giving a drug to cause death.",
+    "Keeping abuse or threats of harm secret."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Intent separates relief from euthanasia"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "The client's own wishes still guide care"
+  },
+  {
+   "from": 4,
+   "to": 0,
+   "label": "Safety and choice pull harder at each age"
+  }
+ ],
+ "nclex": "Support the capable client's wish, listen to the family's fear, then use the chain of command or ethics committee."
+}

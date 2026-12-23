@@ -105,7 +105,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "guide": [
+    "childhood-infections-rash|Measles: the 3 Cs, Koplik spots, then rash",
+    "childhood-infections-rash|After a measles exposure: 72 hours and 6 days"
+   ],
+   "hl": [
+    "Symptoms start about 7 to 14 days after exposure."
+   ]
   },
   {
    "id": "m9-ped1-004",
@@ -938,7 +945,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "childhood-infections-rash|Mononucleosis: sore throat, fatigue, and the spleen"
+   ],
+   "hl": [
+    "Call for help, keep the client flat and still, watch for a fast pulse and low BP, and do not press on the belly."
+   ]
   },
   {
    "id": "m9-ped1-029",
@@ -1081,7 +1094,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "childhood-infections-rash|Common traps: look-alike rashes and timelines",
+    "childhood-infections-rash|Sorting the rash illnesses at a glance"
+   ],
+   "hl": [
+    "Airborne: measles, chickenpox. Droplet: rubella, mumps, strep. Standard: fifth disease, roseola, mono"
+   ]
   },
   {
    "id": "m9-ped1-033",
@@ -1246,7 +1266,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "childhood-infections-rash|Measles care: airborne room and immune staff"
+   ],
+   "hl": [
+    "Count the rash day as day 0, so a rash that starts Saturday means school on Thursday."
+   ]
   },
   {
    "id": "m9-ped1-038",
@@ -1422,7 +1448,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "childhood-infections-rash|After a measles exposure: 72 hours and 6 days"
+   ],
+   "hl": [
+    "first dose at 12 to 15 months, second at 4 to 6 years",
+    "MMR is a live vaccine, so it is never given in pregnancy or with a severely weak immune system."
+   ]
   }
  ]
 }

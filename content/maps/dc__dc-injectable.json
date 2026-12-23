@@ -1,0 +1,84 @@
+{
+ "center": "Injections, insulin, and reconstitution",
+ "note": "Read the strength, find the mL, and pick a syringe that can measure it.",
+ "branches": [
+  {
+   "title": "Dose from a vial",
+   "link": "solve with",
+   "kind": "concept",
+   "points": [
+    "Desired ÷ Have × label volume = mL",
+    "Read the strength on the vial in your hand",
+    "Same drug, different strengths: volume changes"
+   ]
+  },
+  {
+   "title": "Pick the syringe",
+   "link": "measure with",
+   "kind": "action",
+   "points": [
+    "Under 1 mL: 1-mL syringe, hundredths",
+    "1 to 3 mL: 3-mL syringe, tenths",
+    "Insulin: insulin syringe only"
+   ]
+  },
+  {
+   "title": "Heparin and enoxaparin",
+   "link": "double-check",
+   "kind": "med",
+   "points": [
+    "Heparin comes in many strengths per mL",
+    "Dose smaller than the syringe: expel extra drug",
+    "Full prefilled dose: keep the air bubble"
+   ]
+  },
+  {
+   "title": "Insulin",
+   "link": "count in units",
+   "kind": "med",
+   "points": [
+    "Meal dose = carbohydrate grams ÷ ratio",
+    "Add the correction dose for current glucose",
+    "Mixing: regular (clear) first, then NPH (cloudy)"
+   ]
+  },
+  {
+   "title": "Powdered drugs",
+   "link": "mix by label",
+   "kind": "action",
+   "points": [
+    "Use the diluent and amount on the label",
+    "Use the label’s final strength for the math",
+    "Write date, time, strength, and initials on vial"
+   ]
+  },
+  {
+   "title": "Stop and check",
+   "link": "never miss",
+   "kind": "danger",
+   "points": [
+    "Never give potassium chloride IV push or IM",
+    "Lidocaine mixes are IM only",
+    "Glucose under 70: hold insulin and treat"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "The volume decides the syringe and rounding"
+  },
+  {
+   "from": 4,
+   "to": 0,
+   "label": "The label strength becomes the Have"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Check glucose before every dose"
+  }
+ ],
+ "nclex": "Expect small volumes rounded to the hundredth, label-based reconstitution, and insulin totals from two parts."
+}

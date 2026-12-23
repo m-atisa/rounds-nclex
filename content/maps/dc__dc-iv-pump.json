@@ -1,0 +1,84 @@
+{
+ "center": "IV pump rates in mL/hr",
+ "note": "Pumps use milliliters per hour, never drops per minute.",
+ "branches": [
+  {
+   "title": "Continuous fluids",
+   "link": "calculate",
+   "kind": "concept",
+   "points": [
+    "mL ÷ hours = mL/hr",
+    "Add the volumes when bags run in a row",
+    "1,000 mL over 8 hours = 125 mL/hr"
+   ]
+  },
+  {
+   "title": "Piggybacks",
+   "link": "convert minutes for",
+   "kind": "action",
+   "points": [
+    "mL ÷ minutes × 60 = mL/hr",
+    "100 mL over 30 minutes = 200 mL/hr",
+    "Set volume to be infused to bag volume"
+   ]
+  },
+  {
+   "title": "IV potassium",
+   "link": "double-check",
+   "kind": "danger",
+   "points": [
+    "Always on a pump, never IV push",
+    "Find both mL/hr and mEq/hr",
+    "Usual peripheral limit is 10 mEq/hr"
+   ]
+  },
+  {
+   "title": "Behind or ahead",
+   "link": "assess, then fix",
+   "kind": "action",
+   "points": [
+    "Assess lungs, edema, and IV site first",
+    "Volume left ÷ hours left = new rate",
+    "Large change: call the prescriber"
+   ]
+  },
+  {
+   "title": "Never catch up",
+   "link": "keep steady",
+   "kind": "med",
+   "points": [
+    "Parenteral nutrition, heparin, and insulin",
+    "A faster rate changes the dose",
+    "Keep the ordered rate and report it"
+   ]
+  },
+  {
+   "title": "Blood transfusion",
+   "link": "start slowly",
+   "kind": "action",
+   "points": [
+    "Stay for the first 15 minutes",
+    "Use filtered tubing and normal saline only",
+    "Finish within 4 hours"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Some infusions must not be sped up"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "A correct pump rate can still be unsafe"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "Both use volume left ÷ time left"
+  }
+ ],
+ "nclex": "Ignore the drug dose and drop factor. Use volume and time, convert minutes, round as told, then ask if it is safe."
+}

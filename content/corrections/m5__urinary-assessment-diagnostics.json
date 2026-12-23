@@ -1,0 +1,119 @@
+[
+ {
+  "lesson": "m5/urinary-assessment-diagnostics",
+  "find": "It restarts only once kidney function is rechecked and stable. Follow facility protocol.",
+  "replace": "It restarts only once kidney function is rechecked and stable. FDA labeling requires this mainly for clients with reduced kidney function (GFR 30–60), liver disease, heart failure, or heavy alcohol use. Many facilities hold it for everyone, so follow facility protocol.",
+  "why": "Adds the current FDA scope so the course rule (stop 48 hours before for all) is not taught as universal."
+ },
+ {
+  "id": "m5q-013",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "Have the client void and discard that first urine. Note the time. The test starts now.",
+    "Keep it on ice or refrigerated.",
+    "If any void is thrown away, restart the collection and tell the lab."
+   ],
+   "guide": [
+    "urinary-assessment-diagnostics|How does a creatinine clearance test work?"
+   ]
+  },
+  "why": "Single-procedure teaching check, not analysis."
+ },
+ {
+  "id": "m5q-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One-step lab interpretation."
+ },
+ {
+  "id": "m5-x1-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one procedure."
+ },
+ {
+  "id": "m5q-018",
+  "set": {
+   "guide": [
+    "urinary-assessment-diagnostics|What do the kidney labs tell you?",
+    "urinary-assessment-diagnostics|Common traps: look-alikes to tell apart",
+    "urinary-physiology-alterations|How much urine is enough?"
+   ],
+   "hl": [
+    "Up with dehydration (concentrated urine).",
+    "Low output with high specific gravity and an empty bladder: fluid deficit.",
+    "Multiply by 0.5 to get the minimum mL per hour."
+   ]
+  },
+  "why": "Highlight missed the retention vs. fluid deficit row."
+ },
+ {
+  "id": "m5-x1-020",
+  "set": {
+   "guide": [
+    "urinary-assessment-diagnostics|What about KUB, cystoscopy, and kidney biopsy?",
+    "urinary-assessment-diagnostics|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Keep the client flat, check the site and urine, and notify the provider immediately.",
+    "Pulse up and BP down is the body losing blood."
+   ]
+  },
+  "why": "Highlight missed the first action."
+ },
+ {
+  "id": "m5q-011",
+  "set": {
+   "hl": [
+    "The kidney is full of blood vessels. That is why bleeding is the big worry after a biopsy.",
+    "Pulse up and BP down is the body losing blood."
+   ],
+   "guide": [
+    "urinary-assessment-diagnostics|What about KUB, cystoscopy, and kidney biopsy?",
+    "urinary-assessment-diagnostics|How the NCLEX tests this"
+   ]
+  },
+  "why": "Adds the cue that decides priority."
+ },
+ {
+  "lesson": "m5/urinary-assessment-diagnostics",
+  "find": "Newer guidelines focus more on the time after the test. Metformin is held at the time of the test and for 48 hours after. It restarts only once",
+  "replace": "Current guidance depends on kidney function. The drug label says to hold it at or before the test if the eGFR is 30 to 60. Once held, it stays off for 48 hours. It restarts only once",
+  "why": "FDA metformin label section on iodinated contrast; the old text said every client must hold it."
+ },
+ {
+  "lesson": "m5/urinary-assessment-diagnostics",
+  "append": {
+   "section": "Why is contrast dye a safety risk?",
+   "field": "bullets",
+   "value": "<b>Other reasons to hold metformin:</b> liver disease, heart failure, alcohol use disorder, or dye given into an artery (drug label). Radiology (ACR) guidance holds it for acute kidney injury, an eGFR under 30, or some artery studies. Always report metformin use and follow the order."
+  },
+  "why": "FDA label and ACR Manual 2025 differ; the nurse reports and follows the order."
+ },
+ {
+  "id": "m5q-009",
+  "set": {
+   "rationale": "An IVP uses contrast. The nurse checks for iodine or shellfish allergies and for metformin, which may need to be held around the test. Whether it is held depends on kidney function and the provider's order. This client has both risk factors, and the test is tomorrow, so the provider must be told first. Teaching and post-procedure care matter, but they come after preventing an allergic reaction and a medication complication."
+  },
+  "why": "Not every client must stop metformin (FDA label, ACR)."
+ },
+ {
+  "id": "m5-x1-028",
+  "set": {
+   "rationale": "Contrast dye can stress the kidneys. If the kidneys cannot clear metformin, it can build up and cause lactic acidosis, a dangerous acid buildup. This client was told to hold it. A held dose stays off for 48 hours and restarts only when repeat kidney function is stable. Encouraging fluids is tempting because it is good after-care, but it does not prove the kidneys are working. The safe answer waits for the lab result and the provider's direction.",
+   "optionRationales[2]": "Correct. When metformin is held for contrast, it restarts only after kidney function is rechecked and stable.",
+   "takeaway": "When metformin is held for contrast, restart it only after kidney function is rechecked and stable."
+  },
+  "why": "Scoped to clients told to hold it (FDA label, ACR)."
+ },
+ {
+  "id": "m5-x1-033",
+  "set": {
+   "optionRationales[1]": "Correct. Metformin may need to be held around contrast because it can build up if the kidneys are stressed."
+  },
+  "why": "Hold depends on kidney function (FDA label, ACR)."
+ }
+]

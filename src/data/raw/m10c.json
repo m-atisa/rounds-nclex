@@ -33,17 +33,24 @@
     5
    ],
    "optionRationales": [
-    "This BP is within an acceptable range and does not signal a systemic or circulatory problem.",
+    "Incorrect. This BP is within an acceptable range and does not signal a systemic or circulatory problem.",
     "Correct. A temperature above 38.5 °C (101.3 °F) is a systemic sign on the course cutoffs; the gallbladder inflammation is no longer only local.",
-    "An SpO₂ of 97% on room air shows adequate oxygenation.",
+    "Incorrect. An SpO₂ of 97% on room air shows adequate oxygenation.",
     "Correct. A WBC above 12,000/mm³ with increased bands (a left shift) shows the bone marrow is releasing young neutrophils, a systemic, acute bacterial-type response.",
-    "Creatinine is within the reference range, so kidney function is not a current concern.",
+    "Incorrect. Creatinine is within the reference range, so kidney function is not a current concern.",
     "Correct. The stress of inflammation raises blood glucose, and in a client with diabetes this value needs follow-up (the client is also NPO, so metformin will be held and glucose checked as ordered)."
    ],
    "rationale": "This item links three parts of the module. The fever and the high WBC with bands meet the slide cutoffs for systemic inflammation, so the local gallbladder problem has spread its effects to the whole body. The same stress response raises blood glucose, which matters in a client with diabetes who will be NPO with metformin held. BP, SpO₂, and creatinine are normal and are reassuring baseline data.",
    "takeaway": "Compare each value with the systemic cutoffs and with the client's history: fever, WBC/bands, and a stress-related glucose rise all need follow-up.",
    "hintContent": "Recall the systemic cutoffs (T, HR, RR, WBC/bands), what a left shift means, and how the stress of inflammation affects blood glucose in diabetes.",
-   "hintStrategy": "Sort each option as normal or abnormal first, then ask whether the abnormal value is clinically significant for this client's history."
+   "hintStrategy": "Sort each option as normal or abnormal first, then ask whether the abnormal value is clinically significant for this client's history.",
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Systemic signs mean the whole body is reacting: T above 38.5 °C or below 36 °C, HR above 90, RR above 20, WBC above 12,000.",
+    "A stress-related rise in blood glucose can also appear during acute inflammation. Note it and follow up."
+   ]
   },
   {
    "id": "m10c-002",
@@ -74,11 +81,11 @@
    ],
    "optionRationales": [
     "Correct. Tenderness over the organ is local pain (dolor), caused by bradykinin and prostaglandins plus pressure from swelling.",
-    "Fever with chills is a systemic sign; mediators have reached the brain's temperature center.",
+    "Incorrect. Fever with chills is a systemic sign; mediators have reached the brain's temperature center.",
     "Correct. Guarding and stopping inhalation protect the inflamed organ; this is local pain with impaired function (functio laesa).",
-    "A high WBC with bands comes from the bone marrow and is a systemic finding.",
+    "Incorrect. A high WBC with bands comes from the bone marrow and is a systemic finding.",
     "Correct. Increased capillary permeability lets fluid leak into the gallbladder wall; this is local swelling (tumor) seen on imaging.",
-    "Fatigue and loss of appetite are whole-body (systemic) effects of circulating mediators."
+    "Incorrect. Fatigue and loss of appetite are whole-body (systemic) effects of circulating mediators."
    ],
    "rationale": "For an internal organ, the classic signs show up as tenderness, guarding, and swelling of that organ. Each has a mechanism: permeability causes the edematous wall, and mediators plus pressure cause pain and loss of function. Fever, chills, a high WBC with bands, fatigue, and poor appetite are systemic because mediators have spread into the bloodstream. Sorting local from systemic findings tells the nurse whether the response is still contained.",
    "takeaway": "Local = cardinal signs at the organ (tenderness, guarding, edema); systemic = fever, WBC/bands, fatigue, anorexia.",
@@ -148,16 +155,25 @@
    ],
    "optionRationales": [
     "Correct. Food triggers cholecystokinin release and gallbladder contraction, which increases pain and inflammation; NPO rests the organ and prepares for anesthesia.",
-    "Any food makes the inflamed gallbladder contract and breaks the NPO order before surgery.",
+    "Incorrect. Any food makes the inflamed gallbladder contract and breaks the NPO order before surgery.",
     "Correct. The stress of inflammation raises glucose, and the client is NPO with metformin held, so glucose monitoring and correction insulin are needed.",
-    "Withholding analgesia \"so it won't mask symptoms\" is outdated; prescribed pain medication is given and the client is reassessed.",
-    "Oral diabetes drugs are held as prescribed while the client is NPO before surgery.",
+    "Incorrect. Withholding analgesia \"so it won't mask symptoms\" is outdated; prescribed pain medication is given and the client is reassessed.",
+    "Incorrect. Oral diabetes drugs are held as prescribed while the client is NPO before surgery.",
     "Correct. The client already shows systemic signs; rising T, HR, or RR would mean the inflammation is worsening."
    ],
    "rationale": "The preoperative plan combines resting the inflamed organ (NPO, because food causes gallbladder contraction), managing the effect of inflammation on a chronic condition (stress hyperglycemia in diabetes while NPO with metformin held), and watching the systemic signs already present. Pain is treated as prescribed rather than withheld.",
    "takeaway": "Before surgery for an inflamed organ: NPO to rest it, treat pain, manage glucose in diabetes, and trend the systemic signs.",
    "hintContent": "Link why NPO rests the gallbladder, how inflammation and NPO status affect glucose and diabetes medicines, and which vital signs show systemic spread.",
-   "hintStrategy": "Test each option against the orders and against the reason behind it; eliminate anything that feeds the gallbladder or is an outdated practice."
+   "hintStrategy": "Test each option against the orders and against the reason behind it; eliminate anything that feeds the gallbladder or is an outdated practice.",
+   "guide": [
+    "nursing-interventions|What does the nurse do before surgery?"
+   ],
+   "hl": [
+    "In cholecystitis, eating makes the gallbladder contract",
+    "Holding pain medicine “so it won’t mask symptoms” is outdated.",
+    "In clients with diabetes who are NPO, check glucose and hold oral diabetes drugs as prescribed.",
+    "Watch for worsening systemic signs"
+   ]
   },
   {
    "id": "m10c-005",
@@ -220,7 +236,7 @@
     "Incorrect. Checking the incisions is an important discharge assessment, but clean, dry, closed port sites show expected healing and need no action.",
     "Correct. A Western diet high in fast food promotes inflammation and conflicts with an anti-inflammatory, higher-fiber, lower-fat pattern; this knowledge gap needs teaching before discharge."
    ],
-   "rationale": "Evaluating outcomes means judging each finding. The falling CRP, normal WBC and bands, and normal vital signs show the inflammation is resolving, the incisions look healthy, and mild shoulder pain from the laparoscopy gas is expected. The remaining problem is the client's plan to eat fast food daily, a modifiable risk factor for inflammation, so diet teaching is the priority before discharge.",
+   "rationale": "Evaluating outcomes means judging each finding. The falling CRP, normal WBC and bands, and normal vital signs show the inflammation is resolving, and the port sites look healthy. The remaining problem is the client’s plan to eat fast food daily, a modifiable risk factor for inflammation, so diet teaching is the priority before discharge.",
    "takeaway": "A falling CRP and normalized WBC show recovery; an unhealthy diet plan is a teaching need.",
    "hintContent": "Recall how CRP and WBC/bands change as inflammation resolves, and which dietary pattern promotes inflammation.",
    "hintStrategy": "Mark each option as improving/expected or as a problem; the priority is the one that is still a problem.",
@@ -331,16 +347,24 @@
    ],
    "optionRationales": [
     "Correct. Black stools, epigastric burning, a falling hemoglobin, and orthostatic changes point to an NSAID-related upper GI bleed; the drugs are held and the provider notified.",
-    "Taking an NSAID with food or milk is preventive teaching; it does not address an active bleed.",
+    "Incorrect. Taking an NSAID with food or milk is preventive teaching; it does not address an active bleed.",
     "Correct. Orthostatic hypotension and dizziness from blood loss create a high fall risk.",
-    "Aspirin also blocks protective prostaglandins and impairs platelets, so it would worsen the bleeding.",
+    "Incorrect. Aspirin also blocks protective prostaglandins and impairs platelets, so it would worsen the bleeding.",
     "Correct. Trending hemoglobin and vital signs shows whether the bleeding and volume loss are continuing.",
-    "The ESR has been about the same for months, reflecting her chronic RA; the new weakness is explained by blood loss, not a flare."
+    "Incorrect. The ESR has been about the same for months, reflecting her chronic RA; the new weakness is explained by blood loss, not a flare."
    ],
    "rationale": "NSAIDs block prostaglandins everywhere, including those that protect the stomach lining, and taking two NSAIDs together doubles the risk. The drop in hemoglobin from 12.8 to 8.9 g/dL, tachycardia, and orthostatic hypotension show significant blood loss. The stable, mildly elevated ESR reflects her long-standing chronic inflammation and does not explain the acute change. Priorities are stopping the cause, preventing falls, and monitoring for ongoing bleeding.",
    "takeaway": "Black stools + falling Hgb + orthostatic changes on NSAIDs = GI bleed: hold, notify, prevent falls, monitor.",
    "hintContent": "Connect the protective role of prostaglandins, the meaning of the hemoglobin and vital-sign trends, and what a stable ESR in chronic RA represents.",
-   "hintStrategy": "Identify the acute problem from the trends first, then choose actions that stop the cause and keep the client safe."
+   "hintStrategy": "Identify the acute problem from the trends first, then choose actions that stop the cause and keep the client safe.",
+   "guide": [
+    "pharmacology|Common traps: look-alikes to tell apart",
+    "pharmacology|What are the risks of NSAIDs?"
+   ],
+   "hl": [
+    "Black, sticky stools on an NSAID mean a GI bleed. Hold and report.",
+    "Then the nurse prevents falls and trends hemoglobin, vital signs, and orthostatic BP as ordered."
+   ]
   },
   {
    "id": "m10c-008",
@@ -439,7 +463,14 @@
    "takeaway": "Atypical infection in older adults: compare with baseline to recognize it, but treat ABC problems like hypoxia first.",
    "hintContent": "Link atypical signs of infection in older adults, the systemic-sign cutoffs, and the ABC priority framework.",
    "hintStrategy": "Several options are appropriate; rank them with the ABC framework, using the most abnormal values in the exhibit.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How does infection look in older adults?"
+   ],
+   "hl": [
+    "Still treat ABC problems, like low oxygen, first.",
+    "infection often shows up as new confusion or a small rise from baseline, not a high fever."
+   ]
   },
   {
    "id": "m10c-009",
@@ -469,11 +500,11 @@
     5
    ],
    "optionRationales": [
-    "Beefy red, moist granulation tissue is the expected sign of healthy repair.",
+    "Incorrect. Beefy red, moist granulation tissue is the expected sign of healthy repair.",
     "Correct. Pale, gray, friable tissue is unhealthy and shows repair has stalled in that area.",
     "Correct. Thick, colored drainage is purulent exudate, suggesting infection.",
     "Correct. A persistent foul odor after cleansing suggests infection or dead tissue.",
-    "A normal temperature and WBC are not signs of stalled healing, but they also do not rule out a local wound infection.",
+    "Incorrect. A normal temperature and WBC are not signs of stalled healing, but they also do not rule out a local wound infection.",
     "Correct. Pain should decrease as repair progresses; a sharp rise suggests infection."
    ],
    "rationale": "In the reparative phase, the wound should show beefy red granulation, decreasing serous drainage, shrinking size, and lessening pain. Gray friable tissue, purulent drainage, persistent odor, and rising pain point to infection or impaired healing. Systemic markers can stay normal while a local infection develops, so local findings must be reported on their own.",
@@ -521,7 +552,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -648,7 +679,7 @@
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "alsoTests": [
@@ -746,7 +777,7 @@
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "alsoTests": [
@@ -799,10 +830,10 @@
    ],
    "optionRationales": [
     "Correct. Stomach acid irritating the stomach lining is an internal chemical agent.",
-    "Strep throat is caused by bacteria, a microorganism.",
+    "Incorrect. Strep throat is caused by bacteria, a microorganism.",
     "Correct. Cold is a physical agent.",
-    "Fungi are microorganisms, so a fungal rash is microbial inflammation.",
-    "Cellulitis is a bacterial skin infection; the scratch was only the entry point for the microorganism.",
+    "Incorrect. Fungi are microorganisms, so a fungal rash is microbial inflammation.",
+    "Incorrect. Cellulitis is a bacterial skin infection; the scratch was only the entry point for the microorganism.",
     "Correct. Radiation is a physical agent."
    ],
    "rationale": "Inflammation is triggered by microorganisms (bacteria, fungi, viruses, parasites), chemical agents (internal acids, external poisons), or physical agents (trauma, heat or cold, radiation). Gastritis from stomach acid is chemical, and frostbite and radiation skin changes are physical. Strep throat, a fungal rash, and cellulitis are caused by microorganisms.",
@@ -839,9 +870,9 @@
    "optionRationales": [
     "Correct. Elevation lowers capillary hydrostatic pressure and helps fluid drain back, reducing swelling.",
     "Correct. Cold causes vasoconstriction, limiting leakage and numbing pain; the barrier and time limit prevent cold injury.",
-    "Heat causes vasodilation and increases swelling in a fresh injury, and high heat during sleep risks burns.",
-    "Firm massage pushes fluid and can worsen the injury.",
-    "A tight wrap left on overnight can cut off circulation as swelling increases.",
+    "Incorrect. Heat causes vasodilation and increases swelling in a fresh injury, and high heat during sleep risks burns.",
+    "Incorrect. Firm massage pushes fluid and can worsen the injury.",
+    "Incorrect. A tight wrap left on overnight can cut off circulation as swelling increases.",
     "Correct. Swelling can compress vessels and nerves; checking circulation and sensation below the injury detects this early."
    ],
    "rationale": "The redness and warmth come from vasodilation, and the swelling from increased permeability and hydrostatic pressure. Cold and elevation work directly against these mechanisms in the first 24–48 hours, and neurovascular checks catch the danger of swelling compressing vessels. Heat, massage, and tight overnight wraps increase swelling or cause harm.",
@@ -855,7 +886,7 @@
    "ref": "Module 10 · Inflammation · Stages of Inflammation",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "alsoTests": [
@@ -876,17 +907,25 @@
     4
    ],
    "optionRationales": [
-    "Serosanguineous drainage that is decreasing is expected early healing.",
+    "Incorrect. Serosanguineous drainage that is decreasing is expected early healing.",
     "Correct. Thick, colored, foul drainage is purulent exudate, suggesting infection.",
     "Correct. A sudden increase in bright red drainage suggests bleeding and needs a prompt report.",
-    "A narrow band of pink at the edges is expected local inflammation during healing.",
+    "Incorrect. A narrow band of pink at the edges is expected local inflammation during healing.",
     "Correct. Cloudy drainage with spreading redness suggests a spreading infection.",
-    "Scant serous drainage is expected and reflects normal exudate."
+    "Incorrect. Scant serous drainage is expected and reflects normal exudate."
    ],
    "rationale": "Exudate is expected in Stage 2 and should move from sanguineous to serosanguineous to serous while decreasing. A narrow pink edge along a closed incision is normal local inflammation. Purulent drainage, sudden bright red bleeding, and redness spreading beyond the incision are departures from the expected pattern and must be reported.",
    "takeaway": "Decreasing serous/serosanguineous drainage and narrow pink edges are expected; purulent, bright red, or spreading findings are reported.",
    "hintContent": "Recall the exudate types and the healthy drainage trend, plus what normal inflammation at an incision looks like.",
-   "hintStrategy": "Classify each finding as expected healing or a warning sign using type, trend, and spread."
+   "hintStrategy": "Classify each finding as expected healing or a warning sign using type, trend, and spread.",
+   "guide": [
+    "stages|How do I read drainage trends?"
+   ],
+   "hl": [
+    "thick, yellow-green, foul drainage (likely infection).",
+    "a sudden rise in bright red drainage soaking the dressing (possible bleeding).",
+    "cloudy drainage with redness spreading past the incision (spreading infection)."
+   ]
   },
   {
    "id": "m10c-033",
@@ -918,9 +957,9 @@
    "optionRationales": [
     "Correct. Persistent fatigue is a common whole-body effect of chronic inflammation and is one of the interview questions on the assessment slide.",
     "Correct. Months of poor appetite reflect ongoing inflammation and reduce the nutrients needed for repair.",
-    "A sudden high fever with rigors suggests a new acute process, such as an infection, that needs prompt reporting.",
+    "Incorrect. A sudden high fever with rigors suggests a new acute process, such as an infection, that needs prompt reporting.",
     "Correct. Gradual weight loss reflects the long-term effects of chronic inflammation on appetite and nutrient use.",
-    "Resolution within days fits acute, not chronic, inflammation.",
+    "Incorrect. Resolution within days fits acute, not chronic, inflammation.",
     "Correct. Persisting and flaring over years is the pattern of chronic inflammation."
    ],
    "rationale": "Chronic inflammation lasts months to years, and circulating mediators cause fatigue, loss of appetite, and weight loss. Asking about fatigue and appetite is part of the inflammation-focused interview. A sudden high fever with rigors or resolution within days points to an acute process instead.",
@@ -956,9 +995,9 @@
    "optionRationales": [
     "Correct. Pediatric doses are calculated by weight in kilograms.",
     "Correct. Child life support and play therapy help children cope with procedures.",
-    "Aspirin is avoided in children because of the risk of Reye syndrome with viral illness; other antipyretics are used as prescribed.",
+    "Incorrect. Aspirin is avoided in children because of the risk of Reye syndrome with viral illness; other antipyretics are used as prescribed.",
     "Correct. Children lose fluid quickly and have immature kidneys, so output is an early measure of fluid balance.",
-    "Noninvasive imaging is preferred for children when it can answer the question."
+    "Incorrect. Noninvasive imaging is preferred for children when it can answer the question."
    ],
    "rationale": "Pediatric care considerations on the slides include child life support, play therapy, and noninvasive imaging. Children's smaller fluid volume and immature kidneys make output monitoring important, and doses are weight-based. Aspirin is avoided in children because of Reye syndrome.",
    "takeaway": "Pediatric inflammation care: weight-based dosing, play/child life, output monitoring, noninvasive imaging, no aspirin.",
@@ -971,7 +1010,7 @@
    "ref": "Module 10 · Inflammation · Lifespan Considerations",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "alsoTests": [
@@ -996,14 +1035,21 @@
     "Correct. New confusion is often the first sign of infection in older adults.",
     "Correct. Although below the usual fever cutoff, this is more than 1 °C above the client's baseline, which is significant in an older adult.",
     "Correct. A sudden drop in appetite is an atypical sign of infection in older adults.",
-    "Mild pain with movement is expected on postoperative day 3.",
-    "Orientation unchanged from admission is reassuring.",
-    "Serosanguineous drainage that is decreasing is the expected exudate pattern after surgery."
+    "Incorrect. Mild pain with movement is expected on postoperative day 3.",
+    "Incorrect. Orientation unchanged from admission is reassuring.",
+    "Incorrect. Serosanguineous drainage that is decreasing is the expected exudate pattern after surgery."
    ],
    "rationale": "Older adults have a blunted fever response, so findings are compared with the client's own baseline. A rise of about 1 °C over baseline, new confusion, and poor appetite can signal infection. Decreasing serosanguineous drainage and mild pain fit normal healing.",
    "takeaway": "In older adults, compare with baseline: new confusion, poor appetite, or a small temperature rise can mean infection.",
    "hintContent": "Link atypical infection signs in older adults with expected postoperative healing findings and drainage patterns.",
-   "hintStrategy": "Compare each finding with the client's own baseline and with what normal healing looks like on day 3."
+   "hintStrategy": "Compare each finding with the client's own baseline and with what normal healing looks like on day 3.",
+   "guide": [
+    "lifespan|How does infection look in older adults?"
+   ],
+   "hl": [
+    "new confusion, falls, weakness, poor appetite, or a small temperature rise above the client’s own baseline.",
+    "A rise of about 1.1 °C (2 °F) above baseline can matter."
+   ]
   },
   {
    "id": "m10c-036",
@@ -1032,17 +1078,24 @@
     4
    ],
    "optionRationales": [
-    "Tenderness over the pancreas is a local finding.",
+    "Incorrect. Tenderness over the pancreas is a local finding.",
     "Correct. A temperature below 36 °C (96.8 °F) is a systemic sign, just as a high fever is.",
-    "A heart rate of exactly 90/min does not exceed the cutoff of more than 90/min.",
+    "Incorrect. A heart rate of exactly 90/min does not exceed the cutoff of more than 90/min.",
     "Correct. A respiratory rate above 20/min is a systemic sign.",
     "Correct. A WBC above 12,000/mm³ is a systemic sign.",
-    "Guarding protects the inflamed organ and is a local finding."
+    "Incorrect. Guarding protects the inflamed organ and is a local finding."
    ],
-   "rationale": "The course lists systemic signs as T >38.5 °C or <36 °C, HR >90, RR >20, and WBC >12,000 or increased bands. Tenderness and guarding are local signs at the pancreas. A low temperature counts as much as a high one, and a value exactly at a 'more than' cutoff, such as HR 90, does not meet it.",
+   "rationale": "The course lists systemic signs as a temperature above 38.5 °C or below 36 °C, HR above 90, RR above 20, and WBC above 12,000 or increased bands. Tenderness and guarding are local signs at the pancreas. A low temperature counts as much as a high one, and a value exactly at a “more than” cutoff, such as HR 90, does not meet it.",
    "takeaway": "Systemic cutoffs: T >38.5 °C or <36 °C, HR >90, RR >20, WBC >12,000 or ↑ bands; check both directions and the exact cutoff.",
    "hintContent": "Recall the four systemic-sign cutoffs and the difference between local and systemic findings.",
-   "hintStrategy": "Check each numeric value against its cutoff in both directions and note where the cutoff requires 'more than'; treat organ tenderness and guarding as local."
+   "hintStrategy": "Check each numeric value against its cutoff in both directions and note where the cutoff requires 'more than'; treat organ tenderness and guarding as local.",
+   "guide": [
+    "inflammation-overview|Is it local or whole-body?"
+   ],
+   "hl": [
+    "temperature above 38.5 °C (101.3 °F) or below 36 °C (96.8 °F); HR over 90; RR over 20; WBC over 12,000/mm³ or more bands",
+    "HR exactly 90 or RR exactly 20 does not meet the cutoff."
+   ]
   },
   {
    "id": "m10c-037",
@@ -1175,7 +1228,14 @@
    "takeaway": "Redness/warmth and WBC adhesion = Stage 1; serous fluid = Stage 2; granulation = Stage 3.",
    "hintContent": "Link the cardinal signs to the vascular stage and recall what each stage looks like at the wound.",
    "hintStrategy": "Assign each option to a stage, then choose the one in the reparative phase.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stages|How does a scar form?",
+    "stages|What are the three stages?"
+   ],
+   "hl": [
+    "Granulation tissue grows in: fragile, beefy red to pink, moist, bumpy, full of new capillaries."
+   ]
   },
   {
    "id": "m10c-041",
@@ -1204,11 +1264,11 @@
    ],
    "optionRationales": [
     "Correct. Mast cells release histamine within seconds, causing local vasodilation, leak, and itching.",
-    "Leukotrienes attract neutrophils and macrophages to the site.",
-    "Prostaglandins cause fever and aches.",
+    "Incorrect. Leukotrienes attract neutrophils and macrophages to the site.",
+    "Incorrect. Prostaglandins cause fever and aches.",
     "Correct. Heparin, released with histamine, prevents clotting and keeps blood flowing to the site.",
-    "Findings relieved by an NSAID are driven by prostaglandins.",
-    "Throbbing pain with swelling at an injury is the signature of bradykinin (with prostaglandins), which dilates vessels, increases leak, and stimulates pain nerves."
+    "Incorrect. Findings relieved by an NSAID are driven by prostaglandins.",
+    "Incorrect. Throbbing pain with swelling at an injury is the signature of bradykinin (with prostaglandins), which dilates vessels, increases leak, and stimulates pain nerves."
    ],
    "rationale": "Histamine and heparin are released from mast cells: histamine increases blood flow and permeability and causes itching and hives, and heparin prevents clotting. Other findings point to other mediators: leukotrienes recruit WBCs, prostaglandins cause fever and NSAID-responsive pain, and bradykinin causes the throbbing pain of a fresh injury.",
    "takeaway": "Histamine = itch, hives, leak; heparin = no clotting; bradykinin = throbbing pain; leukotrienes = WBC recruitment; prostaglandins = fever and NSAID-relieved pain.",
@@ -1247,7 +1307,15 @@
    "takeaway": "Child with chronic gut inflammation and poor growth: dietitian referral and growth monitoring.",
    "hintContent": "Connect the effect of chronic gut inflammation on growth with the collaborative team and adolescent care.",
    "hintStrategy": "Consider what slows growth in chronic gut inflammation and which team member addresses it, while keeping adolescent safety and privacy in mind.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How do children's gut and immunity differ?"
+   ],
+   "hl": [
+    "Refer to a dietitian for high-calorie, nutrient-dense meals.",
+    "Avoid aspirin and NSAIDs such as ibuprofen for joint pain",
+    "Ask teens privately about body image, school, and friends."
+   ]
   },
   {
    "id": "m10c-043",
@@ -1290,7 +1358,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -1324,7 +1392,7 @@
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "alsoTests": [

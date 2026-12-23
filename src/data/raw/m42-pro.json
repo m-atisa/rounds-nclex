@@ -463,7 +463,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "Then notify the provider, chart the facts, and file an event report."
+   ]
   },
   {
    "id": "m42-pro-002",
@@ -659,7 +667,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What is accountability?",
+    "accountability-foundations|Who sets the rules and standards?"
+   ],
+   "hl": [
+    "Witness a signature or a drug waste only if you saw it happen.",
+    "Refuse to co-sign, since that is falsification and a diversion risk."
+   ]
   },
   {
    "id": "m42-pro-008",
@@ -760,7 +776,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "Stop her from giving care and tell the charge nurse or supervisor right away.",
+    "Friendship does not outweigh client safety."
+   ]
   },
   {
    "id": "m42-pro-011",
@@ -791,7 +814,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "She does the check now, charts the real time, and tells the charge nurse."
+   ]
   },
   {
    "id": "m42-pro-012",
@@ -892,7 +921,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-foundations|What is top-of-license practice?"
+   ],
+   "hl": [
+    "A safe discharge means the client can show the skills needed at home."
+   ]
   },
   {
    "id": "m42-pro-015",
@@ -958,7 +993,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What if the client says “I’m fine”?"
+   ],
+   "hl": [
+    "When words and cues don’t match, believe the whole picture, finish the assessment, and keep working on the problem.",
+    "Finish the assessment: pain scale, nonverbal signs, vital signs, and fears."
+   ]
   },
   {
    "id": "m42-pro-017",
@@ -1059,7 +1101,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What can you delegate or assign?"
+   ],
+   "hl": [
+    "The LPN answers for doing the task properly.",
+    "The RN keeps overall accountability for outcomes, proper delegation, clear directions, and supervising and evaluating the care."
+   ]
   },
   {
    "id": "m42-pro-020",
@@ -1186,7 +1235,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "accountability-practice|What if an order seems unsafe?"
+   ],
+   "hl": [
+    "IV push potassium can cause fatal dysrhythmias.",
+    "If it stays unsafe, hold it and tell the prescriber.",
+    "So if a prescriber refuses to change an unsafe order, refuse to carry it out."
+   ]
   },
   {
    "id": "m42-pro-024",
@@ -1385,7 +1442,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -1845,10 +1902,17 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "competence|How do critical thinking and EI work?"
+   ],
+   "hl": [
+    "Hold the dose, assess, and call the provider.",
+    "Giving a 0900 blood pressure pill without checking a BP of 88/52 is task completion, not thinking."
+   ]
   },
   {
    "id": "m42-pro-043",

@@ -127,13 +127,14 @@
       "A cast or bulky bandage anywhere on the limb.",
       "Lymph nodes removed from the armpit on that side, as after breast cancer surgery (or from the hip area, for a leg). Squeezing can worsen swelling (lymphedema).",
       "An IV infusing in that limb. The cuff stops the infusion and can damage the vein.",
-      "An AV fistula for dialysis. Pressure can clot it and ruin the client's dialysis access."
+      "An AV fistula for dialysis. Pressure can clot it and ruin the client's dialysis access.",
+      "A recent artery puncture, such as a heart catheterization through that wrist. Pressure can restart bleeding."
      ],
      "example": "A client has casts on both forearms and a PICC line in the right upper arm. Both arms are out, so you use the thigh. Use a correctly sized thigh cuff, client prone or supine with the knee slightly bent. Listen over the popliteal artery. Chart “BP taken on thigh,” since the systolic will likely read higher."
     },
     {
      "heading": "How do you hear a blood pressure?",
-     "keyIdea": "In adults, the first tap (phase I) is the systolic and the silence (phase V) is the diastolic.",
+     "keyIdea": "The first tap (phase I) is the systolic and the silence (phase V) is the diastolic.",
      "source": "Perfusion slides 11, 31, 37",
      "body": "<p>There are two ways to measure BP.</p><p><b>Direct (invasive):</b> a catheter sits in the brachial, radial, or femoral artery. It shows every beat on a monitor. It is used for critically ill clients.</p><p><b>Indirect (noninvasive):</b> a cuff goes around the limb. You either listen for Korotkoff sounds (auscultatory method) or feel for the pulse to return (palpatory method).</p><p>A cuff pumped above systolic squeezes the artery shut, so you hear nothing. As air leaks out, the first spurt of blood under the cuff makes the first tap. That is the systolic. The sounds then change through five phases until blood flows smoothly and the sounds stop.</p>",
      "table": {
@@ -162,16 +163,16 @@
        [
         "IV",
         "Sounds become muffled and softer",
-        "Diastolic in children (and in adults whose sounds go on to near zero)"
+        "Diastolic only when sounds go on to near zero, at any age"
        ],
        [
         "V",
         "Sounds disappear (silence)",
-        "Diastolic in adults"
+        "Diastolic in adults and children"
        ]
       ]
      },
-     "example": "In an adult, you hear the first tap at 134, muffling at 86, and silence at 80. You record 134/80. In a child, your course uses muffling (phase IV) as the diastolic. Current AAP and AHA guidelines use phase V in children too, and save phase IV for sounds that go on to near zero. Follow your course and facility."
+     "example": "In an adult, you hear the first tap at 134, muffling at 86, and silence at 80. You record 134/80. In a child, do the same: current AAP and AHA guidelines use silence (phase V). Use muffling (phase IV) only if sounds go on to near zero. Your slides list phase IV for all children; that is the older rule."
     },
     {
      "heading": "How do you avoid the auscultatory gap?",
@@ -288,7 +289,7 @@
        ],
        [
         "Phase IV vs. phase V",
-        "Adults: diastolic is phase V (silence). Children (per your course): phase IV (muffling)."
+        "Diastolic is phase V (silence) in adults and children. Use phase IV (muffling) only if sounds never stop. Slides give phase IV for children (older rule)."
        ],
        [
         "First sound vs. sound after a gap",
@@ -349,8 +350,8 @@
      "text": "A cuff that is too small squeezes too hard and reads falsely high. A cuff that is too large reads falsely low."
     },
     {
-     "name": "Adults: I over V",
-     "text": "Adult BP = Korotkoff phase I (first tap) over phase V (silence). Children (per your course): phase I over phase IV (muffling)."
+     "name": "First tap over silence: I over V",
+     "text": "BP = Korotkoff phase I (first tap) over phase V (silence), in adults and children. Use phase IV (muffling) only if sounds go on to near zero."
     }
    ],
    "pearls": [
@@ -653,13 +654,16 @@
      "source": "Perfusion slides 24–25 (JVD named); cause and measurement added for the NCLEX",
      "body": "<p>The jugular veins drain straight into the right side of the heart. If the right side can't keep up, blood backs up into these veins and they bulge. Causes include right-sided heart failure and fluid overload.</p><p>To check, raise the head of the bed to 30–45° and look at the neck in good light. Normally the veins are flat. JVD is a visibly full vein, or a pulse seen high above the sternal angle. The sternal angle is the bump near the top of the breastbone. More than about 3–4 cm above it is abnormal.</p>",
      "analogy": "Picture the right heart as a sink drain. If the drain is slow, water backs up into the sink. JVD is blood backing up into the neck veins.",
-     "example": "At 45°, a client's neck vein pulse is 7 cm above the sternal angle. Both ankles have 2+ pitting edema. JVD plus swollen feet means fluid is backing up into the body. This fits right-sided heart failure with fluid overload. Dehydration would make the neck veins flat."
+     "example": "At 45°, a client's neck vein pulse is 7 cm above the sternal angle. Both ankles have 2+ pitting edema. JVD plus swollen feet means fluid is backing up into the body. This fits right-sided heart failure with fluid overload. Dehydration would make the neck veins flat.",
+     "bullets": [
+      "<b>New JVD with crackles or falling oxygen:</b> raise the head of the bed higher first, then notify the provider. Expect to slow or stop IV fluids. Lying flat makes breathing worse."
+     ]
     },
     {
      "heading": "How do you assess a pulse?",
      "keyIdea": "The pulse is the wave of blood from each left-ventricle squeeze; feel it with fingertips, or use a Doppler.",
      "source": "Perfusion slides 14, 28–29",
-     "body": "<p>The pulse is the wave of blood made when the left ventricle contracts. It represents the stroke volume pushed out. In a healthy person, each heartbeat makes one pulse you can feel.</p><p>Assess it by palpation or auscultation. Palpate with your fingertips, not your thumb, which has its own pulse. For hard-to-assess pulses, use a Doppler ultrasound stethoscope.</p><p>Medicines, physical activity, and position (lying, sitting, standing) all change the pulse. Compare with baseline data on the client's normal heart rate. If the client just walked, let them rest and recount. If the rhythm is irregular, count for a <b>full 60 seconds</b>.</p><p>The nine pulse sites, head to foot:</p>",
+     "body": "<p>The pulse is the wave of blood made when the left ventricle contracts. It represents the stroke volume pushed out. In a healthy person, each heartbeat makes one pulse you can feel.</p><p>Assess it by palpation or auscultation. Palpate with your fingertips, not your thumb, which has its own pulse. For hard-to-assess pulses, use a Doppler ultrasound stethoscope. In an unresponsive adult, check the carotid on one side only. It stays strong longest because it is close to the heart.</p><p>Medicines, physical activity, and position (lying, sitting, standing) all change the pulse. Compare with baseline data on the client's normal heart rate. If the client just walked, let them rest and recount. If the rhythm is irregular, count for a <b>full 60 seconds</b>.</p><p>The nine pulse sites, head to foot:</p>",
      "bullets": [
       "Temporal",
       "Carotid",
@@ -797,6 +801,10 @@
        [
         "Fast pulse after activity vs. tachycardia",
         "Let the client rest and recount before reporting."
+       ],
+       [
+        "Poor artery flow vs. a clot in a leg vein",
+        "Artery: cool, pale, sparse hair, weak pulse. Vein clot: warm, red, swollen calf."
        ]
       ]
      }
@@ -1037,6 +1045,41 @@
      }
     },
     {
+     "heading": "Which artery, which stroke signs?",
+     "keyIdea": "The blocked artery decides the signs, the aphasia type decides how you talk with the client, and a TIA is a warning.",
+     "body": "<p>Each brain artery feeds its own area. <b>Contralateral</b> means the side of the body opposite the stroke. <b>Ipsilateral</b> means the same side.</p><p>A <b>transient ischemic attack (TIA)</b> causes stroke signs that go away, often within minutes. It is still an emergency. About one third of people who have one go on to have a full stroke within a year if they are not treated. The risk is highest in the first 2 days.</p>",
+     "table": {
+      "caption": "Artery blocked and what you see",
+      "headers": [
+       "Artery",
+       "Expected signs"
+      ],
+      "rows": [
+       [
+        "Middle cerebral (most common)",
+        "Opposite face and arm weakness and numbness; loss of the same half of vision in both eyes (homonymous hemianopia); aphasia if the dominant side; may be drowsy or in a coma"
+       ],
+       [
+        "Anterior cerebral",
+        "Opposite leg weakness; trouble starting actions or making decisions (abulia); urinary incontinence"
+       ],
+       [
+        "Vertebral",
+        "Same-side face numbness, poor balance (ataxia), trouble swallowing"
+       ]
+      ]
+     },
+     "bullets": [
+      "<b>Receptive (Wernicke) aphasia:</b> cannot understand spoken or written words. Speech is smooth but makes no sense. Use gestures and pictures.",
+      "<b>Expressive (Broca) aphasia:</b> understands, but speaks in short, hard-won phrases. Give time and use yes-or-no questions.",
+      "<b>Global aphasia:</b> loses both. <b>Dysarthria:</b> words make sense but are slurred from weak muscles.",
+      "<b>Trouble starting actions:</b> use a set toileting schedule and simple, one-step prompts. Avoid open-ended choices.",
+      "<b>TIA:</b> needs evaluation right away, even when the signs are gone.",
+      "<b>High pressure in the skull:</b> keep the head of the bed at 30 degrees and the head in a straight line. Limit each suction pass to 10 seconds (the general limit is 15 seconds)."
+     ],
+     "source": "NUR 111 final practice test (stroke items); aphasia care added for the NCLEX"
+    },
+    {
      "heading": "B.E., Part 1: collapse at home",
      "keyIdea": "Sudden one-sided symptoms mean stroke until proven otherwise; ask when he was last known well.",
      "source": "Perfusion Case Study Part 1, slide 21; stroke care steps added for the NCLEX",
@@ -1104,7 +1147,65 @@
        ]
       ]
      },
-     "example": "A 72-year-old with heart failure ran out of his diuretic and ate salty ham and canned soup. He has slept in a recliner for 3 nights. SpO₂ is 89%, crackles reach mid-lung, and edema is 3+ to the knees. Sit him in high Fowler's with legs down. Give oxygen and the IV diuretic as prescribed. Keep strict I&O, daily weights, and sodium and fluid limits. No fluid boluses, even with a fast heart rate. His priority problem is impaired gas exchange."
+     "example": "A 72-year-old with heart failure ran out of his diuretic and ate salty ham and canned soup. He has slept in a recliner for 3 nights. SpO₂ is 89%, crackles reach mid-lung, and edema is 3+ to the knees. Sit him in high Fowler's with legs down. Give oxygen and the IV diuretic as prescribed. Keep strict I&O, daily weights, and sodium and fluid limits. No fluid boluses, even with a fast heart rate. His priority problem is impaired gas exchange.",
+     "bullets": [
+      "<b>Two ways to get heart failure:</b> the heart works too hard for too long (high BP, a narrowed valve, chronic anemia, heart defects from birth), or the muscle itself is damaged (cardiomyopathy, rheumatic fever, heart attack).",
+      "<b>Is treatment working?</b> Weight falls, crackles shrink, oxygen level rises, and the client can rest lower in bed. A faster pulse or new confusion after a large diuresis is not improvement: report it."
+     ]
+    },
+    {
+     "heading": "Angina, heart attack, and complications after",
+     "keyIdea": "Chest pain at rest, more often, or lasting longer is unstable; after a heart attack, the day and the sign point to the complication.",
+     "body": "<p><b>Angina</b> is chest pain from too little blood to the heart muscle. The muscle is not yet dead. In a <b>heart attack (myocardial infarction, MI)</b>, heart muscle dies. Dead muscle is weak for days before a firm scar forms, so new problems can appear.</p>",
+     "table": {
+      "caption": "Angina types and complications after a heart attack",
+      "headers": [
+       "Problem",
+       "Clue"
+      ],
+      "rows": [
+       [
+        "Stable angina",
+        "Comes with effort; eases with rest or nitroglycerin. Cause: fixed plaque."
+       ],
+       [
+        "Unstable angina",
+        "Occurs at rest, more often, or lasts longer. Emergency: high risk of a heart attack."
+       ],
+       [
+        "Variant (Prinzmetal) angina",
+        "Occurs at rest, often at night; exercise may be fine. Cause: spasm of a coronary artery."
+       ],
+       [
+        "Silent ischemia",
+        "Low blood flow without pain."
+       ],
+       [
+        "Pericarditis, about day 2 to 3",
+        "Sharp pain, worse with a deep breath; friction rub."
+       ],
+       [
+        "Heart muscle rupture, often day 4 to 7 (can be day 1 to 10)",
+        "Sudden low BP, bulging neck veins, short breath. Get help now."
+       ],
+       [
+        "Papillary muscle damage",
+        "New loud murmur, often with sudden fluid in the lungs."
+       ],
+       [
+        "Ventricular aneurysm",
+        "Thin wall bulges; blood pools and clots. Check neuro status and peripheral pulses for a traveling clot."
+       ],
+       [
+        "Dressler syndrome, days to weeks or months later",
+        "Immune reaction with fever and fluid around the heart."
+       ]
+      ]
+     },
+     "bullets": [
+      "<b>See first:</b> new or changing pain, pain at rest, or sudden low BP. Predictable pain that eases with rest can wait."
+     ],
+     "source": "NUR 111 final practice test (heart attack and angina items)"
     },
     {
      "heading": "B.E., Part 2 (hour 36): fluid overload",
@@ -1160,6 +1261,51 @@
      "source": "Added for the NCLEX — not in course materials",
      "body": "<p>When blood volume falls, as with bleeding after surgery, the body <b>compensates</b>. The heart speeds up. Skin vessels tighten, so skin turns cool, pale, and moist. The kidneys hold water, so urine drops. Diastolic stays up while systolic starts to fall, so the pulse pressure narrows. Less blood to the brain causes restlessness or confusion. The systolic may still look “normal,” but the client is in trouble.</p>",
      "example": "Eight hours after abdominal surgery, a client is restless and keeps asking the time. Skin is cool, pale, and moist. HR is 118 (was 84). BP is 104/88, a pulse pressure of 16. Urine is 60 mL in 3 hours. The dressing is dry, but bleeding can be internal. Report now. A low-grade temperature, pain at 4/10, SpO₂ 96%, and hypoactive bowel sounds are expected after surgery."
+    },
+    {
+     "heading": "What are the types of shock?",
+     "keyIdea": "Shock means tissues get too little oxygen; ask whether the problem is the volume, the pump, the vessels, or a blockage.",
+     "body": "<p>All shock can cause low BP, confusion, and low urine output. The skin, pulse, and neck veins help you tell the types apart.</p><p>At first the body <b>compensates</b>: the heart speeds up and BP still looks normal. When this <b>fails</b>, BP drops, the pulse and breathing climb higher, urine nearly stops, and the client becomes confused.</p>",
+     "table": {
+      "caption": "Shock types and how to tell them apart",
+      "headers": [
+       "Type",
+       "Cause",
+       "Clues"
+      ],
+      "rows": [
+       [
+        "Hypovolemic (volume)",
+        "Bleeding, dehydration, burns",
+        "Fast pulse, cool skin, flat neck veins, clear lungs"
+       ],
+       [
+        "Cardiogenic (pump)",
+        "Heart attack, severe heart failure",
+        "Fast pulse, cool skin, bulging neck veins, crackles"
+       ],
+       [
+        "Obstructive (blockage)",
+        "Massive pulmonary embolism, tension pneumothorax, pericardial tamponade",
+        "Blood cannot fill or leave the heart; often bulging neck veins"
+       ],
+       [
+        "Distributive (vessels too wide)",
+        "Sepsis, anaphylaxis, spinal cord injury",
+        "Often warm, flushed skin early"
+       ],
+       [
+        "Neurogenic (a distributive type)",
+        "Spinal cord injury",
+        "Low BP with a slow pulse and warm, pink skin"
+       ]
+      ]
+     },
+     "bullets": [
+      "<b>Pump or volume?</b> Crackles and bulging neck veins mean the pump failed. Flat neck veins and clear lungs mean low volume.",
+      "<b>Failing compensation:</b> low BP, confusion, and urine under 30 mL/hr. Get help now."
+     ],
+     "source": "NUR 111 final practice test (shock items)"
     },
     {
      "heading": "Common traps in perfusion emergencies",
@@ -1420,7 +1566,8 @@
       "<b>Keep BMI below 25.</b> Extra weight makes the heart work harder. It is linked to high BP, high cholesterol, and diabetes.",
       "<b>Move every day.</b> Exercise strengthens the heart, lowers BP, and helps weight and stress.",
       "<b>Limit alcohol:</b> none, or small amounts. Alcohol raises BP and is not a healthy way to relax.",
-      "<b>Reduce stress</b> with exercise, relaxation, biofeedback, therapeutic touch, yoga, or meditation. Stress hormones raise heart rate and BP."
+      "<b>Reduce stress</b> with exercise, relaxation, biofeedback, therapeutic touch, yoga, or meditation. Stress hormones raise heart rate and BP.",
+      "<b>Pills do not replace habits.</b> A client who starts a statin or BP medicine still needs the diet and daily activity."
      ],
      "analogy": "Think of arteries as old pipes. Smoking scratches the inside. A salty, fatty diet adds gunk that sticks to the scratches. High pressure hammers the walls daily. Lifestyle changes stop the scratching, cut the gunk, and lower the pressure.",
      "example": "A 52-year-old with new high BP smokes and has a BMI of 31. You teach all six changes, plus: keep taking BP pills even when you feel fine. Later the client says, “My goal is a BMI under 30,” or “I'll cut down to a few cigarettes.” Both need more teaching. “A couple of drinks at night to relax” also needs correction."
@@ -1491,7 +1638,10 @@
      "check": {
       "q": "A client with severe arthritis in both knees needs a stress test. Which type?",
       "a": "A chemical stress test. A medicine makes the heart work harder when the client can't exercise enough."
-     }
+     },
+     "bullets": [
+      "<b>No chest pain does not prove the heart is safe.</b> Silent ischemia is low blood flow without pain. It is common in clients with diabetes because nerve damage hides pain. Teach them to report new tiredness or shortness of breath and to keep screening visits."
+     ]
     },
     {
      "heading": "How do you keep blood moving in bed?",
@@ -1512,7 +1662,12 @@
      "keyIdea": "Track I&O and weights, check compression devices, and delegate only routine tasks on stable clients.",
      "source": "Perfusion slide 34; delegation added for the NCLEX",
      "body": "<p><b>Intake and output.</b> Track what goes in and comes out. Falling urine output can be an early sign of poor kidney perfusion. More urine after a diuretic is expected.</p><p><b>Daily weights</b> best show fluid gain or loss. Same scale, same time (before breakfast), similar clothing. The nurse also watches cardiac monitors and pressure support devices for trends.</p><p><b>Compression devices.</b> Check the size and apply them smooth, with no wrinkles or rolled tops. Check skin, color, warmth, and pulses. If a device is hurting circulation, remove or loosen it first, then reassess.</p><p><b>Delegation.</b> A UAP can do routine tasks for stable clients: vital signs, weights, I&O. The nurse keeps judgment: new symptoms, evaluation, and teaching.</p>",
-     "example": "Which tasks go to the UAP? The daily weight of a stable heart failure client: yes. Checking the toes of a client with new numbness in one foot: no, that is a new symptom. Deciding if leg pain improved after a PRN analgesic: no, that is evaluation. Teaching home BP monitoring: no, that is teaching."
+     "example": "Which tasks go to the UAP? The daily weight of a stable heart failure client: yes. Checking the toes of a client with new numbness in one foot: no, that is a new symptom. Deciding if leg pain improved after a PRN analgesic: no, that is evaluation. Teaching home BP monitoring: no, that is teaching.",
+     "bullets": [
+      "<b>Report urine under 30 mL/hr.</b> It can mean the kidneys are not getting enough blood.",
+      "<b>Too much fluid removed:</b> BP drops with dizziness on standing, and creatinine rises. Report both.",
+      "<b>Heart failure with swelling:</b> give the prescribed diuretic even with a fast pulse, spread the fluid allowance over the day, and offer mouth care. Avoid salty broth and raising the legs above the heart."
+     ]
     },
     {
      "heading": "How do you support feelings and start CPR?",
@@ -1542,7 +1697,8 @@
       "Stress reduction",
       "Drinking more water and less alcohol",
       "Compression stockings as needed",
-      "Chelation therapy. If used, watch for low calcium (tingling, cramps) and kidney injury."
+      "Chelation therapy. If used, watch for low calcium (tingling, cramps) and kidney injury.",
+      "<b>Needs an order or referral:</b> medicines, surgery, and cardiac rehab. <b>Nurse can start alone:</b> teaching, ankle pumps, intake and output, emotional support, and CPR."
      ],
      "example": "A 66-year-old is going home after heart surgery. You explain cardiac rehab: supervised exercise plus education and counseling. You ask the client to review any herbal or nutritional supplements with the provider first. Clients often don't call supplements “medicine,” and some interact with prescribed drugs. So always ask."
     },
@@ -1764,13 +1920,17 @@
      "check": {
       "q": "A 3-year-old with an unrepaired cyanotic heart defect has had vomiting and diarrhea for 2 days. Hct is 62% (normal 31–41%). What does this mean, and what is the danger?",
       "a": "Polycythemia from chronic low oxygen. Dehydration thickens the blood further and raises the risk of a brain clot (stroke). The child needs prompt fluids, I&O, and neuro checks."
-     }
+     },
+     "bullets": [
+      "<b>Child with cyanotic heart disease who is sick:</b> do not restrict fluids unless prescribed. Offer sips often, give IV fluids as prescribed, track intake and output, and report new weakness, seizure, or a change in alertness.",
+      "<b>Breathe first, then compress:</b> if the heart rate stays under 60 with poor perfusion even with good ventilation and oxygen, start chest compressions."
+     ]
     },
     {
      "heading": "Checking a child's pulse and BP",
      "keyIdea": "Count calm things first, painful things last, and remember thigh BP runs higher after age 1.",
      "source": "Perfusion slides 36–37; vital-sign order added for the NCLEX",
-     "body": "<p><b>Pulse.</b> In infants and young children, use the <b>apical pulse</b>. Preschoolers and older children can have a peripheral or apical pulse. Count the pulse <b>before other procedures</b>, so discomfort doesn't falsely raise the rate. If taken during distress, recheck when calm.</p><p><b>BP.</b> Measure BP in all children over 3, and in younger children with certain medical conditions. Take it before other procedures too. In infants, if you can't hear it with a stethoscope or Doppler, use palpation. Under age 1, arm and thigh pressures are <b>equal</b>. In older children, thigh pressure is about <b>10 mm Hg higher</b> than arm.</p><p>Per your course, a child's diastolic is the start of muffling (phase IV). Current AAP/AHA guidance uses phase V in children too. The slides give a normal systolic formula based on <b>2 × age in years</b>. Many references add a baseline, like about 90 + 2 × age. Follow the version taught in class.</p>",
+     "body": "<p><b>Pulse.</b> In infants and young children, use the <b>apical pulse</b>. Preschoolers and older children can have a peripheral or apical pulse. Count the pulse <b>before other procedures</b>, so discomfort doesn't falsely raise the rate. If taken during distress, recheck when calm.</p><p><b>BP.</b> Measure BP in all children over 3, and in younger children with certain medical conditions. Take it before other procedures too. In infants, if you can't hear it with a stethoscope or Doppler, use palpation. Under age 1, arm and thigh pressures are <b>equal</b>. In older children, thigh pressure is about <b>10 mm Hg higher</b> than arm.</p><p>A child’s diastolic is the point where the sounds disappear (phase V), the same as in adults. The course slides use the start of muffling (phase IV), which is older guidance. For a quick estimate of a typical systolic from age 1 to 10, use <b>90 + (2 × age in years)</b>. A 5-year-old is about 100. The slides show only the 2 × age part.</p>",
      "steps": [
       "Count respirations by watching the belly for a full minute while the child is calm.",
       "Listen to the apical pulse for a full minute.",
@@ -1810,7 +1970,11 @@
        ]
       ]
      },
-     "example": "A healthy client at 22 weeks has BP 102/62 and pulse 84. Before pregnancy, BP was 118/76 and pulse 72. She feels fine. These are expected: pulse rises and BP is lowest in the second trimester."
+     "example": "A healthy client at 22 weeks has BP 102/62 and pulse 84. Before pregnancy, BP was 118/76 and pulse 72. She feels fine. These are expected: pulse rises and BP is lowest in the second trimester.",
+     "bullets": [
+      "<b>BP of 140/90 or higher</b> in pregnancy is not normal. Report it.",
+      "<b>Swollen, painful calf plus new shortness of breath:</b> a clot may have reached the lungs. See this client first."
+     ]
     },
     {
      "heading": "What is supine hypotensive syndrome?",
@@ -1829,7 +1993,10 @@
      "check": {
       "q": "Why is 106/64 a concern for this client when it is a “normal” adult BP?",
       "a": "It is a big drop from the client's baseline of 148/86. Always compare to the client's own normal."
-     }
+     },
+     "bullets": [
+      "<b>New agitation or confusion:</b> check vital signs, oxygen level, and skin first. Do not blame dementia or give a calming drug before you assess."
+     ]
     },
     {
      "heading": "What changes in the aging body?",
@@ -1874,7 +2041,11 @@
      "check": {
       "q": "In an 80-year-old, which are normal aging: BP 148/76, slightly low PaO₂, larger front-to-back chest, PaCO₂ 52, new fatigue that limits bathing?",
       "a": "The first three are normal. A PaCO₂ of 52 (high) and new fatigue limiting daily activities are abnormal and need follow-up."
-     }
+     },
+     "bullets": [
+      "<b>New slow pulse with dizziness is not just aging.</b> Hold a drug that slows the heart, such as metoprolol, check BP and alertness, then notify the provider.",
+      "<b>IV fluids in an older adult:</b> do not speed the rate. Listen for crackles, weigh daily, and track intake and output."
+     ]
     },
     {
      "heading": "Checking pulse and BP in older adults",

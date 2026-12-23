@@ -65,7 +65,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Trial and error and intuition: know the limits"
+   ],
+   "hl": [
+    "Treat it as a cue: do a focused assessment, collect hard data, and report your concern."
+   ]
   },
   {
    "id": "m36-cj-003",
@@ -161,7 +167,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "The classic rule is assess before you act."
+   ]
   },
   {
    "id": "m36-cj-006",
@@ -391,7 +403,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Planning: client-centered, SMART outcomes",
+    "decision-making|Prioritizing care: ABCs and Maslow"
+   ],
+   "hl": [
+    "Problems that threaten the airway, breathing, circulation, or safety come first."
+   ]
   },
   {
    "id": "m36-cj-013",
@@ -660,7 +679,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Implementation: reassess, act, delegate, document"
+   ],
+   "hl": [
+    "Is this intervention still right for the client now?",
+    "A client who is hard to rouse should not get the next opioid. Hold it, rouse the client, and support breathing."
+   ]
   },
   {
    "id": "m36-cj-021",
@@ -728,7 +754,14 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Implementation: reassess, act, delegate, document",
+    "clinical-judgment|Evaluation: did the client meet the outcome?"
+   ],
+   "hl": [
+    "document what you did and how the client responded."
+   ]
   },
   {
    "id": "m36-cj-023",
@@ -855,7 +888,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Planning: client-centered, SMART outcomes",
+    "decision-making|Lifespan considerations in clinical decisions"
+   ],
+   "hl": [
+    "Problems that threaten the airway, breathing, circulation, or safety come first.",
+    "Watch for retractions, nasal flaring, grunting, and fewer wet diapers."
+   ]
   },
   {
    "id": "m36-cj-027",
@@ -893,7 +934,13 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "clinical-judgment|Worked case: Austin’s asthma, phase by phase"
+   ],
+   "hl": [
+    "family teaching on triggers, starting with a smoke-free home and car. Do not stop daily controller medicine without the provider."
+   ]
   },
   {
    "id": "m36-cj-028",
@@ -1067,7 +1114,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|The NCSBN Clinical Judgment Measurement Model"
+   ],
+   "hl": [
+    "New confusion for 2 hours after a fast diuresis, on digoxin",
+    "call the provider using SBAR"
+   ]
   },
   {
    "id": "m36-cj-033",
@@ -1160,9 +1214,15 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Clinical judgment: Benner, Tanner, and Lasater"
+   ],
+   "hl": [
+    "What you notice depends on what you know, what you expect, and how well you know the client."
+   ]
   },
   {
    "id": "m36-cj-036",
@@ -1226,7 +1286,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|Clinical judgment: Benner, Tanner, and Lasater"
+   ],
+   "hl": [
+    "New graduates are often advanced beginners, who need help seeing which cues matter most."
+   ]
   },
   {
    "id": "m36-cj-038",
@@ -1330,7 +1396,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "You keep assessing while you implement.",
+    "If the client changes, the plan changes."
+   ]
   },
   {
    "id": "m36-cj-041",
@@ -1363,7 +1436,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "The exception is an emergency.",
+    "shout for help and activate the emergency response system."
+   ]
   },
   {
    "id": "m36-cj-042",
@@ -1394,7 +1474,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "clinical-judgment|The nursing plan of care: what goes in it",
+    "clinical-judgment|The nursing process: five phases, one cycle"
+   ],
+   "hl": [
+    "Update it whenever the client’s condition, goals, or orders change.",
+    "If the client changes, the plan changes."
+   ]
   }
  ]
 }

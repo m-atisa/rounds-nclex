@@ -1,0 +1,164 @@
+[
+ {
+  "lesson": "m44/values-codes",
+  "find": "The ANA Code still has nine provisions.",
+  "replace": "The 2025 ANA Code keeps the nine provisions, with edits, and adds a tenth on global health.",
+  "why": "ANA (codeofethics.ana.org): the 2025 Code has ten provisions, not nine."
+ },
+ {
+  "lesson": "m44/values-codes",
+  "find": "the 2025 revision keeps nine provisions; learn them by theme.",
+  "replace": "the 2025 revision edits the nine and adds a tenth on global health; learn them by theme.",
+  "why": "2025 Code has ten provisions."
+ },
+ {
+  "lesson": "m44/values-codes",
+  "find": "The ANA Code (nine provisions) is",
+  "replace": "The ANA Code (nine provisions in 2015, ten in 2025) is",
+  "why": "2025 Code has ten provisions."
+ },
+ {
+  "lesson": "m44/values-codes",
+  "find": "Giving care free of bias.",
+  "replace": "Giving care free of bias. If staff mock a client, step in right away, then speak with them in private.",
+  "why": "m44-x1-002 needs this action."
+ },
+ {
+  "id": "m44-pro-014",
+  "set": {
+   "rationale": "The Nightingale Pledge (1893) was written by Lystra Gretter at the Farrand Training School in Detroit and modeled on the Hippocratic Oath. It is considered the first U.S. nursing code of ethics and is still recited at ceremonies, but it is not the working standard. The ANA Code (nine provisions in 2015, ten in 2025) is the nonnegotiable ethical standard and social contract for U.S. nurses, and the ICN Code (four elements) guides nurses internationally, including in the United States. The Florence Nightingale option is tempting because of the name, but she did not write the pledge, and boards enforce the practice act."
+  },
+  "why": "2025 ANA Code has ten provisions."
+ },
+ {
+  "id": "m44-x1-019",
+  "set": {
+   "rationale": "The nine provisions in the 2015 ANA Code group into the client (1–3), the nurse (4–6), and the profession and society (7–9). Conducting research and disseminating findings to build nursing knowledge is the core of Provision 7. Provision 9 is the tempting distractor because presenting at a conference feels like acting through the profession, but Provision 9 refers to nursing organizations advocating for social justice and health policy. Learn each provision by a bedside example rather than by number alone."
+  },
+  "why": "Dates the count, because the 2025 Code has ten."
+ },
+ {
+  "id": "m44-pro-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pro-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-x1-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pro-003",
+  "set": {
+   "guide": [
+    "values-codes|Self-check: are you ready for ethical dilemmas?",
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "Report to the charge nurse or supervisor right away to protect clients."
+   ]
+  },
+  "why": "Highlight was about edition dates."
+ },
+ {
+  "id": "m44-pro-008",
+  "set": {
+   "guide": [
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "Its standards cannot be bargained away, even on a short-staffed shift."
+   ]
+  },
+  "why": "Points to the deciding line."
+ },
+ {
+  "id": "m44-pro-013",
+  "set": {
+   "guide": [
+    "ethical-principles|What if a capable client refuses?"
+   ],
+   "hl": [
+    "Ask what the client understands and why they are refusing."
+   ]
+  },
+  "why": "Removes an unrelated line."
+ },
+ {
+  "id": "m44-x1-002",
+  "set": {
+   "guide": [
+    "values-codes|What are the five AACN professional values?",
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "If staff mock a client, step in right away, then speak with them in private."
+   ]
+  },
+  "why": "Points to the action."
+ },
+ {
+  "id": "m44-x1-006",
+  "set": {
+   "guide": [
+    "values-codes|Values, beliefs, and attitudes",
+    "ethical-principles|What if a capable client refuses?"
+   ],
+   "hl": [
+    "Belief: “Prayer alone will heal my infection.”",
+    "Find the value behind a choice. Then solve the problem with the client",
+    "Ask what the client understands and why they are refusing."
+   ]
+  },
+  "why": "Adds the action."
+ },
+ {
+  "id": "m44-x1-012",
+  "set": {
+   "guide": [
+    "values-codes|What are the five AACN professional values?"
+   ],
+   "hl": [
+    "Staying to calm a scared client; helping a swamped co-worker or another provider"
+   ]
+  },
+  "why": "Points to altruism."
+ },
+ {
+  "id": "m44-x1-014",
+  "set": {
+   "guide": [
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "Owes the same duties to self as to others: own health and safety, integrity of character, competence, and growth"
+   ]
+  },
+  "why": "Removes unrelated lines."
+ },
+ {
+  "id": "m44-x1-025",
+  "set": {
+   "guide": [
+    "values-codes|What is values clarification?",
+    "values-codes|What if your values clash with an assignment?"
+   ],
+   "hl": [
+    "Before caring for a client whose choices bother you, ask, “What do I value here? How might it show in my care?”",
+    "It does not let you refuse a whole group of clients"
+   ]
+  },
+  "why": "Points to self-check."
+ }
+]

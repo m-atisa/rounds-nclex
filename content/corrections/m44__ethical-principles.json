@@ -1,0 +1,188 @@
+[
+ {
+  "lesson": "m44/ethical-principles",
+  "find": "Use plain words, pictures, and extra time.",
+  "replace": "Use plain words, pictures, and extra time. Use a qualified medical interpreter, not family, when the client speaks another language.",
+  "why": "m44-x1-039 needs this."
+ },
+ {
+  "lesson": "m44/ethical-principles",
+  "find": "Know if a legal guardian exists.",
+  "replace": "Know if a legal guardian exists. A court-appointed guardian gives consent, but still explain care to the client.",
+  "why": "m44-x1-045 needs this."
+ },
+ {
+  "lesson": "m44/ethical-principles",
+  "find": "(G.S. Chapter 32A, Article 3) names an agent.",
+  "replace": "(G.S. Chapter 32A, Article 3) names an agent, who decides only when the client cannot. The client can change or cancel it.",
+  "why": "m44-x1-043 needs this."
+ },
+ {
+  "id": "m44-pro-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pro-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pro-016",
+  "set": {
+   "guide": [
+    "ethical-principles|What are the five core principles?",
+    "ethical-principles|Doing good with the least harm"
+   ],
+   "hl": [
+    "Holding an opioid when respirations are 8/min",
+    "If it is to prevent harm, think nonmaleficence."
+   ]
+  },
+  "why": "Points to the exact example."
+ },
+ {
+  "id": "m44-x1-031",
+  "set": {
+   "guide": [
+    "ethical-principles|What if a capable client refuses?"
+   ],
+   "hl": [
+    "The reason is often fixable, such as fear, cost, pain, or wrong information.",
+    "Ask what the client understands and why they are refusing."
+   ]
+  },
+  "why": "Points to the first step."
+ },
+ {
+  "id": "m44-x1-034",
+  "set": {
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "the client may take time to decide and may withdraw at any time without penalty."
+   ]
+  },
+  "why": "Removes unrelated lines."
+ },
+ {
+  "id": "m44-x1-039",
+  "set": {
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent",
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "Use a qualified medical interpreter, not family, when the client speaks another language."
+   ]
+  },
+  "why": "Points to the action."
+ },
+ {
+  "id": "m44-x1-042",
+  "set": {
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "mandatory abuse and disease reports, a court order, or a serious threat to a specific person.",
+    "If unsure, ask the privacy officer."
+   ]
+  },
+  "why": "Points to the legal exceptions."
+ },
+ {
+  "id": "m44-x1-043",
+  "set": {
+   "guide": [
+    "ethical-principles|North Carolina practice note",
+    "ethical-principles|Advance directives, ethics committees, and decisions"
+   ],
+   "hl": [
+    "names an agent, who decides only when the client cannot. The client can change or cancel it."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m44-x1-045",
+  "set": {
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "A court-appointed guardian gives consent, but still explain care to the client."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m44-x1-046",
+  "set": {
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "Do not lie or agree to deceive.",
+    "so arrange that talk promptly."
+   ]
+  },
+  "why": "Removes an unrelated phone-call line."
+ },
+ {
+  "id": "m44-x1-052",
+  "set": {
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "Capacity means the client can understand, reason, and choose.",
+    "Assess capacity for the specific decision."
+   ]
+  },
+  "why": "Points to capacity."
+ },
+ {
+  "id": "m44-x1-053",
+  "set": {
+   "guide": [
+    "ethical-principles|Culture, pain, and teaching as ethical duties"
+   ],
+   "hl": [
+    "Assess individual beliefs: not everyone follows every rule of their faith. Ask; do not stereotype."
+   ]
+  },
+  "why": "Points to asking."
+ },
+ {
+  "id": "m44-x1-054",
+  "set": {
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "mandatory abuse and disease reports, a court order, or a serious threat to a specific person.",
+    "Handoff to the oncoming nurse"
+   ]
+  },
+  "why": "Adds disease reporting."
+ },
+ {
+  "id": "m44-x1-087",
+  "set": {
+   "guide": [
+    "ethical-principles|Applying Provision 2: whose needs come first?"
+   ],
+   "hl": [
+    "First consider the client and what best meets the client’s needs.",
+    "The nurse tells the provider about the unmet teaching need."
+   ]
+  },
+  "why": "Points to the action."
+ }
+]

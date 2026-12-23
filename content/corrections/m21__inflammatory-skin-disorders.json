@@ -1,0 +1,111 @@
+[
+ {
+  "lesson": "m21/inflammatory-skin-disorders",
+  "find": "That is an immediate allergy, and it can lead to anaphylaxis.",
+  "replace": "That is an immediate allergy, and it can lead to anaphylaxis. Remove the latex, stay with the client, check the airway, and call for emergency help.",
+  "why": "Adds the first action that m21-x2-001 tests."
+ },
+ {
+  "lesson": "m21/inflammatory-skin-disorders",
+  "append": {
+   "section": "Allergic or irritant dermatitis?",
+   "field": "bullets",
+   "value": "<b>Patch test:</b> small amounts of possible allergens are taped to the skin. The spots are checked over the next few days, because this allergy is delayed."
+  },
+  "why": "m21-x2-016 tests this; only the test name was taught."
+ },
+ {
+  "lesson": "m21/inflammatory-skin-disorders",
+  "find": "Broken skin can also get infected.",
+  "replace": "Broken skin can also get infected. Warmth, swelling, more pain, pus, or fever means infection, so report it now.",
+  "why": "m21-x2-002 turns on these signs."
+ },
+ {
+  "lesson": "m21/inflammatory-skin-disorders",
+  "find": "such as chemical peels or microdermabrasion.",
+  "replace": "such as chemical peels or microdermabrasion. A skin specialist should do these, because they can also leave dark marks.",
+  "why": "Peels can worsen dark marks in darker skin; the course line left this out."
+ },
+ {
+  "lesson": "m21/inflammatory-skin-disorders",
+  "append": {
+   "section": "How is acne treated?",
+   "field": "bullets",
+   "value": "<b>Ask about mood.</b> Visible skin problems can cause shame and withdrawal. If a client hints at not wanting to live, ask directly about suicide, stay with them, and get help. Safety comes before skin care."
+  },
+  "why": "m21-x2-023 needs the direct suicide question."
+ },
+ {
+  "id": "m21-x2-001",
+  "set": {
+   "guide": [
+    "inflammatory-skin-disorders|Allergic or irritant dermatitis?"
+   ],
+   "hl": [
+    "Widespread hives within minutes, as with latex, are different.",
+    "Remove the latex, stay with the client, check the airway, and call for emergency help."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-002",
+  "set": {
+   "guide": [
+    "inflammatory-skin-disorders|What is eczema?",
+    "inflammatory-skin-disorders|How does poison ivy spread?"
+   ],
+   "hl": [
+    "Warmth, swelling, more pain, pus, or fever means infection, so report it now.",
+    "New spots come from oil still on skin or items, or from areas that reacted slowly."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-016",
+  "set": {
+   "guide": [
+    "inflammatory-skin-disorders|Allergic or irritant dermatitis?"
+   ],
+   "hl": [
+    "small amounts of possible allergens are taped to the skin. The spots are checked over the next few days"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-023",
+  "set": {
+   "guide": [
+    "inflammatory-skin-disorders|How is acne treated?",
+    "lifespan-skin|What changes in the teen years?"
+   ],
+   "hl": [
+    "ask directly about suicide, stay with them, and get help. Safety comes before skin care."
+   ]
+  },
+  "why": "Highlight was about bleaching creams."
+ },
+ {
+  "id": "m21a-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact or care routine."
+ },
+ {
+  "id": "m21c-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact or care routine."
+ },
+ {
+  "id": "m21-x2-003",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact or care routine."
+ }
+]

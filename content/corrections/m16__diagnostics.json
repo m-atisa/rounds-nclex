@@ -1,0 +1,150 @@
+[
+ {
+  "lesson": "m16/diagnostics",
+  "append": {
+   "field": "bullets",
+   "value": "<b>If the groin bleeds</b> (it feels warm and wet, or swelling grows): press firmly just above the puncture site first. Keep the leg flat and call for help while you press.",
+   "section": "What care does a cardiac cath need?"
+  },
+  "why": "Item 019 needs the first action; only a sample question gave it."
+ },
+ {
+  "lesson": "m16/diagnostics",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Kidneys after dye:</b> harm often shows 1 to 3 days later. Steady urine output and an unchanged creatinine mean the kidneys are safe. Good fluid intake alone does not prove it.",
+   "section": "What care does a cardiac cath need?"
+  },
+  "why": "Item 043 needs the outcome to look for."
+ },
+ {
+  "lesson": "m16/diagnostics",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Past reaction to contrast</b> (hives, trouble breathing): tell the provider before the test.",
+   "section": "What care does a cardiac cath need?"
+  },
+  "why": "Item 037 needs the action."
+ },
+ {
+  "id": "m16-019",
+  "set": {
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "press firmly just above the puncture site first. Keep the leg flat and call for help while you press.",
+    "Rising heart rate with a narrowing pulse pressure"
+   ]
+  },
+  "why": "Guide opened a sample question that is the same item."
+ },
+ {
+  "id": "m16-x2-043",
+  "set": {
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "Steady urine output and an unchanged creatinine mean the kidneys are safe."
+   ]
+  },
+  "why": "Highlight now covers the deciding fact."
+ },
+ {
+  "id": "m16-x2-037",
+  "set": {
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "(hives, trouble breathing): tell the provider before the test."
+   ]
+  },
+  "why": "Highlight missed contrast allergy."
+ },
+ {
+  "id": "m16-x2-034",
+  "set": {
+   "guide": [
+    "diagnostics|What care does a TEE need?"
+   ],
+   "hl": [
+    "keep the client NPO as ordered (usually several hours) and remove dentures."
+   ]
+  },
+  "why": "Highlight showed after-care, not the pre-test rule."
+ },
+ {
+  "id": "m16-x2-044",
+  "set": {
+   "guide": [
+    "diagnostics|What is pericardiocentesis?"
+   ],
+   "hl": [
+    "Watch for fluid building up again.",
+    "is the warning. Report it right away."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m16-x2-045",
+  "set": {
+   "guide": [
+    "diagnostics|What does each ECG and imaging test show?"
+   ],
+   "hl": [
+    "Ultrasound of wall motion, valves, and ejection fraction",
+    "Electrical activity: rate, rhythm, signs of ischemia or injury"
+   ]
+  },
+  "why": "Highlight showed a wrong option first."
+ },
+ {
+  "id": "m16-x2-041",
+  "set": {
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "Firm, growing swelling at the site",
+    "Cool, pale foot, refill 5 seconds on that side",
+    "Rising heart rate with a narrowing pulse pressure"
+   ]
+  },
+  "why": "Adds the missed third cue."
+ },
+ {
+  "id": "m16-x2-039",
+  "set": {
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "Cool, pale foot, refill 5 seconds on that side"
+   ]
+  },
+  "why": "Keeps the deciding row only."
+ },
+ {
+  "lesson": "m16/diagnostics",
+  "find": "Follow-up: blood flow to the leg is reduced",
+  "replace": "Follow-up: blood flow to the leg is reduced. A lost pulse with a cold, numb foot is an emergency: notify the provider at once and do not raise the leg",
+  "why": "Item 039 needs the action."
+ },
+ {
+  "id": "m16-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one fact (troponin takes hours to rise)."
+ },
+ {
+  "id": "m16-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal value among normal ones."
+ }
+]

@@ -1,0 +1,90 @@
+{
+ "center": "Fit teaching to age, home, and tools",
+ "note": "Teach the person who will do the care. Then watch them do it.",
+ "branches": [
+  {
+   "title": "Child",
+   "link": "is taught through",
+   "kind": "teach",
+   "points": [
+    "Check the developmental stage first",
+    "Use play, toys, and short concrete words",
+    "Teach the caregiver, and include the child",
+    "School age: practice small tasks with adult oversight"
+   ]
+  },
+  {
+   "title": "Teen",
+   "link": "is reached by",
+   "kind": "teach",
+   "points": [
+    "Talk to the teen, not only the parent",
+    "Give private time; be honest about its limits",
+    "Ask what they know and worry about",
+    "Do not use scare tactics"
+   ]
+  },
+  {
+   "title": "Older adult",
+   "link": "is supported by",
+   "kind": "teach",
+   "points": [
+    "Assess vision, hearing, grip, and memory",
+    "Allow time and repeat key points",
+    "Fix the barrier before handing over the task",
+    "Ask how they want family involved"
+   ]
+  },
+  {
+   "title": "Caregiver and home",
+   "link": "is made safe by",
+   "kind": "action",
+   "points": [
+    "Willing, able, has time, has supplies",
+    "Watch each real caregiver do the skill",
+    "Plan a backup if the helper is away",
+    "Scared or tired: ask what support they need"
+   ]
+  },
+  {
+   "title": "Judge a website",
+   "link": "is checked by",
+   "kind": "test",
+   "points": [
+    "Who wrote it, and who pays for it?",
+    "Are references real and the date current?",
+    "Does it fit this client?",
+    "Red flags: guaranteed cure, buy now, stop medicine"
+   ]
+  },
+  {
+   "title": "Digital tools and danger",
+   "link": "is limited by",
+   "kind": "danger",
+   "points": [
+    "Check device, internet, language, and login skills",
+    "Portal messages are for routine needs only",
+    "New chest pain: call 911, not the portal",
+    "Stopped a medicine: check for harm first"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "A parent who watched has not shown the skill"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Online advice can lead a client to stop medicine"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Family supports; it does not replace the client"
+  }
+ ],
+ "nclex": "Ask who will do the care at home and whether you saw them do it. For online claims, listen first, unless the client may already be harmed."
+}

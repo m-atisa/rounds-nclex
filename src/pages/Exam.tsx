@@ -59,7 +59,7 @@ export function ExamBuilder() {
         </div>
         <h1>Test conditions</h1>
         <p>
-          No hints and no rationales until the end (unless you switch them on) — just you and the clock, like the real NCLEX. Afterward you’ll see exactly which question
+          No hints and no rationales until the end (unless you switch them on). Just you and the clock, like the real NCLEX. Afterward you’ll see exactly which question
           types, skills and topics are solid, which are shaky, and where your time went.
         </p>
       </header>
@@ -67,7 +67,7 @@ export function ExamBuilder() {
       <Link to="/dosage?mode=exam" className="card dose-banner">
         <Icon name="beaker" />
         <span>
-          <b>Dosage calculation exam</b> — a timed set of fill-in math problems from the skill sets you choose.
+          <b>Dosage calculation exam</b>: a timed set of fill-in math problems from the skill sets you choose.
         </span>
         <Icon name="chevronRight" />
       </Link>
@@ -76,7 +76,7 @@ export function ExamBuilder() {
         <Link to="/final-test" className="card dose-banner">
           <Icon name="trophy" />
           <span>
-            <b>NUR 111 Final Practice Test</b> — all {FINAL_TEST.questions.length} questions from your course's practice test, exactly as written.
+            <b>NUR 111 Final Practice Test</b>: all {FINAL_TEST.questions.length} questions from your course's practice test, exactly as written.
           </span>
           <Icon name="chevronRight" />
         </Link>

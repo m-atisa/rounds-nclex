@@ -1,0 +1,101 @@
+[
+ {
+  "lesson": "m15/respiratory-medications",
+  "find": "Only the SABA (albuterol) opens airways in minutes; every other drug here is a daily controller.",
+  "replace": "Only the SABA (albuterol) opens airways in minutes; no other drug here is a first choice in an attack.",
+  "why": "Ipratropium was called a daily controller here but a reliever in the drug-class lesson. It is short-acting and not a daily controller by class."
+ },
+ {
+  "lesson": "m15/respiratory-medications",
+  "find": "Rescue = albuterol (MDI or nebulizer). Everything else is a daily controller, taken even when well.",
+  "replace": "Rescue = albuterol (MDI or nebulizer). Inhaled steroids, salmeterol, and theophylline are controllers, taken even when well.",
+  "why": "Same conflict."
+ },
+ {
+  "lesson": "m15/respiratory-medications",
+  "find": "Everything else is taken on a schedule to prevent symptoms.",
+  "replace": "Steroids, salmeterol, and theophylline are taken on a schedule to prevent symptoms. One exception: some clients are prescribed budesonide-formoterol as both controller and reliever, because formoterol also works within minutes.",
+  "why": "Matches current asthma guidance and the drug-class lesson."
+ },
+ {
+  "lesson": "m15/respiratory-medications",
+  "find": "Ipratropium (an option when beta-agonists are not tolerated; widely used in COPD)",
+  "replace": "Ipratropium (short-acting but slower than albuterol; scheduled in COPD, or added to albuterol in a flare)",
+  "why": "Accurate role for ipratropium."
+ },
+ {
+  "lesson": "m15/respiratory-medications",
+  "find": "High blood sugar, fluid retention, higher BP,",
+  "replace": "High blood sugar, low potassium, fluid retention, higher BP,",
+  "why": "Course-test item 270 keys low potassium."
+ },
+ {
+  "id": "m15-030",
+  "set": {
+   "stem": "A client with asthma who uses a fluticasone inhaler twice daily reports a hoarse voice. The nurse inspects the mouth and finds white patches on the tongue that leave a red, sore base when wiped. Which instruction is most important for the nurse to reinforce?"
+  },
+  "why": "Thrush can be wiped off and leaves a red base; patches that do not wipe off suggest leukoplakia."
+ },
+ {
+  "id": "m15-x2-075",
+  "set": {
+   "hl": [
+    "So give albuterol first. If wheezing starts, stop it and give the bronchodilator.",
+    "so have suction ready for a weak cough.",
+    "The sulfur (\"rotten egg\") smell is expected."
+   ]
+  },
+  "why": "Highlight covered one of four correct options."
+ },
+ {
+  "id": "nur111-final-045",
+  "set": {
+   "hl": [
+    "Expected: mild tremor and a regular heart rate around 100–110. Not expected: a new irregular pulse, muscle weakness or cramps, or a low K⁺."
+   ],
+   "guide": [
+    "respiratory-medications|How do albuterol and salmeterol work?"
+   ]
+  },
+  "why": "Highlights the expected vs. report line."
+ },
+ {
+  "id": "nur111-final-156",
+  "set": {
+   "guide": [
+    "respiratory-medications|How should clients use inhalers?"
+   ],
+   "hl": [
+    "If a bronchodilator and a steroid are both due, give the bronchodilator first."
+   ]
+  },
+  "why": "Opened the rescue table instead of the order of inhalers."
+ },
+ {
+  "id": "nur111-final-216",
+  "set": {
+   "hl": [
+    "They do not open a tight airway in minutes.",
+    "That is why they are controllers."
+   ]
+  },
+  "why": "Highlighted thrush care, not the controller point that decides the item."
+ },
+ {
+  "id": "nur111-final-270",
+  "set": {
+   "guide": [
+    "respiratory-medications|How do albuterol and salmeterol work?",
+    "respiratory-medications|Why is theophylline risky?",
+    "respiratory-medications|What about ipratropium?"
+   ],
+   "hl": [
+    "Tremor, nervousness, and a \"jittery\" feeling.",
+    "especially with systemic steroids, which also lower K⁺.",
+    "Theophylline has a narrow safe range",
+    "Blurred vision and urinary retention can occur."
+   ]
+  },
+  "why": "Covers each drug in the item."
+ }
+]

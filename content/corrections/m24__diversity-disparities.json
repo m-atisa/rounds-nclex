@@ -1,0 +1,228 @@
+[
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Race and racism: a social idea with real effects",
+   "field": "bullets",
+   "value": "<b>Example of structural racism:</b> an older kidney function formula adjusted results by race. It made some Black clients look healthier than they were and delayed transplant listing. Race-free formulas are now the standard."
+  },
+  "why": "dd-041; not taught"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Class, poverty, homelessness, and undocumented status",
+   "field": "bullets",
+   "value": "<b>EMTALA covers active labor too.</b> Screen and stabilize her first, whatever her insurance or legal status."
+  },
+  "why": "dd-039"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Class, poverty, homelessness, and undocumented status",
+   "field": "bullets",
+   "value": "<b>No vaccine records?</b> Treat an adult as not vaccinated and start catch-up vaccines. Do not wait for papers from another country."
+  },
+  "why": "dd-008; not taught"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Sexual orientation and LGBTQ+ health",
+   "field": "bullets",
+   "value": "<b>Sexual history:</b> ask about behavior, not labels: “Do you have sex with men, women, or both?”"
+  },
+  "why": "dd-036; not taught"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Sexual orientation and LGBTQ+ health",
+   "field": "bullets",
+   "value": "<b>Visitors:</b> hospitals that take Medicare must let clients choose their visitors, including a same-sex or unmarried partner. If a policy shuts a partner out, advocate for the client."
+  },
+  "why": "dd-034; not taught"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Sexual orientation and LGBTQ+ health",
+   "field": "bullets",
+   "value": "<b>Family rejection or losing a home raises suicide risk.</b> Ask directly about suicidal thoughts first. Housing and support groups come next."
+  },
+  "why": "dd-010 priority"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Birth equity: safer pregnancy and postpartum care",
+   "field": "bullets",
+   "value": "<b>Income does not explain the whole gap.</b> It remains even for Black women with college degrees. Bias and dismissed symptoms play a role."
+  },
+  "why": "dd-028; not taught"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Birth equity: safer pregnancy and postpartum care",
+   "field": "bullets",
+   "value": "<b>“Everyone would be better off without me”</b> is a warning sign. Ask directly if she is thinking about killing herself, even if her vital signs are normal."
+  },
+  "why": "dd-026; not taught"
+ },
+ {
+  "id": "m24-dd-041",
+  "set": {
+   "guide": [
+    "diversity-disparities|Race and racism: a social idea with real effects"
+   ],
+   "hl": [
+    "It also includes policies, procedures, traditions, and rules that benefit one group over another.",
+    "delayed transplant listing. Race-free formulas are now the standard."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-039",
+  "set": {
+   "guide": [
+    "diversity-disparities|Class, poverty, homelessness, and undocumented status"
+   ],
+   "hl": [
+    "Screen and stabilize her first, whatever her insurance or legal status."
+   ]
+  },
+  "why": "labor line now taught"
+ },
+ {
+  "id": "m24-dd-008",
+  "set": {
+   "guide": [
+    "diversity-disparities|Class, poverty, homelessness, and undocumented status"
+   ],
+   "hl": [
+    "Treat an adult as not vaccinated and start catch-up vaccines.",
+    "They may lack preventive care, immunizations, medical records"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-036",
+  "set": {
+   "guide": [
+    "diversity-disparities|Sexual orientation and LGBTQ+ health"
+   ],
+   "hl": [
+    "ask about behavior, not labels"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-034",
+  "set": {
+   "guide": [
+    "diversity-disparities|Sexual orientation and LGBTQ+ health",
+    "diversity-disparities|Diversity and the words for unequal treatment"
+   ],
+   "hl": [
+    "hospitals that take Medicare must let clients choose their visitors, including a same-sex or unmarried partner."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-010",
+  "set": {
+   "guide": [
+    "diversity-disparities|Sexual orientation and LGBTQ+ health"
+   ],
+   "hl": [
+    "Ask directly about suicidal thoughts first. Housing and support groups come next."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-028",
+  "set": {
+   "guide": [
+    "diversity-disparities|Birth equity: safer pregnancy and postpartum care"
+   ],
+   "hl": [
+    "It remains even for Black women with college degrees. Bias and dismissed symptoms play a role."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-026",
+  "set": {
+   "guide": [
+    "diversity-disparities|Birth equity: safer pregnancy and postpartum care"
+   ],
+   "hl": [
+    "Ask directly if she is thinking about killing herself, even if her vital signs are normal."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m24-dd-023",
+  "set": {
+   "guide": [
+    "diversity-disparities|Birth equity: safer pregnancy and postpartum care",
+    "diversity-disparities|Worked case: Ms. Grant's postpartum headache"
+   ],
+   "hl": [
+    "that medicine does not help or that comes with vision changes",
+    "More than half happened between 1 week and 1 year after birth."
+   ]
+  },
+  "why": "HL missed the headache sign"
+ },
+ {
+  "id": "m24-dd-038",
+  "set": {
+   "guide": [
+    "diversity-disparities|Worked case: Ms. Grant's postpartum headache",
+    "diversity-disparities|North Carolina practice note"
+   ],
+   "hl": [
+    "Headache with vision changes is a severe feature.",
+    "stroke and seizure risk come first. Equity gaps matter, but after her safety."
+   ]
+  },
+  "why": "item tests assessment before coverage"
+ },
+ {
+  "id": "m24-dd-033",
+  "set": {
+   "guide": [
+    "diversity-disparities|Class, poverty, homelessness, and undocumented status",
+    "diversity-disparities|Disparity, equity, and social determinants"
+   ],
+   "hl": [
+    "Ask about generic drugs and assistance programs; refer to social work",
+    "trouble paying for medicine or follow-up"
+   ]
+  },
+  "why": "GUIDE opened definitions"
+ },
+ {
+  "id": "m24-dd-012",
+  "set": {
+   "guide": [
+    "diversity-disparities|Disability and age: depending on others"
+   ],
+   "hl": [
+    "It shows up as speaking to the daughter instead of the client.",
+    "It also shows up as calling new confusion"
+   ]
+  },
+  "why": "deciding lines"
+ }
+]

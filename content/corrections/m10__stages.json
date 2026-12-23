@@ -1,0 +1,175 @@
+[
+ {
+  "lesson": "m10/stages",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Suspected bleeding, in order:</b> check vital signs and the incision, apply firm pressure as appropriate, then notify the surgeon. Do not just cover it and wait.",
+   "section": "How do I read drainage trends?"
+  },
+  "why": "Items x1-052 and x1-053 need the action order."
+ },
+ {
+  "lesson": "m10/stages",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Early scar worries:</b> pink and slightly raised at 3 weeks is normal. A keloid is a scar that grows past the edges of the wound.",
+   "section": "How does a scar form?"
+  },
+  "why": "Item x1-064 uses keloid as a distractor; the term was not taught."
+ },
+ {
+  "id": "m10-x1-062",
+  "set": {
+   "guide": [
+    "stages|Stage 2: What is exudate?",
+    "stages|Stage 1: How do white cells get there?"
+   ],
+   "hl": [
+    "White cells (leukocytes) plus debris.",
+    "Dead neutrophils are a main part of pus."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-060",
+  "set": {
+   "guide": [
+    "stages|Stage 1: How do white cells get there?"
+   ],
+   "hl": [
+    "Many are young neutrophils called bands."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-064",
+  "set": {
+   "guide": [
+    "stages|How does a scar form?"
+   ],
+   "hl": [
+    "Over months it becomes paler and flatter.",
+    "pink and slightly raised at 3 weeks is normal."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-052",
+  "set": {
+   "guide": [
+    "stages|How do I read drainage trends?"
+   ],
+   "hl": [
+    "check vital signs and the incision, apply firm pressure as appropriate, then notify the surgeon."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-004",
+  "set": {
+   "guide": [
+    "stages|How do I read drainage trends?",
+    "stages|Stage 2: What is exudate?"
+   ],
+   "hl": [
+    "An infected wound can have a normal temperature and WBC. Local signs matter on their own.",
+    "thick, yellow-green, foul drainage (likely infection)."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-031",
+  "set": {
+   "guide": [
+    "stages|How do I read drainage trends?"
+   ],
+   "hl": [
+    "thick, yellow-green, foul drainage (likely infection).",
+    "a sudden rise in bright red drainage soaking the dressing (possible bleeding).",
+    "cloudy drainage with redness spreading past the incision (spreading infection)."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-068",
+  "set": {
+   "guide": [
+    "stages|What are the three stages?",
+    "stages|How does a scar form?"
+   ],
+   "hl": [
+    "Stage 1 is vascular and cellular responses, Stage 2 is exudate production, and Stage 3 is the reparative phase.",
+    "the edges draw together."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-040",
+  "set": {
+   "guide": [
+    "stages|How does a scar form?",
+    "stages|What are the three stages?"
+   ],
+   "hl": [
+    "Granulation tissue grows in: fragile, beefy red to pink, moist, bumpy, full of new capillaries."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-036",
+  "set": {
+   "guide": [
+    "stages|What are the three stages?",
+    "stages|Stage 1: What do the vessels do?"
+   ],
+   "hl": [
+    "mast cells and macrophages release chemical mediators.",
+    "vessels constrict briefly, then dilate and leak. This causes redness, heat, swelling, and pain."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-065",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one exudate type to one effect."
+ },
+ {
+  "id": "m10-x1-069",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts tissues by one taught table."
+ },
+ {
+  "id": "m10c-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One nutrition rule."
+ },
+ {
+  "id": "m10c-031",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught report list."
+ },
+ {
+  "id": "m10-004",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One drainage type and one rule."
+ }
+]

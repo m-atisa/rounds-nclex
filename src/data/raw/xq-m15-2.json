@@ -224,7 +224,7 @@
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "stem": "The nurse is evaluating teaching for a 71-year-old client who will use home oxygen at 2 L/min by nasal cannula. Which statements by the client indicate a need for further teaching? Select all that apply.",
    "options": [
-    "\"I'll store the spare tank lying flat under my bed so it can't tip over.\"",
+    "\"I'll keep the spare tank standing in the corner of my closet, behind the coats.\"",
     "\"If I get short of breath, I'll turn the oxygen up to 4 liters on my own.\"",
     "\"I can still light candles at dinner if I sit at the other end of the table.\"",
     "\"I'll check how much is left in the portable tank before I leave for church.\"",
@@ -237,14 +237,14 @@
     2
    ],
    "optionRationales": [
-    "Correct. Cylinders must be stored upright and secured in a stand or cart; a loose tank can roll, fall, or damage its valve.",
+    "Correct. Cylinders are kept upright and secured in a stand or cart, in an open, ventilated area. A loose tank in a closet can fall, and leaking oxygen can build up there.",
     "Correct. Clients use only the prescribed flow and call the provider if breathing worsens, because a sudden change in symptoms needs evaluation.",
     "Correct. Oxygen makes fires start more easily and burn hotter; open flames must be kept away entirely, not just at a distance across a table.",
     "Incorrect. Checking the tank level before leaving home is correct teaching.",
     "Incorrect. Posting a No Smoking sign is an expected safety measure.",
     "Incorrect. A nasal cannula can stay on during meals, which helps maintain oxygenation."
    ],
-   "rationale": "Oxygen is not flammable itself, but it lets fires ignite more easily and burn faster, so home safety teaching centers on keeping sparks and flames away, securing cylinders upright, and using only the prescribed dose. A client who plans to lay tanks flat, light candles at the table, or turn up the flow without calling the provider has unsafe gaps. The candle statement is the most tempting to overlook because it sounds cautious, but distance in the same room is not enough. Checking tank levels, posting signs, and wearing the cannula during meals are all correct.",
+   "rationale": "Oxygen is not flammable itself, but it lets fires ignite more easily and burn faster, so home safety teaching centers on keeping sparks and flames away, securing cylinders upright, and using only the prescribed dose. A client who plans to leave a tank loose in a closet, light candles at the table, or turn up the flow without calling the provider has unsafe gaps. The candle statement is the most tempting to overlook because it sounds cautious, but distance in the same room is not enough. Checking tank levels, posting signs, and wearing the cannula during meals are all correct.",
    "takeaway": "Home oxygen: upright and secured, no flames or smoking, and only the prescribed flow.",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -408,7 +408,15 @@
    "focus": "Delegation & Safety",
    "hintContent": "Consider how oxygen from the prongs reaches the lungs and what the SpO₂ shows.",
    "hintStrategy": "In delegation questions, eliminate any option that has the AP change a treatment; then check the clinical fact behind the AP's concern.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oxygen-therapy|What do you check on every round?",
+    "oxygen-therapy|Common traps"
+   ],
+   "hl": [
+    "Mouth breathing is fine. Oxygen still pools in the nose and throat.",
+    "Not a problem. The SpO₂ tells you if it works."
+   ]
   },
   {
    "id": "m15-x2-012",
@@ -774,7 +782,15 @@
    "focus": "Prioritization",
    "hintContent": "Recall what pulse oximetry can and cannot measure.",
    "hintStrategy": "When a reassuring number conflicts with an alarming clinical picture, trust the client's condition and treat the cause.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "breathing-patterns|Worked case: opioid and a quiet night",
+    "oxygen-therapy|Common traps"
+   ],
+   "hl": [
+    "Act first: rouse the client and support the airway.",
+    "A normal SpO₂ on oxygen doesn't prove ventilation is enough. Check rate and alertness."
+   ]
   },
   {
    "id": "m15-x2-020",
@@ -899,7 +915,7 @@
    "priority": true,
    "alsoTests": [],
    "ref": "Module 15 · Oxygenation · Lifespan Considerations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A nurse is giving back blows and chest thrusts to a conscious 7-month-old infant with a complete airway obstruction after a piece of food was swallowed. Help has been called. During the third cycle, the infant becomes limp and unresponsive. Which action should the nurse take next?",
    "options": [
@@ -1172,7 +1188,7 @@
     "asthma-copd-pneumonia"
    ],
    "ref": "Module 15 · Oxygenation · Lifespan Considerations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A client at 28 weeks' gestation is admitted with pneumonia and an SpO₂ of 93% on room air. Which actions should the nurse include in the plan of care? Select all that apply.",
    "options": [
@@ -1488,7 +1504,7 @@
     "diagnostics-abg"
    ],
    "ref": "Module 15 · Oxygenation · Lifespan Considerations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "The nurse at an outpatient clinic reviews the complete blood counts of a married couple, both 45 years old, who came in for routine physicals. Refer to the laboratory results. Which interpretation is correct?",
    "exhibit": {
@@ -1778,7 +1794,14 @@
    "focus": "Nursing Interventions",
    "hintContent": "Identify what is stopping this client from breathing deeply.",
    "hintStrategy": "When a client refuses care, look for the cause of the refusal and choose the option that removes it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Treat pain first. A client who is not hurting breathes deeper."
+   ],
+   "guide": [
+    "airway-clearance|Which breathing and coughing skills do you teach?",
+    "airway-clearance|Worked case: Mr. R on post-op day 2"
+   ]
   },
   {
    "id": "m15-x2-047",
@@ -1987,7 +2010,10 @@
    "focus": "Prioritization",
    "hintContent": "Recall the most serious adverse effect of acetylcysteine and how it is prevented.",
    "hintStrategy": "Separate expected effects from adverse reactions; an airway change always takes priority over comfort or reassurance.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "It can also cause bronchospasm. If wheezing starts, stop it and give the bronchodilator."
+   ]
   },
   {
    "id": "m15-x2-053",
@@ -2855,7 +2881,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "hintContent": "Recall the order of nebulized medications and the main risk of acetylcysteine.",
-   "hintStrategy": "For sequence-based SATA, check that each option preserves the safe order of medications."
+   "hintStrategy": "For sequence-based SATA, check that each option preserves the safe order of medications.",
+   "hl": [
+    "So give albuterol first. If wheezing starts, stop it and give the bronchodilator.",
+    "so have suction ready for a weak cough.",
+    "The sulfur (\"rotten egg\") smell is expected."
+   ]
   },
   {
    "id": "m15-x2-076",

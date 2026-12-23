@@ -65,7 +65,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|Common traps with pulse, breathing, and SpO₂",
+    "vs-pulse-respirations-spo2|What changes the pulse rate, and why"
+   ],
+   "hl": [
+    "treating a normal number as a stable client. Better: read the trend.",
+    "check the dressing, drains, skin, and mental status."
+   ]
   },
   {
    "id": "vs-pr-003",
@@ -98,7 +106,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|What changes the pulse rate, and why",
+    "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number"
+   ],
+   "hl": [
+    "press firmly on the wound first.",
+    "A pulse that is weak everywhere points to a whole-body problem"
+   ]
   },
   {
    "id": "vs-pr-004",
@@ -129,7 +145,16 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number",
+    "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses"
+   ],
+   "hl": [
+    "A pulse that is weak on one side points to a local problem",
+    "Check color, warmth, capillary refill",
+    "Check perfusion: capillary refill, color"
+   ]
   },
   {
    "id": "vs-pr-005",
@@ -255,7 +280,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+   ],
+   "hl": [
+    "stay, keep the client awake, and coach deep breaths.",
+    "Opioids, sedatives, and alcohol depress the breathing center and slow it."
+   ]
   },
   {
    "id": "vs-pr-009",
@@ -317,7 +349,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+   ],
+   "hl": [
+    "turn the client on the side first, with suction close by."
+   ]
   },
   {
    "id": "vs-pr-011",
@@ -379,7 +417,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|Pulse oximetry: get a reading you can trust",
+    "vs-pulse-respirations-spo2|Common traps with pulse, breathing, and SpO₂"
+   ],
+   "hl": [
+    "They may read falsely high and hide low oxygen.",
+    "check breathing effort, color, and mental status"
+   ]
   },
   {
    "id": "vs-pr-013",
@@ -480,7 +526,7 @@
    "id": "vs-pr-016",
    "topic": "vs-pulse-respirations-spo2",
    "type": "mcq",
-   "stem": "A 82-year-old client’s resting radial pulse is 92, regular, and 2+. Her last three readings were 88 to 94. A nursing student says, “That’s tachycardia for someone her age.” How should the nurse respond?",
+   "stem": "An 82-year-old client’s resting radial pulse is 92, regular, and 2+. Her last three readings were 88 to 94. A nursing student says, “That’s tachycardia for someone her age.” How should the nurse respond?",
    "options": [
     "“Older adults should be between 60 and 80, so you’re right to flag it.”",
     "“Recount it apically for a full minute before we decide.”",
@@ -526,7 +572,7 @@
     "Incorrect. Adult norms do not apply to infants. Using them would label a normal infant as sick."
    ],
    "priority": false,
-   "rationale": "Normal heart rates are much faster in infants than adults, because their small hearts pump little blood per beat. Ranges vary by reference, from about 100 up to 160 or 170 beats per minute. A regular rate of 148 in a calm infant is expected. The apical pulse, counted for a full minute, is the right method for infants. Always compare with age-based ranges, not adult ones.",
+   "rationale": "Normal heart rates are much faster in infants than adults, because their small hearts pump little blood per beat. Ranges vary by reference, from about 100 up to 170 or 190 beats per minute when awake. A regular rate of 148 in a calm infant is expected. The apical pulse, counted for a full minute, is the right method for infants. Always compare with age-based ranges, not adult ones.",
    "takeaway": "Use age-based ranges: an infant rate in the 140s is normal.",
    "hintContent": "Which age group’s normal range applies here?",
    "hintStrategy": "For children, always compare to the right age range, not adult norms.",
@@ -724,7 +770,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses"
+   ],
+   "hl": [
+    "Use a Doppler for any pulse you cannot feel before you chart it as absent."
+   ]
   },
   {
    "id": "vs-pr-024",
@@ -846,9 +898,17 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|Pulse oximetry: get a reading you can trust",
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+   ],
+   "hl": [
+    "It shows the percent of hemoglobin that is full, not how much hemoglobin there is.",
+    "A low hemoglobin means less oxygen is carried"
+   ]
   },
   {
    "id": "vs-pr-028",
@@ -879,7 +939,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 1,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|Respirations: what you count and how",
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+   ],
+   "hl": [
+    "Irregular or abnormal breathing, or an infant: count a full 60 seconds.",
+    "Recount when the child is calm or asleep."
+   ]
   },
   {
    "id": "vs-pr-029",
@@ -1053,7 +1121,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "vs-pulse-respirations-spo2|Pulse oximetry: get a reading you can trust"
+   ],
+   "hl": [
+    "Dirt, dark nail polish, and artificial nails can block the light.",
+    "Carbon monoxide and severe anemia also fool the device.",
+    "Movement or shivering",
+    "Cold fingers have tight vessels and a weak signal.",
+    "Do not use the same arm as a blood pressure cuff."
+   ]
   },
   {
    "id": "vs-pr-034",
@@ -1244,7 +1322,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "vs-pulse-respirations-spo2|Pulse sites: pick the site that fits the question"
+   ],
+   "hl": [
+    "Adult and child CPR checks",
+    "infant CPR check",
+    "child CPR",
+    "you check the femoral site and the pulses below it",
+    "Gently, one side only."
+   ]
   },
   {
    "id": "vs-pr-039",
@@ -1278,7 +1366,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
+   ],
+   "hl": [
+    "slower, deeper breaths, spirometer goal met, and steady SpO₂."
+   ]
   },
   {
    "id": "vs-pr-040",
@@ -1351,8 +1445,19 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses",
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate",
+    "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number"
+   ],
+   "hl": [
+    "A new absent pulse",
+    "Hard to wake or barely breathing",
+    "Report it if it is new.",
+    "Thready beats are weak and fade with light pressure, as in blood loss"
+   ]
   },
   {
    "id": "vs-pr-042",

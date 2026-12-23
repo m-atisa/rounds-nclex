@@ -200,7 +200,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Reading the WBC count and differential",
+    "infection-assessment-lifespan|Body-system infection assessment with lifespan tips"
+   ],
+   "hl": [
+    "With neutropenia, pus and redness may be absent. Fever may be the only sign."
+   ]
   },
   {
    "id": "m9-dx-007",
@@ -379,7 +386,7 @@
    "options": [
     "“Serology is more accurate than a culture for most bacterial infections.”",
     "“A rapid strep test finds parts of the organism itself and can give results in minutes.”",
-    "“An antibody titer that rises during recovery confirms the diagnosis.”",
+    "“One positive antibody test proves the client has an active infection today.”",
     "“A rapid antigen test measures how many antibodies the client has made.”",
     "“Serology looks for antibodies, so it can be negative very early in an infection.”"
    ],
@@ -390,11 +397,11 @@
    "optionRationales": [
     "Incorrect. Serology helps with organisms that are hard to culture, but it is not as accurate as culture.",
     "Correct. Direct antigen tests detect antigens from the organism and give rapid, point-of-care results.",
-    "Incorrect. A titer that rises in the acute phase and falls in recovery supports the diagnosis. A titer still rising during recovery is not the expected pattern.",
+    "Incorrect. Antibodies can stay in the blood for years after an old infection or a vaccine. A rise between two samples taken weeks apart points to a recent infection.",
     "Incorrect. This mixes up the tests. Antigen tests find the organism; serology finds antibodies.",
     "Correct. Serology is indirect. If the body has not made antibodies yet, the test may miss an early infection."
    ],
-   "rationale": "Serologic testing identifies infecting agents indirectly by finding antibodies to the suspected organism. A titer that rises during the acute phase and begins to fall during convalescence supports the diagnosis. Serology is less accurate than culture but useful for hard-to-culture organisms such as hepatitis B and HIV. Direct antigen tests find antigens from the organism itself. They give rapid, accurate results at the point of care, such as the rapid strep test.",
+   "rationale": "Serologic testing identifies infecting agents indirectly by finding antibodies to the suspected organism. One positive result may only show an old infection or a vaccine. A clear rise between two samples taken weeks apart points to a recent infection. Serology is less accurate than culture for most bacteria but useful for hard-to-culture organisms. Direct antigen tests find antigens from the organism itself. They give rapid results at the point of care, such as the rapid strep test.",
    "takeaway": "Antigen test = the organism, fast. Serology = the body’s antibodies, indirect and may lag.",
    "hintContent": "Ask what each test is looking for: the germ or the body’s response.",
    "hintStrategy": "Sort each statement by which test it describes, then check the facts.",
@@ -810,7 +817,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Pregnancy and older adults: protect and look closer"
+   ],
+   "hl": [
+    "MMR is live, so give it after delivery."
+   ]
   },
   {
    "id": "m9-dx-025",
@@ -1015,7 +1028,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Worked case: Mr. Werner, chemotherapy and pneumonia",
+    "infection-assessment-lifespan|Independent care: supportive measures, isolation needs, other therapies"
+   ],
+   "hl": [
+    "Humidified air thins secretions. No cough suppressant, because coughing clears the lungs."
+   ]
   },
   {
    "id": "m9-dx-031",
@@ -1186,7 +1206,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Reading the WBC count and differential",
+    "infection-assessment-lifespan|Common traps in infection assessment and testing"
+   ],
+   "hl": [
+    "With neutropenia, pus and redness may be absent. Fever may be the only sign."
+   ]
   },
   {
    "id": "m9-dx-036",
@@ -1287,7 +1314,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Body-system infection assessment with lifespan tips",
+    "urinary-tract-infection|Infants, children, and adolescents"
+   ],
+   "hl": [
+    "UTI in a male needs work-up"
+   ]
   },
   {
    "id": "m9-dx-039",
@@ -1352,7 +1386,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Reading the WBC count and differential",
+    "infection-assessment-lifespan|Who is most at risk for infection"
+   ],
+   "hl": [
+    "Leukocytosis with bands is enough reason to call the provider.",
+    "More bands than normal is a shift to the left"
+   ]
   },
   {
    "id": "m9-dx-041",
@@ -1385,7 +1427,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-assessment-lifespan|Infants and children: different signs, different rules"
+   ],
+   "hl": [
+    "turn the child onto the side and check airway and breathing first"
+   ]
   },
   {
    "id": "m9-dx-042",

@@ -1,0 +1,131 @@
+[
+ {
+  "lesson": "m51/nurse-safety",
+  "append": {
+   "section": "After a needlestick or splash: act fast",
+   "field": "bullets",
+   "value": [
+    "<b>Hepatitis B exposure:</b> a nurse with proven immunity needs no hepatitis B treatment. A nurse who is not immune gets HBIG and the vaccine as soon as possible, best within 24 hours.",
+    "<b>Take every HIV PEP dose for 28 days.</b> Missed doses lower protection. If nausea makes you miss doses, call employee health right away."
+   ]
+  },
+  "why": "m51-ns-007, 008 and 042 test timing, immunity, and missed doses."
+ },
+ {
+  "lesson": "m51/nurse-safety",
+  "find": "Tuck long hair away and wear a breakaway lanyard.",
+  "replace": "Tuck long hair away and wear a breakaway lanyard. Do not drape a stethoscope around your neck, because it can be grabbed.",
+  "why": "m51-ns-027 tests the stethoscope."
+ },
+ {
+  "lesson": "m51/nurse-safety",
+  "append": {
+   "section": "Safe patient handling: let the equipment lift",
+   "field": "bullets",
+   "value": "<b>Back belts</b> do not prevent injury. Use the equipment instead."
+  },
+  "why": "m51-ns-020 tests this."
+ },
+ {
+  "id": "m51-ns-007",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "nurse-safety|After a needlestick or splash: act fast",
+    "nurse-safety|Occupational exposure: routes and risk by virus"
+   ],
+   "hl": [
+    "A nurse who is not immune gets HBIG and the vaccine as soon as possible, best within 24 hours.",
+    "After exposure, a nonimmune worker gets hepatitis B immune globulin (HBIG) plus the vaccine."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ns-008",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "nurse-safety|After a needlestick or splash: act fast"
+   ],
+   "hl": [
+    "a nurse with proven immunity needs no hepatitis B treatment."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ns-042",
+  "set": {
+   "guide": [
+    "nurse-safety|After a needlestick or splash: act fast"
+   ],
+   "hl": [
+    "Take every HIV PEP dose for 28 days.",
+    "If nausea makes you miss doses, call employee health right away."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ns-027",
+  "set": {
+   "guide": [
+    "nurse-safety|Workplace violence: cues, de-escalation, and reporting"
+   ],
+   "hl": [
+    "Tuck long hair away and wear a breakaway lanyard.",
+    "Do not drape a stethoscope around your neck, because it can be grabbed.",
+    "Never let a person stand between you and the exit."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ns-017",
+  "set": {
+   "guide": [
+    "nurse-safety|Occupational exposure: routes and risk by virus"
+   ],
+   "hl": [
+    "The infection-control nurse tracks all infections, teaches staff, and may run the OSHA exposure control plan."
+   ]
+  },
+  "why": "Extra sections did not help answer the item."
+ },
+ {
+  "id": "m51-ns-030",
+  "set": {
+   "guide": [
+    "nurse-safety|Hazardous drugs, chemicals, and latex"
+   ],
+   "hl": [
+    "two pairs of chemotherapy-tested gloves and a fluid-resistant disposable gown",
+    "wear the same PPE for excreta from a client who got chemotherapy in the last 48 hours.",
+    "use the labeled hazardous drug container."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ns-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact."
+ },
+ {
+  "id": "m51-ns-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact."
+ },
+ {
+  "id": "m51-ns-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact."
+ }
+]

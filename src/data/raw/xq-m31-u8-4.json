@@ -73,7 +73,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Levels of anxiety: match the action"
+   ],
+   "hl": [
+    "let another staff member bring the medicine so you can stay.",
+    "firm, simple directions"
+   ]
   },
   {
    "id": "m31-nc-003",
@@ -162,7 +169,7 @@
     "Incorrect. Anger is a normal feeling after a loss. By itself it does not show failed coping, though the nurse keeps listening.",
     "Correct. Saying he cannot cope is a key subjective cue of ineffective coping."
    ],
-   "rationale": "Ineffective coping (called maladaptive coping in NANDA-I 2024–2026) means the person’s efforts are not managing the stressor. Cues include statements of inability to cope, failure to meet role or self-care demands, harmful coping such as heavy drinking, and withdrawal from support. Job seeking, a retraining class, and open talk with his wife are healthy problem-focused and support-seeking efforts. Feeling angry some days is a normal reaction to loss. Heavy drinking also calls for screening for substance misuse and suicide risk.",
+   "rationale": "Ineffective coping means the person’s efforts are not managing the stressor. Cues include statements of inability to cope, failure to meet role or self-care demands, harmful coping such as heavy drinking, and withdrawal from support. Job seeking, a retraining class, and open talk with his wife are healthy problem-focused and support-seeking efforts. Feeling angry some days is a normal reaction to loss. Heavy drinking also calls for screening for substance misuse and suicide risk.",
    "takeaway": "Ineffective coping shows as “I can’t cope,” unmet roles, harmful habits, and withdrawal.",
    "hintContent": "Which behaviors make the situation worse rather than better?",
    "hintStrategy": "Separate healthy coping (problem-focused, support-seeking) from cues that coping has failed.",
@@ -227,7 +234,7 @@
     "Incorrect. Frequent crying signals distress and needs a depression screen, but physical harm to the mother is the more urgent risk."
    ],
    "priority": true,
-   "rationale": "Every finding fits caregiver role strain (now called excessive caregiving burden in NANDA-I). The priority is safety. Shaking a dependent older adult may be abuse and puts the mother at immediate risk. The nurse assesses the mother for injury, supports the daughter without judgment, arranges urgent respite, and reports suspected abuse of a disabled adult as state law requires. In North Carolina, suspected abuse of a disabled adult is reported to the county department of social services. The other cues are then addressed with support groups, a social worker, and screening.",
+   "rationale": "Every finding fits caregiver role strain. The priority is safety. Shaking a dependent older adult may be abuse and puts the mother at immediate risk. The nurse assesses the mother for injury, supports the daughter without judgment, arranges urgent respite, and reports suspected abuse of a disabled adult as state law requires. In North Carolina, suspected abuse of a disabled adult is reported to the county department of social services. The other cues are then addressed with support groups, a social worker, and screening.",
    "takeaway": "In caregiver strain, check safety for both people first; harm to a dependent person outranks all other cues.",
    "hintContent": "Which finding means someone could be hurt today?",
    "hintStrategy": "When all options show distress, choose the one that signals physical danger to a vulnerable person.",
@@ -237,7 +244,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|When coping breaks down"
+   ],
+   "hl": [
+    "Check for injury, arrange urgent respite, and report.",
+    "Ask about safety for both"
+   ]
   },
   {
    "id": "m31-nc-008",
@@ -310,7 +324,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "stress-nursing-care|Health promotion: preventing stress-related illness",
+    "stress-nursing-care|Teaching relaxation skills"
+   ],
+   "hl": [
+    "adults need at least 150 minutes of moderate activity a week",
+    "adults need 7 or more hours a night.",
+    "family, friends, faith community, and groups buffer stress."
+   ]
   },
   {
    "id": "m31-nc-010",
@@ -341,7 +364,15 @@
    "focus": "Client Teaching",
    "difficulty": 1,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Health promotion: preventing stress-related illness",
+    "stress-nursing-care|Teaching relaxation skills"
+   ],
+   "hl": [
+    "caffeine, alcohol, and nicotine. They do not relieve stress for long.",
+    "no caffeine late"
+   ]
   },
   {
    "id": "m31-nc-011",
@@ -410,7 +441,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "stress-nursing-care|Health promotion: preventing stress-related illness"
+   ],
+   "hl": [
+    "It brings cynicism and a sense of not achieving anything.",
+    "Warning signs include dread before shifts, numbness, irritability, and errors."
+   ]
   },
   {
    "id": "m31-nc-013",
@@ -682,7 +720,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "stress-nursing-care|Teaching relaxation skills"
+   ],
+   "hl": [
+    "Skip injured or painful areas.",
+    "Notice its sights, sounds, smells, and feel.",
+    "Practice makes them work better, so teach them before the client needs them."
+   ]
   },
   {
    "id": "m31-nc-021",
@@ -846,7 +892,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Levels of anxiety: match the action"
+   ],
+   "hl": [
+    "dim lights, keep the room quiet, and report what they see.",
+    "The RN teaches, asks about self-harm, and judges improvement."
+   ]
   },
   {
    "id": "m31-nc-026",
@@ -882,7 +935,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "agitation, fever, sweating, and muscle twitching.",
+    "Take weeks to work.",
+    "Don’t stop suddenly."
+   ]
   },
   {
    "id": "m31-nc-027",
@@ -944,7 +1005,15 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety",
+    "stress-nursing-care|Lifespan: children, teens, and older adults"
+   ],
+   "hl": [
+    "Call the provider about safer options before giving it.",
+    "because they raise fall and confusion risk."
+   ]
   },
   {
    "id": "m31-nc-029",
@@ -975,7 +1044,15 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Screening for suicide and substance use",
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "Someone stays with the teen, locks up guns and pills, and gets an evaluation today.",
+    "Watch for new suicidal thoughts under age 25"
+   ]
   },
   {
    "id": "m31-nc-030",
@@ -1006,7 +1083,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "when the client checks a fear against the facts alone. Avoiding feared places keeps anxiety going."
+   ]
   },
   {
    "id": "m31-nc-031",
@@ -1076,7 +1159,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Crisis: types and crisis intervention"
+   ],
+   "hl": [
+    "Safety comes first: ask about suicide and harm to others."
+   ]
   },
   {
    "id": "m31-nc-033",
@@ -1115,7 +1204,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stress-nursing-care|Crisis: types and crisis intervention"
+   ],
+   "hl": [
+    "Safety comes first: ask about suicide and harm to others.",
+    "Then focus on the current problem, not childhood history.",
+    "Mobilize supports and set small, concrete steps."
+   ]
   },
   {
    "id": "m31-nc-034",
@@ -1179,7 +1276,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Anxiety disorders and OCD: recognize and respond"
+   ],
+   "hl": [
+    "Early on, do not block rituals. Anxiety will spike.",
+    "limit rituals gradually by agreement."
+   ]
   },
   {
    "id": "m31-nc-036",
@@ -1349,7 +1453,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -1382,7 +1486,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Screening for suicide and substance use",
+    "stress-nursing-care|Crisis: types and crisis intervention"
+   ],
+   "hl": [
+    "Stay with the client and have a coworker alert the provider and security.",
+    "anyone who knows the facts can petition a magistrate or clerk"
+   ]
   },
   {
    "id": "m31-nc-042",
@@ -1415,7 +1527,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stress-nursing-care|Lifespan: children, teens, and older adults"
+   ],
+   "hl": [
+    "new confusion may be delirium, not just stress.",
+    "Check vital signs, oxygen saturation, and recent medicine changes first."
+   ]
   }
  ]
 }

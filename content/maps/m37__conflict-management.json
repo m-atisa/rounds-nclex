@@ -1,0 +1,90 @@
+{
+ "center": "Conflict and incivility at work",
+ "note": "Conflict is normal. Bring it out early, and never give ground on safety.",
+ "branches": [
+  {
+   "title": "Four levels",
+   "link": "is sorted by",
+   "kind": "concept",
+   "points": [
+    "Intrapersonal: torn inside one person",
+    "Interpersonal: two people clash",
+    "Intergroup: departments or professions",
+    "Interorganizational: competing hospitals"
+   ]
+  },
+  {
+   "title": "Open or hidden",
+   "link": "can be",
+   "kind": "sign",
+   "points": [
+    "Overt: stated openly, easier to fix",
+    "Covert: gossip, sarcasm, sick calls, lateness",
+    "Surface it safely, without punishment",
+    "A “no conflict” unit may be hiding it"
+   ]
+  },
+  {
+   "title": "Causes and prevention",
+   "link": "grows from",
+   "kind": "cause",
+   "points": [
+    "Unclear roles: leaders assign them",
+    "Unfair workload: set clear criteria",
+    "Angry families are often scared",
+    "Address early signs right away"
+   ]
+  },
+  {
+   "title": "Pick the style",
+   "link": "is handled by choosing",
+   "kind": "test",
+   "points": [
+    "Safety at risk: compete, stand firm",
+    "Complex issue: collaborate, win–win",
+    "Short time, equal power: compromise",
+    "Avoid to cool down; accommodate small things"
+   ]
+  },
+  {
+   "title": "Steps in the moment",
+   "link": "is calmed by",
+   "kind": "action",
+   "points": [
+    "Safety and privacy first",
+    "Let each person speak",
+    "Facts and “we,” not blame",
+    "Agree on a plan and check back"
+   ]
+  },
+  {
+   "title": "Never tolerate",
+   "link": "turns harmful with",
+   "kind": "danger",
+   "points": [
+    "Incivility, verbal abuse, horizontal violence, bullying",
+    "Bullying is repeated; withholding report is sabotage",
+    "Document, report, do not join in",
+    "Threats: keep distance, call security"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "hidden conflict can grow into bullying"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "the style guides how you talk it through"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "the cause points to the best style"
+  }
+ ],
+ "nclex": "Move the conflict away from clients first. If anyone may be harmed, call security before talking."
+}

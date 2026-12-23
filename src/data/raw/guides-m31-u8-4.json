@@ -31,7 +31,7 @@
    "keyTerms": [
     {
      "term": "Ineffective coping",
-     "def": "Coping efforts that do not manage the stressor, so the person cannot meet role demands or solve problems. NANDA-I 2024–2026 calls it maladaptive coping."
+     "def": "Coping efforts that do not manage the stressor, so the person cannot meet role demands or solve problems."
     },
     {
      "term": "Defensive coping",
@@ -39,7 +39,7 @@
     },
     {
      "term": "Caregiver role strain",
-     "def": "Difficulty carrying out the caregiver role, with fatigue, worry, and strained relationships. NANDA-I 2024–2026 calls it excessive caregiving burden."
+     "def": "Difficulty carrying out the caregiver role, with fatigue, worry, and strained relationships."
     },
     {
      "term": "Stress overload",
@@ -160,7 +160,10 @@
      "check": {
       "q": "A client after a stroke refuses therapy and says the therapist “doesn’t know what she’s doing.” He has blamed every staff member this week. Which pattern fits?",
       "a": "Defensive coping. He protects his self-image by blaming others. Stay calm, build trust, and give small, specific feedback rather than arguing."
-     }
+     },
+     "bullets": [
+      "<b>Caregiver hurt the person in their care?</b> This outranks fatigue or crying. Check for injury, arrange urgent respite, and report. In NC, call the county Department of Social Services."
+     ]
     },
     {
      "heading": "Levels of anxiety: match the action",
@@ -200,7 +203,9 @@
       "Use a calm, low voice and short sentences.",
       "Do not leave a client in panic alone.",
       "Rule out physical causes of new anxiety, such as low blood sugar, low oxygen, or a heart problem.",
-      "Once the client is calmer, ask what helped and plan for next time."
+      "Once the client is calmer, ask what helped and plan for next time.",
+      "<b>In panic,</b> let another staff member bring the medicine so you can stay.",
+      "<b>A nurse aide may</b> dim lights, keep the room quiet, and report what they see. The RN teaches, asks about self-harm, and judges improvement."
      ],
      "check": {
       "q": "A client is shaking, pacing, and cannot answer simple questions before surgery. You were going to teach incentive spirometry. What now?",
@@ -271,7 +276,9 @@
       "<b>Substance use:</b> ask how much and how often, without judgment. Tools include AUDIT-C and CAGE.",
       "<b>Warning signs:</b> hopelessness, talk of being a burden, giving things away, a sudden calm after deep sadness.",
       "<b>Means:</b> ask about firearms and stored pills. Safe storage saves lives.",
-      "<b>Safety plan:</b> warning signs, coping steps, people to call, 988, and a safe place."
+      "<b>Safety plan:</b> warning signs, coping steps, people to call, 988, and a safe place.",
+      "<b>Plan, means, and leaving now?</b> Stay with the client and have a coworker alert the provider and security. Paperwork and phone numbers come after.",
+      "<b>Caller’s teen talks of ending it?</b> Someone stays with the teen, locks up guns and pills, and gets an evaluation today. New agitation on an antidepressant adds risk."
      ],
      "check": {
       "q": "A client’s PHQ-9 item 9 says “several days.” You also planned to teach sleep hygiene. Which comes first?",
@@ -362,7 +369,10 @@
      "bullets": [
       "Check for a positive response and side effects at each visit.",
       "Ask about herbs such as St. John’s wort, which can add to serotonin effects.",
-      "Benzodiazepines carry a boxed warning for misuse, dependence, and withdrawal."
+      "Benzodiazepines carry a boxed warning for misuse, dependence, and withdrawal.",
+      "<b>Serotonin syndrome signs:</b> agitation, fever, sweating, and muscle twitching. Report them right away.",
+      "<b>CBT is working</b> when the client checks a fear against the facts alone. Avoiding feared places keeps anxiety going.",
+      "<b>Benzodiazepine ordered for an older adult</b> who drinks or uses a walker? Call the provider about safer options before giving it."
      ]
     },
     {
@@ -451,7 +461,7 @@
      "bullets": [
       "USPSTF advises anxiety screening for ages 8–18 and adults up to 64. Evidence is not yet clear for adults 65 and older.",
       "Explain the limits of teen privacy up front: harm to self or others must be shared.",
-      "After a move to a facility, new confusion may be delirium, not just stress. Check for physical causes.",
+      "After a move to a facility, new confusion may be delirium, not just stress. Check vital signs, oxygen saturation, and recent medicine changes first.",
       "Caregivers of children or older adults need screening and respite too."
      ]
     },
@@ -563,7 +573,7 @@
       "Your course materials list OCD (31.C) as its own exemplar, apart from anxiety disorders (31.A). That fits the current standard: since DSM-5 (2013), OCD has its own chapter, “Obsessive-Compulsive and Related Disorders,” and is no longer an anxiety disorder. Anxiety still drives the rituals.",
       "Your course materials describe “an adult with OCD fear of germs washing/cleaning compulsively.” That wording is garbled. Clear version: the fear of germs is the obsession; the washing is the compulsion.",
       "Your course materials use the term “patient.” This lesson uses “client,” the NCLEX word.",
-      "NANDA-I labels: ineffective coping, caregiver role strain, and anxiety are the familiar names. Current standard: NANDA-I 2024–2026 renamed them maladaptive coping, excessive caregiving burden, and excessive anxiety. The NCLEX tests the problem and the action, not the label.",
+      "NANDA-I labels: ineffective coping, caregiver role strain, and anxiety are the familiar names. Newer NANDA-I editions change some label names. Use the list your course gives you. The NCLEX tests the problem and the action, not the label.",
       "Your course materials list the SRRS without cutoffs. Current standard: 300+ points in a year is high risk and 150–299 moderate. It shows risk, not certainty, and ignores appraisal and daily hassles.",
       "North Carolina notes were checked against N.C. G.S. 122C-261, 122C-263, and 122C-268 and NC DHHS 988 information (December 2026)."
      ]

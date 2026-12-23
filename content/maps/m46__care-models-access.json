@@ -1,0 +1,90 @@
+{
+ "center": "Getting the right care, paid for",
+ "note": "Keep the client safe first. Then fix what blocks care.",
+ "branches": [
+  {
+   "title": "Three care frameworks",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Managed care: cost and quality for groups",
+    "Case management: connects one complex client",
+    "Patient-focused: client’s wishes lead",
+    "Unsafe wish: ask why, explain, offer options"
+   ]
+  },
+  {
+   "title": "Blocked access",
+   "link": "comes from",
+   "kind": "cause",
+   "points": [
+    "Step 1: get in, usually with coverage",
+    "Step 2: reach a site with the service",
+    "Step 3: find a provider they trust",
+    "Rural distance; no interpreter; cost"
+   ]
+  },
+  {
+   "title": "Who pays",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Medicare: 65+, disability, or kidney failure",
+    "Medicaid: low income; long nursing home stays",
+    "CHIP: child above the Medicaid limit",
+    "Underinsured: has a plan, needs not covered"
+   ]
+  },
+  {
+   "title": "Nurse actions",
+   "link": "needs",
+   "kind": "action",
+   "points": [
+    "Case manager referral on admission",
+    "HMO: arrange referral before discharge",
+    "No regular provider: book a medical home",
+    "No coverage: sliding-fee clinic, social work"
+   ]
+  },
+  {
+   "title": "Emergency law",
+   "link": "protects by",
+   "kind": "danger",
+   "points": [
+    "Screen everyone, whatever they can pay",
+    "Stabilize, or arrange a proper transfer",
+    "Payment questions never delay screening",
+    "Not insurance; no free follow-up"
+   ]
+  },
+  {
+   "title": "Teach when to go",
+   "link": "needs",
+   "kind": "teach",
+   "points": [
+    "911: chest pressure, one-sided weakness, heavy bleeding",
+    "Pregnant with headache and spots: 911",
+    "Colds and refills: clinic",
+    "Rationing pills: assess, then find help"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Name the blocked step, then fix it"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Emergency screening does not depend on coverage"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Cost fear delays emergency care"
+  }
+ ],
+ "nclex": "Assess and treat first. Then choose the respectful answer that fixes the barrier. Reject blame, delay, and short-term workarounds."
+}

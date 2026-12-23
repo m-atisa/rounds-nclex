@@ -95,6 +95,12 @@ interface QuestionBase {
   bestAnswer?: boolean;
   /** Keep the option order as written (questions copied from a course test). */
   fixedOrder?: boolean;
+  /** Study-guide parts that teach this ("topicId|Heading"), when the automatic match isn't the right one. */
+  guide?: string[];
+  /** Exact lesson text to highlight for this question, when the automatic highlight isn't the right one. */
+  hl?: string[];
+  /** Shown with the rationale when a course test's printed key needs a clinical clarification. */
+  note?: string;
   /** Question number in the source test. */
   n?: number;
   /** Legacy (case studies removed). */
@@ -221,6 +227,16 @@ export interface Topic {
   mnemonics?: { name: string; text: string }[];
   recap?: string[];
   checks?: SelfCheck[];
+}
+
+/** One nursing concept map per lesson (content/maps/<module>__<topic>.json). */
+export interface ConceptMapData {
+  center: string;
+  note: string;
+  /** Six branches, clockwise reading order: 0–2 top row, 3–5 bottom row. */
+  branches: { title: string; link: string; kind: string; points: string[] }[];
+  links: { from: number; to: number; label: string }[];
+  nclex: string;
 }
 
 export interface Flashcard {

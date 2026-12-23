@@ -1,0 +1,212 @@
+[
+  {
+    "lesson": "m49/malpractice-standard-care",
+    "append": {
+      "section": "Preventing errors and responding to them",
+      "field": "bullets",
+      "value": "If a drug or infusion is causing the harm, stop it first and keep the IV open. Then assess, call for help, and notify the provider."
+    },
+    "why": "x1-033 tests this; the steps started with assessment only."
+  },
+  {
+    "lesson": "m49/malpractice-standard-care",
+    "append": {
+      "section": "Preventing errors and responding to them",
+      "field": "bullets",
+      "value": "Telephone order: write it down, read it back, and get the prescriber to confirm. Do this before you act."
+    },
+    "why": "x1-041 tests read-back; not taught."
+  },
+  {
+    "lesson": "m49/malpractice-standard-care",
+    "append": {
+      "section": "Preventing errors and responding to them",
+      "field": "bullets",
+      "value": "A nurse who seems impaired: remove the nurse from client care first. Then follow policy for reporting."
+    },
+    "why": "x1-044 tests this order; not taught."
+  },
+  {
+    "lesson": "m49/malpractice-standard-care",
+    "append": {
+      "section": "What must be proven? The six elements",
+      "field": "bullets",
+      "value": "Duty ends only when you hand off to another qualified nurse. Leaving before that is abandonment."
+    },
+    "why": "x1-040 tests abandonment; not taught here."
+  },
+  {
+    "lesson": "m49/malpractice-standard-care",
+    "append": {
+      "section": "Negligence vs. malpractice: whose standard?",
+      "field": "bullets",
+      "value": "Floated or given a task you are not trained to do? Tell the charge nurse. Take the parts you can do safely, and do not simply leave."
+    },
+    "why": "x1-038 tests unsafe assignment; not taught."
+  },
+  {
+    "lesson": "m49/malpractice-standard-care",
+    "append": {
+      "section": "Documentation and liability insurance",
+      "field": "bullets",
+      "value": "Chart the real time care was given. If you forgot to chart, add a late entry. Label it with the current time and the time the care happened."
+    },
+    "why": "x1-045 and x1-046 test late charting; not taught."
+  },
+  {
+    "id": "m49-u7-004",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies policy type to a scenario."
+  },
+  {
+    "id": "m49-u7-007",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies several safety rules to a client."
+  },
+  {
+    "id": "m49-pro-022",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Sorts items into taught categories."
+  },
+  {
+    "id": "m49-pro-030",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Matches a behavior to a taught table."
+  },
+  {
+    "id": "m49-x1-054",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Identifies one taught doctrine."
+  },
+  {
+    "id": "m49-x1-062",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught doctrine."
+  },
+  {
+    "id": "m49-x1-033",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|Preventing errors and responding to them"
+      ],
+      "hl": [
+        "If a drug or infusion is causing the harm, stop it first and keep the IV open."
+      ]
+    },
+    "why": "Opened general strategies."
+  },
+  {
+    "id": "m49-x1-041",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|Preventing errors and responding to them"
+      ],
+      "hl": [
+        "Telephone order: write it down, read it back, and get the prescriber to confirm."
+      ]
+    },
+    "why": "Read-back line now taught."
+  },
+  {
+    "id": "m49-x1-044",
+    "set": {
+      "hl": [
+        "A nurse who seems impaired: remove the nurse from client care first."
+      ]
+    },
+    "why": "Highlights the first action."
+  },
+  {
+    "id": "m49-x1-040",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|What must be proven? The six elements"
+      ],
+      "hl": [
+        "Duty ends only when you hand off to another qualified nurse. Leaving before that is abandonment."
+      ]
+    },
+    "why": "Highlight showed only how duty begins."
+  },
+  {
+    "id": "m49-x1-038",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|Negligence vs. malpractice: whose standard?"
+      ],
+      "hl": [
+        "Floated or given a task you are not trained to do? Tell the charge nurse."
+      ]
+    },
+    "why": "Highlights the action."
+  },
+  {
+    "id": "m49-x1-045",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|Documentation and liability insurance"
+      ],
+      "hl": [
+        "Chart the real time care was given."
+      ]
+    },
+    "why": "Highlight was about unanswered pages."
+  },
+  {
+    "id": "m49-x1-046",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|Documentation and liability insurance"
+      ],
+      "hl": [
+        "If you forgot to chart, add a late entry. Label it with the current time and the time the care happened."
+      ]
+    },
+    "why": "Highlights the late-entry rule."
+  },
+  {
+    "id": "m49-x1-049",
+    "set": {
+      "hl": [
+        "The injury resulted directly from the breach.",
+        "Malpractice needs all six elements."
+      ]
+    },
+    "why": "Highlighted foreseeability, a different element."
+  },
+  {
+    "id": "m49-x1-037",
+    "set": {
+      "guide": [
+        "malpractice-standard-care|Box 49.1: four ways nurses are negligent"
+      ],
+      "hl": [
+        "Supervise: not monitoring supervised staff closely enough.",
+        "Knows the aide’s skills and follows up"
+      ]
+    },
+    "why": "Opened the state note, not the supervision duty."
+  },
+  {
+    "id": "m49-x1-036",
+    "set": {
+      "hl": [
+        "Hold it and clarify. Never change the dose yourself.",
+        "go up the chain of command: charge nurse, supervisor, then medical director or rapid response"
+      ]
+    },
+    "why": "Adds the chain of command."
+  }
+]

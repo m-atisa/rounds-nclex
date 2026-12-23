@@ -1,0 +1,148 @@
+[
+ {
+  "lesson": "m36/decision-making",
+  "find": "Naming the main type helps you choose how to decide.",
+  "replace": "Naming the main type helps you choose how to decide. When a competent adult refuses treatment, make sure the refusal is informed. Then respect it, tell the provider, and document.",
+  "why": "m36-dm-012 is keyed to these steps, which were not taught."
+ },
+ {
+  "lesson": "m36/decision-making",
+  "find": "a new, unexpected, or worsening finding, or one that could harm the client before rounds.",
+  "replace": "a new, unexpected, or worsening finding, or one that could harm the client before rounds. Urine output under 30 mL/hr for 2 hours is one example.",
+  "why": "m36-dm-007 and 019 need this number."
+ },
+ {
+  "lesson": "m36/decision-making",
+  "find": "give oxygen and pain medicine as prescribed",
+  "replace": "give oxygen, fluids, and pain medicine as prescribed",
+  "why": "Hydration is core sickle cell crisis care and is tested in m36-dm-030."
+ },
+ {
+  "lesson": "m36/decision-making",
+  "find": "For deeper delegation content",
+  "replace": "Give a float nurse stable clients with predictable needs. For deeper delegation content",
+  "why": "m36-dm-028 tests this rule."
+ },
+ {
+  "id": "m36-dm-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-dm-022",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "decision-making|Lifespan considerations in clinical decisions"
+   ],
+   "hl": [
+    "New severe headache, vision changes, or very high blood pressure is urgent."
+   ]
+  },
+  "why": "One clear danger sign among normal findings is D2; highlight now names it."
+ },
+ {
+  "id": "m36-dm-012",
+  "set": {
+   "guide": [
+    "decision-making|Five types of decisions nurses make"
+   ],
+   "hl": [
+    "When a competent adult refuses treatment, make sure the refusal is informed. Then respect it, tell the provider, and document."
+   ]
+  },
+  "why": "Points to the action."
+ },
+ {
+  "id": "m36-dm-019",
+  "set": {
+   "guide": [
+    "decision-making|What clinical decision making means"
+   ],
+   "hl": [
+    "Urine output under 30 mL/hr for 2 hours is one example."
+   ]
+  },
+  "why": "Points to the deciding number."
+ },
+ {
+  "id": "m36-dm-028",
+  "set": {
+   "guide": [
+    "decision-making|Assignment and delegation basics"
+   ],
+   "hl": [
+    "Give a float nurse stable clients with predictable needs."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m36-dm-030",
+  "set": {
+   "guide": [
+    "decision-making|Worked case: a five-client assignment"
+   ],
+   "hl": [
+    "give oxygen, fluids, and pain medicine as prescribed",
+    "Keep her warm and avoid cold packs."
+   ]
+  },
+  "why": "Points to the care tested."
+ },
+ {
+  "id": "m36-dm-031",
+  "set": {
+   "guide": [
+    "decision-making|The six steps of a decision",
+    "decision-making|Choosing among alternatives when time is short"
+   ],
+   "hl": [
+    "Evaluate the success of the action.",
+    "check sedation and breathing before and after the dose"
+   ]
+  },
+  "why": "Highlight was background on kidney stones."
+ },
+ {
+  "id": "m36-dm-034",
+  "set": {
+   "guide": [
+    "decision-making|Prioritizing care: ABCs and Maslow",
+    "decision-making|Acute, actual, unexpected, unstable: these come first"
+   ],
+   "hl": [
+    "An airway problem comes before a breathing problem.",
+    "Actual (happening now)"
+   ]
+  },
+  "why": "Removes the unrelated pain line."
+ },
+ {
+  "id": "m36-dm-038",
+  "set": {
+   "guide": [
+    "decision-making|Assignment and delegation basics"
+   ],
+   "hl": [
+    "Either way, the RN stays accountable."
+   ]
+  },
+  "why": "Points to accountability."
+ },
+ {
+  "id": "m36-dm-039",
+  "set": {
+   "guide": [
+    "decision-making|Assignment and delegation basics"
+   ],
+   "hl": [
+    "right supervision and evaluation",
+    "When a UAP reports an abnormal finding, assess the client yourself."
+   ]
+  },
+  "why": "Points to supervision."
+ }
+]

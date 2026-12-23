@@ -98,7 +98,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "critical-thinking|Intuition: the gut feeling, used safely"
+   ],
+   "hl": [
+    "Treat it as a cue. Do a focused assessment, check trends, and tell your instructor, charge nurse, or provider."
+   ]
   },
   {
    "id": "m36-ct-004",
@@ -268,7 +274,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "critical-thinking|Reflection: learning from what happened"
+   ],
+   "hl": [
+    "The client still comes first. Check for harm, and check the pulse and blood pressure before giving a late heart medicine."
+   ]
   },
   {
    "id": "m36-ct-009",
@@ -963,7 +975,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "critical-thinking|Intellect: spotting salient cues",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "Points to a change in condition (better or worse)",
+    "Do not delegate assessment, nursing judgment, or evaluation to assistive personnel."
+   ]
   },
   {
    "id": "m36-ct-030",
@@ -1258,7 +1278,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies"
   },
   {
@@ -1359,7 +1379,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
    "bestAnswer": true
   },

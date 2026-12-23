@@ -1,0 +1,85 @@
+{
+ "center": "Ethical principles in care",
+ "note": "Find who has the right to decide, then protect that person's informed choice.",
+ "branches": [
+  {
+   "title": "Five core principles",
+   "link": "rest on",
+   "kind": "concept",
+   "points": [
+    "Autonomy: respect choice. Beneficence: do good.",
+    "Nonmaleficence: prevent harm. Justice: be fair.",
+    "Veracity: tell the whole truth."
+   ]
+  },
+  {
+   "title": "Consent and capacity",
+   "link": "require",
+   "kind": "test",
+   "points": [
+    "Capacity: understands, reasons, and chooses for this decision.",
+    "Provider explains. Nurse witnesses and speaks up.",
+    "Unsure, sedated, or pressured: hold and call the provider.",
+    "Emergency with no known refusal: consent is implied."
+   ]
+  },
+  {
+   "title": "A client refuses",
+   "link": "respond when",
+   "kind": "action",
+   "points": [
+    "Ask why. Fear, cost, or pain may be fixable.",
+    "Make sure risks were explained, then respect it.",
+    "Tell the provider, document, and keep caring."
+   ]
+  },
+  {
+   "title": "Privacy and truth",
+   "link": "protect",
+   "kind": "teach",
+   "points": [
+    "Unknown caller: do not confirm or deny.",
+    "Share for care, with permission, or by law.",
+    "Family asks you to hide it: do not deceive."
+   ]
+  },
+  {
+   "title": "Fair, bias-free care",
+   "link": "call for",
+   "kind": "teach",
+   "points": [
+    "Ask about faith and culture. Never assume.",
+    "Treat reported pain without labels.",
+    "Check for barriers before you teach."
+   ]
+  },
+  {
+   "title": "Do not cross",
+   "link": "are broken by",
+   "kind": "danger",
+   "points": [
+    "Pressuring a capable client \"for their own good.\"",
+    "Restraining or sedating to give refused care.",
+    "Opening a chart you do not need for care."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "A capable client may say no"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Forced good is paternalism, not beneficence"
+  },
+  {
+   "from": 3,
+   "to": 1,
+   "label": "True consent needs honest information"
+  }
+ ],
+ "nclex": "A capable adult decides. If consent is in doubt, stop and call the provider. If conflict will not settle, call the ethics committee."
+}

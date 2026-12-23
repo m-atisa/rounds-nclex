@@ -1,0 +1,228 @@
+[
+ {
+  "lesson": "m38/documentation",
+  "append": {
+   "section": "Why does the record matter?",
+   "field": "bullets",
+   "value": "Client on the floor? Check for injury before you move them. Client about to faint? Have them sit or lie down. Chart after they are safe."
+  },
+  "why": "x1-054 and x1-064 test these first actions."
+ },
+ {
+  "lesson": "m38/documentation",
+  "append": {
+   "section": "What goes into a good note?",
+   "field": "bullets",
+   "value": "After a fall, chart the time found, the position, the client’s own words, your findings, who you told, and the orders. Do not blame the client or give opinions about staffing. File the incident report separately and do not mention it in the chart."
+  },
+  "why": "x1-076 tests this; it was not taught."
+ },
+ {
+  "lesson": "m38/documentation",
+  "append": {
+   "section": "How do I fix errors and late entries?",
+   "field": "bullets",
+   "value": "On paper, draw one line through the error so it stays readable. Then label, date, time, and initial it per policy."
+  },
+  "why": "x1-055 tests this; it was not taught."
+ },
+ {
+  "lesson": "m38/documentation",
+  "append": {
+   "section": "How do I protect privacy?",
+   "field": "bullets",
+   "value": "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first. Then report it per policy."
+  },
+  "why": "u6-039, x1-062, and x1-066 test this order."
+ },
+ {
+  "lesson": "m38/documentation",
+  "append": {
+   "section": "How do I protect privacy?",
+   "field": "bullets",
+   "value": "Do not discuss clients in elevators or the cafeteria. Do not take home papers with client names. Do not open a coworker’s, friend’s, or relative’s chart."
+  },
+  "why": "x1-057, x1-073, and x1-078 test these."
+ },
+ {
+  "id": "m38-u6-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case."
+ },
+ {
+  "id": "m38-x1-070",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Repeats a taught case."
+ },
+ {
+  "id": "m38-u6-043",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught entry rules."
+ },
+ {
+  "id": "m38-x1-069",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught exception."
+ },
+ {
+  "id": "m38-u6-037",
+  "set": {
+   "hl": [
+    "Never document in advance of an event.",
+    "Charting early creates a false record.",
+    "In current practice, a late entry shows both when it was written and when the event happened, per policy."
+   ]
+  },
+  "why": "Highlights the deciding lines."
+ },
+ {
+  "id": "m38-u6-039",
+  "set": {
+   "hl": [
+    "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first.",
+    "Log off the computer when you are not actively using it."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m38-u6-044",
+  "set": {
+   "hl": [
+    "Physical, cognitive, and mental health status at discharge.",
+    "Continuing health problems and current care needs.",
+    "Current medication list.",
+    "Education and instruction given at discharge."
+   ]
+  },
+  "why": "Covers the referral list."
+ },
+ {
+  "id": "m38-x1-054",
+  "set": {
+   "guide": [
+    "documentation|Why does the record matter?",
+    "documentation|What goes into a good note?"
+   ],
+   "hl": [
+    "Check for injury before you move them.",
+    "Documentation comes promptly afterward."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m38-x1-055",
+  "set": {
+   "hl": [
+    "draw one line through the error so it stays readable. Then label, date, time, and initial it per policy."
+   ]
+  },
+  "why": "Highlights the paper rule."
+ },
+ {
+  "id": "m38-x1-057",
+  "set": {
+   "guide": [
+    "documentation|How do I protect privacy?"
+   ],
+   "hl": [
+    "Access is limited to health care professionals involved in that client’s care.",
+    "Do not open a coworker’s, friend’s, or relative’s chart."
+   ]
+  },
+  "why": "Trims to the deciding lines."
+ },
+ {
+  "id": "m38-x1-062",
+  "set": {
+   "guide": [
+    "documentation|How do I protect privacy?"
+   ],
+   "hl": [
+    "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first. Then report it per policy."
+   ]
+  },
+  "why": "Removes unrelated sections."
+ },
+ {
+  "id": "m38-x1-064",
+  "set": {
+   "guide": [
+    "documentation|Why does the record matter?",
+    "documentation|Which charting systems will I see?"
+   ],
+   "hl": [
+    "Client about to faint? Have them sit or lie down. Chart after they are safe.",
+    "A variance is an unexpected response that affects the plan of care."
+   ]
+  },
+  "why": "Highlights the first action."
+ },
+ {
+  "id": "m38-x1-066",
+  "set": {
+   "guide": [
+    "documentation|How do I protect privacy?"
+   ],
+   "hl": [
+    "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first. Then report it per policy."
+   ]
+  },
+  "why": "The old highlights were about a client getting worse."
+ },
+ {
+  "id": "m38-x1-073",
+  "set": {
+   "hl": [
+    "Do not discuss clients in elevators or the cafeteria.",
+    "Do not open a coworker’s, friend’s, or relative’s chart.",
+    "Log off the computer when you are not actively using it."
+   ]
+  },
+  "why": "Covers each breach."
+ },
+ {
+  "id": "m38-x1-076",
+  "set": {
+   "hl": [
+    "After a fall, chart the time found, the position, the client’s own words, your findings, who you told, and the orders. Do not blame the client or give opinions about staffing."
+   ]
+  },
+  "why": "Highlights the fall note."
+ },
+ {
+  "id": "m38-x1-078",
+  "set": {
+   "hl": [
+    "Use access only for those purposes.",
+    "Do not take home papers with client names.",
+    "Use only your own login."
+   ]
+  },
+  "why": "Covers each option."
+ },
+ {
+  "id": "nur111-final-283",
+  "set": {
+   "guide": [
+    "documentation|How do I chart facts, not labels?",
+    "documentation|How do I fix errors and late entries?"
+   ],
+   "hl": [
+    "Never document for someone else.",
+    "Never document in advance of an event.",
+    "Describe behavior instead of labels."
+   ]
+  },
+  "why": "Opens the rules that were broken."
+ }
+]

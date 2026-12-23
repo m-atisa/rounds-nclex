@@ -305,7 +305,11 @@
      "check": {
       "q": "A client with 2 years of back pain rates it 7/10 with baseline vital signs. Do you doubt her?",
       "a": "No. Vital signs adapt in chronic pain. Accept the rating and ask how pain limits her day."
-     }
+     },
+     "bullets": [
+      "New pain in a client with chronic pain is a new problem. If it feels different, assess it fully before you give the usual medicine.",
+      "Hopeless words, such as “They’d be better off without me”: ask directly about suicide. Asking does not plant the idea."
+     ]
     },
     {
      "heading": "Breakthrough, central, and phantom pain",
@@ -459,7 +463,11 @@
      "check": {
       "q": "After a nerve block, a client’s lips tingle and he tastes metal. What do you do?",
       "a": "Stop any local anesthetic infusion, stay, and call for help now. These are early signs of toxicity."
-     }
+     },
+     "bullets": [
+      "Epidural plus a blood thinner: new back pain or new leg weakness may be bleeding near the spinal cord. Notify the provider now. Waiting can cause lasting paralysis.",
+      "Intrathecal pump overdose: very sleepy with slow breathing, often within hours of a refill. Stimulate the client, support breathing, and call for help."
+     ]
     },
     {
      "heading": "Nursing process: problems, SMART goals, and reassessment",
@@ -504,7 +512,10 @@
      "check": {
       "q": "Rewrite: “Client will have less pain.”",
       "a": "“Client will rate ankle pain 3/10 or less and walk to the bathroom on crutches within 1 hour of the analgesic.”"
-     }
+     },
+     "bullets": [
+      "No relief at the recheck? Assess the pain and the site again first, since a problem such as bleeding may be the cause. Then call the provider with full data."
+     ]
     },
     {
      "heading": "Common traps: look-alikes and false beliefs",

@@ -1,0 +1,88 @@
+{
+ "center": "Comfort care",
+ "note": "Assess first, try safe nonmedicine steps early, and protect from burns, falls, and drug harm.",
+ "branches": [
+  {
+   "title": "No order needed",
+   "link": "starts with",
+   "kind": "action",
+   "points": [
+    "Reposition, back rub, music, humor",
+    "Cannot speak: ask yes or no questions",
+    "Swap a negative thought for a helpful one"
+   ]
+  },
+  {
+   "title": "Heat and cold",
+   "link": "uses",
+   "kind": "action",
+   "points": [
+    "Cold first for a new injury; heat for stiffness",
+    "Check feeling, color, and pulses before",
+    "Cloth barrier; skin check every 5–10 minutes",
+    "No heat on possible appendicitis"
+   ]
+  },
+  {
+   "title": "Better sleep",
+   "link": "protects",
+   "kind": "teach",
+   "points": [
+    "Same wake time; bed only for sleep and sex",
+    "No late caffeine, alcohol, or heavy meals",
+    "Hospital: less noise, light, and waking",
+    "Sleep medicine is the last resort"
+   ]
+  },
+  {
+   "title": "Relax and move",
+   "link": "teaches",
+   "kind": "teach",
+   "points": [
+    "Belly breathing, imagery, muscle relaxation",
+    "T’ai chi or yoga: start slow",
+    "Severe pain first gets medicine, then teaching"
+   ]
+  },
+  {
+   "title": "Medicine safety",
+   "link": "watches for harm from",
+   "kind": "med",
+   "points": [
+    "One NSAID only; report black stools",
+    "Milnacipran: check BP and pulse; never stop suddenly",
+    "No St. John’s wort with an SNRI",
+    "Pregabalin: sleepy, dizzy, weight gain"
+   ]
+  },
+  {
+   "title": "Fibromyalgia",
+   "link": "is applied in",
+   "kind": "concept",
+   "points": [
+    "Widespread pain, fatigue, poor sleep over 3 months",
+    "Normal tests; the pain is real",
+    "Remove pressure; pace gentle exercise",
+    "Hopeless words: ask about suicide"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 5,
+   "to": 2,
+   "label": "poor sleep makes pain and fatigue worse"
+  },
+  {
+   "from": 5,
+   "to": 4,
+   "label": "often treated with milnacipran or pregabalin"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "relaxation is a step you can start yourself"
+  }
+ ],
+ "nclex": "Find the cause and try comfort steps before a sleeping pill. After any sedative, prevent falls."
+}

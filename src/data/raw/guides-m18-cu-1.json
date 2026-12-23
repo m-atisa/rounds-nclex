@@ -134,7 +134,7 @@
      "heading": "The sensory process: reception, then perception",
      "keyIdea": "A stimulus hits a receptor, the impulse travels to the brain, and the brain gives it meaning; perception fails when consciousness drops.",
      "source": "Module 18 study guide §1–§2, pp. 1419–1421; Unit 3 slides, Module 18 Sensory and Perception, slides 3–5",
-     "body": "<p>Senses protect. A client sees steam rising from bath water and pulls back a hand. Driving uses sight, hearing, and touch at once. When senses fail, self-care, mobility, safety, independence, communication, and relationships suffer.</p><p>The sensory process has two parts. <b>Reception</b> is receiving a stimulus through a sense organ or receptor. <b>Perception</b> is the brain organizing that input into meaning. A client can receive a sound but not perceive it if the brain cannot process it. Four things must happen, and if one fails, the message is lost.</p><p>Impulses climb sensory tracts to the reticular activating system (RAS), the brain’s alert center, then reach the cortex. Because perception happens in the brain, it depends on <b>level of consciousness</b>. A heavily sedated client may not perceive a needle stick.</p><p><b>Adaptation:</b> the brain tunes out constant stimuli, such as traffic noise. Some stimuli are stored in memory rather than acted on. Sensory processing is not <b>cognition</b> (learning, storing, and using information) or <b>awareness</b> (noticing stimuli and responding well).</p>",
+     "body": "<p>Senses protect. A client sees steam rising from bath water and pulls back a hand. Driving uses sight, hearing, and touch at once. When senses fail, self-care, mobility, safety, independence, communication, and relationships suffer.</p><p>The sensory process has two parts. <b>Reception</b> is receiving a stimulus through a sense organ or receptor. <b>Perception</b> is the brain organizing that input into meaning. A client can receive a sound but not perceive it if the brain cannot process it. Four things must happen, and if one fails, the message is lost.</p><p>Impulses climb sensory tracts to the reticular activating system (RAS), the brain’s alert center, then reach the cortex. Because perception happens in the brain, it depends on <b>level of consciousness</b>. A heavily sedated client may not perceive a needle stick or a burn. So check the skin under any heat or cold pack often, and limit the time.</p><p><b>Adaptation:</b> the brain tunes out constant stimuli, such as traffic noise. Some stimuli are stored in memory rather than acted on. Sensory processing is not <b>cognition</b> (learning, storing, and using information) or <b>awareness</b> (noticing stimuli and responding well).</p>",
      "steps": [
       "<b>Stimulus:</b> something triggers a nerve receptor, such as light, sound, or pressure.",
       "<b>Receptor:</b> a nerve cell changes the stimulus into a nerve impulse. Most receptors answer one kind of stimulus.",
@@ -288,7 +288,8 @@
       "<b>Eye-movement nerves (III, IV, VI):</b> “LR6, SO4, the rest are 3.” A new dilated pupil with a drooping lid after head injury suggests pressure on CN III. Report it at once.",
       "<b>Gag and swallow (IX, X):</b> a weak gag, hoarse or wet voice, or coughing with sips means aspiration risk. Keep the client NPO until a swallow screen is done.",
       "<b>Face (V, VII):</b> V feels; VII moves. A client who cannot close one eye needs eye protection, such as lubricating drops or ointment as ordered.",
-      "<b>Neck and tongue (XI, XII):</b> XI shrugs and turns the head; XII moves the tongue."
+      "<b>Neck and tongue (XI, XII):</b> XI shrugs and turns the head; XII moves the tongue.",
+      "<b>Uvula (X):</b> when the client says “ah,” a uvula that pulls to one side points <b>away</b> from the weak side. Treat it as an aspiration risk."
      ],
      "check": {
       "q": "After a stroke, a client’s voice sounds wet and hoarse and he coughs when sipping water. Which nerves, and what first?",
@@ -386,7 +387,10 @@
      "check": {
       "q": "An 80-year-old admitted at night gives answers that do not match your questions. Name two sensory factors to check first.",
       "a": "Whether his hearing aids and glasses are in place and working, and whether noise or poor light is in the way. Also review new sedating medicines and sleep loss."
-     }
+     },
+     "bullets": [
+      "<b>Sudden hallucinations or confusion:</b> turn on the light and stay. Check vital signs and oxygen, because low oxygen, infection, or pain may be the cause. Then notify the provider."
+     ]
     },
     {
      "heading": "Preventing sensory overload and deprivation",
@@ -436,7 +440,10 @@
         "Massage, grooming, textured fabrics, pets"
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>New vision loss in the hospital:</b> orient the client to the room and keep items in the same places. Keep the bed low, paths clear, and the cane within reach."
+     ]
     },
     {
      "heading": "Color blindness, smell loss, and taste loss",
@@ -489,7 +496,10 @@
         "Retinopathy of prematurity, congenital cataracts, fetal alcohol syndrome, auditory processing disorder"
        ]
       ]
-     }
+     },
+     "bullets": [
+      "These are the textbook counts. Newer CDC estimates are higher for most eye diseases. Learn who is at risk, not the exact numbers."
+     ]
     },
     {
      "heading": "Systemic illness and related concepts",

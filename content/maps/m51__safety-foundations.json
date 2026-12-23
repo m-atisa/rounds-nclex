@@ -1,0 +1,88 @@
+{
+ "center": "Safety: finding and preventing harm",
+ "note": "Most harm starts small: a skipped step, a missed cue, or a guess.",
+ "branches": [
+  {
+   "title": "Safety and quality",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Safety prevents harm to clients, visitors, staff",
+    "Quality raises the chance of good outcomes",
+    "Three pillars: organization, employees, clients"
+   ]
+  },
+  {
+   "title": "How harm happens",
+   "link": "explains",
+   "kind": "cause",
+   "points": [
+    "Incomplete assessment or skipped step",
+    "Honest mistakes in weak systems",
+    "Reused syringe spreads infection",
+    "Never event: serious and preventable"
+   ]
+  },
+  {
+   "title": "Report and learn",
+   "link": "improves through",
+   "kind": "action",
+   "points": [
+    "Report errors and near misses",
+    "Honest error: support and fix the system",
+    "Risky shortcut: coach; reckless act: discipline"
+   ]
+  },
+  {
+   "title": "Assess the client",
+   "link": "depends on",
+   "kind": "test",
+   "points": [
+    "Fall screen on admission, after change, after fall",
+    "Dizziness on standing: check pressure lying, standing",
+    "Ask directly about self-harm",
+    "Scan the room every time"
+   ]
+  },
+  {
+   "title": "Act on sudden change",
+   "link": "is protected by",
+   "kind": "danger",
+   "points": [
+    "New confusion: check oxygen, glucose, vital signs",
+    "Slurred speech or face droop: call stroke team",
+    "Breathing trouble: stay, sit up, treat, call",
+    "Stable now is not safe later"
+   ]
+  },
+  {
+   "title": "Partner with clients",
+   "link": "is shared by",
+   "kind": "teach",
+   "points": [
+    "Ask what and why about each medicine",
+    "Bring a support person",
+    "Use a trained interpreter, not family",
+    "Clean hands; report signs of infection"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Each report shows a weak spot"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Baseline data make change visible"
+  },
+  {
+   "from": 5,
+   "to": 1,
+   "label": "A client who asks can stop an error"
+  }
+ ],
+ "nclex": "The nurse keeps the duty to assess and call the provider. Never hand it to family or an assistant."
+}

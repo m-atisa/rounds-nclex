@@ -127,7 +127,8 @@
       "Skin to skin with a parent, under a warm blanket, with a hat.",
       "Pad cold scales and exam or changing surfaces; avoid drafts.",
       "Radiant warmer or incubator for preterm, SGA, or sick babies.",
-      "Normal newborn axillary temperature: 36.5–37.5°C (97.7–99.5°F)."
+      "Normal newborn axillary temperature: 36.5–37.5°C (97.7–99.5°F).",
+      "<b>Cold stress has cleared when:</b> axillary temperature is 36.5–37.5°C, breathing is 30–60 a minute, and glucose is in the goal range. Warm skin or a quiet baby is not enough."
      ],
      "check": {
       "q": "A newborn weighed on an unpadded scale is now 36.1°C (97°F) axillary, breathing fast, and jittery. What is happening, and what do you do?",
@@ -175,7 +176,13 @@
       "Check labels: many cold products contain acetaminophen, so doses can double up.",
       "<b>No aspirin</b> for children or teens: risk of Reye syndrome.",
       "<b>No cold baths or alcohol rubs.</b> Cold causes shivering, which makes heat. Alcohol is absorbed or inhaled and is toxic.",
-      "Dress lightly and offer fluids often. Breastfed babies keep breastfeeding."
+      "Dress lightly and offer fluids often. Breastfed babies keep breastfeeding.",
+      [
+       "<b>Never give a dose early,</b> even if the fever is still there. Let a sleeping, comfortable child rest.",
+       "<b>No cough and cold products</b> for young children.",
+       "<b>No bundling.</b> Extra blankets trap heat."
+      ],
+      "<b>Dose limits for children:</b> acetaminophen every 4 hours if needed, no more than 5 doses in 24 hours. Ibuprofen every 6 to 8 hours. Under age 2, call the provider before giving acetaminophen."
      ],
      "check": {
       "q": "A parent says, “I set an alarm to give medicine every 4 hours all night so the fever never comes back.” How do you respond?",
@@ -226,7 +233,14 @@
      "check": {
       "q": "A father asks, “If I had given more Tylenol, would this have happened?” What is the best reply?",
       "a": "No. Fever medicine makes a child comfortable but does not prevent febrile seizures. He did nothing wrong. Then teach what to do if it happens again."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Seizure precautions in the hospital:</b> suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
+       "<b>Epilepsy risk</b> rises only slightly after a simple febrile seizure. Daily seizure medicine is not advised.",
+       "<b>Who needs the seizure plan:</b> parents, the school nurse, the teacher or child care staff, and the provider."
+      ]
+     ]
     },
     {
      "heading": "Pregnancy: fever, folic acid, and heat",
@@ -373,7 +387,8 @@
      },
      "bullets": [
       "<b>Stages:</b> I, conscious and shivering. II, impaired consciousness. III, unconscious with vital signs. IV, no vital signs but resuscitation possible. V, irreversible death.",
-      "<b>Children</b> chill faster than adults: more skin for their size, small glycogen stores, and a poor sense of danger. A mild but windy or wet day can be enough. Neglect, abuse, poverty, and poor shelter or clothing add risk. Rewarm as for adults."
+      "<b>Children</b> chill faster than adults: more skin for their size, small glycogen stores, and a poor sense of danger. A mild but windy or wet day can be enough. Neglect, abuse, poverty, and poor shelter or clothing add risk. Rewarm as for adults.",
+      "<b>High CK with dark urine:</b> give IV fluids as ordered and track urine every hour. Muscle breakdown can injure the kidneys."
      ],
      "steps": [
       "<b>Field:</b> shelter, remove wet clothing, insulate from the ground.",
@@ -424,7 +439,8 @@
      },
      "bullets": [
       "Refer to social services for heat, shelter, and clothing.",
-      "<b>North Carolina practice note:</b> anyone who suspects child abuse or neglect must report it to county social services (G.S. 7B-301). The same applies to suspected abuse or neglect of a disabled adult (G.S. 108A-102)."
+      "<b>North Carolina practice note:</b> anyone who suspects child abuse or neglect must report it to county social services (G.S. 7B-301). The same applies to suspected abuse or neglect of a disabled adult (G.S. 108A-102).",
+      "<b>Hydration goal met:</b> moist mouth, tears with crying, and enough urine. That is about 1 mL/kg/hr in a young child and 0.5 mL/kg/hr in an adult."
      ]
     },
     {

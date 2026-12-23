@@ -1,0 +1,102 @@
+[
+ {
+  "lesson": "m5/fecal-incontinence",
+  "find": "It is a simple bedside step used per provider direction.",
+  "replace": "It is a simple bedside step used per provider direction. Tissue that turns dark red, purple, or black, or becomes very painful, may have lost its blood supply. Do not use sugar then. Notify the provider urgently.",
+  "why": "The danger sign tested by m5-x3-033 was only in the red flags."
+ },
+ {
+  "id": "m5x-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-054",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x3-047",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x3-048",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x3-033",
+  "set": {
+   "guide": [
+    "fecal-incontinence|Which procedures and surgeries help?"
+   ],
+   "hl": [
+    "Tissue that turns dark red, purple, or black, or becomes very painful, may have lost its blood supply.",
+    "Notify the provider urgently."
+   ]
+  },
+  "why": "Points to the danger sign."
+ },
+ {
+  "id": "m5-x3-034",
+  "set": {
+   "guide": [
+    "fecal-incontinence|Which procedures and surgeries help?"
+   ],
+   "hl": [
+    "It pulls water out, the swelling shrinks, and the provider can gently push it back in."
+   ]
+  },
+  "why": "Points to the expected effect."
+ },
+ {
+  "id": "m5-x3-035",
+  "set": {
+   "guide": [
+    "fecal-incontinence|Common traps",
+    "fecal-incontinence|What does daily care look like?"
+   ],
+   "hl": [
+    "Dementia with normal tone needs scheduled toileting, not sphincter exercises.",
+    "often 20–30 minutes after a meal, to use the gastrocolic reflex."
+   ]
+  },
+  "why": "Points to the cognitive-cause rule."
+ },
+ {
+  "id": "m5x-052",
+  "set": {
+   "guide": [
+    "fecal-incontinence|How do you evaluate the plan?"
+   ],
+   "hl": [
+    "explore the reasons goals are not met before changing the plan",
+    "What obstacles exist?",
+    "Are fluid intake and diet right?"
+   ]
+  },
+  "why": "Adds the questions the nurse asks."
+ },
+ {
+  "id": "m5x-053",
+  "set": {
+   "guide": [
+    "fecal-incontinence|Which problems and goals fit?"
+   ],
+   "hl": [
+    "Each names the client, an observable result, and a number or time frame.",
+    "Client will list 4 foods high in fiber."
+   ]
+  },
+  "why": "Adds the rule behind the answer."
+ }
+]

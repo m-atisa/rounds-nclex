@@ -1,0 +1,90 @@
+{
+ "center": "Paying for health care",
+ "note": "If a client cannot afford care, the plan fails. Spot the cost barrier and act early.",
+ "branches": [
+  {
+   "title": "Cost words",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Premium: monthly, keeps the plan",
+    "Deductible: paid first each year",
+    "Co-pay: set dollars; coinsurance: percent",
+    "Maximum: the most paid in a year"
+   ]
+  },
+  {
+   "title": "Private plans",
+   "link": "is bought through",
+   "kind": "concept",
+   "points": [
+    "HMO: network only, referral needed",
+    "POS: choose in or out each time",
+    "PPO: no referral; network costs less",
+    "High-deductible: clients may skip care"
+   ]
+  },
+  {
+   "title": "Medicare",
+   "link": "is covered at 65 by",
+   "kind": "concept",
+   "points": [
+    "Also some disabilities, kidney failure, ALS",
+    "A hospital, B medical, D drugs",
+    "C replaces A and B; Medigap adds",
+    "No long-term help with daily tasks"
+   ]
+  },
+  {
+   "title": "Medicaid and CHIP",
+   "link": "is covered by income through",
+   "kind": "concept",
+   "points": [
+    "Medicaid: low income; rules differ by state",
+    "Medicaid can pay for long-term nursing homes",
+    "CHIP: under 19, above Medicaid limits",
+    "Apply at county social services"
+   ]
+  },
+  {
+   "title": "Protections and safety nets",
+   "link": "is protected by",
+   "kind": "teach",
+   "points": [
+    "Stay on a parent’s plan until 26",
+    "No denial for past health problems",
+    "Free screening in network",
+    "Lost job: COBRA, Marketplace, or Medicaid"
+   ]
+  },
+  {
+   "title": "Find the danger",
+   "link": "needs the nurse for",
+   "kind": "danger",
+   "points": [
+    "Emergency: go now, no referral needed",
+    "Ask what doses were skipped or cut",
+    "Treat physical danger before coverage",
+    "Ask about generics; refer before discharge"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Cost can lead clients to skip medicine"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Some people qualify for both"
+  },
+  {
+   "from": 4,
+   "to": 1,
+   "label": "Preventive care is free before the deductible"
+  }
+ ],
+ "nclex": "Physical danger comes first. Then use the correct coverage rule and refer the same day."
+}

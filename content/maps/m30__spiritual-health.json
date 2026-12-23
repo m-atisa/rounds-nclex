@@ -1,0 +1,89 @@
+{
+ "center": "Spiritual health",
+ "note": "A search for meaning, peace, and connection. Everyone has it, with or without religion.",
+ "branches": [
+  {
+   "title": "Wellness",
+   "link": "at its best is",
+   "kind": "concept",
+   "points": [
+    "Peace, hope, and optimism",
+    "Comfort from faith, nature, or people",
+    "Can feel afraid and still be well"
+   ]
+  },
+  {
+   "title": "Triggers of distress",
+   "link": "is challenged by",
+   "kind": "cause",
+   "points": [
+    "Loss of a loved one",
+    "Serious illness or physical decline",
+    "Memory decline or separation from faith community"
+   ]
+  },
+  {
+   "title": "Cues of distress",
+   "link": "in trouble shows",
+   "kind": "sign",
+   "points": [
+    "Hopelessness, guilt, anger at God",
+    "Withdrawal, fear of dying",
+    "Changes in sleep, eating, or decisions"
+   ]
+  },
+  {
+   "title": "Nurse actions",
+   "link": "is supported by",
+   "kind": "action",
+   "points": [
+    "Sit, listen, and ask open questions",
+    "Suggest journaling",
+    "Offer a chaplain or their own leader"
+   ]
+  },
+  {
+   "title": "Safety first",
+   "link": "always check",
+   "kind": "danger",
+   "points": [
+    "Hopeless: ask directly about suicide",
+    "Chest pain or bleeding comes first",
+    "Known refusal of blood still stands when unconscious"
+   ]
+  },
+  {
+   "title": "Nurse self-care",
+   "link": "also matters for",
+   "kind": "teach",
+   "points": [
+    "Mindfulness: notice the present moment",
+    "Resilience: adapt and grow with change",
+    "Watch for burnout and compassion fatigue"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Loss or illness can lead to distress"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Hopeless words need a direct safety check"
+  },
+  {
+   "from": 3,
+   "to": 0,
+   "label": "Presence helps restore hope"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "A rested nurse can be present"
+  }
+ ],
+ "nclex": "Rule out danger first. Then choose presence and open questions before referral. Reject false reassurance and debate."
+}

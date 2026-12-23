@@ -1,0 +1,254 @@
+[
+ {
+  "lesson": "dc/dc-iv-gravity",
+  "find": "Second, round to the nearest whole number.",
+  "replace": "Second, round to the nearest whole number. A half or more rounds up, so 37.5 becomes 38.",
+  "why": "dc-grav-012 lands on exactly 37.5; the rule was not taught"
+ },
+ {
+  "lesson": "dc/dc-iv-gravity",
+  "find": "Multiply by 4 to get gtt/min. ",
+  "replace": "Multiply by 4 to get gtt/min. For slow rates, a full minute is more accurate. ",
+  "why": "dc-grav-026 explains this; not taught"
+ },
+ {
+  "id": "dc-grav-005",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes"
+   ],
+   "hl": [
+    "If two bags run one after another over the same time, add them first.",
+    "Then 45,000 ÷ 1,440 = 31.25."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-006",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr"
+   ],
+   "hl": [
+    "So plug in 125 mL and 60 minutes.",
+    "The 2.5 L tells you how long the bag lasts, not how fast it drips."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-007",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Know your drop factors",
+    "dc-iv-gravity|When the order already gives mL/hr"
+   ],
+   "hl": [
+    "On microdrip, the constant is 1, so gtt/min equals mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-010",
+  "set": {
+   "difficulty": 1
+  },
+  "why": "One-step formula, same as the other D1 piggybacks"
+ },
+ {
+  "id": "dc-grav-011",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr",
+    "dc-iv-gravity|The drop-factor constant shortcut"
+   ],
+   "hl": [
+    "If the rate is ordered in mL/hr, use 60 minutes as the time; the bag size does not matter."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-012",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "If the rate is ordered in mL/hr, use 60 minutes as the time; the bag size does not matter.",
+    "A half or more rounds up, so 37.5 becomes 38."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-014",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-015",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-016",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-017",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr",
+    "dc-iv-gravity|The drop-factor constant shortcut"
+   ],
+   "hl": [
+    "If the rate is ordered in mL/hr, use 60 minutes as the time; the bag size does not matter."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-018",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Know your drop factors",
+    "dc-iv-gravity|When the order already gives mL/hr"
+   ],
+   "hl": [
+    "On microdrip, the constant is 1, so gtt/min equals mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-019",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|The drop-rate formula",
+    "dc-iv-gravity|Know your drop factors"
+   ],
+   "hl": [
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop.",
+    "Usually 10 gtt/mL"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-020",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Piggybacks by gravity",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "The only change is the time.",
+    "Put those minutes on the bottom.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-021",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-022",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-023",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Piggybacks by gravity",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "The only change is the time.",
+    "Put those minutes on the bottom.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-024",
+  "set": {
+   "guide": [
+    "dc-iv-gravity|Counting drops and checking a running IV"
+   ],
+   "hl": [
+    "To check a running IV, turn it around: mL/hr = gtt/min × 60 ÷ drop factor"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-grav-028",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-gravity|Counting drops and checking a running IV",
+    "dc-iv-gravity|Long infusions: change hours to minutes"
+   ],
+   "hl": [
+    "Slow it, then assess the client for fluid overload.",
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big."
+   ]
+  },
+  "why": "Calculates the target, compares it, and picks the action"
+ }
+]

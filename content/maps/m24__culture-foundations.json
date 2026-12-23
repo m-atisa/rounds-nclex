@@ -1,0 +1,90 @@
+{
+ "center": "Culture: ask, do not assume",
+ "note": "Culture is learned, shared, and passed on. It shapes health choices, but each person holds it differently.",
+ "branches": [
+  {
+   "title": "What culture is",
+   "link": "is made of",
+   "kind": "concept",
+   "points": [
+    "Learned from others, not inborn",
+    "Values and beliefs are hidden under behavior",
+    "Always changing as people adapt",
+    "People belong to many groups at once"
+   ]
+  },
+  {
+   "title": "How it passes and changes",
+   "link": "changes through",
+   "kind": "concept",
+   "points": [
+    "Enculturation: adults teach children",
+    "Acculturation: adopts the new, keeps heritage",
+    "Assimilation: lets go of old customs",
+    "Culture shock: can happen in a hospital too"
+   ]
+  },
+  {
+   "title": "Assess the client",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Ask: what do you think caused this?",
+    "Ask: who should help you decide?",
+    "Race and ethnicity: the client tells you",
+    "Views: biomedical, natural balance, or spiritual"
+   ]
+  },
+  {
+   "title": "Fit care to beliefs",
+   "link": "is respected by",
+   "kind": "action",
+   "points": [
+    "Safe or harmless: keep it",
+    "Can be adjusted: change the plan to fit",
+    "Harmful: explain the risk, agree on something safer",
+    "Herb or tea: learn ingredients, ask the pharmacist"
+   ]
+  },
+  {
+   "title": "Barriers to care",
+   "link": "is harmed by",
+   "kind": "danger",
+   "points": [
+    "Stereotype: a fixed idea about everyone in a group",
+    "Ethnocentrism: my way is the best way",
+    "Imposition: pushing my way on the client",
+    "Hidden bias: can lead to undertreated pain"
+   ]
+  },
+  {
+   "title": "Teach and protect",
+   "link": "is supported by",
+   "kind": "teach",
+   "points": [
+    "Use a qualified interpreter, never a child",
+    "Teach the relative who cooks or gives care",
+    "Newcomer who is hopeless: ask about suicide",
+    "Capable client chooses who decides; document it"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "You must know the belief before you can plan"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Asking is the cure for assuming"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Moving to a new culture can harm mood and sleep"
+  }
+ ],
+ "nclex": "The best first answer usually explores the client's own belief. Reject answers that correct, assume, or reassure."
+}

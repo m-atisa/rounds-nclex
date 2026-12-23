@@ -1,0 +1,90 @@
+{
+ "center": "Match your care to the anxiety level",
+ "note": "Safety first, calm next, teach last.",
+ "branches": [
+  {
+   "title": "When coping fails",
+   "link": "is shown by",
+   "kind": "sign",
+   "points": [
+    "Ineffective: “I can’t cope,” more drinking",
+    "Defensive: denies, blames, rejects feedback",
+    "Caregiver strain: worn out, isolated",
+    "Overload: too much at once, cannot decide"
+   ]
+  },
+  {
+   "title": "Assess and screen",
+   "link": "starts by asking",
+   "kind": "test",
+   "points": [
+    "GAD-7 or PHQ-9 of 10+: needs evaluation",
+    "PHQ-9 item 9 positive: suicide assessment now",
+    "Life-events score 300+: high illness risk",
+    "Ask how much and how often they drink"
+   ]
+  },
+  {
+   "title": "Suicide risk",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Ask, “Are you thinking about killing yourself?”",
+    "Then ask plan, means, timing, intent",
+    "Never leave high risk alone; call for help",
+    "Lock up guns and pills; give 988"
+   ]
+  },
+  {
+   "title": "Care by anxiety level",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Mild or moderate: teach in short steps",
+    "Severe: quiet room, short words, breathe together",
+    "Panic: stay, firm simple directions",
+    "Crisis: here and now, one small step"
+   ]
+  },
+  {
+   "title": "Medicines",
+   "link": "is treated by",
+   "kind": "med",
+   "points": [
+    "SSRI: weeks to work; watch under age 25",
+    "Buspirone: daily, never as needed",
+    "Benzodiazepines: short-term; no alcohol or opioids",
+    "Older adults: falls and confusion"
+   ]
+  },
+  {
+   "title": "Teach and tailor",
+   "link": "needs",
+   "kind": "teach",
+   "points": [
+    "Belly breathing: in by nose, out slowly",
+    "Sleep 7+ hours; 150 minutes activity weekly",
+    "OCD: allow ritual early, shorten by agreement",
+    "Children regress; new confusion may be delirium"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "A positive item 9 stops everything else"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "The failing pattern guides the response"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "New antidepressant plus agitation raises suicide risk"
+  }
+ ],
+ "nclex": "Find the anxiety level, then choose the action it allows. Safety beats teaching and referral. New confusion needs a physical check first."
+}

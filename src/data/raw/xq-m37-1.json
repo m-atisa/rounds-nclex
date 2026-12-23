@@ -68,7 +68,11 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A new symptom makes a client unstable, even if the task is routine. Example: lip tingling after thyroid surgery may mean low calcium.",
+    "Right circumstance: the client is stable and predictable."
+   ]
   },
   {
    "id": "m37-x1-002",
@@ -99,7 +103,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "When an aide reports a change, thank them and go assess the client yourself first."
+   ]
   },
   {
    "id": "m37-x1-003",
@@ -238,7 +248,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|Common traps: look-alike roles and ideas",
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "“Arrange home health” vs. “can’t afford”",
+    "Can’t afford, caregiver strain, abuse"
+   ]
   },
   {
    "id": "m37-x1-006",
@@ -300,7 +318,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Work within scope, ask for help, clarify roles",
+    "working within her scope and asking for help when needed."
+   ]
   },
   {
    "id": "m37-x1-008",
@@ -328,7 +350,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -368,7 +390,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -400,7 +422,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Right person: the worker is competent and allowed by policy.",
+    "If an aide has never done a task, do it yourself now and arrange training before you delegate it."
+   ]
   },
   {
    "id": "m37-x1-011",
@@ -431,7 +457,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Right directions: what, when, and what to report.",
+    "Tell me right away if he is dizzy or his pulse is over 110."
+   ]
   },
   {
    "id": "m37-x1-012",
@@ -493,7 +523,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "Ginkgo may raise bleeding risk with warfarin. Ask the pharmacist and provider before the client starts one."
+   ]
   },
   {
    "id": "m37-x1-014",
@@ -524,7 +560,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|How the NCLEX tests this",
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "coughing and a wet voice with water after a stroke signal aspiration",
+    "If an option said “assess breathing,” that would come first."
+   ]
   },
   {
    "id": "m37-x1-015",
@@ -561,7 +605,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "nurse-collaborator|Team care outside the hospital",
+    "nurse-collaborator|What does the profession expect of you?"
+   ],
+   "hl": [
+    "Team: nurses, teachers, school administrators, counselors",
+    "Set mutually agreed-on goals."
+   ]
   },
   {
    "id": "m37-x1-016",
@@ -627,7 +679,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "Speech and swallowing",
+    "Daily tasks, adaptive devices",
+    "Mobility, gait, strength, pain",
+    "They also avoid doing the same work twice."
+   ]
   },
   {
    "id": "m37-x1-017",
@@ -759,7 +817,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Right supervision: check the result and reassess the client yourself.",
+    "When an aide reports a change, thank them and go assess the client yourself first."
+   ]
   },
   {
    "id": "m37-x1-021",
@@ -790,7 +852,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|Common traps: look-alike roles and ideas",
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "Coordinates services vs. coping, money, protection",
+    "Coordinates care across settings"
+   ]
   },
   {
    "id": "m37-x1-022",
@@ -858,7 +928,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|Who on the team owns which problem?"
+   ],
+   "hl": [
+    "If a mask leaks and oxygen falls, reseat it and assess the client yourself while someone calls the respiratory therapist."
+   ]
   },
   {
    "id": "m37-x1-024",
@@ -888,7 +964,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "hl": [
+    "Delegation hands a task to a competent person, but the RN still owns the outcome.",
+    "Assignment gives care to staff whose own scope covers it."
+   ]
   },
   {
    "id": "m37-x1-025",
@@ -921,7 +1001,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "When an aide reports a change, thank them and go assess the client yourself first."
+   ]
   },
   {
    "id": "m37-x1-026",
@@ -1067,7 +1153,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "nurse-collaborator|Worked case: Mr. Hainsley goes home (Example A)",
+    "nurse-collaborator|Team care outside the hospital"
+   ],
+   "hl": [
+    "The case manager sets up home health, and the PT does a home-safety check.",
+    "Money and resource problems belong to social work, not the nurse alone."
+   ]
   },
   {
    "id": "m37-x1-029",
@@ -1262,7 +1356,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Critical result with no owner at handoff? Act on it first.",
+    "Check rhythm and symptoms, then notify the provider now."
+   ]
   },
   {
    "id": "m37-x1-035",
@@ -1293,7 +1391,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|Status-based vs. team-centered talk"
+   ],
+   "hl": [
+    "State your own view clearly.",
+    "“His pain is 8/10 and respirations are 12. What do you think about the dose?”"
+   ]
   },
   {
    "id": "m37-x1-036",
@@ -1439,7 +1544,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|Call-out, checkback, and safe handoffs"
+   ],
+   "hl": [
+    "Ownership: assign responsibility for actions"
+   ]
   },
   {
    "id": "m37-x1-039",
@@ -1505,7 +1616,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "ipec-teamstepps|Call-out, checkback, and safe handoffs"
+   ],
+   "hl": [
+    "That means every verbal or phone order and every critical result.",
+    "A call-out says a critical value aloud to the whole team at the same time."
+   ]
   },
   {
    "id": "m37-x1-041",
@@ -1579,7 +1697,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|How do you speak up when ignored?",
+    "ipec-teamstepps|Worked case: the concern nobody wanted"
+   ],
+   "hl": [
+    "Activate the team right away. You do not need the provider’s permission.",
+    "Call rapid response if criteria are met."
+   ]
   },
   {
    "id": "m37-x1-042",
@@ -1676,7 +1802,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -1776,7 +1902,10 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "name one person, give the task, and ask them to tell you when it is done."
+   ]
   },
   {
    "id": "m37-x1-048",
@@ -1944,7 +2073,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|Call-out, checkback, and safe handoffs"
+   ],
+   "hl": [
+    "compare each high-alert drip with the order together. If the pump and the report differ, check the order before changing the rate."
+   ]
   },
   {
    "id": "m37-x1-052",
@@ -2013,7 +2148,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|What blocks teamwork, and what fixes it?"
+   ],
+   "hl": [
+    "If a client or family member questions a drug, stop. Recheck the order, the drug, and the identifiers before giving it."
+   ]
   },
   {
    "id": "m37-x1-054",
@@ -2044,7 +2185,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ipec-teamstepps|How do you speak up when ignored?"
+   ],
+   "hl": [
+    "Students can speak up too. Name what you saw and offer the fix",
+    "CUS gives words the whole team knows as a stop signal."
+   ]
   },
   {
    "id": "m37-x1-055",
@@ -2265,7 +2413,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conflict-management|How do you manage conflict in progress?",
+    "conflict-management|Which conflict style fits the situation?"
+   ],
+   "hl": [
+    "During an emergency, the team leader decides who does what right now.",
+    "Takes time; not for emergencies"
+   ]
   },
   {
    "id": "m37-x1-062",
@@ -2300,7 +2456,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "conflict-management|What causes conflict, and how to prevent it"
+   ],
+   "hl": [
+    "Unclear (ambiguous) roles, scope-of-practice issues, organizational structure and workflow, work environment, scarce resources"
+   ]
   },
   {
    "id": "m37-x1-063",
@@ -2390,7 +2552,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
    "bestAnswer": true
@@ -2684,7 +2846,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conflict-management|How do you manage conflict in progress?"
+   ],
+   "hl": [
+    "When a client refuses care, find the reason first. If it is pain, treat it, then let the client choose the time."
+   ]
   },
   {
    "id": "m37-x1-075",
@@ -2712,7 +2880,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
    "bestAnswer": true
@@ -2842,7 +3010,16 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conflict-management|How do you manage conflict in progress?",
+    "conflict-management|What causes conflict, and how to prevent it"
+   ],
+   "hl": [
+    "State the issue objectively, with facts.",
+    "Use team-centered “we” language",
+    "Address issues as they come up."
+   ]
   },
   {
    "id": "m37-x1-080",
@@ -2880,7 +3057,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "Anger is often fear in disguise.",
+    "The nurse listens, admits the delay, and checks the client.",
+    "“What would help him feel safer tonight? We could do hourly rounds.”"
+   ]
   },
   {
    "id": "m37-x1-081",
@@ -2914,7 +3096,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3022,7 +3204,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conflict-management|What is conflict, and what are its levels?"
+   ],
+   "hl": [
+    "Tell the supervisor you are too fatigued and decline the extra hours.",
+    "Intrapersonal conflict needs self-reflection and support."
+   ]
   },
   {
    "id": "m37-x1-084",
@@ -3195,7 +3384,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Is the nurse describing something (K), doing something (S), or valuing something (A)?",
+    "Accept that care transitions are risky"
+   ]
   },
   {
    "id": "m37-x1-089",

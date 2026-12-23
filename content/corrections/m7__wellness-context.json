@@ -1,0 +1,93 @@
+[
+ {
+  "lesson": "m7/wellness-context",
+  "append": {
+   "section": "What are social determinants of health?",
+   "field": "bullets",
+   "value": "<b>Urgent body problem first, barrier second.</b> A client who rations insulin and has a high glucose with nausea needs assessment and a call to the provider now. Then get social work for the cost."
+  },
+  "why": "x1-003 priority; only in tips"
+ },
+ {
+  "lesson": "m7/wellness-context",
+  "append": {
+   "section": "What are social determinants of health?",
+   "field": "bullets",
+   "value": "<b>No safe place to sleep or no food today:</b> act today. Ask where the client will sleep tonight and contact social work before teaching."
+  },
+  "why": "x1-007 priority; not taught"
+ },
+ {
+  "lesson": "m7/wellness-context",
+  "append": {
+   "section": "Disease, illness, and injury: how do they differ?",
+   "field": "bullets",
+   "value": "<b>Treat today’s injury before preventing the next one.</b> After a fall with hip pain and a shortened leg, check pain, circulation, and sensation first. Ask about loose rugs later."
+  },
+  "why": "x1-006 priority; not taught"
+ },
+ {
+  "id": "m7-x1-003",
+  "set": {
+   "guide": [
+    "wellness-context|What are social determinants of health?"
+   ],
+   "hl": [
+    "needs assessment and a call to the provider now. Then get social work for the cost."
+   ]
+  },
+  "why": "GUIDE opened ADPIE"
+ },
+ {
+  "id": "m7-x1-007",
+  "set": {
+   "guide": [
+    "wellness-context|What are social determinants of health?"
+   ],
+   "hl": [
+    "Ask where the client will sleep tonight and contact social work before teaching."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-006",
+  "set": {
+   "guide": [
+    "wellness-context|Disease, illness, and injury: how do they differ?"
+   ],
+   "hl": [
+    "check pain, circulation, and sensation first. Ask about loose rugs later."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-009",
+  "set": {
+   "guide": [
+    "wellness-context|How the NCLEX tests this",
+    "wellness-context|What does being healthy mean?"
+   ],
+   "hl": [
+    "need a direct question about suicide first.",
+    "A normal lab value cannot measure it."
+   ]
+  },
+  "why": "GUIDE opened wellness dimensions"
+ },
+ {
+  "id": "m7-u6-031",
+  "set": {
+   "guide": [
+    "wellness-context|Common traps",
+    "wellness-context|Acute or chronic: what is the difference?"
+   ],
+   "hl": [
+    "New confusion is a change from baseline. Assess it right away.",
+    "A chronic illness can still change suddenly."
+   ]
+  },
+  "why": "deciding line"
+ }
+]

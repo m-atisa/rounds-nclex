@@ -1,0 +1,90 @@
+{
+ "center": "Cost-effective care and coverage",
+ "note": "Best result for the resources used. Saving money never excuses unsafe care.",
+ "branches": [
+  {
+   "title": "U.S. cost picture",
+   "link": "is shaped by",
+   "kind": "concept",
+   "points": [
+    "Spends the most of wealthy countries",
+    "Yet shorter lives and more chronic disease",
+    "Drivers: paperwork waste and high drug prices",
+    "Telehealth can cut cost and improve access"
+   ]
+  },
+  {
+   "title": "Who pays",
+   "link": "is paid by",
+   "kind": "concept",
+   "points": [
+    "Medicare: age 65 or disability, not income",
+    "Medicaid: low income; long-term nursing home care",
+    "CHIP: children above the Medicaid limit",
+    "Private plan, even through an employer"
+   ]
+  },
+  {
+   "title": "Cost words",
+   "link": "is explained with",
+   "kind": "teach",
+   "points": [
+    "Premium: monthly payment to stay covered",
+    "Deductible: you pay this first",
+    "Co-pay: fixed dollars per visit",
+    "Coinsurance: a percent after the deductible"
+   ]
+  },
+  {
+   "title": "Fixed hospital payment",
+   "link": "is pushed by",
+   "kind": "cause",
+   "points": [
+    "Amount is set ahead by diagnosis group",
+    "Extra days cost the hospital",
+    "No extra pay for preventable infections or falls",
+    "Too many 30-day readmissions bring penalties"
+   ]
+  },
+  {
+   "title": "Nurse actions",
+   "link": "is improved by",
+   "kind": "action",
+   "points": [
+    "Prevent falls, infections, clots, and skin injury",
+    "Check for tests already done",
+    "Teach-back and follow-up within 7 days",
+    "Cost problem: assess, tell provider, refer"
+   ]
+  },
+  {
+   "title": "Never do this",
+   "link": "is ruined by",
+   "kind": "danger",
+   "points": [
+    "Tell a client to skip or split doses",
+    "Reuse single-use items",
+    "Give RN work to aides to save money",
+    "Delay emergency care because of a bill"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Preventing harm protects clients and the budget"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Clear teaching keeps clients from skipping care"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Every plan type has costs the client pays"
+  }
+ ],
+ "nclex": "Cost barrier: assess, tell the prescriber, refer to social work. Emergency signs come first. Reject any unsafe shortcut."
+}

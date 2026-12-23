@@ -191,7 +191,7 @@
      "body": "<p>PVD may be prescribed for congestion that will not clear. <b>Postural drainage</b> positions the client so gravity drains the clogged lobe toward the large airways. <b>Percussion</b> is rhythmic clapping with cupped hands over the ribs. <b>Vibration</b> uses flat hands to shake the chest wall while the client breathes out.</p><p>M.L.'s discharge plan includes PVD. The respiratory therapist (RT) has already taught M.L. and her mother. Her mother will stay with her to help. It pairs with nebulized albuterol (opens airways) and acetylcysteine (thins mucus).</p>",
      "steps": [
       "Schedule it before meals. Clapping on a full stomach can cause vomiting and aspiration.",
-      "Give the bronchodilator (albuterol) first. Then give the mucolytic (acetylcysteine). Acetylcysteine can cause bronchospasm and smells like rotten eggs, which is expected.",
+      "Give the bronchodilator (albuterol) first. Then give the mucolytic (acetylcysteine). Acetylcysteine smells like rotten eggs, which is expected. It can also cause bronchospasm. If wheezing starts, stop it and give the bronchodilator.",
       "Position for drainage. Clap over the ribs. Avoid the spine, the breastbone, and the area below the ribs.",
       "Vibrate while the client breathes out.",
       "Have the client cough and spit out the mucus. Then give mouth care."
@@ -208,7 +208,7 @@
       "Hyperoxygenate, for example with 100% oxygen.",
       "Using sterile technique, insert the catheter with no suction until you meet resistance. Pull back slightly.",
       "Apply intermittent suction while rotating and pulling out. Limit it to 10–15 seconds. Adult wall pressure is usually 100–150 mm Hg.",
-      "Reoxygenate. Check SpO₂, heart rate, and breath sounds before any next pass."
+      "Reoxygenate. Check SpO₂, heart rate, and breath sounds before any next pass. Do not put saline into the tube as a routine step; it can lower oxygen and carry germs deeper."
      ],
      "example": "During tracheal suctioning, the heart rate falls from 92 to 50. SpO₂ falls from 94% to 85%. Stop, remove the catheter, and oxygenate. Vagal nerve stimulation and low oxygen cause this. It usually improves once suctioning stops."
     },
@@ -447,7 +447,7 @@
     }
    ],
    "recap": [
-    "Rescue = albuterol (MDI or nebulizer). Everything else is a daily controller, taken even when well.",
+    "Rescue = albuterol (MDI or nebulizer). Inhaled steroids, salmeterol, and theophylline are controllers, taken even when well.",
     "Salmeterol (a LABA) is never a rescue drug, and in asthma a LABA is never given alone.",
     "Albuterol: tremor and fast heart rate are expected. Watch potassium with frequent doses.",
     "Inhaled steroid → rinse and spit. Systemic steroid → watch glucose, take with food in the morning, taper.",
@@ -459,9 +459,9 @@
    "sections": [
     {
      "heading": "Rescue or controller?",
-     "keyIdea": "Only the SABA (albuterol) opens airways in minutes; every other drug here is a daily controller.",
+     "keyIdea": "Only the SABA (albuterol) opens airways in minutes; no other drug here is a first choice in an attack.",
      "source": "Oxygenation slides 14, 21, 23 (rescue/controller sort added)",
-     "body": "<p>Learn this sort before any single drug. Ask: \"Does this drug open the airways within minutes?\" Only albuterol does. It is the rescue drug as an inhaler or a nebulizer. Everything else is taken on a schedule to prevent symptoms.</p><p>Clients should carry the rescue inhaler at all times. Using it more often means the asthma is poorly controlled. Report it. A client who says \"I'll use my Advair when my chest gets tight\" or \"I can stop Advair once I feel better\" needs more teaching.</p>",
+     "body": "<p>Learn this sort before any single drug. Ask: \"Does this drug open the airways within minutes?\" Only albuterol does. It is the rescue drug as an inhaler or a nebulizer. Steroids, salmeterol, and theophylline are taken on a schedule to prevent symptoms. One exception: some clients are prescribed budesonide-formoterol as both controller and reliever, because formoterol also works within minutes.</p><p>Clients should carry the rescue inhaler at all times. Using it more often means the asthma is poorly controlled. Report it. A client who says \"I'll use my Advair when my chest gets tight\" or \"I can stop Advair once I feel better\" needs more teaching.</p>",
      "table": {
       "headers": [
        "Rescue (quick relief)",
@@ -482,7 +482,7 @@
        ],
        [
         "",
-        "Ipratropium (an option when beta-agonists are not tolerated; widely used in COPD)"
+        "Ipratropium (short-acting but slower than albuterol; scheduled in COPD, or added to albuterol in a flare)"
        ]
       ]
      },
@@ -518,7 +518,7 @@
        ],
        [
         "Thrush and hoarseness",
-        "High blood sugar, fluid retention, higher BP, mood changes, trouble sleeping, stomach upset, more infections"
+        "High blood sugar, low potassium, fluid retention, higher BP, mood changes, trouble sleeping, stomach upset, more infections"
        ],
        [
         "Rinse and spit after each dose; use a spacer",
@@ -1015,7 +1015,7 @@
      ],
      "bullets": [
       "After a spontaneous pneumothorax, teach smoking cessation.",
-      "Teach the client to seek care at once for sudden chest pain or shortness of breath."
+      "Teach that a pneumothorax can come back. Seek care at once for sudden chest pain or shortness of breath. Do not fly until the provider clears it. Scuba diving is usually ruled out after a spontaneous pneumothorax."
      ]
     },
     {
@@ -1244,6 +1244,9 @@
       "Give the SABA (albuterol) by nebulizer or MDI. It works in minutes.",
       "Give the systemic steroid (prednisone or methylprednisolone). It reduces swelling over hours.",
       "Reassess breath sounds, work of breathing, SpO₂, and peak flow. Escalate if the client is tiring."
+     ],
+     "bullets": [
+      "Pregnant client: the fetus depends on her oxygen. Keep SpO₂ at 95% or higher, keep her off her back, and check each drug for safety in pregnancy."
      ]
     },
     {
@@ -1645,7 +1648,7 @@
      "body": "<p>Respiratory infections are a top reason a stable client with asthma or COPD lands in the hospital. M.L.'s crisis began with bronchitis and turned out to be pneumonia. Vaccines reduce the spread of preventable disease. For children, the slides stress the flu shot.</p>",
      "bullets": [
       "Influenza vaccine every year. The virus changes and protection fades.",
-      "Pneumococcal vaccine: ask the provider, especially for chronic lung disease and older adults.",
+      "Pneumococcal vaccine: ask the provider, especially for chronic lung disease and older adults. The CDC advises it for all adults 50 and older, and for younger adults with chronic lung disease.",
       "Household members need yearly flu shots too. It keeps the virus out of the home.",
       "COPD or asthma is a reason to vaccinate, not a reason to avoid it. Correct the myth and explore the client's worry."
      ],
@@ -1780,7 +1783,11 @@
         "Fast relief. The spray may irritate the nose at first."
        ]
       ]
-     }
+     },
+     "bullets": [
+      "Prescription pills also help. <b>Varenicline</b> eases cravings: take it with food and a full glass of water, expect nausea or vivid dreams, and report mood changes. <b>Bupropion</b> is not for clients with a seizure disorder. Both are started before the quit date.",
+      "E-cigarettes are not approved by the FDA as a quitting aid."
+     ]
     },
     {
      "heading": "What happens after quitting?",
@@ -1790,7 +1797,10 @@
      "check": {
       "q": "Four days after quitting, a client is irritable, hungry, cannot focus, and says his cough is worse. He asks if he should start again. What do you say?",
       "a": "These are expected withdrawal effects. The cough often worsens as the airways clear. Encourage him to stay quit, and review his NRT and support plan."
-     }
+     },
+     "bullets": [
+      "If a client slips and smokes while using a patch, do not shame. Review symptoms of too much nicotine, call the provider with concerns, and return to the quit plan."
+     ]
     },
     {
      "heading": "Common traps",

@@ -277,7 +277,10 @@
       "Without blood, the tissue dies (<b>necrosis</b>) and can tear (<b>perforation</b>). Fever, a fast heart rate, and a rigid belly are late warnings."
      ],
      "example": "Two days after abdominal surgery, a client's belly is distended and firm. The client feels sick and has passed no flatus. You hear no bowel sounds after listening for several minutes. This points to a paralytic ileus. Keep the client NPO as ordered and report it promptly. Expect an order such as a nasogastric tube.",
-     "source": "Elimination slide 29 (bowel sounds and stepwise damage added)"
+     "source": "Elimination slide 29 (bowel sounds and stepwise damage added)",
+     "bullets": [
+      "<b>Trapped hernia:</b> a hernia that turns firm and painful, with vomiting, may have a loop of bowel stuck in it. Blood flow can be cut off. See this client first and report right away."
+     ]
     },
     {
      "heading": "Common traps",
@@ -655,7 +658,7 @@
        [
         "<b>Colonoscopy</b>",
         "A scope views the whole colon. Tissue samples (biopsies) can be taken and polyps removed.",
-        "<b>Before:</b> consent; clear liquids and a laxative prep until output is <b>clear</b> liquid. <b>After:</b> vital signs as sedation wears off; gas and cramps are expected. Report severe pain, a distended or rigid belly, fever, or heavy bleeding."
+        "<b>Before:</b> consent; clear liquids and a laxative prep until output is <b>clear</b> liquid. <b>After:</b> vital signs as sedation wears off; gas and cramps are expected. After a biopsy, a small amount of blood with the first stool is expected. Report severe pain, a distended or rigid belly, fever, or heavy bleeding."
        ],
        [
         "<b>Barium enema</b>",
@@ -955,7 +958,7 @@
        [
         "<b>Laxatives</b> (bulk-forming psyllium; osmotic polyethylene glycol [Miralax]; stimulant bisacodyl or senna)",
         "Promote a BM by adding bulk, drawing water into the bowel, or stimulating peristalsis",
-        "<b>Never give with a blockage or obstruction</b>, or with unexplained belly pain. Avoid prolonged use. Avoid them for simple constipation, because they interfere with normal bowel reflexes. Give bulk-formers with a full glass of water."
+        "<b>Never give with a blockage or obstruction</b>, or with unexplained belly pain. Try fluid, fiber, and activity first for simple constipation. Avoid prolonged use, because daily laxatives can interfere with normal bowel reflexes. Give bulk-formers with a full glass of water."
        ],
        [
         "<b>Enemas</b> (milk and molasses; SMOG: saline, mineral oil, glycerin)",
@@ -970,7 +973,7 @@
        [
         "<b>Antidiarrheals</b> (loperamide)",
         "Slow the bowel so more water is absorbed",
-        "Check with the provider if infection is possible, such as with fever or blood. Slowing the bowel can keep the germ or toxin inside. Watch for constipation and bloating. Keep replacing fluids."
+        "Check with the provider if infection is possible, such as with fever or blood. Slowing the bowel can keep the germ or toxin inside. If stool stops and the belly bloats, the drug has done too much: assess and report. Keep replacing fluids."
        ]
       ]
      },
@@ -1069,7 +1072,7 @@
        ],
        [
         "<b>Travel, especially to developing countries</b>",
-        "Unsafe water and food cause traveler's diarrhea. Teach bottled or treated water and well-cooked food."
+        "Unsafe water and food cause traveler's diarrhea. Teach bottled or treated water and well-cooked food. Avoid ice and raw produce."
        ]
       ]
      },
@@ -1302,7 +1305,7 @@
        [
         "<b>Consistency</b>",
         "Soft and liquid",
-        "Soft and liquid"
+        "Soft, often pasty"
        ],
        [
         "<b>Odor</b>",
@@ -1353,7 +1356,7 @@
       "Sometimes a <b>sausage-shaped lump</b> in the abdomen."
      ],
      "analogy": "Picture rolling a sock down so it folds inside itself. The rolled part gets thick and tight. The tight fold pinches off the blood supply.",
-     "example": "A parent brings in a 10-month-old who keeps screaming and pulling his legs up. He vomited twice. Now there is red, jelly-like stool in the diaper. You notify the provider immediately. This needs prompt diagnosis and treatment.",
+     "example": "A parent brings in a 10-month-old who keeps screaming and pulling his legs up. He vomited twice. Now there is red, jelly-like stool in the diaper. You notify the provider immediately and give nothing by mouth. This needs prompt diagnosis and treatment.",
      "check": {
       "q": "What is the most common cause of intestinal obstruction in children under 3?",
       "a": "Intussusception, when one part of the intestine telescopes into the next."
@@ -1437,7 +1440,7 @@
     {
      "heading": "When is a bowel change a warning sign?",
      "keyIdea": "A change in an older adult's bowel habits lasting weeks must be referred, never written off as aging.",
-     "body": "<p>A change in bowel habits over <b>weeks</b> should be referred to the primary care provider. Examples are new constipation, new diarrhea, thinner stools, or blood in the stool. These can be early signs of a serious problem such as colorectal cancer. Its risk rises with age.</p><p><b>Fecal incontinence</b> is not a normal part of aging either. It usually signals another problem that can often be treated. Refer it for evaluation, rather than just supplying briefs.</p>",
+     "body": "<p>A change in bowel habits over <b>weeks</b> should be referred to the primary care provider. Examples are new constipation, new diarrhea, thinner stools, or blood in the stool. These can be early signs of a serious problem such as colorectal cancer. Its risk rises with age. Routine colorectal cancer screening starts at age 45 for people at average risk.</p><p><b>Fecal incontinence</b> is not a normal part of aging either. It usually signals another problem that can often be treated. Refer it for evaluation, rather than just supplying briefs.</p>",
      "example": "A 74-year-old says her stools have been thinner for a month. She also has constipation that switches with loose stools. She shrugs it off as age. You urge her to see her primary care provider soon, and you document and report it.",
      "source": "Elimination slide 38; Exemplars slide 41 (cancer link added)"
     },

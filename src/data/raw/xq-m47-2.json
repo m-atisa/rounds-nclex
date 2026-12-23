@@ -63,7 +63,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The one who has no blood thinner comes before clients with paperwork questions."
+   ]
   },
   {
    "id": "m47-x2-002",
@@ -129,7 +135,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|How restrictive is each private plan?"
+   ],
+   "hl": [
+    "Fast, deep breathing with fruity breath after cutting insulin: this is an emergency.",
+    "clients may skip care before meeting the deductible"
+   ]
   },
   {
    "id": "m47-x2-003",
@@ -222,7 +236,16 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|What did the Affordable Care Act change?"
+   ],
+   "hl": [
+    "Treat first, money second.",
+    "Low oxygen: the ordered inhaled treatment.",
+    "Dependents may stay on a parent’s plan until 26"
+   ]
   },
   {
    "id": "m47-x2-006",
@@ -315,7 +338,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Low glucose: 15 g of fast sugar if the client can swallow."
+   ]
   },
   {
    "id": "m47-x2-009",
@@ -346,7 +375,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this",
+    "healthcare-financing|How restrictive is each private plan?"
+   ],
+   "hl": [
+    "If any is present, tell the provider at once.",
+    "A PCP acts as gatekeeper, so specialists need a referral."
+   ]
   },
   {
    "id": "m47-x2-010",
@@ -377,7 +414,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The one who has no blood thinner comes before clients with paperwork questions."
+   ]
   },
   {
    "id": "m47-x2-011",
@@ -408,7 +451,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|How do people get private coverage?"
+   ],
+   "hl": [
+    "first ask which medicines changed and how each one is taken."
+   ]
   },
   {
    "id": "m47-x2-012",
@@ -470,7 +519,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Inpatient, short-term skilled SNF, hospice, home health"
+   ]
   },
   {
    "id": "m47-x2-014",
@@ -563,7 +618,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false
   },
@@ -653,9 +708,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "healthcare-financing|Common traps: money words that sound alike",
+    "healthcare-financing|What does Medicare cover, and what not?"
+   ],
+   "hl": [
+    "Part C replaces Original Medicare. Medigap fills its gaps. Not used together."
+   ]
   },
   {
    "id": "m47-x2-019",
@@ -683,7 +745,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false
   },
@@ -774,7 +836,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -805,10 +867,16 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "healthcare-financing|Worked case: Mrs. Greene goes home"
+   ],
+   "hl": [
+    "before discharge, confirm she can get, afford, and explain each drug."
+   ]
   },
   {
    "id": "m47-x2-024",
@@ -836,7 +904,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false
   },
@@ -875,7 +943,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -949,7 +1017,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1025,8 +1093,17 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "healthcare-financing|Who do Medicaid, CHIP, and other programs cover?",
+    "agencies-accreditation|Which federal agency handles what?"
+   ],
+   "hl": [
+    "Military members and families",
+    "Eligible veterans",
+    "Care for American Indian and Alaska Native peoples"
+   ]
   },
   {
    "id": "m47-x2-029",
@@ -1100,8 +1177,14 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "healthcare-financing|How do people get private coverage?"
+   ],
+   "hl": [
+    "leftover pills past the refill date, tablets cut to last longer, or choosing between food and medicine."
+   ]
   },
   {
    "id": "m47-x2-031",

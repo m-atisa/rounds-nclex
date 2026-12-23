@@ -196,7 +196,8 @@
       "<b>Primary care:</b> the point of entry, and the <b>gatekeeper</b> in managed care. Physicians’ offices, hospital-based clinics, community health centers, and public health sites (schools, churches, malls, health fairs). Health maintenance, routine physicals, immunizations, common acute care, and psychosocial support.",
       "<b>Secondary care:</b> hospitals, outpatient surgical centers, and specialists’ offices. Choose the most cost-effective, efficient setting.",
       "<b>Tertiary care:</b> hospitals, rehab centers, and extended care facilities that give complex diagnostic or therapeutic procedures. The nurse is the client’s advocate, coordinates care and treatment, and promotes following the plan.",
-      "<b>Other nursing settings (Figure 46.1):</b> emergency departments and medical flight transport, operating rooms, pediatric offices, rehab facilities, NICUs, schools, public health departments, home health, prisons, insurance companies, universities, and publishing companies."
+      "<b>Other nursing settings (Figure 46.1):</b> emergency departments and medical flight transport, operating rooms, pediatric offices, rehab facilities, NICUs, schools, public health departments, home health, prisons, insurance companies, universities, and publishing companies.",
+      "<b>Home care</b> fits a stable client with a willing helper, even for weeks of IV antibiotics. It costs less than a hospital or nursing facility."
      ],
      "analogy": "Settings are floors in a building. Prevention levels are jobs done on every floor. The floor tells you where you are. The job tells you what you are trying to do.",
      "check": {
@@ -216,7 +217,9 @@
       "<b>EHR and barcoding:</b> scan wristband and drug at the bedside. Check flagged labs first. No taped barcode copies, no overriding alerts to save time. Report scanner failures.",
       "<b>Evidence-based clinical guidelines:</b> built into the EHR as alerts and order sets. They guide care but do not replace judgment.",
       "<b>Laparoscopic (minimally invasive) surgery:</b> shorter hospital stays, so start discharge teaching early.",
-      "<b>Telemedicine:</b> brings specialists to rural and remote areas, but only with a device, internet, privacy, and skills."
+      "<b>Telemedicine:</b> brings specialists to rural and remote areas, but only with a device, internet, privacy, and skills.",
+      "<b>Band will not scan?</b> Check two identifiers, print a new band, scan it, and report the problem.",
+      "<b>Scan accepted, but the client looks unsafe?</b> Hold the dose and assess. For a beta blocker with a pulse of 48, check the apical pulse and BP, then call the provider."
      ],
      "check": {
       "q": "A rural client is offered cardiology follow-up by video. What should the nurse check first?",
@@ -280,7 +283,11 @@
       "Use trauma-informed care: explain, offer choices, protect privacy."
      ],
      "example": "A 15-year-old has frequent headaches. Her father was just jailed, and she cares for her brothers at night. The nurse screens for depression and safety and links her to the school counselor.",
-     "source": "Module 46 study guide, pp. 2, 5 (ACEs, resiliency); screening steps added for the NCLEX"
+     "source": "Module 46 study guide, pp. 2, 5 (ACEs, resiliency); screening steps added for the NCLEX",
+     "bullets": [
+      "<b>ACEs also include</b> parents divorcing, seeing violence at home, and a brother or sister in detention. A move to a better home is not one.",
+      "<b>Hint of suicide,</b> such as “better off without me”? Ask directly about thoughts of killing themselves before any referral."
+     ]
     },
     {
      "heading": "What is health literacy?",
@@ -290,7 +297,9 @@
       "<b>Print:</b> reading and writing. <b>Oral:</b> listening and speaking.",
       "<b>Numeracy:</b> doses, times, glucose values. <b>Technology:</b> patient portals.",
       "<b>Warning cues:</b> “forgot my glasses,” takes forms home, blank forms, names pills by color, missed visits.",
-      "<b>Health-literate organizations:</b> improve spoken communication, use patient portals, and treat clients and caregivers as partners."
+      "<b>Health-literate organizations:</b> improve spoken communication, use patient portals, and treat clients and caregivers as partners.",
+      "<b>Liquid medicine for a child:</b> give an oral syringe marked in mL. Have the parent draw up the dose. No kitchen spoons.",
+      "<b>Cannot measure insulin safely?</b> Discharge is not safe yet. Tell the provider and case manager."
      ],
      "steps": [
       "Use plain words: “high blood pressure,” not “hypertension.”",
@@ -358,7 +367,9 @@
      "bullets": [
       "<b>Classify:</b> “Which action is tertiary prevention?” or “Which statement needs more teaching?”",
       "<b>Barrier spotting:</b> SDOH or literacy cues; the answer fixes the barrier.",
-      "<b>Safety first:</b> BP 186/118 with severe headache at a health fair means activate emergency care."
+      "<b>Safety first:</b> BP 186/118 with severe headache at a health fair means activate emergency care.",
+      "<b>Who first at a health fair?</b> New numbness, slurred speech, or chest pain is an emergency. Call 911 before any screening or referral.",
+      "<b>Several needs in one visit?</b> A new breast lump or other possible cancer sign comes before a routine vaccine or a stable, long-term problem."
      ],
      "example": "Sample question: A neighborhood has high hypertension rates, many adults with no primary provider, and no grocery store. Which intervention is secondary prevention? A. Partner with a farmers’ market to accept food benefits. B. Free BP screenings at a church health fair. C. A walking club for healthy residents. D. Refer stroke survivors to rehab.",
      "steps": [
@@ -737,7 +748,12 @@
       "Repeal of the ACA individual mandate (penalty cut to $0).",
       "More non-ACA plans that exclude preexisting conditions.",
       "Eligibility rules that affect noncitizens.",
-      "Lower Medicaid enrollment."
+      "Lower Medicaid enrollment.",
+      "<b>Cutting or skipping doses to save money?</b> Check the body first, then tell the provider, then call social work. Never label the client noncompliant.",
+      "<b>Half doses of insulin</b> plus nausea, belly pain, and deep, fast breathing suggest ketoacidosis. Fast weight gain after halving heart pills suggests fluid buildup.",
+      "<b>Medicare and nursing facilities:</b> it pays for short-term skilled care after a qualifying hospital stay. It does not pay for long-term custodial care.",
+      "<b>Preexisting condition:</b> plans that follow the ACA cannot refuse a client because of one.",
+      "<b>Vaccines not covered?</b> The health department gives them at low or no cost. Do not delay shots."
      ],
      "source": "Module 46 study guide, pp. 3, 6 (uninsured, programs, EMTALA)"
     },
@@ -752,7 +768,10 @@
       "Coordinated, integrated care across the system and community.",
       "Quality and safety assured through EBP, clinical decision-support tools, and performance measurement.",
       "Enhanced access (open scheduling, expanded hours, new communication options) and supportive payment.",
-      "Separate list—AHRQ’s five features: patient-centered, comprehensive, coordinated, accessible, committed to quality and safety."
+      "Separate list—AHRQ’s five features: patient-centered, comprehensive, coordinated, accessible, committed to quality and safety.",
+      "<b>Call 911 or go to the ED for</b> chest pressure, sudden one-sided weakness, or bleeding that will not stop. Colds and refills go to the clinic.",
+      "<b>Late pregnancy with severe headache and seeing spots</b> may be preeclampsia. Call 911, even if the drive is long.",
+      "<b>A baby under 3 months with a temperature of 100.4°F (38°C) or higher</b> needs to be examined now."
      ],
      "check": {
       "q": "Which practice best fits PCMH: seeing whoever is open, clients arranging their own referrals, or open scheduling with evening hours and secure messaging?",
@@ -1066,7 +1085,10 @@
       "q": "A nurse manager of an oncology unit with long stays wants better continuity and has budget for more RNs. Which model fits?",
       "a": "Primary nursing. One RN follows each client from admission to discharge. Its main drawback, cost, is covered by the budget."
      },
-     "source": "Module 46 study guide, pp. 3, 7 (46.5); total patient care added"
+     "source": "Module 46 study guide, pp. 3, 7 (46.5); total patient care added",
+     "bullets": [
+      "<b>Functional nursing danger:</b> never assume another nurse saw a change. Report it to the responsible RN right away."
+     ]
     },
     {
      "heading": "What do team leaders and primary nurses do?",
@@ -1083,7 +1105,11 @@
       "q": "A UAP reports, “Mr. Patel’s oxygen saturation is 89% on room air. It was 95% this morning.” What does the RN do first?",
       "a": "Go assess Mr. Patel: airway, breathing, lung sounds, and vital signs. The UAP collects data, but interpreting and acting on it is the RN’s job."
      },
-     "source": "Module 46 study guide, pp. 3, 7 (team and primary nursing, UAP); handoff steps added"
+     "source": "Module 46 study guide, pp. 3, 7 (team and primary nursing, UAP); handoff steps added",
+     "bullets": [
+      "<b>Aide reports new confusion, chest pressure, or a falling SpO2?</b> The RN goes to assess now, before calling the provider.",
+      "<b>Offered a float RN when clients are unstable?</b> Accept, and explain your unit’s needs."
+     ]
     },
     {
      "heading": "How do I delegate safely?",
@@ -1127,7 +1153,11 @@
       "q": "For a stable postop client, which can go to a UAP: measuring I&O, assessing the incision, walking in the hall, teaching incentive spirometry, vital signs?",
       "a": "I&O, walking, and vital signs. Incision assessment and teaching need the RN; the UAP may later remind the client to use the spirometer."
      },
-     "source": "Added for the NCLEX — five rights not in course materials; “delegates” wording from Module 46 study guide, p. 3"
+     "source": "Added for the NCLEX — five rights not in course materials; “delegates” wording from Module 46 study guide, p. 3",
+     "bullets": [
+      "<b>Aide has never used the device?</b> The person right fails. Do the task yourself, or train and watch the aide first.",
+      "<b>Follow up on every delegated task:</b> check in at a set time, read each result, and reassess any abnormal one."
+     ]
     },
     {
      "heading": "How do systems link to other nursing concepts?",
@@ -1181,7 +1211,11 @@
       "q": "After a switch to pods, nurses feel isolated and slow to get help during a fall. Best action?",
       "a": "Add planned communication—pod buddies, huddles, mobile alerts—instead of returning to a central station."
      },
-     "source": "Module 46 study guide, pp. 7–8 (EBP decentralized workstations, related concepts)"
+     "source": "Module 46 study guide, pp. 7–8 (EBP decentralized workstations, related concepts)",
+     "bullets": [
+      "<b>Fix the system, not the client:</b> collect data on missed visits or a clinic closing. Take it to leaders or lawmakers without client names.",
+      "<b>Quality improvement steps:</b> review the data, find the cause, test one change, and measure again."
+     ]
     },
     {
      "heading": "Why do healthcare costs keep rising?",
@@ -1213,7 +1247,13 @@
       "q": "One ICU bed is open: a DKA client whose anion gap closed, a COPD client at baseline SpO2 90%, a septic client with mean arterial pressure (MAP) of 58 after a 30 mL/kg bolus, or a board member with normal troponins. Who gets it?",
       "a": "The septic client—shock after fluids means the highest risk. Status never moves a client up."
      },
-     "source": "Added for the NCLEX — not in course materials (the study guide, p. 3, only introduces allocation)"
+     "source": "Added for the NCLEX — not in course materials (the study guide, p. 3, only introduces allocation)",
+     "bullets": [
+      "<b>Airborne isolation room:</b> give it to the client with suspected tuberculosis (cough, night sweats, lung cavity). It does not protect a client with neutropenia, who needs a standard private room.",
+      "<b>One sitter or one monitored bed?</b> Pick the client in danger now, such as one climbing out of bed or one whose coma score is falling. Pleasant behavior does not count.",
+      "<b>One home visit left?</b> See the client with heart failure who gained 3 lb since yesterday. Fast gain means fluid.",
+      "<b>Told to give a bed by status?</b> State the clinical need, then go up the chain of command if the answer is still no."
+     ]
     },
     {
      "heading": "Common traps: models, delegation, and allocation",
@@ -1318,10 +1358,11 @@
       "The RN is accountable for assessment, planning, evaluation, delegation, and assignment. The LPN works under RN or provider supervision.",
       "The RN delegates tasks, not the nursing process. NCBON publishes a “Decision Tree for Delegation to UAP” and a scope-of-practice decision tree.",
       "<b>Nurse Aide I</b> registry: NC DHHS Division of Health Service Regulation. <b>Nurse Aide II</b> registry: NCBON; must also be on the NA I registry.",
-      "NA II tasks include some sterile tasks, like sterile dressings and oxygen. A listed task is not automatically safe for an unstable client.",
+      "NA II tasks include oxygen setup and sterile dressing changes on wounds more than 48 hours old. A listed task is not automatically safe for an unstable client.",
       "<b>Just Culture:</b> NCBON’s Complaint Evaluation Tool sorts events into human error, at-risk behavior, and reckless behavior.",
       "Diversion, impairment, fraud, boundary or sexual misconduct, and confidentiality breaches go to the Board. NCBON offers alternative-to-discipline programs for substance use.",
-      "NC is a Nurse Licensure Compact state; follow the law where the client is."
+      "NC is a Nurse Licensure Compact state; follow the law where the client is.",
+      "<b>How a manager responds:</b> human error gets support and a system fix. At-risk behavior gets coaching. Reckless behavior may get discipline."
      ],
      "source": "Added for the NCLEX — not in course materials (North Carolina law)"
     },

@@ -1,0 +1,90 @@
+{
+ "center": "Respiratory drug classes",
+ "note": "Eight drug groups that open the airway, calm swelling, or block one allergy signal.",
+ "branches": [
+  {
+   "title": "Rescue relievers",
+   "link": "treats attacks with",
+   "kind": "med",
+   "points": [
+    "Albuterol and levalbuterol work in minutes and last 4–6 hours",
+    "ICS-formoterol is rescue only when prescribed that way",
+    "Ipratropium is slower; add it in COPD or severe attacks",
+    "Watch for fast heart rate, tremor, and low potassium"
+   ]
+  },
+  {
+   "title": "Daily controllers",
+   "link": "prevents attacks with",
+   "kind": "concept",
+   "points": [
+    "Inhaled steroids calm swelling; rinse and spit after each dose",
+    "LABA such as salmeterol: never alone in asthma",
+    "LAMA such as tiotropium: first-line daily drug in COPD",
+    "Cromolyn shields mast cells; nebulizer only, prevention only"
+   ]
+  },
+  {
+   "title": "Biologics (-mab)",
+   "link": "targets severe asthma with",
+   "kind": "med",
+   "points": [
+    "Omalizumab blocks IgE; mepolizumab blocks IL-5",
+    "Reslizumab is IV; the others go under the skin",
+    "They lower attacks over months and never rescue",
+    "Keep the daily controller; never stop steroids suddenly"
+   ]
+  },
+  {
+   "title": "Anticholinergic effects",
+   "link": "must be checked for",
+   "kind": "sign",
+   "points": [
+    "Dry mouth is expected: offer sips and mouth care",
+    "BPH plus few or small voids: scan the bladder",
+    "Eye pain or halos: emergency, hold the drug",
+    "Never use two LAMAs at once"
+   ]
+  },
+  {
+   "title": "Special watch dangers",
+   "link": "can harm through",
+   "kind": "danger",
+   "points": [
+    "Theophylline: nausea, vomiting, fast heart rate mean toxicity",
+    "Quitting smoking and ciprofloxacin raise theophylline levels",
+    "Aminophylline runs slowly by pump, never by fast push",
+    "Biologic anaphylaxis: IM epinephrine first"
+   ]
+  },
+  {
+   "title": "Device teaching",
+   "link": "works only with",
+   "kind": "teach",
+   "points": [
+    "Spacer helps clients who cannot time a puff",
+    "Dry powder needs a fast, deep, strong breath",
+    "Weak hands and weak breath: use a nebulizer",
+    "Prove skill with a return demonstration"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "LAMAs cause the urinary and eye effects"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "any dose can trigger anaphylaxis, even hours later"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "a rescue drug fails if the technique is wrong"
+  }
+ ],
+ "nclex": "Ask of every inhaler: can it stop an attack right now? If not, use the prescribed fast reliever first and keep controllers on schedule."
+}

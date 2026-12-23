@@ -1,0 +1,88 @@
+[
+ {
+  "lesson": "m5/bowel-assessment-diagnostics",
+  "find": "vital signs as sedation wears off; gas and cramps are expected.",
+  "replace": "vital signs as sedation wears off; gas and cramps are expected. After a biopsy, a small amount of blood with the first stool is expected.",
+  "why": "m5q-046 uses this as an expected finding; not taught."
+ },
+ {
+  "id": "m5q-045",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-046",
+  "set": {
+   "guide": [
+    "bowel-assessment-diagnostics|Scope and x-ray tests: before and after",
+    "bowel-assessment-diagnostics|Common traps"
+   ],
+   "hl": [
+    "After a biopsy, a small amount of blood with the first stool is expected.",
+    "Report severe pain, a distended or rigid belly, fever, or heavy bleeding.",
+    "Gas and cramps are expected. Severe pain, a rigid belly, or fever is not."
+   ]
+  },
+  "why": "Highlight now separates expected from reportable."
+ },
+ {
+  "id": "m5q-048",
+  "set": {
+   "guide": [
+    "bowel-assessment-diagnostics|What do you ask in a bowel history?",
+    "bowel-physiology-alterations|What changes a person's bowel habits?"
+   ],
+   "hl": [
+    "Daily laxatives can weaken the bowel's own reflexes.",
+    "Ignoring the urge lets stool dry out.",
+    "Opioids and iron constipate."
+   ]
+  },
+  "why": "Highlight did not cover iron or ignoring the urge."
+ },
+ {
+  "id": "m5-x2-002",
+  "set": {
+   "guide": [
+    "bowel-assessment-diagnostics|How do you assess a stoma?",
+    "bowel-assessment-diagnostics|Colostomy or ileostomy: what comes out?"
+   ],
+   "hl": [
+    "with an ileostomy, high output plus falling urine output, a fast pulse, or dizziness on standing needs follow-up first.",
+    "High risk of dehydration and electrolyte loss.",
+    "It may bleed a little when cleaned. That is expected."
+   ]
+  },
+  "why": "Highlight missed the deciding cue."
+ },
+ {
+  "id": "m5-x2-008",
+  "set": {
+   "guide": [
+    "bowel-assessment-diagnostics|Worked case: a new ileostomy",
+    "bowel-assessment-diagnostics|Colostomy or ileostomy: what comes out?"
+   ],
+   "hl": [
+    "A fast pulse, dizziness on standing, and low, dark urine signal fluid volume loss.",
+    "fluid loss is the priority. Red skin and grief are real but less urgent."
+   ]
+  },
+  "why": "The worked case matches this client."
+ }
+]

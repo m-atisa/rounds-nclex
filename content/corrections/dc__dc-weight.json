@@ -1,0 +1,273 @@
+[
+ {
+  "lesson": "dc/dc-weight",
+  "find": "Then turn the dose into a volume with desired-over-have.",
+  "replace": "For a plain mg/kg order, multiply by the weight once. Example: 0.1 mg/kg × 30 kg = 3 mg. Then turn the dose into a volume with desired-over-have. From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL.",
+  "why": "Seven items need a mg/kg injectable dose and volume; only oral liquids were shown"
+ },
+ {
+  "id": "dc-wt-001",
+  "set": {
+   "guide": [
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed.",
+    "Dose: 15 × 10 = 150 mg."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-002",
+  "set": {
+   "guide": [
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed.",
+    "Dose: 15 × 10 = 150 mg.",
+    "Volume: 150 ÷ 160 × 5 = 4.6875 mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-003",
+  "set": {
+   "guide": [
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen",
+    "dc-weight|Pounds to kilograms, done right"
+   ],
+   "hl": [
+    "Ibuprofen is dosed at 10 mg/kg every 6–8 hours as needed, up to 40 mg/kg/day.",
+    "Dose: 10 × 15 = 150 mg.",
+    "Volume: 150 ÷ 100 × 5 = 7.5 mL."
+   ],
+   "difficulty": 3
+  },
+  "why": "Three linked steps, same as dc-wt-017"
+ },
+ {
+  "id": "dc-wt-006",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "A per-dose order is given each time; a per-day order is the 24-hour total, which you divide by the number of doses.",
+    "Every 6 hours gives 4."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-007",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-008",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-009",
+  "set": {
+   "guide": [
+    "dc-weight|Pounds to kilograms, done right",
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "So you divide pounds by 2.2.",
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ],
+   "difficulty": 2
+  },
+  "why": "Two steps: weight, then dose"
+ },
+ {
+  "id": "dc-wt-010",
+  "set": {
+   "guide": [
+    "dc-injectable|Prefilled syringes: expel the excess",
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "When a prefilled syringe holds more than the dose, push out the extra drug to the dose mark before you inject.",
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ],
+   "difficulty": 2
+  },
+  "why": "Two steps: dose, then volume"
+ },
+ {
+  "id": "dc-wt-011",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day",
+    "dc-weight|Tiny doses: micrograms per kilogram"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-012",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-013",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-014",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-016",
+  "set": {
+   "guide": [
+    "dc-weight|Pounds to kilograms, done right",
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "So you divide pounds by 2.2.",
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed."
+   ],
+   "difficulty": 2
+  },
+  "why": "Two steps: weight, then dose"
+ },
+ {
+  "id": "dc-wt-018",
+  "set": {
+   "guide": [
+    "dc-weight|Per dose versus per day",
+    "dc-weight|Pounds to kilograms, done right"
+   ],
+   "hl": [
+    "A per-dose order is given each time; a per-day order is the 24-hour total, which you divide by the number of doses.",
+    "Every 12 hours gives 2.",
+    "If the question says “round weight to the tenth,” do that and keep going."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-023",
+  "set": {
+   "guide": [
+    "dc-weight|Body surface area and mg/m² doses"
+   ],
+   "hl": [
+    "The Mosteller formula is BSA = √(height in cm × weight in kg ÷ 3,600).",
+    "Square root: √0.6111 = 0.78 m²."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wt-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Range check plus the right action"
+ },
+ {
+  "id": "dc-wt-026",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-weight|Safe dose range checks"
+   ],
+   "hl": [
+    "Compare: inside the range is safe; outside means hold and clarify.",
+    "If the range is per day and the order is per dose, multiply the dose by the doses per day."
+   ]
+  },
+  "why": "Range check plus a conclusion"
+ },
+ {
+  "id": "dc-wt-027",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-weight|Safe dose range checks",
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "If it is below, it may not treat the infection.",
+    "Compare: inside the range is safe; outside means hold and clarify.",
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed."
+   ]
+  },
+  "why": "Range check plus the right action"
+ },
+ {
+  "id": "dc-wt-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Range check plus a conclusion"
+ },
+ {
+  "id": "dc-wt-029",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-weight|Common traps in weight-based dosing",
+    "dc-weight|Pounds to kilograms, done right"
+   ],
+   "hl": [
+    "A 44-lb child is 20 kg, not 44 kg.",
+    "Using pounds more than doubles the dose."
+   ]
+  },
+  "why": "Works backward to find the error"
+ }
+]

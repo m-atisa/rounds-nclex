@@ -273,7 +273,7 @@
      "heading": "GAS stage 1: the alarm reaction",
      "keyIdea": "The alarm reaction starts with a brief shock phase (SNS suppressed, BP down), then countershock (SNS activated, fight-or-flight).",
      "source": "Module 31 study guide §5, Response-Based Model (Selye; Figure 31.2) and §8 memory aid",
-     "body": "<p>Selye’s <b>general adaptation syndrome (GAS)</b> is a response-based model. It views stress as the body’s nonspecific response to any demand. GAS involves the whole body and has three stages. The first is the <b>alarm reaction</b>, which has two parts.</p><p>In the <b>shock phase</b>, the body is stunned. The SNS is suppressed. Blood pressure, body temperature, and muscle tone all drop.</p><p>In the <b>countershock phase</b>, the body fights back. The SNS turns on. The HPA axis releases cortisol, and catecholamines surge. Heart activity rises, the airways open, and fat is mobilized. This is fight-or-flight. The whole alarm reaction lasts from about 1 minute to 24 hours.</p>",
+     "body": "<p>Selye’s <b>general adaptation syndrome (GAS)</b> is a response-based model. It views stress as the body’s nonspecific response to any demand. GAS involves the whole body and has three stages. The first is the <b>alarm reaction</b>, which has two parts.</p><p>In the <b>shock phase</b>, the body is stunned. The SNS is suppressed. Blood pressure, body temperature, and muscle tone all drop. If the client is pale and limp, lay them flat and raise the legs first to prevent a faint.</p><p>In the <b>countershock phase</b>, the body fights back. The SNS turns on. The HPA axis releases cortisol, and catecholamines surge. Heart activity rises, the airways open, and fat is mobilized. This is fight-or-flight. The whole alarm reaction lasts from about 1 minute to 24 hours.</p>",
      "table": {
       "headers": [
        "Phase",
@@ -327,7 +327,10 @@
      "check": {
       "q": "A nurse working double shifts for 3 months says she is fine but has had two sinus infections and new high blood pressure. Which GAS stage fits?",
       "a": "Resistance. She is still coping with the main stressor, but her resistance to other stressors has dropped, and diseases of adaptation are appearing."
-     }
+     },
+     "bullets": [
+      "<b>Care in exhaustion:</b> protect rest by grouping care, offer small nutritious meals, and watch closely for infection. Do not add demands."
+     ]
     },
     {
      "heading": "Local adaptation syndrome: stress in one spot",
@@ -351,7 +354,12 @@
       "<b>Immune:</b> frequent colds or infections, slow wound healing.",
       "<b>GI:</b> poor appetite, nausea, diarrhea or constipation.",
       "<b>Muscles:</b> tension headaches, neck and back pain, clenched jaw.",
-      "<b>Energy:</b> fatigue that grows over time, a sign of a long-running response."
+      "<b>Energy:</b> fatigue that grows over time, a sign of a long-running response.",
+      "<b>Not just stress:</b> rising HR with falling BP after surgery suggests bleeding. Chest tightness in heart disease needs an ECG first. Low SpO₂ needs oxygen first.",
+      "<b>After a house fire,</b> headache can mean carbon monoxide poisoning. SpO₂ can read falsely normal, so give 100% oxygen per protocol.",
+      "<b>Type 1 diabetes with high glucose under stress:</b> check ketones and look for infection, then report.",
+      "<b>Clear trigger and no danger signs?</b> Stay, name the fear, ask what worries the client, and coach slow breathing. Then recheck vital signs.",
+      "<b>Is it working?</b> Numbers returning to baseline are the best proof. A trend over weeks beats one reading or “I feel fine.”"
      ]
     },
     {

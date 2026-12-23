@@ -1,0 +1,60 @@
+[
+ {
+  "lesson": "m36/critical-thinking",
+  "find": "That is the goal: honest reporting and a better system, not shame.",
+  "replace": "That is the goal: honest reporting and a better system, not shame. The client still comes first. Check for harm, and check the pulse and blood pressure before giving a late heart medicine.",
+  "why": "m36-ct-008 is keyed to assessing first; the lesson only covered reporting."
+ },
+ {
+  "id": "m36-ct-038",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-ct-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-ct-008",
+  "set": {
+   "guide": [
+    "critical-thinking|Reflection: learning from what happened"
+   ],
+   "hl": [
+    "The client still comes first. Check for harm, and check the pulse and blood pressure before giving a late heart medicine."
+   ]
+  },
+  "why": "Points to the first action."
+ },
+ {
+  "id": "m36-ct-029",
+  "set": {
+   "guide": [
+    "critical-thinking|Intellect: spotting salient cues",
+    "np-implementation-evaluation|The implementation sequence: reassess to document"
+   ],
+   "hl": [
+    "Points to a change in condition (better or worse)",
+    "Do not delegate assessment, nursing judgment, or evaluation to assistive personnel."
+   ]
+  },
+  "why": "Highlight was about opinions and inferences."
+ },
+ {
+  "id": "m36-ct-003",
+  "set": {
+   "guide": [
+    "critical-thinking|Intuition: the gut feeling, used safely"
+   ],
+   "hl": [
+    "Treat it as a cue. Do a focused assessment, check trends, and tell your instructor, charge nurse, or provider."
+   ]
+  },
+  "why": "Points to the action."
+ }
+]

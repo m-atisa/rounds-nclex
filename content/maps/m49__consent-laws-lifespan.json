@@ -1,0 +1,87 @@
+{
+ "center": "Consent and laws across the lifespan",
+ "note": "Did the client understand, choose freely, and hear it from the right person?",
+ "branches": [
+  {
+   "title": "Informed consent",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Reason, procedure, benefits, risks, alternatives",
+    "The provider explains and gets consent",
+    "Needs capacity and a free choice"
+   ]
+  },
+  {
+   "title": "The nurse’s part",
+   "link": "is supported by",
+   "kind": "action",
+   "points": [
+    "Check sight, hearing, reading, and understanding",
+    "Use a medical interpreter, never family",
+    "Sign before sedatives; if unsure, call the provider",
+    "Client changes their mind: stop and notify"
+   ]
+  },
+  {
+   "title": "Who decides?",
+   "link": "asks who decides:",
+   "kind": "concept",
+   "points": [
+    "Adults are presumed able to decide",
+    "Court guardian: see the order in the chart",
+    "Agent steps in only when capacity is lost",
+    "Emergency care never overrides a known refusal"
+   ]
+  },
+  {
+   "title": "Minors",
+   "link": "has special rules for",
+   "kind": "teach",
+   "points": [
+    "A parent usually signs for anyone under 18",
+    "Exceptions: emergency, emancipated, court order, certain services",
+    "Teen parent consents for own child",
+    "Privacy has limits; never promise total secrecy"
+   ]
+  },
+  {
+   "title": "Abuse reports",
+   "link": "requires reports of",
+   "kind": "danger",
+   "points": [
+    "Suspicion is enough; do not wait for proof",
+    "Safety and treatment first, then report yourself",
+    "Bruise on a baby who cannot roll: red flag"
+   ]
+  },
+  {
+   "title": "Other nursing laws",
+   "link": "also covers",
+   "kind": "teach",
+   "points": [
+    "Controlled drugs: count, watch the waste, report gaps",
+    "Good Samaritan: unpaid, trained, stay until help arrives",
+    "Whistleblower: report inside first, in writing"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 0,
+   "label": "a gap in understanding means consent is not valid yet"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "the law sets who may sign"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "abuse is a limit on teen privacy"
+  }
+ ],
+ "nclex": "If understanding, capacity, or free choice is missing, do not witness. Fix that gap first, usually by calling the provider or an interpreter."
+}

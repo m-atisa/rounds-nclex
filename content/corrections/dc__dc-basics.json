@@ -1,0 +1,86 @@
+[
+ {
+  "lesson": "dc/dc-basics",
+  "find": "Divide pounds by 2.2.",
+  "replace": "Divide pounds by 2.2. For a newborn, change ounces to pounds first: 16 oz of weight = 1 lb.",
+  "why": "dc-basics-006 needs 16 oz = 1 lb; not taught"
+ },
+ {
+  "lesson": "dc/dc-basics",
+  "find": "Adults should make at least 30 mL of urine per hour.",
+  "replace": "Adults should make at least 30 mL of urine per hour. By weight, that is about 0.5 mL/kg/hr: divide the mL by the hours, then by the kg.",
+  "why": "dc-basics-016 needs mL/kg/hr; not taught"
+ },
+ {
+  "id": "dc-basics-006",
+  "set": {
+   "guide": [
+    "dc-basics|Pounds to kilograms"
+   ],
+   "hl": [
+    "For a newborn, change ounces to pounds first: 16 oz of weight = 1 lb."
+   ]
+  },
+  "why": "Show the ounces step"
+ },
+ {
+  "id": "dc-basics-016",
+  "set": {
+   "guide": [
+    "dc-basics|Household measures and intake and output"
+   ],
+   "hl": [
+    "By weight, that is about 0.5 mL/kg/hr: divide the mL by the hours, then by the kg."
+   ]
+  },
+  "why": "Show the mL/kg/hr step"
+ },
+ {
+  "id": "dc-basics-021",
+  "set": {
+   "guide": [
+    "dc-basics|Safe notation: zeros, units, and abbreviations"
+   ],
+   "hl": [
+    "The letter U can look like a 0 or a 4, so 4U can be read as 40 units."
+   ]
+  },
+  "why": "Exact teaching line"
+ },
+ {
+  "id": "dc-basics-017",
+  "set": {
+   "guide": [
+    "dc-basics|The 24-hour clock"
+   ],
+   "hl": [
+    "For afternoon and evening, add 12 to the hour."
+   ]
+  },
+  "why": "Exact teaching line"
+ },
+ {
+  "id": "dc-basics-018",
+  "set": {
+   "guide": [
+    "dc-basics|The 24-hour clock"
+   ],
+   "hl": [
+    "For afternoon and evening, add 12 to the hour."
+   ]
+  },
+  "why": "Exact teaching line"
+ },
+ {
+  "id": "dc-basics-019",
+  "set": {
+   "guide": [
+    "dc-basics|The 24-hour clock"
+   ],
+   "hl": [
+    "12:30 AM is 0030, not 1230."
+   ]
+  },
+  "why": "Exact teaching line"
+ }
+]

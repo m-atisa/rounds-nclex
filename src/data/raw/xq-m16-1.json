@@ -137,7 +137,14 @@
    "rationale": "The coronary arteries fill mainly during diastole, when the heart muscle relaxes and stops squeezing its own vessels. A rate of 136/min shortens diastole, so narrowed coronary arteries deliver even less oxygen just as demand rises, which produces chest tightness. The first step is to remove the cause by stopping the activity and keeping the client safe while the nurse comes to assess. Letting the client rest or gathering a vital sign is reasonable, but chest pain assessment is outside the UAP's scope and cannot wait.",
    "takeaway": "Chest tightness with tachycardia in coronary disease: stop the activity first, then the RN assesses.",
    "alsoTests": [],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "A fast heart rate also shortens diastole.",
+    "stop the activity first, stay with the client, and assess."
+   ]
   },
   {
    "id": "m16-x1-004",
@@ -215,7 +222,7 @@
    "type": "mcq",
    "priority": false,
    "ref": "Module 16 · Perfusion · Cardiac Anatomy & Circulation",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -300,7 +307,14 @@
    "rationale": "Prioritize the client whose findings are new and threaten perfusion of a vital organ. Client B has narrowed coronary arteries and a heart rate fast enough to shorten diastole, the phase when the coronaries fill, and now reports new chest pressure, which signals possible myocardial ischemia. The post-procedure client is tempting because pericardiocentesis is invasive, but stable vital signs and mild site soreness are expected the next day. Stable chronic edema and teaching needs come after an acute change.",
    "takeaway": "New chest pressure with tachycardia in coronary artery disease outranks stable or expected findings.",
    "alsoTests": [],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "A fast heart rate also shortens diastole.",
+    "With narrowed arteries, the muscle then gets too little oxygen and hurts."
+   ]
   },
   {
    "id": "m16-x1-008",
@@ -642,6 +656,13 @@
    "takeaway": "Chest tightness with exercise means stop and report, never \"push through.\"",
    "alsoTests": [
     "promotion-interventions"
+   ],
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "stop the activity first, stay with the client, and assess.",
+    "With narrowed arteries, the muscle then gets too little oxygen and hurts."
    ]
   },
   {
@@ -683,7 +704,7 @@
    "type": "mcq",
    "priority": true,
    "ref": "Module 16 · Perfusion · Cardiac Anatomy & Circulation",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -741,7 +762,14 @@
    "alsoTests": [
     "cardiac-output"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "A fast heart rate also shortens diastole.",
+    "With narrowed arteries, the muscle then gets too little oxygen and hurts."
+   ]
   },
   {
    "id": "m16-x1-021",
@@ -864,7 +892,7 @@
    "type": "mcq",
    "priority": false,
    "ref": "Module 16 · Perfusion · Cardiac Anatomy & Circulation",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -953,7 +981,13 @@
    "alsoTests": [
     "promotion-interventions"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "At home, chest pressure that does not ease within minutes of rest means call 911. Do not drive."
+   ]
   },
   {
    "id": "m16-x1-027",
@@ -1019,7 +1053,14 @@
    "alsoTests": [
     "lifespan"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "heart-sounds|What are S3 and S4?",
+    "heart-sounds|When is an extra sound expected?"
+   ],
+   "hl": [
+    "It is not a normal finding in a child, even an athletic one. Report it."
+   ]
   },
   {
    "id": "m16-x1-029",
@@ -1216,7 +1257,15 @@
    "alsoTests": [
     "perfusion-emergencies"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "heart-sounds|When is an extra sound expected?",
+    "heart-sounds|Worked case: a new gallop in heart failure"
+   ],
+   "hl": [
+    "a new S3 with crackles, orthopnea, weight gain, or JVD.",
+    "Assess lungs and SpO₂, then report the new S3 with the weight gain."
+   ]
   },
   {
    "id": "m16-x1-035",
@@ -1285,7 +1334,14 @@
    "alsoTests": [
     "perfusion-emergencies"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "heart-sounds|What is a murmur?",
+    "heart-sounds|When is an extra sound expected?"
+   ],
+   "hl": [
+    "a new loud murmur with dizziness, chest pain, or shortness of breath."
+   ]
   },
   {
    "id": "m16-x1-036",
@@ -1544,7 +1600,16 @@
    ],
    "rationale": "S3 and S4 are diastolic filling sounds that add a third beat and create a gallop rhythm. S3 occurs right after S2, from rapid filling of the ventricle, and can be normal in children, young adults, and third-trimester pregnancy. S4 occurs just before S1, from the atrium pushing into a stiff ventricle, and can be normal in athletes and healthy older adults but not in children. The mechanism statement is tempting because it is accurate for S4, which is exactly why it is wrong for S3.",
    "takeaway": "S3 = after S2, rapid filling; S4 = before S1, stiff ventricle; both heard with the bell at the apex.",
-   "alsoTests": []
+   "alsoTests": [],
+   "guide": [
+    "heart-sounds|What are S3 and S4?"
+   ],
+   "hl": [
+    "comes right after S2",
+    "comes just before S1",
+    "It is not a normal finding in a child, even an athletic one.",
+    "Listen with the bell at the apex."
+   ]
   },
   {
    "id": "m16-x1-044",
@@ -1736,6 +1801,12 @@
    "takeaway": "An athlete's S4 is expected only without symptoms; syncope, chest pain, or unusual dyspnea needs follow-up.",
    "alsoTests": [
     "lifespan"
+   ],
+   "guide": [
+    "heart-sounds|When is an extra sound expected?"
+   ],
+   "hl": [
+    "an S3 or S4 with fainting, chest pain, or unusual shortness of breath"
    ]
   },
   {
@@ -1807,7 +1878,16 @@
    "rationale": "Cardiac output is judged by end-organ perfusion: brain, kidneys, and skin. This client shows all three: new restlessness, urine output below 30 mL/hr, and cool, clammy extremities, along with a falling BP and a compensatory rising heart rate. Together these signal inadequate cardiac output, which needs prompt provider notification and treatment. Checking the catheter is tempting because low urine output can come from a blocked tube, but the other findings show the whole body is underperfused.",
    "takeaway": "Brain, kidneys, and skin all showing poor perfusion means low cardiac output: report now.",
    "alsoTests": [],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-output|How do you judge cardiac output at the bedside?",
+    "cardiac-output|Worked case: low urine after surgery"
+   ],
+   "hl": [
+    "Kidneys: urine output 30 mL/hr or more in adults.",
+    "Three organ systems point to low CO.",
+    "then report to the provider now."
+   ]
   },
   {
    "id": "m16-x1-051",
@@ -2001,7 +2081,15 @@
    "rationale": "Bleeding lowers preload: less blood returns to the heart, so each beat ejects a smaller stroke volume. Baroreceptors sense the falling pressure and the sympathetic nervous system speeds up the heart to protect cardiac output, which explains the rising heart rate and narrowing pulse pressure. The first priority is to stop the loss with direct pressure, then summon help. Reinforcing the dressing is tempting because it is a routine response, but it does not stop the hemorrhage that is draining preload.",
    "takeaway": "Active bleeding drains preload; stop the loss first with direct pressure.",
    "alsoTests": [],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-output|What is preload?",
+    "cardiac-output|How does heart rate change cardiac output?"
+   ],
+   "hl": [
+    "press firmly on the site first, then call for help.",
+    "This is why a bleeding client becomes tachycardic."
+   ]
   },
   {
    "id": "m16-x1-056",
@@ -2206,7 +2294,14 @@
    "alsoTests": [
     "conduction-system"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cardiac-output|How does heart rate change cardiac output?"
+   ],
+   "hl": [
+    "Follow any hold parameters on the order.",
+    "Do not change the dose on your own."
+   ]
   },
   {
    "id": "m16-x1-060",
@@ -2246,7 +2341,7 @@
    "type": "mcq",
    "priority": false,
    "ref": "Module 16 · Perfusion · Cardiac Output, Preload, Afterload & Contractility",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -2381,7 +2476,7 @@
    "topic": "cardiac-output",
    "type": "sata",
    "ref": "Module 16 · Perfusion · Cardiac Output, Preload, Afterload & Contractility",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -2496,7 +2591,7 @@
    "topic": "cardiac-output",
    "type": "sata",
    "ref": "Module 16 · Perfusion · Cardiac Output, Preload, Afterload & Contractility",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -2766,7 +2861,15 @@
    "alsoTests": [
     "cardiac-output"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conduction-system|Why treat the client, not the monitor?",
+    "conduction-system|What if the SA node fails?"
+   ],
+   "hl": [
+    "Rhythm is hurting perfusion if you see: dizziness, low BP, chest pain, shortness of breath, or confusion.",
+    "Junctional rhythm. Narrow QRS, because the ventricle path is normal."
+   ]
   },
   {
    "id": "m16-x1-074",
@@ -2855,7 +2958,7 @@
    "type": "mcq",
    "priority": true,
    "ref": "Module 16 · Perfusion · Conduction System & Action Potential",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -3170,7 +3273,7 @@
    "type": "mcq",
    "priority": false,
    "ref": "Module 16 · Perfusion · Conduction System & Action Potential",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -3255,7 +3358,15 @@
    "rationale": "Potassium movement is a key part of the action potential, especially repolarization, so a low level can cause irregular beats. Effective replacement brings potassium back into the 3.5–5.0 mEq/L range and resolves the rhythm problem it caused. Overcorrection is also dangerous because a high potassium level can cause dysrhythmias too. The option with a regular rhythm but a level of 5.8 mEq/L is tempting because the rhythm improved, but the overcorrected level creates a new risk.",
    "takeaway": "Effective potassium replacement means a normal level and a resolved rhythm problem.",
    "alsoTests": [],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "conduction-system|Worked case: irregular beats and low potassium",
+    "conduction-system|How does a heart cell fire?"
+   ],
+   "hl": [
+    "Give replacement as prescribed.",
+    "A normal potassium level and the irregular beats have stopped."
+   ]
   },
   {
    "id": "m16-x1-088",

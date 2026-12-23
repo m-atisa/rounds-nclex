@@ -317,7 +317,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "implied consent works only when wishes are unknown. Show the provider the card or order first."
+   ]
   },
   {
    "id": "m43-pro-004",
@@ -545,7 +551,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "Examples are anesthesia, sedation, being unconscious, advanced dementia, legal incompetence, or being a minor.",
+    "A diagnosis does not remove capacity."
+   ]
   },
   {
    "id": "m43-pro-011",
@@ -644,7 +658,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocate-role|What is advocacy?"
+   ],
+   "hl": [
+    "Ask the charge nurse for reassignment as early as you can. Keep giving care until another nurse takes over."
+   ]
   },
   {
    "id": "m43-pro-014",
@@ -710,7 +730,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|What makes consent valid?",
+    "advocacy-interventions|How the NCLEX tests this"
+   ],
+   "hl": [
+    "she tells the physician the dose time and the client’s state.",
+    "Tell the provider."
+   ]
   },
   {
    "id": "m43-pro-016",
@@ -939,8 +967,16 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "advocacy-interventions|Worked case: Lois Potter goes home on miglitol",
+    "advocacy-interventions|Course source & clinical clarification"
+   ],
+   "hl": [
+    "timing with meals (first bite of each main meal), side effects (gas, loose stools), and the digoxin interaction.",
+    "treat lows with glucose, not table sugar"
+   ]
   },
   {
    "id": "m43-pro-023",
@@ -1107,7 +1143,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "advocacy-interventions|How do nurses advocate for children and families?"
+   ],
+   "hl": [
+    "ask what makes it hard before you reteach or label them.",
+    "Mediate between family and provider when the family situation is complex or resources are limited."
+   ]
   },
   {
    "id": "m43-pro-028",
@@ -1433,7 +1476,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Worked case: William Johnson was restrained",
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "Report to your supervisor or facility administration right away.",
+    "Make sure reports reach protective and licensing agencies"
+   ]
   },
   {
    "id": "m43-pro-038",
@@ -1499,7 +1550,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1563,7 +1614,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -1599,7 +1650,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1633,7 +1684,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting-unprofessional|Why report, and who do you tell first?"
+   ],
+   "hl": [
+    "Protect the client now. Stop the unsafe act if you safely can, and assess the client."
+   ]
   }
  ]
 }

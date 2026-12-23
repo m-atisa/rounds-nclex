@@ -280,7 +280,15 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pain-medications|Opioid types: full, weak, partial, and mixed",
+    "pain-medications|Sedation before breathing: POSS and naloxone"
+   ],
+   "hl": [
+    "Report a fever, since body heat also speeds absorption.",
+    "Sedation comes before respiratory depression."
+   ]
   },
   {
    "id": "m3-pm-010",
@@ -342,7 +350,11 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "report urine output under 30 mL an hour",
+    "Dehydration, heart failure, kidney disease, ACE inhibitors, diuretics"
+   ]
   },
   {
    "id": "m3-pm-012",
@@ -373,7 +385,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A client on ATC doses also needs a fast-acting breakthrough dose for flares.",
+    "Check vital signs, sedation level, and the last dose time before an opioid."
+   ]
   },
   {
    "id": "m3-pm-013",
@@ -435,7 +451,11 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Codeine and tramadol: not for children under 12.",
+    "no codeine or tramadol for anyone under 18"
+   ]
   },
   {
    "id": "m3-pm-015",
@@ -468,7 +488,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Reassess at the peak: 15–30 minutes after IV, 30–60 minutes after oral.",
+    "If pain persists, advocate for changes to the drug and nondrug plan."
+   ]
   },
   {
    "id": "m3-pm-016",
@@ -530,7 +554,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "The 2022 CDC guideline says nonopioid medicines work as well as opioids for many common acute pain problems.",
+    "Moderate pain: scheduled nonopioids; a short opioid course only if needed."
+   ]
   },
   {
    "id": "m3-pm-018",
@@ -904,7 +932,11 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "The State Health Director’s standing order lets pharmacists dispense naloxone without a personal prescription.",
+    "call 911, give nasal naloxone, and stay"
+   ]
   },
   {
    "id": "m3-pm-030",
@@ -942,7 +974,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "pain-medications|Acetaminophen: count every source, protect the liver",
+    "pain-medications|Opioid side effects: constipation never goes away",
+    "pain-medications|Tolerance, dependence, and use disorder; NC rules"
+   ],
+   "hl": [
+    "Teach: read every label, add up all sources, and use one acetaminophen product at a time.",
+    "Keep taking the senna every day while on the opioid.",
+    "lock up opioids, avoid alcohol, and take leftovers to a drug take-back site"
+   ]
   },
   {
    "id": "m3-pm-031",
@@ -1163,7 +1205,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hl": [
+    "press when pain starts to build, not when you are comfortable or too sleepy",
+    "With PCA, only the client presses the button."
+   ]
   },
   {
    "id": "m3-pm-037",
@@ -1198,7 +1244,10 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hl": [
+    "stopping suddenly causes withdrawal, such as yawning, sweating, runny nose, cramps, diarrhea, and anxiety"
+   ]
   },
   {
    "id": "m3-pm-038",
@@ -1303,7 +1352,7 @@
     "Incorrect. Fentanyl patches take 12 to 24 hours to reach full effect. The client needs other pain relief during that time.",
     "Incorrect. A new site is used each time to prevent skin irritation."
    ],
-   "rationale": "Transdermal fentanyl is a strong full agonist used only in opioid-tolerant clients with steady, chronic pain. It takes 12 to 24 hours to reach full effect, so other pain relief continues during that time. Heat from heating pads, hot tubs, or fever speeds absorption and can cause overdose. Patches are never cut. Sites are rotated. Used patches still contain drug, so they are folded sticky sides together and disposed of as directed to protect children and pets.",
+   "rationale": "Transdermal fentanyl is a strong full agonist used only in opioid-tolerant clients with steady, chronic pain. Drug levels rise slowly over the first 12 to 24 hours and peak later, so other pain relief continues during that time. Heat from heating pads, hot tubs, or fever speeds absorption and can cause overdose. Patches are never cut. Sites are rotated. Used patches still contain drug, so the label says to fold them sticky sides together and flush them right away to protect children and pets.",
    "takeaway": "Fentanyl patch: no heat, report fever, never cut, rotate sites, and fold used patches.",
    "hintContent": "Which options would change how fast the drug enters the body?",
    "hintStrategy": "For patch teaching, think about absorption, onset, and safe disposal.",
@@ -1312,7 +1361,12 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hl": [
+    "Fentanyl patch teaching: drug levels rise slowly over 12–24 hours, so relief is not quick.",
+    "Heat on the patch speeds absorption and can cause overdose.",
+    "Fold used patches sticky sides together, then flush them."
+   ]
   },
   {
    "id": "m3-pm-041",
@@ -1349,7 +1403,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care"
   },
   {

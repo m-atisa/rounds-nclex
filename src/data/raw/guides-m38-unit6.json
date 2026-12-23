@@ -96,7 +96,8 @@
       "Ask before you touch, and explain why the touch is needed.",
       "Respect personal space. Sit at a comfortable distance with a relaxed, open posture.",
       "If a client flinches or crosses their arms, consider pain, fear, or past trauma.",
-      "Chart the behavior you saw, not a label like “hostile” or “uncooperative.”"
+      "Chart the behavior you saw, not a label like “hostile” or “uncooperative.”",
+      "If the cue points to danger, such as hard breathing with low oxygen, treat that first. Explore the words after the client is safe."
      ],
      "table": {
       "headers": [
@@ -174,7 +175,11 @@
      "check": {
       "q": "Is a closed question ever the best choice?",
       "a": "Yes. When you need a time-critical fact, such as when chest pain started, a focused closed question fits the purpose."
-     }
+     },
+     "bullets": [
+      "For sudden stroke signs, ask the family, “When was the client last seen acting normally?” That time guides treatment.",
+      "Angry and in pain? Name the feeling, then act on the need right away: “You’ve waited and you’re hurting. Let me check your pain now.”"
+     ]
     },
     {
      "heading": "Which replies block communication?",
@@ -255,7 +260,9 @@
       "<b>Managing nonverbal communication:</b> calm voice, relaxed and open posture.",
       "<b>Thinking before speaking.</b>",
       "<b>Avoiding apologizing</b> whenever possible.",
-      "<b>Post-conversation evaluation:</b> afterward, ask whether your concern was specific and your request clear."
+      "<b>Post-conversation evaluation:</b> afterward, ask whether your concern was specific and your request clear.",
+      "Harm about to happen? Say “Stop” or “Wait,” name the risk, and state what must happen now. Teach or report later.",
+      "If the client gets worse after the provider delays, call the rapid response team. Do not wait for a call back."
      ]
     },
     {
@@ -269,7 +276,8 @@
       "<b>Get consent:</b> clients should agree to email contact.",
       "<b>Label it:</b> state in the subject line that the email is confidential. The label alone does not secure it, so also use the approved secure system.",
       "<b>Remember:</b> email can be used in court.",
-      "<b>Do not replace talk:</b> electronic messages are not a substitute for effective in-person communication. Use professional judgment."
+      "<b>Do not replace talk:</b> electronic messages are not a substitute for effective in-person communication. Use professional judgment.",
+      "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm, or fever and chills after chemotherapy."
      ]
     },
     {
@@ -485,7 +493,8 @@
      "bullets": [
       "A hearing aid, medical alert bracelet, or similar item.",
       "The client trying to read your lips.",
-      "The client trying to use their hands to sign."
+      "The client trying to use their hands to sign.",
+      "Pain blocks learning. Assess and treat severe pain first, then teach."
      ],
      "example": "An older adult keeps asking the nurse to repeat instructions. The hearing aids are in a bedside drawer, and the TV is loud. First, help the client put in the hearing aids and turn down the TV. Then check understanding."
     },
@@ -525,7 +534,10 @@
      "check": {
       "q": "A client who usually answers clearly now talks about people who are not in the room. What should the nurse note?",
       "a": "An altered thought process. Describe the exact behavior. Because it is a change, assess for causes such as delirium and report it."
-     }
+     },
+     "bullets": [
+      "Receptive aphasia: speech may flow easily but make little sense, and the client does not follow requests. Use gestures, pictures, and simple concrete cues."
+     ]
     },
     {
      "heading": "Which fix fits which barrier?",
@@ -569,7 +581,9 @@
       "<b>Manipulate the environment:</b> control noise level and lighting.",
       "<b>Provide support:</b> encouragement and nonverbal reassurance.",
       "<b>Enhance communication:</b> use words with simple, concrete meanings, and stay on topic.",
-      "<b>Avoid cultural barriers:</b> watch your gestures, use interpreters, and understand cultural norms."
+      "<b>Avoid cultural barriers:</b> watch your gestures, use interpreters, and understand cultural norms.",
+      "Expressive aphasia: ask yes-or-no questions, wait, and do not finish the client’s sentences. Louder speech does not help.",
+      "Breathing tube in place? If oxygen is steady and no alarm sounds, ask yes-or-no questions such as “Are you in pain?” before you sedate or suction."
      ]
     },
     {
@@ -606,14 +620,22 @@
        ]
       ]
      },
-     "example": "A 15-year-old comes for a sports physical with a parent. The nurse needs to ask about sexual activity and substance use. First, the nurse arranges private time with the teen and explains confidentiality and its limits. Some information, such as risk of serious harm, may need to be shared."
+     "example": "A 15-year-old comes for a sports physical with a parent. The nurse needs to ask about sexual activity and substance use. First, the nurse arranges private time with the teen and explains confidentiality and its limits. Some information, such as risk of serious harm, may need to be shared.",
+     "bullets": [
+      "Infant: turning away, arching, or hiccupping can mean too much stimulation. Pause and lower the light, noise, and handling.",
+      "Toddler or preschooler: show it on a stuffed animal, offer one small choice, and let the child sit on the caregiver’s lap.",
+      "School-age: let the child see or handle supplies. Say what it may feel like, and offer a way to cope, such as squeezing your hand."
+     ]
     },
     {
      "heading": "What about adults, pregnancy, and family?",
      "keyIdea": "Adults vary widely, so look for barriers. In pregnancy, learn the family’s birth values and share decisions with the client.",
      "source": "Communication slides 25–26",
      "body": "<p>Young and middle-aged adults are at the peak of their communication abilities. Still, abilities vary widely. Young adults may keep some adolescent patterns. In upper middle age, some begin to have the physical or cognitive problems seen in older adults. Identify any barriers and plan for them.</p><p>During pregnancy and birth, therapeutic communication is essential to safety and comfort. Find out the family’s cultural values about birth. Engage in shared decision making. Listen to the client as well as give support.</p><p>Speak to the pregnant client directly. Do not assume a partner speaks for her. Not everyone in a culture shares the same values.</p>",
-     "example": "During labor, a partner says, “I make the decisions. In our culture, she agrees with whatever I say.” The nurse asks the client privately about her decision and support preferences. The nurse speaks to her directly and includes the partner as she wishes. The nurse neither stereotypes nor dismisses the culture."
+     "example": "During labor, a partner says, “I make the decisions. In our culture, she agrees with whatever I say.” The nurse asks the client privately about her decision and support preferences. The nurse speaks to her directly and includes the partner as she wishes. The nurse neither stereotypes nor dismisses the culture.",
+     "bullets": [
+      "Screen for partner violence only when the client is alone. Do not wait until the next visit."
+     ]
     },
     {
      "heading": "How do I talk with older adults?",
@@ -629,7 +651,8 @@
       "Include family and friends in the conversation.",
       "Believe the nonverbal message when it conflicts with the words.",
       "Pay careful attention to the client’s feelings.",
-      "Find out what is important to the client, and try to maintain it."
+      "Find out what is important to the client, and try to maintain it.",
+      "Age-related hearing loss (presbycusis) takes high pitches first. Use a normal, low-pitched voice and clear consonants. Do not shout or raise your pitch."
      ]
     },
     {
@@ -641,7 +664,8 @@
       "Speak directly to the client, not to the interpreter.",
       "Talk in short segments, and pause for interpretation.",
       "Allow questions.",
-      "Verify understanding through the interpreted exchange, such as teach-back."
+      "Verify understanding through the interpreted exchange, such as teach-back.",
+      "American Sign Language is its own language. Ask a Deaf client’s preferred method and get a qualified ASL interpreter. Notes and lip-reading are not enough for clinical teaching."
      ],
      "example": "A client who speaks Vietnamese and limited English needs teaching for a new insulin regimen. The client’s 12-year-old offers to interpret. The nurse arranges a qualified medical interpreter by phone, video, or in person instead."
     },
@@ -872,7 +896,8 @@
       "<b>Education.</b>",
       "<b>Reimbursement</b>, which means payment for care.",
       "<b>Legal documentation</b> of the care given.",
-      "<b>Health care analysis.</b>"
+      "<b>Health care analysis.</b>",
+      "Client on the floor? Check for injury before you move them. Client about to faint? Have them sit or lie down. Chart after they are safe."
      ],
      "example": "While charting, a nurse notices the client’s oxygen saturation is 86% on room air and the client is newly confused. The nurse stops charting, acts on the low oxygen, and escalates. Documentation comes promptly afterward."
     },
@@ -914,7 +939,8 @@
       "Sequence: events in the order they happened.",
       "Appropriateness.",
       "Completeness.",
-      "Conciseness."
+      "Conciseness.",
+      "After a fall, chart the time found, the position, the client’s own words, your findings, who you told, and the orders. Do not blame the client or give opinions about staffing. File the incident report separately and do not mention it in the chart."
      ]
     },
     {
@@ -929,7 +955,10 @@
      "keyIdea": "Never chart in advance or alter a record. Correct errors by following agency policy.",
      "source": "Ex C slides 5, 16; late-entry details added from current practice",
      "body": "<p>Never document in advance of an event. A planned medicine or assessment may be delayed, refused, or changed. Charting early creates a false record. Be timely: chart as soon as you can after care, while keeping safety first.</p><p>Never alter a record. Know your agency’s policy for correcting an entry error, and follow it. Keep the original entry and the audit trail visible. Do not erase, hide, backdate, or quietly overwrite.</p><p>Late entries are not on the slides. In current practice, a late entry shows both when it was written and when the event happened, per policy.</p>",
-     "example": "At 1030, a student’s note says, “1200 medication given, tolerated well.” The nurse must intervene. That medication has not been given yet."
+     "example": "At 1030, a student’s note says, “1200 medication given, tolerated well.” The nurse must intervene. That medication has not been given yet.",
+     "bullets": [
+      "On paper, draw one line through the error so it stays readable. Then label, date, time, and initial it per policy."
+     ]
     },
     {
      "heading": "How do I protect privacy?",
@@ -941,7 +970,9 @@
       "Make sure information is not visible to others while in use.",
       "Know the agency’s policy for correcting an entry error.",
       "Follow agency policies for documenting sensitive material.",
-      "Use only your own login. Never chart under a colleague’s session."
+      "Use only your own login. Never chart under a colleague’s session.",
+      "Exposed screen, exposed paper, or a coworker in the wrong chart? Stop the exposure first. Then report it per policy.",
+      "Do not discuss clients in elevators or the cafeteria. Do not take home papers with client names. Do not open a coworker’s, friend’s, or relative’s chart."
      ],
      "example": "A caller says, “I’m the client’s sister. How did her surgery go?” The nurse first verifies the caller per policy, such as with a client code. The nurse then checks the client’s documented wishes about sharing."
     },
@@ -1280,7 +1311,9 @@
       "<b>Course list:</b> pertinent lab data.",
       "<b>Course list:</b> related nursing interventions.",
       "<b>Also helpful:</b> current medications, allergies, and a specific request.",
-      "<b>Not needed:</b> every past surgery from every admission."
+      "<b>Not needed:</b> every past surgery from every admission.",
+      "An aide reports a worrying number? If the client is awake and stable, go assess and recheck it yourself, then call.",
+      "Several things to report in one call? Say the most urgent first. Example: urine output below about 30 mL an hour after surgery."
      ],
      "example": "A nurse is gathering labs for an SBAR call about rising drowsiness. Back in the room, the client responds only to pain and breathes 8 times a minute. The nurse activates the rapid response team and stays with the client."
     },
@@ -1294,7 +1327,9 @@
       "Reason for admission and current status.",
       "Diagnostic tests or interventions in the past 24 hours.",
       "Significant changes in condition and newly started HCP orders.",
-      "A clear statement of the priorities of care."
+      "A clear statement of the priorities of care.",
+      "If you hear about an unstable client during report, stop. Go to the bedside with the outgoing nurse, then assess and escalate.",
+      "Report to an aide: which tasks, what times, safety needs, and the exact findings to report at once. Keep assessment, teaching, and evaluation yourself."
      ]
     },
     {
@@ -1323,14 +1358,22 @@
      "check": {
       "q": "A drug name on a phone order sounds unfamiliar, and the dose seems off. What first?",
       "a": "Ask the prescriber to spell the drug and clarify the dose. Do not pick the closest familiar name or silently “fix” the order."
-     }
+     },
+     "bullets": [
+      "A complete medicine order has the drug, dose with unit, route, and how often. A PRN order also needs a reason. If any part is missing, ask while the prescriber is still on the line.",
+      "If read-back finds an error, fix the written order and read it all back again. Hydroxyzine and hydralazine sound alike.",
+      "An aide may not take a medicine order. Take the phone yourself."
+     ]
     },
     {
      "heading": "What if the client worsens after reporting?",
      "keyIdea": "Communication does not finish care. Reassess, and escalate again if the response does not match the risk.",
      "source": "Added for the NCLEX — not in course materials",
      "body": "<p>After a handoff or urgent call, check that the receiver knows the top priority, open tasks, and plan if the client worsens. Did the expected response happen? Is the client changing?</p><p>If help is delayed or the client gets worse, reassess and escalate through the proper pathway. Document reports, orders, clarifications, actions, and outcomes with exact times.</p>",
-     "example": "A nurse used SBAR to report a blood pressure of 82/48 mm Hg and asked for bedside evaluation. The provider said to recheck in 4 hours. Thirty minutes later, the heart rate is 124/min and the client is restless. The nurse reassesses and escalates now."
+     "example": "A nurse used SBAR to report a blood pressure of 82/48 mm Hg and asked for bedside evaluation. The provider said to recheck in 4 hours. Thirty minutes later, the heart rate is 124/min and the client is restless. The nurse reassesses and escalates now.",
+     "bullets": [
+      "No callback and still worried? Do not keep paging. Tell the charge nurse and go up the pathway."
+     ]
     },
     {
      "heading": "Common traps",

@@ -1,0 +1,90 @@
+{
+ "center": "Hearing loss: find where it breaks",
+ "note": "Fix hearing first, then judge what the client understands.",
+ "branches": [
+  {
+   "title": "Conductive loss",
+   "link": "can be",
+   "kind": "concept",
+   "points": [
+    "Outer or middle ear: wax, fluid, torn eardrum",
+    "Softer sound, clear once loud enough",
+    "Weber to bad ear; bone beats air",
+    "Often fixable"
+   ]
+  },
+  {
+   "title": "Sensorineural loss",
+   "link": "can be",
+   "kind": "concept",
+   "points": [
+    "Inner ear, CN VIII, or brain",
+    "High pitches go first; speech mumbled",
+    "Weber to good ear; air beats bone",
+    "Causes: aging, noise, ototoxic drugs"
+   ]
+  },
+  {
+   "title": "Ototoxic drugs",
+   "link": "can come from",
+   "kind": "med",
+   "points": [
+    "Aminoglycosides, loop diuretics, salicylates, platinum chemotherapy",
+    "Report ringing, fullness, hearing change, vertigo",
+    "Hold the next dose and notify the prescriber",
+    "Acetaminophen is not ototoxic"
+   ]
+  },
+  {
+   "title": "Communicate",
+   "link": "is helped by",
+   "kind": "action",
+   "points": [
+    "Aids in, TV off, door closed",
+    "Face the client; lower pitch; never shout",
+    "Use teach-back, not a nod",
+    "ASL: qualified interpreter, not family"
+   ]
+  },
+  {
+   "title": "Hearing aids and surgery",
+   "link": "is treated with",
+   "kind": "teach",
+   "points": [
+    "Keep aids dry; brush wax; open battery door",
+    "Swallowed battery: emergency department now",
+    "After stapedectomy: no nose blowing or straining",
+    "Facial droop or severe vertigo: report"
+   ]
+  },
+  {
+   "title": "Do not miss",
+   "link": "may signal",
+   "kind": "danger",
+   "points": [
+    "Sudden loss in one ear: seen today",
+    "Still confused with aids in: screen for delirium",
+    "Torn eardrum or tubes: never irrigate",
+    "Newborn: screen 1, diagnose 3, treat 6 months"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Weber and Rinne tell the two apart"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "label": "Drug damage to hair cells is often permanent"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Fix hearing first, then look for delirium"
+  }
+ ],
+ "nclex": "Aids in and noise down come before any orientation test. New ringing on gentamicin means hold the dose and call."
+}

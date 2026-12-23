@@ -1,0 +1,86 @@
+{
+ "center": "Planning and care plans",
+ "note": "Decide with the client what should change, and how you will know it did.",
+ "branches": [
+  {
+   "title": "Goals and outcomes",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Goal: the client response you hope for.",
+    "Outcome: something you see or measure that proves it.",
+    "Short-term: hours to days. Long-term: a week to months."
+   ]
+  },
+  {
+   "title": "Write a good goal",
+   "link": "is written with",
+   "kind": "action",
+   "points": [
+    "Client, action verb, measurable result, time limit.",
+    "One goal per diagnosis, one action per goal.",
+    "Use state, show, walk. Avoid know, understand, feel better.",
+    "Ask what matters most to the client."
+   ]
+  },
+  {
+   "title": "The plan of care",
+   "link": "is recorded in",
+   "kind": "concept",
+   "points": [
+    "Starts at admission. Covers the top 3–5 problems.",
+    "Update it as soon as the client changes.",
+    "The registered nurse develops it; others give input."
+   ]
+  },
+  {
+   "title": "Plan formats",
+   "link": "can be laid out as",
+   "kind": "teach",
+   "points": [
+    "Column plan: 3, 4, or 5 columns, read across.",
+    "Concept map: client in the center, links show patterns.",
+    "Standardized plan: preprinted, so individualize it.",
+    "Clinical pathway: provider-ordered, team plan, day by day."
+   ]
+  },
+  {
+   "title": "Share decisions",
+   "link": "works best with",
+   "kind": "teach",
+   "points": [
+    "Best model: client and provider decide together.",
+    "Preschooler: play. School-age: handle equipment. Teen: include directly.",
+    "Memory loss: one step at a time, repeat calmly."
+   ]
+  },
+  {
+   "title": "Avoid these errors",
+   "link": "fails when",
+   "kind": "danger",
+   "points": [
+    "\"The nurse will…\" is an intervention, not a goal.",
+    "A preprinted plan left blank or unchanged.",
+    "A pathway change (variance) that no one documents."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 4,
+   "to": 1,
+   "label": "Clients work hardest on goals they value"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Vague verbs cannot be measured"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Every format must be kept current and individual"
+  }
+ ],
+ "nclex": "Pick the goal that starts with the client and has one action you can see, a realistic measure, and a time limit."
+}

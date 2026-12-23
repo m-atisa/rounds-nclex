@@ -428,7 +428,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|How the NCLEX tests this"
+   ],
+   "hl": [
+    "BP 186/118 with severe headache at a health fair means activate emergency care."
+   ]
   },
   {
    "id": "m46-pro-005",
@@ -499,7 +505,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "prevention-settings|What are social determinants of health?"
+   ],
+   "hl": [
+    "Skips doses to stretch pills",
+    "Cannot read discharge papers",
+    "No primary provider; uses the ED",
+    "food desert"
+   ]
   },
   {
    "id": "m46-pro-007",
@@ -690,7 +705,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "You cannot judge it by looks or schooling."
+   ]
   },
   {
    "id": "m46-pro-013",
@@ -759,7 +780,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?",
+    "prevention-settings|Course Table 46.1: every example by level"
+   ],
+   "hl": [
+    "lead removal",
+    "Remove lead from housing."
+   ]
   },
   {
    "id": "m46-pro-015",
@@ -929,7 +958,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "care-models-access|What does a case manager do?"
+   ],
+   "hl": [
+    "Facilitate and coordinate services",
+    "Advocate for options and services, including appealing denials.",
+    "Evaluate outcomes such as readmissions"
+   ]
   },
   {
    "id": "m46-pro-020",
@@ -960,7 +997,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The hospital must give a medical screening exam regardless of ability to pay.",
+    "Payment questions never delay screening."
+   ]
   },
   {
    "id": "m46-pro-021",
@@ -1056,7 +1100,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1087,7 +1131,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "care-models-access|Why does a usual source of care matter?",
+    "care-models-access|Worked case: course Clinical Examples A and B"
+   ],
+   "hl": [
+    "Teach home care, drug onset time",
+    "often 30–60 minutes"
+   ]
   },
   {
    "id": "m46-pro-025",
@@ -1188,7 +1240,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Assess for headache, chest pain, vision change, and neuro deficits before referring."
+   ]
   },
   {
    "id": "m46-pro-028",
@@ -1217,9 +1275,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "care-models-access|What does access to care mean?"
+   ],
+   "hl": [
+    "that offers the needed services.",
+    "A client with new Medicaid may find no nearby clinic taking new Medicaid patients."
+   ]
   },
   {
    "id": "m46-pro-029",
@@ -1320,7 +1385,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|How the NCLEX tests this",
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "always needs more teaching.",
+    "but never the accountability"
+   ]
   },
   {
    "id": "m46-pro-032",
@@ -1357,7 +1430,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?",
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "routine vital signs on stable clients",
+    "The RN never delegates initial assessment"
+   ]
   },
   {
    "id": "m46-pro-033",
@@ -1388,7 +1469,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "The RN goes to assess now, before calling the provider."
+   ]
   },
   {
    "id": "m46-pro-034",
@@ -1450,7 +1537,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "It gives the most continuity but needs more RNs."
+   ]
   },
   {
    "id": "m46-pro-036",
@@ -1481,7 +1574,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How are scarce resources shared fairly?"
+   ],
+   "hl": [
+    "shock after fluids means the highest risk.",
+    "never by status, insurance"
+   ]
   },
   {
    "id": "m46-pro-037",
@@ -1624,7 +1724,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|What do team leaders and primary nurses do?"
+   ],
+   "hl": [
+    "LPNs take stable clients with predictable outcomes.",
+    "The RN keeps unstable, new, complex, and teaching clients."
+   ]
   },
   {
    "id": "m46-pro-040",
@@ -1650,7 +1757,7 @@
     "Incorrect. Accountability for the delegation decision remains with the RN and cannot be transferred.",
     "Incorrect. Delegation decisions are made by the nurse based on the five rights, not by the provider’s order."
    ],
-   "rationale": "Before delegating, the RN applies the five rights: right task, right circumstance, right person, right direction, and right supervision. A task being on an aide’s list is necessary but not sufficient; the RN must also judge that the client’s current condition makes delegation safe. In North Carolina, for example, sterile dressing changes appear on the Nurse Aide II task list, yet the RN still decides for each client. Accountability never transfers to the aide, and providers do not determine nursing delegation.",
+   "rationale": "Before delegating, the RN applies the five rights: right task, right circumstance, right person, right direction, and right supervision. A task being on an aide’s list is necessary but not sufficient; the RN must also judge that the client’s current condition makes delegation safe. In North Carolina, for example, sterile dressing changes on wounds more than 48 hours old are a Nurse Aide II task, yet the RN still decides for each client. Accountability never transfers to the aide, and providers do not determine nursing delegation.",
    "takeaway": "Delegation requires the right task, person, and circumstance—and the RN’s accountability stays.",
    "hintContent": "Think through the five rights for this specific client and aide.",
    "hintStrategy": "Eliminate any option suggesting accountability can be handed off or that someone other than the nurse makes the delegation decision.",
@@ -1659,7 +1766,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|How do I delegate safely?",
+    "delivery-models-resources|North Carolina practice note"
+   ],
+   "hl": [
+    "If one fails, do not delegate.",
+    "Is the client stable?",
+    "Is it in their scope, job list, and proven skill?"
+   ]
   },
   {
    "id": "m46-pro-041",
@@ -1688,8 +1804,14 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "Clients may not know which nurse is theirs."
+   ]
   },
   {
    "id": "m46-pro-042",
@@ -1720,7 +1842,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1753,7 +1875,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delivery-models-resources|How the NCLEX tests this"
+   ],
+   "hl": [
+    "accept, prioritize, and escalate through the chain of command. Walking off is abandonment."
+   ]
   },
   {
    "id": "m46-pro-044",
@@ -1790,7 +1918,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "delivery-models-resources|How the NCLEX tests this",
+    "delivery-models-resources|How do I delegate safely?"
+   ],
+   "hl": [
+    "name the time, method, what to report, and by when.",
+    "is too vague."
+   ]
   }
  ]
 }

@@ -287,7 +287,7 @@
      "heading": "Digoxin toxicity: spot it early, act fast",
      "keyIdea": "Low potassium, kidney decline, older age, and drugs like amiodarone raise toxicity risk; it shows up as GI upset, vision changes, and dysrhythmias.",
      "source": "Unit 4 cardiovascular medications study sheet (cardiac glycoside row: monitor K+, toxicity signs); risk factors and antidote: FDA digoxin and DigiFab labels (added for the NCLEX)",
-     "body": "<p>Digoxin and potassium compete for the same site on heart cells. When potassium is low, more digoxin binds. So toxicity can occur even with a normal level. Low magnesium and high calcium raise the risk too. So do kidney decline and older age, because the kidneys clear digoxin. Amiodarone, verapamil, and some antibiotics raise digoxin levels.</p>",
+     "body": "<p>Digoxin and potassium compete for the same site on heart cells. When potassium is low, more digoxin binds. So toxicity can occur even with a normal level. Low magnesium and high calcium raise the risk too. So do kidney decline and older age, because the kidneys clear digoxin. A small body size raises risk too. Amiodarone, verapamil, and some antibiotics raise digoxin levels.</p>",
      "bullets": [
       "<b>GI (often first):</b> poor appetite, nausea, vomiting, belly pain, diarrhea.",
       "<b>Eyes and brain:</b> blurred vision, yellow-green halos around lights, confusion, weakness. Confusion is common in older adults.",
@@ -319,9 +319,9 @@
      "heading": "Long-acting nitrates and other vasodilators",
      "keyIdea": "Patches need a daily nitrate-free period to prevent tolerance; hydralazine and nitroprusside lower afterload but bring reflex tachycardia and cyanide risk.",
      "source": "Unit 4 cardiovascular medications study sheet (nitrates and vasodilators rows)",
-     "body": "<p><b>Tolerance</b> develops when nitrate levels stay high all day. The vessels stop responding. To prevent it, plan a <b>nitrate-free interval</b> of about 10 to 12 hours each day. A common plan is to put the patch on in the morning and take it off at bedtime.</p><p><b>Hydralazine</b> relaxes arteries and lowers afterload. The body senses the drop in BP and speeds up the heart. This is called <b>reflex tachycardia</b>. In heart failure, hydralazine plus isosorbide dinitrate is an add-on for selected clients.</p><p><b>Nitroprusside</b> is an IV drug for hypertensive emergency. It works within seconds, so BP is watched continuously. Protect the bag from light. Watch for <b>cyanide toxicity</b> with high doses, long use, or kidney or liver disease. Signs include confusion, metabolic acidosis, and a falling BP.</p>",
+     "body": "<p><b>Tolerance</b> develops when nitrate levels stay high all day. The vessels stop responding. To prevent it, plan a <b>nitrate-free interval</b> of about 10 to 12 hours each day. A common plan is to put the patch on in the morning and take it off at bedtime.</p><p><b>Hydralazine</b> relaxes arteries and lowers afterload. The body senses the drop in BP and speeds up the heart. This is called <b>reflex tachycardia</b>. In heart failure, hydralazine plus isosorbide dinitrate is an add-on for selected clients.</p><p><b>Nitroprusside</b> is an IV drug for hypertensive emergency. It works within seconds, so BP is watched continuously. Protect the bag from light. Watch for <b>cyanide toxicity</b> with high doses, long use, or kidney or liver disease. Signs include confusion, metabolic acidosis, and a falling response to the drug.</p>",
      "bullets": [
-      "Rotate patch sites on clean, dry, hairless skin. Remove the old patch and clean the skin first.",
+      "Rotate patch sites on clean, dry, hairless skin. Remove the old patch and clean the skin first. Do not cut a patch; that can change the dose.",
       "Wear gloves to handle nitroglycerin ointment or patches, so you do not absorb the drug.",
       "Remove a patch before defibrillation. Some patches contain metal, so check before an MRI.",
       "Keep tablets in the original dark glass bottle, tightly capped, away from heat, light, and moisture. Replace them by the expiration date.",
@@ -344,7 +344,7 @@
     {
      "heading": "Vasopressors: epinephrine, dopamine, norepinephrine",
      "keyIdea": "Sympathomimetics raise BP and output in shock; give them only by pump, preferably centrally, titrate to the MAP goal, and act fast on extravasation.",
-     "source": "Unit 4 cardiovascular medications study sheet (sympathomimetics row, expanded); Surviving Sepsis Campaign 2021 (added for the NCLEX)",
+     "source": "Unit 4 cardiovascular medications study sheet (sympathomimetics row, expanded); Surviving Sepsis Campaign 2026 (added for the NCLEX)",
      "body": "<p><b>Sympathomimetics</b> act like the sympathetic nervous system. In shock they are called vasopressors, or pressors. They raise BP by tightening vessels, an alpha effect. Some also speed and strengthen the heart, a beta effect. Fix volume first. Pressors cannot fill an empty tank.</p><p><b>Extravasation</b> means the drug leaks into tissue. These drugs tighten vessels so hard that skin can die. Watch for blanching, coolness, swelling, or pain at the site. Stop the infusion, leave the catheter in, and try to pull back the drug. Notify the provider and restart the pressor in another site so BP does not crash. Expect <b>phentolamine</b> to be injected into the area. Elevate the limb.</p>",
      "table": {
       "headers": [
@@ -374,7 +374,7 @@
       "Use an infusion pump only. Never free-flow or bolus. Use a dedicated line so a flush does not push a bolus.",
       "A central line is preferred. Many protocols allow a short peripheral run in a large vein, with frequent site checks.",
       "Titrate to the ordered goal, usually a <b>MAP of at least 65 mm Hg</b>. Check BP every few minutes while titrating; an arterial line is common.",
-      "Watch for tachycardia, dysrhythmias, chest pain, and cold, pale, or mottled fingers and toes.",
+      "Watch for tachycardia, dysrhythmias, chest pain, and cold, pale, or mottled fingers and toes. Report them right away. Expect a lower dose or a different pressor.",
       "Wean slowly. Do not stop suddenly."
      ]
     },
@@ -382,7 +382,7 @@
      "heading": "Antidysrhythmics: amiodarone and rate control",
      "keyIdea": "Amiodarone treats many dysrhythmias but can slow the heart, prolong the QT, and harm lungs, thyroid, liver, and eyes, so baseline and follow-up tests matter.",
      "source": "Unit 4 cardiovascular medications study sheet (antidysrhythmic drugs row); Module 16 slides 12–13; FDA amiodarone label",
-     "body": "<p>Dysrhythmias start when the conduction system misfires. Sodium, potassium, and calcium moving across cell membranes create each impulse, so electrolytes matter. A cell <b>depolarizes</b> to contract and <b>repolarizes</b> to reset. During the <b>refractory period</b>, the cell resists a new impulse. In the <b>supernormal period</b>, even a mild stimulus can fire it, and many dysrhythmias start there. Antidysrhythmics change this timing. Most slow conduction or lengthen the refractory period.</p><p><b>Amiodarone</b> treats atrial fibrillation and life-threatening ventricular dysrhythmias. Get a <b>baseline ECG</b>, chest x-ray, lung function, and thyroid and liver tests before long-term use. It raises digoxin and warfarin levels, so expect lower doses and closer checks. Avoid grapefruit juice. Effects can last weeks to months after it stops, because the drug is stored in fat.</p><p><b>Propranolol</b>, a beta blocker, and <b>diltiazem</b>, a calcium channel blocker, slow the rate in atrial fibrillation. Check apical pulse and BP before each dose. Their full care is in the Blood Pressure Drugs lesson.</p>",
+     "body": "<p>Dysrhythmias start when the conduction system misfires. Sodium, potassium, and calcium moving across cell membranes create each impulse, so electrolytes matter. A cell <b>depolarizes</b> to contract and <b>repolarizes</b> to reset. During the <b>refractory period</b>, the cell resists a new impulse. In the <b>supernormal period</b>, even a mild stimulus can fire it, and many dysrhythmias start there. Antidysrhythmics change this timing. Most slow conduction or lengthen the refractory period.</p><p><b>Amiodarone</b> treats atrial fibrillation and life-threatening ventricular dysrhythmias. Get a <b>baseline ECG</b>, chest x-ray, lung function, and thyroid and liver tests before long-term use. It raises digoxin and warfarin levels, so expect lower doses and closer checks. Avoid grapefruit juice. Effects can last weeks to months after it stops, because the drug is stored in fat.</p><p><b>Propranolol</b>, a beta blocker, and <b>diltiazem</b>, a calcium channel blocker, slow the rate in atrial fibrillation. Check apical pulse and BP before each dose. Hold and report a systolic BP below about 90, or the ordered limit. Their full care is in the Blood Pressure Drugs lesson.</p>",
      "table": {
       "headers": [
        "Watch for",
@@ -397,7 +397,7 @@
        ],
        [
         "QT prolongation",
-        "Long QTc; risk of torsades de pointes",
+        "Long QTc, most worrying above 500 ms; risk of torsades de pointes",
         "Measure QTc; keep potassium and magnesium normal; avoid other QT drugs"
        ],
        [

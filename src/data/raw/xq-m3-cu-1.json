@@ -244,7 +244,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Pulse and blood pressure return to baseline, and the client may look calm.",
+    "Believe the report.",
+    "Migraine, sickle cell crises"
+   ]
   },
   {
    "id": "m3-pn-008",
@@ -577,7 +582,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Lungs: shallow breaths and a weak cough lead to atelectasis, low oxygen, and pneumonia.",
+    "Treat the pain, then coach coughing with a pillow splint."
+   ]
   },
   {
    "id": "m3-pn-018",
@@ -712,9 +721,13 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Adolescents want to be treated as adults and may turn down comfort.",
+    "Tailor the plan and offer privacy."
+   ]
   },
   {
    "id": "m3-pn-022",
@@ -984,7 +997,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Assess the pain and the site again first",
+    "about 15–30 minutes after IV and 30–60 minutes after oral medicine"
+   ]
   },
   {
    "id": "m3-pn-030",
@@ -1017,7 +1034,11 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Retired: assess function and the client’s goal",
+    "Ask how pain affects sleep, mood, walking, and self-care, and what goal matters to the client."
+   ]
   },
   {
    "id": "m3-pn-031",
@@ -1085,7 +1106,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pain-acute-chronic|Team care: diagnostics, procedures, and complementary therapies"
+   ],
+   "hl": [
+    "new back pain or new leg weakness may be bleeding near the spinal cord",
+    "Notify the provider now."
+   ]
   },
   {
    "id": "m3-pn-033",
@@ -1186,7 +1214,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Intrathecal pump overdose: very sleepy with slow breathing, often within hours of a refill.",
+    "Stimulate the client, support breathing, and call for help."
+   ]
   },
   {
    "id": "m3-pn-036",
@@ -1356,7 +1388,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pain-acute-chronic|Acute vs chronic pain and chronic types"
+   ],
+   "hl": [
+    "ask directly about suicide",
+    "Depression, withdrawal, fatigue, and poor sleep often follow."
+   ]
   },
   {
    "id": "m3-pn-041",
@@ -1418,7 +1457,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pain-acute-chronic|Acute vs chronic pain and chronic types",
+    "pain-acute-chronic|Where pain comes from: three mechanisms"
+   ],
+   "hl": [
+    "New pain in a client with chronic pain is a new problem.",
+    "It is vague and cramping, often referred, and may bring nausea."
+   ]
   }
  ]
 }

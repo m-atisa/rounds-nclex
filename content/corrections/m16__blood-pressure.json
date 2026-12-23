@@ -1,0 +1,171 @@
+[
+ {
+  "id": "m16-011",
+  "set": {
+   "answer": 1,
+   "options": [
+    "104/62, because muffling marks diastolic pressure in children",
+    "104/54, because silence marks diastolic pressure at every age",
+    "62/54, because muffling and silence together mark the range",
+    "104/58, because diastolic is averaged between the two points"
+   ],
+   "optionRationales": [
+    "Incorrect. Muffling (phase IV) is an older rule for children. It is now used only when sounds continue down to near zero.",
+    "Correct. The first tap (104) is the systolic, and silence (54) is the diastolic in children and adults.",
+    "Incorrect. Systolic pressure is always the first clear tapping (phase I), here 104 mm Hg.",
+    "Incorrect. Korotkoff phases are not averaged; one phase is recorded as the diastolic."
+   ],
+   "rationale": "Korotkoff phase I (first tapping) is the systolic pressure at every age. Phase V (silence) is the diastolic in children as well as adults, per current American Academy of Pediatrics and AHA guidance. Phase IV (muffling) is used only when sounds continue to near zero. This child’s BP is 104/54. Course slides use muffling for children; that rule is outdated. BP is checked yearly from age 3, ideally before other procedures so discomfort does not raise it.",
+   "takeaway": "Children and adults: phase I over phase V. Use muffling only if sounds never stop.",
+   "hintContent": "Recall the five Korotkoff phases and which one marks the end point when sounds stop clearly.",
+   "hintStrategy": "Assign systolic first. Then ask whether the sounds stopped or continued to near zero."
+  },
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search. Key changed from phase IV to phase V."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "Diastolic in children (and in adults whose sounds go on to near zero)",
+  "replace": "Diastolic only when sounds go on to near zero, at any age",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "In a child, your course uses muffling (phase IV) as the diastolic. Current AAP and AHA guidelines use phase V in children too, and save phase IV for sounds that go on to near zero. Follow your course and facility.",
+  "replace": "In a child, do the same: current AAP and AHA guidelines use silence (phase V). Use muffling (phase IV) only if sounds go on to near zero. Your slides list phase IV for all children; that is the older rule.",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "Adults: diastolic is phase V (silence). Children (per your course): phase IV (muffling).",
+  "replace": "Diastolic is phase V (silence) in adults and children. Use phase IV (muffling) only if sounds never stop. Slides give phase IV for children (older rule).",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "Adult BP = Korotkoff phase I (first tap) over phase V (silence). Children (per your course): phase I over phase IV (muffling).",
+  "replace": "BP = Korotkoff phase I (first tap) over phase V (silence), in adults and children. Use phase IV (muffling) only if sounds go on to near zero.",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "Adults: I over V",
+  "replace": "First tap over silence: I over V",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "In adults, the first tap (phase I) is the systolic and the silence (phase V) is the diastolic.",
+  "replace": "The first tap (phase I) is the systolic and the silence (phase V) is the diastolic.",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "Diastolic in adults",
+  "replace": "Diastolic in adults and children",
+  "why": "AAP 2017 and AHA: phase V is the diastolic in children too; phase IV is used only if sounds continue to near zero. Checked by web search."
+ },
+ {
+  "id": "m16-011",
+  "set": {
+   "guide": [
+    "blood-pressure|How do you hear a blood pressure?"
+   ],
+   "hl": [
+    "current AAP and AHA guidelines use silence (phase V)."
+   ]
+  },
+  "why": "Follows the corrected key."
+ },
+ {
+  "id": "m16-x2-052",
+  "set": {
+   "guide": [
+    "blood-pressure|How do you hear a blood pressure?"
+   ],
+   "hl": [
+    "The first tap (phase I) is the systolic and the silence (phase V) is the diastolic.",
+    "In an adult, you hear the first tap at 134, muffling at 86, and silence at 80."
+   ]
+  },
+  "why": "Old highlight line was edited."
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "append": {
+   "field": "bullets",
+   "value": "A recent artery puncture, such as a heart catheterization through that wrist. Pressure can restart bleeding.",
+   "section": "Which limb should you use?"
+  },
+  "why": "Item 035 keys this; it was only in the diagnostics lesson."
+ },
+ {
+  "id": "m16-035",
+  "set": {
+   "guide": [
+    "blood-pressure|Which limb should you use?"
+   ],
+   "hl": [
+    "Lymph nodes removed from the armpit on that side",
+    "An IV infusing in that limb.",
+    "An AV fistula for dialysis.",
+    "A recent artery puncture"
+   ]
+  },
+  "why": "Highlight now covers all four keyed clients."
+ },
+ {
+  "id": "m16d-047",
+  "set": {
+   "guide": [
+    "blood-pressure|Worked case: dizzy after a car crash",
+    "blood-pressure|What does blood pressure measure?"
+   ],
+   "hl": [
+    "pulse pressure is 96 − 80 = 16. That is narrow.",
+    "blood loss drops the systolic. Tight vessels hold the diastolic up."
+   ]
+  },
+  "why": "This lesson teaches the exact point; guide opened another lesson."
+ },
+ {
+  "id": "m16-x2-049",
+  "set": {
+   "guide": [
+    "blood-pressure|Worked case: dizzy after a car crash",
+    "perfusion-emergencies|How do you spot falling perfusion early?"
+   ],
+   "hl": [
+    "fast pulse plus narrow pulse pressure plus cool skin means falling volume, even with an okay systolic.",
+    "blood loss drops the systolic. Tight vessels hold the diastolic up."
+   ]
+  },
+  "why": "This lesson teaches the exact point; guide opened another lesson."
+ },
+ {
+  "id": "m16-x2-061",
+  "set": {
+   "guide": [
+    "blood-pressure|Which errors push the number up or down?"
+   ],
+   "hl": [
+    "Cuff too large",
+    "When a number doesn’t fit the client, verify it first."
+   ]
+  },
+  "why": "Old highlight told the student to use a large cuff, the opposite of the key."
+ },
+ {
+  "id": "m16-x2-062",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One determinant matched to one picture."
+ },
+ {
+  "id": "m16-x2-057",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Two subtractions against one rule."
+ }
+]

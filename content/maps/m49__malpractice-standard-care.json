@@ -1,0 +1,88 @@
+{
+ "center": "Negligence, malpractice, and standard of care",
+ "note": "Would a reasonably prudent nurse have done this? Client first, then notify, chart, and report.",
+ "branches": [
+  {
+   "title": "Whose standard?",
+   "link": "is judged by",
+   "kind": "concept",
+   "points": [
+    "Negligence: reasonable person; malpractice: reasonable nurse",
+    "Students are held to the licensed nurse standard",
+    "Nurse Practice Act first; policy never widens it"
+   ]
+  },
+  {
+   "title": "Six elements",
+   "link": "must prove all",
+   "kind": "test",
+   "points": [
+    "Duty, breach, foreseeability",
+    "Causation, injury or harm, damages",
+    "Error without harm is not malpractice; still report it"
+   ]
+  },
+  {
+   "title": "Four failures",
+   "link": "usually comes from",
+   "kind": "cause",
+   "points": [
+    "Not following standards",
+    "Not communicating or documenting",
+    "Not advocating: unclear or unsafe orders",
+    "Not supervising delegated care"
+   ]
+  },
+  {
+   "title": "After an error",
+   "link": "is handled by",
+   "kind": "action",
+   "points": [
+    "Stop the harm and assess the client",
+    "Notify the provider",
+    "Chart facts; file a separate incident report",
+    "Never mention the report in the chart"
+   ]
+  },
+  {
+   "title": "Prevent the claim",
+   "link": "is prevented by",
+   "kind": "action",
+   "points": [
+    "Hold, clarify, notify for unsafe orders",
+    "No answer: go up the chain of command",
+    "Read back telephone orders; use two identifiers",
+    "Fall risk: low bed, alarm, call light"
+   ]
+  },
+  {
+   "title": "Law and insurance",
+   "link": "adds legal terms:",
+   "kind": "teach",
+   "points": [
+    "Employer also liable: respondeat superior",
+    "Harm speaks for itself: res ipsa loquitur",
+    "Occurrence covers later claims; claims-made does not",
+    "Just Culture: console, coach, or discipline"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 1,
+   "label": "a failure is the breach; harm completes the case"
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "label": "speaking up fixes the failure to advocate"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "honest reports let leaders fix the system"
+  }
+ ],
+ "nclex": "After any error, see the client first. When an order does not fit the client, hold it, call, and never change the dose yourself."
+}

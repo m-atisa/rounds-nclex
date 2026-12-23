@@ -1,0 +1,319 @@
+[
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "append": {
+      "section": "Very high or very low: when to act now",
+      "field": "bullets",
+      "value": [
+        "<b>Dizzy on standing:</b> help the client sit or lie down first. Then chart, report, and review medicines.",
+        "<b>To check for orthostatic hypotension:</b> measure after 5 minutes lying down. Help the client sit, then stand, and measure again each time. Recheck at 1 and 3 minutes of standing.",
+        "<b>Pressure falling too fast on IV medicine,</b> or the client turns drowsy: slow the infusion per protocol and call the provider now."
+      ]
+    },
+    "why": "vs-bp-005, vs-bp-010, and nur111-final-183 test these."
+  },
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "append": {
+      "section": "Cuff size, position, and the right limb",
+      "field": "bullets",
+      "value": "<b>Both arms off limits?</b> Use a thigh with a thigh-size cuff, and listen behind the knee. The systolic often reads higher there, so chart the site."
+    },
+    "why": "nur111-final-083 needs this; the lesson only pointed to another module."
+  },
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "append": {
+      "section": "Taking the reading: best practice and Korotkoff review",
+      "field": "bullets",
+      "value": "<b>These raise the reading:</b> talking, crossed legs, no back support, a full bladder, and recent caffeine, smoking, or exercise."
+    },
+    "why": "vs-bp-016 and vs-bp-017 test this."
+  },
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "append": {
+      "section": "Repeat, average, and compare both arms",
+      "field": "bullets",
+      "value": "<b>Tearing chest or back pain with a big arm difference:</b> stay with the client and call the rapid response team. Do not wait to recheck."
+    },
+    "why": "vs-bp-025 tests this."
+  },
+  {
+    "id": "vs-calc-014",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Calculating MAP step by step",
+        "vs-blood-pressure-map|MAP: a measure of organ perfusion"
+      ],
+      "hl": [
+        "MAP = DBP + 1/3 (SBP − DBP): subtract, divide by three, add to the diastolic, and round to a whole number.",
+        "Below 60–65, organs may not get enough blood."
+      ]
+    },
+    "why": "Guide opened the meaning of MAP, not the steps."
+  },
+  {
+    "id": "vs-calc-021",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Calculating MAP step by step",
+        "vs-blood-pressure-map|MAP: a measure of organ perfusion"
+      ],
+      "hl": [
+        "MAP = DBP + 1/3 (SBP − DBP): subtract, divide by three, add to the diastolic, and round to a whole number.",
+        "Below 60–65, organs may not get enough blood."
+      ],
+      "difficulty": 2
+    },
+    "why": "Guide opened the meaning of MAP, not the steps."
+  },
+  {
+    "id": "vs-calc-017",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One formula or one rule applied."
+  },
+  {
+    "id": "vs-bp-007",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One formula or one rule applied."
+  },
+  {
+    "id": "vs-bp-020",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One formula or one rule applied."
+  },
+  {
+    "id": "vs-bp-036",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One formula or one rule applied."
+  },
+  {
+    "id": "vs-bp-005",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Very high or very low: when to act now"
+      ],
+      "hl": [
+        "help the client sit or lie down first.",
+        "Orthostatic hypotension is a drop of 20 or more systolic, or 10 or more diastolic"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-008",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Infants and children: different normal numbers",
+        "vs-blood-pressure-map|Cuff size, position, and the right limb"
+      ],
+      "hl": [
+        "low BP is the late, dangerous sign",
+        "From age 13, the adult categories apply.",
+        "record phase V as the diastolic, as in adults.",
+        "the bladder should wrap 80–100% of the way around."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-010",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Very high or very low: when to act now"
+      ],
+      "hl": [
+        "lowering BP by no more than about 25% in the first hour.",
+        "slow the infusion per protocol and call the provider now."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-013",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review",
+        "vs-blood-pressure-map|What sets blood pressure, and what changes it"
+      ],
+      "hl": [
+        "No caffeine, smoking, or exercise for 30 minutes.",
+        "Then sit quietly for 5 minutes.",
+        "raise BP for a while. Note them with the reading."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-016",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Cuff size, position, and the right limb",
+        "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+      ],
+      "hl": [
+        "A cuff too small reads falsely high",
+        "An arm below the heart reads high.",
+        "talking, crossed legs, no back support, a full bladder"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-017",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Cuff size, position, and the right limb",
+        "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+      ],
+      "hl": [
+        "A cuff too large reads falsely low",
+        "An arm above the heart reads low.",
+        "Too fast reads the systolic low and the diastolic high."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-021",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+      ],
+      "hl": [
+        "Do still measure it. Pain can hide a real problem",
+        "Record the pain score with the reading, and recheck once pain is controlled."
+      ]
+    },
+    "why": "Highlight marked the outdated course statement, not the current rule."
+  },
+  {
+    "id": "vs-bp-024",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Repeat, average, and compare both arms"
+      ],
+      "hl": [
+        "use the arm with the higher reading",
+        "A systolic difference over 10 mm Hg that holds on repeat should be reported."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-025",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Repeat, average, and compare both arms"
+      ],
+      "hl": [
+        "A large new difference with sudden tearing chest or back pain may mean an aortic dissection.",
+        "stay with the client and call the rapid response team."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bp-026",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Manual vs automated readings"
+      ],
+      "hl": [
+        "when a reading does not fit how the client looks.",
+        "Do not just press “start” again and again."
+      ]
+    },
+    "why": "Highlight marked the outdated course statement."
+  },
+  {
+    "id": "vs-bp-040",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Worked case: putting a full vital sign set together"
+      ],
+      "hl": [
+        "Read every vital sign together and against the baseline"
+      ]
+    },
+    "why": "Highlight marked another client’s numbers."
+  },
+  {
+    "id": "vs-bp-041",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Cuff size, position, and the right limb",
+        "vs-basics-temperature|Who measures, who decides, who reports"
+      ],
+      "hl": [
+        "Avoid an arm with an IV line, a dialysis fistula or graft",
+        "Use the size lines printed on the cuff.",
+        "Name the values to report right away."
+      ]
+    },
+    "why": "Highlight marked the outdated course statement."
+  },
+  {
+    "id": "nur111-final-083",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Cuff size, position, and the right limb"
+      ],
+      "hl": [
+        "Use a thigh with a thigh-size cuff",
+        "Avoid an arm with an IV line, a dialysis fistula or graft",
+        "Do not use the arm on the side of breast, axillary, or shoulder surgery"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "nur111-final-183",
+    "set": {
+      "guide": [
+        "vs-blood-pressure-map|Very high or very low: when to act now"
+      ],
+      "hl": [
+        "measure after 5 minutes lying down. Help the client sit, then stand, and measure again each time."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "find": "Mr. Lewis, 68, is on day 2",
+    "replace": "Mr. Lewis, 58, is on day 2",
+    "why": "2026 sepsis guidance sets a MAP goal of 60 to 65 from age 65, so a MAP of 64 is only clearly low in a younger adult."
+  },
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "append": {
+      "section": "MAP: a measure of organ perfusion",
+      "field": "bullets",
+      "value": "<b>Septic shock from age 65:</b> 2026 guidance starts with a MAP goal of 60 to 65. Follow the prescribed goal."
+    },
+    "why": "Surviving Sepsis Campaign 2026 added a lower range for adults 65 and older."
+  },
+  {
+    "lesson": "vs/vs-blood-pressure-map",
+    "find": "Surviving Sepsis Campaign 2021",
+    "replace": "Surviving Sepsis Campaign 2021 and 2026",
+    "why": "Current edition added."
+  },
+  {
+    "id": "vs-bp-031",
+    "set": {
+      "rationale": "MAP = DBP + 1/3 (SBP − DBP). For 88/46, the pulse pressure is 42, one third is 14, and the MAP is 60. Below about 60–65 mm Hg, organs are underperfused. The Surviving Sepsis Campaign starts most adults in septic shock at a MAP of 65. From age 65, the goal may be 60 to 65. This client’s low urine output and fast pulse support poor perfusion. The nurse reports at once and expects fluids and possibly vasopressors."
+    },
+    "why": "2026 sepsis guidance."
+  }
+]

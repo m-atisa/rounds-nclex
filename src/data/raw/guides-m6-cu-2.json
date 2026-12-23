@@ -174,7 +174,7 @@
      "heading": "Why fluid builds up: causes and mechanisms",
      "keyIdea": "Fluid builds up when intake outruns output: too much fluid or sodium comes in, or the heart, kidneys, liver, or hormones fail to clear it.",
      "source": "Nursing Made Insanely Easy Ch. 2, pp. 21–22; Kaplan Basic Fluid Regulation, p. 5; NUR 111 slide 49 (steroids)",
-     "body": "<p>Nursing Made Insanely Easy names two ways overload develops. First, too much fluid goes in, or it goes in too fast. Second, the body fails to get rid of it. Often the root problem is too much total body sodium. Water follows sodium, so where sodium stays, water stays.</p><p>Watch IV fluids closely. Isotonic fluids such as 0.9% sodium chloride and lactated Ringer’s stay outside the cells and add volume to the vessels. Large volumes, fast rates, or a weak heart or kidneys can tip a client into overload. Older adults and young children have the least reserve.</p><p>Blood counts too. A transfusion given too fast to an older adult or a client with heart failure can cause circulatory overload. If dyspnea, crackles, or JVD appear, stop the transfusion first.</p>",
+     "body": "<p>Nursing Made Insanely Easy names two ways overload develops. First, too much fluid goes in, or it goes in too fast. Second, the body fails to get rid of it. Often the root problem is too much total body sodium. Water follows sodium, so where sodium stays, water stays.</p><p>Watch IV fluids closely. Isotonic fluids such as 0.9% sodium chloride and lactated Ringer’s stay outside the cells and add volume to the vessels. Large volumes, fast rates, or a weak heart or kidneys can tip a client into overload. Older adults and young children have the least reserve. Before any bolus, listen to the lungs and check the neck veins.</p><p>Blood counts too. A transfusion given too fast to an older adult or a client with heart failure can cause circulatory overload. If dyspnea, crackles, or JVD appear, stop the transfusion first.</p>",
      "table": {
       "headers": [
        "Cause",
@@ -304,7 +304,8 @@
       "1 L of fluid weighs about 1 kg, or 2.2 lb.",
       "About 0.5 L (17 oz) equals about 1 lb (0.45 kg).",
       "A gain of more than 2 lb (about 1 kg) in 24 hours needs a report.",
-      "A gain of 5–10% of body weight is mild to moderate fluid excess. More than 10% is severe."
+      "A gain of 5–10% of body weight is mild to moderate fluid excess. More than 10% is severe.",
+      "<b>At home:</b> a fast gain with trouble lying flat needs a call the same day. Clients do not change a water pill dose unless the provider gave a written plan."
      ]
     },
     {
@@ -348,12 +349,12 @@
      "body": "<p>Kaplan describes a <b>water manometer</b> on a three-way stopcock. Today, most units use an electronic <b>pressure transducer</b> with a waveform on the monitor. The rule is the same for both. The zero point must be level with the right atrium.</p><p>That level is the <b>phlebostatic axis</b>. Find the 4th intercostal space. Follow it to a point halfway between the front and back of the chest, near the mid-axillary line.</p>",
      "steps": [
       "Explain the procedure. Place the client flat, or with the head of the bed up to about 45 degrees per policy. Use the same position each time.",
-      "Level the transducer with the phlebostatic axis, and zero it as the policy directs.",
+      "Level the transducer with the phlebostatic axis, and zero it as the policy directs. Relevel after every position change. Too low reads falsely high; too high reads falsely low.",
       "Read the value at end-expiration, when chest pressure is most stable.",
       "Compare with earlier readings and with the client. Report a sharp change."
      ],
      "bullets": [
-      "<b>Pneumothorax:</b> mainly during jugular or subclavian insertion. Watch for sudden dyspnea, chest pain, and absent breath sounds on one side. An x-ray confirms tip placement before use.",
+      "<b>Pneumothorax:</b> mainly during jugular or subclavian insertion. Watch for sudden dyspnea, chest pain, and absent breath sounds on one side. Give oxygen, stay, and call the provider now. An x-ray confirms tip placement before use.",
       "<b>Air embolism:</b> air enters an open line. Clamp it, turn the client to the left side with the head down if allowed, give oxygen, and call for help.",
       "<b>Infection:</b> use hand hygiene and sterile technique, and scrub the hub before every access.",
       "<b>Tubing changes:</b> clamp the catheter. If it cannot be clamped, have the client do the Valsalva maneuver as the line is opened.",
@@ -369,7 +370,7 @@
      "heading": "First-do priorities: RESTRICT",
      "keyIdea": "Protect breathing first, then remove and limit fluid: slow the IV, sit up, oxygen, diuretics, sodium and fluid limits, weights, and skin care.",
      "source": "Nursing Made Insanely Easy Ch. 2, p. 25 (RESTRICT and ABCs); Kaplan Basic Fluid Regulation, p. 6 and Table 3-1; NUR 111 slide 53",
-     "body": "<p>Nursing Made Insanely Easy groups the care under the word <b>RESTRICT</b>. Use the ABCs to set the order. Breathing comes first, because fluid in the lungs blocks oxygen.</p><p>Some details matter. Before a diuretic, check BP, potassium, and urine output. Spread a fluid limit over the day, and count ice chips. A sodium limit is per order, commonly about 2 g a day. Teach the client to read labels and avoid canned soups, deli meats, and salty snacks. Ask about sodium in medicines, such as sodium bicarbonate and some enemas.</p>",
+     "body": "<p>Nursing Made Insanely Easy groups the care under the word <b>RESTRICT</b>. Use the ABCs to set the order. Breathing comes first, because fluid in the lungs blocks oxygen.</p><p>Some details matter. Before a diuretic, check BP, potassium (normal 3.5–5.0 mEq/L), and urine output. If the client gets dizzy after a diuretic, help them sit or lie down first, then check BP. Spread a fluid limit over the day. Count anything liquid at room temperature: ice chips, gelatin, soup, and ice cream. A sodium limit is per order, commonly about 2 g a day. Teach the client to read labels and avoid canned soups, deli meats, and salty snacks. Ask about sodium in medicines, such as sodium bicarbonate and some enemas.</p>",
      "steps": [
       "<b>R</b>educe the IV flow rate to the ordered keep-open rate. Reposition at least every 2 hours.",
       "<b>E</b>valuate breath sounds, SpO2, ABGs, chest x-ray, CBC, and edema.",
@@ -392,7 +393,7 @@
      "body": "<p>Daily weight is a key data point, so it must be done well. Weighing has a clear method and a predictable result. That makes it a good task to delegate. Judgment stays with the RN.</p><ul><li><b>UAP:</b> weigh at the same time on the same scale, measure intake and output, take vital signs, and report.</li><li><b>RN:</b> assess lungs, edema, and JVD; trend the weights; decide what they mean; teach; and evaluate.</li></ul><p>Tell the UAP exactly what to report: “Tell me right away if his weight is 2 lb more than yesterday or he seems short of breath.”</p><p><b>North Carolina practice note:</b> The NC Board of Nursing lists height, weight, and intake and output on the Nurse Aide I task list. Under 21 NCAC 36 .0224, the RN stays accountable for assessment, evaluation, and supervising delegated tasks.</p>",
      "check": {
       "q": "Which task for a client with heart failure can the nurse give to a UAP: checking for edema or the morning weight?",
-      "a": "The morning weight. Checking for edema is assessment, which stays with the RN. The RN also reviews and trends the weight."
+      "a": "The morning weight. Checking for edema is assessment, which stays with the RN. The RN also reviews and trends the weight. If the UAP reports a big gain, assess lungs, edema, and vital signs, then call the provider."
      }
     },
     {

@@ -1,0 +1,84 @@
+{
+ "center": "Nursing competence",
+ "note": "Give care safely, and know where your skills end.",
+ "branches": [
+  {
+   "title": "Core skills",
+   "link": "is built on",
+   "kind": "concept",
+   "points": [
+    "Critical thinking: investigate before acting",
+    "Emotional intelligence: notice feelings driving choices",
+    "Ethical reasoning in everyday care"
+   ]
+  },
+  {
+   "title": "Benner’s stages",
+   "link": "grows through",
+   "kind": "concept",
+   "points": [
+    "Novice follows rules; advanced beginner needs priority help",
+    "Competent plans; proficient sees the whole",
+    "Expert acts by experience, still double-checks"
+   ]
+  },
+  {
+   "title": "Unsure? Ask",
+   "link": "always means",
+   "kind": "action",
+   "points": [
+    "Say “I don’t know” instead of guessing",
+    "Get help with new devices and procedures",
+    "Double-check high-alert drugs"
+   ]
+  },
+  {
+   "title": "Floated to a new unit",
+   "link": "is tested when",
+   "kind": "action",
+   "points": [
+    "Name the gap before taking report",
+    "Offer tasks you can do safely",
+    "After accepting clients, never leave without handoff"
+   ]
+  },
+  {
+   "title": "Not fit for duty",
+   "link": "is lost with",
+   "kind": "danger",
+   "points": [
+    "Exhausted, feverish, sedated, or impaired",
+    "Tell the supervisor before report",
+    "Unsafe coworker: stop the task, tell charge nurse"
+   ]
+  },
+  {
+   "title": "Culture and technology",
+   "link": "also needs",
+   "kind": "teach",
+   "points": [
+    "Ask the person; never assume",
+    "Use a trained medical interpreter",
+    "Telehealth: secure platform, private space, confirm location"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "An expert can be a beginner elsewhere"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Knowing your limits is critical thinking"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Both protect clients by speaking up"
+  }
+ ],
+ "nclex": "Choose the answer that names the gap early, gets qualified help, and keeps clients covered. Reject guessing and walking away."
+}

@@ -119,7 +119,7 @@
     {
      "heading": "What does the dermis do?",
      "keyIdea": "The dermis is the working layer: blood vessels, nerves, glands, and collagen all live here.",
-     "body": "<p>The dermis sits under the epidermis. It is called the working layer because most of the skin's jobs happen here. When the dermis is damaged or thinned, you can predict the problem from the part that is lost.</p><p>When the dermis is destroyed, the body fills the gap with scar tissue. Scar tissue has no hair follicles and no sweat or oil glands. So a scar does not grow hair or sweat. It is drier and less stretchy than normal skin. A shallow wound that keeps some dermis can regrow with little or no scar.</p>",
+     "body": "<p>The dermis sits under the epidermis. It is called the working layer because most of the skin's jobs happen here. When the dermis is damaged or thinned, you can predict the problem from the part that is lost.</p><p>When the dermis is destroyed, the body fills the gap with scar tissue. Scar tissue has no hair follicles and no sweat or oil glands. So a scar does not grow hair or sweat. It is drier, weaker, and less stretchy than normal skin. A shallow wound that keeps some dermis can regrow with little or no scar.</p>",
      "bullets": [
       "Blood vessels: feed the skin and help control body temperature.",
       "Nerve endings: sense touch, pain, pressure, and temperature.",
@@ -217,7 +217,10 @@
       "q": "Which client has the greatest risk for low vitamin D: a 25-year-old lifeguard with light skin, or an 82-year-old homebound client with dark skin?",
       "a": "The 82-year-old. Older age, darker skin, and little sun each reduce vitamin D made in the skin. This client has all three risks."
      },
-     "source": "Tissue Integrity slide 4"
+     "source": "Tissue Integrity slide 4",
+     "bullets": [
+      "<b>To help the skin cool a client with a fever who is not shivering:</b> remove extra blankets, use light cotton clothing, and keep the room cool. Do not cover the skin with plastic."
+     ]
     },
     {
      "heading": "How do you turn layers into actions?",
@@ -230,7 +233,11 @@
       "Choose the action that protects or replaces the lost job."
      ],
      "example": "Ms. T has diabetic neuropathy. A thin-thread touch test (monofilament) shows no feeling on both soles. She says, \"My feet are always cold, so I soak them in hot water until they feel warm.\" Her feet cannot sense a burn. The nurse teaches her to check water with a thermometer or her elbow. She should inspect her feet daily and wear shoes.",
-     "source": "Added: worked example based on Tissue Integrity slides 4–5, 40"
+     "source": "Added: worked example based on Tissue Integrity slides 4–5, 40",
+     "bullets": [
+      "<b>Report now:</b> a new blister, red or warm area, crack, or open area on skin that cannot feel. The client gets no pain warning, so infection can spread unnoticed. Teaching comes after.",
+      "<b>See first:</b> a numb foot with pus or fever. That suggests an infection that is spreading."
+     ]
     },
     {
      "heading": "How does skin change with age?",
@@ -652,6 +659,16 @@
         "Wheal",
         "Raised, itchy, swollen, irregular; comes and goes",
         "Hives, insect bite"
+       ],
+       [
+        "Patch",
+        "Flat color change you cannot feel; 1 cm or larger",
+        "Melasma, vitiligo"
+       ],
+       [
+        "Plaque",
+        "Raised, flat-topped area; 1 cm or larger",
+        "Psoriasis"
        ]
       ]
      },
@@ -716,7 +733,7 @@
     {
      "heading": "When does skin signal a bigger problem?",
      "keyIdea": "Skin findings can point to another body system, and some point to an emergency.",
-     "body": "<p>The skin can reflect systemic disease, meaning a problem elsewhere in the body. The course example is dry skin plus hair loss, which suggests hypothyroidism (an underactive thyroid). Other links are listed below.</p><p>Some skin findings are emergencies. Hives alone are a skin finding. Hives with hoarseness, wheezing, or throat tightness are an airway emergency. A new or changing mole, especially one that bleeds, needs a prompt visit.</p>",
+     "body": "<p>The skin can reflect systemic disease, meaning a problem elsewhere in the body. The course example is dry skin plus hair loss, which suggests hypothyroidism (an underactive thyroid). Other links are listed below.</p><p>Some skin findings are emergencies. Hives alone are a skin finding. Hives with hoarseness, wheezing, or throat tightness are an airway emergency. If an IV drug is running, stop it first, then get help. A new or changing mole, especially one that bleeds, needs a prompt visit.</p>",
      "example": "Mrs. K, 52, has dry skin that lotion does not help. She also has thinning hair, brittle nails, weight gain, constipation, and always feels cold. Her heart rate is 56. This is not a lotion problem. The nurse reports these findings together. The nurse expects thyroid tests, not a skin test.",
      "bullets": [
       "Dry skin plus hair loss: hypothyroidism.",
@@ -1049,7 +1066,7 @@
       "Isolation: airborne plus contact precautions in a negative-pressure room until all lesions crust.",
       "Staff: only staff with documented immunity (had chickenpox or were vaccinated). Never a pregnant or non-immune nurse.",
       "Itching: cool baths, loose cotton clothes, and short nails. Scratching causes scars and bacterial infection.",
-      "Fever: acetaminophen, never aspirin, because aspirin is linked to Reye syndrome.",
+      "Fever: acetaminophen, never aspirin, because aspirin is linked to Reye syndrome. Vomiting, confusion, or unusual sleepiness needs urgent care now.",
       "School: return when all lesions are crusted."
      ],
      "check": {
@@ -1061,7 +1078,7 @@
     {
      "heading": "What are shingles, herpes, and warts?",
      "keyIdea": "Shingles is the chickenpox virus waking up; its blister fluid can give chickenpox to anyone who is not immune.",
-     "body": "<p>Shingles (herpes zoster) happens when the chickenpox virus wakes up in a nerve. It causes a painful band of blisters on one side of the body. The band follows one nerve path.</p><p>A healthy client with shingles in one area needs standard precautions with the lesions covered. A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff. Shingles fluid can give chickenpox to someone not immune, such as an unvaccinated baby.</p><p>Herpes simplex causes painful clusters of vesicles, often on the lips. The virus stays in the body. It can flare with stress, illness, or sun. A Tzanck test, a scraping from a blister base, can support a herpes-family virus.</p><p>Warts are rough, raised papules caused by HPV. They spread by touch, including picking and biting. Some HPV types are linked to cancers, such as cervical cancer.</p>",
+     "body": "<p>Shingles (herpes zoster) happens when the chickenpox virus wakes up in a nerve. It causes a painful band of blisters on one side of the body. The band follows one nerve path.</p><p>A healthy client with shingles in one area needs standard precautions with the lesions covered. A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff. Shingles fluid can give chickenpox to someone not immune, such as an unvaccinated baby.</p><p>Herpes simplex causes painful clusters of vesicles, often on the lips. The virus stays in the body. It can flare with stress, illness, or sun. A Tzanck test, a scraping from a blister base, can support a herpes-family virus.</p><p>Warts are rough, raised papules caused by HPV. They spread by touch, including picking and biting. Some other HPV types, not the ones that cause common hand warts, are linked to cancers, such as cervical cancer.</p>",
      "analogy": "The chickenpox virus is like a houseguest who never leaves. After the illness, it sleeps in a nerve's guest room. Years later, when defenses are down, it comes out as shingles.",
      "source": "Tissue Integrity slides 11, 19, 25, 33; details added for the NCLEX"
     },
@@ -1108,7 +1125,8 @@
       "Treat the client and all close contacts at the same time, including staff with symptoms. Otherwise, mites pass back and forth.",
       "Apply the prescribed cream to the whole body from neck to toes, and leave it on for the time ordered.",
       "Hot-wash and dry recent bedding, clothes, and towels, or seal them in a bag for several days.",
-      "Itching can last 2 to 4 weeks after successful treatment. It does not always mean treatment failed."
+      "Itching can last 2 to 4 weeks after successful treatment. It does not always mean treatment failed.",
+      "Stop contact precautions 24 hours after effective treatment, per policy. Do not wait for the itching to stop."
      ],
      "example": "A resident in long-term care has scabies. Two staff members who cared for him now itch. The charge nurse starts contact precautions. The resident and both staff members are treated at the same time. Linens are hot-washed or bagged.",
      "source": "Tissue Integrity slide 33 (named only); care details added for the NCLEX"
@@ -1340,7 +1358,7 @@
     {
      "heading": "Allergic or irritant dermatitis?",
      "keyIdea": "Allergic dermatitis is an immune reaction shaped like the item; irritant dermatitis is direct damage that can happen to anyone.",
-     "body": "<p>Contact dermatitis is skin inflammation from something that touched the skin. There are two types, and tests love the difference.</p><p><b>Allergic</b> contact dermatitis is an immune reaction. The first exposure sensitizes the immune system, and nothing shows. On later exposures, the rash appears 1 to 3 days later. It sits right where the allergen touched. It is shaped like the item: a watch band, ring, jeans snap, glove edge, or plant streak.</p><p><b>Irritant</b> contact dermatitis is not immune-related. A chemical, soap, or detergent damages the barrier directly. It can happen on the first exposure. The skin is red, dry, cracked, and burning.</p><p>Allergic contact dermatitis stays at the contact site. It may form vesicles or wheals there. Widespread hives within minutes, as with latex, are different. That is an immediate allergy, and it can lead to anaphylaxis.</p>",
+     "body": "<p>Contact dermatitis is skin inflammation from something that touched the skin. There are two types, and tests love the difference.</p><p><b>Allergic</b> contact dermatitis is an immune reaction. The first exposure sensitizes the immune system, and nothing shows. On later exposures, the rash appears 1 to 3 days later. It sits right where the allergen touched. It is shaped like the item: a watch band, ring, jeans snap, glove edge, or plant streak.</p><p><b>Irritant</b> contact dermatitis is not immune-related. A chemical, soap, or detergent damages the barrier directly. It can happen on the first exposure. The skin is red, dry, cracked, and burning.</p><p>Allergic contact dermatitis stays at the contact site. It may form vesicles or wheals there. Widespread hives within minutes, as with latex, are different. That is an immediate allergy, and it can lead to anaphylaxis. Remove the latex, stay with the client, check the airway, and call for emergency help.</p>",
      "table": {
       "caption": "Allergic vs. irritant contact dermatitis",
       "headers": [
@@ -1384,7 +1402,8 @@
      "bullets": [
       "Infants have the strongest irritant response.",
       "Adults have most allergic contact dermatitis.",
-      "Older adults react more slowly and less strongly, so a reaction may be missed or appear late."
+      "Older adults react more slowly and less strongly, so a reaction may be missed or appear late.",
+      "<b>Patch test:</b> small amounts of possible allergens are taped to the skin. The spots are checked over the next few days, because this allergy is delayed."
      ],
      "analogy": "Allergic dermatitis is like a security guard who meets one visitor and decides that person is a threat. He tackles the visitor every time after that. Irritant dermatitis is like sandpaper. It scrapes anyone's skin, and no guard is involved.",
      "source": "Tissue Integrity slides 12, 25"
@@ -1423,7 +1442,7 @@
     {
      "heading": "What is eczema?",
      "keyIdea": "Eczema is a weak skin barrier; the key care is a short lukewarm bath, pat dry, and moisturize right away.",
-     "body": "<p>Atopic dermatitis, or eczema, is a chronic skin condition that flares and calms. The skin barrier is weak. It loses moisture and lets irritants in. The result is dry, very itchy patches. It often starts in childhood and runs in families with asthma and allergies.</p><p>In infants, it often shows on the cheeks and outer arms and legs. In older children, it shows in skin creases: inside the elbows and behind the knees. In darker skin, it may look brown, purple, or gray and leave marks after healing.</p><p>Itch leads to scratching. Scratching damages the barrier and causes more itch. This is the itch-scratch cycle. Broken skin can also get infected.</p>",
+     "body": "<p>Atopic dermatitis, or eczema, is a chronic skin condition that flares and calms. The skin barrier is weak. It loses moisture and lets irritants in. The result is dry, very itchy patches. It often starts in childhood and runs in families with asthma and allergies.</p><p>In infants, it often shows on the cheeks and outer arms and legs. In older children, it shows in skin creases: inside the elbows and behind the knees. In darker skin, it may look brown, purple, or gray and leave marks after healing.</p><p>Itch leads to scratching. Scratching damages the barrier and causes more itch. This is the itch-scratch cycle. Broken skin can also get infected. Warmth, swelling, more pain, pus, or fever means infection, so report it now.</p>",
      "steps": [
       "Give a short, lukewarm bath. Hot water dries the skin.",
       "Use a mild, fragrance-free cleanser. Skip harsh soaps and bubble baths.",
@@ -1446,7 +1465,7 @@
     {
      "heading": "How is acne treated?",
      "keyIdea": "Acne is oil plus dead cells plus bacteria; benzoyl peroxide is first-line, used thin and gentle.",
-     "body": "<p>At puberty, hormones make oil glands produce more sebum. Sebum and dead skin cells plug the hair follicle. This forms a comedone, a whitehead or blackhead. Skin bacteria grow in the plug. Inflammation then creates red papules and pustules. Deep lesions can scar.</p><p>Minor acne is treated with over-the-counter products. Benzoyl peroxide is first-line. It kills bacteria and unplugs oil ducts. Salicylic acid removes dead skin cells and reduces inflammation.</p><p>Darker skin is more prone to inflammation, and acne may leave dark marks. These clients may need combination therapy, such as chemical peels or microdermabrasion. Eczema, psoriasis, and dermatitis are treated with prescription medicines, by mouth or on the skin.</p>",
+     "body": "<p>At puberty, hormones make oil glands produce more sebum. Sebum and dead skin cells plug the hair follicle. This forms a comedone, a whitehead or blackhead. Skin bacteria grow in the plug. Inflammation then creates red papules and pustules. Deep lesions can scar.</p><p>Minor acne is treated with over-the-counter products. Benzoyl peroxide is first-line. It kills bacteria and unplugs oil ducts. Salicylic acid removes dead skin cells and reduces inflammation.</p><p>Darker skin is more prone to inflammation, and acne may leave dark marks. These clients may need combination therapy, such as chemical peels or microdermabrasion. A skin specialist should do these, because they can also leave dark marks. Eczema, psoriasis, and dermatitis are treated with prescription medicines, by mouth or on the skin.</p>",
      "steps": [
       "Wash gently twice a day with a mild cleanser. Do not scrub.",
       "Apply a thin layer of benzoyl peroxide to the whole area, not single spots. Usually start once a day.",
@@ -1459,7 +1478,10 @@
       "q": "A 17-year-old says, \"I'll scrub my face hard three times a day and put a thick layer on each pimple.\" Is this correct?",
       "a": "No. Wash gently twice a day and apply a thin layer to the whole area. Scrubbing and thick layers increase irritation."
      },
-     "source": "Tissue Integrity slides 30, 34; application steps added for the NCLEX"
+     "source": "Tissue Integrity slides 30, 34; application steps added for the NCLEX",
+     "bullets": [
+      "<b>Ask about mood.</b> Visible skin problems can cause shame and withdrawal. If a client hints at not wanting to live, ask directly about suicide, stay with them, and get help. Safety comes before skin care."
+     ]
     },
     {
      "heading": "Who is at risk, and what about steroids?",
@@ -1761,7 +1783,13 @@
       ]
      },
      "example": "The nurse checks four infants. A white cheesy coating in the groin folds is vernix: expected. Tiny white bumps on the nose are milia: expected. Red blotches with pale centers on a 2-day-old who feeds well are erythema toxicum: expected. Clear blisters and crusts on a 10-day-old who feeds poorly are not expected. The nurse reports that infant right away.",
-     "source": "Tissue Integrity slide 33; finding descriptions added"
+     "source": "Tissue Integrity slide 33; finding descriptions added",
+     "bullets": [
+      [
+       "<b>Sleep safety:</b> dress the baby in layers or a sleep sack. Keep loose blankets out of the crib.",
+       "<b>Fever in a baby under 3 months:</b> 38.0 °C (100.4 °F) or higher needs medical care right away, even without a rash."
+      ]
+     ]
     },
     {
      "heading": "What skin problems are common in children?",
@@ -1793,7 +1821,10 @@
       ]
      },
      "example": "A 7-year-old has bright red cheeks that look slapped and a lacy pink rash on the arms. He had a mild cold last week. He is now fever-free and playful. This fits fifth disease.",
-     "source": "Tissue Integrity slides 22, 33; rash patterns and diaper-rash details added"
+     "source": "Tissue Integrity slides 22, 33; rash patterns and diaper-rash details added",
+     "bullets": [
+      "<b>Pregnant contacts:</b> fifth disease can harm an unborn baby. A pregnant person who was exposed should call the provider."
+     ]
     },
     {
      "heading": "What changes in the teen years?",
@@ -1809,7 +1840,8 @@
       "Hyperpigmentation: a dark line down the middle of the belly, darker nipples, and dark facial patches (melasma). Sun protection keeps facial patches from darkening.",
       "Stretch marks: pink, purple, or darker lines on the belly, breasts, and thighs. They fade to lighter lines after delivery but may not disappear.",
       "Pruritus (itching), often from stretching and dry skin. Moisturizers help.",
-      "Atopic eruption of pregnancy: an itchy, dry, eczema-like rash on the arms, legs, and trunk. It is treated for comfort and resolves after delivery."
+      "Atopic eruption of pregnancy: an itchy, dry, eczema-like rash on the arms, legs, and trunk. It is treated for comfort and resolves after delivery.",
+      "<b>Not expected:</b> strong itching on the palms and soles, often worse at night and without a rash. It can mean a liver problem of pregnancy (cholestasis). Report it promptly."
      ],
      "check": {
       "q": "A client at 28 weeks with atopic eruption of pregnancy asks if the rash is permanent. What is the best answer?",
@@ -1880,7 +1912,8 @@
       "Pad bed rails, wheelchair arms, and leg rests. Long sleeves protect the forearms.",
       "No adhesive tape on fragile skin. Use gauze wraps or tape-free options.",
       "Keep nails short. Encourage fluids, protein, calories, and vitamins A and C for healing.",
-      "Inspect the skin daily, since the client may not feel an injury."
+      "Inspect the skin daily, since the client may not feel an injury.",
+      "Check bath water with a thermometer or an elbow first, since the client may not feel that it is too hot."
      ],
      "source": "Tissue Integrity slides 27–28, 44"
     },
@@ -1966,7 +1999,7 @@
      "example": "Mrs. W, 84, has thin, see-through skin and purple patches on both forearms. She has a 2-cm skin tear on the left forearm with scant drainage and scratch marks on her legs. She eats about 25% of meals. Her albumin is 2.9 g/dL. Staff bathe her daily in hot water with deodorant soap.",
      "steps": [
       "Expected with aging: thin skin and senile purpura.",
-      "Needs follow-up: the open skin tear, scratching, poor intake, and low albumin. Below 3.5 g/dL means poor nutrition and slower healing.",
+      "Needs follow-up: the open skin tear, scratching, poor intake, and low albumin. Below 3.5 g/dL can mean poor nutrition and slower healing.",
       "Unsafe habit: daily hot water with harsh soap dries the skin and drives the itch.",
       "Plan: pad and protect, lift don't drag, no tape, and long sleeves.",
       "Plan: bathe every other day with lukewarm water and mild cleanser, then moisturize. Improve nutrition.",
@@ -1990,7 +2023,7 @@
     "Slapped cheeks plus lacy rash = fifth disease. High fever, then rash as fever breaks = roseola. Herald patch = pityriasis rosea.",
     "Diaper rash from urine and stool is irritant dermatitis: change often, keep clean and dry.",
     "Atopic eruption of pregnancy resolves after delivery.",
-    "Albumin below 3.5 g/dL means poor nutrition and slower healing.",
+    "Albumin below 3.5 g/dL with poor intake points to poor nutrition and slower healing.",
     "Teens: acknowledge feelings first, then give safe options."
    ],
    "redFlags": [

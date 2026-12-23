@@ -149,7 +149,13 @@
      "check": {
       "q": "A client says, “I get a Tdap shot every 10 years.” Is that right?",
       "a": "Close. Adults get one Tdap dose if they never had one, then Td or Tdap every 10 years. A deep or dirty wound may need a booster after 5 years."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Tetanus and wounds:</b> a clean, minor cut needs a booster if the last one was 10 or more years ago. A deep or dirty wound needs one at 5 or more years.",
+       "<b>Back injury emergency:</b> new leg numbness or weakness, numbness in the groin, or trouble passing urine. Nerves may be pressed. Go to the emergency department now."
+      ]
+     ]
     },
     {
      "heading": "Older adults: falls, aging, and community supports",
@@ -301,7 +307,10 @@
      "check": {
       "q": "A client with dementia has unpaid utility bills, though her pension is enough. Her nephew now uses her bank card. What do you suspect, and what do you do?",
       "a": "Possible financial exploitation. Talk with her privately, document facts, involve the social worker, and report to Adult Protective Services."
-     }
+     },
+     "bullets": [
+      "<b>Caregiver strain raises the risk.</b> If a caregiver admits losing control, stay calm and ask what happened. Check that the client is safe. Then offer respite and report if needed."
+     ]
     },
     {
      "heading": "Safety plans for people with disabilities",
@@ -388,7 +397,8 @@
       "Several procedures on several body parts in one operation",
       "Client and family left out of naming the site",
       "Site not clearly marked",
-      "No recheck before the operation starts"
+      "No recheck before the operation starts",
+      "<b>A lap tray the client cannot remove is a restraint.</b> First ask why the client keeps getting up: toilet, pain, thirst, or fear."
      ],
      "check": {
       "q": "A client’s consent says right knee, but he says, “They’re fixing my left knee.” What do you do?",

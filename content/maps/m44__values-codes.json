@@ -1,0 +1,84 @@
+{
+ "center": "Values and nursing codes of ethics",
+ "note": "Know your own values, then let the profession's standards guide your care.",
+ "branches": [
+  {
+   "title": "Ethics, morals, law",
+   "link": "are separated into",
+   "kind": "concept",
+   "points": [
+    "Morals: private sense of right and wrong.",
+    "Ethics: shared professional standards.",
+    "Law: enforced by government. Legal does not always mean moral."
+   ]
+  },
+  {
+   "title": "Five nursing values",
+   "link": "include",
+   "kind": "concept",
+   "points": [
+    "Altruism: concern for others. Autonomy: the client decides.",
+    "Human dignity: respect for every person.",
+    "Integrity: honesty. Social justice: equal care for all."
+   ]
+  },
+  {
+   "title": "Values clarification",
+   "link": "are explored by",
+   "kind": "teach",
+   "points": [
+    "Choose freely, feel good about it, act on it.",
+    "Ask open questions. Do not steer.",
+    "\"What would you do?\" Turn back to the client's values."
+   ]
+  },
+  {
+   "title": "Codes of ethics",
+   "link": "are set out in",
+   "kind": "concept",
+   "points": [
+    "ANA Code: the U.S. standard; cannot be bargained away.",
+    "ICN Code: guides nurses worldwide.",
+    "Nightingale Pledge: history, not the working standard."
+   ]
+  },
+  {
+   "title": "When values clash",
+   "link": "may need",
+   "kind": "action",
+   "points": [
+    "Tell the charge nurse early and ask for a transfer.",
+    "Keep caring until another nurse takes over.",
+    "Always give emergency care. Never refuse a group of clients."
+   ]
+  },
+  {
+   "title": "Protect the client",
+   "link": "must act on",
+   "kind": "danger",
+   "points": [
+    "Impaired co-worker: report to the charge nurse now.",
+    "Never sign for a drug waste you did not see.",
+    "Never promise secrecy about harm or suicide."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Professional ethics win over private morals at work"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Integrity means honest charting and reporting"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Knowing your values prevents bias"
+  }
+ ],
+ "nclex": "The best answer is honest, neutral, keeps the client safe, and uses the chain of command."
+}

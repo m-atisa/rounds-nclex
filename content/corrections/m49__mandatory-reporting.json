@@ -1,0 +1,319 @@
+[
+ {
+  "lesson": "m49/mandatory-reporting",
+  "append": {
+   "section": "Poisonings and infectious diseases",
+   "field": "bullets",
+   "value": "Contain first, then report. For suspected measles, mask the client and move them to an airborne isolation room, then call the health department."
+  },
+  "why": "mr-003 tests this order; not taught."
+ },
+ {
+  "lesson": "m49/mandatory-reporting",
+  "append": {
+   "section": "Child abuse and neglect: what do I report?",
+   "field": "bullets",
+   "value": "Burns that need a report: sharp edges in a sock or glove pattern (forced into hot water), or small round burns the size of a cigarette tip."
+  },
+  "why": "mr-006, mr-012, and mr-026 depend on these patterns; not taught here."
+ },
+ {
+  "lesson": "m49/mandatory-reporting",
+  "append": {
+   "section": "Your reporting steps at the bedside",
+   "field": "bullets",
+   "value": "Someone else tells you about marks? Look at them yourself first. It takes minutes and is not an investigation."
+  },
+  "why": "mr-012 tests this; not taught."
+ },
+ {
+  "lesson": "m49/mandatory-reporting",
+  "append": {
+   "section": "Your reporting steps at the bedside",
+   "field": "bullets",
+   "value": "A caregiver tries to leave with a child at risk: call security and the charge nurse at once. Do not block the door yourself."
+  },
+  "why": "mr-014 tests this; not taught."
+ },
+ {
+  "lesson": "m49/mandatory-reporting",
+  "append": {
+   "section": "Reporting unsafe or impaired nurses",
+   "field": "bullets",
+   "value": "After an impaired nurse is removed, reassess every client that nurse cared for. The nurse must not drive home."
+  },
+  "why": "mr-040 tests this; not taught."
+ },
+ {
+  "lesson": "m49/mandatory-reporting",
+  "append": {
+   "section": "How the NCLEX tests this",
+   "field": "bullets",
+   "value": "Several reports waiting? Act first on the one where a client could be harmed soon, such as a child about to go home with a suspected abuser."
+  },
+  "why": "mr-013 tests this; not taught."
+ },
+ {
+  "id": "m49-mr-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught fact."
+ },
+ {
+  "id": "m49-mr-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Checks taught rules one at a time."
+ },
+ {
+  "id": "m49-mr-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Checks taught rules one at a time."
+ },
+ {
+  "id": "m49-mr-002",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Poisonings and infectious diseases",
+    "mandatory-reporting|Gunshot, stab, and violent crime injuries"
+   ],
+   "hl": [
+    "A toddler who swallowed pills may also raise questions about supervision.",
+    "Stabilize the client: airway, breathing, circulation, and bleeding control."
+   ]
+  },
+  "why": "Adds the care-first rule."
+ },
+ {
+  "id": "m49-mr-003",
+  "set": {
+   "hl": [
+    "Contain first, then report.",
+    "mask the client and move them to an airborne isolation room"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-mr-005",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside",
+    "mandatory-reporting|Older, dependent, and disabled adults"
+   ],
+   "hl": [
+    "Separate the client from a suspected abuser if you can.",
+    "Don’t confront the suspected abuser, promise secrecy, or investigate yourself."
+   ]
+  },
+  "why": "Highlights the first step; drops an unrelated section."
+ },
+ {
+  "id": "m49-mr-006",
+  "set": {
+   "guide": [
+    "mandatory-reporting|How does a report travel?",
+    "mandatory-reporting|North Carolina practice note"
+   ],
+   "hl": [
+    "Confirm it was made. If you are not sure, report to the proper authority yourself.",
+    "If your supervisor says, “Don’t worry about it,” your duty is not over.",
+    "Knowingly failing to report child maltreatment is a crime in NC."
+   ]
+  },
+  "why": "Opens the rule the item tests; drops an unrelated highlight."
+ },
+ {
+  "id": "m49-mr-009",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside",
+    "mandatory-reporting|Older, dependent, and disabled adults"
+   ],
+   "hl": [
+    "Interview the client alone when possible.",
+    "A caregiver who won’t leave the room or answers for the client."
+   ]
+  },
+  "why": "Opened the child abuse section for an older adult."
+ },
+ {
+  "id": "m49-mr-010",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Worked case: the nurse who wastes alone",
+    "mandatory-reporting|Reporting unsafe or impaired nurses"
+   ],
+   "hl": [
+    "Check on Jordan’s clients. Assess their pain and report unrelieved pain to the provider.",
+    "Protect clients first"
+   ]
+  },
+  "why": "Opens the matching worked case."
+ },
+ {
+  "id": "m49-mr-012",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside",
+    "mandatory-reporting|Child abuse and neglect: what do I report?"
+   ],
+   "hl": [
+    "Look at them yourself first.",
+    "small round burns the size of a cigarette tip"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-mr-013",
+  "set": {
+   "guide": [
+    "mandatory-reporting|How the NCLEX tests this",
+    "mandatory-reporting|Child abuse and neglect: what do I report?"
+   ],
+   "hl": [
+    "Act first on the one where a client could be harmed soon"
+   ]
+  },
+  "why": "Highlights the priority rule."
+ },
+ {
+  "id": "m49-mr-014",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside"
+   ],
+   "hl": [
+    "call security and the charge nurse at once"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-mr-015",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Gunshot, stab, and violent crime injuries",
+    "mandatory-reporting|What is mandatory reporting?"
+   ],
+   "hl": [
+    "Stabilize the client: airway, breathing, circulation, and bleeding control.",
+    "Care always comes first."
+   ]
+  },
+  "why": "The item is about treating first."
+ },
+ {
+  "id": "m49-mr-021",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Worked case: the nurse who wastes alone",
+    "mandatory-reporting|Reporting unsafe or impaired nurses"
+   ],
+   "hl": [
+    "Refuse to co-sign a waste you did not watch.",
+    "Tell the charge nurse or supervisor tonight."
+   ]
+  },
+  "why": "Opens the exact rule."
+ },
+ {
+  "id": "m49-mr-026",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Child abuse and neglect: what do I report?",
+    "mandatory-reporting|What is mandatory reporting?"
+   ],
+   "hl": [
+    "sharp edges in a sock or glove pattern",
+    "Abuse or neglect: children, older or dependent adults, and vulnerable or disabled individuals."
+   ]
+  },
+  "why": "Highlights the injury pattern."
+ },
+ {
+  "id": "m49-mr-029",
+  "set": {
+   "hl": [
+    "Not every report is satisfied just by telling a supervisor.",
+    "Follow policy for the Board of Nursing report.",
+    "Confirm it was made."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-mr-035",
+  "set": {
+   "hl": [
+    "If you report honestly, the law protects you, even if the abuse is never confirmed.",
+    "Disclosing PHI to report abuse is not a HIPAA violation.",
+    "The chain helps, but the report must reach the agency.",
+    "Not every report is satisfied just by telling a supervisor."
+   ]
+  },
+  "why": "Covers the wrong options too."
+ },
+ {
+  "id": "m49-mr-037",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Child abuse and neglect: what do I report?",
+    "mandatory-reporting|Poisonings and infectious diseases"
+   ],
+   "hl": [
+    "Neglect means a caregiver fails to give needed food, shelter, care, or supervision.",
+    "a poisoning that may come from a crime, abuse, or neglect is reported as state law and policy require"
+   ]
+  },
+  "why": "Adds the poisoning rule."
+ },
+ {
+  "id": "m49-mr-038",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Older, dependent, and disabled adults",
+    "mandatory-reporting|What is mandatory reporting?"
+   ],
+   "hl": [
+    "A competent adult abused by a partner is different.",
+    "Offer privacy, safety planning, and resources.",
+    "Child Protective Services (in NC, county DSS)"
+   ]
+  },
+  "why": "Covers both the mother and the child."
+ },
+ {
+  "id": "m49-mr-040",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Reporting unsafe or impaired nurses"
+   ],
+   "hl": [
+    "tell the charge nurse or supervisor right away so the nurse is removed from client care",
+    "reassess every client that nurse cared for",
+    "Document facts: what you saw, smelled, or heard, and when."
+   ]
+  },
+  "why": "Covers every correct option."
+ },
+ {
+  "id": "m49-mr-041",
+  "set": {
+   "guide": [
+    "mandatory-reporting|Good faith immunity: can I get in trouble?",
+    "mandatory-reporting|Your reporting steps at the bedside"
+   ],
+   "hl": [
+    "Share only what the agency needs for the report.",
+    "Document objective facts: size, color, and location of injuries, and exact quotes."
+   ]
+  },
+  "why": "Opened the child abuse section; the item is about what to share."
+ }
+]

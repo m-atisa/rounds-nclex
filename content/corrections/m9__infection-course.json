@@ -1,0 +1,234 @@
+[
+ {
+  "id": "m9-cs-007",
+  "set": {
+   "stem": "A client admitted with a productive cough and crackles in the right lower lobe has these results: WBC 15,900/mm³, segmented neutrophils 74%, bands 12%, lymphocytes 10%, eosinophils 1%. How should the nurse interpret these findings?"
+  },
+  "why": "differential added to 105%"
+ },
+ {
+  "id": "m9-cs-015",
+  "set": {
+   "stem": "A 70-kg client with septic shock has received 2,100 mL of lactated Ringer’s over the past 2 hours. BP is now 84/45 (MAP 58), heart rate 118, and lungs are clear. Which prescription should the nurse anticipate and prepare first?"
+  },
+  "why": "MAP did not match the BP"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "High infection risk; fever may be the only sign",
+  "replace": "High infection risk; fever may be the only sign. One reading of 38.3°C (100.9°F) is an emergency: call now, cultures, antibiotics within 1 hour",
+  "why": "Q014 threshold and action not taught"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Local immune response",
+  "replace": "Local immune response. Red streaks, fever, or chills mean it is spreading",
+  "why": "Q023 tests red streaks"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Urine culture, then antibiotics; fluids; pain relief",
+  "replace": "Urine culture, then antibiotics; fluids; pain relief. Report fever, chills, or flank pain",
+  "why": "Q026"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Call the provider or rapid response team per policy, using SBAR.",
+  "replace": "Call the provider or rapid response team per policy, using SBAR. Say the situation first: who, what changed, and “I am worried about sepsis.”",
+  "why": "Q020 tests what comes first in SBAR"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "mean stop the bolus and call the provider.",
+  "replace": "mean stop the bolus, sit the client upright, give oxygen, and call the provider.",
+  "why": "Q016 first action"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Check the site often for leaking.",
+  "replace": "Use an IV pump and check the site often for leaking.",
+  "why": "Q039"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Repeat lactate if the first one was high. Track intake and output.",
+  "replace": "Repeat lactate if the first one was high. Good signs: MAP 65 or more, urine at least 0.5 mL/kg/hr, clear thinking, and falling lactate.",
+  "why": "Q018 and Q042 need the targets"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "with strict aseptic technique.",
+  "replace": "with strict aseptic technique. Let the antiseptic dry, stay away from a running IV, and do not wait for a fever spike.",
+  "why": "Q013 options not taught"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "above 2 mmol/L suggests poor perfusion.",
+  "replace": "above 2 mmol/L suggests poor perfusion, even when BP looks fine. At 4 or more, risk is high.",
+  "why": "Q017 deciding fact"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Device infections are hard to cure.",
+  "replace": "Device infections are hard to cure. New pain, warmth, or fever, even months later, needs evaluation that day.",
+  "why": "Q033 action"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Do not save, share, or ask for them for colds or flu.",
+  "replace": "Do not save, share, or ask for them for colds or flu. Report watery diarrhea.",
+  "why": "Q032"
+ },
+ {
+  "id": "m9-cs-009",
+  "set": {
+   "guide": [
+    "infection-course|Spotting sepsis early, including atypical cues"
+   ],
+   "hl": [
+    "new confusion, fast breathing, low blood pressure",
+    "Systolic BP 100 or less, or MAP below 65"
+   ]
+  },
+  "why": "cues are in part 5"
+ },
+ {
+  "id": "m9-cs-006",
+  "set": {
+   "guide": [
+    "infection-course|Labs and cultures: read the white cells",
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "in septic shock, do not hold the antibiotic for a hard culture draw. Give it and tell the provider."
+   ]
+  },
+  "why": "deciding line is in part 2"
+ },
+ {
+  "id": "m9-cs-014",
+  "set": {
+   "guide": [
+    "infection-course|Labs and cultures: read the white cells"
+   ],
+   "hl": [
+    "One reading of 38.3°C (100.9°F) is an emergency: call now, cultures, antibiotics within 1 hour"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cs-015",
+  "set": {
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "If MAP stays below 65, expect norepinephrine.",
+    "often 30 mL/kg within 3 hours"
+   ]
+  },
+  "why": "HL showed the target for age 65 and older"
+ },
+ {
+  "id": "m9-cs-016",
+  "set": {
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "mean stop the bolus, sit the client upright, give oxygen, and call the provider."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cs-017",
+  "set": {
+   "guide": [
+    "infection-course|Labs and cultures: read the white cells",
+    "infection-course|Sepsis: when the response harms organs"
+   ],
+   "hl": [
+    "above 2 mmol/L suggests poor perfusion, even when BP looks fine. At 4 or more, risk is high."
+   ]
+  },
+  "why": "GUIDE missed the lactate line"
+ },
+ {
+  "id": "m9-cs-018",
+  "set": {
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Good signs: MAP 65 or more, urine at least 0.5 mL/kg/hr, clear thinking, and falling lactate."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cs-020",
+  "set": {
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Say the situation first: who, what changed, and “I am worried about sepsis.”"
+   ]
+  },
+  "why": "HL was about antibiotic timing"
+ },
+ {
+  "id": "m9-cs-023",
+  "set": {
+   "guide": [
+    "infection-course|Cues of infection: local versus systemic"
+   ],
+   "hl": [
+    "Red streaks, fever, or chills mean it is spreading",
+    "Systemic cues include fever, chills, fatigue, and fast breathing and heart rate."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cs-025",
+  "set": {
+   "guide": [
+    "infection-course|Cues of infection: local versus systemic",
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Oxygen as ordered; watch fluid balance",
+    "Check SpO2 and vital signs; escalate"
+   ]
+  },
+  "why": "hypoxia as cause of confusion is in part 0"
+ },
+ {
+  "id": "m9-cs-033",
+  "set": {
+   "guide": [
+    "infection-course|Complications, resistance, and prevention across the lifespan"
+   ],
+   "hl": [
+    "New pain, warmth, or fever, even months later, needs evaluation that day."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-cs-042",
+  "set": {
+   "guide": [
+    "infection-course|Spotting sepsis early, including atypical cues",
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Urine output below 0.5 mL/kg/hr, mottled skin, or capillary refill over 3 seconds"
+   ]
+  },
+  "why": "threshold is in part 5"
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "It runs Nursys, a national database where employers can check a nurse’s license.",
+  "replace": "It runs Nursys, a national database. Employers and the public can use it to check a nurse’s license and public discipline.",
+  "why": "lr-017 tests public lookup."
+ },
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "If you move to another compact state, you apply for a license there.",
+  "replace": "If you move to another compact state, you apply for a license there within 60 days.",
+  "why": "Current compact rule (since January 2024)."
+ },
+ {
+  "id": "m49-lr-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One-step use of the residence rule."
+ },
+ {
+  "id": "m49-lr-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts actions using a taught list."
+ },
+ {
+  "id": "m49-lr-004",
+  "set": {
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them",
+    "licensure-regulation|Your roles as a student nurse"
+   ],
+   "hl": [
+    "Assess the client first.",
+    "Act to limit harm and notify the provider."
+   ]
+  },
+  "why": "Opened student roles only; the item is about the order of steps after an error."
+ },
+ {
+  "id": "m49-lr-012",
+  "set": {
+   "guide": [
+    "licensure-regulation|Your roles as a student nurse"
+   ],
+   "hl": [
+    "Know facility and program policies before your assignment."
+   ]
+  },
+  "why": "Opened consent; the item is about program policy."
+ },
+ {
+  "id": "m49-lr-017",
+  "set": {
+   "guide": [
+    "licensure-regulation|What does the NCSBN do?",
+    "licensure-regulation|What does the Board of Nursing do?"
+   ],
+   "hl": [
+    "Employers and the public can use it to check a nurse’s license and public discipline."
+   ]
+  },
+  "why": "Points to the lookup."
+ },
+ {
+  "id": "m49-lr-024",
+  "set": {
+   "guide": [
+    "licensure-regulation|What is a Nurse Practice Act?",
+    "licensure-regulation|Common traps"
+   ],
+   "hl": [
+    "An employer can narrow your scope but never widen it beyond the NPA.",
+    "Policy can narrow scope, never widen it past the NPA."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ }
+]

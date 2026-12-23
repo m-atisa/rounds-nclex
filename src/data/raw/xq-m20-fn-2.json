@@ -32,7 +32,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-alterations|Heat stroke: cool first, then everything else",
+    "thermo-alterations|Heat exhaustion vs heat stroke: check the brain"
+   ],
+   "hl": [
+    "The fastest method is cold-water immersion in an ice-water tub.",
+    "exertional heat stroke often sweats"
+   ]
   },
   {
    "id": "m20-ta-002",
@@ -125,7 +133,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-alterations|Rewarming safely: trunk first, handle gently"
+   ],
+   "hl": [
+    "Warming the arms and legs first opens their vessels. Blood pools there, and pressure drops.",
+    "So warm the trunk first"
+   ]
   },
   {
    "id": "m20-ta-005",
@@ -267,10 +282,10 @@
     "Incorrect. A mild temperature needs monitoring because MH can return, but this reading is not an immediate threat.",
     "Correct. Hyperkalemia from muscle breakdown can cause fatal dysrhythmias. Peaked T waves show it is already affecting the heart, so it needs treatment now.",
     "Incorrect. Weakness is an expected effect of dantrolene, a skeletal muscle relaxant. It needs safety precautions but is not the most urgent finding.",
-    "Incorrect. Dark urine may mean myoglobin, so this needs prompt follow-up: after MH, fluids and diuretics aim for about 2 mL/kg per hour. But kidney injury builds over hours, while hyperkalemia with ECG changes can cause a fatal rhythm within minutes."
+    "Incorrect. Dark urine may mean myoglobin, so this needs prompt follow-up: after MH, fluids and diuretics aim for more than 1 mL/kg per hour. But kidney injury builds over hours, while hyperkalemia with ECG changes can cause a fatal rhythm within minutes."
    ],
    "priority": true,
-   "rationale": "Malignant hyperthermia causes nonstop skeletal muscle contraction. Muscle breakdown releases potassium and myoglobin, leading to hyperkalemia, dysrhythmias, dark urine, and kidney injury. After a crisis, the client stays in the ICU for at least 24 hours because signs can return. Hyperkalemia with ECG changes is an immediate threat to life and is treated first. Mild temperature changes, expected weakness from dantrolene, and dark urine all need follow-up, with urine output kept near 2 mL/kg per hour, but they are less urgent.",
+   "rationale": "Malignant hyperthermia causes nonstop skeletal muscle contraction. Muscle breakdown releases potassium and myoglobin, leading to hyperkalemia, dysrhythmias, dark urine, and kidney injury. After a crisis, the client stays in the ICU for at least 24 hours because signs can return. Hyperkalemia with ECG changes is an immediate threat to life and is treated first. Mild temperature changes, expected weakness from dantrolene, and dark urine all need follow-up, with urine output kept above 1 mL/kg per hour, but they are less urgent.",
    "takeaway": "After MH, hyperkalemia with ECG changes is the most urgent threat.",
    "hintContent": "Which finding could stop the heart within minutes?",
    "hintStrategy": "Rank findings by how quickly they can kill: dysrhythmias before discomfort.",
@@ -373,7 +388,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-alterations|Heat stroke: cool first, then everything else",
+    "thermo-alterations|Heat exhaustion vs heat stroke: check the brain"
+   ],
+   "hl": [
+    "New agitation or confusion means reassess now and restart cooling.",
+    "Mental status is the deciding cue."
+   ]
   },
   {
    "id": "m20-ta-013",
@@ -466,7 +489,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-alterations|Fever care: comfort, fluids, and trends"
+   ],
+   "hl": [
+    "help the client lie down first to prevent a fall."
+   ]
   },
   {
    "id": "m20-ta-016",
@@ -677,7 +706,7 @@
     "Correct. Moderate hypothermia needs heat added: active external warming of the trunk, with warmed IV fluids that add heat internally. Trunk-first warming limits afterdrop and rewarming shock."
    ],
    "priority": false,
-   "rationale": "Rewarming is matched to the stage. Mild hypothermia, from 32 to 35°C, usually responds to passive external rewarming. Moderate hypothermia, from 28 to 32°C, or mild hypothermia in older adults, needs active external rewarming, such as forced warm air or radiant heat. Severe hypothermia, below 28°C, adds active internal methods, such as warmed IV fluids, lavage, or endovascular catheters. Extreme cases may need ECMO or bypass. In every stage, warm the trunk first and handle the client gently.",
+   "rationale": "Rewarming is matched to the stage. Mild hypothermia, from 32 to 35°C, usually responds to passive external rewarming. Moderate hypothermia, from 28 to 32°C, or mild hypothermia in older adults, needs active external rewarming, such as forced warm air or radiant heat. Warmed IV fluids are often added. Severe hypothermia, below 28°C, adds active internal methods, such as warmed IV fluids, lavage, or endovascular catheters. Extreme cases may need ECMO or bypass. In every stage, warm the trunk first and handle the client gently.",
    "takeaway": "Match rewarming to the stage; moderate hypothermia needs active warming, trunk first.",
    "hintContent": "Can a client who has stopped shivering rewarm himself?",
    "hintStrategy": "Match the intensity of the intervention to the severity of the problem.",
@@ -782,7 +811,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-alterations|Heat stroke: cool first, then everything else"
+   ],
+   "hl": [
+    "alert and oriented, core temperature near normal, and plenty of light yellow urine."
+   ]
   },
   {
    "id": "m20-ta-026",
@@ -846,7 +881,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-alterations|Related concepts: what temperature touches"
+   ],
+   "hl": [
+    "older age, low body weight, long operations, open belly or chest, and cold fluids."
+   ]
   },
   {
    "id": "m20-ta-028",
@@ -947,7 +988,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "thermo-alterations|Heat stroke: cool first, then everything else"
+   ],
+   "hl": [
+    "Put ice packs on the neck, armpits, and groin.",
+    "rectal or esophageal probe",
+    "give cold IV fluids as prescribed. Monitor the ECG.",
+    "a benzodiazepine may be prescribed to stop it. Do not give antipyretics."
+   ]
   },
   {
    "id": "m20-ta-031",
@@ -1023,7 +1073,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {
@@ -1209,7 +1259,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "thermo-alterations|Related concepts: what temperature touches"
+   ],
+   "hl": [
+    "measure intake and output and offer fluids. Assessing, teaching, and deciding on PRN medicine stay with the nurse.",
+    "Measuring temperature is on the NCBON Nurse Aide I task list."
+   ]
   },
   {
    "id": "m20-ta-038",
@@ -1316,7 +1373,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "thermo-alterations|Heat stroke: cool first, then everything else"
+   ],
+   "hl": [
+    "put a sheet between skin and blanket. Check core temperature often and skin for cold injury.",
+    "report it and treat it. Shivering works against cooling."
+   ]
   },
   {
    "id": "m20-ta-041",

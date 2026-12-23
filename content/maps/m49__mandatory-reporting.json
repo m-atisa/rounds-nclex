@@ -1,0 +1,88 @@
+{
+ "center": "Mandatory reporting",
+ "note": "Report suspicion, not proof. Keep the client safe first.",
+ "branches": [
+  {
+   "title": "What it is",
+   "link": "is defined as",
+   "kind": "concept",
+   "points": [
+    "Legal duty to tell a set agency",
+    "Overrides a client’s request for secrecy",
+    "Not a HIPAA violation; share only what is needed"
+   ]
+  },
+  {
+   "title": "What to report",
+   "link": "covers",
+   "kind": "concept",
+   "points": [
+    "Abuse or neglect: children, older or disabled adults",
+    "Gunshot, stab, and violence injuries, per state law",
+    "Listed infections such as TB, measles, syphilis",
+    "Impaired, unsafe, or unethical nurses"
+   ]
+  },
+  {
+   "title": "Warning signs",
+   "link": "starts with noticing",
+   "kind": "sign",
+   "points": [
+    "Injury does not match the story",
+    "Bruise on a baby who is not yet mobile",
+    "Caregiver answers for client or will not leave",
+    "Coworker: alcohol smell, unwitnessed wastes"
+   ]
+  },
+  {
+   "title": "Nurse’s steps",
+   "link": "is carried out by",
+   "kind": "action",
+   "points": [
+    "Make safe, treat, separate from suspected abuser",
+    "Interview alone; chart facts and exact quotes",
+    "Report promptly; make sure the agency gets it",
+    "Chart the time, agency, and who took it"
+   ]
+  },
+  {
+   "title": "Where it goes",
+   "link": "sends reports to",
+   "kind": "action",
+   "points": [
+    "Child: child protective services",
+    "Vulnerable adult: adult protective services",
+    "Infection: health department; gunshot: police",
+    "Nurse: supervisor and Board of Nursing"
+   ]
+  },
+  {
+   "title": "Traps and protection",
+   "link": "has these limits:",
+   "kind": "danger",
+   "points": [
+    "Do not wait, investigate, confront, or promise secrecy",
+    "Good faith reports are protected, even if unconfirmed",
+    "Competent adult partner abuse: support and safety plan"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "reasonable suspicion is enough to start"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "the type of event decides the agency"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "telling a supervisor may not finish the duty"
+  }
+ ],
+ "nclex": "Care and safety first, then report without waiting for proof. If the supervisor will not report, the nurse still must."
+}

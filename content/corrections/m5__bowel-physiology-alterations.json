@@ -1,0 +1,73 @@
+[
+ {
+  "lesson": "m5/bowel-physiology-alterations",
+  "append": {
+   "section": "Bowel obstruction: when the bowel stops",
+   "field": "bullets",
+   "value": "<b>Trapped hernia:</b> a hernia that turns firm and painful, with vomiting, may have a loop of bowel stuck in it. Blood flow can be cut off. See this client first and report right away."
+  },
+  "why": "m5-x1-079 needs this; it was only a red-flag line, not taught in the part that opens."
+ },
+ {
+  "id": "m5q-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-083",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-091",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-074",
+  "set": {
+   "guide": [
+    "bowel-physiology-alterations|Bowel obstruction: when the bowel stops",
+    "bowel-physiology-alterations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "With a paralytic ileus, they are hypoactive or absent.",
+    "Keep the client NPO as ordered and report it promptly.",
+    "when the bowel may be blocked or stopped, put nothing in and get the provider involved."
+   ]
+  },
+  "why": "Highlight missed the action."
+ },
+ {
+  "id": "m5-x1-077",
+  "set": {
+   "guide": [
+    "bowel-physiology-alterations|Constipation: when the bowel moves too slow",
+    "bowel-physiology-alterations|Common traps"
+   ],
+   "hl": [
+    "liquid, foul-smelling stool may seep around the hard mass, with no formed stool. It looks like diarrhea, but the real problem is a blockage.",
+    "Assess for impaction before giving an antidiarrheal."
+   ]
+  },
+  "why": "Points to the first action in this lesson."
+ },
+ {
+  "id": "m5-x1-079",
+  "set": {
+   "guide": [
+    "bowel-physiology-alterations|Bowel obstruction: when the bowel stops"
+   ],
+   "hl": [
+    "a hernia that turns firm and painful, with vomiting, may have a loop of bowel stuck in it. Blood flow can be cut off."
+   ]
+  },
+  "why": "Points to new teaching."
+ }
+]

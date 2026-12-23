@@ -1,0 +1,89 @@
+{
+ "center": "Skin medicines, therapies, and herbal products",
+ "note": "Right product, right place, thin layer. Watch for reactions and thinning skin.",
+ "branches": [
+  {
+   "title": "The skin care team",
+   "link": "is led by",
+   "kind": "concept",
+   "points": [
+    "Nurse: assesses, gives medicines, teaches, coordinates",
+    "Wound care nurse: wound not healing after weeks",
+    "Case manager: supplies, insurance, home visits",
+    "Nursing assistant: bathes, turns, reports skin changes"
+   ]
+  },
+  {
+   "title": "Drugstore or prescription",
+   "link": "is sorted into",
+   "kind": "concept",
+   "points": [
+    "Drugstore: minor acne, lice, sunburn",
+    "Prescription: eczema, psoriasis, dermatitis",
+    "No prescription needed does not mean no risk"
+   ]
+  },
+  {
+   "title": "Acne medicines",
+   "link": "includes",
+   "kind": "med",
+   "points": [
+    "Benzoyl peroxide kills bacteria and unplugs pores",
+    "Salicylic acid sheds dead skin and calms redness",
+    "Thin layer once a day; mild dryness is expected",
+    "Bleaches fabric; never scrub; results take weeks"
+   ]
+  },
+  {
+   "title": "Topical steroid steps",
+   "link": "requires safe",
+   "kind": "action",
+   "points": [
+    "Check order and client, clean hands, wear gloves",
+    "Clean off old cream and dry the skin",
+    "Thin layer in the direction of hair growth",
+    "No plastic wrap unless ordered; avoid face and folds"
+   ]
+  },
+  {
+   "title": "Wound therapies",
+   "link": "also uses",
+   "kind": "action",
+   "points": [
+    "Burns: daily dead tissue removal and sterile dressings",
+    "Give pain medicine before, so it works during",
+    "Vacuum therapy removes fluid and boosts blood flow",
+    "Pressure injuries: treat by stage and protocol"
+   ]
+  },
+  {
+   "title": "Stop and report",
+   "link": "watches for",
+   "kind": "danger",
+   "points": [
+    "Lip swelling or hoarse voice: airway emergency",
+    "Bright red blood filling vacuum tubing",
+    "Thin, shiny skin or stretch marks from steroids",
+    "Primrose oil with a blood thinner: bleeding risk"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Blisters and burning mean stop, rinse, and report"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Too much steroid thins the skin"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Herbal products can cause allergies and drug interactions"
+  }
+ ],
+ "nclex": "Sort each finding as expected, routine, or dangerous. Mild dryness is expected; airway swelling and bright red bleeding come first."
+}

@@ -275,7 +275,8 @@
       "<b>Give prescribed drugs to lower IOP:</b> often timolol, brimonidine, and pilocarpine drops, plus acetazolamide by mouth or IV. IV mannitol may be added.",
       "<b>Treat symptoms:</b> give prescribed antiemetics and pain medicine. Vomiting raises eye pressure.",
       "<b>Protect the pupil:</b> hold anticholinergics and mydriatics and question the order. Keep the room lit, not dark.",
-      "<b>Prepare:</b> laser peripheral iridotomy opens a new path for fluid. The other eye often gets a preventive iridotomy."
+      "<b>Prepare:</b> laser peripheral iridotomy opens a new path for fluid. The other eye often gets a preventive iridotomy.",
+      "<b>Evaluate:</b> a falling eye pressure is the best proof that treatment works. Less pain and fewer halos support it, but do not replace it."
      ]
     },
     {
@@ -298,7 +299,7 @@
        [
         "Beta-blockers (timolol)",
         "Makes less fluid",
-        "Reaches the blood: slow pulse, low BP, bronchospasm, fatigue. Caution with asthma, COPD, heart block, or heart failure. May mask hypoglycemia. Check pulse; teach punctal occlusion."
+        "Reaches the blood: slow pulse, low BP, bronchospasm, fatigue. Caution with asthma, COPD, heart block, or heart failure. May mask hypoglycemia. Check the pulse. If it is slow, or the client is dizzy or wheezing, check BP and lungs, then notify the provider. Teach punctal occlusion."
        ],
        [
         "Alpha-2 agonists (brimonidine)",
@@ -332,7 +333,7 @@
      "heading": "Macular degeneration: dry versus wet",
      "keyIdea": "AMD destroys central vision and spares side vision; dry AMD worsens slowly, while wet AMD leaks blood vessels and needs prompt anti-VEGF injections.",
      "source": "Module 18 study guide §3, alteration table, p. 1422; Unit 3 slides 9, 15, 38; AREDS2 details from the National Eye Institute (added for the NCLEX)",
-     "body": "<p>The <b>macula</b> is the center of the retina. It gives sharp vision for reading and faces. In AMD, it breaks down. Early signs are needing more light to read, blurry print, and a blurred or blind spot in the center. Straight lines may look wavy. Side vision stays. Risks include age over 50, smoking, family history, and being White.</p><p>Teach the <b>Amsler grid</b>. Check each eye daily, one at a time, with reading glasses on. Report new wavy or missing lines that same day. Dry AMD can turn wet.</p><p><b>Anti-VEGF</b> drugs block new leaky vessels. They are injected into the eye after numbing, often every 4 to 8 weeks or longer. After an injection, report pain, more redness, light sensitivity, or worse vision. These can signal infection.</p>",
+     "body": "<p>The <b>macula</b> is the center of the retina. It gives sharp vision for reading and faces. In AMD, it breaks down. Early signs are needing more light to read, blurry print, and a blurred or blind spot in the center. Straight lines may look wavy. Side vision stays. Risks include age over 50, smoking, family history, and being White.</p><p>Teach the <b>Amsler grid</b>. Check each eye daily, one at a time, with reading glasses on. Look at the center dot. Report new wavy or missing lines that same day. Dry AMD can turn wet.</p><p><b>Anti-VEGF</b> drugs block new leaky vessels. They are injected into the eye after numbing, often every 4 to 8 weeks or longer. After an injection, report pain, more redness, light sensitivity, or worse vision. These can signal infection.</p>",
      "table": {
       "headers": [
        "Feature",
@@ -422,7 +423,9 @@
       "Orient the client to the room by touch. Describe food by clock position: “Chicken at 6 o’clock, rice at 9.”",
       "Sighted guide: stand slightly ahead. Let the client grasp your arm just above the elbow. Pause and describe curbs, steps, and doorways. Never push or pull.",
       "Use large print, high contrast, magnifiers, talking devices, and audiobooks. Some clients use a guide dog, though these are costly and scarce. Encourage use of other senses.",
-      "Screen for depression and isolation, for example with the PHQ-2. Refer to low-vision services, support groups, and transportation help."
+      "Screen for depression and isolation, for example with the PHQ-2. Refer to low-vision services, support groups, and transportation help.",
+      "<b>Hopeless words,</b> such as “What is the point?”, need a direct question about thoughts of suicide first.",
+      "<b>Nursing assistant may</b> guide a stable client to the bathroom and keep items in reach. The nurse gives eye drops, teaches, and assesses vision."
      ],
      "table": {
       "headers": [

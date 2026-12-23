@@ -1,0 +1,84 @@
+{
+ "center": "Self-concept across life",
+ "note": "How a person sees and values themselves. Relationships, culture, and illness shape it.",
+ "branches": [
+  {
+   "title": "Parts of self",
+   "link": "is made of",
+   "kind": "concept",
+   "points": [
+    "Identity: who I am",
+    "Body image and roles",
+    "Self-esteem and self-awareness"
+   ]
+  },
+  {
+   "title": "Real, ideal, public",
+   "link": "can be strained by",
+   "kind": "cause",
+   "points": [
+    "Real: who I think I am",
+    "Ideal: who I want to be",
+    "A big gap can cause distress"
+   ]
+  },
+  {
+   "title": "Young children",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Infant: trust through consistent care",
+    "Toddler: two safe choices",
+    "Preschooler: play, questions, not guilt"
+   ]
+  },
+  {
+   "title": "School-age and teens",
+   "link": "grows with",
+   "kind": "concept",
+   "points": [
+    "School-age: small steps, praise effort",
+    "Teen: peers, privacy, identity",
+    "Explore the worry before teaching"
+   ]
+  },
+  {
+   "title": "Adults",
+   "link": "matures through",
+   "kind": "concept",
+   "points": [
+    "Young adult: close relationships",
+    "Middle adult: contribute to others",
+    "Older adult: life review"
+   ]
+  },
+  {
+   "title": "Nurse actions",
+   "link": "is supported by",
+   "kind": "action",
+   "points": [
+    "Ask what the change means",
+    "Offer real choices and preferred name",
+    "Hopeless: ask directly about suicide"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Client’s words show what to explore"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Name the loss; find valued roles"
+  },
+  {
+   "from": 3,
+   "to": 1,
+   "label": "Peer views can widen the gap"
+  }
+ ],
+ "nclex": "Match care to the life stage and explore meaning first. Hopeless words or giving things away mean safety first."
+}

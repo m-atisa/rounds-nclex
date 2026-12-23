@@ -1,0 +1,217 @@
+[
+ {
+  "lesson": "m30/religious-practices",
+  "find": "emergency or time-sensitive care for a holy day.",
+  "replace": "emergency or time-sensitive care for a holy day or prayer time.",
+  "why": "rp-008 tests this; only holy days were named"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "ask about all of them, since some interact with medicines.",
+  "replace": "ask about all of them, since some interact with medicines. Some herbs raise bleeding risk with warfarin. If the INR is high, check for bleeding first, then list the herbs and tell the provider.",
+  "why": "rp-020 tests this; not taught"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "If parents ask, anyone may baptize a dying infant.",
+  "replace": "If parents ask and no priest can come in time, anyone may baptize a dying infant. Pour water on the head, say the baptism words, and chart it.",
+  "why": "rp-022 tests these steps; not taught"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "A capable adult’s informed refusal must be honored, even if death may result.",
+  "replace": "First ask what the client understands about the illness and the risk of saying no. A capable adult’s informed refusal must be honored, even if death may result.",
+  "why": "rp-024 tests this first step; not taught"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "needs a safe substitute, like a battery candle.",
+  "replace": "needs a safe substitute, like a battery candle. For a ceremony with smoke, such as burning sage, ask what it involves and check agency policy first.",
+  "why": "rp-038 tests this; not taught"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "Same-gender family members often wash the body.",
+  "replace": "Same-gender family members often wash the body. Tell the provider right away so paperwork does not delay burial.",
+  "why": "rp-031 tests this; not taught"
+ },
+ {
+  "id": "m30-rp-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule"
+ },
+ {
+  "id": "m30-rp-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule"
+ },
+ {
+  "id": "m30-rp-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one stated rule"
+ },
+ {
+  "id": "m30-rp-013",
+  "set": {
+   "guide": [
+    "religious-practices|Islam: prayer, modesty, diet, and death",
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "If that is not possible, let a same-gender colleague or a family member be present.",
+    "Offer a longer gown, a robe, or the client’s own clothes when safe.",
+    "Expose only the body part you are examining.",
+    "Ask before removing any head covering."
+   ]
+  },
+  "why": "Old highlight was about washing the body after death"
+ },
+ {
+  "id": "m30-rp-014",
+  "set": {
+   "guide": [
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "Ask before removing any head covering.",
+    "A hospital gown can cause real distress."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-015",
+  "set": {
+   "guide": [
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "Gelatin capsules come from pigs or cattle, and most heparin comes from pigs.",
+    "Tell the provider and pharmacist, who may find an alternative."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-020",
+  "set": {
+   "guide": [
+    "religious-practices|Buddhism and Hinduism"
+   ],
+   "hl": [
+    "Some herbs raise bleeding risk with warfarin.",
+    "If the INR is high, check for bleeding first, then list the herbs and tell the provider."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-021",
+  "set": {
+   "guide": [
+    "religious-practices|Christian traditions: what to ask each client"
+   ],
+   "hl": [
+    "Call a priest for the Anointing of the Sick before surgery or when seriously ill or dying."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-022",
+  "set": {
+   "guide": [
+    "religious-practices|Christian traditions: what to ask each client"
+   ],
+   "hl": [
+    "If parents ask and no priest can come in time, anyone may baptize a dying infant.",
+    "Pour water on the head, say the baptism words, and chart it."
+   ],
+   "difficulty": 2
+  },
+  "why": "One taught rule applied to a case; guide now shows it"
+ },
+ {
+  "id": "m30-rp-024",
+  "set": {
+   "guide": [
+    "religious-practices|Christian Science and Jehovah’s Witnesses: refusing treatment"
+   ],
+   "hl": [
+    "First ask what the client understands about the illness and the risk of saying no.",
+    "They rely on lay and professional Christian Science practitioners for prayer-based healing."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-031",
+  "set": {
+   "guide": [
+    "religious-practices|Islam: prayer, modesty, diet, and death"
+   ],
+   "hl": [
+    "After death, Muslims bury the body as soon as possible, ideally within 24 hours.",
+    "Same-gender family members often wash the body.",
+    "Tell the provider right away so paperwork does not delay burial.",
+    "Cremation is not allowed."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-032",
+  "set": {
+   "guide": [
+    "religious-practices|Worked case: Mr. Abrams on the Sabbath",
+    "religious-practices|Judaism: kosher diet, Sabbath, prayer, and death"
+   ],
+   "hl": [
+    "agree on how he will signal for help and on hourly rounds.",
+    "Orthodox Jews may avoid using lights, switches, and electric devices."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-rp-038",
+  "set": {
+   "guide": [
+    "religious-practices|Supporting religious practices: the nurse’s checklist",
+    "religious-practices|Religion and religiosity: what faiths share"
+   ],
+   "hl": [
+    "For a ceremony with smoke, such as burning sage, ask what it involves and check agency policy first.",
+    "Each tribe has its own spiritual ways, so ask."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "nur111-final-178",
+  "set": {
+   "difficulty": 2,
+   "note": "Since September 2026, donated red cells, white cells, platelets, and plasma are a personal choice for Jehovah’s Witnesses. Whole blood is still refused. This client refused, so honor it. In practice, ask each client which products they accept."
+  },
+  "why": "Course-test wording and key kept; adds the 2026 change and corrects the label"
+ },
+ {
+  "id": "m30-rp-008",
+  "set": {
+   "guide": [
+    "religious-practices|Holy days, Sabbaths, and fasting"
+   ],
+   "hl": [
+    "emergency or time-sensitive care for a holy day or prayer time.",
+    "Explain the risk and let the client decide."
+   ]
+  },
+  "why": "Old highlights were about blood products and children"
+ }
+]

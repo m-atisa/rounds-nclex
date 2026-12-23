@@ -1,0 +1,86 @@
+{
+ "center": "Bowel elimination across life",
+ "note": "What stool and bowel control look like at each age, and which changes are warnings.",
+ "branches": [
+  {
+   "title": "Newborn and infant",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Meconium within 24 hours. None by 48 hours: report.",
+    "Breastfed: mustard yellow, seedy, loose. Formula: tan to green, pasty.",
+    "Solids make stool firmer and smellier."
+   ]
+  },
+  {
+   "title": "Toddler to teen",
+   "link": "develops into",
+   "kind": "teach",
+   "points": [
+    "Some control at 18–24 months; trained by 3–4 years.",
+    "Look for readiness signs. Praise, never punish.",
+    "Holding stool at school makes it hard and painful."
+   ]
+  },
+  {
+   "title": "Pregnancy and birth",
+   "link": "is slowed by",
+   "kind": "cause",
+   "points": [
+    "Progesterone slows the bowel; the uterus presses on it.",
+    "Keep prenatal vitamins. Add fluid, fiber, and walking.",
+    "After birth, fear of pain delays stool. Soften it.",
+    "Cesarean gas pain: walk early and often."
+   ]
+  },
+  {
+   "title": "Older adult",
+   "link": "is slowed further by",
+   "kind": "cause",
+   "points": [
+    "Less activity, fluid, and fiber; weak muscles; opioids and iron.",
+    "Nightly laxatives weaken natural reflexes.",
+    "Toilet after breakfast. Answer the call light fast.",
+    "A daily bowel movement is not required."
+   ]
+  },
+  {
+   "title": "Lasting change: refer",
+   "link": "should be referred for",
+   "kind": "test",
+   "points": [
+    "Weeks of new constipation, diarrhea, or thinner stool.",
+    "Blood in stool or new leaking of stool.",
+    "Colorectal cancer screening starts at 45 for average risk."
+   ]
+  },
+  {
+   "title": "Emergency signs",
+   "link": "is an emergency with",
+   "kind": "danger",
+   "points": [
+    "Intussusception: pain in waves, knees to chest, vomiting, jelly-like stool.",
+    "Nothing by mouth. Notify the provider immediately.",
+    "Infant with few wet diapers and sunken soft spot: dehydration."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Watery stools dry out infants fastest"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Calm between pain spells does not mean better"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Never write off a lasting change as aging"
+  }
+ ],
+ "nclex": "Rule out what is normal for the age. What is left, such as pain in waves with vomiting in a toddler, is the priority."
+}

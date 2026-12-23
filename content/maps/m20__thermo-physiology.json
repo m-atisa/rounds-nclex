@@ -1,0 +1,90 @@
+{
+ "center": "How the body balances heat",
+ "note": "Heat made must equal heat lost. When a number does not fit the client, recheck it first.",
+ "branches": [
+  {
+   "title": "Heat control",
+   "link": "is run by",
+   "kind": "concept",
+   "points": [
+    "The hypothalamus acts as the thermostat",
+    "Cold: shiver and narrow skin vessels",
+    "Hot: sweat and widen skin vessels",
+    "Core stays steady; skin temperature swings"
+   ]
+  },
+  {
+   "title": "Making heat",
+   "link": "is gained by",
+   "kind": "cause",
+   "points": [
+    "Muscle work, shivering, and high metabolism",
+    "Thyroid and stress hormones",
+    "Fever raises the thermostat setting",
+    "Newborns burn brown fat, not shivering"
+   ]
+  },
+  {
+   "title": "Losing heat",
+   "link": "is lost by",
+   "kind": "concept",
+   "points": [
+    "Conduction: touching something cooler",
+    "Convection: moving air or water",
+    "Radiation: no contact, such as cold walls",
+    "Evaporation: wet skin; dry it first"
+   ]
+  },
+  {
+   "title": "Reading the number",
+   "link": "is judged by",
+   "kind": "sign",
+   "points": [
+    "Fever: 38.0 °C (100.4 °F) or higher",
+    "Below 35 °C: hypothermia",
+    "Compare with baseline and time of day",
+    "Older adult: small rise plus confusion counts"
+   ]
+  },
+  {
+   "title": "Choosing a site",
+   "link": "is measured by",
+   "kind": "test",
+   "points": [
+    "Heart-lung artery catheter is the gold standard",
+    "Oral: wait 15 to 30 minutes after drinks",
+    "No rectal: low neutrophils, bleeding risk, diarrhea",
+    "Same site and device for trends"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "turns deadly with",
+   "kind": "danger",
+   "points": [
+    "Above 40 °C with confusion: heatstroke",
+    "Cold and no longer shivering: worse",
+    "Heatstroke needs cooling, not fever medicine",
+    "Shivering during fever: do not cool hard"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Fever resets it; heatstroke overwhelms it"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Humid air blocks sweat from cooling"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "A poor technique gives a false number"
+  }
+ ],
+ "nclex": "If the reading and the client disagree, believe the client. Check technique, use another site, then act on the true value."
+}

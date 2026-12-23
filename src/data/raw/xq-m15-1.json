@@ -197,7 +197,13 @@
    "focus": "Nursing Interventions",
    "hintContent": "Decide whether the crackles come from secretions in large airways or fluid in the alveoli, and what caused the fluid.",
    "hintStrategy": "When the nurse’s own intervention is causing harm, stopping or limiting it is usually the first action.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oxygenation-physiology|What is a V/Q mismatch?"
+   ],
+   "hl": [
+    "Sit the client up, slow the infusion, and call the provider."
+   ]
   },
   {
    "id": "m15-x1-007",
@@ -405,7 +411,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "hintContent": "Separate the two jobs: getting oxygen in versus getting carbon dioxide out.",
-   "hintStrategy": "In “best response to a colleague” items, choose the option that corrects unsafe reasoning with the correct principle."
+   "hintStrategy": "In “best response to a colleague” items, choose the option that corrects unsafe reasoning with the correct principle.",
+   "guide": [
+    "oxygenation-physiology|Common traps",
+    "breathing-patterns|Rate words: too fast, too slow, none"
+   ],
+   "hl": [
+    "On oxygen, SpO₂ can stay normal while slow breathing lets CO₂ build up."
+   ]
   },
   {
    "id": "m15-x1-012",
@@ -1125,7 +1138,10 @@
    "focus": "Assessment Findings",
    "hintContent": "Ask which history item describes what is happening now and getting worse.",
    "hintStrategy": "In history items, current and worsening problems outrank past or stable risk factors.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "how often the rescue inhaler is used (every day means poor control, so report it)"
+   ]
   },
   {
    "id": "m15-x1-031",
@@ -1901,7 +1917,11 @@
    "focus": "Prioritization",
    "hintContent": "Look for objective data that confirm or contradict the roommate’s explanation.",
    "hintStrategy": "When a benign explanation competes with a dangerous one, treat the dangerous one first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Never assume fast breathing is just anxiety. Rule out low oxygen first.",
+    "Do not use a paper bag."
+   ]
   },
   {
    "id": "m15-x1-054",
@@ -2519,7 +2539,15 @@
    "focus": "Prioritization",
    "hintContent": "Compare 0930 with 0800 for every column, not just whether 0930 values are “normal.”",
    "hintStrategy": "In trend exhibits, interpret the direction of change in context, not single values in isolation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics-abg|Common traps",
+    "diagnostics-abg|Worked case: M.L. is tiring out"
+   ],
+   "hl": [
+    "Not reassuring. The client is tiring and can't blow CO₂ off.",
+    "early in an attack, fast breathing lowers CO₂. A high CO₂ means she can no longer blow it off."
+   ]
   },
   {
    "id": "m15-x1-070",

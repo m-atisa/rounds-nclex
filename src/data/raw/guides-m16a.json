@@ -222,8 +222,9 @@
      "body": "<p>The heart is full of blood, but the thick muscle cannot soak oxygen from its own chambers. It needs its own supply line, the <b>coronary arteries</b>.</p><p>These arteries fill mostly during <b>diastole</b>, when the muscle relaxes. As the heart works harder, it uses more oxygen. A fast heart rate also shortens diastole. With narrowed arteries, the muscle then gets too little oxygen and hurts.</p>",
      "bullets": [
       "The <b>left main coronary artery</b> splits into the <b>left anterior descending (LAD)</b> and the <b>circumflex</b>. Together they feed much of the left ventricle, so a left main blockage is very dangerous.",
-      "The <b>right coronary artery</b> gives off the <b>posterior descending artery</b>.",
-      "A blocked LAD damages the left ventricle. A weak left ventricle can back blood into the lungs."
+      "The <b>right coronary artery</b> gives off the <b>posterior descending artery</b>. It feeds the right ventricle, the bottom (inferior) wall of the left ventricle, and the back of the septum. In most people it also feeds the SA node, the heart’s pacemaker.",
+      "A blocked LAD damages the front (anterior) wall of the left ventricle. A weak left ventricle can back blood into the lungs.",
+      "<b>Chest pain with activity:</b> stop the activity first, stay with the client, and assess. At home, chest pressure that does not ease within minutes of rest means call 911. Do not drive."
      ],
      "example": "<b>At the bedside:</b> Mr. T, 58, has coronary artery disease. On a stress test his rate hits 150/min, and he feels chest tightness. Stop the test and report. At rest his rate drops to 84/min and the pain eases. Explain: \"Your heart's arteries fill between beats. A fast rate left less time to fill.\"",
      "check": {
@@ -378,7 +379,7 @@
     "Exam order: inspect, palpate, percuss, then auscultate. Palpate carotids one at a time.",
     "Erb's point is the 3rd ICS, left sternal border. The PMI and apical pulse are at the 5th ICS, left midclavicular line.",
     "S3 comes right after S2 (volume). It may be normal in children, young adults, and third-trimester pregnancy.",
-    "S4 comes right before S1 (stiff ventricle). It may be normal in children, well-conditioned athletes, and healthy older adults.",
+    "S4 comes right before S1 (stiff ventricle). It may be normal in well-conditioned athletes and healthy older adults, but not in a child.",
     "A murmur is turbulent flow. Innocent murmurs are common in newborns. New sound plus new symptoms needs follow-up."
    ],
    "keyTerms": [
@@ -452,7 +453,7 @@
      "heading": "Is a split S2 normal?",
      "keyIdea": "A split S2 that appears when breathing in and disappears when breathing out is normal.",
      "source": "Perfusion slide 6",
-     "body": "<p>The aortic and pulmonic valves usually close so close together that you hear one sound. When the client <b>breathes in</b>, more blood returns to the right heart. The right ventricle takes a split second longer to empty. The pulmonic valve closes a little after the aortic valve. You hear two quick sounds (\"lub-d-dub\"). On breathing out, it becomes one sound again.</p><p>Your slides say a split S2 is <b>normal</b> when it is caused by the <b>increase in intrathoracic (chest) pressure during inspiration</b>. Many physiology texts describe the chest pressure change differently. The key point is the same: a split that comes and goes with breathing is normal.</p>",
+     "body": "<p>The aortic and pulmonic valves usually close so close together that you hear one sound. When the client <b>breathes in</b>, more blood returns to the right heart. The right ventricle takes a split second longer to empty. The pulmonic valve closes a little after the aortic valve. You hear two quick sounds (\"lub-d-dub\"). On breathing out, it becomes one sound again.</p><p>Your slides say chest pressure rises during inspiration. It actually <b>falls</b>, and that is what pulls more blood into the right heart. The key point does not change: a split that <b>comes and goes with breathing</b> is normal.</p>",
      "bullets": [
       "Listen at the <b>pulmonic area</b> (2nd ICS, left sternal border).",
       "Use the <b>diaphragm</b> while the client breathes normally.",
@@ -528,7 +529,7 @@
      "heading": "What are S3 and S4?",
      "keyIdea": "S3 comes after S2 and means volume; S4 comes before S1 and means a stiff ventricle.",
      "source": "Perfusion slide 6",
-     "body": "<p>S3 and S4 are soft, <b>low</b> sounds during <b>diastole</b>, while the ventricles fill. They add a third beat, like a galloping horse. Listen with the <b>bell at the apex</b>.</p><p><b>S3 (ventricular gallop)</b> comes <em>right after S2</em>. Blood rushes into the ventricle. Rhythm: \"Ken-TUC-ky.\" It may be normal in <b>children, young adults, and third-trimester pregnancy</b>. In an adult with heart failure, it means <b>too much volume</b>.</p><p><b>S4 (atrial gallop)</b> comes <em>just before S1</em>. The atrium pushes blood into a <b>stiff ventricle</b>. Rhythm: \"TEN-nes-see.\" It may be normal in <b>children, well-conditioned athletes, and healthy older adults</b>.</p>",
+     "body": "<p>S3 and S4 are soft, <b>low</b> sounds during <b>diastole</b>, while the ventricles fill. They add a third beat, like a galloping horse. Listen with the <b>bell at the apex</b>.</p><p><b>S3 (ventricular gallop)</b> comes <em>right after S2</em>. Blood rushes into the ventricle. Rhythm: \"Ken-TUC-ky.\" It may be normal in <b>children, young adults, and third-trimester pregnancy</b>. In an adult with heart failure, it means <b>too much volume</b>.</p><p><b>S4 (atrial gallop)</b> comes <em>just before S1</em>. The atrium pushes blood into a <b>stiff ventricle</b>. Rhythm: \"TEN-nes-see.\" It may be normal in <b>well-conditioned adult athletes and healthy older adults</b>. It is not a normal finding in a child, even an athletic one. Report it.</p>",
      "table": {
       "caption": "S3 vs. S4",
       "headers": [
@@ -555,7 +556,7 @@
        [
         "May be normal in",
         "Children, young adults, third-trimester pregnancy",
-        "Children, well-conditioned athletes, healthy older adults"
+        "Well-conditioned adult athletes, healthy older adults; not children"
        ],
        [
         "Worrisome when",
@@ -574,10 +575,11 @@
      "example": "<b>Compare two clients:</b> Jenna, 26, is 35 weeks pregnant with an S3. BP 112/68, pulse 92 (usual 78), SpO₂ 99%, lungs clear. <b>Document it as expected.</b> Another client at 36 weeks has an S3, new orthopnea, crackles, and SpO₂ 91%. Now the S3 is <b>not</b> expected. Report it.",
      "bullets": [
       "<b>Expected:</b> S3 in a symptom-free child, young adult, or third-trimester pregnant client.",
-      "<b>Expected:</b> S4 in a symptom-free child, well-conditioned athlete, or healthy older adult.",
+      "<b>Expected:</b> S4 in a symptom-free, well-conditioned adult athlete or healthy older adult.",
       "<b>Follow-up:</b> a new S3 with crackles, orthopnea, weight gain, or JVD. This means fluid overload.",
       "<b>Follow-up:</b> an S3 or S4 with fainting, chest pain, or unusual shortness of breath, even in a \"may be normal\" group.",
-      "<b>Do not be lulled:</b> an S4 charted for 2 years does not make new chest pressure safe. Act on the new symptom."
+      "<b>Do not be lulled:</b> an S4 charted for 2 years does not make new chest pressure safe. Act on the new symptom.",
+      "<b>Follow-up:</b> any S4 in an infant or child, even without symptoms. <b>Course source:</b> slide 6 lists children among those who may have a normal S4. Current pediatric sources do not, so report it."
      ]
     },
     {
@@ -587,7 +589,7 @@
      "body": "<p>A <b>murmur</b> is a swishing or blowing sound. It comes from <b>disrupted blood flow</b> into the heart, between chambers, or out to the lungs or aorta. Smooth flow is quiet. Rough flow is noisy. It happens when a valve is narrowed or leaky.</p><p>In a healthy adult, expect <b>no murmurs</b>. <b>Newborns often have innocent murmurs</b> as their circulation adjusts after birth.</p>",
      "bullets": [
       "<b>Expected:</b> a soft murmur in a newborn who is pink, feeding well, and has a normal SpO₂. Document and monitor.",
-      "<b>Follow-up in an infant:</b> poor feeding, cyanosis (blue color), or low SpO₂.",
+      "<b>Follow-up in an infant:</b> poor feeding, sweating or tiring during feeds, cyanosis (blue color), or low SpO₂.",
       "<b>Follow-up in an adult:</b> a new loud murmur with dizziness, chest pain, or shortness of breath."
      ],
      "analogy": "A murmur is like a river. It is calm where the channel is wide and smooth. It rushes and roars where it squeezes through rocks or swirls backward.",
@@ -618,7 +620,7 @@
        ],
        [
         "Who may have an S4 normally",
-        "Children, well-conditioned athletes, and healthy older adults, if they have no symptoms."
+        "Well-conditioned adult athletes and healthy older adults, if they have no symptoms. Not children."
        ],
        [
         "Split S2 vs. abnormal sound",
@@ -712,7 +714,7 @@
     },
     {
      "q": "A 9-year-old soccer player has an S4 and normal vital signs. Expected or follow-up?",
-     "a": "Expected. Your slides list children among those in whom an S4 may be normal. Follow up if symptoms appear."
+     "a": "Follow-up. An S3 can be normal in a child, but an S4 is not. Report it, even though the child is athletic and feels well."
     },
     {
      "q": "Why is S1 loudest at the apex while S2 is loudest at the base?",
@@ -838,7 +840,7 @@
       "<b>Too fast also</b> shortens coronary filling and raises the heart's oxygen demand. Chest pain can follow.",
       "<b>Pulse deficit:</b> with a very fast irregular rate, some beats are too weak to reach the wrist. The apical rate is higher than the radial rate."
      ],
-     "example": "<b>At the bedside:</b> Mr. S is due for a heart-rate-slowing drug. Apical pulse is 46/min, BP 84/52 (usual 130/78), and he is dizzy sitting up. His low CO comes from a <b>slow rate</b>. <b>Hold the dose and notify the provider.</b> Follow any hold parameters on the order. Do not change the dose on your own."
+     "example": "<b>At the bedside:</b> Mr. S is due for a heart-rate-slowing drug. Apical pulse is 46/min, BP 84/52 (usual 130/78), and he is dizzy sitting up. His low CO comes from a <b>slow rate</b>. <b>Hold the dose and notify the provider.</b> Follow any hold parameters on the order. If the rate and BP are above the limits and the client feels well, give the dose. Do not change the dose on your own."
     },
     {
      "heading": "What is preload?",
@@ -869,7 +871,8 @@
      "bullets": [
       "<b>Too much preload</b> shows as crackles, JVD, weight gain, and a new S3.",
       "During an IV bolus, new crackles and shortness of breath mean <b>stop the fluid first</b>.",
-      "Late pregnancy: dizziness, pallor, and low BP when lying supine is <b>supine hypotensive syndrome</b>. Have her <b>lie on her side</b> or place a <b>pillow or wedge under her right hip</b>."
+      "Late pregnancy: dizziness, pallor, and low BP when lying supine is <b>supine hypotensive syndrome</b>. Have her <b>lie on her side</b> or place a <b>pillow or wedge under her right hip</b>.",
+      "<b>Bleeding you can see:</b> press firmly on the site first, then call for help. Stopping the loss protects preload. Watch for a fast pulse and a narrowing pulse pressure."
      ],
      "analogy": "Preload is like a rubber band. Stretch it a moderate amount and it snaps back hard. Overstretch it again and again and it goes slack. Barely stretch it and it has nothing to snap with."
     },
@@ -1395,7 +1398,7 @@
      "source": "Added: worked example based on Perfusion slides 12–13",
      "body": "<p>A 71-year-old client takes a diuretic and is admitted with weakness. The monitor shows new, frequent irregular beats. Her potassium is 3.0 mEq/L.</p>",
      "steps": [
-      "<b>Link the rhythm to the cell.</b> Potassium helps cells recharge. Low potassium makes cells fire at the wrong time.",
+      "<b>Link the rhythm to the cell.</b> Potassium helps cells recharge. Low potassium makes cells fire at the wrong time. Normal is 3.5 to 5.0 mEq/L; a level that is too high is dangerous too.",
       "<b>Find the cause.</b> Many diuretics make the body lose potassium.",
       "<b>Check the client.</b> Look for dizziness, low BP, chest pain, or confusion.",
       "<b>Act.</b> Report the potassium and the new rhythm promptly. Give replacement as prescribed.",
@@ -1562,7 +1565,7 @@
      "heading": "Step 3: What does the clotting cascade do?",
      "keyIdea": "Clotting factors switch each other on to make fibrin, which forms a strong, lasting clot.",
      "source": "Perfusion slide 17",
-     "body": "<p>The <b>coagulation cascade</b> is a chain reaction. Clotting factors are proteins in the plasma. Many are made in the liver. They switch each other on, one after another, like dominoes. The end result is <b>fibrin</b>. These long, sticky strands weave through the plug and trap red blood cells. This makes a <b>larger, stronger patch</b>: a true clot.</p><p><b>Anticoagulants</b> slow this cascade. They <b>prevent new clots and stop clots from growing</b>. They <b>do not dissolve</b> a clot that is already there. Clients call them \"blood thinners,\" but the blood is not thinner. The clotting chain is slowed.</p>",
+     "body": "<p>The <b>coagulation cascade</b> is a chain reaction. Clotting factors are proteins in the plasma. Many are made in the liver. They switch each other on, one after another, like dominoes. The end result is <b>fibrin</b>. These long, sticky strands weave through the plug and trap red blood cells. This makes a <b>larger, stronger patch</b>: a true clot. The chain can start two ways. The <b>extrinsic</b> path starts with tissue factor and factor VII from damaged tissue. The <b>intrinsic</b> path starts when blood touches exposed collagen inside the vessel. Both meet at <b>factor X</b>. Then <b>thrombin</b> turns fibrinogen into fibrin.</p><p><b>Anticoagulants</b> slow this cascade. They <b>prevent new clots and stop clots from growing</b>. They <b>do not dissolve</b> a clot that is already there. Clients call them \"blood thinners,\" but the blood is not thinner. The clotting chain is slowed.</p>",
      "analogy": "If the plug is tape, fibrin is a fiberglass wrap around the hose. It is stronger, bigger, and lasts until the hose is truly repaired.",
      "check": {
       "q": "A client asks if the anticoagulant will dissolve the clot in his leg. What is accurate?",
@@ -1622,6 +1625,18 @@
      }
     },
     {
+     "heading": "DIC: clotting and bleeding at once",
+     "keyIdea": "In DIC, tiny clots form all over the body and use up platelets and clotting factors, so the client then bleeds everywhere.",
+     "body": "<p><b>Disseminated intravascular coagulation (DIC)</b> is not a disease by itself. Another serious illness sets it off. The illness releases clotting signals into the blood. Tiny clots form in small vessels all over the body.</p><p>Those clots <b>use up platelets and clotting factors</b>. Little is left to seal new holes, so the client oozes and bleeds. The tiny clots also block blood flow, so organs such as the kidneys can fail.</p>",
+     "bullets": [
+      "<b>Triggers:</b> severe infection (sepsis), severe burns or trauma, some cancers such as acute promyelocytic leukemia, and birth problems such as placental abruption or amniotic fluid embolism.",
+      "<b>Signs:</b> oozing from IV sites and gums, tiny red skin dots (petechiae), large bruises, blood in the urine or stool.",
+      "<b>Labs:</b> low platelets, low fibrinogen, long PT and aPTT, high D-dimer.",
+      "<b>Act:</b> report new oozing from several sites right away. Expect treatment of the cause and blood products as prescribed. Limit needle sticks and hold pressure longer."
+     ],
+     "source": "NUR 111 final practice test, items 237 and 262; DIC summary added for the NCLEX"
+    },
+    {
      "heading": "Why do clots form in the legs?",
      "keyIdea": "Pooled blood clots more easily, so immobility and pregnancy both raise the risk of a leg vein clot.",
      "source": "Perfusion slides 38–39",
@@ -1630,7 +1645,8 @@
       "<b>Risk:</b> bed rest after surgery or stroke, long sitting, paralysis or weakness, and pregnancy.",
       "<b>Signs of a leg clot:</b> new swelling of one leg, warmth, redness, and calf pain or tenderness.",
       "<b>Never massage</b> that leg. A piece of clot could break off and travel to the lungs.",
-      "In pregnancy, a faster pulse is expected. A swollen, painful calf is not."
+      "In pregnancy, a faster pulse is expected. A swollen, painful calf is not.",
+      "<b>If a clot moves to the lungs:</b> sudden trouble breathing, chest pain, fast pulse, low oxygen, and anxiety. Raise the head of the bed, give oxygen, and call for help first."
      ],
      "analogy": "Moving blood is like a flowing river. It rarely freezes. Pooled blood is like a still pond on a cold night. It is much more likely to freeze into a clot."
     },
@@ -1641,7 +1657,7 @@
      "body": "<p>Nurses <b>promote circulation</b>. They are also responsible for <b>checking how compression devices are applied</b>. Compression stockings are a non-drug, collaborative therapy. Before applying any compression, assess the legs to be sure it is safe.</p>",
      "bullets": [
       "<b>Measure the legs</b> to pick the right size sleeve or stocking. The wrong size either fails or squeezes too hard.",
-      "<b>SCDs:</b> about <b>two fingers</b> should fit between sleeve and leg. Check that tubing is not kinked and the pump cycles.",
+      "<b>SCDs:</b> about <b>two fingers</b> should fit between sleeve and leg. Check that tubing is not kinked and the pump cycles. Numbness, tingling, or cool toes mean it is too tight: remove the sleeve first, then check circulation.",
       "<b>Stockings:</b> smooth, with no wrinkles. <b>Never roll the top down.</b> A rolled band acts like a tourniquet.",
       "<b>Remove devices on schedule</b> per policy to check skin, pulses, color, and warmth.",
       "<b>Do not compress</b> a leg with signs of a clot. Hold the device, limit movement of that leg, and notify the provider.",
@@ -1987,7 +2003,10 @@
       "<b>Mark distal pulses</b> before. If a pulse is found only by Doppler, mark it and recheck with Doppler.",
       "<b>Teach:</b> a warm, flushing feeling is common when the dye goes in.",
       "<b>After femoral access:</b> bed rest as ordered, <b>leg straight</b>, <b>HOB 30° or less</b>. Check the site and distal pulse, color, warmth, and feeling often. Encourage fluids and watch urine output.",
-      "<b>After radial access:</b> check the site, radial pulse, and hand color and warmth. No BP cuffs or blood draws on that arm."
+      "<b>After radial access:</b> check the site, radial pulse, and hand color and warmth. No BP cuffs or blood draws on that arm.",
+      "<b>If the groin bleeds</b> (it feels warm and wet, or swelling grows): press firmly just above the puncture site first. Keep the leg flat and call for help while you press.",
+      "<b>Kidneys after dye:</b> harm often shows 1 to 3 days later. Steady urine output and an unchanged creatinine mean the kidneys are safe. Good fluid intake alone does not prove it.",
+      "<b>Past reaction to contrast</b> (hives, trouble breathing): tell the provider before the test."
      ],
      "table": {
       "caption": "After a femoral cath: expected or follow-up?",
@@ -2014,7 +2033,7 @@
        ],
        [
         "Cool, pale foot, refill 5 seconds on that side",
-        "Follow-up: blood flow to the leg is reduced"
+        "Follow-up: blood flow to the leg is reduced. A lost pulse with a cold, numb foot is an emergency: notify the provider at once and do not raise the leg"
        ],
        [
         "Rising heart rate with a narrowing pulse pressure",

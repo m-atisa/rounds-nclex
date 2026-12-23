@@ -1,0 +1,131 @@
+[
+ {
+  "lesson": "m5/urinary-retention",
+  "find": "It is for a weak bladder with an open outlet, not a blockage.",
+  "replace": "It is for a weak bladder with an open outlet, not a blockage. Clients with asthma should not take it, because it can tighten the airways.",
+  "why": "Key contraindication was missing."
+ },
+ {
+  "lesson": "m5/urinary-retention",
+  "find": "Draining the urine relieves pain and protects the bladder and kidneys.",
+  "replace": "Draining the urine relieves pain and protects the bladder and kidneys. After a large volume drains, watch for low blood pressure and bloody urine.",
+  "why": "Monitoring after decompression was missing."
+ },
+ {
+  "id": "m5x-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x3-009",
+  "set": {
+   "difficulty": 2,
+   "options[0]": "New wheezing and a pulse of 50 beats/min",
+   "optionRationales[0]": "Correct. A cholinergic drug can tighten the airways and slow the heart, so these are adverse effects to report.",
+   "rationale": "Bethanechol is a cholinergic drug that stimulates the detrusor to contract, so it is used for retention when there is no blockage. Signs that it is working include larger voids, a small residual, a stronger stream, and a bladder that is not palpable after voiding. The same cholinergic action can tighten the airways, slow the pulse, and lower BP, so those findings are reported. Students sometimes flag the stronger stream as a change worth reporting, but it is the expected effect.",
+   "takeaway": "Better emptying means bethanechol is working; report wheezing, a slow pulse, or low BP.",
+   "hintContent": "Three options describe the drug doing its job; one describes harm outside the bladder.",
+   "hl": [
+    "Report wheezing, a slow pulse, low BP, or severe cramps."
+   ]
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options. Correct option rebuilt on labeled effects; key position unchanged."
+ },
+ {
+  "id": "m5x-024",
+  "set": {
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Acute vs. chronic: which kind is it?"
+   ],
+   "hl": [
+    "Bladder scan: a handheld ultrasound that estimates the volume.",
+    "Acute retention is a sudden, painful inability to void even though the bladder is full.",
+    "You hear dullness, the flat sound of fluid"
+   ]
+  },
+  "why": "Points to the scan, which is the answer."
+ },
+ {
+  "id": "m5x-025",
+  "set": {
+   "guide": [
+    "urinary-retention|Acute vs. chronic: which kind is it?"
+   ],
+   "hl": [
+    "Chronic retention means the client can urinate but can't fully empty.",
+    "Hard to start or keep the stream going",
+    "Weak flow",
+    "Frequency (small amounts often) and urgency after voiding"
+   ]
+  },
+  "why": "Highlight showed acute signs only."
+ },
+ {
+  "id": "m5x-028",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Common traps"
+   ],
+   "hl": [
+    "Look for a kinked or squeezed tube, or a bag that is not hanging below the bladder.",
+    "Check for kinks and bag position first."
+   ]
+  },
+  "why": "Points to the troubleshooting step; one-step item, so D2."
+ },
+ {
+  "id": "m5-x3-010",
+  "set": {
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Output, I&O, and the 24-hour urine",
+    "urinary-retention|Acute vs. chronic: which kind is it?"
+   ],
+   "hl": [
+    "A healthy bladder leaves very little, often under about 50 mL.",
+    "The concept slides give expected output as 0.5 mL/kg/hr",
+    "Frequency (small amounts often) and urgency after voiding"
+   ]
+  },
+  "why": "Adds the output rate needed to judge 450 mL."
+ },
+ {
+  "id": "m5-x3-014",
+  "set": {
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Common traps"
+   ],
+   "hl": [
+    "Palpate (feel) the lower belly. A full bladder feels firm, round, and distended.",
+    "High intake, little output, and a firm lower belly mean check the bladder first."
+   ]
+  },
+  "why": "Removes unrelated scan and case lines."
+ },
+ {
+  "lesson": "m5/urinary-retention",
+  "find": "It can raise liver and pancreatic enzyme levels, so report rising values.",
+  "replace": "Report wheezing, a slow pulse, low BP, or severe cramps.",
+  "why": "FDA bethanechol label lists these effects and does not list enzyme rises."
+ }
+]

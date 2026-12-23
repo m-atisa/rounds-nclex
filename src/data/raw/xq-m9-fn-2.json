@@ -189,13 +189,20 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Labs and cultures: read the white cells",
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "in septic shock, do not hold the antibiotic for a hard culture draw. Give it and tell the provider."
+   ]
   },
   {
    "id": "m9-cs-007",
    "topic": "infection-course",
    "type": "mcq",
-   "stem": "A client admitted with a productive cough and crackles in the right lower lobe has these results: WBC 15,900/mm³, neutrophils 82%, bands 12%, lymphocytes 10%, eosinophils 1%. How should the nurse interpret these findings?",
+   "stem": "A client admitted with a productive cough and crackles in the right lower lobe has these results: WBC 15,900/mm³, segmented neutrophils 74%, bands 12%, lymphocytes 10%, eosinophils 1%. How should the nurse interpret these findings?",
    "options": [
     "An acute bacterial infection, with immature neutrophils being released",
     "A viral infection, since infection of any kind raises the white cell count",
@@ -282,7 +289,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Spotting sepsis early, including atypical cues"
+   ],
+   "hl": [
+    "new confusion, fast breathing, low blood pressure",
+    "Systolic BP 100 or less, or MAP below 65"
+   ]
   },
   {
    "id": "m9-cs-010",
@@ -453,13 +467,19 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Labs and cultures: read the white cells"
+   ],
+   "hl": [
+    "One reading of 38.3°C (100.9°F) is an emergency: call now, cultures, antibiotics within 1 hour"
+   ]
   },
   {
    "id": "m9-cs-015",
    "topic": "infection-course",
    "type": "mcq",
-   "stem": "A 70-kg client with septic shock has received 2,100 mL of lactated Ringer’s over the past 2 hours. BP is now 84/46 (MAP 58), heart rate 118, and lungs are clear. Which prescription should the nurse anticipate and prepare first?",
+   "stem": "A 70-kg client with septic shock has received 2,100 mL of lactated Ringer’s over the past 2 hours. BP is now 84/45 (MAP 58), heart rate 118, and lungs are clear. Which prescription should the nurse anticipate and prepare first?",
    "options": [
     "A second 30 mL/kg crystalloid bolus given over 1 hour",
     "Dopamine infusion titrated to a systolic BP of 90 mm Hg",
@@ -484,7 +504,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "If MAP stays below 65, expect norepinephrine.",
+    "often 30 mL/kg within 3 hours"
+   ]
   },
   {
    "id": "m9-cs-016",
@@ -515,7 +542,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "mean stop the bolus, sit the client upright, give oxygen, and call the provider."
+   ]
   },
   {
    "id": "m9-cs-017",
@@ -546,7 +579,14 @@
    "focus": "Pathophysiology",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Labs and cultures: read the white cells",
+    "infection-course|Sepsis: when the response harms organs"
+   ],
+   "hl": [
+    "above 2 mmol/L suggests poor perfusion, even when BP looks fine. At 4 or more, risk is high."
+   ]
   },
   {
    "id": "m9-cs-018",
@@ -584,7 +624,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Good signs: MAP 65 or more, urine at least 0.5 mL/kg/hr, clear thinking, and falling lactate."
+   ]
   },
   {
    "id": "m9-cs-019",
@@ -649,7 +695,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Say the situation first: who, what changed, and “I am worried about sepsis.”"
+   ]
   },
   {
    "id": "m9-cs-021",
@@ -750,7 +802,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "infection-course|Cues of infection: local versus systemic"
+   ],
+   "hl": [
+    "Red streaks, fever, or chills mean it is spreading",
+    "Systemic cues include fever, chills, fatigue, and fast breathing and heart rate."
+   ]
   },
   {
    "id": "m9-cs-024",
@@ -812,7 +871,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Cues of infection: local versus systemic",
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Oxygen as ordered; watch fluid balance",
+    "Check SpO2 and vital signs; escalate"
+   ]
   },
   {
    "id": "m9-cs-026",
@@ -1076,7 +1143,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Complications, resistance, and prevention across the lifespan"
+   ],
+   "hl": [
+    "New pain, warmth, or fever, even months later, needs evaluation that day."
+   ]
   },
   {
    "id": "m9-cs-034",
@@ -1388,7 +1461,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-course|Spotting sepsis early, including atypical cues",
+    "infection-course|First-hour sepsis care: what the nurse does"
+   ],
+   "hl": [
+    "Urine output below 0.5 mL/kg/hr, mottled skin, or capillary refill over 3 seconds"
+   ]
   }
  ]
 }

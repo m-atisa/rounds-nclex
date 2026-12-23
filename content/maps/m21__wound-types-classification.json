@@ -1,0 +1,88 @@
+{
+ "center": "Wound types and first aid",
+ "note": "Four questions about any wound predict its infection risk, its healing, and your first action.",
+ "branches": [
+  {
+   "title": "Name the wound",
+   "link": "is described by",
+   "kind": "concept",
+   "points": [
+    "Intentional: made for therapy; unintentional: accident",
+    "Open: skin broken; closed: skin intact, such as a bruise",
+    "Always note size, place, drainage, and pain"
+   ]
+  },
+  {
+   "title": "How dirty is it?",
+   "link": "is classed by germs",
+   "kind": "cause",
+   "points": [
+    "Clean: no gut, urinary, genital, or airway tract entered",
+    "Clean-contaminated: controlled entry, no spill",
+    "Contaminated: fresh accident, spill, or sterile break",
+    "Dirty or infected: pus or dead tissue; highest risk"
+   ]
+  },
+  {
+   "title": "How deep is it?",
+   "link": "heals according to depth",
+   "kind": "concept",
+   "points": [
+    "Partial-thickness: into the dermis; same skin regrows, little scar",
+    "Full-thickness: all layers lost; fills with scar",
+    "Deeper means slower healing and more infection"
+   ]
+  },
+  {
+   "title": "Fresh bleeding wound",
+   "link": "first needs",
+   "kind": "action",
+   "points": [
+    "Gloves, firm direct pressure, then raise the part",
+    "Soaked gauze: add more on top, never remove",
+    "Bleeding stopped: rinse with saline, cover, wrapped ice",
+    "Heavy limb bleeding despite pressure: tourniquet"
+   ]
+  },
+  {
+   "title": "Watch the healing wound",
+   "link": "is rechecked for",
+   "kind": "sign",
+   "points": [
+    "Thin pink drainage early is expected",
+    "Pain should fade; rising pain is a warning",
+    "Pus, odor, spreading redness, fever: report infection",
+    "Culture first, then the antibiotic promptly"
+   ]
+  },
+  {
+   "title": "Shock and hidden bleeding",
+   "link": "can lead to",
+   "kind": "danger",
+   "points": [
+    "Fast weak pulse, cool clammy skin, low pressure, restless",
+    "Lay flat, keep pressure on, call for help",
+    "Bruise tense, hard, growing on a blood thinner",
+    "Improving: pulse down, pressure and urine up, calmer"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 4,
+   "label": "More germs at the start means more infection later"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Uncontrolled bleeding leads to shock"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Full-thickness wounds need the closest watch"
+  }
+ ],
+ "nclex": "Stop the bleeding before you clean, cover, or assess the wound further. Blood loss kills in minutes; infection takes hours to days."
+}

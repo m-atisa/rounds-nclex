@@ -383,7 +383,13 @@
    "rationale": "Change ounces to a fraction of a pound first (8 oz ÷ 16 = 0.5 lb), then divide the total by 2.2. 7.5 ÷ 2.2 = 3.409, which rounds to 3.4 kg. Writing 7 lb 8 oz as “7.8 lb” is a classic error: ounces are sixteenths, not tenths.",
    "takeaway": "Ounces are sixteenths of a pound: convert them before dividing by 2.2.",
    "hintContent": "1 lb = 16 oz; 1 kg = 2.2 lb.",
-   "hintStrategy": "Do the conversion in two steps: ounces → pounds, then pounds → kilograms."
+   "hintStrategy": "Do the conversion in two steps: ounces → pounds, then pounds → kilograms.",
+   "guide": [
+    "dc-basics|Pounds to kilograms"
+   ],
+   "hl": [
+    "For a newborn, change ounces to pounds first: 16 oz of weight = 1 lb."
+   ]
   },
   {
    "id": "dc-basics-007",
@@ -613,7 +619,13 @@
    "rationale": "Divide the volume by the hours (35 mL/hr), then by the weight (0.5 mL/kg/hr). An adult output of about 0.5 mL/kg/hr is the lower limit of acceptable; anything less over several hours suggests oliguria and should be reported.",
    "takeaway": "Urine output (mL/kg/hr) = mL ÷ hours ÷ kg. Below 0.5 mL/kg/hr is a red flag in adults.",
    "hintContent": "Find mL per hour, then divide by kg.",
-   "hintStrategy": "Do one unit at a time: volume per hour first, then per kilogram."
+   "hintStrategy": "Do one unit at a time: volume per hour first, then per kilogram.",
+   "guide": [
+    "dc-basics|Household measures and intake and output"
+   ],
+   "hl": [
+    "By weight, that is about 0.5 mL/kg/hr: divide the mL by the hours, then by the kg."
+   ]
   },
   {
    "id": "dc-basics-017",
@@ -637,7 +649,13 @@
    "rationale": "Military (24-hour) time removes a.m./p.m. confusion. Add 12 to afternoon and evening hours; the hour after midnight is 00, so 12:30 a.m. is 0030. 2:45 p.m. is 1445.",
    "takeaway": "p.m. hours: add 12. Midnight hour: 00. Always four digits.",
    "hintContent": "Afternoon and evening: hour + 12. 12 a.m. = 00.",
-   "hintStrategy": "Write four digits: two for hours, two for minutes."
+   "hintStrategy": "Write four digits: two for hours, two for minutes.",
+   "guide": [
+    "dc-basics|The 24-hour clock"
+   ],
+   "hl": [
+    "For afternoon and evening, add 12 to the hour."
+   ]
   },
   {
    "id": "dc-basics-018",
@@ -661,7 +679,13 @@
    "rationale": "Military (24-hour) time removes a.m./p.m. confusion. Add 12 to afternoon and evening hours; the hour after midnight is 00, so 12:30 a.m. is 0030. 7:15 p.m. is 1915.",
    "takeaway": "p.m. hours: add 12. Midnight hour: 00. Always four digits.",
    "hintContent": "Afternoon and evening: hour + 12. 12 a.m. = 00.",
-   "hintStrategy": "Write four digits: two for hours, two for minutes."
+   "hintStrategy": "Write four digits: two for hours, two for minutes.",
+   "guide": [
+    "dc-basics|The 24-hour clock"
+   ],
+   "hl": [
+    "For afternoon and evening, add 12 to the hour."
+   ]
   },
   {
    "id": "dc-basics-019",
@@ -685,7 +709,13 @@
    "rationale": "Military (24-hour) time removes a.m./p.m. confusion. Add 12 to afternoon and evening hours; the hour after midnight is 00, so 12:30 a.m. is 0030. 12:30 a.m. is 0030.",
    "takeaway": "p.m. hours: add 12. Midnight hour: 00. Always four digits.",
    "hintContent": "Afternoon and evening: hour + 12. 12 a.m. = 00.",
-   "hintStrategy": "Write four digits: two for hours, two for minutes."
+   "hintStrategy": "Write four digits: two for hours, two for minutes.",
+   "guide": [
+    "dc-basics|The 24-hour clock"
+   ],
+   "hl": [
+    "12:30 AM is 0030, not 1230."
+   ]
   },
   {
    "id": "dc-basics-020",
@@ -745,7 +775,13 @@
    "rationale": "Write “units” in full. A handwritten U can look like 0, turning 10 U into 100 units. Trailing zeros are also forbidden for the same tenfold-error reason.",
    "takeaway": "Never abbreviate units as U or IU; write “units.”",
    "hintContent": "Think about how each letter or digit could be misread.",
-   "hintStrategy": "Look for error-prone abbreviations: U, IU, trailing zeros, and missing leading zeros."
+   "hintStrategy": "Look for error-prone abbreviations: U, IU, trailing zeros, and missing leading zeros.",
+   "guide": [
+    "dc-basics|Safe notation: zeros, units, and abbreviations"
+   ],
+   "hl": [
+    "The letter U can look like a 0 or a 4, so 4U can be read as 40 units."
+   ]
   },
   {
    "id": "dc-basics-022",
@@ -794,7 +830,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 50 mg ÷ 25 mg × 1 tablet = 2 tablets."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 50 ÷ 25 × 1 = 2 tablets. Check the apical pulse and blood pressure before giving a beta blocker.",
+   "rationale": "Use Desired ÷ Have × Quantity: 50 ÷ 25 × 1 = 2 tablets. Check the apical pulse and blood pressure before giving a beta blocker.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -839,7 +875,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 40 mg ÷ 20 mg × 1 tablet = 2 tablets."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 40 ÷ 20 × 1 = 2 tablets. Check potassium and blood pressure before giving a loop diuretic.",
+   "rationale": "Use Desired ÷ Have × Quantity: 40 ÷ 20 × 1 = 2 tablets. Check potassium and blood pressure before giving a loop diuretic.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -861,10 +897,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 0.25 mg ÷ 0.125 mg × 1 tablet = 2 tablets."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 0.25 ÷ 0.125 × 1 = 2 tablets. Take an apical pulse for 1 full minute before giving digoxin.",
+   "rationale": "Use Desired ÷ Have × Quantity: 0.25 ÷ 0.125 × 1 = 2 tablets. Take an apical pulse for 1 full minute before giving digoxin.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Desired over have: the core formula"
+   ],
+   "hl": [
+    "It reads: (Desired ÷ Have) × Quantity.",
+    "Desired over have: (40 mg ÷ 20 mg) × 1 tablet = 2 tablets."
+   ]
   },
   {
    "id": "dc-oral-005",
@@ -883,7 +926,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 5 mg ÷ 10 mg × 1 tablet = 0.5 tablet."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 5 ÷ 10 × 1 = 0.5 tablet. Split only scored tablets, and never split extended-release or enteric-coated tablets.",
+   "rationale": "Use Desired ÷ Have × Quantity: 5 ÷ 10 × 1 = 0.5 tablet. Split only scored tablets, and never split extended-release or enteric-coated tablets.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -905,7 +948,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 650 mg ÷ 325 mg × 1 tablet = 2 tablets."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 650 ÷ 325 × 1 = 2 tablets. Track the total from all sources; adult maximum is usually 4 g per day or less.",
+   "rationale": "Use Desired ÷ Have × Quantity: 650 ÷ 325 × 1 = 2 tablets. Track the total from all sources; adult maximum is usually 4 g per day or less.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -927,7 +970,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 12.5 mg ÷ 25 mg × 1 tablet = 0.5 tablet."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 12.5 ÷ 25 × 1 = 0.5 tablet. Check the apical pulse and blood pressure before giving a beta blocker.",
+   "rationale": "Use Desired ÷ Have × Quantity: 12.5 ÷ 25 × 1 = 0.5 tablet. Check the apical pulse and blood pressure before giving a beta blocker.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -949,7 +992,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 12.5 mg ÷ 6.25 mg × 1 tablet = 2 tablets."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 12.5 ÷ 6.25 × 1 = 2 tablets.",
+   "rationale": "Use Desired ÷ Have × Quantity: 12.5 ÷ 6.25 × 1 = 2 tablets.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -975,7 +1018,15 @@
    "rationale": "The order (mg) and the supply (mcg) use different units, so convert first: 0.075 mg = 75 mcg. Then Desired ÷ Have × Quantity: 75 ÷ 25 × 1 = 3 tablets. Three tablets is at the upper end of a reasonable count; call the pharmacy for a single 75-mcg tablet if one is stocked.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Convert first when the units do not match",
+    "dc-oral|Too many tablets is a red flag"
+   ],
+   "hl": [
+    "Convert: 0.1 mg × 1,000 = 100 mcg.",
+    "Most oral doses need one or two tablets."
+   ]
   },
   {
    "id": "dc-oral-010",
@@ -998,7 +1049,13 @@
    "rationale": "The order (g) and the supply (mg) use different units, so convert first: 0.5 g = 500 mg. Then Desired ÷ Have × Quantity: 500 ÷ 250 × 1 = 2 capsules.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Convert first when the units do not match"
+   ],
+   "hl": [
+    "Convert: 0.5 g × 1,000 = 500 mg."
+   ]
   },
   {
    "id": "dc-oral-011",
@@ -1017,7 +1074,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 40 mEq ÷ 20 mEq × 15 mL = 30 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 40 ÷ 20 × 15 = 30 mL. Dilute oral potassium in juice or water to reduce GI irritation.",
+   "rationale": "Use Desired ÷ Have × Quantity: 40 ÷ 20 × 15 = 30 mL. Dilute oral potassium in juice or water to reduce GI irritation.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1039,7 +1096,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 500 mg ÷ 250 mg × 5 mL = 10 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 500 ÷ 250 × 5 = 10 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 500 ÷ 250 × 5 = 10 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1062,7 +1119,7 @@
     "Desired ÷ Have × Quantity: 300 mg ÷ 400 mg × 5 mL = 3.75 mL.",
     "Round as instructed: <b>3.8 mL</b>."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 300 ÷ 400 × 5 = 3.75 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 300 ÷ 400 × 5 = 3.75 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1084,7 +1141,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 375 mg ÷ 250 mg × 5 mL = 7.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 375 ÷ 250 × 5 = 7.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 375 ÷ 250 × 5 = 7.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1106,10 +1163,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 20 g ÷ 10 g × 15 mL = 30 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 20 ÷ 10 × 15 = 30 mL. The goal is 2–3 soft stools a day and a falling ammonia level.",
+   "rationale": "Use Desired ÷ Have × Quantity: 20 ÷ 10 × 15 = 30 mL. The goal is 2–3 soft stools a day and a falling ammonia level.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
   },
   {
    "id": "dc-oral-016",
@@ -1128,10 +1192,19 @@
    "steps": [
     "Desired ÷ Have × Quantity: 100 mg ÷ 125 mg × 5 mL = 4 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 100 ÷ 125 × 5 = 4 mL. Shake phenytoin suspension well, and hold tube feeding around the dose per policy.",
+   "rationale": "Use Desired ÷ Have × Quantity: 100 ÷ 125 × 5 = 4 mL. Shake phenytoin suspension well, and hold tube feeding around the dose per policy.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL",
+    "dc-oral|Measuring liquids: oral syringes, not spoons"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL.",
+    "Shake suspensions well."
+   ]
   },
   {
    "id": "dc-oral-017",
@@ -1150,10 +1223,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 0.125 mg ÷ 0.05 mg × 1 mL = 2.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 0.125 ÷ 0.05 × 1 = 2.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 0.125 ÷ 0.05 × 1 = 2.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
   },
   {
    "id": "dc-oral-018",
@@ -1172,10 +1252,18 @@
    "steps": [
     "Desired ÷ Have × Quantity: 240 mg ÷ 160 mg × 5 mL = 7.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 240 ÷ 160 × 5 = 7.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 240 ÷ 160 × 5 = 7.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Measuring liquids: oral syringes, not spoons",
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "Volume: (150 ÷ 160) × 5 mL = 4.6875 mL.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
   },
   {
    "id": "dc-oral-019",
@@ -1194,10 +1282,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 8 mg ÷ 4 mg × 5 mL = 10 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 8 ÷ 4 × 5 = 10 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 8 ÷ 4 × 5 = 10 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
   },
   {
    "id": "dc-oral-020",
@@ -1216,10 +1311,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 12 mg ÷ 15 mg × 5 mL = 4 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 12 ÷ 15 × 5 = 4 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 12 ÷ 15 × 5 = 4 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
   },
   {
    "id": "dc-oral-021",
@@ -1238,16 +1340,23 @@
    "steps": [
     "Desired ÷ Have × Quantity: 30 mg ÷ 10 mg × 1 mL = 3 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 30 ÷ 10 × 1 = 3 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 30 ÷ 10 × 1 = 3 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
   },
   {
    "id": "dc-oral-022",
    "topic": "dc-oral",
    "ref": "Dosage Calculation · Oral Doses: Tablets & Liquids",
-   "difficulty": 2,
+   "difficulty": 1,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -1260,10 +1369,18 @@
    "steps": [
     "Desired ÷ Have × Quantity: 5 mg ÷ 20 mg × 1 mL = 0.25 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 5 ÷ 20 × 1 = 0.25 mL. Concentrated morphine is high-alert: use the calibrated dropper or an oral syringe and double-check the strength, because mL-for-mg mix-ups cause deaths.",
+   "rationale": "Use Desired ÷ Have × Quantity: 5 ÷ 20 × 1 = 0.25 mL. Concentrated morphine is high-alert: use the calibrated dropper or an oral syringe and double-check the strength, because mL-for-mg mix-ups cause deaths.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Measuring liquids: oral syringes, not spoons",
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "Concentrated oral morphine (20 mg/mL) is high-alert.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
   },
   {
    "id": "dc-oral-023",
@@ -1282,10 +1399,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 750 mg ÷ 100 mg × 1 mL = 7.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 750 ÷ 100 × 1 = 7.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 750 ÷ 100 × 1 = 7.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL."
+   ]
   },
   {
    "id": "dc-oral-024",
@@ -1304,10 +1428,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 7.5 mg ÷ 5 mg × 5 mL = 7.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 7.5 ÷ 5 × 5 = 7.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 7.5 ÷ 5 × 5 = 7.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Oral liquids labeled in mg per 5 mL"
+   ],
+   "hl": [
+    "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
+    "In the formula, Have is 250 mg and Quantity is 5 mL."
+   ]
   },
   {
    "id": "dc-oral-025",
@@ -1330,13 +1461,20 @@
    "rationale": "Find the tablets per dose first (2), then multiply by the number of doses per day (twice daily = 2): 4 tablets a day. Reading “per day” versus “per dose” carefully is the key step in many NCLEX calculation items.",
    "takeaway": "Per dose first, then × doses per day.",
    "hintContent": "Tablets per dose × number of doses per day.",
-   "hintStrategy": "Underline whether the question asks per dose or per day."
+   "hintStrategy": "Underline whether the question asks per dose or per day.",
+   "guide": [
+    "dc-oral|Desired over have: the core formula"
+   ],
+   "hl": [
+    "Reread whether the question wants one dose or the day’s total.",
+    "For the day, multiply one dose by the doses per day."
+   ]
   },
   {
    "id": "dc-oral-026",
    "topic": "dc-oral",
    "ref": "Dosage Calculation · Oral Doses: Tablets & Liquids",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
@@ -1390,7 +1528,14 @@
    "rationale": "Liquid doses at home should be measured in mL with an oral syringe or marked dosing cup. Household spoons are inaccurate, and mixing a dose into a full bottle risks an incomplete dose.",
    "takeaway": "Teach families to dose liquids in mL with an oral syringe.",
    "hintContent": "Which device gives an exact 7.5 mL?",
-   "hintStrategy": "For “teaching was effective,” pick the statement that is accurate and safe."
+   "hintStrategy": "For “teaching was effective,” pick the statement that is accurate and safe.",
+   "guide": [
+    "dc-oral|Measuring liquids: oral syringes, not spoons"
+   ],
+   "hl": [
+    "Teach families to use the oral syringe or dosing cup that comes with the drug.",
+    "Do not mix the dose into a full bottle, because the baby may not finish it."
+   ]
   },
   {
    "id": "dc-inj-001",
@@ -1409,7 +1554,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 4 mg ÷ 10 mg × 1 mL = 0.4 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 4 ÷ 10 × 1 = 0.4 mL. Volumes under 1 mL are drawn up in a 1-mL syringe and rounded to the hundredth.",
+   "rationale": "Use Desired ÷ Have × Quantity: 4 ÷ 10 × 1 = 0.4 mL. Volumes under 1 mL are drawn up in a 1-mL syringe and rounded to the hundredth.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1431,7 +1576,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 0.5 mg ÷ 2 mg × 1 mL = 0.25 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 0.5 ÷ 2 × 1 = 0.25 mL. Hydromorphone is about 5 to 7 times as potent as morphine; it is high-alert.",
+   "rationale": "Use Desired ÷ Have × Quantity: 0.5 ÷ 2 × 1 = 0.25 mL. Hydromorphone is about 5 to 7 times as potent as morphine; it is high-alert.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1453,7 +1598,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 15 mg ÷ 30 mg × 1 mL = 0.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 15 ÷ 30 × 1 = 0.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 15 ÷ 30 × 1 = 0.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1475,10 +1620,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 40 mg ÷ 10 mg × 1 mL = 4 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 40 ÷ 10 × 1 = 4 mL. Push IV furosemide slowly (about 20 mg/min or slower) to avoid ototoxicity.",
+   "rationale": "Use Desired ÷ Have × Quantity: 40 ÷ 10 × 1 = 4 mL. Push IV furosemide slowly (about 20 mg/min or slower) to avoid ototoxicity.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
   },
   {
    "id": "dc-inj-005",
@@ -1497,16 +1649,24 @@
    "steps": [
     "Desired ÷ Have × Quantity: 12.5 mg ÷ 25 mg × 1 mL = 0.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 12.5 ÷ 25 × 1 = 0.5 mL. Deep IM is the preferred route; IV promethazine can cause severe tissue injury.",
+   "rationale": "Use Desired ÷ Have × Quantity: 12.5 ÷ 25 × 1 = 0.5 mL. Deep IM is the preferred route; IV promethazine can cause severe tissue injury.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial",
+    "dc-injectable|Choosing the syringe and rounding to it"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(15 ÷ 30) × 1 mL = 0.5 mL."
+   ]
   },
   {
    "id": "dc-inj-006",
    "topic": "dc-injectable",
    "ref": "Dosage Calculation · Injections, Insulin & Reconstitution",
-   "difficulty": 2,
+   "difficulty": 1,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -1519,7 +1679,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 0.1 mg ÷ 0.4 mg × 1 mL = 0.25 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 0.1 ÷ 0.4 × 1 = 0.25 mL. Small, repeated naloxone doses reverse respiratory depression without causing sudden severe pain and withdrawal.",
+   "rationale": "Use Desired ÷ Have × Quantity: 0.1 ÷ 0.4 × 1 = 0.25 mL. Small, repeated naloxone doses reverse respiratory depression without causing sudden severe pain and withdrawal.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1541,10 +1701,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 1 mg ÷ 0.1 mg × 1 mL = 10 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 1 ÷ 0.1 × 1 = 10 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 1 ÷ 0.1 × 1 = 10 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
   },
   {
    "id": "dc-inj-008",
@@ -1567,7 +1734,15 @@
    "rationale": "The order (mg) and the supply (mcg) use different units, so convert first: 1 mg = 1,000 mcg. Then Desired ÷ Have × Quantity: 1,000 ÷ 1,000 × 1 = 1 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-oral|Convert first when the units do not match",
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "Convert: 0.1 mg × 1,000 = 100 mcg.",
+    "In the formula, Have is the amount per mL and Quantity is 1 mL."
+   ]
   },
   {
    "id": "dc-inj-009",
@@ -1586,10 +1761,18 @@
    "steps": [
     "Desired ÷ Have × Quantity: 2 mg ÷ 5 mg × 1 mL = 0.4 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 2 ÷ 5 × 1 = 0.4 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 2 ÷ 5 × 1 = 0.4 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial",
+    "dc-injectable|Choosing the syringe and rounding to it"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(15 ÷ 30) × 1 mL = 0.5 mL."
+   ]
   },
   {
    "id": "dc-inj-010",
@@ -1608,10 +1791,18 @@
    "steps": [
     "Desired ÷ Have × Quantity: 25 mg ÷ 50 mg × 1 mL = 0.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 25 ÷ 50 × 1 = 0.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 25 ÷ 50 × 1 = 0.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial",
+    "dc-injectable|Choosing the syringe and rounding to it"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(15 ÷ 30) × 1 mL = 0.5 mL."
+   ]
   },
   {
    "id": "dc-inj-011",
@@ -1630,10 +1821,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 0.3 mg ÷ 1 mg × 1 mL = 0.3 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 0.3 ÷ 1 × 1 = 0.3 mL. The 1 mg/mL strength is for IM use; IV epinephrine uses a far more dilute solution.",
+   "rationale": "Use Desired ÷ Have × Quantity: 0.3 ÷ 1 × 1 = 0.3 mL. The 1 mg/mL strength is for IM use; IV epinephrine uses a far more dilute solution.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "Epinephrine 1 mg/mL is for IM use."
+   ]
   },
   {
    "id": "dc-inj-012",
@@ -1652,7 +1850,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 5,000 units ÷ 10,000 units × 1 mL = 0.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 5,000 ÷ 10,000 × 1 = 0.5 mL. Heparin vials come in many strengths; read the label every time.",
+   "rationale": "Use Desired ÷ Have × Quantity: 5,000 ÷ 10,000 × 1 = 0.5 mL. Heparin vials come in many strengths; read the label every time.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1674,7 +1872,7 @@
    "steps": [
     "Desired ÷ Have × Quantity: 7,500 units ÷ 10,000 units × 1 mL = 0.75 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 7,500 ÷ 10,000 × 1 = 0.75 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 7,500 ÷ 10,000 × 1 = 0.75 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
    "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
@@ -1697,10 +1895,16 @@
     "Desired ÷ Have × Quantity: 80 mg ÷ 125 mg × 2 mL = 1.28 mL.",
     "Round as instructed: <b>1.3 mL</b>."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 80 ÷ 125 × 2 = 1.28 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 80 ÷ 125 × 2 = 1.28 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "If the label reads 125 mg/2 mL, Have is 125 mg and Quantity is 2 mL."
+   ]
   },
   {
    "id": "dc-inj-015",
@@ -1719,10 +1923,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 10 mg ÷ 4 mg × 1 mL = 2.5 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 10 ÷ 4 × 1 = 2.5 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 10 ÷ 4 × 1 = 2.5 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
   },
   {
    "id": "dc-inj-016",
@@ -1741,10 +1952,17 @@
    "steps": [
     "Desired ÷ Have × Quantity: 4 mg ÷ 2 mg × 1 mL = 2 mL."
    ],
-   "rationale": "Then Desired ÷ Have × Quantity: 4 ÷ 2 × 1 = 2 mL.",
+   "rationale": "Use Desired ÷ Have × Quantity: 4 ÷ 2 × 1 = 2 mL.",
    "takeaway": "Desired ÷ Have × Quantity, with both doses in the same unit.",
    "hintContent": "Desired ÷ Have × Quantity. Put the order and the supply in the same unit before you divide.",
-   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?"
+   "hintStrategy": "Write the units in every step and cancel them. Then ask: is this a sensible amount (usually ½–3 tablets, or a few mL)?",
+   "guide": [
+    "dc-injectable|Calculating mL from a vial"
+   ],
+   "hl": [
+    "In the formula, Have is the amount per mL and Quantity is 1 mL.",
+    "(30 ÷ 10) × 1 mL = 3 mL."
+   ]
   },
   {
    "id": "dc-inj-017",
@@ -1838,7 +2056,14 @@
    "rationale": "After reconstitution, calculate with the concentration printed on the label (250 mg/mL). The powder adds volume, so the diluent amount (1.8 mL) is not the final volume and should not be used as the “quantity.” 500 ÷ 250 = 2 mL. These are single-dose vials: use the dose needed and discard the rest. (If you reconstitute a true multi-dose vial, label it with the date, time, concentration, and your initials.)",
    "takeaway": "Reconstitution: follow the label, then use the resulting concentration (mg/mL) in Desired ÷ Have.",
    "hintContent": "Use the mg/mL concentration that the label gives after mixing.",
-   "hintStrategy": "The diluent volume is a distractor. The concentration is what you divide by."
+   "hintStrategy": "The diluent volume is a distractor. The concentration is what you divide by.",
+   "guide": [
+    "dc-injectable|Reconstitution: read the label, then label the vial"
+   ],
+   "hl": [
+    "Use the label’s number.",
+    "The powder takes up space once it dissolves."
+   ]
   },
   {
    "id": "dc-inj-021",
@@ -1861,7 +2086,14 @@
    "rationale": "After reconstitution, calculate with the concentration printed on the label (50 mg/mL). The powder adds volume, so the diluent amount (20 mL) is not the final volume and should not be used as the “quantity.” 750 ÷ 50 = 15 mL. These are single-dose vials: use the dose needed and discard the rest. (If you reconstitute a true multi-dose vial, label it with the date, time, concentration, and your initials.)",
    "takeaway": "Reconstitution: follow the label, then use the resulting concentration (mg/mL) in Desired ÷ Have.",
    "hintContent": "Use the mg/mL concentration that the label gives after mixing.",
-   "hintStrategy": "The diluent volume is a distractor. The concentration is what you divide by."
+   "hintStrategy": "The diluent volume is a distractor. The concentration is what you divide by.",
+   "guide": [
+    "dc-injectable|Reconstitution: read the label, then label the vial"
+   ],
+   "hl": [
+    "Use the label’s number.",
+    "The powder takes up space once it dissolves."
+   ]
   },
   {
    "id": "dc-inj-022",
@@ -1953,13 +2185,20 @@
    "rationale": "Add the two doses: 6 + 14 = 20 units. Draw up regular (clear) insulin first and NPH (cloudy) second so that NPH does not contaminate the regular vial. The syringe reading after the second insulin should be the total.",
    "takeaway": "Mixing insulins: clear before cloudy; the final syringe reading is the total dose.",
    "hintContent": "Add the two doses.",
-   "hintStrategy": "Know the order for mixing: clear (regular) before cloudy (NPH)."
+   "hintStrategy": "Know the order for mixing: clear (regular) before cloudy (NPH).",
+   "guide": [
+    "dc-injectable|Insulin: units and the U-100 syringe"
+   ],
+   "hl": [
+    "Draw up regular first, then NPH.",
+    "The syringe should read the total of both doses: 10 units of regular plus 20 units of NPH reads 30 units."
+   ]
   },
   {
    "id": "dc-inj-026",
    "topic": "dc-injectable",
    "ref": "Dosage Calculation · Injections, Insulin & Reconstitution",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
@@ -2043,7 +2282,14 @@
    "rationale": "When mixing, inject air into the NPH vial (without drawing), then into the regular vial, then withdraw regular first and NPH second. Roll NPH gently; do not shake.",
    "takeaway": "Clear before cloudy. Roll NPH; do not shake.",
    "hintContent": "Which vial should stay free of the other insulin?",
-   "hintStrategy": "Recall the mnemonic “clear before cloudy.”"
+   "hintStrategy": "Recall the mnemonic “clear before cloudy.”",
+   "guide": [
+    "dc-injectable|Insulin: units and the U-100 syringe"
+   ],
+   "hl": [
+    "Draw up regular first, then NPH.",
+    "Roll NPH gently; never shake it."
+   ]
   },
   {
    "id": "dc-wt-001",
@@ -2065,7 +2311,14 @@
    "rationale": "Dose: 15 mg/kg × 18 kg = 270 mg. Do not exceed 75 mg/kg/day (and no more than 4,000 mg/day) from all sources.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed.",
+    "Dose: 15 × 10 = 150 mg."
+   ]
   },
   {
    "id": "dc-wt-002",
@@ -2089,13 +2342,21 @@
    "rationale": "Dose: 15 mg/kg × 18 kg = 270 mg. Volume: 270 mg ÷ 160 mg × 5 mL = 8.4375 mL.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed.",
+    "Dose: 15 × 10 = 150 mg.",
+    "Volume: 150 ÷ 160 × 5 = 4.6875 mL."
+   ]
   },
   {
    "id": "dc-wt-003",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 2,
+   "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -2113,7 +2374,16 @@
    "rationale": "Weight: 22 lb ÷ 2.2 = 10 kg. Dose: 10 mg/kg × 10 kg = 100 mg. Volume: 100 mg ÷ 100 mg × 5 mL = 5 mL. Give ibuprofen with food or milk to protect the stomach.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen",
+    "dc-weight|Pounds to kilograms, done right"
+   ],
+   "hl": [
+    "Ibuprofen is dosed at 10 mg/kg every 6–8 hours as needed, up to 40 mg/kg/day.",
+    "Dose: 10 × 15 = 150 mg.",
+    "Volume: 150 ÷ 100 × 5 = 7.5 mL."
+   ]
   },
   {
    "id": "dc-wt-004",
@@ -2180,7 +2450,14 @@
    "rationale": "Daily dose: 50 mg/kg/day × 20 kg = 1,000 mg/day. Divided into 4 doses: 1,000 ÷ 4 = 250 mg per dose.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "A per-dose order is given each time; a per-day order is the 24-hour total, which you divide by the number of doses.",
+    "Every 6 hours gives 4."
+   ]
   },
   {
    "id": "dc-wt-007",
@@ -2204,7 +2481,14 @@
    "rationale": "Dose: 1.5 mg/kg × 70 kg = 105 mg. Volume: 105 mg ÷ 40 mg × 1 mL = 2.625 mL. Monitor peak and trough levels, creatinine, and hearing with aminoglycosides.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
   },
   {
    "id": "dc-wt-008",
@@ -2226,13 +2510,19 @@
    "rationale": "Dose: 15 mg/kg × 82 kg = 1,230 mg. Many facilities have pharmacy round vancomycin doses and adjust them by trough or AUC levels.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ]
   },
   {
    "id": "dc-wt-009",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -2249,13 +2539,21 @@
    "rationale": "Weight: 176 lb ÷ 2.2 = 80 kg. Dose: 1 mg/kg × 80 kg = 80 mg.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Pounds to kilograms, done right",
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "So you divide pounds by 2.2.",
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ]
   },
   {
    "id": "dc-wt-010",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -2272,7 +2570,15 @@
    "rationale": "Dose: 1.5 mg/kg × 70 kg = 105 mg. Volume: 105 mg ÷ 120 mg × 0.8 mL = 0.7 mL. Expel the excess from the prefilled syringe before injecting.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-injectable|Prefilled syringes: expel the excess",
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "When a prefilled syringe holds more than the dose, push out the extra drug to the dose mark before you inject.",
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ]
   },
   {
    "id": "dc-wt-011",
@@ -2296,7 +2602,15 @@
    "rationale": "Dose: 0.1 mg/kg × 25 kg = 2.5 mg. Volume: 2.5 mg ÷ 4 mg × 1 mL = 0.625 mL. Assess respiratory rate and sedation level before and after each dose.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day",
+    "dc-weight|Tiny doses: micrograms per kilogram"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
   },
   {
    "id": "dc-wt-012",
@@ -2318,7 +2632,13 @@
    "rationale": "Dose: 50 mg/kg × 18 kg = 900 mg.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg."
+   ]
   },
   {
    "id": "dc-wt-013",
@@ -2341,7 +2661,14 @@
    "rationale": "Dose: 0.6 mg/kg × 14 kg = 8.4 mg. Volume: 8.4 mg ÷ 1 mg × 1 mL = 8.4 mL.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
   },
   {
    "id": "dc-wt-014",
@@ -2364,7 +2691,14 @@
    "rationale": "Dose: 0.15 mg/kg × 20 kg = 3 mg. Volume: 3 mg ÷ 2 mg × 1 mL = 1.5 mL.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day"
+   ],
+   "hl": [
+    "Example: 0.1 mg/kg × 30 kg = 3 mg.",
+    "From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL."
+   ]
   },
   {
    "id": "dc-wt-015",
@@ -2393,7 +2727,7 @@
    "id": "dc-wt-016",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -2410,7 +2744,15 @@
    "rationale": "Weight: 44 lb ÷ 2.2 = 20 kg. Dose: 15 mg/kg × 20 kg = 300 mg.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Pounds to kilograms, done right",
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "So you divide pounds by 2.2.",
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed."
+   ]
   },
   {
    "id": "dc-wt-017",
@@ -2458,7 +2800,16 @@
    "rationale": "Weight: 50 lb ÷ 2.2 = 22.7273 kg, rounded to 22.7 kg as instructed. Daily dose: 45 mg/kg/day × 22.7 kg = 1,021.5 mg/day. Divided into 2 doses: 1,021.5 ÷ 2 = 510.75 mg per dose.",
    "takeaway": "Weight-based dose = dose per kg × kg (÷ doses per day if the order is per day).",
    "hintContent": "Dose = dose per kg × weight in kg. If the order is per day, divide by the number of doses in a day.",
-   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day."
+   "hintStrategy": "Convert pounds to kilograms first (÷ 2.2). Then check whether the reference range is per dose or per day.",
+   "guide": [
+    "dc-weight|Per dose versus per day",
+    "dc-weight|Pounds to kilograms, done right"
+   ],
+   "hl": [
+    "A per-dose order is given each time; a per-day order is the 24-hour total, which you divide by the number of doses.",
+    "Every 12 hours gives 2.",
+    "If the question says “round weight to the tenth,” do that and keep going."
+   ]
   },
   {
    "id": "dc-wt-019",
@@ -2574,7 +2925,14 @@
    "rationale": "100 × 16 = 1,600; ÷ 3,600 = 0.4444; the square root is 0.6667, which rounds to 0.67 m².",
    "takeaway": "BSA (m²) = √(cm × kg ÷ 3,600).",
    "hintContent": "Multiply, divide by 3,600, then square root.",
-   "hintStrategy": "A child’s BSA is usually well under 1 m²."
+   "hintStrategy": "A child’s BSA is usually well under 1 m².",
+   "guide": [
+    "dc-weight|Body surface area and mg/m² doses"
+   ],
+   "hl": [
+    "The Mosteller formula is BSA = √(height in cm × weight in kg ÷ 3,600).",
+    "Square root: √0.6111 = 0.78 m²."
+   ]
   },
   {
    "id": "dc-wt-024",
@@ -2602,7 +2960,7 @@
    "id": "dc-wt-025",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -2632,7 +2990,7 @@
    "id": "dc-wt-026",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -2656,13 +3014,20 @@
    "rationale": "Range: 25 × 18 = 450 to 50 × 18 = 900 mg/day. Ordered: 125 × 4 = 500 mg/day, within range. The dose is safe to give.",
    "takeaway": "Calculate the safe range for the weight, compare, and clarify anything outside it — too high or too low.",
    "hintContent": "Multiply each end of the reference range by the weight in kg, then compare with the order.",
-   "hintStrategy": "Check per dose versus per day before comparing."
+   "hintStrategy": "Check per dose versus per day before comparing.",
+   "guide": [
+    "dc-weight|Safe dose range checks"
+   ],
+   "hl": [
+    "Compare: inside the range is safe; outside means hold and clarify.",
+    "If the range is per day and the order is per dose, multiply the dose by the doses per day."
+   ]
   },
   {
    "id": "dc-wt-027",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -2686,13 +3051,22 @@
    "rationale": "Per-dose range: 10 × 20 = 200 mg to 15 × 20 = 300 mg. The order of 160 mg is below the range. Underdosing is also a safety issue, so clarify.",
    "takeaway": "Calculate the safe range for the weight, compare, and clarify anything outside it — too high or too low.",
    "hintContent": "Multiply each end of the reference range by the weight in kg, then compare with the order.",
-   "hintStrategy": "Check per dose versus per day before comparing."
+   "hintStrategy": "Check per dose versus per day before comparing.",
+   "guide": [
+    "dc-weight|Safe dose range checks",
+    "dc-weight|Fever and pain liquids: acetaminophen, ibuprofen"
+   ],
+   "hl": [
+    "If it is below, it may not treat the infection.",
+    "Compare: inside the range is safe; outside means hold and clarify.",
+    "Acetaminophen is dosed at 10–15 mg/kg every 4–6 hours as needed."
+   ]
   },
   {
    "id": "dc-wt-028",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -2722,7 +3096,7 @@
    "id": "dc-wt-029",
    "topic": "dc-weight",
    "ref": "Dosage Calculation · Weight-Based & Pediatric Doses",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -2746,7 +3120,15 @@
    "rationale": "Using pounds instead of kilograms inflates a weight-based dose 2.2 times. 44 lb = 20 kg, so the dose is 15 × 20 = 300 mg.",
    "takeaway": "Calculate the safe range for the weight, compare, and clarify anything outside it — too high or too low.",
    "hintContent": "Multiply each end of the reference range by the weight in kg, then compare with the order.",
-   "hintStrategy": "Check per dose versus per day before comparing."
+   "hintStrategy": "Check per dose versus per day before comparing.",
+   "guide": [
+    "dc-weight|Common traps in weight-based dosing",
+    "dc-weight|Pounds to kilograms, done right"
+   ],
+   "hl": [
+    "A 44-lb child is 20 kg, not 44 kg.",
+    "Using pounds more than doubles the dose."
+   ]
   },
   {
    "id": "dc-pump-001",
@@ -2857,7 +3239,13 @@
    "rationale": "mL/hr = total volume ÷ total hours: 1,200 mL ÷ 10 hr = 120 mL/hr. The pump is programmed in mL/hr.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
   },
   {
    "id": "dc-pump-006",
@@ -3041,7 +3429,13 @@
    "rationale": "mL/hr = total volume ÷ total hours: 250 mL ÷ 2 hr = 125 mL/hr. Vancomycin is infused no faster than 10 mg/min (and over at least 60 minutes) to prevent vancomycin infusion reaction (flushing, itching, low blood pressure).",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
   },
   {
    "id": "dc-pump-014",
@@ -3063,7 +3457,13 @@
    "rationale": "mL/hr = total volume ÷ total hours: 100 mL ÷ 1 hr = 100 mL/hr. The pump is programmed in mL/hr.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
   },
   {
    "id": "dc-pump-015",
@@ -3086,7 +3486,14 @@
    "rationale": "The time is given in minutes, so divide by minutes: 150 mL ÷ 90 min = 1.6667 mL/min. Per hour: 1.6667 mL/min × 60 = 100 mL/hr. The pump is programmed in mL/hr.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|Same answer with dimensional analysis",
+    "dc-iv-pump|Piggybacks that run less than an hour"
+   ],
+   "hl": [
+    "Setup: (150 mL ÷ 90 min) × (60 min ÷ 1 hr)."
+   ]
   },
   {
    "id": "dc-pump-016",
@@ -3131,7 +3538,13 @@
    "rationale": "First find the shortest safe time: 20 mEq at no more than 10 mEq/hr takes at least 2 hours. mL/hr = total volume ÷ total hours: 100 mL ÷ 2 hr = 50 mL/hr. The pump is programmed in mL/hr.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|Potassium chloride riders: check mEq per hour"
+   ],
+   "hl": [
+    "For the shortest safe time, divide the mEq by the limit: 20 mEq ÷ 10 mEq/hr = 2 hours."
+   ]
   },
   {
    "id": "dc-pump-018",
@@ -3153,13 +3566,19 @@
    "rationale": "mL/hr = total volume ÷ total hours: 50 mL ÷ 2 hr = 25 mL/hr. The pump is programmed in mL/hr.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For any continuous IV on a pump, divide the total milliliters by the total hours to get mL/hr."
+   ]
   },
   {
    "id": "dc-pump-019",
    "topic": "dc-iv-pump",
    "ref": "Dosage Calculation · IV Flow Rates on a Pump (mL/hr)",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
@@ -3182,7 +3601,7 @@
    "id": "dc-pump-020",
    "topic": "dc-iv-pump",
    "ref": "Dosage Calculation · IV Flow Rates on a Pump (mL/hr)",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
@@ -3199,7 +3618,14 @@
    "rationale": "This IV is ahead of schedule. Spread the remaining 300 mL over the remaining 4 hours. mL/hr = total volume ÷ total hours: 300 mL ÷ 4 hr = 75 mL/hr. An IV running ahead is a fluid overload risk: assess lung sounds and oxygen saturation.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|Recalculating an IV that is behind"
+   ],
+   "hl": [
+    "The same math works for an IV that is ahead: spread the volume left over the hours left.",
+    "Assess lungs, edema, vital signs, and intake and output."
+   ]
   },
   {
    "id": "dc-pump-021",
@@ -3222,7 +3648,13 @@
    "rationale": "The time is given in minutes, so divide by minutes: 280 mL ÷ 105 min = 2.6667 mL/min. Per hour: 2.6667 mL/min × 60 = 160 mL/hr. Stay with the client for the first 15 minutes, and complete the transfusion within 4 hours of leaving the blood bank.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|Setting a blood transfusion rate"
+   ],
+   "hl": [
+    "volume left ÷ time left"
+   ]
   },
   {
    "id": "dc-pump-022",
@@ -3244,7 +3676,14 @@
    "rationale": "mL/hr = total volume ÷ total hours: 1,800 mL ÷ 24 hr = 75 mL/hr. Never speed up parenteral nutrition to “catch up”; it can cause hyperglycemia.",
    "takeaway": "mL/hr = mL ÷ hours (or mL ÷ minutes × 60).",
    "hintContent": "mL/hr = total volume (mL) ÷ total time (hr). For less than an hour: mL ÷ minutes × 60.",
-   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide."
+   "hintStrategy": "Pumps are programmed in mL/hr. Put time in hours (or minutes × 60) before you divide.",
+   "guide": [
+    "dc-iv-pump|TPN and other infusions you never catch up"
+   ],
+   "hl": [
+    "The math is the same pump formula.",
+    "If TPN falls behind, do not increase the rate to catch up."
+   ]
   },
   {
    "id": "dc-pump-023",
@@ -3326,7 +3765,7 @@
    "id": "dc-pump-026",
    "topic": "dc-iv-pump",
    "ref": "Dosage Calculation · IV Flow Rates on a Pump (mL/hr)",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
@@ -3471,7 +3910,14 @@
    "rationale": "Add both bags (3,000 mL) because they run back to back over the same 24 hours. Time in minutes: 24 hr × 60 = 1,440 min. gtt/min = 3,000 mL × 15 gtt/mL ÷ 1,440 min = 31.25 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 31 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes"
+   ],
+   "hl": [
+    "If two bags run one after another over the same time, add them first.",
+    "Then 45,000 ÷ 1,440 = 31.25."
+   ]
   },
   {
    "id": "dc-grav-006",
@@ -3496,7 +3942,14 @@
    "rationale": "The rate is already set at 125 mL/hr, so use 125 mL in 60 minutes; the total volume (2.5 L) is a distractor. Time in minutes: 1 hr × 60 = 60 min. gtt/min = 125 mL × 20 gtt/mL ÷ 60 min = 41.6667 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 42 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr"
+   ],
+   "hl": [
+    "So plug in 125 mL and 60 minutes.",
+    "The 2.5 L tells you how long the bag lasts, not how fast it drips."
+   ]
   },
   {
    "id": "dc-grav-007",
@@ -3519,7 +3972,14 @@
    "rationale": "Time in minutes: 1 hr × 60 = 60 min. gtt/min = 20 mL × 60 gtt/mL ÷ 60 min = 20 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 20 gtt/min. With microdrip tubing, gtt/min is the same number as mL/hr.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Know your drop factors",
+    "dc-iv-gravity|When the order already gives mL/hr"
+   ],
+   "hl": [
+    "On microdrip, the constant is 1, so gtt/min equals mL/hr."
+   ]
   },
   {
    "id": "dc-grav-008",
@@ -3570,7 +4030,7 @@
    "id": "dc-grav-010",
    "topic": "dc-iv-gravity",
    "ref": "Dosage Calculation · IV Drip Rates by Gravity (gtt/min) · Course handout: Practice Dosage Calc IV, problem 12",
-   "difficulty": 2,
+   "difficulty": 1,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -3610,7 +4070,14 @@
    "rationale": "Time in minutes: 1 hr × 60 = 60 min. gtt/min = 125 mL × 10 gtt/mL ÷ 60 min = 20.8333 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 21 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr",
+    "dc-iv-gravity|The drop-factor constant shortcut"
+   ],
+   "hl": [
+    "If the rate is ordered in mL/hr, use 60 minutes as the time; the bag size does not matter."
+   ]
   },
   {
    "id": "dc-grav-012",
@@ -3634,7 +4101,15 @@
    "rationale": "Time in minutes: 1 hr × 60 = 60 min. gtt/min = 150 mL × 15 gtt/mL ÷ 60 min = 37.5 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 38 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "If the rate is ordered in mL/hr, use 60 minutes as the time; the bag size does not matter.",
+    "A half or more rounds up, so 37.5 becomes 38."
+   ]
   },
   {
    "id": "dc-grav-013",
@@ -3681,7 +4156,15 @@
    "rationale": "Time in minutes: 8 hr × 60 = 480 min. gtt/min = 1,000 mL × 15 gtt/mL ÷ 480 min = 31.25 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 31 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-015",
@@ -3705,7 +4188,15 @@
    "rationale": "Time in minutes: 5 hr × 60 = 300 min. gtt/min = 500 mL × 20 gtt/mL ÷ 300 min = 33.3333 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 33 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-016",
@@ -3729,7 +4220,15 @@
    "rationale": "Time in minutes: 3 hr × 60 = 180 min. gtt/min = 250 mL × 15 gtt/mL ÷ 180 min = 20.8333 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 21 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-017",
@@ -3752,7 +4251,14 @@
    "rationale": "Time in minutes: 1 hr × 60 = 60 min. gtt/min = 100 mL × 15 gtt/mL ÷ 60 min = 25 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 25 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|When the order already gives mL/hr",
+    "dc-iv-gravity|The drop-factor constant shortcut"
+   ],
+   "hl": [
+    "If the rate is ordered in mL/hr, use 60 minutes as the time; the bag size does not matter."
+   ]
   },
   {
    "id": "dc-grav-018",
@@ -3775,7 +4281,14 @@
    "rationale": "Time in minutes: 1 hr × 60 = 60 min. gtt/min = 75 mL × 60 gtt/mL ÷ 60 min = 75 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 75 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Know your drop factors",
+    "dc-iv-gravity|When the order already gives mL/hr"
+   ],
+   "hl": [
+    "On microdrip, the constant is 1, so gtt/min equals mL/hr."
+   ]
   },
   {
    "id": "dc-grav-019",
@@ -3798,7 +4311,15 @@
    "rationale": "Time in minutes: 2 hr × 60 = 120 min. gtt/min = 300 mL × 10 gtt/mL ÷ 120 min = 25 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 25 gtt/min. Blood tubing has a filter and is usually 10 gtt/mL.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|The drop-rate formula",
+    "dc-iv-gravity|Know your drop factors"
+   ],
+   "hl": [
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop.",
+    "Usually 10 gtt/mL"
+   ]
   },
   {
    "id": "dc-grav-020",
@@ -3820,7 +4341,16 @@
    "rationale": "gtt/min = 100 mL × 15 gtt/mL ÷ 20 min = 75 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 75 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Piggybacks by gravity",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "The only change is the time.",
+    "Put those minutes on the bottom.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-021",
@@ -3844,7 +4374,15 @@
    "rationale": "Time in minutes: 12 hr × 60 = 720 min. gtt/min = 1,000 mL × 20 gtt/mL ÷ 720 min = 27.7778 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 28 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-022",
@@ -3868,7 +4406,15 @@
    "rationale": "Time in minutes: 6 hr × 60 = 360 min. gtt/min = 500 mL × 60 gtt/mL ÷ 360 min = 83.3333 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 83 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Long infusions: change hours to minutes",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-023",
@@ -3891,7 +4437,16 @@
    "rationale": "gtt/min = 50 mL × 10 gtt/mL ÷ 15 min = 33.3333 gtt/min. Drops cannot be split, so round to the nearest whole drop (0.5 or more rounds up): 33 gtt/min.",
    "takeaway": "gtt/min = mL × drop factor ÷ minutes, rounded to a whole drop.",
    "hintContent": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min).",
-   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end."
+   "hintStrategy": "Change hours to minutes first. Round to a whole drop only at the very end.",
+   "guide": [
+    "dc-iv-gravity|Piggybacks by gravity",
+    "dc-iv-gravity|The drop-rate formula"
+   ],
+   "hl": [
+    "The only change is the time.",
+    "Put those minutes on the bottom.",
+    "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop."
+   ]
   },
   {
    "id": "dc-grav-024",
@@ -3914,7 +4469,13 @@
    "rationale": "Work the formula backward: drops ÷ drop factor gives mL per minute, and × 60 gives mL per hour. 25 ÷ 15 × 60 = 100 mL/hr. Compare it with the ordered rate.",
    "takeaway": "mL/hr = gtt/min ÷ drop factor × 60.",
    "hintContent": "Divide drops by the drop factor, then multiply by 60.",
-   "hintStrategy": "Reverse the gtt/min formula."
+   "hintStrategy": "Reverse the gtt/min formula.",
+   "guide": [
+    "dc-iv-gravity|Counting drops and checking a running IV"
+   ],
+   "hl": [
+    "To check a running IV, turn it around: mL/hr = gtt/min × 60 ÷ drop factor"
+   ]
   },
   {
    "id": "dc-grav-025",
@@ -3996,7 +4557,7 @@
    "id": "dc-grav-028",
    "topic": "dc-iv-gravity",
    "ref": "Dosage Calculation · IV Drip Rates by Gravity (gtt/min)",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
@@ -4020,7 +4581,15 @@
    "rationale": "The correct rate is 1,000 mL × 15 gtt/mL ÷ 480 min = 31.25, or 31 gtt/min. The IV is running about 45% too fast, so adjust the roller clamp and assess for fluid overload.",
    "takeaway": "Gravity IVs drift: recount, correct to the calculated rate, and assess the client.",
    "hintContent": "Calculate the ordered gtt/min and compare.",
-   "hintStrategy": "Correct the problem and assess its effect on the client."
+   "hintStrategy": "Correct the problem and assess its effect on the client.",
+   "guide": [
+    "dc-iv-gravity|Counting drops and checking a running IV",
+    "dc-iv-gravity|Long infusions: change hours to minutes"
+   ],
+   "hl": [
+    "Slow it, then assess the client for fluid overload.",
+    "For orders over many hours, multiply the hours by 60 before you divide, or the answer will be 60 times too big."
+   ]
   },
   {
    "id": "dc-time-001",
@@ -4156,7 +4725,16 @@
    "rationale": "First find how long it will run (16 hr 40 min), then add that to the start time on the 24-hour clock: 0600 + 16 hr 40 min = 2240. 1,000 ÷ 60 = 16.67 hr; 0.67 hr × 60 = 40 minutes.",
    "takeaway": "Completion time = start time + (mL ÷ mL/hr), on the 24-hour clock.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "So 16 hours 40 minutes.",
+    "Multiply only the decimal part of the hours by 60 to get minutes; never read the decimal digits as minutes."
+   ]
   },
   {
    "id": "dc-time-007",
@@ -4178,7 +4756,14 @@
    "rationale": "Divide the volume by the hourly rate: 1,000 ÷ 80 = 12.5 hours, or 12 hr 30 min.",
    "takeaway": "Hours = mL ÷ mL/hr.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Infusion time: volume divided by rate",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find how long an IV will run, divide the volume in mL by the rate in mL/hr; the answer is in hours."
+   ]
   },
   {
    "id": "dc-time-008",
@@ -4202,7 +4787,15 @@
    "rationale": "First find how long it will run (12 hr 30 min), then add that to the start time on the 24-hour clock: 0900 + 12 hr 30 min = 2130.",
    "takeaway": "Completion time = start time + (mL ÷ mL/hr), on the 24-hour clock.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "Multiply only the decimal part of the hours by 60 to get minutes; never read the decimal digits as minutes."
+   ]
   },
   {
    "id": "dc-time-009",
@@ -4225,7 +4818,13 @@
    "rationale": "Divide the volume by the hourly rate: 500 ÷ 75 = 6.6667 hours, or 6 hr 40 min.",
    "takeaway": "Hours = mL ÷ mL/hr.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Infusion time: volume divided by rate"
+   ],
+   "hl": [
+    "To find how long an IV will run, divide the volume in mL by the rate in mL/hr; the answer is in hours."
+   ]
   },
   {
    "id": "dc-time-010",
@@ -4249,7 +4848,15 @@
    "rationale": "First find how long it will run (6 hr 40 min), then add that to the start time on the 24-hour clock: 1415 + 6 hr 40 min = 2055.",
    "takeaway": "Completion time = start time + (mL ÷ mL/hr), on the 24-hour clock.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Turning decimal hours into minutes"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "Multiply only the decimal part of the hours by 60 to get minutes; never read the decimal digits as minutes."
+   ]
   },
   {
    "id": "dc-time-011",
@@ -4296,7 +4903,15 @@
    "rationale": "First find how long it will run (10 hr), then add that to the start time on the 24-hour clock: 2200 + 10 hr = 0800, the next day. Past 2400, subtract 24 hours.",
    "takeaway": "Completion time = start time + (mL ÷ mL/hr), on the 24-hour clock.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Crossing midnight"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "If the hour is 24 or more, subtract 24. The IV ends the next day."
+   ]
   },
   {
    "id": "dc-time-013",
@@ -4344,7 +4959,15 @@
    "rationale": "First find how long it will run (3 hr 30 min), then add that to the start time on the 24-hour clock: 1400 + 3 hr 30 min = 1730.",
    "takeaway": "Completion time = start time + (mL ÷ mL/hr), on the 24-hour clock.",
    "hintContent": "Infusion time (hr) = volume (mL) ÷ rate (mL/hr). Multiply the decimal part of an hour by 60 to get minutes.",
-   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day)."
+   "hintStrategy": "Add the infusion time to the start time on the 24-hour clock. If you pass 2400, subtract 24 hours (the next day).",
+   "guide": [
+    "dc-iv-time|Completion time on the 24-hour clock",
+    "dc-iv-time|Volume infused and volume remaining"
+   ],
+   "hl": [
+    "To find a completion time, add the infusion time to the start time.",
+    "Time remaining = volume remaining ÷ mL/hr."
+   ]
   },
   {
    "id": "dc-time-015",
@@ -4440,7 +5063,7 @@
    "id": "dc-time-019",
    "topic": "dc-iv-time",
    "ref": "Dosage Calculation · Infusion Time, Completion Time & Volume",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -4504,13 +5127,20 @@
    "rationale": "Add the continuous volume (75 × 24 = 1,800 mL) and the intermittent volume (4 × 50 = 200 mL) for 2,000 mL in 24 hours.",
    "takeaway": "Total IV intake = continuous volume + all piggyback volumes.",
    "hintContent": "How many piggybacks run in 24 hours?",
-   "hintStrategy": "Calculate each source, then add."
+   "hintStrategy": "Calculate each source, then add.",
+   "guide": [
+    "dc-iv-time|Total volume over a shift or a day"
+   ],
+   "hl": [
+    "If the client also gets piggybacks, add them: bag volume × doses per day.",
+    "total volume = mL/hr × hours"
+   ]
   },
   {
    "id": "dc-dose-001",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -4533,7 +5163,7 @@
    "id": "dc-dose-002",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -4573,7 +5203,14 @@
    "rationale": "Concentration: 25,000 units ÷ 500 mL = 50 units/mL. Rate: 1,100 units/hr ÷ 50 units/mL = 22 mL/hr. Heparin is high-alert: verify with an independent double check, and follow the aPTT or anti-Xa protocol.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Units per hour: heparin and insulin"
+   ],
+   "hl": [
+    "The second is 50 units/mL.",
+    "The same order runs twice as fast in the weaker bag."
+   ]
   },
   {
    "id": "dc-dose-004",
@@ -4596,7 +5233,15 @@
    "rationale": "Concentration: 25,000 units ÷ 500 mL = 50 units/mL. Dose per hour: 18 mL/hr × 50 units/mL = 900 units/hr. Compare the result with the current order before continuing.",
    "takeaway": "Dose = mL/hr × concentration (÷ 60 for a per-minute dose).",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Units per hour: heparin and insulin"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "The second is 50 units/mL."
+   ]
   },
   {
    "id": "dc-dose-005",
@@ -4642,7 +5287,15 @@
    "rationale": "Concentration: 100 units ÷ 100 mL = 1 unit/mL. Dose per hour: 4.5 mL/hr × 1 unit/mL = 4.5 units/hr.",
    "takeaway": "Dose = mL/hr × concentration (÷ 60 for a per-minute dose).",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Units per hour: heparin and insulin"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "So units/hr equals mL/hr."
+   ]
   },
   {
    "id": "dc-dose-007",
@@ -4665,7 +5318,13 @@
    "rationale": "Concentration: 125 mg ÷ 125 mL = 1 mg/mL. Rate: 10 mg/hr ÷ 1 mg/mL = 10 mL/hr. Monitor blood pressure and heart rate closely.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration."
+   ]
   },
   {
    "id": "dc-dose-008",
@@ -4740,7 +5399,16 @@
    "rationale": "Convert the bag to mcg: 50 mg = 50,000 mcg. Concentration: 50,000 mcg ÷ 250 mL = 200 mcg/mL. Dose per hour: 12 mL/hr × 200 mcg/mL = 2,400 mcg/hr. Per minute: 2,400 ÷ 60 = 40 mcg/min.",
    "takeaway": "Dose = mL/hr × concentration (÷ 60 for a per-minute dose).",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Micrograms per minute: nitroglycerin, norepinephrine"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "For a per-minute order, divide that by 60.",
+    "Concentration is 200 mcg/mL."
+   ]
   },
   {
    "id": "dc-dose-011",
@@ -4790,7 +5458,16 @@
    "rationale": "Convert the bag to mcg: 4 mg = 4,000 mcg. Concentration: 4,000 mcg ÷ 250 mL = 16 mcg/mL. Dose per hour: 15 mL/hr × 16 mcg/mL = 240 mcg/hr. Per minute: 240 ÷ 60 = 4 mcg/min.",
    "takeaway": "Dose = mL/hr × concentration (÷ 60 for a per-minute dose).",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Reverse it: from mL/hr back to the dose",
+    "dc-iv-dose|Micrograms per minute: nitroglycerin, norepinephrine"
+   ],
+   "hl": [
+    "The reverse formula is dose per hour = mL/hr × concentration.",
+    "For a per-minute order, divide that by 60.",
+    "Concentration is 16 mcg/mL."
+   ]
   },
   {
    "id": "dc-dose-013",
@@ -4868,7 +5545,7 @@
    "id": "dc-dose-016",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -4887,7 +5564,15 @@
    "rationale": "Convert the bag to milliunits: 20 units = 20,000 milliunits. Concentration: 20,000 milliunits ÷ 1,000 mL = 20 milliunits/mL. Dose per hour: 4 milliunits/min × 60 = 240 milliunits/hr. Rate: 240 milliunits/hr ÷ 20 milliunits/mL = 12 mL/hr. 1 unit = 1,000 milliunits, so the bag holds 20,000 milliunits.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Labor and delivery drips: magnesium, oxytocin",
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Oxytocin 30 units in 500 mL is 30,000 milliunits ÷ 500 mL = 60 milliunits/mL.",
+    "If the order is per minute, multiply by 60 first."
+   ]
   },
   {
    "id": "dc-dose-017",
@@ -4962,13 +5647,20 @@
    "rationale": "Convert the bag to mg: 2 g = 2,000 mg. Concentration: 2,000 mg ÷ 500 mL = 4 mg/mL. Dose per hour: 2 mg/min × 60 = 120 mg/hr. Rate: 120 mg/hr ÷ 4 mg/mL = 30 mL/hr.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration.",
+    "If the order is per minute, multiply by 60 first."
+   ]
   },
   {
    "id": "dc-dose-020",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -4991,7 +5683,7 @@
    "id": "dc-dose-021",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5008,13 +5700,19 @@
    "rationale": "Concentration: 80 mg ÷ 100 mL = 0.8 mg/mL. Rate: 8 mg/hr ÷ 0.8 mg/mL = 10 mL/hr.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration."
+   ]
   },
   {
    "id": "dc-dose-022",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5032,13 +5730,20 @@
    "rationale": "Concentration: 20 units ÷ 100 mL = 0.2 units/mL. Dose per hour: 0.03 units/min × 60 = 1.8 units/hr. Rate: 1.8 units/hr ÷ 0.2 units/mL = 9 mL/hr.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration.",
+    "If the order is per minute, multiply by 60 first."
+   ]
   },
   {
    "id": "dc-dose-023",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5055,13 +5760,19 @@
    "rationale": "Concentration: 10 mg ÷ 50 mL = 0.2 mg/mL. Rate: 0.5 mg/hr ÷ 0.2 mg/mL = 2.5 mL/hr.",
    "takeaway": "mL/hr = dose per hour ÷ concentration per mL.",
    "hintContent": "First find the concentration (amount per mL). Then mL/hr = dose per hour ÷ concentration.",
-   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing."
+   "hintStrategy": "Per-minute orders: multiply by 60 to get per hour. Make the drug units match (mg vs mcg) before dividing.",
+   "guide": [
+    "dc-iv-dose|Concentration first, then the rate"
+   ],
+   "hl": [
+    "Divide the drug in the bag by its volume to get the concentration, then divide the hourly dose by that concentration."
+   ]
   },
   {
    "id": "dc-dose-024",
    "topic": "dc-iv-dose",
    "ref": "Dosage Calculation · Dose-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
@@ -5085,7 +5796,15 @@
    "rationale": "Mixed units cause 1,000-fold errors. Convert the bag to the dose unit first: 50 mg = 50,000 mcg; 50,000 ÷ 250 = 200 mcg/mL. Then 10 mcg/min × 60 = 600 mcg/hr ÷ 200 = 3 mL/hr.",
    "takeaway": "Convert the bag concentration into the same unit as the dose before dividing.",
    "hintContent": "How far off is 3,000 from the correct answer?",
-   "hintStrategy": "An error of exactly 1,000 times points to an mg–mcg mix-up."
+   "hintStrategy": "An error of exactly 1,000 times points to an mg–mcg mix-up.",
+   "guide": [
+    "dc-iv-dose|Common traps with dose-based drips",
+    "dc-iv-dose|Micrograms per minute: nitroglycerin, norepinephrine"
+   ],
+   "hl": [
+    "The bag is in mg but the order is in mcg. Convert the bag first.",
+    "Concentration is 200 mcg/mL."
+   ]
   },
   {
    "id": "dc-dose-025",
@@ -5223,7 +5942,7 @@
    "id": "dc-wtiv-005",
    "topic": "dc-iv-weight",
    "ref": "Dosage Calculation · Weight-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5337,7 +6056,14 @@
    "rationale": "Concentration: 25,000 units ÷ 250 mL = 100 units/mL. Dose per hour: 18 units/kg/hr × 90 kg = 1,620 units/hr. Rate: 1,620 ÷ 100 units/mL = 16.2 mL/hr. Heparin is high-alert: verify with an independent double check, and follow the aPTT or anti-Xa protocol.",
    "takeaway": "mL/hr = units/kg/hr × kg ÷ units/mL.",
    "hintContent": "mL/hr = dose (per kg per hr) × weight (kg) ÷ concentration (per mL). No × 60: the order is already per hour.",
-   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight."
+   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight.",
+   "guide": [
+    "dc-iv-weight|Weight-based heparin protocol"
+   ],
+   "hl": [
+    "The drip often comes as 25,000 units in 250 mL, or 100 units/mL.",
+    "Drip: 18 × 70 = 1,260 units/hr; 1,260 ÷ 100 = 12.6 mL/hr."
+   ]
   },
   {
    "id": "dc-wtiv-010",
@@ -5362,7 +6088,14 @@
    "rationale": "Weight: 176 lb ÷ 2.2 = 80 kg. Concentration: 25,000 units ÷ 250 mL = 100 units/mL. Dose per hour: 18 units/kg/hr × 80 kg = 1,440 units/hr. Rate: 1,440 ÷ 100 units/mL = 14.4 mL/hr. Heparin is high-alert: verify with an independent double check, and follow the aPTT or anti-Xa protocol.",
    "takeaway": "Convert lb to kg, then mL/hr = units/kg/hr × kg ÷ units/mL.",
    "hintContent": "mL/hr = dose (per kg per hr) × weight (kg) ÷ concentration (per mL). No × 60: the order is already per hour.",
-   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight."
+   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight.",
+   "guide": [
+    "dc-iv-weight|Weight-based heparin protocol"
+   ],
+   "hl": [
+    "Weight: 154 ÷ 2.2 = 70 kg.",
+    "Drip: 18 × 70 = 1,260 units/hr; 1,260 ÷ 100 = 12.6 mL/hr."
+   ]
   },
   {
    "id": "dc-wtiv-011",
@@ -5386,7 +6119,15 @@
    "rationale": "Concentration: 25,000 units ÷ 250 mL = 100 units/mL. Dose per hour: 20 units/kg/hr × 90 kg = 1,800 units/hr. Rate: 1,800 ÷ 100 units/mL = 18 mL/hr. New dose = 18 + 2 = 20 units/kg/hr.",
    "takeaway": "mL/hr = units/kg/hr × kg ÷ units/mL.",
    "hintContent": "mL/hr = dose (per kg per hr) × weight (kg) ÷ concentration (per mL). No × 60: the order is already per hour.",
-   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight."
+   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight.",
+   "guide": [
+    "dc-iv-weight|Weight-based heparin protocol",
+    "dc-iv-weight|Worked case: heparin for a pulmonary embolism"
+   ],
+   "hl": [
+    "Increase by 2 units/kg/hr",
+    "New dose: 18 + 2 = 20 units/kg/hr; 20 × 90 = 1,800 units/hr = 18 mL/hr."
+   ]
   },
   {
    "id": "dc-wtiv-012",
@@ -5407,10 +6148,17 @@
     "Dose per hour: 0.1 units/kg/hr × 70 kg = 7 units/hr.",
     "Rate: 7 ÷ 1 unit/mL = 7 mL/hr."
    ],
-   "rationale": "Concentration: 100 units ÷ 100 mL = 1 unit/mL. Dose per hour: 0.1 units/kg/hr × 70 kg = 7 units/hr. Rate: 7 ÷ 1 unit/mL = 7 mL/hr. Confirm potassium is at least 3.3 mEq/L before starting insulin, and check glucose hourly.",
+   "rationale": "Concentration: 100 units ÷ 100 mL = 1 unit/mL. Dose per hour: 0.1 units/kg/hr × 70 kg = 7 units/hr. Rate: 7 ÷ 1 unit/mL = 7 mL/hr. Confirm potassium is at least 3.5 mEq/L before starting insulin, and check glucose hourly.",
    "takeaway": "mL/hr = units/kg/hr × kg ÷ units/mL.",
    "hintContent": "mL/hr = dose (per kg per hr) × weight (kg) ÷ concentration (per mL). No × 60: the order is already per hour.",
-   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight."
+   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight.",
+   "guide": [
+    "dc-iv-weight|Insulin by weight: 0.1 units/kg/hr"
+   ],
+   "hl": [
+    "Multiply 0.1 by the weight.",
+    "Protocols hold insulin if potassium is below 3.5 mEq/L until it is replaced."
+   ]
   },
   {
    "id": "dc-wtiv-013",
@@ -5435,7 +6183,15 @@
    "rationale": "Convert the bag: 2,500 mg = 2,500,000 mcg. Concentration: 2,500,000 mcg ÷ 250 mL = 10,000 mcg/mL. Dose per hour: 50 mcg/kg/min × 80 kg × 60 = 240,000 mcg/hr. Rate: 240,000 ÷ 10,000 mcg/mL = 24 mL/hr.",
    "takeaway": "mL/hr = dose/kg/min × kg × 60 ÷ concentration.",
    "hintContent": "mL/hr = dose (per kg per min) × weight (kg) × 60 ÷ concentration (per mL).",
-   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate."
+   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate.",
+   "guide": [
+    "dc-iv-weight|Sedation and heart drips: propofol, esmolol, milrinone",
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Esmolol 2,500 mg in 250 mL is 10 mg/mL, or 10,000 mcg/mL.",
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL."
+   ]
   },
   {
    "id": "dc-wtiv-014",
@@ -5460,7 +6216,14 @@
    "rationale": "Convert the bag: 50 mg = 50,000 mcg. Concentration: 50,000 mcg ÷ 250 mL = 200 mcg/mL. Dose per hour: 0.5 mcg/kg/min × 70 kg × 60 = 2,100 mcg/hr. Rate: 2,100 ÷ 200 mcg/mL = 10.5 mL/hr. Protect nitroprusside from light and monitor for cyanide toxicity with prolonged use.",
    "takeaway": "mL/hr = dose/kg/min × kg × 60 ÷ concentration.",
    "hintContent": "mL/hr = dose (per kg per min) × weight (kg) × 60 ÷ concentration (per mL).",
-   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate."
+   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate.",
+   "guide": [
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL.",
+    "Multiply the mg in the bag by 1,000, then divide by the mL."
+   ]
   },
   {
    "id": "dc-wtiv-015",
@@ -5485,7 +6248,14 @@
    "rationale": "Convert the bag: 400 mg = 400,000 mcg. Concentration: 400,000 mcg ÷ 250 mL = 1,600 mcg/mL. Dose per hour: 18 mL/hr × 1,600 = 28,800 mcg/hr. Per kg per minute: 28,800 ÷ 80 kg ÷ 60 = 6 mcg/kg/min. Compare the result with the ordered dose before titrating.",
    "takeaway": "Dose/kg/min = mL/hr × concentration ÷ kg ÷ 60.",
    "hintContent": "mL/hr = dose (per kg per min) × weight (kg) × 60 ÷ concentration (per mL).",
-   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate."
+   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate.",
+   "guide": [
+    "dc-iv-weight|Reverse it: mL/hr back to mcg/kg/min"
+   ],
+   "hl": [
+    "The reverse formula is mcg/kg/min = mL/hr × mcg/mL ÷ 60 ÷ kg",
+    "Hourly: 22 × 1,600 = 35,200 mcg/hr."
+   ]
   },
   {
    "id": "dc-wtiv-016",
@@ -5510,7 +6280,13 @@
    "rationale": "Convert the bag: 250 mg = 250,000 mcg. Concentration: 250,000 mcg ÷ 250 mL = 1,000 mcg/mL. Dose per hour: 12 mL/hr × 1,000 = 12,000 mcg/hr. Per kg per minute: 12,000 ÷ 80 kg ÷ 60 = 2.5 mcg/kg/min.",
    "takeaway": "Dose/kg/min = mL/hr × concentration ÷ kg ÷ 60.",
    "hintContent": "mL/hr = dose (per kg per min) × weight (kg) × 60 ÷ concentration (per mL).",
-   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate."
+   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate.",
+   "guide": [
+    "dc-iv-weight|Reverse it: mL/hr back to mcg/kg/min"
+   ],
+   "hl": [
+    "The reverse formula is mcg/kg/min = mL/hr × mcg/mL ÷ 60 ÷ kg"
+   ]
   },
   {
    "id": "dc-wtiv-017",
@@ -5564,7 +6340,15 @@
    "rationale": "Weight: 220 lb ÷ 2.2 = 100 kg. Convert the bag: 4 mg = 4,000 mcg. Concentration: 4,000 mcg ÷ 250 mL = 16 mcg/mL. Dose per hour: 0.05 mcg/kg/min × 100 kg × 60 = 300 mcg/hr. Rate: 300 ÷ 16 mcg/mL = 18.75 mL/hr. Vasoactive drips are high-alert: use a dedicated line, double-check the setup, and titrate to the ordered blood pressure or MAP goal.",
    "takeaway": "mL/hr = dose/kg/min × kg × 60 ÷ concentration.",
    "hintContent": "mL/hr = dose (per kg per min) × weight (kg) × 60 ÷ concentration (per mL).",
-   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate."
+   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate.",
+   "guide": [
+    "dc-iv-weight|The weight-based formula",
+    "dc-iv-weight|Vasoactive drips: dopamine, dobutamine, norepinephrine"
+   ],
+   "hl": [
+    "Divide pounds by 2.2.",
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL."
+   ]
   },
   {
    "id": "dc-wtiv-019",
@@ -5588,7 +6372,13 @@
    "rationale": "Concentration: 2,500 mcg ÷ 250 mL = 10 mcg/mL. Dose per hour: 1 mcg/kg/hr × 80 kg = 80 mcg/hr. Rate: 80 ÷ 10 mcg/mL = 8 mL/hr.",
    "takeaway": "mL/hr = mcg/kg/hr × kg ÷ mcg/mL (no × 60 for per-hour orders).",
    "hintContent": "mL/hr = dose (per kg per hr) × weight (kg) ÷ concentration (per mL). No × 60: the order is already per hour.",
-   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight."
+   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight.",
+   "guide": [
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "If the order is already per hour, such as mcg/kg/hr, leave out the 60."
+   ]
   },
   {
    "id": "dc-wtiv-020",
@@ -5612,13 +6402,19 @@
    "rationale": "Concentration: 400 mcg ÷ 100 mL = 4 mcg/mL. Dose per hour: 0.4 mcg/kg/hr × 75 kg = 30 mcg/hr. Rate: 30 ÷ 4 mcg/mL = 7.5 mL/hr.",
    "takeaway": "mL/hr = mcg/kg/hr × kg ÷ mcg/mL.",
    "hintContent": "mL/hr = dose (per kg per hr) × weight (kg) ÷ concentration (per mL). No × 60: the order is already per hour.",
-   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight."
+   "hintStrategy": "Find the concentration in the same unit as the order (units/mL or mcg/mL), then multiply the per-kg dose by the weight.",
+   "guide": [
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "If the order is already per hour, such as mcg/kg/hr, leave out the 60."
+   ]
   },
   {
    "id": "dc-wtiv-021",
    "topic": "dc-iv-weight",
    "ref": "Dosage Calculation · Weight-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5637,7 +6433,15 @@
    "rationale": "Convert the bag: 20 mg = 20,000 mcg. Concentration: 20,000 mcg ÷ 100 mL = 200 mcg/mL. Dose per hour: 0.375 mcg/kg/min × 80 kg × 60 = 1,800 mcg/hr. Rate: 1,800 ÷ 200 mcg/mL = 9 mL/hr.",
    "takeaway": "mL/hr = dose/kg/min × kg × 60 ÷ concentration.",
    "hintContent": "mL/hr = dose (per kg per min) × weight (kg) × 60 ÷ concentration (per mL).",
-   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate."
+   "hintStrategy": "Convert the bag to mcg/mL, use kg, and multiply by 60 to turn minutes into hours. Check that the answer is a sensible pump rate.",
+   "guide": [
+    "dc-iv-weight|Sedation and heart drips: propofol, esmolol, milrinone",
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Milrinone 20 mg in 100 mL is 200 mcg/mL.",
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL."
+   ]
   },
   {
    "id": "dc-wtiv-022",
@@ -5711,7 +6515,7 @@
    "id": "dc-wtiv-025",
    "topic": "dc-iv-weight",
    "ref": "Dosage Calculation · Weight-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5736,7 +6540,7 @@
    "id": "dc-wtiv-026",
    "topic": "dc-iv-weight",
    "ref": "Dosage Calculation · Weight-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5761,7 +6565,7 @@
    "id": "dc-wtiv-027",
    "topic": "dc-iv-weight",
    "ref": "Dosage Calculation · Weight-Based IV Infusions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -5778,13 +6582,21 @@
    "rationale": "The pump rate depends on the bag volume and the time, not the mg: 250 ÷ 2 = 125 mL/hr. The mg is the safety check: 1,200 mg over 120 minutes is 10 mg/min, which does not exceed the 10 mg/min limit that prevents vancomycin infusion reaction.",
    "takeaway": "For a piggyback, the pump rate comes from mL and minutes; the mg is a safety check.",
    "hintContent": "What two numbers determine a pump rate?",
-   "hintStrategy": "Notice which numbers are distractors for the rate."
+   "hintStrategy": "Notice which numbers are distractors for the rate.",
+   "guide": [
+    "dc-iv-weight|Common traps with weight-based drips",
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For a mg/kg dose in a set bag over a set time, the pump rate is mL ÷ hours.",
+    "Vancomycin should run no faster than 10 mg/min."
+   ]
   },
   {
    "id": "dc-wtiv-028",
    "topic": "dc-iv-weight",
    "ref": "Dosage Calculation · Weight-Based IV Infusions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
@@ -5808,7 +6620,15 @@
    "rationale": "The order is per minute and the pump runs per hour, so multiply by 60. 5 mcg/kg/min × 80 kg × 60 = 24,000 mcg/hr ÷ 1,600 mcg/mL = 15 mL/hr.",
    "takeaway": "Per-minute doses need × 60 for a pump rate in mL/hr.",
    "hintContent": "The error is 60-fold. What step uses 60?",
-   "hintStrategy": "Match the size of the error to the step that was skipped."
+   "hintStrategy": "Match the size of the error to the step that was skipped.",
+   "guide": [
+    "dc-iv-weight|Common traps with weight-based drips",
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Leaving it out gives a rate 60 times too low.",
+    "Dose per hour: 5 × 80 × 60 = 24,000 mcg/hr."
+   ]
   }
  ]
 }

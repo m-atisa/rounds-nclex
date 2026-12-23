@@ -1,0 +1,85 @@
+{
+ "center": "Oral tablets and liquids",
+ "note": "Convert units first. Then divide desired by have, times the quantity.",
+ "branches": [
+  {
+   "title": "The core formula",
+   "link": "solve with",
+   "kind": "concept",
+   "points": [
+    "Desired ÷ Have × Quantity",
+    "Desired is the order; Have is the label strength",
+    "Quantity is 1 tablet or the label volume"
+   ]
+  },
+  {
+   "title": "Convert units first",
+   "link": "start by",
+   "kind": "action",
+   "points": [
+    "1 g = 1,000 mg and 1 mg = 1,000 mcg",
+    "Change the order into the label’s unit",
+    "Example: 0.1 mg = 100 mcg"
+   ]
+  },
+  {
+   "title": "Splitting tablets",
+   "link": "check before",
+   "kind": "danger",
+   "points": [
+    "Split only plain, scored tablets",
+    "Never split or crush extended-release or enteric-coated tablets",
+    "Capsules cannot be split evenly"
+   ]
+  },
+  {
+   "title": "Measuring liquids",
+   "link": "measure with",
+   "kind": "action",
+   "points": [
+    "Use an oral syringe or marked cup",
+    "Never use a kitchen spoon",
+    "Shake suspensions first",
+    "Give doses in mL, not teaspoons"
+   ]
+  },
+  {
+   "title": "Oral potassium chloride",
+   "link": "watch",
+   "kind": "med",
+   "points": [
+    "Ordered in mEq; often 20 mEq per 15 mL",
+    "Dilute in at least 120 mL cold water or juice",
+    "Check potassium level and urine output first"
+   ]
+  },
+  {
+   "title": "Does it make sense?",
+   "link": "finish with",
+   "kind": "test",
+   "points": [
+    "Most doses are 0.5 to 3 tablets",
+    "More than 3 tablets: stop and recheck",
+    "Call the pharmacy for a better strength"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 0,
+   "label": "Matching units make the formula work"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Check every answer before giving it"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "A half tablet needs a score line"
+  }
+ ],
+ "nclex": "Convert first, use the label volume, follow the rounding rule, and question any dose over about 3 tablets."
+}

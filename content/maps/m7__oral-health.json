@@ -1,0 +1,90 @@
+{
+ "center": "Oral health and safe care",
+ "note": "Mouth care affects eating, comfort, and breathing safety. Every client needs it.",
+ "branches": [
+  {
+   "title": "Why it matters",
+   "link": "supports",
+   "kind": "concept",
+   "points": [
+    "Eating, speaking, comfort, and dignity",
+    "Saliva rinses teeth and starts starch breakdown",
+    "Linked with heart disease, pneumonia, and diabetes",
+    "Mouth pain can be why a client stops eating"
+   ]
+  },
+  {
+   "title": "Common problems",
+   "link": "can develop",
+   "kind": "cause",
+   "points": [
+    "Plaque is soft; tartar needs a dental cleaning",
+    "Early decay can recover; a cavity cannot",
+    "Gingivitis: red, swollen, bleeding gums",
+    "Advanced gum disease: pus and loose teeth"
+   ]
+  },
+  {
+   "title": "Assess",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Pain, sores, bleeding, dryness, denture fit",
+    "Can the client grip a brush and swallow safely?",
+    "New medicine before the dry mouth?",
+    "Higher risk: diabetes, radiation, mouth surgery"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "watches for",
+   "kind": "danger",
+   "points": [
+    "Face swelling with fever, drooling, muffled voice",
+    "Gurgling and low oxygen: suction first",
+    "Drowsy or trouble swallowing: choking risk",
+    "Pus, loose teeth, or a sore that lasts"
+   ]
+  },
+  {
+   "title": "Give safe care",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Side-lying, head turned, little fluid, suction ready",
+    "No food by mouth still means mouth care",
+    "Bleeding gums: keep brushing gently and assess",
+    "RN keeps unknown swallowing risk"
+   ]
+  },
+  {
+   "title": "Teach by age",
+   "link": "is taught by",
+   "kind": "teach",
+   "points": [
+    "First tooth: rice-sized smear of fluoride toothpaste",
+    "Dental visit by the first birthday; no bedtime bottle",
+    "Pregnancy: dental care is safe",
+    "Dentures: clean daily, labeled cup, check gums"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Swallowing safety decides how you position the client"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "A tooth infection can spread and block the airway"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Poor eating? Look in the mouth first"
+  }
+ ],
+ "nclex": "Airway first, then comfort, then teaching. Swallowing trouble changes how you do mouth care, not whether you do it."
+}

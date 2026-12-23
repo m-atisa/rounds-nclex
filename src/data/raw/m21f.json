@@ -117,7 +117,15 @@
    "hintContent": "Recall when each postoperative wound complication is most likely to occur and what purulent drainage and a rising WBC indicate.",
    "hintStrategy": "Rule out each option using a specific cue in the stem (edge status, hemoglobin, day after surgery). The option that explains every abnormal cue is the priority.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wound-healing-complications|Wound infection: what are the signs?",
+    "wound-healing-complications|Hemorrhage: when and why does it bleed?"
+   ],
+   "hl": [
+    "Infection is a wound getting worse around POD 3–5, with more pain, spreading redness, pus, fever, and a rising WBC.",
+    "Clients with high glucose, poor nutrition, or smoking also need a close watch."
+   ]
   },
   {
    "id": "m21f-004",
@@ -338,7 +346,15 @@
    "hintContent": "Recall when postoperative hemorrhage is most likely, what sanguineous drainage means, and how blood loss changes hemoglobin, HR, BP, and urine output.",
    "hintStrategy": "Decide what the combined data mean before choosing. Then ask which option gets definitive treatment fastest without masking or worsening the problem.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wound-healing-complications|How do you spot hidden bleeding?",
+    "wound-healing-complications|Hemorrhage: when and why does it bleed?"
+   ],
+   "hl": [
+    "Restlessness and a rising heart rate are early cues of bleeding; falling blood pressure is a late sign.",
+    "Stay with the client and notify the surgeon promptly."
+   ]
   },
   {
    "id": "m21f-008",
@@ -437,7 +453,15 @@
    "hintContent": "Recall the signs of dehiscence, which medications and lab values weaken an incision, and how position changes abdominal wall tension.",
    "hintStrategy": "Identify the complication first, then choose the action that immediately lowers the risk of it getting worse. Eliminate anything that increases abdominal pressure or tries to fix the wound yourself.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wound-healing-complications|Dehiscence: what if the wound reopens?",
+    "wound-healing-complications|Evisceration: what do you do first?"
+   ],
+   "hl": [
+    "Place the client in low Fowler's with the knees bent. This relaxes the belly muscles and takes tension off the wound.",
+    "edges partly apart."
+   ]
   },
   {
    "id": "m21f-009",
@@ -447,7 +471,7 @@
     "wound-healing-complications"
    ],
    "ref": "Module 21 · Exemplar 21.C Wound Healing · Health Promotion, Factors Affecting Healing & Exudate Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "stem": "The nurse is completing a preoperative history for a 74-year-old client scheduled for an elective total hip arthroplasty. Which findings increase the client's risk for delayed healing and postoperative wound infection? Select all that apply.",
    "options": [
@@ -477,7 +501,18 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the medications, lifestyle factors, and nutritional problems that impair healing, and which clients count as immunocompromised.",
-   "hintStrategy": "Evaluate each finding on its own: does it reduce oxygen, nutrients, or immune function? Check lab values against normal ranges before deciding."
+   "hintStrategy": "Evaluate each finding on its own: does it reduce oxygen, nutrients, or immune function? Check lab values against normal ranges before deciding.",
+   "guide": [
+    "wound-healing-factors-exudate|Which medicines slow healing?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?",
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?"
+   ],
+   "hl": [
+    "Block the inflammation a wound needs to start healing",
+    "Kills fast-dividing cells, including new wound cells, and lowers WBCs",
+    "nicotine causes vasoconstriction, so less blood reaches the wound.",
+    "Eating 50% or less of meals"
+   ]
   },
   {
    "id": "m21f-011",
@@ -488,7 +523,7 @@
     "pressure-injuries-wound-care-debridement"
    ],
    "ref": "Module 21 · Exemplar 21.C Wound Healing · Wound Healing: Types of Intention, Phases & Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A client has an open abdominal wound that has been healing by secondary intention for 3 weeks after dehiscence. The nurse compares today's weekly wound assessment with last week's. Which findings require follow-up with the provider? Select all that apply.",
    "options": [
@@ -1286,7 +1321,7 @@
     "lifespan-skin"
    ],
    "ref": "Module 21 · Exemplar 21.C Wound Healing · Wound Complications: Hemorrhage, Infection, Dehiscence & Evisceration",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "An 88-year-old client is on POD 5 after hemiarthroplasty for a hip fracture. Which findings should the nurse recognize as possible early cues of a wound infection in this client? Select all that apply.",
    "options": [

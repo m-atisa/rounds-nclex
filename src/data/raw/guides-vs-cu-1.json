@@ -122,7 +122,8 @@
       "<b>On admission</b> and transfer, to set a baseline.",
       "<b>Before and after</b> surgery, invasive procedures, and medicines that affect a vital sign, such as opioids or blood pressure drugs.",
       "<b>Before and after</b> straining activity, such as the first walk after surgery.",
-      "<b>Any time</b> the client looks, acts, or says they feel different."
+      "<b>Any time</b> the client looks, acts, or says they feel different.",
+      "<b>Before an opioid:</b> check respirations, SpO2, blood pressure, and sedation now. A set from hours ago is not enough."
      ],
      "check": {
       "q": "Vital signs are ordered every 4 hours. At hour 2 the client says, “I feel hot and shaky.” What do you do?",
@@ -157,7 +158,10 @@
      "check": {
       "q": "An aide says, “Room 12’s temp was 38.4, so I charted it.” What is the problem?",
       "a": "The value needed to be reported, not just charted. Thank the aide, assess the client now, and be clearer next time about which values to report right away."
-     }
+     },
+     "bullets": [
+      "<b>Keep the task when risk is high,</b> such as the first 15 minutes of a blood transfusion."
+     ]
     },
     {
      "heading": "“Call if” orders: notification parameters",
@@ -213,13 +217,16 @@
      "check": {
       "q": "Yesterday’s temperatures were oral. Today the aide used the axillary site and reports 36.3 °C. Did the client cool down?",
       "a": "Not necessarily. Axillary reads lower than oral. Compare like with like: recheck orally or note the site change before calling it a trend."
-     }
+     },
+     "bullets": [
+      "<b>Before an oral reading:</b> wait 15 to 30 minutes after eating, drinking, or smoking, or use another site. Ice lowers the reading. Hot drinks raise it."
+     ]
     },
     {
      "heading": "Normal range, daily rhythm, and danger zones",
      "keyIdea": "Normal oral is 36.4–37.5 °C (97.5–99.5 °F); temperature runs lowest in the early morning and highest in the late afternoon or evening.",
      "source": "Unit 1 Vital Signs slide 7 (normal oral range, average, time of day, extremes); NCLEX fever threshold added",
-     "body": "<p>Your course gives the normal <b>oral</b> range as <b>36.4–37.5 °C (97.5–99.5 °F)</b>. The traditional average is <b>37 °C (98.6 °F)</b>. Many healthy adults run a bit cooler. That is one more reason to know each client’s baseline.</p><p>Temperature follows a daily rhythm. It is <b>lowest in the early morning</b>, during sleep. It is <b>highest in the late afternoon or early evening</b>. The swing is often up to about 0.5–1 °C. So the same value can mean different things at 0400 and at 1800. Exercise, heat, stress, and ovulation also raise it a little.</p><p>For the NCLEX, call <b>38.0 °C (100.4 °F) or higher</b> a fever, unless the item or order says otherwise. Below <b>35 °C (95 °F)</b> is hypothermia.</p>",
+     "body": "<p>Your course gives the normal <b>oral</b> range as <b>36.4–37.5 °C (97.5–99.5 °F)</b>. The traditional average is <b>37 °C (98.6 °F)</b>. Many healthy adults run a bit cooler. That is one more reason to know each client’s baseline.</p><p>Temperature follows a daily rhythm. It is <b>lowest in the early morning</b>, during sleep. It is <b>highest in the late afternoon or early evening</b>. The swing is about 0.5 °C (0.9 °F). So the same value can mean different things at 0400 and at 1800. Exercise, heat, stress, and ovulation also raise it a little.</p><p>For the NCLEX, call <b>38.0 °C (100.4 °F) or higher</b> a fever, unless the item or order says otherwise. Below <b>35 °C (95 °F)</b> is hypothermia.</p>",
      "table": {
       "headers": [
        "Temperature",
@@ -252,7 +259,13 @@
      "check": {
       "q": "At 0500 a client’s oral temperature is 37.4 °C. At 1700 yesterday it was 37.5 °C. Is the morning value reassuring?",
       "a": "Not fully. Morning is normally the low point, so 37.4 °C at 0500 is high for that time. Watch the next readings and look for other cues."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Hypothermia:</b> take off damp clothes first, then cover with warm blankets. Do not rub the arms or legs.",
+       "<b>Heatstroke:</b> very hot after heat exposure, with confusion. Start rapid cooling and call for help. Fever medicine does not fix it."
+      ]
+     ]
     },
     {
      "heading": "Infants and older adults need closer watching",
@@ -376,7 +389,7 @@
      },
      "check": {
       "q": "A classmate converts 39 °C and gets 127.8 °F. How can you tell it is wrong without redoing it?",
-      "a": "No living body is 134 °F. The answer is outside the body range, so the order of steps was wrong: 39 + 32 = 71, then × 1.8 = 127.8. The right answer is 102.2 °F."
+      "a": "No living body is 127.8 °F. The answer is outside the body range, so the order of steps was wrong: 39 + 32 = 71, then × 1.8 = 127.8. The right answer is 102.2 °F."
      }
     },
     {
@@ -390,6 +403,9 @@
       "Ask what else fits: other vital signs, symptoms, age, and recent events.",
       "Check orders: PRN medicines and notification parameters.",
       "Act within your role and report. Then recheck to evaluate."
+     ],
+     "bullets": [
+      "<b>Did the fever medicine work?</b> Look for a lower temperature, a slower pulse, and no chills. A lower temperature with a faster pulse or new confusion is a warning."
      ]
     },
     {

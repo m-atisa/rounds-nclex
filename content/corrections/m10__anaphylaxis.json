@@ -1,0 +1,240 @@
+[
+ {
+  "lesson": "m10/anaphylaxis",
+  "find": "Keep the IV line open with normal saline.",
+  "replace": "Keep the IV line open with normal saline through new tubing, so no leftover drug or blood goes in.",
+  "why": "Course-test item final-246 keys new tubing; it was not taught."
+ },
+ {
+  "lesson": "m10/anaphylaxis",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Nasal epinephrine:</b> a prescribed spray is another approved form for some clients. The rule is the same: use it first, then call 911.",
+   "section": "What if it happens outside the hospital?"
+  },
+  "why": "Current US option (approved 2024); clients may carry it."
+ },
+ {
+  "id": "nur111-final-246",
+  "set": {
+   "guide": [
+    "anaphylaxis|What does the nurse do first?"
+   ],
+   "hl": [
+    "If a drug is infusing, stop it now.",
+    "Keep the IV line open with normal saline through new tubing, so no leftover drug or blood goes in."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-010",
+  "set": {
+   "guide": [
+    "anaphylaxis|How do you know epinephrine is working?",
+    "anaphylaxis|What does the nurse do first?"
+   ],
+   "hl": [
+    "The airway improved, but circulation is still poor. Keep the client flat with legs raised.",
+    "expect a repeat dose in 5–15 minutes."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-011",
+  "set": {
+   "guide": [
+    "anaphylaxis|What should the client learn before discharge?"
+   ],
+   "hl": [
+    "After a sting reaction, wear closed shoes outdoors and keep drinks covered at picnics.",
+    "Keep them on your body at room temperature, not in a hot car.",
+    "call 911, even if you feel better, because symptoms can return."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-008",
+  "set": {
+   "guide": [
+    "anaphylaxis|What does the nurse do first?",
+    "anaphylaxis|How do you recognize anaphylaxis?"
+   ],
+   "hl": [
+    "Remove the trigger. If a drug is infusing, stop it now.",
+    "Call for help (rapid response team). Stay with the client."
+   ]
+  },
+  "why": "Guide opened a bedside example that matches the item."
+ },
+ {
+  "id": "m10d-019",
+  "set": {
+   "guide": [
+    "anaphylaxis|How do you recognize anaphylaxis?"
+   ],
+   "hl": [
+    "Airway trouble or low BP alone is enough.",
+    "Swollen lips, tongue, or throat; “my throat feels tight”; hoarse voice; stridor; wheezing; hard to breathe"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-015",
+  "set": {
+   "guide": [
+    "anaphylaxis|What should the client learn before discharge?"
+   ],
+   "hl": [
+    "An antihistamine never replaces epinephrine. Taking one and waiting delays life-saving care."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10d-020",
+  "set": {
+   "guide": [
+    "anaphylaxis|What should the client learn before discharge?"
+   ],
+   "hl": [
+    "Read food labels.",
+    "Keep them on your body at room temperature, not in a hot car.",
+    "An antihistamine never replaces epinephrine."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-064",
+  "set": {
+   "guide": [
+    "anaphylaxis|How do you know epinephrine is working?"
+   ],
+   "hl": [
+    "Symptoms can return hours later without a new exposure. This is a biphasic reaction.",
+    "Treat a second wave like the first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-066",
+  "set": {
+   "guide": [
+    "anaphylaxis|Common traps: look-alikes to tell apart",
+    "anaphylaxis|How do you know epinephrine is working?"
+   ],
+   "hl": [
+    "Low BP: flat, legs raised. Breathing trouble with stable BP: sit up. Never stand or walk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-071",
+  "set": {
+   "guide": [
+    "anaphylaxis|How do you recognize anaphylaxis?",
+    "anaphylaxis|What can trigger it?"
+   ],
+   "hl": [
+    "Airway trouble or low BP alone is enough."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-065",
+  "set": {
+   "guide": [
+    "anaphylaxis|What does the nurse do first?",
+    "anaphylaxis|What if it happens outside the hospital?"
+   ],
+   "hl": [
+    "immediate epinephrine, plus EMS activation if outside the hospital."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-033",
+  "set": {
+   "guide": [
+    "anaphylaxis|What does the nurse do first?"
+   ],
+   "hl": [
+    "High-flow oxygen. Large-bore IV access and isotonic fluid (such as normal saline) for low BP, as prescribed. Continuous cardiac and SpO₂ monitoring.",
+    "Repeat every 5–15 minutes if symptoms continue.",
+    "Never let the client stand or walk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: epinephrine first."
+ },
+ {
+  "id": "m10-043",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: epinephrine first."
+ },
+ {
+  "id": "m10-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught teaching list."
+ },
+ {
+  "id": "m10d-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: antihistamine never replaces epinephrine."
+ },
+ {
+  "id": "m10d-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught teaching list."
+ },
+ {
+  "id": "m10d-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Airway rule decides it."
+ },
+ {
+  "id": "m10-x2-070",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught mechanism."
+ },
+ {
+  "id": "m10-x2-074",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts signs by one table."
+ },
+ {
+  "id": "m10-x2-063",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: same drug class."
+ }
+]

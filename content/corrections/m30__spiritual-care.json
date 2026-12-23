@@ -1,0 +1,155 @@
+[
+ {
+  "lesson": "m30/spiritual-care",
+  "find": "No one should pressure his grieving wife to overturn his wishes.",
+  "replace": "No one should pressure his grieving wife to overturn his wishes. If a relative asks what a client has decided, say that question is for the client. Share nothing without the client’s permission.",
+  "why": "sc-005 tests this; not taught"
+ },
+ {
+  "lesson": "m30/spiritual-care",
+  "find": "Illness can block religious practice.",
+  "replace": "Illness can block religious practice. If a client cannot leave the room, bring the practice to them. Teach visiting clergy to wear the gown and gloves the room requires.",
+  "why": "sc-002 tests this; not taught"
+ },
+ {
+  "lesson": "m30/spiritual-care",
+  "find": "Taking part should be voluntary.",
+  "replace": "Taking part should be voluntary. If a coworker is too shaken to focus, have another nurse cover the clients first. Then connect the coworker with peer support, practical help, and check-ins over the next weeks.",
+  "why": "sc-013 and sc-014 test these; not taught"
+ },
+ {
+  "lesson": "m30/spiritual-care",
+  "find": "impaired religiosity, and readiness for enhanced spiritual well-being.",
+  "replace": "impaired religiosity, and readiness for enhanced spiritual well-being. Impaired religiosity means illness or the setting blocks a religious practice, even when faith is still strong.",
+  "why": "sc-029 tests this difference; it was only taught in another lesson"
+ },
+ {
+  "id": "m30-sc-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies stated rules; no weighing of several cues"
+ },
+ {
+  "id": "m30-sc-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies stated rules; no weighing of several cues"
+ },
+ {
+  "id": "m30-sc-002",
+  "set": {
+   "guide": [
+    "spiritual-care|Assessment: screen first, then HOPE, FICA, SPIRIT",
+    "spiritual-care|Hospital resources: chaplains and spiritual care"
+   ],
+   "hl": [
+    "If a client cannot leave the room, bring the practice to them.",
+    "Teach visiting clergy to wear the gown and gloves the room requires.",
+    "Arranging private time for prayer and meditation."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sc-003",
+  "set": {
+   "guide": [
+    "spiritual-care|Diagnosis and planning: client-centered spiritual outcomes",
+    "spiritual-care|Spirituality links to six other concepts"
+   ],
+   "hl": [
+    "Receive meals that follow religious dietary rules and the prescribed diet.",
+    "Work with the dietitian on restrictions and safe fasting"
+   ]
+  },
+  "why": "Old highlight was about vegetarian protein"
+ },
+ {
+  "id": "m30-sc-005",
+  "set": {
+   "guide": [
+    "spiritual-care|Legal issues: rights, refusals, and advocacy",
+    "religious-practices|Christian Science and Jehovah’s Witnesses: refusing treatment"
+   ],
+   "hl": [
+    "If a relative asks what a client has decided, say that question is for the client.",
+    "Share nothing without the client’s permission.",
+    "Ask the client in private which products and procedures they accept."
+   ],
+   "difficulty": 2
+  },
+  "why": "One privacy rule; guide now shows it"
+ },
+ {
+  "id": "m30-sc-013",
+  "set": {
+   "guide": [
+    "spiritual-care|Critical incident stress management for staff"
+   ],
+   "hl": [
+    "If a coworker is too shaken to focus, have another nurse cover the clients first.",
+    "Then connect the coworker with peer support, practical help, and check-ins over the next weeks."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sc-014",
+  "set": {
+   "guide": [
+    "spiritual-care|Critical incident stress management for staff"
+   ],
+   "hl": [
+    "The World Health Organization advises against psychological debriefing to prevent PTSD.",
+    "Taking part should be voluntary.",
+    "Then connect the coworker with peer support, practical help, and check-ins over the next weeks.",
+    "Ongoing distress after a few weeks needs a referral to a mental health professional.",
+    "Expect strong reactions."
+   ],
+   "difficulty": 2
+  },
+  "why": "Items match stated rules"
+ },
+ {
+  "id": "m30-sc-025",
+  "set": {
+   "guide": [
+    "spiritual-care|Assessment in practice: preferences and spiritual decline",
+    "spiritual-care|Legal issues: rights, refusals, and advocacy"
+   ],
+   "hl": [
+    "tell the provider early.",
+    "plan blood-free options the client accepts, such as fluids and volume expanders."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sc-029",
+  "set": {
+   "guide": [
+    "spiritual-care|Diagnosis and planning: client-centered spiritual outcomes"
+   ],
+   "hl": [
+    "Impaired religiosity means illness or the setting blocks a religious practice, even when faith is still strong."
+   ],
+   "difficulty": 2
+  },
+  "why": "Matches one case to a definition the lesson now gives"
+ },
+ {
+  "id": "m30-sc-031",
+  "set": {
+   "guide": [
+    "spiritual-care|Implementation: presence, listening, and religious support"
+   ],
+   "hl": [
+    "Be present, listen, respect privacy, offer choices, and help the client keep their own practices without imposing your beliefs.",
+    "Listen attentively."
+   ]
+  },
+  "why": "Old highlight pointed to humor, a wrong option here"
+ }
+]

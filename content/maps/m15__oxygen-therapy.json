@@ -1,0 +1,87 @@
+{
+ "center": "Oxygen therapy",
+ "note": "Oxygen is a drug: it needs an order, a device, a flow, and a target.",
+ "branches": [
+  {
+   "title": "When it is needed",
+   "link": "is started for",
+   "kind": "sign",
+   "points": [
+    "Low SpO₂ with restlessness, fast heart rate, or hard breathing",
+    "Open the airway first; snoring means blocked",
+    "Emergency: start by protocol, then get the order"
+   ]
+  },
+  {
+   "title": "Low-flow devices",
+   "link": "is given by",
+   "kind": "concept",
+   "points": [
+    "Nasal cannula 1–6 L/min; works with mouth breathing",
+    "Simple mask 5–10 L/min; never under 5",
+    "Clarify any order outside the device range"
+   ]
+  },
+  {
+   "title": "Precise and high oxygen",
+   "link": "is also given by",
+   "kind": "concept",
+   "points": [
+    "Venturi: exact percent, best for clients who keep CO₂",
+    "Nonrebreather 10–15 L/min: highest standard mask",
+    "Bag must stay inflated; if it collapses, raise the flow"
+   ]
+  },
+  {
+   "title": "Check every round",
+   "link": "is checked by",
+   "kind": "action",
+   "points": [
+    "Verify order, set flow, feel it, apply, reassess",
+    "SpO₂ falls: trace wall, tubing, prongs, then client",
+    "Pad ears and nose; add humidity above 4 L/min",
+    "AP measures SpO₂; the RN changes the flow"
+   ]
+  },
+  {
+   "title": "COPD with high CO₂",
+   "link": "needs care in",
+   "kind": "danger",
+   "points": [
+    "Target SpO₂ is usually 88–92%",
+    "New drowsiness after more oxygen: CO₂ is rising",
+    "Lower to target; do not turn oxygen off",
+    "Never hold oxygen from a client with low oxygen"
+   ]
+  },
+  {
+   "title": "Fire safety at home",
+   "link": "is kept safe by",
+   "kind": "teach",
+   "points": [
+    "No smoking, e-cigarettes, candles, or gas flames nearby",
+    "Water-based lubricant only, never petroleum",
+    "Cylinders upright and secured",
+    "Do not raise the flow; call the provider"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 4,
+   "label": "exact oxygen lowers the risk of CO₂ buildup"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "the same signs show if oxygen is working"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "low at 6 L/min means a stronger device is needed"
+  }
+ ],
+ "nclex": "Open the airway, check the system, then adjust oxygen to the ordered target. If the client still worsens, stay and escalate."
+}

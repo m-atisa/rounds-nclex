@@ -1,0 +1,187 @@
+[
+ {
+  "lesson": "m3/comfort-care",
+  "append": {
+   "section": "Heat and cold: use them safely",
+   "field": "bullets",
+   "value": "Client feels faint in a sitz bath? Stay, keep them seated, and call for help. Do not stand them up alone."
+  },
+  "why": "cc-004 tests this; not taught."
+ },
+ {
+  "lesson": "m3/comfort-care",
+  "append": {
+   "section": "Teaching sleep hygiene (Box 3.1)",
+   "field": "bullets",
+   "value": "Awake in bed for about 20 minutes? Get up, do something calm in dim light, and go back when sleepy."
+  },
+  "why": "cc-009 tests this; not taught in this lesson."
+ },
+ {
+  "lesson": "m3/comfort-care",
+  "append": {
+   "section": "Protecting sleep in the hospital (Box 3.2)",
+   "field": "bullets",
+   "value": "If a sleep medicine is given: lower the bed, put the call light in reach, and tell the client to call before getting up."
+  },
+  "why": "cc-015 tests this; not taught."
+ },
+ {
+  "lesson": "m3/comfort-care",
+  "append": {
+   "section": "Collaborative therapies: teach and watch for harm",
+   "field": "bullets",
+   "value": "BP or pulse up on milnacipran? Let the client rest 5 minutes, recheck, then notify the provider if it stays high. Never change the dose yourself."
+  },
+  "why": "cc-031 tests this; not taught."
+ },
+ {
+  "lesson": "m3/comfort-care",
+  "append": {
+   "section": "Worked case, part 2: fibromyalgia and discharge teaching",
+   "field": "bullets",
+   "value": "Words such as “I don’t see the point of anything” are a warning sign. Ask directly about suicide before other care."
+  },
+  "why": "cc-041 tests this; not taught here."
+ },
+ {
+  "lesson": "m3/comfort-care",
+  "append": {
+   "section": "Worked case, part 2: fibromyalgia and discharge teaching",
+   "field": "bullets",
+   "value": "Judge the plan by function: hours of sleep, work, and self-care. A small drop in the pain score is not enough."
+  },
+  "why": "cc-042 tests this; not stated."
+ },
+ {
+  "id": "m3-cc-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught caution."
+ },
+ {
+  "id": "m3-cc-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m3-cc-032",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught side effect."
+ },
+ {
+  "id": "m3-cc-038",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Chooses a first action from a cue."
+ },
+ {
+  "id": "m3-cc-009",
+  "set": {
+   "difficulty": 2,
+   "hl": [
+    "Awake in bed for about 20 minutes? Get up, do something calm in dim light, and go back when sleepy.",
+    "Use the bed only for sleep and sex."
+   ]
+  },
+  "why": "Highlights the exact rule; one step."
+ },
+ {
+  "id": "m3-cc-004",
+  "set": {
+   "hl": [
+    "Stay, keep them seated, and call for help.",
+    "May cause faintness; call light in reach"
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m3-cc-005",
+  "set": {
+   "hl": [
+    "Stop for blisters, numbness, mottling, or more pain.",
+    "The RN assesses first, teaches, and evaluates the response."
+   ]
+  },
+  "why": "Highlights what the aide must report."
+ },
+ {
+  "id": "m3-cc-015",
+  "set": {
+   "hl": [
+    "lower the bed, put the call light in reach, and tell the client to call before getting up",
+    "sleep medicines raise the risk of falls and delirium"
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m3-cc-018",
+  "set": {
+   "hl": [
+    "Check the room and equipment first. Then ask short yes-or-no questions",
+    "Watch for a nod, a hand squeeze, or a blink."
+   ]
+  },
+  "why": "Fuller match."
+ },
+ {
+  "id": "m3-cc-031",
+  "set": {
+   "guide": [
+    "comfort-care|Collaborative therapies: teach and watch for harm"
+   ],
+   "hl": [
+    "Let the client rest 5 minutes, recheck, then notify the provider if it stays high."
+   ]
+  },
+  "why": "Highlights the action; drops an unrelated section."
+ },
+ {
+  "id": "m3-cc-041",
+  "set": {
+   "guide": [
+    "comfort-care|Worked case, part 2: fibromyalgia and discharge teaching",
+    "comfort-alterations|Emotional, spiritual, and social alterations"
+   ],
+   "hl": [
+    "Ask directly about suicide before other care.",
+    "ask directly about suicide"
+   ]
+  },
+  "why": "Highlighted general interview lines."
+ },
+ {
+  "id": "m3-cc-042",
+  "set": {
+   "guide": [
+    "comfort-care|Worked case, part 2: fibromyalgia and discharge teaching"
+   ],
+   "hl": [
+    "Judge the plan by function: hours of sleep, work, and self-care."
+   ]
+  },
+  "why": "Opens the exact rule."
+ },
+ {
+  "id": "m3-cc-037",
+  "set": {
+   "guide": [
+    "comfort-care|Teaching sleep hygiene (Box 3.1)",
+    "comfort-care|Worked case: Ms. Daves at the orthopedic clinic"
+   ],
+   "hl": [
+    "Keep regular bed and wake times. Avoid daytime naps.",
+    "For fatigue, teach sleep hygiene, pacing, and daylight exposure during the day."
+   ]
+  },
+  "why": "Adds pacing and daylight."
+ }
+]

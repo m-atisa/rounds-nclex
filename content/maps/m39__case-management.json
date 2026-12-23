@@ -1,0 +1,90 @@
+{
+ "center": "Case management and pathways",
+ "note": "One plan, one coordinator, many services. Change the plan when the client changes.",
+ "branches": [
+  {
+   "title": "Who needs it",
+   "link": "is meant for",
+   "kind": "concept",
+   "points": [
+    "Chronic, complex, or keeps coming back",
+    "Needs several services or home equipment",
+    "Function drops during the stay",
+    "Not a short illness that will resolve"
+   ]
+  },
+  {
+   "title": "Four jobs in order",
+   "link": "is done by",
+   "kind": "action",
+   "points": [
+    "Assess the whole person and home first",
+    "Plan with the client and their culture",
+    "Coordinate the team and referrals",
+    "Monitor and revise"
+   ]
+  },
+  {
+   "title": "Critical pathway",
+   "link": "is guided by",
+   "kind": "concept",
+   "points": [
+    "Standard team plan for a predictable condition",
+    "Diagnosis, interventions, time frames, expected outcomes",
+    "Adjust it for problems such as dementia",
+    "No expected outcome means no way to compare"
+   ]
+  },
+  {
+   "title": "When progress is off track",
+   "link": "must handle",
+   "kind": "action",
+   "points": [
+    "Bedside nurse: assess, keep safe, notify, chart",
+    "Treat a fixable cause first, such as pain",
+    "Case manager: adjust the plan, study trends",
+    "Same problem in many clients: fix the system"
+   ]
+  },
+  {
+   "title": "Vulnerable groups",
+   "link": "protects",
+   "kind": "teach",
+   "points": [
+    "Pregnancy: early prenatal care and support",
+    "Children: surgery stages or lifelong school help",
+    "Older adults: one medicine list, end-of-life wishes",
+    "Disability: realistic goals set with the client"
+   ]
+  },
+  {
+   "title": "Act right away",
+   "link": "is alerted by",
+   "kind": "danger",
+   "points": [
+    "Caregiver backs out: revise the plan today",
+    "Abuse or neglect: report suspicion, not proof",
+    "Warm swollen calf: stop walking and notify",
+    "No home health referral on discharge day"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Expected outcomes show when a client is off track"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Meet the client at admission, not discharge day"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Ask about safety in private"
+  }
+ ],
+ "nclex": "Ask first: can I assess or fix this at the bedside now? Then notify. Assess before any referral."
+}

@@ -1,0 +1,90 @@
+{
+ "center": "How drugs move, help, and harm",
+ "note": "The same dose can help one client and harm another. Link new signs to the drug.",
+ "branches": [
+  {
+   "title": "The drug’s trip",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Absorbed into blood; IV skips this step",
+    "Liver breaks down part of a swallowed dose",
+    "Carried on albumin; only free drug acts",
+    "Kidneys remove most drugs"
+   ]
+  },
+  {
+   "title": "Why drugs build up",
+   "link": "explains",
+   "kind": "cause",
+   "points": [
+    "Older age, weak liver, weak kidneys",
+    "Newborns clear drugs slowly",
+    "Low albumin leaves more free drug",
+    "Another drug or food can raise the level"
+   ]
+  },
+  {
+   "title": "Check before giving",
+   "link": "is made safer by",
+   "kind": "test",
+   "points": [
+    "Creatinine clearance, not creatinine alone",
+    "Child: weight in kilograms, dose checked",
+    "Trough: blood drawn just before the next dose",
+    "Read the level with the client’s signs"
+   ]
+  },
+  {
+   "title": "Signs of too much",
+   "link": "can cause",
+   "kind": "sign",
+   "points": [
+    "Digoxin: nausea, yellow vision, slow pulse",
+    "Opioid: very sleepy, slow breathing",
+    "Lithium: coarse shaking, confusion",
+    "Hold the dose, assess, call"
+   ]
+  },
+  {
+   "title": "Severe allergy",
+   "link": "can trigger",
+   "kind": "danger",
+   "points": [
+    "Hives, throat tightness, wheeze, low pressure",
+    "Stop the drug; keep the IV",
+    "Epinephrine in the outer thigh first",
+    "Watch for a second reaction"
+   ]
+  },
+  {
+   "title": "Teach the client",
+   "link": "is improved by",
+   "kind": "teach",
+   "points": [
+    "Read active ingredients; avoid double acetaminophen",
+    "One pharmacy; list herbs and OTC drugs",
+    "Tolerance is not addiction",
+    "Never stop a needed drug alone"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Drug that cannot leave becomes toxic"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Labs and levels can warn early"
+  },
+  {
+   "from": 5,
+   "to": 1,
+   "label": "Full drug lists catch interactions"
+  }
+ ],
+ "nclex": "New confusion, a fall, or poor appetite in an older adult: ask first if a drug caused it."
+}

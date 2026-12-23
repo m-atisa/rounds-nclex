@@ -1,0 +1,161 @@
+[
+ {
+  "lesson": "m21/lifespan-skin",
+  "find": "Below 3.5 g/dL means poor nutrition and slower healing.",
+  "replace": "Below 3.5 g/dL can mean poor nutrition and slower healing.",
+  "why": "Albumin also falls with illness and inflammation, so it is not proof of poor nutrition."
+ },
+ {
+  "lesson": "m21/lifespan-skin",
+  "find": "Albumin below 3.5 g/dL means poor nutrition and slower healing.",
+  "replace": "Albumin below 3.5 g/dL with poor intake points to poor nutrition and slower healing.",
+  "why": "Same albumin caution as the worked case."
+ },
+ {
+  "lesson": "m21/lifespan-skin",
+  "append": {
+   "section": "What is normal newborn skin?",
+   "field": "bullets",
+   "value": [
+    "<b>Sleep safety:</b> dress the baby in layers or a sleep sack. Keep loose blankets out of the crib.",
+    "<b>Fever in a baby under 3 months:</b> 38.0 °C (100.4 °F) or higher needs medical care right away, even without a rash."
+   ]
+  },
+  "why": "Keeping a newborn covered needs the safe-sleep limit; young-infant fever threshold decides a triage item."
+ },
+ {
+  "lesson": "m21/lifespan-skin",
+  "append": {
+   "section": "What skin problems are common in children?",
+   "field": "bullets",
+   "value": "<b>Pregnant contacts:</b> fifth disease can harm an unborn baby. A pregnant person who was exposed should call the provider."
+  },
+  "why": "High-yield NCLEX teaching point for fifth disease."
+ },
+ {
+  "lesson": "m21/lifespan-skin",
+  "append": {
+   "section": "What changes during pregnancy?",
+   "field": "bullets",
+   "value": "<b>Not expected:</b> strong itching on the palms and soles, often worse at night and without a rash. It can mean a liver problem of pregnancy (cholestasis). Report it promptly."
+  },
+  "why": "Itch was taught only as expected; this is the red flag to separate from it."
+ },
+ {
+  "lesson": "m21/lifespan-skin",
+  "append": {
+   "section": "How do you protect fragile older skin?",
+   "field": "steps",
+   "value": "Check bath water with a thermometer or an elbow first, since the client may not feel that it is too hot."
+  },
+  "why": "m21-x2-052 keys this and the lesson did not teach it."
+ },
+ {
+  "id": "m21c-003",
+  "set": {
+   "guide": [
+    "lifespan-skin|How do you protect fragile older skin?",
+    "diagnostics-labs-nutrition|How should clients bathe and care for skin?"
+   ],
+   "hl": [
+    "Bathe every other day in lukewarm water with a mild, fragrance-free cleanser.",
+    "Moisturize right after bathing while skin is still damp."
+   ]
+  },
+  "why": "Older-skin bathing rule is taught in this lesson."
+ },
+ {
+  "id": "m21-x2-032",
+  "set": {
+   "guide": [
+    "lifespan-skin|What is not normal at any age?",
+    "lifespan-skin|What is normal newborn skin?"
+   ],
+   "hl": [
+    "A rash in a newborn or child with fever, poor feeding, or lethargy.",
+    "38.0 °C (100.4 °F) or higher needs medical care right away"
+   ]
+  },
+  "why": "Guide opened benign rash patterns; the red flag decides."
+ },
+ {
+  "id": "m21-x2-038",
+  "set": {
+   "guide": [
+    "lifespan-skin|What changes during pregnancy?",
+    "lifespan-skin|What is not normal at any age?"
+   ],
+   "hl": [
+    "Darker skin areas, stretch marks, and itch are expected in pregnancy",
+    "A mole that is new, changing, bleeding, or itching.",
+    "A sore that does not heal."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-044",
+  "set": {
+   "guide": [
+    "lifespan-skin|What is not normal at any age?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ],
+   "hl": [
+    "Bruises in different stages, in protected areas (inner arms, trunk, buttocks), in patterns",
+    "A sore that does not heal.",
+    "Signs of infection in a skin tear or wound: spreading redness, warmth, swelling, pus."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-050",
+  "set": {
+   "guide": [
+    "lifespan-skin|What is not normal at any age?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ],
+   "hl": [
+    "Signs of infection in a skin tear or wound: spreading redness, warmth, swelling, pus.",
+    "Flat purple patches on forearms and hands; expected"
+   ]
+  },
+  "why": "Guide opened normal aging; infection signs decide."
+ },
+ {
+  "id": "m21-x2-052",
+  "set": {
+   "guide": [
+    "lifespan-skin|How do you protect fragile older skin?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ],
+   "hl": [
+    "Check bath water with a thermometer or an elbow first",
+    "Inspect the skin daily, since the client may not feel an injury.",
+    "Pad bed rails, wheelchair arms, and leg rests. Long sleeves protect the forearms."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21a-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal finding or one pattern to match."
+ },
+ {
+  "id": "m21-x2-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal finding or one pattern to match."
+ },
+ {
+  "id": "m21-x2-046",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal finding or one pattern to match."
+ }
+]

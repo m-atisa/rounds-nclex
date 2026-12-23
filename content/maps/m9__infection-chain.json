@@ -1,0 +1,90 @@
+{
+ "center": "Chain of infection and asepsis",
+ "note": "Six links must connect for infection to spread. Breaking any one link stops it.",
+ "branches": [
+  {
+   "title": "The six links",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Germ, then the reservoir where it lives",
+    "Way out, then how it travels",
+    "Way in, then a susceptible host",
+    "Colonized: germs present, no harm, can still spread"
+   ]
+  },
+  {
+   "title": "Who is most at risk",
+   "link": "lands in",
+   "kind": "cause",
+   "points": [
+    "Very young, very old, or poorly nourished",
+    "Diabetes, steroids, chemotherapy, or transplant medicines",
+    "Lines, catheters, and wounds open a door",
+    "Antibiotics and acid reducers weaken gut defenses"
+   ]
+  },
+  {
+   "title": "Match precautions to spread",
+   "link": "is sorted by",
+   "kind": "test",
+   "points": [
+    "Contact: gown, gloves; MRSA wound, C. diff, scabies",
+    "Droplet: mask; influenza, pertussis, meningococcal meningitis",
+    "Airborne: N95, negative pressure; TB, measles, chickenpox",
+    "Start when illness is suspected, not when confirmed"
+   ]
+  },
+  {
+   "title": "Hands and protective gear",
+   "link": "is broken by",
+   "kind": "action",
+   "points": [
+    "Hand hygiene is the most important step",
+    "C. diff: soap and water, bleach cleaning",
+    "On: gown, mask, eyewear, gloves",
+    "Off: gloves, eyewear, gown, mask, then clean hands"
+   ]
+  },
+  {
+   "title": "Clean versus sterile technique",
+   "link": "is blocked by",
+   "kind": "action",
+   "points": [
+    "Clean: oral care, feeding tube, enema",
+    "Sterile: urinary catheter, central line dressing, surgery",
+    "Outer 1 inch and below waist are not sterile",
+    "Torn, wet, or in doubt: discard and start again"
+   ]
+  },
+  {
+   "title": "Protect the host and teach",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Vaccines, protein, fluids, and intact skin",
+    "Cover coughs and wounds; do not share towels",
+    "Never recap needles; use a sharps container",
+    "COVID-19: new confusion or falling oxygen, act now"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "How the germ travels decides which gear you wear"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Sterile technique guards every opening into the body"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Each link has a nursing action that breaks it"
+  }
+ ],
+ "nclex": "Ask how this germ travels, then choose the action that breaks that link now. Isolate on suspicion."
+}

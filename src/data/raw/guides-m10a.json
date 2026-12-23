@@ -213,7 +213,10 @@
      "check": {
       "q": "A chart says \"tendinitis.\" What does that tell you?",
       "a": "The tendon is inflamed. Expect local pain, swelling, warmth, and reduced use of that area."
-     }
+     },
+     "bullets": [
+      "<b>Assess how the organ works.</b> Nephritis: urine output and appearance. Bronchitis: cough and lung sounds. Colitis: stools and fluid loss."
+     ]
     },
     {
      "heading": "Is it local or whole-body?",
@@ -252,7 +255,10 @@
      "check": {
       "q": "A client with pancreatitis has epigastric tenderness, T 38.9 °C, WBC 15,200/mm³, fatigue, and guarding. Which findings are systemic?",
       "a": "The fever, high WBC, and fatigue. Tenderness and guarding are local signs at the pancreas."
-     }
+     },
+     "bullets": [
+      "<b>“More than” means more than.</b> HR exactly 90 or RR exactly 20 does not meet the cutoff."
+     ]
     },
     {
      "heading": "When does inflammation become harmful?",
@@ -262,7 +268,8 @@
      "bullets": [
       "<b>Misdirected at self (autoimmune).</b> The immune system attacks normal tissue. Slide examples: rheumatoid arthritis (RA), which can deform joints; lupus (SLE), which can inflame skin, joints, and kidneys; psoriasis, with thick, scaly patches; and Guillain-Barré syndrome, which inflames nerves.",
       "<b>Never switches off (chronic).</b> It lasts months to years and slowly damages tissue, as in COPD or RA.",
-      "<b>Too strong or too widespread.</b> Overactive chemicals cause allergic reactions and anaphylaxis. Swelling can close the airway and blood pressure can crash in minutes."
+      "<b>Too strong or too widespread.</b> Overactive chemicals cause allergic reactions and anaphylaxis. Swelling can close the airway and blood pressure can crash in minutes.",
+      "<b>Watch breathing in Guillain-Barré syndrome.</b> Weakness often moves up from the legs. If it reaches the breathing muscles, the client can stop breathing. See this client first."
      ],
      "analogy": "A smoke alarm saves lives until it is wired wrong. If it goes off with no fire (autoimmune), never stops beeping (chronic), or sets off every sprinkler at once (anaphylaxis), the safety system itself causes damage.",
      "check": {
@@ -532,7 +539,10 @@
      "check": {
       "q": "What mainly causes swelling 3 hours after a fall, and how does elevation help?",
       "a": "Increased capillary permeability lets fluid leak into tissue. Raising the leg above the heart lowers capillary pressure and helps fluid drain back through veins and lymph."
-     }
+     },
+     "bullets": [
+      "<b>Airway warning signs:</b> muffled or hoarse voice, drooling, swelling under the tongue, or noisy breathing. Act now and call for help."
+     ]
     },
     {
      "heading": "Why does it hurt and stop working?",
@@ -910,7 +920,8 @@
       "<b>Keep monitoring:</b> less thin pale pink drainage than yesterday; scant serous drainage.",
       "<b>Report:</b> thick, yellow-green, foul drainage (likely infection).",
       "<b>Report now:</b> a sudden rise in bright red drainage soaking the dressing (possible bleeding). Check vital signs.",
-      "<b>Report:</b> cloudy drainage with redness spreading past the incision (spreading infection)."
+      "<b>Report:</b> cloudy drainage with redness spreading past the incision (spreading infection).",
+      "<b>Suspected bleeding, in order:</b> check vital signs and the incision, apply firm pressure as appropriate, then notify the surgeon. Do not just cover it and wait."
      ],
      "example": "Twelve hours after a hip replacement, Mr. L's dressing has a 3 cm spot of thin, pale pink drainage. T 37.4 °C, HR 84, BP 126/74. This is expected serosanguineous drainage with stable vital signs. The nurse outlines the spot with the time and keeps monitoring. No culture or call about bleeding is needed."
     },
@@ -957,7 +968,10 @@
      "check": {
       "q": "An open wound is beefy red, moist, granular, and bleeds slightly when touched. Good or bad?",
       "a": "Good. This is healthy granulation tissue in the reparative phase. Protect it, because it is fragile."
-     }
+     },
+     "bullets": [
+      "<b>Early scar worries:</b> pink and slightly raised at 3 weeks is normal. A keloid is a scar that grows past the edges of the wound."
+     ]
     },
     {
      "heading": "Is repair on track, and what feeds it?",
@@ -1209,7 +1223,7 @@
      "heading": "What do prostaglandins do?",
      "keyIdea": "Prostaglandins cause pain, fever, and vasodilation, so blocking them is the main goal of anti-inflammatory drugs.",
      "source": "Inflammation slides 12, 22; NSAID safety added for the NCLEX",
-     "body": "<p>Cells make <b>prostaglandins</b> at the site using enzymes called COX. Your slides list <b>vasodilation, pain, and fever</b>. They also add to leakiness and white cell attraction. They cause fever by resetting the brain's thermostat (hypothalamus). They cause pain by making nerves more sensitive.</p><p>Your slides say drug therapy aims to lower inflammation, pain, and fever. Its target is to <b>block prostaglandins</b>. The table lists the drugs on your slides. Aspirin and NSAIDs block COX, so less prostaglandin is made. The result is less pain, fever, and swelling. They do not kill germs or block histamine. Judge ibuprofen by pain, swelling, and fever.</p><p>Prostaglandins also protect the stomach lining and support kidney blood flow. So NSAIDs can harm both. Teach clients to take them with food. Report black stools or vomiting blood. Falling urine output or rising creatinine means hold and report.</p>",
+     "body": "<p>Cells make <b>prostaglandins</b> at the site using enzymes called COX. Your slides list <b>vasodilation, pain, and fever</b>. They also add to leakiness and white cell attraction. They cause fever by resetting the brain's thermostat (hypothalamus). They cause pain by making nerves more sensitive.</p><p>Your slides say drug therapy aims to lower inflammation, pain, and fever. Its target is to <b>block prostaglandins</b>. The table lists the drugs on your slides. Aspirin and NSAIDs block COX, so less prostaglandin is made. The result is less pain, fever, and swelling. They do not kill germs or block histamine. Judge ibuprofen by pain, swelling, and fever.</p><p>Prostaglandins also protect the stomach lining and support kidney blood flow. So NSAIDs can harm both. Teach clients to take them with food. Food protects the stomach, not the kidneys. The risk of a bleed climbs when a client takes two of these drugs together, such as ibuprofen with aspirin, naproxen, or prednisone. Report black stools or vomiting blood. Falling urine output or rising creatinine means hold and report.</p>",
      "bullets": [
       "Before an NSAID, screen for kidney problems, past GI bleeding, and past reactions to aspirin or NSAIDs.",
       "An NSAID can bring down fever and pain without fixing an infection. Judge the client by breathing, oxygen, and local signs, not temperature alone.",
@@ -1672,7 +1686,11 @@
      "heading": "What if acute strikes on top of chronic?",
      "keyIdea": "In a client with chronic disease, new sudden changes are the priority; stable baseline findings can wait.",
      "source": "Added for the NCLEX — not in course materials",
-     "body": "<p>Clients with chronic inflammation have abnormal findings every day. Compare with their <b>baseline</b>. Stable, known problems are not the emergency. New or sudden changes are, especially in the ABCs.</p><p>A sudden high fever, rigors, a new hot joint, spreading redness, or new bands suggest a new acute process, such as infection. Report it promptly. A new sign of organ damage outranks abnormal-but-stable baseline findings. Acute inflammation that worsens despite treatment, like cellulitis spreading on antibiotics, also outranks stable chronic symptoms.</p>"
+     "body": "<p>Clients with chronic inflammation have abnormal findings every day. Compare with their <b>baseline</b>. Stable, known problems are not the emergency. New or sudden changes are, especially in the ABCs.</p><p>A sudden high fever, rigors, a new hot joint, spreading redness, or new bands suggest a new acute process, such as infection. Report it promptly. A new sign of organ damage outranks abnormal-but-stable baseline findings. Acute inflammation that worsens despite treatment, like cellulitis spreading on antibiotics, also outranks stable chronic symptoms.</p>",
+     "bullets": [
+      "<b>COPD baseline:</b> daily cough, barrel chest, short breath with walking. <b>New danger:</b> short breath at rest, fast breathing, falling oxygen, or confusion.",
+      "<b>Lupus baseline:</b> tiredness, joint aches, faint rash. <b>New danger:</b> rising creatinine means the kidneys are being harmed. Report it."
+     ]
     },
     {
      "heading": "Common traps",

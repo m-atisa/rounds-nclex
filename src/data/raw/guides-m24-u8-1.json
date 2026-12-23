@@ -251,7 +251,10 @@
      "check": {
       "q": "A client refuses hospital meals but will not say why. Is that a behavior or a value?",
       "a": "The refusal is an observable behavior. The reason, such as a food law, a hot and cold belief, or fear, is the unseen value. Ask before you plan."
-     }
+     },
+     "bullets": [
+      "<b>Grief looks different across families.</b> Loud crying may be a way to honor the person who died. Offer a private room instead of asking the family to be quiet."
+     ]
     },
     {
      "heading": "Health belief systems: what causes illness?",
@@ -342,8 +345,8 @@
      "body": "<p>Your slide says belief systems can affect the course and outcome of illness and disease. They can create barriers to necessary care. The last bullet is garbled: “Nurses can arise when different health belief systems conflict.” The evident meaning is that <b>conflict can arise when health belief systems differ</b>. That includes the client’s, the nurse’s, and the hospital’s own biomedical beliefs.</p><p>Your first job is to understand, not to win. Ask what the client believes and why. Then sort each practice into one of three groups:</p>",
      "bullets": [
       "<b>Helpful or harmless: keep it.</b> Prayer, a blessed cord on the wrist, or family foods that fit the diet.",
-      "<b>Can be adjusted: accommodate or negotiate.</b> Give a pill with warm tea instead of ice water.",
-      "<b>Harmful: repattern it.</b> Explain the risk in plain words and agree on a safer change. Examples include an herb that interacts with warfarin or skipping insulin during a fast."
+      "<b>Can be adjusted: accommodate or negotiate.</b> Give a pill with warm tea instead of ice water. Ask if a protective amulet can be taped or pinned in place, per policy, during surgery.",
+      "<b>Harmful: repattern it.</b> Explain the risk in plain words and agree on a safer change. Examples include an herb that interacts with a medicine, such as St. John’s wort with an antidepressant. Others are skipping insulin during a fast, or giving a child a stomach powder such as greta, which can contain lead. Tell the family about the risk and call the provider."
      ],
      "example": "Your study guide describes Naomi, a teen with severe endometriosis pain. Her mother refuses hormonal medicine and wants “natural” therapies while Naomi cries in pain. The nurse does not dismiss the mother. She asks what “natural” means to the family and explains the disease simply. She offers pain options that fit their values and helps mother, daughter, and provider trust each other.",
      "analogy": "These three steps match Leininger’s culture care modes: preserve, accommodate or negotiate, and repattern. The LEARN model (Listen, Explain, Acknowledge, Recommend, Negotiate) gives you the words. Both are taught in Cultural Competence."
@@ -374,7 +377,11 @@
      "check": {
       "q": "A client who arrived as a refugee 4 months ago sleeps poorly, cries often, and says, “Nothing here makes sense.” What is the nurse likely seeing?",
       "a": "Culture shock or acculturative stress. Assess mood and safety, ask about supports, and refer to social work or mental health as needed."
-     }
+     },
+     "bullets": [
+      "<b>Safety comes first:</b> if a client hints at not wanting to live, ask directly about suicidal thoughts and a plan. Do this before teaching or referral.",
+      "<b>Stress can show up in the body:</b> headaches, poor sleep, and irritability may come from adapting. Speaking the home language is a strength, not a symptom."
+     ]
     },
     {
      "heading": "How we view other cultures: words to know",

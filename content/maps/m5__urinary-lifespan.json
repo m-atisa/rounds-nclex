@@ -1,0 +1,87 @@
+{
+ "center": "Urinary changes across life",
+ "note": "What is normal for voiding at each age, and what is a warning sign.",
+ "branches": [
+  {
+   "title": "Newborn",
+   "link": "begins at birth with",
+   "kind": "concept",
+   "points": [
+    "Immature kidneys: small fluid errors cause dehydration or overload.",
+    "Void expected by 24 hours. None by 48 hours: report.",
+    "Not voided yet: check intake, bladder distention, restlessness, and pain."
+   ]
+  },
+  {
+   "title": "Child",
+   "link": "develops control in",
+   "kind": "concept",
+   "points": [
+    "Control comes between 2 and 5 years, daytime first.",
+    "Bedwetting is not a concern until after age 7.",
+    "New daytime wetting needs evaluation.",
+    "Teach girls to wipe front to back."
+   ]
+  },
+  {
+   "title": "Pregnancy",
+   "link": "is stressed by",
+   "kind": "cause",
+   "points": [
+    "Frequency early, eases mid-pregnancy, returns late.",
+    "Kidney filtration rises up to 50%.",
+    "Glucose in urine may be normal: report and check blood glucose.",
+    "Burning is never expected: think infection."
+   ]
+  },
+  {
+   "title": "After birth",
+   "link": "needs checks after",
+   "kind": "sign",
+   "points": [
+    "Large voids with a firm, midline fundus: expected.",
+    "Fundus high and to one side: full bladder. Help her void first.",
+    "A full bladder can increase bleeding."
+   ]
+  },
+  {
+   "title": "Older adult changes",
+   "link": "slows with",
+   "kind": "concept",
+   "points": [
+    "Less kidney blood flow: lower filtration, slower drug clearance.",
+    "Stiffer bladder holds less and leaves more urine behind.",
+    "More urine at night is normal. Leaking and retention are not."
+   ]
+  },
+  {
+   "title": "Protect the older adult",
+   "link": "is kept safe by",
+   "kind": "action",
+   "points": [
+    "Fluids by day, taper in the evening. Do not restrict.",
+    "Morning diuretics, night-light, bedside commode, call light.",
+    "New confusion: suspect dehydration, infection, or low sodium. Report.",
+    "Question standard doses of kidney-cleared drugs."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Kidneys are weakest at both ends of life"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Extra pregnancy fluid leaves as large voids"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Each aging change explains a safety step"
+  }
+ ],
+ "nclex": "Ask first: is this normal for this age? No newborn void by 48 hours, new daytime wetting, and new confusion are not normal."
+}

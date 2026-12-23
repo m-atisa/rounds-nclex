@@ -339,7 +339,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The client with a new change in breathing, oxygen level, circulation, or alertness.",
+    "New restlessness with a low SpO2"
+   ]
   },
   {
    "id": "m39-pro-003",
@@ -1107,7 +1114,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1306,7 +1313,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "case-management|Case management across the lifespan",
+    "case-management|North Carolina practice note"
+   ],
+   "hl": [
+    "If a dependent child is found neglected, report it to the county DSS (child protective services) right away. Do not wait for proof."
+   ]
   },
   {
    "id": "m39-pro-030",
@@ -1435,7 +1449,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1746,7 +1760,7 @@
     "Incorrect. The U.S. does not use a socialized system; it relies largely on voluntary insurance plus public programs for eligible groups.",
     "Correct. The U.S. has the highest obesity rate among comparable countries, another outcome that lags despite high spending."
    ],
-   "rationale": "The resident’s statement assumes that spending equals health. Commonwealth Fund comparisons show that the United States spends more on healthcare than other high-income countries yet has the highest obesity rate, chronic disease burden, and suicide rate and the lowest life expectancy. Drivers of cost include administrative waste, high drug prices, and public health shocks such as the COVID-19 pandemic. The chronic disease option is tempting because it is phrased like an outcome statistic, but it reverses the finding. Unlike the United Kingdom and Canada, the U.S. does not have a nationalized or socialized system.",
+   "rationale": "The resident’s statement assumes that spending equals health. Commonwealth Fund comparisons show that the United States spends more on healthcare than other high-income countries. Yet it has the highest obesity rate and chronic disease burden, a high suicide rate, and the lowest life expectancy. Drivers of cost include administrative waste, high drug prices, and public health shocks such as the COVID-19 pandemic. The chronic disease option is tempting because it is phrased like an outcome statistic, but it reverses the finding. Unlike the United Kingdom and Canada, the U.S. does not have a nationalized or socialized system.",
    "takeaway": "The U.S. spends the most but has worse outcomes than peer countries; spending does not equal health.",
    "hintContent": "Does higher U.S. spending translate into better outcomes than in peer countries?",
    "hintStrategy": "When a client states a misconception, select only accurate statements that correct it; check each option for reversed facts.",
@@ -1755,7 +1769,14 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "cost-effective-care|How does the U.S. compare with other countries?"
+   ],
+   "hl": [
+    "the most spending, yet the highest obesity rate, the highest chronic disease burden, a high suicide rate, and the lowest life expectancy.",
+    "administrative waste, high drug prices, and public health shocks."
+   ]
   },
   {
    "id": "m39-pro-042",

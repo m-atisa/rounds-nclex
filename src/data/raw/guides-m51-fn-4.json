@@ -211,7 +211,10 @@
      "check": {
       "q": "As you hand a client his tablets, he says, “I’ve never taken a yellow pill before.” What do you do?",
       "a": "Stop and do not give it. Recheck the order, MAR, and label. Ask pharmacy whether the product changed, then explain what you found."
-     }
+     },
+     "bullets": [
+      "<b>The client questions a pill:</b> stop. Recheck the label, order, and MAR before you explain anything."
+     ]
     },
     {
      "heading": "Timing, crushing, PRN follow-up, and refusals",
@@ -221,7 +224,13 @@
      "check": {
       "q": "A client asks you to crush her nifedipine ER tablet because it is hard to swallow. What do you do?",
       "a": "Do not crush it. Crushing could release the full dose at once and drop her blood pressure. Ask the pharmacist or prescriber about another form."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Late meal:</b> hold rapid-acting mealtime insulin until the food is there and the client can eat.",
+       "<b>Good response to an opioid:</b> less pain, awake and talking, and normal breathing. Low pain in a client who is hard to wake is danger, not success."
+      ]
+     ]
     },
     {
      "heading": "Error-prone abbreviations: write it out",
@@ -313,7 +322,7 @@
      "heading": "Barcode scanning and look-alike, sound-alike drugs",
      "keyIdea": "Scan the armband and every drug at the bedside, stop and investigate every alert, and use tall man letters and separate storage for look-alike names.",
      "source": "Learning outcome 51.D (added for the NCLEX): barcode medication administration and ISMP look-alike, sound-alike guidance; Exemplar 51.D summary §4, p. 2897 (right patient, right drug)",
-     "body": "<p><b>Barcode medication administration (BCMA)</b> helps check the right patient, drug, dose, and time. At the bedside, you scan the client’s armband and then each drug. The system compares them with the MAR.</p><p>BCMA works only when used as designed. <b>Workarounds</b> defeat it. Examples: scanning a spare armband taped to the cart, or overriding an alert without checking. When the scanner alerts, stop and find the cause before giving anything. If a barcode will not scan, follow policy and tell pharmacy.</p><p><b>Look-alike, sound-alike (LASA)</b> drugs have names or packages that are easy to confuse. Examples are hydroxyzine and hydralazine, or DOPamine and DOBUTamine.</p>",
+     "body": "<p><b>Barcode medication administration (BCMA)</b> helps check the right patient, drug, dose, and time. At the bedside, you scan the client’s armband and then each drug. The system compares them with the MAR.</p><p>BCMA works only when used as designed. <b>Workarounds</b> defeat it. Examples: scanning a spare armband taped to the cart, scanning one vial for several doses, or overriding an alert without checking. If an armband will not scan, print a new one and scan it on the client. When the scanner alerts, stop and find the cause before giving anything. If a barcode will not scan, follow policy and tell pharmacy.</p><p><b>Look-alike, sound-alike (LASA)</b> drugs have names or packages that are easy to confuse. Examples are hydroxyzine and hydralazine, or DOPamine and DOBUTamine.</p>",
      "bullets": [
       "<b>Tall man letters</b> show the part of the name that differs, such as hydrOXYzine and hydrALAZINE.",
       "<b>Separate storage</b> and alert stickers keep look-alikes apart in the cabinet.",
@@ -365,7 +374,8 @@
      "body": "<p><b>Pharmacogenetics</b> studies how genes change drug response. Some gene variants that slow drug breakdown are more common in certain ancestry groups, such as some people of East Asian ancestry. Ancestry is only a hint. Response is individual, so assess each client and watch closely.</p><p>Ask every client about diet, tobacco, alcohol, and herbal remedies, without judgment. Garlic supplements, for example, can raise bleeding risk with anticoagulants.</p><p>Some settings raise risk. College students may misuse stimulants, share prescriptions, or miss doses. People experiencing homelessness may lack insurance, storage, or routines. Ask open questions: “Tell me more about why you stopped the medicine.” In jails and prisons, continue verified drugs in original packaging, and support medications for opioid use disorder.</p><p>Substance use is common. Long-term alcohol, nicotine, or opioid misuse can damage organs or cause dependence. Medicines can ease withdrawal and help prevent relapse.</p><p><b>Cost</b> leads some clients to ration or skip doses. Ask directly. Ask the prescriber about generics, and connect clients with Medicare Extra Help, drug company programs, or a reputable mail-order pharmacy. Warn against buying drugs from unverified websites or outside the U.S.</p>",
      "bullets": [
       "<b>Vaccine concerns:</b> explore the parent’s worries and give evidence-based facts. Do not argue or dismiss.",
-      "<b>North Carolina practice note:</b> NC allows medical and religious exemptions to required vaccines. It has no personal-belief exemption."
+      "<b>North Carolina practice note:</b> NC allows medical and religious exemptions to required vaccines. It has no personal-belief exemption.",
+      "<b>Codeine and genes:</b> it gives some people little relief and others too much effect. Report a personal or family history of either one before surgery."
      ],
      "check": {
       "q": "A client with diabetes says, “I use half my insulin dose so it lasts the month.” What is your best response?",

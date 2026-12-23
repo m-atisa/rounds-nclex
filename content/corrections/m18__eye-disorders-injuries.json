@@ -1,0 +1,217 @@
+[
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "find": "Check pulse; teach punctal occlusion.",
+  "replace": "Check the pulse. If it is slow, or the client is dizzy or wheezing, check BP and lungs, then notify the provider. Teach punctal occlusion.",
+  "why": "m18-ey-004 needs the order of actions."
+ },
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "find": "Check each eye daily, one at a time, with reading glasses on.",
+  "replace": "Check each eye daily, one at a time, with reading glasses on. Look at the center dot.",
+  "why": "m18-ey-031 tests the center dot."
+ },
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "append": {
+   "field": "steps",
+   "value": "<b>Evaluate:</b> a falling eye pressure is the best proof that treatment works. Less pain and fewer halos support it, but do not replace it.",
+   "section": "Acute angle-closure: an emergency in the eye"
+  },
+  "why": "m18-ey-032 keys this; it was not taught."
+ },
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Hopeless words,</b> such as “What is the point?”, need a direct question about thoughts of suicide first.",
+   "section": "Low vision: safety, orientation, coping, and the team"
+  },
+  "why": "m18-ey-040 keys this action."
+ },
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Nursing assistant may</b> guide a stable client to the bathroom and keep items in reach. The nurse gives eye drops, teaches, and assesses vision.",
+   "section": "Low vision: safety, orientation, coping, and the team"
+  },
+  "why": "m18-ey-035 tests delegation; not taught."
+ },
+ {
+  "id": "m18-ey-004",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Glaucoma drugs: nursing points by class"
+   ],
+   "hl": [
+    "If it is slow, or the client is dizzy or wheezing, check BP and lungs, then notify the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-031",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Macular degeneration: dry versus wet"
+   ],
+   "hl": [
+    "Check each eye daily, one at a time, with reading glasses on. Look at the center dot.",
+    "Report new wavy or missing lines that same day."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-032",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Acute angle-closure: an emergency in the eye"
+   ],
+   "hl": [
+    "a falling eye pressure is the best proof that treatment works."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-040",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Low vision: safety, orientation, coping, and the team"
+   ],
+   "hl": [
+    "need a direct question about thoughts of suicide first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-035",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Low vision: safety, orientation, coping, and the team"
+   ],
+   "hl": [
+    "guide a stable client to the bathroom and keep items in reach. The nurse gives eye drops, teaches, and assesses vision.",
+    "Let the client grasp your arm just above the elbow."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-033",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Refractive errors: four ways focus goes wrong"
+   ],
+   "hl": [
+    "“I can read fine, but road signs are blurry.”",
+    "Convex (plus) lenses",
+    "Toric (cylinder) lenses; laser surgery",
+    "Aging lens loses elasticity, usually after about 40"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-034",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Diabetic retinopathy and who carries the burden",
+    "eye-disorders-injuries|Glaucoma: open-angle versus acute angle-closure"
+   ],
+   "hl": [
+    "Open-angle glaucoma is most common in older Black and Hispanic adults.",
+    "dilated exam at least every 2 years for Black adults from age 40.",
+    "About half of people with glaucoma do not know they have it."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-028",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Cataracts: a cloudy lens, painless and gradual"
+   ],
+   "hl": [
+    "Colors look faded or yellowed",
+    "Glare and halos around lights, worse when driving at night",
+    "No pain and no redness"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-ey-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule: no pupil-dilating drugs."
+ },
+ {
+  "id": "m18-ey-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught fact about AREDS2."
+ },
+ {
+  "id": "m18-ey-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one drug table."
+ },
+ {
+  "id": "m18-ey-021",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught emergency pattern."
+ },
+ {
+  "id": "m18-ey-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught red flag."
+ },
+ {
+  "id": "m18-ey-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught list of cautions."
+ },
+ {
+  "id": "m18-ey-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught end point: neutral pH."
+ },
+ {
+  "id": "m18-ey-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught drug list."
+ },
+ {
+  "id": "m18-ey-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one drug table."
+ },
+ {
+  "id": "m18-ey-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught instruction."
+ }
+]

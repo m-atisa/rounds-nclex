@@ -1,0 +1,90 @@
+{
+ "center": "Advocacy actions and informed consent",
+ "note": "Assess first. If any part of consent is missing, stop and tell the provider.",
+ "branches": [
+  {
+   "title": "Three parts of consent",
+   "link": "is valid with",
+   "kind": "concept",
+   "points": [
+    "Capacity: able to decide right now",
+    "Informed: knows risks, benefits, and options",
+    "Free choice: no pressure",
+    "Client may withdraw at any time"
+   ]
+  },
+  {
+   "title": "Who does what",
+   "link": "is divided by",
+   "kind": "concept",
+   "points": [
+    "Provider explains and obtains consent",
+    "Nurse checks understanding and witnesses",
+    "Trained interpreter, never family or a child",
+    "Agent or guardian signs when capacity is lost"
+   ]
+  },
+  {
+   "title": "Assess first",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "What does the client understand and want?",
+    "Reading level, support, coping",
+    "Is the history reliable?",
+    "Ask what makes the plan hard"
+   ]
+  },
+  {
+   "title": "Stop and tell the provider",
+   "link": "acts by",
+   "kind": "danger",
+   "points": [
+    "Drowsy after an opioid or sedative",
+    "Cannot describe the procedure",
+    "Feels pushed, or changes their mind",
+    "No legal decision-maker: add social services"
+   ]
+  },
+  {
+   "title": "Build the client’s skills",
+   "link": "acts by",
+   "kind": "teach",
+   "points": [
+    "Plain language in small steps",
+    "Teach-back shows what the client learned",
+    "Apps, texts, and telehealth visits",
+    "Safe support, such as a hospital-run group"
+   ]
+  },
+  {
+   "title": "Protect vulnerable clients",
+   "link": "acts by",
+   "kind": "action",
+   "points": [
+    "Psychiatric clients may refuse medicine",
+    "Restraint and seclusion: emergencies only",
+    "Abuse of rights: protection and advocacy agency",
+    "Family support and education: NAMI"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "What you find may mean consent must wait"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Each part has a person responsible for it"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Skills help clients speak up for their rights"
+  }
+ ],
+ "nclex": "Do not explain the surgery for the surgeon. Do not witness an unsure client. True emergency with no decision-maker: consent is implied."
+}

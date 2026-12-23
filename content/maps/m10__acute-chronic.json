@@ -1,0 +1,90 @@
+{
+ "center": "Acute or chronic inflammation?",
+ "note": "Speed, cells, and the care goal tell them apart.",
+ "branches": [
+  {
+   "title": "Acute: fast and short",
+   "link": "can be",
+   "kind": "concept",
+   "points": [
+    "Starts in minutes to hours",
+    "Clear redness, heat, swelling, pain",
+    "Neutrophils lead; bands may rise",
+    "Ends when the cause is gone"
+   ]
+  },
+  {
+   "title": "Chronic: slow and lasting",
+   "link": "or it can be",
+   "kind": "concept",
+   "points": [
+    "Lasts months to years, with flares",
+    "Often starts on its own",
+    "Lymphocytes and macrophages lead",
+    "Damages tissue: RA joints, COPD lungs"
+   ]
+  },
+  {
+   "title": "Why it keeps going",
+   "link": "persists because of",
+   "kind": "cause",
+   "points": [
+    "The trigger keeps returning: smoke, pollen",
+    "Or the body attacks itself: RA, lupus",
+    "Cannot change: genes, age, family history",
+    "Can change: smoking, weight, diet, activity"
+   ]
+  },
+  {
+   "title": "Acute care goal",
+   "link": "is treated by",
+   "kind": "action",
+   "points": [
+    "Remove the cause: antibiotics or surgery",
+    "Rest, ice, raise the part, treat pain",
+    "Watch for spread and whole-body signs",
+    "Spreading despite antibiotics: report"
+   ]
+  },
+  {
+   "title": "Chronic care goal",
+   "link": "is managed by",
+   "kind": "teach",
+   "points": [
+    "Avoid the trigger; quitting smoking matters most",
+    "Keep taking medicine when you feel well",
+    "Assess weight, appetite, and tiredness; refer",
+    "Controlled, not cured"
+   ]
+  },
+  {
+   "title": "New problem on old disease",
+   "link": "can hide a",
+   "kind": "danger",
+   "points": [
+    "Know the client’s usual baseline",
+    "New hot joint, high fever, or chills: report",
+    "COPD: confusion or short breath at rest",
+    "Lupus: rising creatinine"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "A sudden change in a chronic client is a new problem"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Remove what keeps the fire burning"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Take away the cause and it can end"
+  }
+ ],
+ "nclex": "New and sudden outranks old and stable, even when the old finding looks abnormal. For chronic disease, pick the answer that removes the trigger."
+}

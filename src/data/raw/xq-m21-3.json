@@ -423,7 +423,7 @@
    "topic": "wound-types-classification",
    "alsoTests": [],
    "ref": "Module 21 · Tissue Integrity · Wound Types & Classification",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
@@ -748,7 +748,7 @@
     "wound-healing-intention-phases"
    ],
    "ref": "Module 21 · Tissue Integrity · Wound Types & Classification",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -846,7 +846,7 @@
     "Incorrect. Local comfort measures do not address a systemic airway reaction.",
     "Incorrect. An oral drug acts too slowly, and leaving the client for 30 minutes is unsafe."
    ],
-   "rationale": "Intradermal testing injects a small amount of allergen just under the skin. It is more sensitive than a scratch test, so the nurse watches for a serious reaction and keeps emergency equipment available. Throat tightness and wheezing mean the airway is involved, so the nurse stays, calls for help, and prepares emergency treatment per protocol. Measuring wheals is tempting because it is the purpose of the test, but airway always comes before the test result.",
+   "rationale": "Intradermal testing injects a small amount of allergen into the top layers of the skin. It is more sensitive than a scratch test, so the nurse watches for a serious reaction and keeps emergency equipment available. Throat tightness and wheezing mean the airway is involved, so the nurse stays, calls for help, and prepares emergency treatment per protocol. Measuring wheals is tempting because it is the purpose of the test, but airway always comes before the test result.",
    "takeaway": "A client with throat tightness or wheezing during allergy testing needs help and emergency equipment immediately.",
    "bestAnswer": true
   },
@@ -1216,7 +1216,7 @@
     "inflammatory-skin-disorders"
    ],
    "ref": "Module 21 · Tissue Integrity · Diagnostics, Labs & Nursing Care",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1614,7 +1614,7 @@
    "topic": "diagnostics-labs-nutrition",
    "alsoTests": [],
    "ref": "Module 21 · Tissue Integrity · Diagnostics, Labs & Nursing Care",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1640,7 +1640,7 @@
     "Incorrect. Patch tests stay on about 48 hours and are read again days later.",
     "Incorrect. Taped allergens on the back describe a patch test; intradermal tests are injected."
    ],
-   "rationale": "There are three skin allergy tests. In a scratch (prick) test, allergen is placed on the skin and lightly scratched, with a wheal within about 15–20 minutes. In an intradermal test, a small amount is injected under the skin; it is more sensitive, so the nurse keeps emergency equipment available. Patch tests tape allergens to the upper back to detect delayed contact allergy, staying on and dry for about 48 hours with a second reading days later.",
+   "rationale": "There are three skin allergy tests. In a scratch (prick) test, allergen is placed on the skin and lightly scratched, with a wheal within about 15–20 minutes. In an intradermal test, a small amount is injected into the top layers of the skin; it is more sensitive, so the nurse keeps emergency equipment available. Patch tests tape allergens to the upper back to detect delayed contact allergy, staying on and dry for about 48 hours with a second reading days later.",
    "takeaway": "Scratch = minutes; intradermal = injected and more sensitive; patch = taped, 48 hours, delayed reaction."
   },
   {
@@ -1959,7 +1959,7 @@
     "pressure-injuries-wound-care-debridement"
    ],
    "ref": "Module 21 · Tissue Integrity · Pharmacologic & Collaborative Therapy",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2254,7 +2254,7 @@
     "skin-assessment-lesions"
    ],
    "ref": "Module 21 · Tissue Integrity · Pharmacologic & Collaborative Therapy",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
@@ -2309,7 +2309,15 @@
     "Incorrect. A severe reaction should be reported."
    ],
    "rationale": "Some medicines taken for other problems change the skin. Doxycycline, an antibiotic, increases sun sensitivity, so clients taking it need shade, protective clothing, and SPF 30 or higher sunscreen outdoors. A client's usual ability to tan does not protect against a drug-induced reaction. The other statements reflect correct teaching.",
-   "takeaway": "Doxycycline increases sun sensitivity; teach shade, protective clothing, and SPF 30+ sunscreen."
+   "takeaway": "Doxycycline increases sun sensitivity; teach shade, protective clothing, and SPF 30+ sunscreen.",
+   "guide": [
+    "skin-therapies-pharm|Which medicines change the skin itself?",
+    "skin-cancer-sun-protection|How do you teach sun protection?"
+   ],
+   "hl": [
+    "increase sun sensitivity, like the antibiotic doxycycline.",
+    "Teach broad-spectrum SPF 30 or higher"
+   ]
   },
   {
    "id": "m21-x3-062",
@@ -2584,7 +2592,14 @@
     "Incorrect. More medicine increases absorption and side effects without better results."
    ],
    "rationale": "Topical medicine application starts with checking the order, identifying the client, hand hygiene, and gloves. The nurse gently cleans and dries the skin, removing old medicine, then applies a thin layer and rubs it in gently in the direction of hair growth. The area is not covered with an occlusive dressing unless prescribed. Afterward the nurse removes gloves, performs hand hygiene, documents, and watches for irritation or skin thinning.",
-   "takeaway": "Topical application: gloves, clean and dry, thin layer in direction of hair growth, no occlusion unless ordered."
+   "takeaway": "Topical application: gloves, clean and dry, thin layer in direction of hair growth, no occlusion unless ordered.",
+   "guide": [
+    "skin-therapies-pharm|How do you apply a topical steroid safely?"
+   ],
+   "hl": [
+    "Thin layer, clean dry skin, gloves, and no airtight cover unless ordered.",
+    "Rub it in gently in the direction of hair growth."
+   ]
   },
   {
    "id": "m21-x3-070",
@@ -2632,7 +2647,7 @@
    "topic": "skin-therapies-pharm",
    "alsoTests": [],
    "ref": "Module 21 · Tissue Integrity · Pharmacologic & Collaborative Therapy",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
@@ -2780,7 +2795,14 @@
     "Incorrect. A temperature rising to 38.3 °C (101 °F) suggests infection."
    ],
    "rationale": "Negative pressure wound therapy pulls out extra fluid, draws the wound edges together, and boosts blood flow. Effective therapy therefore shows a smaller wound, less drainage, and a healthier, beefy red wound bed. A new foul odor and a rising temperature are signs of infection that should be reported even when other measures are improving. Evaluating an intervention means comparing results with what the therapy is designed to do.",
-   "takeaway": "Effective negative pressure therapy: smaller wound, less drainage, healthier red tissue; new odor or fever means infection."
+   "takeaway": "Effective negative pressure therapy: smaller wound, less drainage, healthier red tissue; new odor or fever means infection.",
+   "guide": [
+    "skin-therapies-pharm|What are nonpharmacologic therapies?"
+   ],
+   "hl": [
+    "It works when the wound gets smaller, drains less, and has healthier red tissue.",
+    "points to infection. Report it even if the wound is getting smaller."
+   ]
   },
   {
    "id": "m21-x3-074",

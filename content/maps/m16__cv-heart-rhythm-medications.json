@@ -1,0 +1,90 @@
+{
+ "center": "Heart failure and rhythm drugs",
+ "note": "Drugs that ease the heart’s load, strengthen its squeeze, or steady its rate.",
+ "branches": [
+  {
+   "title": "Four levers",
+   "link": "works by moving",
+   "kind": "concept",
+   "points": [
+    "Preload is filling stretch; diuretics and nitrates lower it",
+    "Afterload is resistance; vasodilators lower it, norepinephrine raises it",
+    "Digoxin and milrinone strengthen the squeeze",
+    "Digoxin, beta blockers, and diltiazem slow the rate"
+   ]
+  },
+  {
+   "title": "Heart failure pillars",
+   "link": "is treated long term with",
+   "kind": "med",
+   "points": [
+    "ARNI or ACE inhibitor or ARB, plus a beta blocker",
+    "Spironolactone: watch for high potassium",
+    "Dapagliflozin: genital infection, ketoacidosis with near-normal glucose",
+    "Diuretics and digoxin ease symptoms, not survival"
+   ]
+  },
+  {
+   "title": "Check before giving",
+   "link": "must be checked with",
+   "kind": "test",
+   "points": [
+    "Digoxin: full-minute apical pulse; often hold below 60",
+    "Potassium and magnesium before digoxin, diuretics, and milrinone",
+    "BP before nitrates; hold if systolic is below 90",
+    "Amiodarone: ECG, lungs, thyroid, liver, and eyes"
+   ]
+  },
+  {
+   "title": "Digoxin toxicity",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Early: poor appetite, nausea, yellow-green halos, confusion",
+    "Worst: slow pulse, heart block, new irregular beats",
+    "Low potassium and weak kidneys raise the risk",
+    "Hold, monitor, call; immune fab for severe toxicity"
+   ]
+  },
+  {
+   "title": "Nitroglycerin",
+   "link": "relieves chest pain with",
+   "kind": "med",
+   "points": [
+    "Sit; one tablet under the tongue",
+    "Call 911 if not better 5 minutes after first dose",
+    "No more than 3 doses, 5 minutes apart",
+    "Avoid within 24 hours of sildenafil, 48 of tadalafil"
+   ]
+  },
+  {
+   "title": "Shock drips",
+   "link": "supports low output with",
+   "kind": "action",
+   "points": [
+    "Give fluid first; pressors cannot fill an empty tank",
+    "Use a pump; usual goal is MAP at least 65",
+    "Pale, cool IV site: stop, leave catheter, aspirate",
+    "Milrinone: watch for low BP and ventricular rhythms"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Water pills waste potassium, making digoxin more toxic"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Wider veins lower preload and the need for oxygen"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "The pulse and potassium check catches toxicity early"
+  }
+ ],
+ "nclex": "If the drug may be causing harm, stop or hold it first. Then assess the client and call the provider."
+}

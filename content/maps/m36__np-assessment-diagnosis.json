@@ -1,0 +1,86 @@
+{
+ "center": "Assessment and nursing diagnosis",
+ "note": "Gather good data, find the pattern, then name a problem nurses can treat.",
+ "branches": [
+  {
+   "title": "Collect data",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Assessment is ongoing; every later phase is built on it.",
+    "Subjective: what the client or family says.",
+    "Objective: what you see, hear, or measure.",
+    "Sources disagree? Resolve it before acting."
+   ]
+  },
+  {
+   "title": "Analyze cues",
+   "link": "makes sense through",
+   "kind": "test",
+   "points": [
+    "Compare with normal ranges and the client's own baseline.",
+    "Group related cues to see the pattern.",
+    "Look for gaps and findings that do not match."
+   ]
+  },
+  {
+   "title": "Types of diagnosis",
+   "link": "is sorted into",
+   "kind": "concept",
+   "points": [
+    "Problem-focused: signs are present now.",
+    "Risk: risk factors only, no signs yet.",
+    "Health promotion: the client wants to improve.",
+    "Syndrome: a group of diagnoses that occur together."
+   ]
+  },
+  {
+   "title": "Write the statement",
+   "link": "is written with",
+   "kind": "action",
+   "points": [
+    "Problem-focused: problem, related to cause, as evidenced by signs.",
+    "Risk: label plus risk factors. Never \"as evidenced by.\"",
+    "Choose a cause nurses can treat, not a disease."
+   ]
+  },
+  {
+   "title": "Whose problem is it?",
+   "link": "is separated from",
+   "kind": "teach",
+   "points": [
+    "Nursing diagnosis: a client response; the RN makes it.",
+    "Medical diagnosis: a disease named by the provider.",
+    "Collaborative problem: a complication watched with the provider."
+   ]
+  },
+  {
+   "title": "Traps and red flags",
+   "link": "goes wrong when",
+   "kind": "danger",
+   "points": [
+    "New confusion in an older adult means illness until ruled out.",
+    "One odd reading: recheck, do not diagnose.",
+    "Do not judge, assume, or rush the client."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Signs present now rule out a risk diagnosis"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Bad data lead to a wrong diagnosis and plan"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "The type decides how many parts to write"
+  }
+ ],
+ "nclex": "Check the type first. A risk statement with \"as evidenced by,\" or a disease as the cause, is written wrong."
+}

@@ -1316,11 +1316,11 @@
     5
    ],
    "optionRationales": [
-    "Bronchial sounds are expected over the trachea: loud, high-pitched, and longer on exhalation.",
+    "Incorrect. Bronchial sounds are expected over the trachea: loud, high-pitched, and longer on exhalation.",
     "Correct. A normal sound in the wrong place is abnormal. Bronchial sounds over a lung base suggest consolidation, which fits pneumonia with fever and rust-colored sputum.",
-    "Inspiratory crackles at the bases that clear with coughing are common in older adults and are not a new finding here.",
+    "Incorrect. Inspiratory crackles at the bases that clear with coughing are common in older adults and are not a new finding here.",
     "Correct. A localized grating sound on both inspiration and expiration with pain on deep breathing is a pleural friction rub from inflamed pleura.",
-    "Vesicular sounds are expected over the peripheral lung fields and bases and are longer on inspiration.",
+    "Incorrect. Vesicular sounds are expected over the peripheral lung fields and bases and are longer on inspiration.",
     "Correct. Absent breath sounds and asymmetric chest movement after coughing in emphysema suggest a ruptured bulla and pneumothorax."
    ],
    "rationale": "Sorting these findings requires knowing where each normal sound belongs, which adventitious sounds signal disease, and what is expected with aging. Bronchial sounds over a lung base mean solid (consolidated) lung, as in pneumonia. A friction rub means inflamed pleura. Absent sounds with unequal chest rise in an emphysema client point to pneumothorax. Normal sounds in their normal places, and basilar crackles that clear in an older adult at baseline, are expected.",
@@ -1355,10 +1355,10 @@
     5
    ],
    "optionRationales": [
-    "Hypotension is a late sign: compensation is failing and cardiac output is falling.",
+    "Incorrect. Hypotension is a late sign: compensation is failing and cardiac output is falling.",
     "Correct. The brain has little oxygen reserve, so restlessness and irritability are among the earliest signs of hypoxia.",
-    "Bradycardia in a hypoxic client is a late sign that the heart itself is running out of oxygen.",
-    "Central cyanosis is a late sign of hypoxemia.",
+    "Incorrect. Bradycardia in a hypoxic client is a late sign that the heart itself is running out of oxygen.",
+    "Incorrect. Central cyanosis is a late sign of hypoxemia.",
     "Correct. Tachycardia is an early compensatory response that speeds oxygen delivery.",
     "Correct. Tachypnea is an early compensatory response that brings in more oxygen."
    ],
@@ -1530,7 +1530,11 @@
    "focus": "Prioritization",
    "hintContent": "Connect the ABG pattern to the client's breathing and use the chest assessment to rule a trauma emergency in or out.",
    "hintStrategy": "Name the imbalance, identify what is driving it, and pick the action that treats that driver; reject options for problems the data rule out.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Uncompensated respiratory alkalosis. Fast breathing blew off CO₂, and bicarbonate is still normal. Treat the cause of the fast breathing.",
+    "CO₂ matches = respiratory."
+   ]
   },
   {
    "id": "m15-012",
@@ -1596,15 +1600,21 @@
     "Correct. Poor peripheral circulation weakens the signal and can make the reading inaccurate.",
     "Correct. The oximeter reports the percentage of hemoglobin that is saturated; with too little hemoglobin, total oxygen delivery is low even though the percentage looks normal.",
     "Correct. SpO₂ says nothing about CO₂. New drowsiness after an oxygen increase in a CO₂ retainer suggests rising CO₂ despite a high saturation.",
-    "Warm, well-perfused fingers in a still client support an accurate reading.",
-    "Supplemental oxygen does not interfere with the device, and a steady waveform supports accuracy."
+    "Incorrect. Warm, well-perfused fingers in a still client support an accurate reading.",
+    "Incorrect. Supplemental oxygen does not interfere with the device, and a steady waveform supports accuracy."
    ],
    "rationale": "Pulse oximetry has technical blind spots (polish, poor circulation, movement) and physiologic ones. Because SpO₂ is only the percentage of hemoglobin carrying oxygen, a client with severe anemia can look 'normal' while tissues are underoxygenated. And because it measures nothing about CO₂, a CO₂ retainer given too much oxygen can show a high SpO₂ while sliding into CO₂ narcosis. In every case the nurse correlates the number with the client.",
    "takeaway": "SpO₂ is a percentage of saturated hemoglobin — it ignores how much hemoglobin there is and what CO₂ is doing.",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Combine what the oximeter physically measures with how hemoglobin carries oxygen and how CO₂ retention develops in COPD.",
-   "hintStrategy": "For each situation ask: could the light signal be wrong, or could the number be right but hide a problem?"
+   "hintStrategy": "For each situation ask: could the light signal be wrong, or could the number be right but hide a problem?",
+   "hl": [
+    "Dark nail polish or artificial nails: can block the light.",
+    "Poor circulation (cold hands, low blood pressure): weak or wrong signal.",
+    "Severe anemia: SpO₂ can look normal while total oxygen is low.",
+    "A client can have a normal SpO₂ while CO₂ is dangerously high."
+   ]
   },
   {
    "id": "m15-014",
@@ -1796,11 +1806,11 @@
     5
    ],
    "optionRationales": [
-    "Cylinders must be secured so they cannot fall — upright in a stand or cart (or laid flat per the supplier). A loose, leaning cylinder can tip over, and a damaged valve is a serious hazard.",
+    "Incorrect. Cylinders must be secured so they cannot fall — upright in a stand or cart (or laid flat per the supplier). A loose, leaning cylinder can tip over, and a damaged valve is a serious hazard.",
     "Correct. Oxygen makes fires start easily and burn hotter, so there is no smoking in the home. Offering cessation support respects choice while protecting the client, and secondhand smoke also irritates COPD airways.",
-    "Petroleum products are flammable in an oxygen-rich environment.",
+    "Incorrect. Petroleum products are flammable in an oxygen-rich environment.",
     "Correct. Open flames and heat sources must be kept away from oxygen.",
-    "Clients who retain CO₂ should use the prescribed flow; turning it up on their own risks CO₂ narcosis. They should call the provider if breathing worsens.",
+    "Incorrect. Clients who retain CO₂ should use the prescribed flow; turning it up on their own risks CO₂ narcosis. They should call the provider if breathing worsens.",
     "Correct. Water-based lubricants are safe to use with oxygen."
    ],
    "rationale": "Home oxygen teaching draws on three parts of the module. Fire safety: oxygen feeds combustion, so no smoking, no flames, and no petroleum products. COPD physiology: a CO₂ retainer uses only the prescribed flow and calls the provider for worsening dyspnea rather than turning the oxygen up. Health promotion: the spouse's smoking is both a fire hazard and an airway irritant, so the nurse addresses it and offers a path to quitting.",
@@ -1901,11 +1911,11 @@
    ],
    "optionRationales": [
     "Correct. Hypertension is a modifiable risk factor that strains the heart's ability to circulate blood.",
-    "Age is a real risk factor, but the client cannot change it.",
-    "Family history is a real risk but cannot be changed.",
+    "Incorrect. Age is a real risk factor, but the client cannot change it.",
+    "Incorrect. Family history is a real risk but cannot be changed.",
     "Correct. Smoking is modifiable and harms both the airways and the blood vessels.",
     "Correct. Type 2 diabetes is modifiable through glucose control and lifestyle.",
-    "Hemoglobin concentration has a significant inherited pattern; genetics is not modifiable."
+    "Incorrect. Hemoglobin concentration has a significant inherited pattern; genetics is not modifiable."
    ],
    "rationale": "Oxygenation depends on the heart and blood as well as the lungs. The slides list hypertension, atherosclerosis, obesity, type 2 diabetes, smoking, and stress as modifiable. Family history and genetics — including the inherited variation in hemoglobin concentration described in the lifespan content — are real influences on oxygen delivery but cannot be changed, so teaching focuses on the modifiable ones.",
    "takeaway": "Modifiable: HTN, atherosclerosis, obesity, type 2 DM, smoking, stress. Not modifiable: age, family history, genetics.",
@@ -2025,7 +2035,7 @@
    "ref": "Module 15 · Oxygenation · Respiratory Medications",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "stem": "A client with asthma who uses a fluticasone inhaler twice daily reports a hoarse voice. The nurse inspects the mouth and finds white patches on the tongue that do not wipe off easily. Which instruction is most important for the nurse to reinforce?",
+   "stem": "A client with asthma who uses a fluticasone inhaler twice daily reports a hoarse voice. The nurse inspects the mouth and finds white patches on the tongue that leave a red, sore base when wiped. Which instruction is most important for the nurse to reinforce?",
    "options": [
     "\"Brush your teeth and tongue gently every morning.\"",
     "\"Rinse your mouth with water and spit after each dose.\"",
@@ -2106,9 +2116,9 @@
     "Correct. Beta-agonists stimulate the heart and skeletal muscle, causing tachycardia, palpitations, tremor, and nervousness.",
     "Correct. Beta-agonists shift potassium into cells, so frequent or high doses can cause hypokalemia.",
     "Correct. Increasing rescue use signals poorly controlled asthma and should be reported.",
-    "Albuterol increases, not slows, the heart rate.",
-    "Thrush is an adverse effect of inhaled corticosteroids, not albuterol.",
-    "Albuterol is a quick-relief drug used for symptoms; daily scheduled use describes a controller."
+    "Incorrect. Albuterol increases, not slows, the heart rate.",
+    "Incorrect. Thrush is an adverse effect of inhaled corticosteroids, not albuterol.",
+    "Incorrect. Albuterol is a quick-relief drug used for symptoms; daily scheduled use describes a controller."
    ],
    "rationale": "Teaching albuterol combines pharmacology with asthma management. The drug's beta-agonist action explains its adverse effects (tachycardia, tremor, nervousness, hypokalemia with frequent use). Its role as the rescue drug explains the self-management message: needing it more often means inflammation is not controlled and the client needs to be seen. Thrush and daily scheduled use belong to controllers such as inhaled corticosteroids.",
    "takeaway": "Albuterol = rescue; expect tremor and tachycardia, watch potassium, and report increasing use.",
@@ -2141,12 +2151,12 @@
     3
    ],
    "optionRationales": [
-    "Diabetes is affected by systemic corticosteroids, not by ipratropium's anticholinergic action.",
+    "Incorrect. Diabetes is affected by systemic corticosteroids, not by ipratropium's anticholinergic action.",
     "Correct. Anticholinergics can raise intraocular pressure, which is dangerous in narrow-angle glaucoma.",
-    "Allergic rhinitis is not a contraindication to ipratropium.",
+    "Incorrect. Allergic rhinitis is not a contraindication to ipratropium.",
     "Correct. Anticholinergic drying effects include urinary retention, which can worsen an enlarged prostate that already slows the urine stream.",
-    "Treated hypothyroidism does not interact with ipratropium's anticholinergic effects.",
-    "Osteoarthritis is not affected by anticholinergic drugs."
+    "Incorrect. Treated hypothyroidism does not interact with ipratropium's anticholinergic effects.",
+    "Incorrect. Osteoarthritis is not affected by anticholinergic drugs."
    ],
    "rationale": "Anticholinergics such as ipratropium are the alternative for clients who cannot tolerate beta-agonists, and they are widely used in COPD. Their drying effects include dry mouth, urinary retention, blurred vision, and increased intraocular pressure, so narrow-angle glaucoma (and BPH) must be reported before the first dose.",
    "takeaway": "Ipratropium = beta-agonist alternative; report narrow-angle glaucoma or BPH first.",
@@ -2214,11 +2224,11 @@
     5
    ],
    "optionRationales": [
-    "Tidaling is expected and shows the tube is open to the pleural space.",
+    "Incorrect. Tidaling is expected and shows the tube is open to the pleural space.",
     "Correct. Continuous bubbling in the water seal indicates an air leak in the system or at the client.",
-    "Gentle bubbling in the wet suction chamber shows suction is working.",
+    "Incorrect. Gentle bubbling in the wet suction chamber shows suction is working.",
     "Correct. Drainage over 100 mL/hr or bright red drainage suggests hemorrhage.",
-    "The unit must stay upright and below the chest; the floor is acceptable.",
+    "Incorrect. The unit must stay upright and below the chest; the floor is acceptable.",
     "Correct. Spreading subcutaneous air means air is escaping into the tissues and must be reported."
    ],
    "rationale": "Chest tube monitoring combines equipment knowledge with physical assessment. Tidaling and gentle suction-chamber bubbling are expected. Continuous water-seal bubbling signals an air leak, heavy bright red drainage suggests bleeding, and spreading crepitus felt on palpation means air is leaking into the tissues — all require follow-up.",
@@ -2226,7 +2236,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the job of each drainage chamber and what palpation around the insertion site should and should not reveal.",
-   "hintStrategy": "Decide for each finding whether it shows the system working as designed or a leak, bleeding, or trapped air."
+   "hintStrategy": "Decide for each finding whether it shows the system working as designed or a leak, bleeding, or trapped air.",
+   "guide": [
+    "pneumothorax-chest-tubes|How does a chest drainage unit work?",
+    "pneumothorax-chest-tubes|What does routine chest tube care include?"
+   ],
+   "hl": [
+    "Continuous bubbling: an air leak, in the system or at the client.",
+    "Over 100 mL/hr or bright red.",
+    "Mark new crepitus. Report it if it spreads."
+   ]
   },
   {
    "id": "m15-037",
@@ -2316,11 +2335,11 @@
     5
    ],
    "optionRationales": [
-    "Dullness points to fluid or consolidation, not air.",
+    "Incorrect. Dullness points to fluid or consolidation, not air.",
     "Correct. A collapsed lung moves little air, and the air layer muffles sound.",
     "Correct. An air-filled pleural space sounds hollow (hyperresonant) on percussion.",
     "Correct. Pleuritic pain from the irritated pleura worsens with each breath and cough.",
-    "Fremitus is decreased over air and increased over consolidation, so increased fremitus does not fit.",
+    "Incorrect. Fremitus is decreased over air and increased over consolidation, so increased fremitus does not fit.",
     "Correct. The collapsed side expands less than the healthy side."
    ],
    "rationale": "The nurse links the pathophysiology (air in the pleural space, loss of negative pressure, lung collapse) to physical assessment. Air transmits sound and vibration poorly, so breath sounds and fremitus decrease and percussion becomes hyperresonant; the collapsed side moves less, and the irritated pleura causes pleuritic pain. Dullness and increased fremitus are the opposite pattern — consolidation or fluid.",
@@ -2373,7 +2392,7 @@
     "respiratory-medications"
    ],
    "ref": "Module 15 · Oxygenation · Asthma, COPD & Pneumonia",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "stem": "After M.L.'s clinic visit for an asthma exacerbation, her fluticasone inhaler is replaced with fluticasone/salmeterol (Advair Diskus), a dry-powder inhaler. Which statement by M.L. indicates correct understanding?",
    "options": [
@@ -2425,10 +2444,10 @@
    ],
    "optionRationales": [
     "Correct. Uncompensated respiratory acidosis shows she can no longer blow off CO₂ because of air trapping and muscle fatigue.",
-    "A normal bicarbonate shows the kidneys have not compensated yet; it is not itself a sign of failure.",
+    "Incorrect. A normal bicarbonate shows the kidneys have not compensated yet; it is not itself a sign of failure.",
     "Correct. Cyanosis despite high-flow oxygen is a late sign that oxygenation is failing.",
     "Correct. Markedly decreased breath sounds mean very little air is moving (approaching a silent chest).",
-    "The bronchitis was the trigger, not a sign of current failure.",
+    "Incorrect. The bronchitis was the trigger, not a sign of current failure.",
     "Correct. Persistent hypoxemia on high-flow oxygen means the device can no longer compensate."
    ],
    "rationale": "Respiratory failure in asthma is recognized by combining ABG, assessment, and response to oxygen therapy. Rising CO₂ with acidosis means she is tiring; markedly decreased breath sounds mean airflow is failing; cyanosis and a low PaO₂ on 10 L/min mean escalating noninvasive oxygen is no longer enough. The team anticipates intubation and mechanical ventilation, as M.L. required.",
@@ -2498,11 +2517,11 @@
    ],
    "optionRationales": [
     "Correct. PVD on a full stomach can cause vomiting and aspiration.",
-    "Positioning and clapping after meals increase the risk of vomiting and aspiration.",
+    "Incorrect. Positioning and clapping after meals increase the risk of vomiting and aspiration.",
     "Correct. Loosened secretions must be coughed up and expectorated.",
     "Correct. Acetylcysteine can cause bronchospasm in asthma; albuterol opens the airway first so loosened mucus can come out.",
-    "Percussion is done over the ribs, never over the spine, sternum, or below the ribs.",
-    "A sulfur (\"rotten egg\") smell is expected and harmless with acetylcysteine. Stopping it for the smell would leave the secretions thick."
+    "Incorrect. Percussion is done over the ribs, never over the spine, sternum, or below the ribs.",
+    "Incorrect. A sulfur (\"rotten egg\") smell is expected and harmless with acetylcysteine. Stopping it for the smell would leave the secretions thick."
    ],
    "rationale": "M.L.'s discharge plan ties her disease to both medications and airway clearance. Albuterol comes first because acetylcysteine can trigger bronchospasm in an asthmatic and the thinned mucus needs open airways to leave. PVD is done before meals over the ribs, followed by coughing and spitting. Knowing the acetylcysteine smell is expected helps adherence.",
    "takeaway": "Open → thin → drain → cough, before meals: albuterol, acetylcysteine, PVD, expectorate.",
@@ -2537,11 +2556,11 @@
     5
    ],
    "optionRationales": [
-    "Infants normally breathe 30–60 times per minute.",
+    "Incorrect. Infants normally breathe 30–60 times per minute.",
     "Correct. Crepitus near a newborn's clavicle can indicate a fracture from delivery.",
-    "A round chest is normal in infants.",
+    "Incorrect. A round chest is normal in infants.",
     "Correct. A barrel chest is abnormal after about age 6.",
-    "Preschoolers normally breathe 20–35 times per minute, so 30/min is within the expected range.",
+    "Incorrect. Preschoolers normally breathe 20–35 times per minute, so 30/min is within the expected range.",
     "Correct. Adolescents normally breathe 12–20 times per minute (the same as adults), so 28/min at rest is tachypnea."
    ],
    "rationale": "Pediatric respiratory assessment requires the age-specific normal rates from the physiology content and the age-specific chest findings from the lifespan content. A rate of 44 in an infant and 30 in a preschooler are normal, as is a round infant chest. Clavicular crepitus in a newborn, a barrel chest after age 6, and a resting rate of 28 in an adolescent need follow-up.",
@@ -2549,7 +2568,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "hintContent": "Recall normal respiratory rates by age and which chest findings are normal only in infancy.",
-   "hintStrategy": "Compare each finding with the norm for that exact age group before deciding."
+   "hintStrategy": "Compare each finding with the norm for that exact age group before deciding.",
+   "hl": [
+    "infant 30–60, toddler 20–40, preschool 20–35, school age 16–22, teen 12–20",
+    "No barrel chest after age 6",
+    "Newborns: feel near the collarbones for crepitus"
+   ]
   },
   {
    "id": "m15-048",
@@ -2578,9 +2602,9 @@
    ],
    "optionRationales": [
     "Correct. Changes in the upper respiratory mucosa make nasal stuffiness and nosebleeds common.",
-    "Pregnancy lowers CO₂, not O₂; an SpO₂ below 95% needs follow-up.",
+    "Incorrect. Pregnancy lowers CO₂, not O₂; an SpO₂ below 95% needs follow-up.",
     "Correct. Increased ventilation lowers PaCO₂, and the kidneys lower bicarbonate, so the pH is normal to slightly alkaline — an expected pattern.",
-    "The respiratory rate rises modestly in pregnancy; 30/min at rest is tachypnea.",
+    "Incorrect. The respiratory rate rises modestly in pregnancy; 30/min at rest is tachypnea.",
     "Correct. The chest widens as the diaphragm is pushed upward.",
     "Correct. Tidal volume and minute ventilation increase in pregnancy."
    ],
@@ -2616,10 +2640,10 @@
    "optionRationales": [
     "Correct. A patch for steady levels plus a short-acting form for cravings works better than a patch alone.",
     "Correct. Clean, dry, hairless skin with daily site rotation supports absorption and prevents irritation.",
-    "The client should not smoke while using NRT. Smoking on top of the patch can cause nicotine excess (nausea, dizziness, palpitations, headache); the gum is the tool for breakthrough cravings.",
+    "Incorrect. The client should not smoke while using NRT. Smoking on top of the patch can cause nicotine excess (nausea, dizziness, palpitations, headache); the gum is the tool for breakthrough cravings.",
     "Correct. 'Chew and park' lets nicotine absorb through the lining of the mouth.",
-    "Swallowed nicotine is poorly absorbed and causes hiccups and nausea.",
-    "Acidic drinks block nicotine absorption through the oral lining."
+    "Incorrect. Swallowed nicotine is poorly absorbed and causes hiccups and nausea.",
+    "Incorrect. Acidic drinks block nicotine absorption through the oral lining."
    ],
    "rationale": "Nicotine replacement works best when a steady form (patch) is paired with a short-acting form (gum) for cravings, and the client does not smoke while using it. Gum is chewed until it tingles and then parked; swallowed nicotine and acidic drinks reduce absorption.",
    "takeaway": "Patch + gum for cravings; 'chew and park,' no acidic drinks, and no smoking while on NRT.",
@@ -2657,7 +2681,11 @@
    "focus": "Client Teaching",
    "hintContent": "Recall the two paths on the slides for clients who are and aren't ready to quit.",
    "hintStrategy": "Match the response to the readiness the client just stated, then check whether it still keeps the door open for later.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Respects the right to choose. Gives honest facts without threats, shame, or lectures. Keeps the door open.",
+    "Best: \"Quitting is the best thing for your lungs. I'll help when you're ready.\""
+   ]
   }
  ]
 }

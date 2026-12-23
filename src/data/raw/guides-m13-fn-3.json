@@ -148,7 +148,10 @@
      "check": {
       "q": "Parents of a 6-week-old ask how to care for their baby in a new Pavlik harness. What are two key points?",
       "a": "Do not adjust or remove the straps unless the provider says so. Put the diaper under the straps, and check the skin under them every day."
-     }
+     },
+     "bullets": [
+      "Pavlik harness: leave the straps as set, put the diaper under them, check the skin daily, and skip lotion and powder."
+     ]
     },
     {
      "heading": "Muscular dystrophy: muscles that weaken over time",
@@ -159,7 +162,10 @@
       "<b>Keep function:</b> daily stretching and night splints to prevent contractures. Avoid long bed rest.",
       "<b>Protect breathing and the heart:</b> cough exercises, prompt care of chest infections, and regular heart checks.",
       "<b>Steroids</b> (prednisone or deflazacort) slow weakness. Do not stop them suddenly; watch weight, bones, and mood.",
-      "<b>Family:</b> carrier mothers need heart checks too. Offer genetic counseling."
+      "<b>Family:</b> carrier mothers need heart checks too. Offer genetic counseling.",
+      "Carrier mother, father not affected: each son has a 50 percent chance of the disease, and each daughter has a 50 percent chance of being a carrier.",
+      "Low-impact activity such as swimming helps. Heavy weight training harms weak muscle.",
+      "Fainting or near fainting in myotonic MD, or palpitations or swelling in a carrier, may mean heart disease. Report it."
      ],
      "check": {
       "q": "A 4-year-old boy pushes on his knees and thighs to stand up from the floor. What does this suggest?",
@@ -175,7 +181,8 @@
       "<b>Monitor:</b> regular heart imaging (echocardiogram) and eye exams.",
       "<b>Medicines:</b> a beta blocker or an angiotensin receptor blocker may slow aortic growth. Teach taking them daily.",
       "<b>Activity:</b> moderate exercise is encouraged. Avoid contact sports and heavy lifting or straining.",
-      "<b>Emergency:</b> sudden, severe, tearing chest or back pain, or sudden shortness of breath. Call 911."
+      "<b>Emergency:</b> sudden, severe, tearing chest or back pain, or sudden shortness of breath. Call 911.",
+      "Collapsed lung: sudden sharp pain on one side with no breath sounds there. Aortic tear: ripping pain that goes through to the back."
      ],
      "check": {
       "q": "A 16-year-old with Marfan syndrome asks to join the high school football team. What does the nurse teach?",
@@ -256,7 +263,10 @@
      "check": {
       "q": "Mr. Hayes asks whether he needs an MRI today. How should the nurse respond?",
       "a": "Most sciatica improves in weeks. MRI is used when symptoms persist, surgery or an injection is planned, or red flags appear, such as new bladder problems or weakness."
-     }
+     },
+     "bullets": [
+      "NSAIDs such as ibuprofen can raise blood pressure and strain the kidneys. Tell the provider about a high reading in a client who takes them daily."
+     ]
     },
     {
      "heading": "Six concepts linked to mobility",
@@ -359,7 +369,10 @@
      "check": {
       "q": "A client on crutches rests his armpits on the crutch pads while standing. What should the nurse teach?",
       "a": "Bear weight on the hands, with elbows slightly bent. Pressure in the armpit can damage the nerves of the arm."
-     }
+     },
+     "bullets": [
+      "Other crutch gaits: two-point and four-point need some weight on both legs. Swing-through needs strong arms and is used when both legs are weak or paralyzed."
+     ]
     },
     {
      "heading": "Lifespan safety from infancy to older age",
@@ -370,7 +383,8 @@
       "<b>Infants:</b> stair gates, a car seat every ride, and no baby walkers on wheels. Never leave a baby alone in a bath or on a raised surface.",
       "<b>Children and teens:</b> helmets, pads, and seat belts.",
       "<b>Older adults:</b> remove throw rugs and clutter, add night-lights, grab bars, and handrails on both sides of stairs.",
-      "<b>Device choice:</b> crutches need arm strength and balance. Many older adults are safer with a walker."
+      "<b>Device choice:</b> crutches need arm strength and balance. Many older adults are safer with a walker.",
+      "Crawling babies: anchor furniture and TVs to the wall, stay within arm’s reach in the bath, and use a crib for sleep, never an adult bed with pillows."
      ],
      "check": {
       "q": "Why is a walker often safer than crutches for an older adult after an ankle fracture?",

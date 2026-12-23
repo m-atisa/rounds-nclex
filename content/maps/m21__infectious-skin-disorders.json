@@ -1,0 +1,90 @@
+{
+ "center": "Infectious skin disorders",
+ "note": "Germs, fungi, or parasites get past the skin barrier; the pattern tells you which one.",
+ "branches": [
+  {
+   "title": "Four causes, four clues",
+   "link": "is caused by",
+   "kind": "cause",
+   "points": [
+    "Bacteria: impetigo, honey-colored crusts",
+    "Viruses: blisters in chickenpox, shingles, cold sores",
+    "Fungi: itchy, scaly, warm and moist areas",
+    "Parasites: nits on hair, or thin burrows that itch at night"
+   ]
+  },
+  {
+   "title": "Chickenpox and shingles",
+   "link": "includes the virus of",
+   "kind": "sign",
+   "points": [
+    "Chickenpox: spots, blisters, and crusts all at once",
+    "Shingles: painful band of blisters on one side",
+    "Shingles fluid can give chickenpox to non-immune people",
+    "Immune staff only; never pregnant or non-immune staff"
+   ]
+  },
+  {
+   "title": "Precautions and when to stop",
+   "link": "is contained with",
+   "kind": "action",
+   "points": [
+    "Chickenpox, widespread shingles: airborne plus contact until all crusted",
+    "Shingles in one area, healthy client: cover it, standard precautions",
+    "Impetigo: contact until 24 hours of antibiotics",
+    "Scabies: contact until 24 hours after treatment"
+   ]
+  },
+  {
+   "title": "Treat it fully",
+   "link": "is cleared by",
+   "kind": "med",
+   "points": [
+    "Impetigo: wash off crusts, then antibiotic ointment",
+    "Fungus: finish the antifungal even after itching stops",
+    "Lice: no conditioner first, comb nits, recheck in a week",
+    "Scabies: whole household at once, neck to toes"
+   ]
+  },
+  {
+   "title": "Teach the family",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Do not share combs, hats, towels, or shoes",
+    "Hot-wash bedding; bag items that cannot be washed",
+    "No foggers; vacuum instead",
+    "Scabies itch can last 2 to 4 weeks after cure"
+   ]
+  },
+  {
+   "title": "Act now",
+   "link": "becomes dangerous with",
+   "kind": "danger",
+   "points": [
+    "Fever with spreading redness or pus: call the provider",
+    "Aspirin plus viral illness, vomiting, sleepiness: possible Reye syndrome",
+    "Any fungal infection with a weak immune system",
+    "Pregnant or non-immune staff exposed: employee health now"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "How a germ spreads decides the precautions"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Varicella can harm pregnancy and weak immune systems"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Skipped doses or shared items bring it back"
+  }
+ ],
+ "nclex": "Chickenpox stays contagious until every lesion is crusted. A gown and N95 do not replace immunity, so assign only staff with documented immunity."
+}

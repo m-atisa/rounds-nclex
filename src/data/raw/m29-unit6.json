@@ -263,7 +263,15 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "The task is to contribute to society and nurture the next generation.",
+    "Themes can overlap.",
+    "An older adult may find meaning in mentoring."
+   ]
   },
   {
    "id": "m29-u6-005",
@@ -301,7 +309,15 @@
    "cjmm": "Take Action",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "self-development|How do you assess and support self?"
+   ],
+   "hl": [
+    "Ask how the client describes themselves.",
+    "Ask about valued roles, mood, coping, and recent changes.",
+    "Ask who the client wants involved, how decisions are made, and what may be shared."
+   ]
   },
   {
    "id": "m29-u6-006",
@@ -331,10 +347,17 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "self-alterations|Why are the body risks urgent?"
+   ],
+   "hl": [
+    "Do not blame dizziness, weakness, palpitations, or fainting on anxiety.",
+    "Risk can be high even when body size looks typical."
+   ]
   },
   {
    "id": "m29-u6-007",
@@ -404,7 +427,18 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "self-alterations|Which eating pattern is it?",
+    "self-alterations|Alterations in self: can you see them?",
+    "self-alterations|How do you use the SCOFF screen?"
+   ],
+   "hl": [
+    "eating nonfood items, such as chalk, paper, or dirt.",
+    "Current criteria also count fasting or excess exercise as ways to “undo” a binge in bulimia.",
+    "Body-image concerns happen at any size, age, gender, or health status.",
+    "A negative screen does not erase worrying symptoms."
+   ]
   },
   {
    "id": "m29-u6-009",
@@ -434,7 +468,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
    "bestAnswer": true
@@ -776,7 +810,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
    "bestAnswer": true
@@ -812,7 +846,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "Support life review, dignity, and legacy.",
+    "Invite their stories."
+   ]
   },
   {
    "id": "m29-u6-021",
@@ -955,7 +996,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "bestAnswer": true
@@ -1082,7 +1123,7 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
    "bestAnswer": true
@@ -1293,10 +1334,18 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "self-nursing-care|How do you set a respectful limit?",
+    "self-nursing-care|Common traps"
+   ],
+   "hl": [
+    "Keep assessing and treating symptoms while you hold the limit.",
+    "A limit protects safety and keeps care going. Punishment withholds care."
+   ]
   },
   {
    "id": "m29-u6-035",

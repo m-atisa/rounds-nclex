@@ -210,7 +210,7 @@
      "heading": "Measles care: airborne room and immune staff",
      "keyIdea": "Use airborne precautions until 4 days after the rash appears, let only immune staff give care, report it, and give comfort care.",
      "source": "Textbook reading, Table 9.9, pp. 629–630; room, respirator, and vitamin A details added for the NCLEX (CDC)",
-     "body": "<p>Measles needs <b>airborne precautions</b>: a negative-pressure <b>airborne infection isolation room (AIIR)</b> with the door closed. Everyone who enters wears a fit-tested N95, even immune staff. Keep precautions until <b>4 days after the rash appears</b>. The child stays home from school for the same time.</p><p>Assign only staff with proof of immunity: two documented MMR doses, a positive titer, or lab-confirmed past measles. Pregnant or non-immune staff should not give care. Visitors must be immune. Outside the room, the child wears a surgical mask.</p><p>Measles is reportable. Care is supportive; there is no antiviral drug. Antibiotics treat only a second, bacterial infection.</p>",
+     "body": "<p>Measles needs <b>airborne precautions</b>: a negative-pressure <b>airborne infection isolation room (AIIR)</b> with the door closed. Everyone who enters wears a fit-tested N95, even immune staff. Keep precautions until <b>4 days after the rash appears</b>. The child stays home from school for the same time. Count the rash day as day 0, so a rash that starts Saturday means school on Thursday.</p><p>Assign only staff with proof of immunity: two documented MMR doses, a positive titer, or lab-confirmed past measles. Pregnant or non-immune staff should not give care. Visitors must be immune. Outside the room, the child wears a surgical mask.</p><p>Measles is reportable. Care is supportive; there is no antiviral drug. Antibiotics treat only a second, bacterial infection.</p>",
      "bullets": [
       "Dim the lights if light hurts the eyes.",
       "Use a cool-mist vaporizer and gentle suction. An antitussive may be ordered.",
@@ -263,14 +263,15 @@
      "bullets": [
       "<b>Exposed staff without immunity</b> stay off work from day 5 after first exposure through day 21 after the last, even with PEP.",
       "<b>Exposed people</b> watch for symptoms for 21 days and call before going to any clinic.",
-      "An MMR dose before 12 months does not count toward the two routine doses."
+      "An MMR dose before 12 months does not count toward the two routine doses.",
+      "<b>Routine MMR:</b> first dose at 12 to 15 months, second at 4 to 6 years. Infants 6 to 11 months get one early dose before international travel. Avoid pregnancy for 4 weeks after any dose."
      ]
     },
     {
      "heading": "Rubella and congenital rubella syndrome",
      "keyIdea": "Rubella is mild for the child but can cause congenital rubella syndrome, so keep the child away from pregnant people for 7 days after the rash.",
      "source": "Textbook reading, Table 9.9, p. 635 and p. 627; prenatal screening and postpartum MMR added for the NCLEX (CDC)",
-     "body": "<p><b>Rubella</b> (German measles) spreads by droplets, contact, and items soiled by nose secretions. Symptoms start 14 to 21 days after exposure. Many people have none.</p><p>For 1 to 5 days before the rash, the child may have a low fever, sore throat, and runny nose. Nodes swell behind the ears and at the back of the head and neck. <b>Forchheimer spots</b> may dot the soft palate. The rash is <b>pink and discrete</b>; the spots do not run together. It starts on the face, moves down, and fades in the same order. Teens may get joint pain.</p><p>Use <b>droplet precautions</b> and keep the child home for <b>7 days after the rash appears</b>. Notify the school. Keep the child away from anyone pregnant.</p><p>Infection in the <b>first trimester</b> can cause miscarriage or <b>congenital rubella syndrome (CRS)</b>: hearing loss, cataracts, heart defects such as patent ductus arteriosus, and brain damage. The newborn may have poor growth, a large liver and spleen, low platelets, and purple <b>blueberry muffin</b> spots.</p>",
+     "body": "<p><b>Rubella</b> (German measles) spreads by droplets, contact, and items soiled by nose secretions. Symptoms start 14 to 21 days after exposure. Many people have none.</p><p>For 1 to 5 days before the rash, the child may have a low fever, sore throat, and runny nose. Nodes swell behind the ears and at the back of the head and neck. <b>Forchheimer spots</b> may dot the soft palate. The rash is <b>pink and discrete</b>; the spots do not run together. It starts on the face, moves down, and fades in the same order. Teens may get joint pain.</p><p>Use <b>droplet precautions</b> and keep the child home for <b>7 days after the rash appears</b>. Notify the school. Keep the child away from anyone pregnant.</p><p>Infection in the <b>first trimester</b> can cause miscarriage or <b>congenital rubella syndrome (CRS)</b>: hearing loss, cataracts, heart defects such as patent ductus arteriosus (a constant, machine-like murmur), and brain damage. The newborn may have poor growth, a large liver and spleen, low platelets, and purple <b>blueberry muffin</b> spots.</p>",
      "bullets": [
       "<b>Comfort:</b> nonaspirin pain and fever medicine, fluids, foods the child chooses, and quiet play.",
       "Infants with CRS can shed the virus for up to a year. Use contact precautions and keep them away from non-immune pregnant people.",
@@ -359,7 +360,7 @@
       "Bed rest early. Give fever and pain medicine, saltwater gargles, soft foods, and fluids.",
       "Back to school when the fever is gone and swallowing is normal. Involve teens in care decisions.",
       "<b>No contact sports or heavy lifting for at least 3 to 4 weeks</b>, and not until the provider clears the spleen.",
-      "<b>Sudden left upper belly or left shoulder pain</b> may mean a ruptured spleen: an emergency.",
+      "<b>Sudden left upper belly or left shoulder pain</b> may mean a ruptured spleen: an emergency. Call for help, keep the client flat and still, watch for a fast pulse and low BP, and do not press on the belly.",
       "No kissing until the fever has been gone several days. Do not share cups or utensils.",
       "If the spleen is enlarged, avoid alcohol; your course advises 3 months after liver tests return to normal.",
       "Report drooling or noisy breathing. Steroids are kept for tonsils that threaten the airway."

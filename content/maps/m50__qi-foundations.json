@@ -1,0 +1,90 @@
+{
+ "center": "Quality care: fix systems, protect every client",
+ "note": "Most harm comes from weak systems, not careless people.",
+ "branches": [
+  {
+   "title": "What quality means",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Better chance of good outcomes, current evidence",
+    "Most errors come from faulty systems",
+    "Improvement: measurable gains",
+    "Quality management: compare care with standards"
+   ]
+  },
+  {
+   "title": "Six Aims (STEEEP)",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Safe: no injury; timely: no harmful delay",
+    "Effective: evidence; efficient: no waste",
+    "Equitable: same quality across groups",
+    "Patient-centered: this person’s values"
+   ]
+  },
+  {
+   "title": "Who measures",
+   "link": "is tracked by",
+   "kind": "test",
+   "points": [
+    "NDNQI: compare our rates with similar units",
+    "Core measures: discharge drugs after stroke, MI",
+    "Culture survey: do staff feel safe reporting?",
+    "Three national aims, six priorities"
+   ]
+  },
+  {
+   "title": "Required safety habits",
+   "link": "needs",
+   "kind": "action",
+   "points": [
+    "Two identifiers; never the room number",
+    "Read back phoned orders and results",
+    "Reconcile medicines at every move",
+    "Mark the site, take a time-out"
+   ]
+  },
+  {
+   "title": "Payment and going home",
+   "link": "is improved by",
+   "kind": "teach",
+   "points": [
+    "Too many 30-day returns cost Medicare money",
+    "Teach-back, follow-up within 7 days",
+    "Heart failure: call for 2 pounds overnight",
+    "Bundle: one payment for whole episode"
+   ]
+  },
+  {
+   "title": "Ethics, records, law",
+   "link": "protects by",
+   "kind": "danger",
+   "points": [
+    "Same care whatever the ability to pay",
+    "Chart in real time; never copy forward",
+    "Report suspected abuse without waiting for proof",
+    "Honest mistake: debrief and teach, not blame"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Blame hides errors; safe reporting reveals weak systems"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Safety habits deliver the safe aim"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Measured readmissions drive discharge teaching"
+  }
+ ],
+ "nclex": "Ask what problem the action prevents to name the aim. When care and paperwork compete, protect the client first, then chart and report."
+}

@@ -1,0 +1,190 @@
+[
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "Diuretics (especially overuse), diabetes insipidus (DI)",
+  "replace": "Diuretics (especially overuse), SGLT2 inhibitors such as empagliflozin, diabetes insipidus (DI)",
+  "why": "Q032 keys empagliflozin; not taught"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "so weight may not fall.",
+  "replace": "so weight may not fall and may even rise.",
+  "why": "Q017 stem shows weight gain"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "Watch for this in uncontrolled diabetes and in HHS (hyperosmolar hyperglycemic state).",
+  "replace": "Watch for this in uncontrolled diabetes and in HHS (hyperosmolar hyperglycemic state). Urine output stays high even as the client dries out, so trust the pulse and BP.",
+  "why": "Q034 deciding fact"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "That is the move from deficit toward shock.",
+  "replace": "That is the move from deficit toward shock. Low volume also cuts sweating, so the body cannot shed heat and heat illness is more likely.",
+  "why": "course-test item 120 tests this; not taught"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "Weigh the diapers to measure output.",
+  "replace": "Weigh the diapers to measure output. A sleepy, hard-to-wake infant or no wet diaper in 8 hours is an emergency. Call the provider now.",
+  "why": "Q019 and course-test 286"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "Lowering sodium too fast can cause brain swelling.",
+  "replace": "Lowering sodium too fast (more than about 10 to 12 mEq/L in 24 hours) can cause brain swelling. For a new headache or confusion, stop the fluid and call.",
+  "why": "Q028 limit and action"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "append": {
+   "section": "Teaching and delegation for fluid deficit",
+   "field": "bullets",
+   "value": "<b>Nausea or mild loss at home:</b> sip oral rehydration solution often, in small amounts. Skip soda and sports drinks. Never take extra diuretic pills after a sudden weight loss; call instead."
+  },
+  "why": "Q033 and Q037 facts not taught"
+ },
+ {
+  "id": "m6-fvd-017",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out"
+   ],
+   "hl": [
+    "The fluid is still in the body, so weight may not fall and may even rise.",
+    "Yet the client is dry inside the vessels."
+   ]
+  },
+  "why": "deciding lines"
+ },
+ {
+  "id": "m6-fvd-019",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Older adults and infants: different cues",
+    "fe-volume-deficit|Who is at risk: the DEHYDRATION mnemonic"
+   ],
+   "hl": [
+    "A sleepy, hard-to-wake infant or no wet diaper in 8 hours is an emergency."
+   ]
+  },
+  "why": "infant cues are in part 5"
+ },
+ {
+  "id": "m6-fvd-022",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Labs go up, assessments go down"
+   ],
+   "hl": [
+    "Hematocrit and hemoglobin (hemoconcentration)",
+    "BUN (rises more than creatinine)",
+    "Serum sodium (in dehydration)"
+   ]
+  },
+  "why": "HL showed the isotonic exception"
+ },
+ {
+  "id": "m6-fvd-032",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out",
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "SGLT2 inhibitors such as empagliflozin",
+    "laxative overuse"
+   ]
+  },
+  "why": "deciding lines now in this lesson"
+ },
+ {
+  "id": "m6-fvd-033",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Teaching and delegation for fluid deficit"
+   ],
+   "hl": [
+    "sip oral rehydration solution often, in small amounts. Skip soda and sports drinks."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fvd-034",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out",
+    "fe-volume-deficit|From deficit to shock"
+   ],
+   "hl": [
+    "Urine output stays high even as the client dries out, so trust the pulse and BP."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-fvd-036",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Common traps: look-alikes and wrong moves"
+   ],
+   "hl": [
+    "Simple dehydration: dry skin and mouth",
+    "That fits hypovolemic shock"
+   ]
+  },
+  "why": "deciding row"
+ },
+ {
+  "id": "m6-fvd-037",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Teaching and delegation for fluid deficit"
+   ],
+   "hl": [
+    "Never take extra diuretic pills after a sudden weight loss; call instead.",
+    "Report a gain or loss of more than 2 lb (about 1 kg)."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-120",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|How the body fights back"
+   ],
+   "hl": [
+    "Low volume also cuts sweating, so the body cannot shed heat and heat illness is more likely."
+   ]
+  },
+  "why": "GUIDE did not explain sweating"
+ },
+ {
+  "id": "nur111-final-167",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|From deficit to shock",
+    "fe-volume-deficit|Replacing fluid and judging the response"
+   ],
+   "hl": [
+    "Start or increase prescribed IV fluid. Give oxygen as ordered. Notify the provider."
+   ]
+  },
+  "why": "action part"
+ },
+ {
+  "id": "nur111-final-286",
+  "set": {
+   "guide": [
+    "fe-volume-deficit|Older adults and infants: different cues"
+   ],
+   "hl": [
+    "A sleepy, hard-to-wake infant or no wet diaper in 8 hours is an emergency. Call the provider now.",
+    "Look for fewer wet diapers, no tears, a dry mouth, a sunken soft spot (fontanel)"
+   ]
+  },
+  "why": "HL showed older-adult lines"
+ }
+]

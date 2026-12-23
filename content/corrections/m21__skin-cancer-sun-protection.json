@@ -1,0 +1,96 @@
+[
+ {
+  "lesson": "m21/skin-cancer-sun-protection",
+  "find": "such as steroids, antibiotics, chemotherapy, and antifungals may thin the skin. Some cause",
+  "replace": "can harm the skin. Long-term steroids thin it. Some antibiotics (such as doxycycline), antifungals (such as griseofulvin), and chemotherapy drugs cause",
+  "why": "Antibiotics and antifungals do not thin skin; they raise sun sensitivity. Names the drugs the questions use."
+ },
+ {
+  "lesson": "m21/skin-cancer-sun-protection",
+  "find": "So teach <b>shade and clothing first</b>",
+  "replace": "Under 6 months, teach <b>shade and clothing first</b>",
+  "why": "States the age cutoff behind the rule."
+ },
+ {
+  "id": "m21d-009",
+  "set": {
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can the client change?",
+    "skin-cancer-sun-protection|How do you teach sun protection?"
+   ],
+   "hl": [
+    "The most important teaching is about photosensitivity. Wear long sleeves and a wide-brimmed hat.",
+    "cause photosensitivity, so the skin burns much faster in the sun."
+   ]
+  },
+  "why": "Guide opened general sun care, not the drug teaching."
+ },
+ {
+  "id": "m21d-013",
+  "set": {
+   "rationale": "Persistent bleeding despite pressure is an actual complication, so this client is called first. Biopsy teaching includes pressing firmly and reporting bleeding that will not stop. A blister is expected after wart freezing, and burning pain is expected with shingles. New joint pain with psoriasis needs a prompt visit because it may be psoriatic arthritis, but it is not an emergency."
+  },
+  "why": "Rationale described options (benzoyl peroxide, refills) that are not in the item."
+ },
+ {
+  "id": "m21-x2-063",
+  "set": {
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can't be changed?"
+   ],
+   "hl": [
+    "Lighter skin has less melanin, so it has a higher risk of UV damage.",
+    "reports blistering sunburns as a teen, weekly tanning beds in college, more than 50 moles, and a parent with melanoma."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-072",
+  "set": {
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can the client change?"
+   ],
+   "hl": [
+    "Long-term steroids thin it. Some antibiotics (such as doxycycline), antifungals (such as griseofulvin)",
+    "The nurse does not tell the client to stop the antibiotic."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x2-076",
+  "set": {
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can the client change?",
+    "skin-cancer-sun-protection|Which risk factors can't be changed?"
+   ],
+   "hl": [
+    "Causes include UV, pollution, smoking, and chemicals.",
+    "Genetics, age, sex, and skin tone can't change, but they tell you who needs extra teaching."
+   ]
+  },
+  "why": "Question asks for changeable risks; guide opened the fixed ones."
+ },
+ {
+  "id": "m21a-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule to one client."
+ },
+ {
+  "id": "m21d-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule to one client."
+ },
+ {
+  "id": "m21d-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule to one client."
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "lesson": "m5/urinary-incontinence-management",
+  "find": "Can raise liver and pancreatic enzyme levels",
+  "replace": "Do not give if the urinary tract is blocked or the client has asthma or a peptic ulcer. Watch for cramps, sweating, slow pulse, low BP, and wheezing.",
+  "why": "FDA label contraindications and cholinergic effects; the label does not list enzyme rises."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-management",
+  "find": "Treats bladder spasms (concept slides)",
+  "replace": "Relaxes the bladder as it fills; treats urge incontinence and overactive bladder",
+  "why": "Mirabegron is a beta-3 agonist for overactive bladder."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-management",
+  "find": "Slides warn of significant side effects. It can also raise BP, so monitor it.",
+  "replace": "It can raise BP, so check BP regularly. Report trouble emptying the bladder.",
+  "why": "Replaced a vague line with the real safety points."
+ },
+ {
+  "lesson": "m5/urinary-incontinence-management",
+  "find": "Watch for low BP. Teach to rise slowly; dizziness can cause falls.",
+  "replace": "Watch for low BP, especially after the first dose. Teach to rise slowly; dizziness can cause falls.",
+  "why": "m5-x2-081 needs the first-dose effect."
+ },
+ {
+  "id": "m5x-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x2-095",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5x-014",
+  "set": {
+   "guide": [
+    "urinary-incontinence-management|Which bladder retraining fits which client?"
+   ],
+   "hl": [
+    "It starts with a bladder diary.",
+    "The client then lengthens the time between voids, slowly working toward every 3–4 hours."
+   ]
+  },
+  "why": "Highlight missed the first step, which is the answer."
+ },
+ {
+  "id": "m5x-015",
+  "set": {
+   "guide": [
+    "urinary-incontinence-management|Which medicines treat incontinence?"
+   ],
+   "hl": [
+    "Avoid in glaucoma.",
+    "Anticholinergics (oxybutynin [Ditropan])"
+   ]
+  },
+  "why": "Highlight missed the glaucoma warning."
+ },
+ {
+  "id": "m5-x2-090",
+  "set": {
+   "guide": [
+    "urinary-incontinence-management|Children: daytime and nighttime wetting"
+   ],
+   "hl": [
+    "Nocturnal (nighttime) enuresis is not diagnosed until age 7, because night control takes longer.",
+    "Primary enuresis: the child has never been dry at night.",
+    "Most nighttime wetting improves as the child matures."
+   ]
+  },
+  "why": "Removes daytime rule; adds the outgrow line."
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "lesson": "m6/fe-electrolytes",
+  "append": {
+   "section": "Potassium and phosphate: inside the cell",
+   "field": "bullets",
+   "value": "<b>What lowers potassium:</b> vomiting, diarrhea, stomach suction, and diuretics such as furosemide and hydrochlorothiazide. No intake also lowers it."
+  },
+  "why": "x2-050, m6r-005 and 009 need this"
+ },
+ {
+  "lesson": "m6/fe-electrolytes",
+  "append": {
+   "section": "Potassium and phosphate: inside the cell",
+   "field": "bullets",
+   "value": "<b>IV potassium can stop the heart.</b> Never give it IV push, and never add it to a hanging bag. Pharmacy dilutes it, and it runs on a pump. Palpitations or pain at the site: go to that client first and stop the infusion."
+  },
+  "why": "course-test 089 and m6r-002; not taught"
+ },
+ {
+  "lesson": "m6/fe-electrolytes",
+  "append": {
+   "section": "Calcium and bicarbonate: bones and buffer",
+   "field": "bullets",
+   "value": "<b>Low calcium makes nerves jumpy.</b> In Chvostek's sign, tapping the face in front of the ear makes it twitch. In Trousseau's sign, an inflated blood pressure cuff makes the hand spasm."
+  },
+  "why": "course-test 008; not taught"
+ },
+ {
+  "lesson": "m6/fe-electrolytes",
+  "append": {
+   "section": "How do you name an abnormal lab value?",
+   "field": "bullets",
+   "value": "<b>Other books may differ a little:</b> for example, chloride 98–106 mEq/L. Use your course numbers in this course. At work, use the range printed by your lab."
+  },
+  "why": "range clarification"
+ },
+ {
+  "id": "nur111-final-008",
+  "set": {
+   "guide": [
+    "fe-electrolytes|Calcium and bicarbonate: bones and buffer"
+   ],
+   "hl": [
+    "Low calcium makes nerves jumpy.",
+    "tapping the face in front of the ear makes it twitch"
+   ]
+  },
+  "why": "signs were not taught; GUIDE opened magnesium"
+ },
+ {
+  "id": "nur111-final-089",
+  "set": {
+   "guide": [
+    "fe-electrolytes|Potassium and phosphate: inside the cell"
+   ],
+   "hl": [
+    "IV potassium can stop the heart.",
+    "Palpitations or pain at the site: go to that client first and stop the infusion."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6r-002",
+  "set": {
+   "guide": [
+    "fe-electrolytes|Potassium and phosphate: inside the cell"
+   ],
+   "hl": [
+    "The body does not store potassium.",
+    "The IV fluid has no added potassium, but the kidneys keep excreting it.",
+    "reports a falling trend or any value below 3.5 mEq/L"
+   ]
+  },
+  "why": "deciding lines"
+ },
+ {
+  "id": "m6-x2-050",
+  "set": {
+   "guide": [
+    "fe-electrolytes|Potassium and phosphate: inside the cell",
+    "fe-electrolytes|What does a blood test really show?"
+   ],
+   "hl": [
+    "vomiting, diarrhea, stomach suction, and diuretics such as furosemide",
+    "The kidneys keep excreting it even when intake stops."
+   ]
+  },
+  "why": "adds vomiting and diuretic causes"
+ },
+ {
+  "id": "m6r-011",
+  "set": {
+   "guide": [
+    "fe-electrolytes|Magnesium: why is it replaced first?",
+    "fe-electrolytes|Calcium and bicarbonate: bones and buffer",
+    "fe-electrolytes|Sodium and chloride: the water team"
+   ],
+   "hl": [
+    "switches on the sodium–potassium pump",
+    "The kidneys make it and reabsorb it as needed.",
+    "helps keep osmotic (water-pulling) pressure"
+   ]
+  },
+  "why": "answer uses three parts"
+ },
+ {
+  "id": "nur111-final-257",
+  "set": {
+   "guide": [
+    "fe-electrolytes|Where does each electrolyte live?"
+   ],
+   "hl": [
+    "Potassium (K⁺), magnesium (Mg²⁺), phosphate (PO₄³⁻), bicarbonate (HCO₃⁻)"
+   ]
+  },
+  "why": "HL was only a definition"
+ },
+ {
+  "id": "m6r-003",
+  "set": {
+   "difficulty": 1
+  },
+  "why": "recall only"
+ }
+]

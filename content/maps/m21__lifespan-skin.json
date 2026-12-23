@@ -1,0 +1,88 @@
+{
+ "center": "Skin changes from birth to old age",
+ "note": "Know what is normal at each age so the abnormal finding stands out.",
+ "branches": [
+  {
+   "title": "How skin ages",
+   "link": "happens by",
+   "kind": "concept",
+   "points": [
+    "Inside aging: genes and time, starting near age 20",
+    "Outside aging: sun, smoking, pollution, chemicals",
+    "Outside damage is largely preventable"
+   ]
+  },
+  {
+   "title": "Newborn skin",
+   "link": "begins with",
+   "kind": "sign",
+   "points": [
+    "Normal: vernix, milia, blotches with pale centers, birthmarks",
+    "Thin skin loses heat and absorbs products easily",
+    "Record blue-gray patches so they are not called bruises",
+    "Blisters, crusts, or poor feeding: report"
+   ]
+  },
+  {
+   "title": "Childhood rashes",
+   "link": "is known for",
+   "kind": "sign",
+   "points": [
+    "Slapped cheeks, then lacy rash: fifth disease",
+    "High fever, then rash as fever breaks: roseola",
+    "Diaper rash sparing folds: irritant; in folds with spots: yeast",
+    "Children lose fluid and heat faster"
+   ]
+  },
+  {
+   "title": "Teens and pregnancy",
+   "link": "shifts with hormones in",
+   "kind": "concept",
+   "points": [
+    "Teens: more oil, sweat, and acne; protect self-esteem",
+    "Pregnancy: dark line, stretch marks, and itch are expected",
+    "Itchy palms and soles in pregnancy: report"
+   ]
+  },
+  {
+   "title": "Protect older skin",
+   "link": "needs care to",
+   "kind": "action",
+   "points": [
+    "Lift, don’t drag; pat, don’t rub",
+    "Pad, don’t tape; lukewarm, not hot",
+    "Bathe every other day, then moisturize damp skin",
+    "Purple forearm patches and dry skin are expected"
+   ]
+  },
+  {
+   "title": "Report at any age",
+   "link": "always includes",
+   "kind": "danger",
+   "points": [
+    "Bruises in patterns, protected areas, or different stages",
+    "A changing mole or a sore that won’t heal",
+    "Rash with fever, poor feeding, or sleepiness",
+    "Skin tear with spreading redness or pus"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Rough handling causes new tears and bruises"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "A newborn with rash and fever is seen first"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Less collagen, oil, and fat make skin fragile"
+  }
+ ],
+ "nclex": "Cross out the normal changes for the client’s age. The finding left over, such as infection, patterned bruises, or a changing mole, is the answer."
+}

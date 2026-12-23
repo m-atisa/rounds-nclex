@@ -135,7 +135,11 @@
    "focus": "Pathophysiology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Central apnea means the brain does not send the signal to breathe. It is linked to heart failure, stroke, and opioids.",
+    "no effort because the brain does not signal"
+   ]
   },
   {
    "id": "m3-sd-005",
@@ -405,7 +409,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "sleep-rest-disorders|Sleep medicines: choices, cautions, and teaching",
+    "pain-medications|Sedation before breathing: POSS and naloxone"
+   ],
+   "hl": [
+    "With opioids or alcohol: slowed breathing, death.",
+    "Often drowsy; drifts off mid-conversation",
+    "Sedation comes before respiratory depression."
+   ]
   },
   {
    "id": "m3-sd-013",
@@ -434,7 +447,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -467,7 +480,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest-disorders|Sleep disorders: types, causes, and cues",
+    "sleep-rest-disorders|Across the lifespan: teens, pregnancy, older adults"
+   ],
+   "hl": [
+    "Drowsy driving comes first.",
+    "The teen cannot fall asleep or wake when desired."
+   ]
   },
   {
    "id": "m3-sd-015",
@@ -668,7 +689,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hl": [
+    "Comfort measures: walking, stretching, leg massage, a warm bath, and mentally engaging tasks in the evening.",
+    "sedating antihistamines such as diphenhydramine",
+    "take with vitamin C, not with tea, coffee, milk, or antacids"
+   ]
   },
   {
    "id": "m3-sd-021",
@@ -730,7 +756,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest-disorders|Restless legs and periodic limb movements",
+    "sleep-rest-disorders|Across the lifespan: teens, pregnancy, older adults"
+   ],
+   "hl": [
+    "Check ferritin and iron first.",
+    "RLS gets worse; check iron."
+   ]
   },
   {
    "id": "m3-sd-023",
@@ -990,7 +1024,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest-disorders|Sleep disorders: types, causes, and cues",
+    "sleep-rest-disorders|Diagnostic tests: sleep study, home test, and tools"
+   ],
+   "hl": [
+    "Drowsy driving comes first.",
+    "Above 10 suggests excessive sleepiness."
+   ]
   },
   {
    "id": "m3-sd-031",
@@ -1088,7 +1130,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Ask what bothers them.",
+    "a feeling of being smothered"
+   ]
   },
   {
    "id": "m3-sd-034",
@@ -1219,7 +1265,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest-disorders|Nursing process for sleep–rest disorders"
+   ],
+   "hl": [
+    "assistive personnel can watch for and report snoring with pauses or an oxygen alarm"
+   ]
   },
   {
    "id": "m3-sd-038",
@@ -1331,7 +1383,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "sleep-rest-disorders|Worked case: Mr. Okafor after knee surgery",
+    "sleep-rest-disorders|CPAP, BiPAP, and other OSA care"
+   ],
+   "hl": [
+    "Use continuous pulse oximetry. Keep the head up or him on his side.",
+    "If oxygen is ordered, add it to the CPAP.",
+    "Alcohol and sedatives relax the throat, so avoid them."
+   ]
   },
   {
    "id": "m3-sd-041",
@@ -1398,7 +1459,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "sleep-rest-disorders|Sleep disorders: types, causes, and cues"
+   ],
+   "hl": [
+    "Teach a steady schedule, blackout curtains, and limited caffeine late in the shift."
+   ]
   }
  ]
 }

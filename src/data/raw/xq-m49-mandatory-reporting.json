@@ -102,7 +102,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Poisonings and infectious diseases",
+    "mandatory-reporting|Gunshot, stab, and violent crime injuries"
+   ],
+   "hl": [
+    "A toddler who swallowed pills may also raise questions about supervision.",
+    "Stabilize the client: airway, breathing, circulation, and bleeding control."
+   ]
   },
   {
    "id": "m49-mr-003",
@@ -133,7 +141,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Contain first, then report.",
+    "mask the client and move them to an airborne isolation room"
+   ]
   },
   {
    "id": "m49-mr-004",
@@ -195,7 +207,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside",
+    "mandatory-reporting|Older, dependent, and disabled adults"
+   ],
+   "hl": [
+    "Separate the client from a suspected abuser if you can.",
+    "Don’t confront the suspected abuser, promise secrecy, or investigate yourself."
+   ]
   },
   {
    "id": "m49-mr-006",
@@ -226,7 +246,16 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|How does a report travel?",
+    "mandatory-reporting|North Carolina practice note"
+   ],
+   "hl": [
+    "Confirm it was made. If you are not sure, report to the proper authority yourself.",
+    "If your supervisor says, “Don’t worry about it,” your duty is not over.",
+    "Knowingly failing to report child maltreatment is a crime in NC."
+   ]
   },
   {
    "id": "m49-mr-007",
@@ -354,7 +383,15 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside",
+    "mandatory-reporting|Older, dependent, and disabled adults"
+   ],
+   "hl": [
+    "Interview the client alone when possible.",
+    "A caregiver who won’t leave the room or answers for the client."
+   ]
   },
   {
    "id": "m49-mr-010",
@@ -436,7 +473,15 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Worked case: the nurse who wastes alone",
+    "mandatory-reporting|Reporting unsafe or impaired nurses"
+   ],
+   "hl": [
+    "Check on Jordan’s clients. Assess their pain and report unrelieved pain to the provider.",
+    "Protect clients first"
+   ]
   },
   {
    "id": "m49-mr-011",
@@ -498,7 +543,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside",
+    "mandatory-reporting|Child abuse and neglect: what do I report?"
+   ],
+   "hl": [
+    "Look at them yourself first.",
+    "small round burns the size of a cigarette tip"
+   ]
   },
   {
    "id": "m49-mr-013",
@@ -529,7 +582,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|How the NCLEX tests this",
+    "mandatory-reporting|Child abuse and neglect: what do I report?"
+   ],
+   "hl": [
+    "Act first on the one where a client could be harmed soon"
+   ]
   },
   {
    "id": "m49-mr-014",
@@ -560,7 +620,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Your reporting steps at the bedside"
+   ],
+   "hl": [
+    "call security and the charge nurse at once"
+   ]
   },
   {
    "id": "m49-mr-015",
@@ -591,7 +657,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Gunshot, stab, and violent crime injuries",
+    "mandatory-reporting|What is mandatory reporting?"
+   ],
+   "hl": [
+    "Stabilize the client: airway, breathing, circulation, and bleeding control.",
+    "Care always comes first."
+   ]
   },
   {
    "id": "m49-mr-016",
@@ -776,7 +850,15 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mandatory-reporting|Worked case: the nurse who wastes alone",
+    "mandatory-reporting|Reporting unsafe or impaired nurses"
+   ],
+   "hl": [
+    "Refuse to co-sign a waste you did not watch.",
+    "Tell the charge nurse or supervisor tonight."
+   ]
   },
   {
    "id": "m49-mr-022",
@@ -904,7 +986,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -966,7 +1048,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "mandatory-reporting|Child abuse and neglect: what do I report?",
+    "mandatory-reporting|What is mandatory reporting?"
+   ],
+   "hl": [
+    "sharp edges in a sock or glove pattern",
+    "Abuse or neglect: children, older or dependent adults, and vulnerable or disabled individuals."
+   ]
   },
   {
    "id": "m49-mr-027",
@@ -1063,7 +1153,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Not every report is satisfied just by telling a supervisor.",
+    "Follow policy for the Board of Nursing report.",
+    "Confirm it was made."
+   ]
   },
   {
    "id": "m49-mr-030",
@@ -1285,8 +1380,14 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hl": [
+    "If you report honestly, the law protects you, even if the abuse is never confirmed.",
+    "Disclosing PHI to report abuse is not a HIPAA violation.",
+    "The chain helps, but the report must reach the agency.",
+    "Not every report is satisfied just by telling a supervisor."
+   ]
   },
   {
    "id": "m49-mr-036",
@@ -1356,7 +1457,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "mandatory-reporting|Child abuse and neglect: what do I report?",
+    "mandatory-reporting|Poisonings and infectious diseases"
+   ],
+   "hl": [
+    "Neglect means a caregiver fails to give needed food, shelter, care, or supervision.",
+    "a poisoning that may come from a crime, abuse, or neglect is reported as state law and policy require"
+   ]
   },
   {
    "id": "m49-mr-038",
@@ -1393,7 +1502,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "mandatory-reporting|Older, dependent, and disabled adults",
+    "mandatory-reporting|What is mandatory reporting?"
+   ],
+   "hl": [
+    "A competent adult abused by a partner is different.",
+    "Offer privacy, safety planning, and resources.",
+    "Child Protective Services (in NC, county DSS)"
+   ]
   },
   {
    "id": "m49-mr-039",
@@ -1429,7 +1547,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1468,7 +1586,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "mandatory-reporting|Reporting unsafe or impaired nurses"
+   ],
+   "hl": [
+    "tell the charge nurse or supervisor right away so the nurse is removed from client care",
+    "reassess every client that nurse cared for",
+    "Document facts: what you saw, smelled, or heard, and when."
+   ]
   },
   {
    "id": "m49-mr-041",
@@ -1508,7 +1634,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "mandatory-reporting|Good faith immunity: can I get in trouble?",
+    "mandatory-reporting|Your reporting steps at the bedside"
+   ],
+   "hl": [
+    "Share only what the agency needs for the report.",
+    "Document objective facts: size, color, and location of injuries, and exact quotes."
+   ]
   },
   {
    "id": "m49-mr-042",

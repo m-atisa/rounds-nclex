@@ -1,0 +1,500 @@
+[
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach children?",
+   "field": "bullets",
+   "value": "<b>School-age child:</b> let the child practice with real equipment and simple words. Share the tasks. A 10-year-old can check glucose while an adult oversees the insulin dose."
+  },
+  "why": "x1-049, x1-050 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach children?",
+   "field": "bullets",
+   "value": "<b>Child with autism:</b> use a picture schedule of each step. Do the care at the same time and place each day."
+  },
+  "why": "x1-060 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach adolescents?",
+   "field": "bullets",
+   "value": "<b>Privacy:</b> give the teen some time alone with you. Explain what you can and cannot keep private. Never promise total secrecy."
+  },
+  "why": "x1-052 not fully taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach adolescents?",
+   "field": "bullets",
+   "value": "<b>Skipping care because “everyone stares”:</b> this is a social barrier. Ask about it and plan a discreet option, such as insulin in the school nurse’s office."
+  },
+  "why": "x1-062 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach adults?",
+   "field": "bullets",
+   "value": "<b>Deaf client who signs:</b> arrange a qualified American Sign Language interpreter. Do not rely on a spouse, written notes, or lip reading."
+  },
+  "why": "x1-066 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach older adults?",
+   "field": "bullets",
+   "value": "<b>Poor vision:</b> check what the client can see. Then try aids, good light, and large print. A magnifier can help with an insulin pen’s dose window."
+  },
+  "why": "x1-072, u6-013 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach older adults?",
+   "field": "bullets",
+   "value": "<b>Slower response:</b> pause and wait. Do not finish the client’s sentences."
+  },
+  "why": "x1-053 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I teach older adults?",
+   "field": "bullets",
+   "value": "<b>Mild memory problems:</b> use short sessions and repeat key points. Watch the client fill a weekly pill organizer."
+  },
+  "why": "x1-061 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "Will the plan work at home?",
+   "field": "bullets",
+   "value": "<b>Teach the person who will give the care.</b> If a grandmother does weekday tube feedings, she must practice while you watch. The mother’s skill does not count for her."
+  },
+  "why": "x1-051 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "Will the plan work at home?",
+   "field": "bullets",
+   "value": "<b>Is the caregiver ready?</b> Check four things: willing, able to show the skill, has time, and can get supplies."
+  },
+  "why": "x1-069 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "Will the plan work at home?",
+   "field": "bullets",
+   "value": "<b>A caregiver who is scared or exhausted:</b> name the feeling and ask what support would help them feel safe. Do not just reassure."
+  },
+  "why": "x1-063 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "Will the plan work at home?",
+   "field": "bullets",
+   "value": "<b>Liquid medicine:</b> the best proof is the caregiver drawing up the right mL in an oral syringe."
+  },
+  "why": "x1-065 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "Will the plan work at home?",
+   "field": "bullets",
+   "value": "<b>Report to the next nurse</b> what the client could do and what still blocks them, such as “cannot open the pill organizer.”"
+  },
+  "why": "x1-067 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I judge online health information?",
+   "field": "bullets",
+   "value": "<b>Not proof:</b> personal stories, many shares, a high search rank, or a doctor’s photo."
+  },
+  "why": "x1-056, x1-070 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I judge online health information?",
+   "field": "bullets",
+   "value": "<b>Client believes a harmful claim:</b> first ask what they read or saw and what worries them. Then share the facts and tell the provider."
+  },
+  "why": "x1-057, x1-068 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I judge online health information?",
+   "field": "bullets",
+   "value": "<b>Client already stopped a medicine:</b> check for harm first, then call the provider. Example: stopping apixaban raises stroke risk, so assess for stroke signs. Teach about websites later."
+  },
+  "why": "x1-054 not taught"
+ },
+ {
+  "lesson": "m41/lifespan-digital-learning",
+  "append": {
+   "section": "How do I choose usable technology?",
+   "field": "bullets",
+   "value": "<b>Before a video visit:</b> find a private space, test the camera, have medicine bottles nearby, and keep a backup phone number."
+  },
+  "why": "x1-064 not taught"
+ },
+ {
+  "id": "m41-u6-011",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "Before relying on a tool, assess internet, device, language, accessibility, privacy, and confidence.",
+    "Offer print or in-person follow-up when needed."
+   ]
+  },
+  "why": "deciding line missing from HL"
+ },
+ {
+  "id": "m41-u6-013",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "check what the client can see. Then try aids, good light, and large print.",
+    "Allow enough time to process information, and repeat key points.",
+    "Include the patient in building the plan and setting goals."
+   ]
+  },
+  "why": "GUIDE opened the general adult part"
+ },
+ {
+  "id": "m41-u6-014",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How the NCLEX tests this",
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "A return demonstration verifies the person who will actually give care.",
+    "A parent watching a demonstration does not prove they can do it."
+   ]
+  },
+  "why": "matching worked item was not opened"
+ },
+ {
+  "id": "m41-u6-035",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|Worked case: a link does not create access",
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "Assess technology, language, supplies, and who will actually give care.",
+    "Choose a credible resource that matches the real task and supplies."
+   ]
+  },
+  "why": "deciding line missing from HL"
+ },
+ {
+  "id": "m41-x1-049",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "let the child practice with real equipment and simple words.",
+    "Give feedback, praise, and encouragement."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-050",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "A 10-year-old can check glucose while an adult oversees the insulin dose."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-051",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "she must practice while you watch. The mother’s skill does not count for her."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-052",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach adolescents?"
+   ],
+   "hl": [
+    "give the teen some time alone with you. Explain what you can and cannot keep private. Never promise total secrecy.",
+    "Involve the teen in the teaching."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-053",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "Do not finish the client’s sentences.",
+    "Allow enough time to process information, and repeat key points."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-054",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "check for harm first, then call the provider.",
+    "stopping apixaban raises stroke risk, so assess for stroke signs."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-056",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "Consider the author’s credentials.",
+    "Reliable references you can trace.",
+    "Sales or sponsorship can bias content.",
+    "Relevance to the actual care plan.",
+    "personal stories, many shares, a high search rank, or a doctor’s photo."
+   ]
+  },
+  "why": "HL missed most of the criteria"
+ },
+ {
+  "id": "m41-x1-057",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "first ask what they read or saw and what worries them. Then share the facts and tell the provider.",
+    "Shaming makes future sharing less likely."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-058",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "Show the real login steps and have the client show you.",
+    "Offer print or in-person follow-up when needed."
+   ]
+  },
+  "why": "deciding line missing from HL"
+ },
+ {
+  "id": "m41-x1-060",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "use a picture schedule of each step. Do the care at the same time and place each day."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-061",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "use short sessions and repeat key points. Watch the client fill a weekly pill organizer.",
+    "Include significant others or primary caregivers. Including them does not replace teaching the older adult."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-062",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach adolescents?"
+   ],
+   "hl": [
+    "this is a social barrier. Ask about it and plan a discreet option, such as insulin in the school nurse’s office."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-063",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "name the feeling and ask what support would help them feel safe."
+   ]
+  },
+  "why": "GUIDE opened the adolescent part"
+ },
+ {
+  "id": "m41-x1-064",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "find a private space, test the camera, have medicine bottles nearby, and keep a backup phone number.",
+    "Returning chest pain needs the immediate direct action the client was taught"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-065",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "the best proof is the caregiver drawing up the right mL in an oral syringe."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-066",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach adults?",
+    "teaching-plan|How do I handle literacy and language?"
+   ],
+   "hl": [
+    "arrange a qualified American Sign Language interpreter. Do not rely on a spouse, written notes, or lip reading.",
+    "use a qualified interpreter."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-067",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "what the client could do and what still blocks them, such as “cannot open the pill organizer.”"
+   ]
+  },
+  "why": "GUIDE opened the older adult part"
+ },
+ {
+  "id": "m41-x1-068",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "first ask what they read or saw and what worries them.",
+    "Shaming makes future sharing less likely."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-069",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|Will the plan work at home?"
+   ],
+   "hl": [
+    "Check four things: willing, able to show the skill, has time, and can get supplies."
+   ]
+  },
+  "why": "GUIDE opened teaching children for an adult client"
+ },
+ {
+  "id": "m41-x1-070",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I judge online health information?"
+   ],
+   "hl": [
+    "Commercial sponsorship calls for caution. It does not prove every claim is false. A polished page or a recent date alone does not prove reliability.",
+    "personal stories, many shares, a high search rank, or a doctor’s photo."
+   ]
+  },
+  "why": "HL missed sponsorship and testimonials"
+ },
+ {
+  "id": "m41-x1-072",
+  "set": {
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "check what the client can see. Then try aids",
+    "A magnifier can help with an insulin pen’s dose window."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one main cue and one step"
+ },
+ {
+  "id": "m41-x1-055",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one main cue and one step"
+ },
+ {
+  "id": "m41-x1-072",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one main cue and one step"
+ }
+]

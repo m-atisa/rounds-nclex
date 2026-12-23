@@ -177,7 +177,7 @@
      "source": "Cardiovascular medications visual study guide, ACE inhibitors row; lisinopril FDA labeling (added for the NCLEX)",
      "body": "<p><b>Examples:</b> lisinopril, enalapril, captopril. ACE turns angiotensin I into angiotensin II. Block it, and vessels relax, so resistance falls. Less aldosterone means less sodium and water are held, but more <b>potassium</b> is kept.</p><p>ACE also breaks down <b>bradykinin</b>. When bradykinin builds up, it causes a <b>dry, hacking cough</b>. The cough is not dangerous, but clients often quit the drug over it. Report it. The provider often switches to an ARB.</p><p>Bradykinin also drives <b>angioedema</b>: swelling of the lips, tongue, face, or throat. It can start after the first dose or years later. It is an airway emergency. Stop the drug, protect the airway, and call for help. That client should not take an ACE inhibitor again.</p><p>The <b>first dose</b> can drop BP sharply. The risk is highest in clients who are dry or on diuretics. That is why the first dose is often taken at bedtime.</p>",
      "bullets": [
-      "<b>Labs:</b> potassium and creatinine at baseline and after starting. A small creatinine rise can be expected. Report potassium above 5.0 mEq/L or a large creatinine jump.",
+      "<b>Labs:</b> potassium and creatinine at baseline and after starting. A small creatinine rise can be expected. Report potassium above 5.0 mEq/L or a large creatinine jump. Potassium near 6.0 with weak legs is an emergency: dangerous heart rhythms can follow.",
       "<b>Avoid:</b> potassium supplements and salt substitutes (potassium chloride) unless prescribed. NSAIDs blunt the drug and strain the kidneys.",
       "<b>Pregnancy:</b> contraindicated. These drugs can injure or kill the fetus. Teach clients who could become pregnant to call right away if they do.",
       "<b>Combinations:</b> not with an ARB. Allow 36 hours between the last ACE inhibitor dose and sacubitril/valsartan (Entresto)."
@@ -224,7 +224,10 @@
      "check": {
       "q": "Metoprolol is due. Apical pulse is 54 and BP 108/66. The order says hold for HR below 60. What do you do?",
       "a": "Hold the dose. Assess for symptoms, document the reason, and notify the provider as the order directs."
-     }
+     },
+     "bullets": [
+      "<b>Do not start</b> a beta blocker in sudden (acute) heart failure with wet lungs, or with a slow pulse and symptoms. It weakens the squeeze even more. Clarify the order first. In stable heart failure, a low starting dose helps."
+     ]
     },
     {
      "heading": "Carvedilol and labetalol: alpha plus beta blockade",
@@ -260,7 +263,7 @@
      "heading": "Calcium channel blockers: two very different families",
      "keyIdea": "-pine CCBs relax arteries and cause flushing, edema, and reflex tachycardia; verapamil and diltiazem also slow heart rate and AV conduction.",
      "source": "Cardiovascular medications visual study guide, calcium channel blockers row; drug-family split and grapefruit details added for the NCLEX",
-     "body": "<p>Calcium makes smooth muscle and heart muscle contract. CCBs block calcium entry. But the two families act in different places.</p><p><b>Dihydropyridines</b> end in <b>-pine</b>, such as amlodipine and nifedipine. They act mostly on arteries, so resistance falls. Side effects follow: <b>headache</b>, <b>flushing</b>, dizziness, and <b>ankle edema</b>. The edema comes from widened arterioles, not fluid overload. A quick BP drop can trigger <b>reflex tachycardia</b>.</p><p><b>Verapamil and diltiazem</b> also act on the heart. They slow the heart rate and <b>AV conduction</b>. Check the apical pulse and BP before each dose. Hold per the order for a slow pulse or heart block. They are avoided in heart failure with a weak pump. With a beta blocker, they can cause severe bradycardia. Verapamil often causes constipation.</p><p><b>Grapefruit</b> blocks the enzyme that breaks down many CCBs. Drug levels rise, and BP can fall too far. Teach clients to avoid grapefruit and its juice unless the prescriber or pharmacist says it is safe.</p>",
+     "body": "<p>Calcium makes smooth muscle and heart muscle contract. CCBs block calcium entry. But the two families act in different places.</p><p><b>Dihydropyridines</b> end in <b>-pine</b>, such as amlodipine and nifedipine. They act mostly on arteries, so resistance falls. Side effects follow: <b>headache</b>, <b>flushing</b>, dizziness, and <b>ankle edema</b>. The edema comes from widened arterioles, not fluid overload. A quick BP drop can trigger <b>reflex tachycardia</b>.</p><p><b>Verapamil and diltiazem</b> also act on the heart. They slow the heart rate and <b>AV conduction</b>. Check the apical pulse and BP before each dose. Hold per the order for a slow pulse or heart block. They are avoided in heart failure with a weak pump. Both can control a fast rate in atrial fibrillation. With a beta blocker, they can cause severe bradycardia. Verapamil often causes constipation.</p><p><b>Grapefruit</b> blocks the enzyme that breaks down many CCBs. Drug levels rise, and BP can fall too far. Teach clients to avoid grapefruit and its juice unless the prescriber or pharmacist says it is safe.</p>",
      "check": {
       "q": "A client on diltiazem has a pulse of 48 and a longer PR interval than yesterday. Give the dose?",
       "a": "No. Hold it, check BP and symptoms, and notify the provider. Diltiazem slows the AV node."
@@ -272,7 +275,7 @@
      "source": "Cardiovascular medications visual study guide, vasodilators row; nitroprusside FDA labeling and ACC/AHA BP guideline (added for the NCLEX)",
      "body": "<p><b>Hydralazine</b> relaxes arteriole muscle directly. It is given IV for severe high BP, including in pregnancy. It is also taken by mouth in heart failure. The response to an IV dose is hard to predict. Watch for <b>reflex tachycardia</b>, headache, and flushing. It can worsen angina. Check BP and pulse often after each dose.</p><p><b>Nitroprusside</b> relaxes both arteries and veins within a minute or two. Its effect fades within minutes after it stops. That makes it strong and easy to overshoot. It runs only as a <b>continuous IV infusion on a pump</b>, usually in an ICU. BP is watched <b>continuously</b>, often with an arterial line. It is titrated to the provider’s target.</p>",
      "bullets": [
-      "<b>Protect from light:</b> wrap the bag in an opaque sleeve. The tubing does not need covering. A blue solution has broken down; discard it.",
+      "<b>Protect from light:</b> wrap the bag in an opaque sleeve. The tubing does not need covering. Fresh solution is faintly brown. If it turns blue, green, or dark red, it has broken down. Discard it and hang a new bag.",
       "<b>Cyanide toxicity:</b> nitroprusside releases cyanide. Watch for metabolic acidosis, confusion, and a falling response to the drug. Risk climbs with high doses or long infusions.",
       "<b>Thiocyanate toxicity:</b> the body turns cyanide into thiocyanate, which the kidneys clear. With kidney failure or a long infusion, watch for ringing ears, confusion, and seizures.",
       "<b>Too-fast drop:</b> slow or stop the infusion per protocol. BP rises again within minutes. Notify the provider."
@@ -351,7 +354,7 @@
      "heading": "Orthostatic safety and adherence teaching",
      "keyIdea": "Most BP drugs can drop BP on standing, and high BP has no symptoms, so teach safe rising, home checks, and steady daily use.",
      "source": "Perfusion slides 31, 35, and 42; adherence teaching added for the NCLEX",
-     "body": "<p>Your slides say orthostatic hypotension <b>usually results from peripheral vasodilation</b>. They add that <b>medications raise the risk</b>, mostly in older adults. Dehydration, bleeding, burns, and some pain medicines add to it. Alpha blockers, vasodilators, diuretics, and new doses of any BP drug are the usual suspects.</p><p>Assess lying down first, then sitting or standing, as your slides say. A drop of 20 systolic or 10 diastolic is positive. Symptoms matter more than numbers. Dizziness, graying vision, or fainting mean “sit down now.”</p><p>Adherence is the other half. High BP is silent. Clients stop drugs because they feel fine, or because of side effects, cost, or too many pills. Ask about each reason without judging.</p>",
+     "body": "<p>Your slides say orthostatic hypotension <b>usually results from peripheral vasodilation</b>. They add that <b>medications raise the risk</b>, mostly in older adults. Dehydration, bleeding, burns, and some pain medicines add to it. Alpha blockers, vasodilators, diuretics, and new doses of any BP drug are the usual suspects.</p><p>Assess lying down first, then sitting or standing, as your slides say. A drop of 20 systolic or 10 diastolic is positive. Symptoms matter more than numbers. Dizziness, graying vision, or fainting mean “sit or lie down now.” If BP is very low, lay the client flat, raise the legs, and stay. Then notify the provider.</p><p>Adherence is the other half. High BP is silent. Clients stop drugs because they feel fine, or because of side effects, cost, or too many pills. Ask about each reason without judging.</p>",
      "bullets": [
       "Rise in stages: lie, sit on the bed edge, dangle the feet, then stand. Pump the ankles first.",
       "Avoid hot showers, hot tubs, and alcohol, which widen vessels more. Drink enough fluid unless restricted.",

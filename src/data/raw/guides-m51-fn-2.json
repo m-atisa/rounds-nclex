@@ -216,7 +216,10 @@
      "check": {
       "q": "Before surgery, a client says, “Bananas make my mouth itch.” What does this cue tell you?",
       "a": "Possible latex-fruit cross-reaction. Ask about latex reactions, flag the risk, and alert the OR team so a latex-safe setup is used."
-     }
+     },
+     "bullets": [
+      "<b>Surgery with a latex allergy:</b> ask for the first case of the day, when the least latex is in the air."
+     ]
     },
     {
      "heading": "Preventing falls, and responding to one",
@@ -352,7 +355,10 @@
      "check": {
       "q": "The lab calls with a critical potassium of 6.4 mEq/L. What do you do with the result?",
       "a": "Write it down, read it back, and get confirmation. Then assess the client and report it to the provider promptly per policy."
-     }
+     },
+     "bullets": [
+      "<b>Getting worse after your first steps?</b> Stay with the client and call the rapid response team. Do not wait for a callback."
+     ]
     },
     {
      "heading": "Who’s who: safety agencies",
@@ -506,7 +512,10 @@
      "check": {
       "q": "Before a dressing change, a nurse checks the name on the door and says, “Hi, Mrs. Lee in bed 2.” What is wrong?",
       "a": "The room and bed are locations, not identifiers. Ask the client to state her name and birth date and match them to the ID band."
-     }
+     },
+     "bullets": [
+      "<b>An alarm sounds:</b> check the client first, every time. Then fix the cause, such as a loose probe. Do not silence it or change limits on your own."
+     ]
     },
     {
      "heading": "Safety links and lifespan injury preview",

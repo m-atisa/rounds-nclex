@@ -103,7 +103,14 @@
    ],
    "rationale": "Neuropathy removes the pain warning that normally makes a person notice and protect an injury. Because of that, a small blister can become a serious infection before the client notices anything. Redness and warmth spreading around an open area suggest infection, which is a red-flag finding that must be reported promptly. Teaching daily foot inspection is the most tempting answer because it is correct long-term care, but the existing wound is the acute problem and comes first.",
    "takeaway": "A new open area on a foot the client cannot feel is reported right away; teaching comes after the acute problem is handled.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "skin-structure-function|How do you turn layers into actions?"
+   ],
+   "hl": [
+    "a new blister, red or warm area, crack, or open area on skin that cannot feel.",
+    "Teaching comes after."
+   ]
   },
   {
    "id": "m21-x1-003",
@@ -119,7 +126,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "hintContent": "Think about how much insulation newborn skin provides and what wet skin does to body heat.",
    "hintStrategy": "When the risk is predictable and the fix is simple and safe, prevention now beats reassessing later.",
-   "stem": "A nurse in the birthing center is helping a mother give her 2-hour-old newborn a first sponge bath. The newborn's axillary temperature before the bath was 36.6 °C (97.9 °F). Which action is most important as soon as the bath is finished?",
+   "stem": "A nurse in the birthing center is helping a mother give her 24-hour-old newborn a first sponge bath. The newborn's axillary temperature before the bath was 36.6 °C (97.9 °F). Which action is most important as soon as the bath is finished?",
    "options": [
     "Dry the newborn and place the newborn skin-to-skin under a blanket",
     "Recheck the newborn's axillary temperature 1 hour after the bath",
@@ -303,7 +310,13 @@
    ],
    "rationale": "The client with neuropathy has lost the sensation function of the skin, so an injury can progress unnoticed, and this one already shows purulent drainage and fever, signs that the infection may be spreading beyond the skin. That makes it the only acute, unstable finding. Low vitamin D can seem important because it has a lab value attached, but it is chronic and stable. The steroid bruises and dry shins are expected findings that need routine care.",
    "takeaway": "Acute infection signs in a client who cannot feel the injury outrank chronic, expected skin changes.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "skin-structure-function|How do you turn layers into actions?"
+   ],
+   "hl": [
+    "a numb foot with pus or fever. That suggests an infection that is spreading."
+   ]
   },
   {
    "id": "m21-x1-008",
@@ -938,7 +951,14 @@
     "Incorrect. Adding warmth while the client is flushed and not shivering keeps heat in the body."
    ],
    "rationale": "The skin releases heat by dilating dermal blood vessels, which brings warm blood to the surface, and by sweating, which cools as it evaporates. Nursing actions that support these mechanisms remove barriers to heat release: fewer blankets, light breathable clothing, and a cool room. Plastic coverings and extra blankets block both mechanisms. The extra blanket is tempting because clients with fever often feel chilled, but this client is flushed and no longer shivering, so the body is trying to lose heat.",
-   "takeaway": "Support the skin's cooling: fewer layers, light clothing, a cool room, and nothing that blocks evaporation."
+   "takeaway": "Support the skin's cooling: fewer layers, light clothing, a cool room, and nothing that blocks evaporation.",
+   "guide": [
+    "skin-structure-function|What are the skin's five jobs?"
+   ],
+   "hl": [
+    "remove extra blankets, use light cotton clothing, and keep the room cool. Do not cover the skin with plastic.",
+    "Sweat cools you as it evaporates."
+   ]
   },
   {
    "id": "m21-x1-027",
@@ -1012,7 +1032,14 @@
     "Incorrect. Scar tissue does not regain the full strength of normal skin."
    ],
    "rationale": "The dermis is the skin's working layer: it holds blood vessels, nerve endings, sweat glands, oil glands, hair follicles, and collagen. When a deep wound destroys the dermis, the body replaces it with fibrous scar tissue that does not rebuild these structures. As a result, a scar has no hair, does not sweat, tends to be dry, and is less elastic. The idea that a scar is stronger than normal skin is tempting because scar tissue feels tough, but it is weaker and less flexible than the tissue it replaced.",
-   "takeaway": "Scar tissue replaces the dermis without its glands or follicles: no hair, no sweat, dry, and less elastic."
+   "takeaway": "Scar tissue replaces the dermis without its glands or follicles: no hair, no sweat, dry, and less elastic.",
+   "guide": [
+    "skin-structure-function|What does the dermis do?"
+   ],
+   "hl": [
+    "Scar tissue has no hair follicles and no sweat or oil glands.",
+    "It is drier, weaker, and less stretchy than normal skin."
+   ]
   },
   {
    "id": "m21-x1-029",
@@ -1047,7 +1074,14 @@
     "Incorrect. Dry, intact skin needs moisturizing but does not need to be reported."
    ],
    "rationale": "When sensation is lost, the client cannot feel small injuries getting worse, so any new blister, redness, or open area must be reported promptly. A new blister, new redness and warmth, and an open crack are all changes that could progress to infection. The absent sensation is the reason the foot is at risk, but it is the known baseline, not a new change. Dry, intact skin is tempting because it can lead to cracks, but right now it calls for moisturizer, not a report.",
-   "takeaway": "In a foot without sensation, report any new blister, redness, or open area; stable baseline findings guide teaching."
+   "takeaway": "In a foot without sensation, report any new blister, redness, or open area; stable baseline findings guide teaching.",
+   "guide": [
+    "skin-structure-function|How do you turn layers into actions?"
+   ],
+   "hl": [
+    "a new blister, red or warm area, crack, or open area on skin that cannot feel.",
+    "Teaching comes after."
+   ]
   },
   {
    "id": "m21-x1-030",
@@ -1538,7 +1572,7 @@
     "wound-types-classification"
    ],
    "ref": "Module 21 · Tissue Integrity · Skin Assessment & Lesions",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1941,7 +1975,7 @@
    "topic": "skin-assessment-lesions",
    "alsoTests": [],
    "ref": "Module 21 · Tissue Integrity · Skin Assessment & Lesions",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -2055,7 +2089,7 @@
     "infectious-skin-disorders"
    ],
    "ref": "Module 21 · Tissue Integrity · Skin Assessment & Lesions",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2210,7 +2244,13 @@
    ],
    "rationale": "Aspirin given to a child during chickenpox or another viral illness is linked to Reye syndrome, a rare but serious illness that can damage the brain and liver. Excessive sleepiness, confusion, and vomiting in this setting need urgent evaluation. The scratching is tempting because it is a real complication risk that the parent is worried about, but it threatens the skin, while these neurologic signs threaten the child's life.",
    "takeaway": "Child with a viral illness + aspirin + vomiting, sleepiness, or confusion = possible Reye syndrome; report urgently.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infectious-skin-disorders|What is chickenpox?"
+   ],
+   "hl": [
+    "aspirin is linked to Reye syndrome. Vomiting, confusion, or unusual sleepiness needs urgent care now."
+   ]
   },
   {
    "id": "m21-x1-060",
@@ -2431,7 +2471,16 @@
    ],
    "rationale": "Skin infections are usually managed in routine visits, but fever with rapidly spreading redness means the infection may be moving beyond the skin and becoming systemic. Child 4 has spreading red streaks, a high fever, and tachycardia, making this the only unstable presentation. Impetigo is tempting because it is a bacterial infection and contagious, but this child is afebrile and active, so the infection is localized.",
    "takeaway": "Skin infection + fever + spreading redness or tachycardia = possible systemic spread; see first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infectious-skin-disorders|How do you stop the spread?",
+    "infectious-skin-disorders|Worked case: a sick child at school"
+   ],
+   "hl": [
+    "Fever with spreading redness means the infection may be moving beyond the skin. Notify the provider promptly.",
+    "the infection may be spreading into the body.",
+    "Meaning: impetigo. Contagious, but stable."
+   ]
   },
   {
    "id": "m21-x1-066",
@@ -2728,7 +2777,7 @@
    "hintStrategy": "Rule out options that name the wrong type of organism, then choose the one that addresses the behavior in the stem.",
    "stem": "A 14-year-old has several rough, raised warts on the fingers and often bites and picks at them. The parent says, \"They're just warts. They're only a cosmetic problem.\" Which response by the nurse is best?",
    "options": [
-    "\"Warts are HPV; picking spreads them, and some HPV types raise cancer risk.\"",
+    "\"Picking spreads warts. They come from HPV, and some other HPV types raise cancer risk.\"",
     "\"Covering the warts with a bandage will help hide them from friends.\"",
     "\"Many warts go away on their own within a year or two without care.\"",
     "\"You're right; warts are harmless and don't need any special care at all.\""
@@ -2812,7 +2861,7 @@
    "topic": "infectious-skin-disorders",
    "alsoTests": [],
    "ref": "Module 21 · Tissue Integrity · Infectious Skin Disorders",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
@@ -2842,7 +2891,15 @@
     "Incorrect. A surgical mask does not protect against an airborne virus."
    ],
    "rationale": "Shingles that is disseminated, or that occurs in an immunocompromised client, spreads like chickenpox through the air and through blister fluid. Care requires airborne plus contact precautions: a negative-pressure room, an N95 respirator, and a gown and gloves, continued until all lesions are crusted. Only staff with documented varicella immunity should be assigned. Stopping precautions when new vesicles stop forming is tempting because it marks improvement, but open lesions remain contagious until every one is crusted.",
-   "takeaway": "Disseminated or immunocompromised zoster: airborne + contact, immune staff only, until all lesions are crusted."
+   "takeaway": "Disseminated or immunocompromised zoster: airborne + contact, immune staff only, until all lesions are crusted.",
+   "guide": [
+    "infectious-skin-disorders|What are shingles, herpes, and warts?",
+    "infectious-skin-disorders|What is chickenpox?"
+   ],
+   "hl": [
+    "A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff.",
+    "airborne plus contact precautions in a negative-pressure room until all lesions crust."
+   ]
   },
   {
    "id": "m21-x1-078",

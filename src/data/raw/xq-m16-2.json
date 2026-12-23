@@ -69,7 +69,15 @@
    ],
    "rationale": "Alteplase is manufactured tPA: it activates plasmin to dissolve the clot, so its main danger is bleeding, including bleeding into the brain. For that reason BP must be below 185/110 mm Hg before a thrombolytic is started and kept at or below 180/105 afterward, with the provider setting the targets. A BP of 194/112 must be reported and lowered as prescribed before the infusion begins. The irregular heart rate is tempting because it is abnormal, but atrial fibrillation is the likely source of the clot and does not by itself stop treatment; the timing, CT, and glucose all support proceeding.",
    "takeaway": "Before a thrombolytic, BP must be below 185/110 — a higher reading is reported and treated before the infusion starts.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-clot-lipid-medications|Thrombolytics: alteplase and tenecteplase for stroke",
+    "hemostasis|How does the body dissolve a clot?"
+   ],
+   "hl": [
+    "BP must be below 185/110.",
+    "Its main danger is bleeding, including in the brain."
+   ]
   },
   {
    "id": "m16-x2-002",
@@ -112,7 +120,7 @@
     "lifespan"
    ],
    "ref": "Module 16 · Perfusion · Hemostasis, Fibrinolysis & VTE Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
@@ -246,7 +254,7 @@
    "priority": false,
    "alsoTests": [],
    "ref": "Module 16 · Perfusion · Hemostasis, Fibrinolysis & VTE Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -481,7 +489,7 @@
     "peripheral-assessment"
    ],
    "ref": "Module 16 · Perfusion · Hemostasis, Fibrinolysis & VTE Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -612,7 +620,14 @@
    ],
    "rationale": "A piece of a leg-vein clot can break loose and travel to the lungs, blocking blood flow there. Sudden dyspnea, chest pain, tachycardia, and low SpO₂ in a client with a known calf clot point to that emergency, and the client's oxygenation is failing now. Raising the head of the bed and applying oxygen support breathing while help is summoned. An ECG, chest imaging, and a leg assessment are all reasonable later, but none of them treats the low oxygen level, so they come after breathing is supported.",
    "takeaway": "Sudden dyspnea, chest pain, and falling SpO₂ in a client with a leg clot → support breathing and get help immediately.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hemostasis|Why do clots form in the legs?"
+   ],
+   "hl": [
+    "sudden trouble breathing, chest pain, fast pulse, low oxygen, and anxiety.",
+    "Raise the head of the bed, give oxygen, and call for help first."
+   ]
   },
   {
    "id": "m16-x2-018",
@@ -684,7 +699,7 @@
    "topic": "hemostasis",
    "alsoTests": [],
    "ref": "Module 16 · Perfusion · Hemostasis, Fibrinolysis & VTE Prevention",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
@@ -806,7 +821,14 @@
    ],
    "rationale": "A new headache during a thrombolytic infusion can signal bleeding in the brain, the most serious complication of alteplase; the infusion may need to be stopped per protocol and the provider notified immediately. The other clients have expected findings or questions: aspirin makes small cuts bleed longer, warm sleeves are a comfort issue, and the anticoagulant question is teaching. The SCD client is tempting because devices need checking, but nothing in that report suggests harm.",
    "takeaway": "A new headache during a thrombolytic is an emergency until proven otherwise.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hemostasis|How does the body dissolve a clot?",
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "Its main danger is bleeding, including in the brain. Watch for a new headache, neuro changes, or bleeding. Report them at once."
+   ]
   },
   {
    "id": "m16-x2-023",
@@ -870,7 +892,13 @@
    ],
    "rationale": "About two fingers should fit between an SCD sleeve and the leg. A sleeve with no space is constricting the leg, and numbness, tingling, and cool toes show that circulation and nerves are already being affected. The first action is to remove the sleeve and assess the foot's color, temperature, pulses, and sensation, then refit with the correct size and report as needed. Notifying the provider is tempting because the findings are serious, but the nurse can and should relieve the constriction immediately.",
    "takeaway": "No room under the sleeve plus numbness or cool toes → remove the device and assess circulation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "hemostasis|How do nurses keep leg blood moving?"
+   ],
+   "hl": [
+    "Numbness, tingling, or cool toes mean it is too tight: remove the sleeve first, then check circulation."
+   ]
   },
   {
    "id": "m16-x2-025",
@@ -1260,7 +1288,13 @@
    ],
    "rationale": "During a TEE the client is sedated and the throat is numbed with an anesthetic spray, so the airway is less able to protect itself. Clients are kept NPO for several hours before the procedure because food in the stomach could be vomited and aspirated into the lungs. Eating an hour before the procedure is a safety issue the provider must know about, and the procedure will likely be delayed. Dentures in place are tempting, but the nurse simply removes them; anxiety and an SpO₂ of 96% do not make the procedure unsafe.",
    "takeaway": "Before a TEE, confirm NPO status — food in the stomach plus sedation and a numb throat means aspiration risk.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What care does a TEE need?"
+   ],
+   "hl": [
+    "keep the client NPO as ordered (usually several hours) and remove dentures."
+   ]
   },
   {
    "id": "m16-x2-035",
@@ -1360,7 +1394,13 @@
    ],
    "rationale": "Coronary angiography uses contrast dye injected into the coronary arteries, so the nurse asks about previous reactions to contrast before the procedure. A history of hives after a dye-enhanced CT scan suggests a contrast reaction that could recur, possibly more severely, and the provider must plan for it. A hemoglobin of 13.9 g/dL is acceptable, NPO status is expected preparation, and anxiety is addressed with teaching. Anxiety is tempting because it is a real need, but it does not change the safety of giving dye.",
    "takeaway": "Before a cath, ask about contrast reactions, check creatinine, and review bleeding risk — report problems before the dye is given.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "(hives, trouble breathing): tell the provider before the test."
+   ]
   },
   {
    "id": "m16-x2-038",
@@ -1431,7 +1471,13 @@
    ],
    "rationale": "A newly absent pulse with a cool, pale, numb foot after femoral catheterization means blood flow to the limb is compromised — a clot or arterial injury may be blocking the artery. This is a limb-threatening emergency, so the nurse notifies the provider immediately. Elevating the leg is tempting because it helps swelling, but it actually reduces arterial flow to an ischemic limb. Warming and waiting delays treatment, and checking the groin site, though part of routine care, does not change the need for immediate provider action.",
    "takeaway": "Cool, pale, numb leg with a lost distal pulse after a cath → notify the provider immediately.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "Cool, pale foot, refill 5 seconds on that side"
+   ]
   },
   {
    "id": "m16-x2-040",
@@ -1501,7 +1547,15 @@
     "Incorrect. A small, stable bruise is expected after arterial puncture."
    ],
    "rationale": "After femoral catheterization, the two big risks are bleeding at the arterial puncture and loss of blood flow to the leg. A firm, enlarging swelling means blood is collecting under the skin (a hematoma). A rising heart rate with a falling, narrowing BP suggests blood loss. A cool, pale foot with slow capillary refill shows reduced flow to the limb. A small bruise that is not enlarging, equal 2+ pedal pulses, and urine output of 60 mL/hr are expected. The stable bruise is tempting to select, but only an enlarging swelling signals active bleeding.",
-   "takeaway": "After a femoral cath, act on an enlarging swelling, falling BP with rising HR, or a cool, pale foot; a stable small bruise is expected."
+   "takeaway": "After a femoral cath, act on an enlarging swelling, falling BP with rising HR, or a cool, pale foot; a stable small bruise is expected.",
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "Firm, growing swelling at the site",
+    "Cool, pale foot, refill 5 seconds on that side",
+    "Rising heart rate with a narrowing pulse pressure"
+   ]
   },
   {
    "id": "m16-x2-042",
@@ -1563,7 +1617,13 @@
    ],
    "rationale": "Contrast dye can injure the kidneys, especially when kidney function is already at risk, as with diabetes. Encouraging fluids helps flush the dye, and the nurse monitors urine output and creatinine to evaluate kidney function. Steady output of 50–60 mL/hr with a creatinine unchanged from baseline shows the kidneys tolerated the contrast. Good fluid intake and pale urine are tempting because they show hydration, but they measure the intervention rather than kidney function, and early urine output alone is incomplete because contrast injury often appears a day or more later.",
    "takeaway": "After contrast, adequate urine output with a stable creatinine shows the kidneys are protected.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What care does a cardiac cath need?"
+   ],
+   "hl": [
+    "Steady urine output and an unchanged creatinine mean the kidneys are safe."
+   ]
   },
   {
    "id": "m16-x2-044",
@@ -1594,7 +1654,14 @@
    ],
    "rationale": "Pericardiocentesis removes fluid from the pericardial sac to relieve pressure that keeps the heart from filling. Afterward the nurse monitors the ECG, BP, and heart sounds and watches for fluid building up again. A falling BP, rising heart rate, and muffled heart sounds suggest the sac is refilling and squeezing the heart, which can quickly become life-threatening, so the provider is notified immediately. Rechecking the BP or getting more data is tempting, but the trend is already clear and delay can be fatal.",
    "takeaway": "After pericardiocentesis, falling BP, rising HR, and muffled heart sounds mean fluid is reaccumulating — notify the provider now.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What is pericardiocentesis?"
+   ],
+   "hl": [
+    "Watch for fluid building up again.",
+    "is the warning. Report it right away."
+   ]
   },
   {
    "id": "m16-x2-045",
@@ -1625,7 +1692,14 @@
    ],
    "rationale": "An echocardiogram is an ultrasound of the heart that shows wall motion, valve function, and the ejection fraction — the percentage of blood pumped out with each beat. It is noninvasive and painless, with gel placed on the chest. An ECG is the tempting choice because it is the most familiar heart test, but it records only electrical activity, not pumping or valves. Electron beam CT screens for coronary calcium, and a chest X-ray shows heart size but not motion or valve function.",
    "takeaway": "Echo = pump and valves (ejection fraction); ECG = electrical activity; electron beam CT = coronary calcium.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "diagnostics|What does each ECG and imaging test show?"
+   ],
+   "hl": [
+    "Ultrasound of wall motion, valves, and ejection fraction",
+    "Electrical activity: rate, rhythm, signs of ischemia or injury"
+   ]
   },
   {
    "id": "m16-x2-046",
@@ -1794,7 +1868,15 @@
    ],
    "rationale": "Pulse pressure is systolic minus diastolic. It has narrowed from 52 (132 − 80) to 34 and then 18 (106 − 88). When blood volume falls, stroke volume drops, so the systolic falls, while vasoconstriction keeps the diastolic up; the rising heart rate and cool, pale, moist skin show the body compensating. This pattern suggests bleeding and must be reported even though the systolic is still above 100. A systolic over 100 is the tempting reassurance, but compensation hides falling volume until late.",
    "takeaway": "Narrowing pulse pressure + rising heart rate + cool, pale skin = falling blood volume, even when systolic still looks acceptable.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "blood-pressure|Worked case: dizzy after a car crash",
+    "perfusion-emergencies|How do you spot falling perfusion early?"
+   ],
+   "hl": [
+    "fast pulse plus narrow pulse pressure plus cool skin means falling volume, even with an okay systolic.",
+    "blood loss drops the systolic. Tight vessels hold the diastolic up."
+   ]
   },
   {
    "id": "m16-x2-050",
@@ -1895,7 +1977,14 @@
    ],
    "rationale": "In adults, the systolic pressure is phase I, the first clear tapping, and the diastolic pressure is phase V, when the sounds disappear. Here that is 148/84. Recording muffling (phase IV) as the diastolic is the tempting error — that convention is saved for clients whose sounds continue to near zero. Phases II and III are transitions and do not mark either pressure.",
    "takeaway": "Adult BP = phase I (first tap) over phase V (silence).",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "blood-pressure|How do you hear a blood pressure?"
+   ],
+   "hl": [
+    "The first tap (phase I) is the systolic and the silence (phase V) is the diastolic.",
+    "In an adult, you hear the first tap at 134, muffling at 86, and silence at 80."
+   ]
   },
   {
    "id": "m16-x2-053",
@@ -2043,7 +2132,7 @@
    "priority": false,
    "alsoTests": [],
    "ref": "Module 16 · Perfusion · Blood Pressure: Determinants & Accurate Measurement",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2207,7 +2296,14 @@
    ],
    "rationale": "A cuff that is too large for the arm reads falsely low. Because this value doesn't fit the client's baseline and the client shows no signs of poor perfusion — alert, no dizziness, warm skin — the first step is to remeasure with a correctly sized smaller cuff. Holding the antihypertensive and notifying the provider is the tempting choice because the number looks low, but acting on an inaccurate reading could lead to unnecessary treatment. Rechecking on the other arm with the same cuff repeats the same error, and positioning for shock is for true hypotension with symptoms.",
    "takeaway": "When a BP doesn't fit the client and there are no symptoms, recheck with the correct cuff size before acting.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "blood-pressure|Which errors push the number up or down?"
+   ],
+   "hl": [
+    "Cuff too large",
+    "When a number doesn’t fit the client, verify it first."
+   ]
   },
   {
    "id": "m16-x2-062",
@@ -2218,7 +2314,7 @@
     "cardiac-output"
    ],
    "ref": "Module 16 · Perfusion · Blood Pressure: Determinants & Accurate Measurement",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -2302,7 +2398,14 @@
    ],
    "rationale": "Pressing both carotid arteries at once can reduce blood flow to the brain and can trigger a slow heart rate, which is exactly what this client is showing. The first action is to stop the cause by having the student release the pressure immediately, then reassess the client. Teaching the correct one-side-at-a-time technique comes after the client is safe. Checking the BP or getting an ECG is tempting because they gather data, but assessing before removing the cause prolongs the harm.",
    "takeaway": "Palpate carotid pulses one side at a time; if both are compressed and symptoms appear, release immediately.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "peripheral-assessment|What do you feel, tap, and hear?"
+   ],
+   "hl": [
+    "Feel the carotid pulses one side at a time.",
+    "Pressing both can cut blood flow to the brain and slow the heart."
+   ]
   },
   {
    "id": "m16-x2-065",
@@ -2335,7 +2438,14 @@
    ],
    "rationale": "The apical pulse is heard over the apex of the heart, at the 5th intercostal space, left midclavicular line; it is the most accurate way to count the heart rate before a heart-rate medication. The 2nd intercostal space at the left sternal border is the pulmonic area, used for listening to valve sounds, not for counting the apical rate. Erb's point is tempting because S1 and S2 are both heard there, but the apical pulse is assessed at the apex.",
    "takeaway": "Apical pulse: 5th intercostal space, left midclavicular line.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "peripheral-assessment|When do you need the apical pulse?",
+    "peripheral-assessment|What do you feel, tap, and hear?"
+   ],
+   "hl": [
+    "The apical pulse is heard at the 5th ICS, left midclavicular line."
+   ]
   },
   {
    "id": "m16-x2-066",
@@ -2408,7 +2518,7 @@
    "priority": false,
    "alsoTests": [],
    "ref": "Module 16 · Perfusion · Pulse, Peripheral & Cardiovascular Assessment",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2550,7 +2660,14 @@
    ],
    "rationale": "Visible neck veins more than about 3–4 cm above the sternal angle are JVD. New JVD with crackles and falling oxygen saturation in a client receiving IV fluids suggests fluid overload, with fluid backing up into both the venous system and the lungs. Keeping the client upright eases breathing and reduces blood returning to the heart, and the provider must be notified promptly. Lowering the bed to see the neck veins better is tempting as an assessment step, but lying flat worsens breathing for a client with fluid in the lungs.",
    "takeaway": "New JVD with crackles or swelling → possible fluid overload or heart failure; keep the client upright and report.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "peripheral-assessment|What does JVD tell you?"
+   ],
+   "hl": [
+    "More than about 3–4 cm above it is abnormal.",
+    "raise the head of the bed higher first, then notify the provider."
+   ]
   },
   {
    "id": "m16-x2-072",
@@ -2625,7 +2742,7 @@
     "cardiac-anatomy"
    ],
    "ref": "Module 16 · Perfusion · Pulse, Peripheral & Cardiovascular Assessment",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -2678,7 +2795,15 @@
    ],
    "rationale": "In an unresponsive adult, the carotid pulse is the most reliable site because it is closest to the heart and persists when peripheral pulses are too weak to feel. It is palpated on one side only, because pressing both carotids at once can reduce blood flow to the brain and slow the heart. Checking both sides simultaneously is the tempting shortcut for speed, but it adds risk. Radial and pedal pulses may be absent even when the heart is beating, and searching with a Doppler wastes critical time.",
    "takeaway": "Check an unresponsive adult's carotid pulse on one side only.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "peripheral-assessment|How do you assess a pulse?",
+    "peripheral-assessment|What do you feel, tap, and hear?"
+   ],
+   "hl": [
+    "In an unresponsive adult, check the carotid on one side only.",
+    "Pressing both can cut blood flow to the brain and slow the heart."
+   ]
   },
   {
    "id": "m16-x2-076",
@@ -2906,7 +3031,15 @@
     "Correct. Less blood reaching the foot causes pallor."
    ],
    "rationale": "Comparing side to side is key: asymmetry often matters more than a single number. When arterial blood flow to a leg is reduced, that leg becomes cool and pale, hair growth becomes sparse because the tissue is poorly nourished, and the pulse is weaker than on the other side. A warm, red, swollen calf is tempting because it is also a one-sided abnormal finding, but it suggests a venous clot, not reduced arterial flow. Pitting edema of both ankles suggests fluid backing up into the veins, as in right-sided heart failure.",
-   "takeaway": "Poor arterial flow to one leg: cool, pale, hairless, with a weaker pulse than the other side."
+   "takeaway": "Poor arterial flow to one leg: cool, pale, hairless, with a weaker pulse than the other side.",
+   "guide": [
+    "peripheral-assessment|What does a normal inspection look like?",
+    "peripheral-assessment|Common traps in cardiovascular assessment"
+   ],
+   "hl": [
+    "A cool, hairless leg on one side suggests poor arterial flow to that leg.",
+    "Artery: cool, pale, sparse hair, weak pulse. Vein clot: warm, red, swollen calf."
+   ]
   },
   {
    "id": "m16-x2-082",
@@ -3133,7 +3266,7 @@
     "blood-pressure"
    ],
    "ref": "Module 16 · Perfusion · Stroke, Heart Failure, Pulmonary Edema & Hypertensive Crisis",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
@@ -3198,7 +3331,7 @@
     "cardiac-output"
    ],
    "ref": "Module 16 · Perfusion · Stroke, Heart Failure, Pulmonary Edema & Hypertensive Crisis",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -3306,7 +3439,13 @@
     "Correct. Better oxygenation reflects improved gas exchange."
    ],
    "rationale": "Treatment for fluid overload is evaluated against the client's own earlier values. A weight loss of 1.6 kg shows fluid removal; crackles receding from mid-lung to the bases and SpO₂ rising show less fluid in the alveoli; and resting comfortably at 30° shows orthopnea has eased. A rising heart rate and new confusion are not improvements: after a large diuresis they may signal low volume or poor cerebral perfusion and need follow-up.",
-   "takeaway": "Evaluate HF treatment against the client's own trend: less weight, fewer crackles, better SpO₂, and less orthopnea mean improvement."
+   "takeaway": "Evaluate HF treatment against the client's own trend: less weight, fewer crackles, better SpO₂, and less orthopnea mean improvement.",
+   "guide": [
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "Weight falls, crackles shrink, oxygen level rises, and the client can rest lower in bed."
+   ]
   },
   {
    "id": "m16-x2-091",
@@ -3337,7 +3476,16 @@
    ],
    "rationale": "BE-FAST includes Balance and Eyes: a sudden loss of balance or coordination and sudden vision loss or double vision are stroke signs even when the face, arms, and speech are normal. The nurse helps the client to safety and activates the stroke alert, noting the exact time symptoms began, because treatment options depend on the time last known well. Rechecking in an hour wastes brain tissue, and treating dizziness or measuring orthostatic vital signs is tempting because the client is hospitalized for an unrelated illness, but those actions assume a benign cause and delay care.",
    "takeaway": "Sudden loss of balance or double vision alone is a positive BE-FAST — activate the stroke alert and note the time.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "perfusion-emergencies|What is a stroke and its signs?",
+    "perfusion-emergencies|B.E., Part 1: collapse at home"
+   ],
+   "hl": [
+    "sudden loss of balance or coordination.",
+    "sudden vision loss or double vision.",
+    "call 911 or a stroke alert now. Note the time last known well."
+   ]
   },
   {
    "id": "m16-x2-092",

@@ -393,7 +393,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|Five types of decisions nurses make"
+   ],
+   "hl": [
+    "When a competent adult refuses treatment, make sure the refusal is informed. Then respect it, tell the provider, and document."
+   ]
   },
   {
    "id": "m36-dm-013",
@@ -633,7 +639,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|What clinical decision making means"
+   ],
+   "hl": [
+    "Urine output under 30 mL/hr for 2 hours is one example."
+   ]
   },
   {
    "id": "m36-dm-020",
@@ -726,9 +738,15 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|Lifespan considerations in clinical decisions"
+   ],
+   "hl": [
+    "New severe headache, vision changes, or very high blood pressure is urgent."
+   ]
   },
   {
    "id": "m36-dm-023",
@@ -861,7 +879,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
    "bestAnswer": true
   },
@@ -928,7 +946,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|Assignment and delegation basics"
+   ],
+   "hl": [
+    "Give a float nurse stable clients with predictable needs."
+   ]
   },
   {
    "id": "m36-dm-029",
@@ -997,7 +1021,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "decision-making|Worked case: a five-client assignment"
+   ],
+   "hl": [
+    "give oxygen, fluids, and pain medicine as prescribed",
+    "Keep her warm and avoid cold packs."
+   ]
   },
   {
    "id": "m36-dm-031",
@@ -1030,7 +1061,15 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|The six steps of a decision",
+    "decision-making|Choosing among alternatives when time is short"
+   ],
+   "hl": [
+    "Evaluate the success of the action.",
+    "check sedation and breathing before and after the dose"
+   ]
   },
   {
    "id": "m36-dm-032",
@@ -1129,7 +1168,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|Prioritizing care: ABCs and Maslow",
+    "decision-making|Acute, actual, unexpected, unstable: these come first"
+   ],
+   "hl": [
+    "An airway problem comes before a breathing problem.",
+    "Actual (happening now)"
+   ]
   },
   {
    "id": "m36-dm-035",
@@ -1257,7 +1304,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "decision-making|Assignment and delegation basics"
+   ],
+   "hl": [
+    "Either way, the RN stays accountable."
+   ]
   },
   {
    "id": "m36-dm-039",
@@ -1291,7 +1344,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "decision-making|Assignment and delegation basics"
+   ],
+   "hl": [
+    "right supervision and evaluation",
+    "When a UAP reports an abnormal finding, assess the client yourself."
+   ]
   },
   {
    "id": "m36-dm-040",

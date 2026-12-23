@@ -1,0 +1,196 @@
+[
+ {
+  "lesson": "m3/pain-medications",
+  "append": {
+   "section": "Opioid types: full, weak, partial, and mixed",
+   "field": "bullets",
+   "value": "Fentanyl patch teaching: drug levels rise slowly over 12–24 hours, so relief is not quick. Never cut it. Change the site each time. Fold used patches sticky sides together, then flush them. Report a fever, since body heat also speeds absorption."
+  },
+  "why": "pm-040 and pm-009 test these points; not taught."
+ },
+ {
+  "lesson": "m3/pain-medications",
+  "append": {
+   "section": "Opioid types: full, weak, partial, and mixed",
+   "field": "bullets",
+   "value": "Never crush or give an extended-release opioid early for quick relief. Use the fast-acting rescue dose."
+  },
+  "why": "pm-012 tests this; not taught."
+ },
+ {
+  "lesson": "m3/pain-medications",
+  "append": {
+   "section": "Opioid types: full, weak, partial, and mixed",
+   "field": "bullets",
+   "value": "After tonsil or adenoid removal, no codeine or tramadol for anyone under 18. Breathing can stop."
+  },
+  "why": "pm-014 depends on this FDA contraindication; not taught."
+ },
+ {
+  "lesson": "m3/pain-medications",
+  "append": {
+   "section": "Timing: around-the-clock, PRN, breakthrough, and reassessment",
+   "field": "bullets",
+   "value": "PCA teaching: press when pain starts to build, not when you are comfortable or too sleepy. The pump has a lockout time and a dose limit."
+  },
+  "why": "pm-036 tests this; not taught."
+ },
+ {
+  "lesson": "m3/pain-medications",
+  "append": {
+   "section": "NSAIDs: stomach, kidneys, heart, and platelets",
+   "field": "bullets",
+   "value": "Ketorolac: 5 days at most. Before any NSAID dose, report urine output under 30 mL an hour."
+  },
+  "why": "pm-011 tests this; not taught."
+ },
+ {
+  "lesson": "m3/pain-medications",
+  "append": {
+   "section": "Tolerance, dependence, and use disorder; NC rules",
+   "field": "bullets",
+   "value": "Home safety: lock up opioids, avoid alcohol, and take leftovers to a drug take-back site. If the client will not wake: call 911, give nasal naloxone, and stay."
+  },
+  "why": "pm-029, pm-030, and pm-041 test this; not taught."
+ },
+ {
+  "id": "m3-pm-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Checks taught rules one at a time."
+ },
+ {
+  "id": "m3-pm-009",
+  "set": {
+   "guide": [
+    "pain-medications|Opioid types: full, weak, partial, and mixed",
+    "pain-medications|Sedation before breathing: POSS and naloxone"
+   ],
+   "hl": [
+    "Report a fever, since body heat also speeds absorption.",
+    "Sedation comes before respiratory depression."
+   ]
+  },
+  "why": "Highlights both deciding facts."
+ },
+ {
+  "id": "m3-pm-011",
+  "set": {
+   "hl": [
+    "report urine output under 30 mL an hour",
+    "Dehydration, heart failure, kidney disease, ACE inhibitors, diuretics"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m3-pm-012",
+  "set": {
+   "hl": [
+    "A client on ATC doses also needs a fast-acting breakthrough dose for flares.",
+    "Check vital signs, sedation level, and the last dose time before an opioid."
+   ]
+  },
+  "why": "Adds the sedation check."
+ },
+ {
+  "id": "m3-pm-014",
+  "set": {
+   "hl": [
+    "Codeine and tramadol: not for children under 12.",
+    "no codeine or tramadol for anyone under 18"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m3-pm-015",
+  "set": {
+   "hl": [
+    "Reassess at the peak: 15–30 minutes after IV, 30–60 minutes after oral.",
+    "If pain persists, advocate for changes to the drug and nondrug plan."
+   ]
+  },
+  "why": "Adds the action."
+ },
+ {
+  "id": "m3-pm-017",
+  "set": {
+   "hl": [
+    "The 2022 CDC guideline says nonopioid medicines work as well as opioids for many common acute pain problems.",
+    "Moderate pain: scheduled nonopioids; a short opioid course only if needed."
+   ]
+  },
+  "why": "The client’s pain is moderate, not mild."
+ },
+ {
+  "id": "m3-pm-029",
+  "set": {
+   "hl": [
+    "The State Health Director’s standing order lets pharmacists dispense naloxone without a personal prescription.",
+    "call 911, give nasal naloxone, and stay"
+   ]
+  },
+  "why": "Adds the home steps."
+ },
+ {
+  "id": "m3-pm-030",
+  "set": {
+   "guide": [
+    "pain-medications|Acetaminophen: count every source, protect the liver",
+    "pain-medications|Opioid side effects: constipation never goes away",
+    "pain-medications|Tolerance, dependence, and use disorder; NC rules"
+   ],
+   "hl": [
+    "Teach: read every label, add up all sources, and use one acetaminophen product at a time.",
+    "Keep taking the senna every day while on the opioid.",
+    "lock up opioids, avoid alcohol, and take leftovers to a drug take-back site"
+   ]
+  },
+  "why": "Covers every correct option."
+ },
+ {
+  "id": "m3-pm-036",
+  "set": {
+   "hl": [
+    "press when pain starts to build, not when you are comfortable or too sleepy",
+    "With PCA, only the client presses the button."
+   ]
+  },
+  "why": "Covers the other options."
+ },
+ {
+  "id": "m3-pm-037",
+  "set": {
+   "hl": [
+    "stopping suddenly causes withdrawal, such as yawning, sweating, runny nose, cramps, diarrhea, and anxiety"
+   ]
+  },
+  "why": "Highlights the withdrawal signs."
+ },
+ {
+  "id": "m3-pm-040",
+  "set": {
+   "hl": [
+    "Fentanyl patch teaching: drug levels rise slowly over 12–24 hours, so relief is not quick.",
+    "Heat on the patch speeds absorption and can cause overdose.",
+    "Fold used patches sticky sides together, then flush them."
+   ]
+  },
+  "why": "Covers the other options."
+ },
+ {
+  "id": "m3-pm-040",
+  "set": {
+   "rationale": "Transdermal fentanyl is a strong full agonist used only in opioid-tolerant clients with steady, chronic pain. Drug levels rise slowly over the first 12 to 24 hours and peak later, so other pain relief continues during that time. Heat from heating pads, hot tubs, or fever speeds absorption and can cause overdose. Patches are never cut. Sites are rotated. Used patches still contain drug, so the label says to fold them sticky sides together and flush them right away to protect children and pets."
+  },
+  "why": "FDA label: levels level off at 12 to 24 hours and peak at 20 to 72 hours; flush used patches."
+ },
+ {
+  "lesson": "m3/pain-medications",
+  "find": "North Carolina has no state medical cannabis program as of late 2026.",
+  "replace": "North Carolina had not passed a medical cannabis bill when checked in December 2026. Its law has a narrow exemption for low-THC hemp extract for hard-to-treat epilepsy.",
+  "why": "NC legislature: HB 1011 still in committee; G.S. 90-94.1 exemption."
+ }
+]

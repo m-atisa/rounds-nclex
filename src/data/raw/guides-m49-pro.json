@@ -265,7 +265,10 @@
      "check": {
       "q": "A confused client keeps climbing out of bed. A nurse wants a vest restraint “until shift change.” What should happen?",
       "a": "No order and no alternatives tried risks false imprisonment. Find the cause. Try toileting, a bed alarm, a low bed, rounding, or a sitter. Call the provider if restraint seems needed."
-     }
+     },
+     "bullets": [
+      "New restlessness or confusion is a symptom. Check oxygen level, pain, and need to toilet before anyone reaches for a restraint."
+     ]
     },
     {
      "heading": "Defamation and invasion of privacy",
@@ -284,7 +287,8 @@
       "Need to know: only the care team looks, for treatment, payment, or operations. Looking up a neighbor or relative is a breach.",
       "The client decides who else knows. Verify callers with a passcode.",
       "Legal exceptions: suspected abuse and reportable diseases must be reported.",
-      "Lock screens, never share passwords, and never discuss clients in public or online."
+      "Lock screens, never share passwords, and never discuss clients in public or online.",
+      "Clients may see and get copies of their own record. Help them start the agency's request process."
      ],
      "table": {
       "caption": "Applying HIPAA",
@@ -612,7 +616,10 @@
      "check": {
       "q": "A student is told to hang a blood transfusion she has never given. Her instructor is across the unit. What should she do?",
       "a": "Wait for her instructor. If the instructor is not available, let the staff nurse hang it (slide 17). Acting without competence would breach the RN standard."
-     }
+     },
+     "bullets": [
+      "Floated or given a task you are not trained to do? Tell the charge nurse. Take the parts you can do safely, and do not simply leave."
+     ]
     },
     {
      "heading": "Where does the standard of care come from?",
@@ -805,7 +812,8 @@
       "Respondeat superior (“let the master answer”): a suit naming a nurse usually names the employer too. The employer is liable if it fails to provide enough staff or supplies, fails to teach nurses new equipment or procedures, or fails to orient nurses. The nurse stays personally accountable.",
       "Res ipsa loquitur (“the thing speaks for itself”): the harm can’t be traced to one person or standard, but it doesn’t happen without negligence. Course example: a surgical instrument left inside a client. Others: a retained sponge or a burn under anesthesia.",
       "Statute of limitations: the time limit between recognizing harm and filing suit. It varies by state and type of injury and is longer for minors.",
-      "Your course materials say plaintiffs typically have 1 to 2 years. Current standard: the limit varies by state; in NC, malpractice is generally 3 years, with a 4-year statute of repose. On a course exam, expect 1 to 2 years; in NC practice, 3 years."
+      "Your course materials say plaintiffs typically have 1 to 2 years. Current standard: the limit varies by state; in NC, malpractice is generally 3 years, with a 4-year statute of repose. On a course exam, expect 1 to 2 years; in NC practice, 3 years.",
+      "Duty ends only when you hand off to another qualified nurse. Leaving before that is abandonment."
      ],
      "analogy": "Picture a chain of six links. Break any link and the case falls. Look for the missing link.",
      "check": {
@@ -895,7 +903,12 @@
      "check": {
       "q": "A nurse gave insulin to the wrong client. What is first?",
       "a": "Assess that client’s glucose and alertness and treat low blood sugar. Then notify, chart facts, and file a report."
-     }
+     },
+     "bullets": [
+      "If a drug or infusion is causing the harm, stop it first and keep the IV open. Then assess, call for help, and notify the provider.",
+      "Telephone order: write it down, read it back, and get the prescriber to confirm. Do this before you act.",
+      "A nurse who seems impaired: remove the nurse from client care first. Then follow policy for reporting."
+     ]
     },
     {
      "heading": "Documentation and liability insurance",
@@ -935,7 +948,10 @@
      "check": {
       "q": "A nurse says, “Respondeat superior means I don’t need my own insurance.” True?",
       "a": "No. She can be named personally, and employer coverage only covers work acts."
-     }
+     },
+     "bullets": [
+      "Chart the real time care was given. If you forgot to chart, add a late entry. Label it with the current time and the time the care happened."
+     ]
     },
     {
      "heading": "Common traps",
@@ -1277,7 +1293,10 @@
      "check": {
       "q": "An unconscious, bleeding crash victim has a signed card refusing blood. What applies?",
       "a": "The emergency doctrine doesn’t override a known refusal. Tell the provider; don’t give blood; use alternatives."
-     }
+     },
+     "bullets": [
+      "A health care agent steps in only when the client cannot decide. A named agent comes before a spouse or other relatives."
+     ]
     },
     {
      "heading": "When can a minor consent?",
@@ -1285,7 +1304,7 @@
      "keyIdea": "A parent usually consents for anyone under 18, but several legal exceptions let the minor decide.",
      "body": "<p>A parent or guardian usually consents for a minor (under 18). When a law lets the minor consent to a service, the minor is the decision maker for it. Elective surgery for a non-emancipated minor needs a parent.</p><p>Your course materials give exact state counts from CDC and Guttmacher data (Box 49.2). Current standard: these counts shift as states change laws, especially abortion laws since 2022. On a course exam, expect the guide’s numbers; on the NCLEX, know the principle that minors may consent to some services by law.</p>",
      "bullets": [
-      "The emergency doctrine applies.",
+      "The emergency doctrine applies. Life-saving care goes ahead while staff keep trying to reach the parent. A coach or teacher cannot sign.",
       "Emancipation: no longer under parents’ control and managing own money, such as married or in the military.",
       "A mature-minor law, in some states, for some 14- and 15-year-olds who understand the risks.",
       "A court order to proceed with treatment.",
@@ -1353,7 +1372,7 @@
      "heading": "Controlled drugs: what does the law require?",
      "source": "Module 49 study guide, pp. 2832–2833 (Table 49.2); Legal Issues slide 10 (waste and diversion steps added)",
      "keyIdea": "The CSA sorts drugs into Schedules I–V. Nurses secure, count, waste with a watching witness, and report gaps.",
-     "body": "<p>The Controlled Substances Act (CSA) is federal law enforced by the DEA. It sorts drugs into Schedules I through V by medical use, abuse potential, and safety risk. It requires unique DEA registration numbers and strict records that track each drug from import or manufacture to the client.</p><p>Store controlled drugs securely and count them per policy. Waste with a licensed witness who actually watches. Report any count gap right away. Having a controlled drug without a prescription is a crime. Diversion is a crime. Report concerns factually through the chain of command and to the Board as required. Don’t confront or investigate alone.</p><p>Your course materials call Schedule V “no Rx required” and list ezogabine. Current standard: many Schedule V drugs, like pregabalin, need a prescription; ezogabine was discontinued in 2017. In 2026, the DEA moved FDA-approved and state-licensed medical marijuana to Schedule III; other marijuana stays in Schedule I. Schedule II drugs need a prescription with no refills. On a course exam, expect the table below; in practice, follow the current label and law.</p>",
+     "body": "<p>The Controlled Substances Act (CSA) is federal law enforced by the DEA. It sorts drugs into Schedules I through V by medical use, abuse potential, and safety risk. It requires unique DEA registration numbers and strict records that track each drug from import or manufacture to the client.</p><p>Store controlled drugs securely and count them per policy. Waste with a licensed witness who actually watches. Report any count gap right away. Having a controlled drug without a prescription is a crime. Diversion is a crime. Report concerns factually through the chain of command and to the Board as required. Don’t confront or investigate alone.</p><p>Your course materials call Schedule V “no Rx required” and list ezogabine. Current standard: many Schedule V drugs, like pregabalin, need a prescription; ezogabine was discontinued in 2017. A federal rule effective April 28, 2026 moved FDA-approved and state-licensed medical marijuana to Schedule III; other marijuana stays in Schedule I. Schedule II drugs need a prescription with no refills. On a course exam, expect the table below; in practice, follow the current label and law.</p>",
      "bullets": [
       "Diversion cue: frequent wastes with no witness.",
       "Diversion cue: clients whose pain stays uncontrolled after large doses.",
@@ -1486,6 +1505,10 @@
        [
         "Sexual abuse",
         "Often no abnormal physical findings. Cultures may show STIs. The history from an abusive parent may be vague or misleading."
+       ],
+       [
+        "Any child",
+        "Loop or belt marks, stocking-shaped burns, injuries in different stages of healing, a long delay in getting care, or a story that keeps changing."
        ]
       ]
      }
@@ -1656,7 +1679,7 @@
       "Your course materials say the CSA is enforced by the Drug Enforcement “Agency.” Current standard: it is the Drug Enforcement Administration (DEA).",
       "Your course materials say Schedule V drugs need no prescription (Table 49.2). Current standard: many, like pregabalin, need a prescription; only some low-dose codeine products may be sold under pharmacist control where state law allows.",
       "Your course materials list ezogabine as a Schedule V example. Current standard: ezogabine was discontinued in 2017.",
-      "Your course materials list marijuana in Schedule I, with medical use limited to specific states. Current standard: in April 2026 the DEA moved FDA-approved marijuana products and state-licensed medical marijuana to Schedule III. Other marijuana stays in Schedule I while broader rescheduling is reviewed. The NCLEX tests schedule concepts.",
+      "Your course materials list marijuana in Schedule I, with medical use limited to specific states. Current standard: a federal rule effective April 28, 2026 moved FDA-approved marijuana products and state-licensed medical marijuana to Schedule III. Other marijuana stays in Schedule I while broader rescheduling is reviewed. The NCLEX tests schedule concepts.",
       "Your course materials give fixed state counts in Box 49.2. Current standard: the counts change over time, especially abortion laws since 2022. In NC, G.S. 90-21.5 does not let minors consent to abortion or sterilization.",
       "Your course materials say failing to report child abuse may bring civil charges. Current standard: many states, including NC, also make knowingly failing to report a crime.",
       "Your course materials say the Whistleblower Protection Act of 1989 and OSHA protect whistleblowers. Current standard: the 1989 Act covers federal employees; other nurses rely on OSHA provisions and state laws, which have short filing deadlines.",

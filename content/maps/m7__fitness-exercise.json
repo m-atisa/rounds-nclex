@@ -1,0 +1,90 @@
+{
+ "center": "Fitness and safe exercise",
+ "note": "Start where the client is today. Symptoms matter more than minutes.",
+ "branches": [
+  {
+   "title": "Why move",
+   "link": "is good for",
+   "kind": "concept",
+   "points": [
+    "Stronger heart, lungs, muscles, and bones",
+    "Lower blood pressure and better glucose control",
+    "Better mood, sleep, and memory",
+    "Lowers risk; does not promise a cure"
+   ]
+  },
+  {
+   "title": "Types of exercise",
+   "link": "is sorted into",
+   "kind": "concept",
+   "points": [
+    "Aerobic: uses oxygen, builds stamina",
+    "Anaerobic: short, hard effort, builds strength",
+    "Isometric: joint still. Isotonic: joint moves",
+    "Isokinetic: machine keeps the speed constant"
+   ]
+  },
+  {
+   "title": "Assess first",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Usual activity, falls, pain, devices, medicines",
+    "Fear of falling and safe places to go",
+    "Talk but not sing: moderate",
+    "Only a few words: vigorous"
+   ]
+  },
+  {
+   "title": "Stop signs",
+   "link": "stops for",
+   "kind": "danger",
+   "points": [
+    "New chest pressure or severe breathlessness",
+    "Dizzy or faint: sit the client down first",
+    "Sharp new pain",
+    "Bleeding or leaking fluid in pregnancy"
+   ]
+  },
+  {
+   "title": "How much",
+   "link": "aims for",
+   "kind": "action",
+   "points": [
+    "Adults: 150–300 moderate minutes a week",
+    "Or 75–150 vigorous; add strength 2 days",
+    "Ages 6–17: 60 minutes every day",
+    "65 and older: add balance training"
+   ]
+  },
+  {
+   "title": "Teach and delegate",
+   "link": "is supported by",
+   "kind": "teach",
+   "points": [
+    "Warm up, build slowly, keep breathing",
+    "Beta blocker: use the talk test, not pulse",
+    "UAP may walk a stable client",
+    "RN assesses, teaches, and decides to progress"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Holding the breath in isometric work raises blood pressure"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Today’s ability sets the starting amount"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "UAP reports symptoms; the RN goes to assess"
+  }
+ ],
+ "nclex": "New symptom with activity: stop, make safe, assess. Slowing down or walking back is a wrong answer."
+}

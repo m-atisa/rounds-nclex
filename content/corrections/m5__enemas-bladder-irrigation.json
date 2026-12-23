@@ -1,0 +1,179 @@
+[
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "<b>Steroid enema:</b> calms an inflamed rectum, as in proctitis.",
+  "replace": "<b>Steroid enema:</b> calms an inflamed rectum, as in proctitis. Use it at bedtime, lying on the left side, and hold it as long as possible, ideally all night.",
+  "why": "m5-ec-020 needs bedtime timing and retention."
+ },
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "Help the client to the commode or bathroom. Give perineal care.",
+  "replace": "Help the client to the commode or bathroom. Give perineal care. If a client has weak sphincter control and cannot hold the fluid, give the enema with the client on a bedpan.",
+  "why": "m5-ec-019 tests this; lesson did not teach it."
+ },
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "Oxybutynin is anticholinergic. Watch older adults for confusion and dry mouth.",
+  "replace": "Oxybutynin is anticholinergic. Watch older adults for confusion and dry mouth. For new confusion, hold the next dose and notify the provider.",
+  "why": "m5-ec-040 needs the action, not only the side effect."
+ },
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "append": {
+   "section": "CBI: what it is and when it is used",
+   "field": "bullets",
+   "value": "<b>TURP syndrome:</b> fluid used during the surgery can be absorbed and dilute sodium. Look for new confusion, restlessness, vomiting, high BP, and a slow pulse. Notify the provider at once and expect a stat sodium level."
+  },
+  "why": "m5-ec-036 depends on this; it appeared only as a one-line red flag."
+ },
+ {
+  "id": "m5-ec-003",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one risk list to one client."
+ },
+ {
+  "id": "m5-ec-007",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|When an enema is unsafe",
+    "enemas-bladder-irrigation|Giving a cleansing enema step by step"
+   ],
+   "hl": [
+    "stretching the rectum can slow the heart. Stop if the client becomes dizzy, pale, or sweaty, or if the pulse drops. Check vital signs."
+   ]
+  },
+  "why": "Opened another lesson; this lesson teaches it directly."
+ },
+ {
+  "id": "m5-ec-012",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Course source & clinical clarification",
+    "enemas-bladder-irrigation|True urine output: the CBI math"
+   ],
+   "hl": [
+    "You may delegate a routine cleansing enema to a competent Nurse Aide I for a stable client.",
+    "Medicated enemas such as Kayexalate are medicines and stay with the nurse.",
+    "CBI titration, true-output math, and hand irrigation are RN assessments."
+   ]
+  },
+  "why": "Opened the math part; the delegation rule is in the NC practice note."
+ },
+ {
+  "id": "m5-ec-014",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Giving a cleansing enema step by step"
+   ],
+   "hl": [
+    "Document type, volume, time retained, stool results, tolerance, and teaching."
+   ]
+  },
+  "why": "Opened the enema types part."
+ },
+ {
+  "id": "m5-ec-019",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Giving a cleansing enema step by step"
+   ],
+   "hl": [
+    "If a client has weak sphincter control and cannot hold the fluid, give the enema with the client on a bedpan."
+   ]
+  },
+  "why": "Points to new teaching."
+ },
+ {
+  "id": "m5-ec-020",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Medicated, carminative, and return-flow enemas"
+   ],
+   "hl": [
+    "Use it at bedtime, lying on the left side, and hold it as long as possible, ideally all night.",
+    "Medicated enemas deliver a drug and must be retained"
+   ]
+  },
+  "why": "Points to new teaching."
+ },
+ {
+  "id": "m5-ec-027",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|CBI: what it is and when it is used"
+   ],
+   "hl": [
+    "Use only isotonic normal saline for CBI. Never use sterile water.",
+    "Absorbed water can cause low sodium and break down red blood cells."
+   ]
+  },
+  "why": "Highlight missed the reason."
+ },
+ {
+  "id": "m5-ec-034",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Worked case: Mr. Okafor after TURP",
+    "enemas-bladder-irrigation|Bladder spasms and BPH medicines"
+   ],
+   "hl": [
+    "two likely causes. The alpha-blocker relaxes blood vessels, and fresh surgery can bleed.",
+    "Check his urine color, vital signs, and dressing or catheter site."
+   ]
+  },
+  "why": "Highlight was on spasms, not bleeding."
+ },
+ {
+  "id": "m5-ec-036",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|CBI: what it is and when it is used"
+   ],
+   "hl": [
+    "fluid used during the surgery can be absorbed and dilute sodium. Look for new confusion, restlessness, vomiting, high BP, and a slow pulse. Notify the provider at once and expect a stat sodium level."
+   ]
+  },
+  "why": "Points to new TURP syndrome teaching."
+ },
+ {
+  "id": "m5-ec-039",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Clot blockage: spot it and act first"
+   ],
+   "hl": [
+    "A clot can plug the catheter at any time. Saline keeps running in, but nothing comes out.",
+    "Low outflow, a distended bladder, and pain mean the catheter is blocked; stop the inflow first"
+   ]
+  },
+  "why": "Opened the output math part."
+ },
+ {
+  "id": "m5-ec-040",
+  "set": {
+   "guide": [
+    "enemas-bladder-irrigation|Bladder spasms and BPH medicines"
+   ],
+   "hl": [
+    "Oxybutynin is anticholinergic.",
+    "For new confusion, hold the next dose and notify the provider."
+   ]
+  },
+  "why": "Points to the deciding line."
+ },
+ {
+  "id": "m5-ec-032",
+  "set": {
+   "stem": "A 68-year-old client with BPH is starting terazosin, an alpha-blocker. Which instructions should the nurse include? Select all that apply."
+  },
+  "why": "The terazosin label requires a bedtime first dose; the doxazosin label allows morning or evening."
+ },
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "Take the first dose at bedtime if prescribed.",
+  "replace": "Take the first dose at bedtime if prescribed. Terazosin is always started this way.",
+  "why": "FDA terazosin label; needed for m5-ec-032."
+ }
+]

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "m10-x3-039",
+  "set": {
+   "exhibit": {
+    "tabs": [
+     {
+      "title": "Admission Data",
+      "table": {
+       "headers": [
+        "Item",
+        "Value"
+       ],
+       "rows": [
+        [
+         "Age",
+         "7 years"
+        ],
+        [
+         "Weight",
+         "20 kg (44 lb)"
+        ],
+        [
+         "Diagnosis",
+         "Influenza A with dehydration"
+        ],
+        [
+         "Allergies",
+         "No known drug allergies"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "MAR",
+      "table": {
+       "headers": [
+        "Medication",
+        "Dose / route",
+        "Frequency"
+       ],
+       "rows": [
+        [
+         "Acetaminophen",
+         "650 mg PO",
+         "Every 6 hours PRN fever"
+        ],
+        [
+         "Ondansetron",
+         "2 mg IV",
+         "Every 8 hours PRN nausea"
+        ],
+        [
+         "Dextrose 5% in 0.9% NaCl",
+         "60 mL/hr IV",
+         "Continuous"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "why": "Hypotonic maintenance fluid is no longer recommended for most children (AAP 2018); it added a second arguable error to a dose item."
+ },
+ {
+  "lesson": "m10/lifespan",
+  "find": "Clarify any dose that does not match.",
+  "replace": "Clarify any dose that does not match. Acetaminophen is usually 10–15 mg/kg per dose, so a 20 kg child gets 200–300 mg.",
+  "why": "m10-x3-039 needs the usual range to spot the overdose."
+ },
+ {
+  "lesson": "m10/lifespan",
+  "append": {
+   "field": "bullets",
+   "value": "Avoid <b>aspirin and NSAIDs such as ibuprofen</b> for joint pain in Crohn’s disease or ulcerative colitis. They can trigger a flare or bleeding.",
+   "section": "How do children's gut and immunity differ?"
+  },
+  "why": "m10c-042 uses ibuprofen as a wrong option; the reason was not taught."
+ },
+ {
+  "lesson": "m10/lifespan",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Severe-range BP</b> is 160/110 mm Hg or higher. Pain in the upper right belly is another warning sign.",
+   "section": "How does pregnancy change inflammation?"
+  },
+  "why": "m10-x3-056 needs the number; ACOG cutoff."
+ },
+ {
+  "id": "m10-034",
+  "set": {
+   "guide": [
+    "lifespan|Why are children's airways at higher risk?",
+    "lifespan|Why do children dry out faster?",
+    "lifespan|How do children's gut and immunity differ?"
+   ],
+   "hl": [
+    "large tongue and a narrow trachea",
+    "fewer and smaller alveoli and less elastic recoil",
+    "A child’s total fluid volume is smaller",
+    "The kidneys are immature",
+    "more pro-inflammatory mediators and less ability to dampen"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-025",
+  "set": {
+   "guide": [
+    "lifespan|Why are children's airways at higher risk?"
+   ],
+   "hl": [
+    "A little swelling can close a child’s small airway, so a hoarse cry or stridor is an emergency.",
+    "large tongue and a narrow trachea"
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10c-008",
+  "set": {
+   "guide": [
+    "lifespan|How does infection look in older adults?"
+   ],
+   "hl": [
+    "Still treat ABC problems, like low oxygen, first.",
+    "infection often shows up as new confusion or a small rise from baseline, not a high fever."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-035",
+  "set": {
+   "guide": [
+    "lifespan|How does infection look in older adults?"
+   ],
+   "hl": [
+    "new confusion, falls, weakness, poor appetite, or a small temperature rise above the client’s own baseline.",
+    "A rise of about 1.1 °C (2 °F) above baseline can matter."
+   ]
+  },
+  "why": "Highlight quoted a bedside case identical to the item."
+ },
+ {
+  "id": "m10-x3-034",
+  "set": {
+   "guide": [
+    "lifespan|Why are children's airways at higher risk?"
+   ],
+   "hl": [
+    "Drooling, a muffled voice, or stridor = airway threat. Keep the child calm and upright.",
+    "Do not look in the throat, which can trigger a full blockage."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-038",
+  "set": {
+   "guide": [
+    "lifespan|How does infection look in older adults?",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Infection may cause little or no fever, or even a low temperature. Remember, below 36 °C is a systemic sign on the slides.",
+    "new confusion, falls, weakness",
+    "Report them promptly, especially when new or worsening."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-039",
+  "set": {
+   "guide": [
+    "lifespan|How do you care for a sick child?"
+   ],
+   "hl": [
+    "Clarify any dose that does not match. Acetaminophen is usually 10–15 mg/kg per dose, so a 20 kg child gets 200–300 mg."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-044",
+  "set": {
+   "guide": [
+    "lifespan|Why do children dry out faster?"
+   ],
+   "hl": [
+    "tachycardia is usually an early sign and hypotension is a late sign",
+    "Children keep BP normal until they are close to collapse."
+   ]
+  },
+  "why": "Highlight included the slide claim the item contradicts."
+ },
+ {
+  "id": "m10-x3-049",
+  "set": {
+   "guide": [
+    "lifespan|How do you care for a sick child?",
+    "lifespan|Why do children dry out faster?"
+   ],
+   "hl": [
+    "The UAP can measure and record output. The RN assesses perfusion and teaches.",
+    "Urine output is an early, easy measure."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10c-042",
+  "set": {
+   "guide": [
+    "lifespan|How do children's gut and immunity differ?"
+   ],
+   "hl": [
+    "Refer to a dietitian for high-calorie, nutrient-dense meals.",
+    "Avoid aspirin and NSAIDs such as ibuprofen for joint pain",
+    "Ask teens privately about body image, school, and friends."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-053",
+  "set": {
+   "guide": [
+    "lifespan|How do children's gut and immunity differ?"
+   ],
+   "hl": [
+    "Plot height and weight on a growth chart at each visit.",
+    "Refer to a dietitian for high-calorie, nutrient-dense meals. Never encourage skipping meals.",
+    "Ask teens privately about body image, school, and friends.",
+    "Avoid aspirin and NSAIDs such as ibuprofen for joint pain"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x3-056",
+  "set": {
+   "guide": [
+    "lifespan|How does pregnancy change inflammation?"
+   ],
+   "hl": [
+    "report a severe headache, vision changes, or severe-range BP right away.",
+    "Severe-range BP is 160/110 mm Hg or higher."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: airway first."
+ },
+ {
+  "id": "m10c-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught UAP instruction."
+ },
+ {
+  "id": "m10c-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Compares findings with one taught rule."
+ },
+ {
+  "id": "m10-x3-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule: breathing first."
+ },
+ {
+  "id": "m10-x3-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught ice rule."
+ },
+ {
+  "id": "m10-x3-044",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule about BP in children."
+ },
+ {
+  "id": "m10-x3-047",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught fact."
+ },
+ {
+  "id": "m10-x3-053",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught list."
+ },
+ {
+  "id": "m10-x3-055",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts by one airway rule."
+ },
+ {
+  "id": "m10-x3-056",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts by one taught list."
+ }
+]

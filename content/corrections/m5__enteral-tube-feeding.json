@@ -1,0 +1,132 @@
+[
+ {
+  "lesson": "m5/enteral-tube-feeding",
+  "find": "new watery diarrhea in a client on antibiotics needs a stool test. No antidiarrheal until infection is ruled out.",
+  "replace": "new watery diarrhea during or soon after antibiotics needs a stool test. Start contact precautions while you wait. No antidiarrheal until infection is ruled out.",
+  "why": "Two questions (m5-et-016, 042) need contact precautions; the lesson never said it."
+ },
+ {
+  "lesson": "m5/enteral-tube-feeding",
+  "find": "Watch for rising sodium, dry mouth, dark urine, and weight loss.",
+  "replace": "Watch for rising sodium, dry mouth, dark urine, and weight loss. New confusion with a rising sodium means the brain is affected. Notify the provider now.",
+  "why": "m5-et-038 needs confusion as an urgent sign of high sodium."
+ },
+ {
+  "lesson": "m5/enteral-tube-feeding",
+  "find": "Give formula at room temperature. Cold formula can cause cramping.",
+  "replace": "Give formula at room temperature. Cold formula can cause cramping. Never microwave it; hot spots can burn.",
+  "why": "m5-et-041 tests microwaving; lesson did not teach it."
+ },
+ {
+  "id": "m5-et-036",
+  "set": {
+   "stem": "A nursing student plans to give four medications through a client’s gastrostomy tube and says, “I’ll flush 5 mL between each one to save fluid.” The client has no fluid restriction, and facility policy follows current ASPEN guidance. Which response by the nurse is best?",
+   "options[1]": "“Flush with at least 15 mL of water between each medication.”",
+   "optionRationales[1]": "Correct. ASPEN guidance suggests at least 15 mL of water before, between, and after medicines, adjusted to fluid status. This client has no restriction.",
+   "optionRationales[0]": "Incorrect. Smaller volumes can matter for clients on fluid limits, and older teaching used 5–10 mL. This client has no restriction, so the larger current flush applies.",
+   "hintContent": "The stem gives you the client’s fluid status and tells you which guidance the policy follows."
+  },
+  "why": "Stem stated the 15 mL answer outright."
+ },
+ {
+  "id": "m5-et-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One-step application of the do-not-crush rule."
+ },
+ {
+  "id": "m5-et-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One-step application of the phenytoin-formula rule."
+ },
+ {
+  "id": "m5-et-012",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Aspiration and tube displacement",
+    "enteral-tube-feeding|Worked case: Mr. Brooks, PEG feeds, meds, then coughing"
+   ],
+   "hl": [
+    "Assess breathing, SpO2, lung sounds, and vital signs.",
+    "SpO2 is 94% on 2 L, and he is coughing less.",
+    "The feed stays off until the provider reviews him."
+   ]
+  },
+  "why": "Highlight showed signs, not the evidence of recovery."
+ },
+ {
+  "id": "m5-et-020",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Refeeding syndrome: feeding a starved body too fast",
+    "enteral-tube-feeding|Worked case: Ms. Dale’s refeeding labs"
+   ],
+   "hl": [
+    "weakness, trouble breathing, heart rhythm changes",
+    "Low phosphate is the hallmark.",
+    "Report falling levels right away.",
+    "Notify the provider now with the trend."
+   ]
+  },
+  "why": "Highlight missed the deciding lines."
+ },
+ {
+  "id": "m5-et-026",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Aspiration and tube displacement"
+   ],
+   "hl": [
+    "A new PEG that comes out is urgent.",
+    "The tract has not healed, and stomach contents can leak into the abdomen.",
+    "Cover the site and notify the provider at once. Do not try to put it back in."
+   ]
+  },
+  "why": "Highlight missed why it is urgent and not to reinsert."
+ },
+ {
+  "id": "m5-et-038",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Flushes, free water, and intake and output"
+   ],
+   "hl": [
+    "Formula is not all water.",
+    "A client who cannot drink cannot answer thirst.",
+    "New confusion with a rising sodium means the brain is affected. Notify the provider now."
+   ]
+  },
+  "why": "Points to the new deciding line."
+ },
+ {
+  "id": "m5-et-040",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Refeeding syndrome: feeding a starved body too fast",
+    "enteral-tube-feeding|Worked case: Ms. Dale’s refeeding labs"
+   ],
+   "hl": [
+    "weakness, trouble breathing, heart rhythm changes, fluid overload, confusion, and seizures",
+    "Low phosphate is the hallmark."
+   ]
+  },
+  "why": "Highlight missed the signs list."
+ },
+ {
+  "id": "m5-et-041",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Checking placement: X-ray first, then every use",
+    "enteral-tube-feeding|Formulas, setup, and “start low, go slow”"
+   ],
+   "hl": [
+    "Not valid: pushing air in and listening for a “whoosh.”",
+    "Never microwave it; hot spots can burn."
+   ]
+  },
+  "why": "Second key (microwave) needed its own part."
+ }
+]

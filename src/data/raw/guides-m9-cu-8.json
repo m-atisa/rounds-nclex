@@ -197,7 +197,7 @@
      "steps": [
       "Private room with <b>droplet precautions</b> until 5 days of effective antibiotics.",
       "Continuous heart rate, breathing, and SpO2 monitoring. Answer every alarm at the bedside.",
-      "Stay during fits. Position to drain mucus, suction gently, and give oxygen as ordered.",
+      "Stay during fits. Position to drain mucus, suction gently, and give oxygen. If breathing stops: suction the mouth and nose, stimulate, give oxygen, and use the bag-valve mask if breaths do not return.",
       "Give humidified air. Avoid triggers such as smoke, dust, and sudden activity.",
       "Offer small, frequent feedings and refeed after vomiting. Track weight and intake and output.",
       "Household contacts get preventive antibiotics, ideally within 21 days of cough onset.",
@@ -206,7 +206,10 @@
      "check": {
       "q": "Why does a pregnant client get Tdap even though she had it 2 years ago?",
       "a": "Her antibodies cross the placenta and protect the newborn until the baby’s own DTaP series works. Tdap is given in every pregnancy, at 27–36 weeks."
-     }
+     },
+     "bullets": [
+      "<b>Is care working?</b> Coughing fits may go on for weeks. Success is no apnea or slow heart rate, SpO2 that recovers after fits, and steady weight."
+     ]
     },
     {
      "heading": "Hib and pneumococcus: epiglottitis, meningitis, and spleens",
@@ -246,7 +249,7 @@
       "<b>Breathing:</b> watch for a weak cough, short phrases, and shallow, fast breaths. Keep emergency equipment at the bedside and assist ventilation until a ventilator is ready.",
       "<b>Comfort and function:</b> standard and contact precautions, bed rest, analgesics, and moist hot packs. Align the body; then range of motion and physical therapy.",
       "<b>The child is alert:</b> explain what is happening. Watch for postpolio syndrome years later.",
-      "<b>Prevention:</b> IPV at 2, 4, and 6–18 months and 4–6 years; IPV for unvaccinated adults. Paralytic polio is reportable."
+      "<b>Prevention:</b> IPV at 2, 4, and 6–18 months and 4–6 years; IPV for unvaccinated adults. There are three types of poliovirus, and having one does not protect against the others. Paralytic polio is reportable."
      ]
     },
     {
@@ -258,7 +261,8 @@
       "<b>Treat:</b> TIG as soon as possible, plus tetanus toxoid at a separate site. Clean and debride the wound. Give antibiotics (course: penicillin G; many guidelines prefer metronidazole) and sedatives for spasms.",
       "<b>Nurse:</b> ICU airway support and suction. Dark, quiet room; cluster care and minimal handling. Tube feeding or TPN and IV fluids. Speak calmly to the awake child.",
       "<b>After recovery:</b> the disease gives no immunity. Complete the vaccine series.",
-      "<b>Prognosis:</b> tetanus can be fatal even with ICU care, and newborns fare worst. Surviving the first 4 days improves the odds, and recovery takes weeks. Prepare and support the family."
+      "<b>Prognosis:</b> tetanus can be fatal even with ICU care, and newborns fare worst. Surviving the first 4 days improves the odds, and recovery takes weeks. Prepare and support the family.",
+      "<b>Cord care:</b> ask every family what they plan to put on the cord stump and what it means to them. Then teach clean, dry cord care."
      ],
      "table": {
       "headers": [
@@ -291,7 +295,7 @@
      "body": "<p><b>Rotavirus</b> spreads by the fecal-oral route. It is in stool before symptoms start and for up to 21 days after. It is a leading cause of severe diarrhea under age 5. Illness starts with low fever and vomiting. Watery diarrhea follows 1–2 days later, with up to 10–20 stools a day for 3–8 days. The danger is <b>dehydration</b> and electrolyte loss.</p><p>Check hydration often. Look at wet diapers, tears, mucous membranes, the fontanel, capillary refill, heart rate, weight, and alertness. Give <b>oral rehydration solution (ORS)</b> in small, frequent sips, such as 5 mL every 1–2 minutes by spoon or syringe. Avoid juice, soda, and sports drinks. Severe dehydration needs IV fluids. There is no antiviral, and antidiarrheal drugs are not used in children.</p>",
      "bullets": [
       "<b>Feeding:</b> keep breastfeeding. Restart the usual diet once the child is rehydrated; early feeding shortens illness.",
-      "<b>Infection control:</b> standard and contact precautions. Soap-and-water hand hygiene, since alcohol rubs are less reliable. Clean surfaces with bleach.",
+      "<b>Infection control:</b> standard and contact precautions. Soap-and-water hand hygiene, since alcohol rubs are less reliable. Clean surfaces with bleach. Wear gloves for diapers. The child stays out of child care until the diarrhea stops.",
       "<b>Vaccine:</b> oral, 2 or 3 doses from 2 months. First dose by 14 weeks 6 days; last by 8 months. Not after intussusception or with SCID. Teach intussusception signs: crying spells, legs drawn up, vomiting, bloody stool."
      ]
     },
@@ -368,7 +372,7 @@
      "body": "<p>Many children still miss vaccines. Your course’s evidence box (Goldlust, 2017) found two groups. <b>Underutilization</b> was tied to lower income, less access to care, and less continuity of care. <b>Vaccine hesitancy</b> was tied to personal beliefs and choice. Each group needs a different plan.</p><p>For access problems, remove barriers: reminder calls, walk-in clinics, standing orders, and the free Vaccines for Children program. For hesitancy, give a clear, presumptive recommendation. Then ask what worries the family and listen. Give honest facts: vaccines do not cause autism, and infants handle many antigens every day. Unvaccinated children can spread disease to babies too young for vaccines.</p><p>If a parent says, “It’s our right not to vaccinate,” agree that the choice is theirs. Do not argue or shame. Share the risks, document the talk, and revisit it each visit. NC allows only medical and religious exemptions for school and child care.</p>",
      "bullets": [
       "<b>Schedule snapshot:</b> DTaP, Hib, PCV, IPV, and rotavirus start at 2 months, when the infant can respond. Vaccines may be shots, oral drops, or nasal spray; combination shots mean fewer sticks. Flu yearly from 6 months. Tdap and MenACWY at 11–12; MenACWY booster at 16. NC requires Tdap and MenACWY by 7th grade and a booster by 12th.",
-      "<b>2026 note:</b> in January 2026, CDC moved flu, rotavirus, and MenACWY to shared decision-making for most children. A federal court paused that change in March 2026, and an appeal is pending. NC DHHS and the AAP still recommend these vaccines for all children. Check the current schedule.",
+      "<b>2026 note:</b> in January 2026, CDC moved flu, rotavirus, and MenACWY to shared decision-making for most children. A federal court paused that change in March 2026, and CDC went back to its earlier schedule. As of December 2026, an appeal is still pending. NC DHHS and the AAP still recommend these vaccines for all children. Check the current schedule.",
       "<b>Healthy People 2030</b> aims to keep measles, rubella, and polio eliminated, cut infant pertussis, and raise DTaP and flu coverage."
      ]
     },

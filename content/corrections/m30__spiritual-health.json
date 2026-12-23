@@ -1,0 +1,154 @@
+[
+ {
+  "lesson": "m30/spiritual-health",
+  "find": "Neglected self-care shows up as depression, self-doubt, anxiety, irritability, and trouble giving compassionate care.",
+  "replace": "Neglected self-care shows up as depression, self-doubt, anxiety, irritability, and trouble giving compassionate care. If you see these signs in a coworker and clients are safe, talk privately first and ask how they are coping. Then offer resources.",
+  "why": "sh-008 tests this first step; not taught"
+ },
+ {
+  "lesson": "m30/spiritual-health",
+  "find": "Unhealthy coping can grow into a substance use disorder.",
+  "replace": "Unhealthy coping can grow into a substance use disorder. If a coworker seems impaired, stop them from giving care and notify the supervisor.",
+  "why": "sh-030 tests this; not taught"
+ },
+ {
+  "lesson": "m30/spiritual-health",
+  "find": "Report your findings.",
+  "replace": "Report your findings, including fast weight loss or a client who stops taking needed medicine. An AP may tell you what a client said, but the RN does the assessment.",
+  "why": "sh-027, sh-037 and sh-039 test these; not taught"
+ },
+ {
+  "lesson": "m30/spiritual-health",
+  "find": "Expect them, and assess every client who faces one.",
+  "replace": "Expect them, and assess every client who faces one. A client with dementia may become upset when a familiar practice is lost. Stay calm and help find the rosary or prayer book before you think of medicine.",
+  "why": "sh-023 tests this; not taught"
+ },
+ {
+  "id": "m30-sh-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one case to one taught definition or rule"
+ },
+ {
+  "id": "m30-sh-031",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one case to one taught definition or rule"
+ },
+ {
+  "id": "m30-sh-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one case to one taught definition or rule"
+ },
+ {
+  "id": "m30-sh-008",
+  "set": {
+   "guide": [
+    "spiritual-health|Spiritual self-care for nurses"
+   ],
+   "hl": [
+    "If you see these signs in a coworker and clients are safe, talk privately first and ask how they are coping.",
+    "Then offer resources."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sh-018",
+  "set": {
+   "guide": [
+    "spiritual-health|Common traps: look-alikes to tell apart",
+    "spiritual-health|Mindfulness and resilience: tools that protect you"
+   ],
+   "hl": [
+    "Meet physical safety needs first, then spiritual needs",
+    "New chest pain always needs a medical check."
+   ]
+  },
+  "why": "Old highlight linked chest pain to stress, the opposite of the point"
+ },
+ {
+  "id": "m30-sh-023",
+  "set": {
+   "guide": [
+    "spiritual-health|Spiritual distress: what causes it?"
+   ],
+   "hl": [
+    "A client with dementia may become upset when a familiar practice is lost.",
+    "Stay calm and help find the rosary or prayer book before you think of medicine."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sh-027",
+  "set": {
+   "guide": [
+    "spiritual-health|Recognizing spiritual distress: the cues"
+   ],
+   "hl": [
+    "An AP may tell you what a client said, but the RN does the assessment.",
+    "Ask directly about thoughts of self-harm before you make a chaplain referral."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sh-028",
+  "set": {
+   "guide": [
+    "spiritual-health|Spiritual distress: what causes it?",
+    "spiritual-health|Creating a healthy, healing environment"
+   ],
+   "hl": [
+    "Clients often feel a loss of control and isolation.",
+    "Let the client wash their own face or choose bath time. It restores a sense of control."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sh-030",
+  "set": {
+   "guide": [
+    "spiritual-health|Mindfulness and resilience: tools that protect you"
+   ],
+   "hl": [
+    "If a coworker seems impaired, stop them from giving care and notify the supervisor."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sh-037",
+  "set": {
+   "guide": [
+    "spiritual-health|Recognizing spiritual distress: the cues"
+   ],
+   "hl": [
+    "Report your findings, including fast weight loss or a client who stops taking needed medicine.",
+    "Changes in eating and sleeping patterns."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m30-sh-039",
+  "set": {
+   "guide": [
+    "spiritual-health|Recognizing spiritual distress: the cues",
+    "spiritual-health|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "Hopelessness, withdrawal, and “What’s the point?” can also signal depression or suicide risk.",
+    "Report your findings, including fast weight loss or a client who stops taking needed medicine.",
+    "Meet physical safety needs first, then spiritual needs"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ }
+]

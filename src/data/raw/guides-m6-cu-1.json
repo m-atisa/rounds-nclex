@@ -148,7 +148,7 @@
      "heading": "Causes: follow the fluid out",
      "keyIdea": "Ask where the fluid went: the gut, blood, kidneys, skin and lungs, a third space, or it never came in.",
      "source": "Kaplan Basic Fluid Regulation, p. 4 and Table 3-1 analysis; NMIE pathophysiology map, p. 22; NUR 111 slides 11 and 31",
-     "body": "<p>Every deficit has a route. Name the route, and you can predict the labs and the fix. Your sources list the causes below. Sort them by where the fluid goes.</p><p><b>Third-space shift</b> needs special care. Fluid leaves the vessels and pools where it cannot help circulation. Examples are burns, ascites, bowel blockage, and pleural effusion. The fluid is still in the body, so weight may not fall. Yet the client is dry inside the vessels.</p><p><b>Hyperglycemia</b> causes loss through the kidneys. High glucose pulls water into the urine, so the client urinates a lot. Watch for this in uncontrolled diabetes and in HHS (hyperosmolar hyperglycemic state).</p><p>Your slides also flag broader risks for any fluid or electrolyte problem. These include acute illness (burns, trauma, head injury, acute kidney injury) and chronic illness (heart failure, diabetes, kidney or liver disease, cancer, alcohol use disorder, eating disorders). Medicines such as diuretics, laxatives, antacids, corticosteroids, and IV fluids can tip balance either way.</p>",
+     "body": "<p>Every deficit has a route. Name the route, and you can predict the labs and the fix. Your sources list the causes below. Sort them by where the fluid goes.</p><p><b>Third-space shift</b> needs special care. Fluid leaves the vessels and pools where it cannot help circulation. Examples are burns, ascites, bowel blockage, and pleural effusion. The fluid is still in the body, so weight may not fall and may even rise. Yet the client is dry inside the vessels.</p><p><b>Hyperglycemia</b> causes loss through the kidneys. High glucose pulls water into the urine, so the client urinates a lot. Watch for this in uncontrolled diabetes and in HHS (hyperosmolar hyperglycemic state). Urine output stays high even as the client dries out, so trust the pulse and BP.</p><p>Your slides also flag broader risks for any fluid or electrolyte problem. These include acute illness (burns, trauma, head injury, acute kidney injury) and chronic illness (heart failure, diabetes, kidney or liver disease, cancer, alcohol use disorder, eating disorders). Medicines such as diuretics, laxatives, antacids, corticosteroids, and IV fluids can tip balance either way.</p>",
      "table": {
       "headers": [
        "Route",
@@ -165,7 +165,7 @@
        ],
        [
         "Kidneys",
-        "Diuretics (especially overuse), diabetes insipidus (DI), high blood glucose, low aldosterone"
+        "Diuretics (especially overuse), SGLT2 inhibitors such as empagliflozin, diabetes insipidus (DI), high blood glucose, low aldosterone"
        ],
        [
         "Skin and lungs",
@@ -213,7 +213,7 @@
      "heading": "How the body fights back",
      "keyIdea": "Thirst, ADH, aldosterone, and the sympathetic response hold onto volume; their effects are the early cues you assess.",
      "source": "NMIE snapshot, p. 21; NUR 111 slide 33 context (hormones affecting output); Kaplan Table 3-1 (thirst as an early sign)",
-     "body": "<p>The body defends its blood volume. Each defense leaves a clue you can see. These clues often show up before the blood pressure falls.</p><p>Compensation buys time, but it has limits. When losses keep going, the defenses fail and blood pressure drops. That is the move from deficit toward shock.</p>",
+     "body": "<p>The body defends its blood volume. Each defense leaves a clue you can see. These clues often show up before the blood pressure falls.</p><p>Compensation buys time, but it has limits. When losses keep going, the defenses fail and blood pressure drops. That is the move from deficit toward shock. Low volume also cuts sweating, so the body cannot shed heat and heat illness is more likely.</p>",
      "table": {
       "headers": [
        "Defense",
@@ -300,7 +300,7 @@
      "heading": "Older adults and infants: different cues",
      "keyIdea": "In older adults, skin turgor, dry mouth, and early vital signs mislead; new confusion, orthostasis, falls, and constipation speak louder.",
      "source": "Kaplan, p. 4 (older adults); NMIE system-specific assessments, p. 24; NUR 111 slide 34; infant signs added for the NCLEX",
-     "body": "<p>Older adults lose skin elasticity with age. So poor turgor may be normal for them. Many breathe through the mouth or take drugs that dry it, so a dry mouth proves little. Kaplan also warns that vital signs are not reliable in early dehydration in older adults.</p><p>Look for the cues that do show up. They include sudden confusion, dizziness on standing, falls, pressure injuries, constipation, and weight loss. A new change in thinking is a red flag. Report it. It may be dehydration, an infection, or both.</p><p><b>Infants</b> lose fluid fast. Look for fewer wet diapers, no tears, a dry mouth, a sunken soft spot (fontanel), poor feeding, and unusual sleepiness. Weigh the diapers to measure output.</p>",
+     "body": "<p>Older adults lose skin elasticity with age. So poor turgor may be normal for them. Many breathe through the mouth or take drugs that dry it, so a dry mouth proves little. Kaplan also warns that vital signs are not reliable in early dehydration in older adults.</p><p>Look for the cues that do show up. They include sudden confusion, dizziness on standing, falls, pressure injuries, constipation, and weight loss. A new change in thinking is a red flag. Report it. It may be dehydration, an infection, or both.</p><p><b>Infants</b> lose fluid fast. Look for fewer wet diapers, no tears, a dry mouth, a sunken soft spot (fontanel), poor feeding, and unusual sleepiness. Weigh the diapers to measure output. A sleepy, hard-to-wake infant or no wet diaper in 8 hours is an emergency. Call the provider now.</p>",
      "check": {
       "q": "An 84-year-old has poor skin turgor on the back of the hand. Does that confirm dehydration?",
       "a": "No. Turgor is unreliable in older adults. Check orthostatic vital signs, mental status, weight trend, intake and output, and labs."
@@ -348,7 +348,7 @@
      "bullets": [
       "<b>Expected outcomes of isotonic fluids:</b> BP rises toward normal, urine output rises, heart rate slows, weight returns, LOC clears, and CVP rises toward normal if it is measured.",
       "<b>Low sodium with volume loss:</b> usually treated with isotonic 0.9% NaCl. 3% saline is for severe symptoms such as seizures or coma, per provider. Sodium is raised slowly to protect the brain.",
-      "<b>High sodium dehydration:</b> if the client is in shock, isotonic fluid comes first. Then water is replaced slowly, often with a hypotonic fluid. Lowering sodium too fast can cause brain swelling."
+      "<b>High sodium dehydration:</b> if the client is in shock, isotonic fluid comes first. Then water is replaced slowly, often with a hypotonic fluid. Lowering sodium too fast (more than about 10 to 12 mEq/L in 24 hours) can cause brain swelling. For a new headache or confusion, stop the fluid and call."
      ],
      "check": {
       "q": "After 2 L of 0.9% NaCl, a client’s pulse is 92 (was 124), BP 112/70 (was 84/50), and urine output 45 mL/hr. New fine crackles are heard at both bases. What now?",
@@ -365,7 +365,8 @@
       "Watch urine. Dark, small amounts mean drink more and call if it persists.",
       "Weigh daily, at the same time, after voiding, on the same scale. Report a gain or loss of more than 2 lb (about 1 kg).",
       "Get up slowly. Sit on the edge of the bed before standing.",
-      "Call early for vomiting or diarrhea that will not stop, dizziness, fainting, or new confusion in an older relative."
+      "Call early for vomiting or diarrhea that will not stop, dizziness, fainting, or new confusion in an older relative.",
+      "<b>Nausea or mild loss at home:</b> sip oral rehydration solution often, in small amounts. Skip soda and sports drinks. Never take extra diuretic pills after a sudden weight loss; call instead."
      ],
      "check": {
       "q": "A UAP reports a client’s weight is 2.4 lb lower than yesterday. Who decides what it means?",

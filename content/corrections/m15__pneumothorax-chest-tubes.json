@@ -1,0 +1,48 @@
+[
+ {
+  "lesson": "m15/pneumothorax-chest-tubes",
+  "find": "Teach the client to seek care at once for sudden chest pain or shortness of breath.",
+  "replace": "Teach that a pneumothorax can come back. Seek care at once for sudden chest pain or shortness of breath. Do not fly until the provider clears it. Scuba diving is usually ruled out after a spontaneous pneumothorax.",
+  "why": "Question x3-008 tests recurrence; pressure-change advice is standard discharge teaching."
+ },
+ {
+  "id": "nur111-final-272",
+  "set": {
+   "guide": [
+    "pneumothorax-chest-tubes|How does a chest drainage unit work?",
+    "pneumothorax-chest-tubes|Common traps"
+   ],
+   "hl": [
+    "No tidaling can be good news: the lung has re-expanded. It can also be bad news: a kink, clot, dependent loop, or clamp. Check the client and the tubing before deciding."
+   ]
+  },
+  "why": "Opened the bubbling part; the item is about lost tidaling."
+ },
+ {
+  "id": "m15-x3-016",
+  "set": {
+   "guide": [
+    "pneumothorax-chest-tubes|How is a chest tube removed?"
+   ],
+   "hl": [
+    "The tube is ready to come out when the lung has re-expanded on x-ray, there is no air leak, and drainage is minimal."
+   ]
+  },
+  "why": "Opened the unit parts instead of the removal criteria."
+ },
+ {
+  "id": "m15-036",
+  "set": {
+   "guide": [
+    "pneumothorax-chest-tubes|How does a chest drainage unit work?",
+    "pneumothorax-chest-tubes|What does routine chest tube care include?"
+   ],
+   "hl": [
+    "Continuous bubbling: an air leak, in the system or at the client.",
+    "Over 100 mL/hr or bright red.",
+    "Mark new crepitus. Report it if it spreads."
+   ]
+  },
+  "why": "Highlights all three findings to report."
+ }
+]

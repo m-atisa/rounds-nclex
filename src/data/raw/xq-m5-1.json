@@ -193,7 +193,15 @@
    "takeaway": "Polyuria with polydipsia and weight loss means fluid loss; look for the cause, such as high blood glucose, and never restrict fluids to fix it.",
    "hintContent": "Link the large urine volume to the most likely cause in a client with diabetes.",
    "hintStrategy": "Choose the assessment that confirms the suspected cause before choosing a treatment, and reject options that would worsen the client's fluid status.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-physiology-alterations|Too much urine or too little?"
+   ],
+   "hl": [
+    "Causes include uncontrolled diabetes, diuretics, and large intake.",
+    "Do not limit fluids on your own. Find the cause.",
+    "In a client with diabetes, check blood glucose first."
+   ]
   },
   {
    "id": "m5-x1-006",
@@ -444,7 +452,14 @@
    "takeaway": "Anuria causes fluid and electrolyte buildup: weight gain, edema, hypertension, and high potassium.",
    "hintContent": "Think about what accumulates in the body when the kidneys stop removing water, sodium, and potassium.",
    "hintStrategy": "For expected-finding items, work out the direction of each change (up or down) from the pathophysiology before reading the options.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-physiology-alterations|Too much urine or too little?",
+    "urinary-physiology-alterations|Why do healthy kidneys matter?"
+   ],
+   "hl": [
+    "When the kidneys make almost nothing, fluid and electrolytes build up. Expect weight gain, edema, high blood pressure, and a high potassium level."
+   ]
   },
   {
    "id": "m5-x1-014",
@@ -735,7 +750,15 @@
    "takeaway": "After a kidney biopsy, rising pulse and falling BP mean bleeding until proven otherwise: keep the client flat and notify the provider.",
    "hintContent": "Recall the main complication after a needle is placed into a highly vascular organ.",
    "hintStrategy": "Look at the trend, not one value. A worsening trend in circulation calls for immediate action, not more waiting.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-assessment-diagnostics|What about KUB, cystoscopy, and kidney biopsy?",
+    "urinary-assessment-diagnostics|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Keep the client flat, check the site and urine, and notify the provider immediately.",
+    "Pulse up and BP down is the body losing blood."
+   ]
   },
   {
    "id": "m5-x1-021",
@@ -1022,11 +1045,11 @@
    "optionRationales": [
     "Incorrect. Restarting before kidney function is confirmed risks metformin buildup and lactic acidosis.",
     "Incorrect. Delaying a restart is closer to right, but feeling well does not show the kidneys have recovered; the lab recheck decides.",
-    "Correct. Metformin is held after contrast and restarted only after kidney function is rechecked and stable.",
+    "Correct. When metformin is held for contrast, it restarts only after kidney function is rechecked and stable.",
     "Incorrect. Fluids help flush the dye, but they do not replace confirming kidney function before restarting."
    ],
-   "rationale": "Contrast dye can stress the kidneys, and if the kidneys cannot clear metformin it can build up and cause lactic acidosis, a dangerous acid buildup. Current guidelines hold metformin at the time of the test and for 48 hours afterward, and it is not restarted until kidney function has been rechecked and is stable. Encouraging fluids is tempting because it is good after-care, but it does not prove the kidneys are working. The safe answer waits for the lab result and the provider's direction.",
-   "takeaway": "After contrast, restart metformin only after kidney function is rechecked and stable.",
+   "rationale": "Contrast dye can stress the kidneys. If the kidneys cannot clear metformin, it can build up and cause lactic acidosis, a dangerous acid buildup. This client was told to hold it. A held dose stays off for 48 hours and restarts only when repeat kidney function is stable. Encouraging fluids is tempting because it is good after-care, but it does not prove the kidneys are working. The safe answer waits for the lab result and the provider's direction.",
+   "takeaway": "When metformin is held for contrast, restart it only after kidney function is rechecked and stable.",
    "hintContent": "Think about why metformin and contrast are a dangerous combination when the kidneys are stressed.",
    "hintStrategy": "Eliminate answers in which the nurse independently changes a dose or restarts a held drug.",
    "bestAnswer": true
@@ -1189,7 +1212,7 @@
    ],
    "optionRationales": [
     "Incorrect. Vision aids have no bearing on contrast safety.",
-    "Correct. Metformin must be held around contrast because it can build up if the kidneys are stressed.",
+    "Correct. Metformin may need to be held around contrast because it can build up if the kidneys are stressed.",
     "Correct. Asthma raises the risk of a reaction to contrast dye, so it is reported along with allergy history.",
     "Incorrect. Scheduling preference does not affect the safety of the test.",
     "Correct. A past reaction to contrast dye is the strongest predictor of another reaction.",
@@ -1322,7 +1345,7 @@
     "urinary-interventions-pharm"
    ],
    "ref": "Module 5 · Elimination · Urinary Assessment, Diagnostic Tests & Labs",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
@@ -1463,7 +1486,15 @@
    "takeaway": "New confusion, constipation, or retention after starting an anticholinergic in an older adult: hold the drug, assess the bladder, and report.",
    "hintContent": "Link all three new findings to one cause.",
    "hintStrategy": "When several new problems start together, look for a single cause, often a new medication, and address that first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-interventions-pharm|Worked case: new confusion after a bladder drug",
+    "urinary-interventions-pharm|Which drugs calm or empty the bladder?"
+   ],
+   "hl": [
+    "new confusion, constipation, dry mouth, and a full bladder.",
+    "hold the next dose. Do a bladder scan."
+   ]
   },
   {
    "id": "m5-x1-039",
@@ -1525,7 +1556,15 @@
    "takeaway": "Cloudy peritoneal dialysis drainage, fever, or abdominal pain suggests infection; report it.",
    "hintContent": "Think about what normal drained fluid should look like and what the catheter puts the client at risk for.",
    "hintStrategy": "Choose the finding that points to a complication of the therapy over sensations that are part of it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-interventions-pharm|How do the two types of dialysis differ?"
+   ],
+   "hl": [
+    "Cloudy drained fluid, fever, or belly pain suggests infection; report it.",
+    "Mild fullness during the dwell is expected.",
+    "less fluid came out than went in."
+   ]
   },
   {
    "id": "m5-x1-041",
@@ -1699,7 +1738,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
-   "stem": "A 60-year-old client is started on mirabegron (Myrbetriq) for bladder spasms. Which assessment is most important for the nurse to monitor?",
+   "stem": "A 60-year-old client is started on mirabegron (Myrbetriq) for overactive bladder. Which assessment is most important for the nurse to monitor?",
    "options": [
     "Urine color",
     "Liver enzymes",
@@ -1709,15 +1748,18 @@
    "answer": 3,
    "optionRationales": [
     "Incorrect. Discolored urine is expected with phenazopyridine, not mirabegron.",
-    "Incorrect. Elevated liver and pancreatic enzymes are a caution for bethanechol.",
+    "Incorrect. Liver enzymes are not the routine check for this drug; its key warning is a rise in blood pressure.",
     "Incorrect. Eye pressure is a concern with anticholinergics such as oxybutynin.",
     "Correct. Mirabegron is a beta-3 agonist that can raise blood pressure, so BP is monitored."
    ],
-   "rationale": "Mirabegron is a urinary antispasmodic that relaxes the detrusor by acting as a beta-3 agonist. It has significant side effects, and it can notably raise blood pressure, so the nurse monitors BP. Each distractor belongs to a different urinary drug, which is exactly how these items test you. Intraocular pressure is tempting because it is a caution for another bladder-calming drug, but that concern belongs to anticholinergics.",
+   "rationale": "Mirabegron is a beta-3 agonist. It relaxes the detrusor as the bladder fills, which eases urgency and frequency. It can raise blood pressure, so the nurse checks BP regularly. Intraocular pressure is tempting because it is a caution for another bladder-calming drug, but that concern belongs to anticholinergics.",
    "takeaway": "Mirabegron (Myrbetriq) can raise blood pressure; monitor BP.",
    "hintContent": "Match the drug to its own key caution rather than one from a related drug.",
    "hintStrategy": "When distractors are cautions for other drugs in the same family, sort each one to its own drug before choosing.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "can raise BP, so check it regularly."
+   ]
   },
   {
    "id": "m5-x1-046",
@@ -1781,7 +1823,14 @@
    "takeaway": "Ask daily whether a catheter is still needed and prompt the provider to remove it when it is not.",
    "hintContent": "Consider the single most effective way to prevent catheter-associated infection.",
    "hintStrategy": "Choose the action that achieves the safe outcome within the nurse's scope of practice.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-interventions-pharm|How do you keep a catheter infection-free?"
+   ],
+   "hl": [
+    "Ask every day whether it is still needed. Remind the provider when it may not be.",
+    "Ask the provider whether the catheter is still needed. Prompt removal lowers infection risk."
+   ]
   },
   {
    "id": "m5-x1-048",
@@ -1823,7 +1872,7 @@
    "priority": false,
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Urinary Interventions, Medications & Dialysis",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -1996,7 +2045,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Urinary Interventions, Medications & Dialysis",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -2005,7 +2054,7 @@
     "The client reports an urge to void but cannot",
     "A urethral stricture that blocks urine flow",
     "A history of asthma treated with an inhaler",
-    "Liver enzymes above the normal range",
+    "A history of peptic ulcer disease",
     "A heart rate of 48 beats/min",
     "A post-void residual of 450 mL"
    ],
@@ -2019,14 +2068,17 @@
     "Incorrect. This is the expected picture of retention that the drug is meant to treat.",
     "Correct. A cholinergic is not used when something physically blocks urine flow.",
     "Correct. Bethanechol can cause bronchoconstriction and should be avoided in asthma.",
-    "Correct. Bethanechol can elevate liver and pancreatic enzymes, so existing elevations are reported.",
+    "Correct. Peptic ulcer disease is a labeled contraindication, because cholinergic drugs increase stomach acid and gut movement.",
     "Correct. Bethanechol can slow the heart rate, so a low rate before the dose is reported.",
     "Incorrect. A large residual is the reason the drug is being given."
    ],
-   "rationale": "Bethanechol is a cholinergic that boosts the signal that makes the detrusor contract, so it promotes urination. It can elevate liver and pancreatic enzymes, and its cholinergic effects include sweating, salivation, flushing, cramping, a slow heart rate, and low blood pressure. It is avoided in asthma and is not used if something physically blocks urine flow, because a contracting bladder cannot push past a blockage. The large residual is tempting to report, but it is the indication for the drug, not a contraindication.",
-   "takeaway": "Before bethanechol, report asthma, an outflow obstruction, high liver enzymes, or a slow heart rate.",
+   "rationale": "Bethanechol is a cholinergic that boosts the signal that makes the detrusor contract, so it promotes urination. Its other effects include sweating, salivation, flushing, cramping, a slow heart rate, and low blood pressure. It is avoided with asthma, a peptic ulcer, and a slow heart rate. It is not used if something physically blocks urine flow, because a contracting bladder cannot push past a blockage. The large residual is tempting to report, but it is the reason for the drug, not a contraindication.",
+   "takeaway": "Before bethanechol, report asthma, a peptic ulcer, an outflow obstruction, or a slow heart rate.",
    "hintContent": "Think about what a drug that boosts the bladder's contraction signal does elsewhere in the body.",
-   "hintStrategy": "In pre-dose SATA, separate the indication for the drug from findings that make it unsafe."
+   "hintStrategy": "In pre-dose SATA, separate the indication for the drug from findings that make it unsafe.",
+   "hl": [
+    "report asthma, a peptic ulcer, a blockage of urine flow, low BP, or a slow heart rate."
+   ]
   },
   {
    "id": "m5-x1-055",
@@ -2233,7 +2285,7 @@
     "urinary-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Take Action",
    "focus": "Pharmacology",
@@ -2264,7 +2316,7 @@
    "priority": true,
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
@@ -2363,7 +2415,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "stem": "An 80-year-old client asks, \"Why am I suddenly getting up at night to urinate when I never used to?\" The client has no burning or leaking. Which explanation by the nurse is accurate?",
+   "stem": "An 80-year-old client asks, \"Why do I get up at night to urinate now, when I never used to?\" The client has no burning or leaking. Which explanation by the nurse is accurate?",
    "options": [
     "\"Your kidneys are making much less urine than they used to.\"",
     "\"As we age, the kidneys put out more fluid and electrolytes at night.\"",
@@ -2391,7 +2443,7 @@
     "urinary-interventions-pharm"
    ],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -2636,7 +2688,7 @@
     "urinary-interventions-pharm"
    ],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -2731,7 +2783,16 @@
    "takeaway": "Post-op distention, no flatus, and absent bowel sounds suggest paralytic ileus: keep NPO and notify the provider.",
    "hintContent": "Identify which type of obstruction is likely after surgery and what adding anything by mouth would do.",
    "hintStrategy": "When the bowel has stopped moving, eliminate any option that puts more into the gut.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-physiology-alterations|Bowel obstruction: when the bowel stops",
+    "bowel-physiology-alterations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "With a paralytic ileus, they are hypoactive or absent.",
+    "Keep the client NPO as ordered and report it promptly.",
+    "when the bowel may be blocked or stopped, put nothing in and get the provider involved."
+   ]
   },
   {
    "id": "m5-x1-075",
@@ -2825,7 +2886,15 @@
    "takeaway": "Liquid stool after days without a formed stool suggests impaction; assess before giving an antidiarrheal.",
    "hintContent": "Think about what can cause liquid stool in a client who has not had a formed stool for days.",
    "hintStrategy": "When a request seems routine, check whether the history points to a different problem that the requested drug would worsen.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-physiology-alterations|Constipation: when the bowel moves too slow",
+    "bowel-physiology-alterations|Common traps"
+   ],
+   "hl": [
+    "liquid, foul-smelling stool may seep around the hard mass, with no formed stool. It looks like diarrhea, but the real problem is a blockage.",
+    "Assess for impaction before giving an antidiarrheal."
+   ]
   },
   {
    "id": "m5-x1-078",
@@ -2887,7 +2956,13 @@
    "takeaway": "A hernia that becomes firm and painful with vomiting suggests mechanical obstruction and needs immediate assessment.",
    "hintContent": "Identify the client whose bowel may be losing its blood supply.",
    "hintStrategy": "Acute and unstable comes before chronic or expected; look for the client with new, worsening symptoms.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-physiology-alterations|Bowel obstruction: when the bowel stops"
+   ],
+   "hl": [
+    "a hernia that turns firm and painful, with vomiting, may have a loop of bowel stuck in it. Blood flow can be cut off."
+   ]
   },
   {
    "id": "m5-x1-080",
@@ -2991,7 +3066,7 @@
     "bowel-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Bowel Elimination: Physiology & Alterations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
@@ -3260,7 +3335,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Bowel Elimination: Physiology & Alterations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",

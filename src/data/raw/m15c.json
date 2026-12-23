@@ -298,9 +298,9 @@
     "Correct. Consolidated (fluid- or pus-filled) lung is solid, so it percusses dull instead of resonant.",
     "Correct. Solid lung carries loud, high-pitched tracheal sounds to the periphery; bronchial sounds heard over a lung base are abnormal.",
     "Correct. Vibration travels better through solid tissue, so fremitus increases over consolidation.",
-    "Hyperresonance suggests extra air, as in a pneumothorax, not consolidation.",
-    "Fremitus decreases over air (such as a pneumothorax), not over solid, consolidated lung.",
-    "Vesicular sounds are the normal sound over air-filled peripheral lung. Over consolidation, the solid tissue carries bronchial sounds instead."
+    "Incorrect. Hyperresonance suggests extra air, as in a pneumothorax, not consolidation.",
+    "Incorrect. Fremitus decreases over air (such as a pneumothorax), not over solid, consolidated lung.",
+    "Incorrect. Vesicular sounds are the normal sound over air-filled peripheral lung. Over consolidation, the solid tissue carries bronchial sounds instead."
    ],
    "rationale": "Pneumonia fills alveoli with exudate (consolidation), turning air-filled lung into solid tissue. Solid transmits sound and vibration well, so the nurse finds dullness, increased fremitus, and bronchial sounds in the wrong place instead of the normal vesicular sounds. The opposite pattern — hyperresonance and decreased fremitus — belongs to extra air in the pleural space, as in a pneumothorax.",
    "takeaway": "Consolidation = solid: dull, increased fremitus, bronchial sounds in the periphery. Air = hyperresonant, decreased fremitus.",
@@ -369,12 +369,12 @@
     4
    ],
    "optionRationales": [
-    "A rate of 18/min is within the expected 15–20/min range for an older adult.",
+    "Incorrect. A rate of 18/min is within the expected 15–20/min range for an older adult.",
     "Correct. New restlessness is an early sign of hypoxia, especially in a client with pneumonia.",
-    "An SpO₂ of 90% is within the typical 88–92% target for a client with COPD and is unchanged from baseline.",
+    "Incorrect. An SpO₂ of 90% is within the typical 88–92% target for a client with COPD and is unchanged from baseline.",
     "Correct. Speaking only a few words at a time signals severe respiratory distress.",
     "Correct. A desaturation that does not recover with rest shows the client is not compensating and needs RN assessment.",
-    "Dry lips are a comfort issue the RN can address with a water-based lubricant on routine rounds; HR 88 is normal."
+    "Incorrect. Dry lips are a comfort issue the RN can address with a water-based lubricant on routine rounds; HR 88 is normal."
    ],
    "rationale": "The RN interprets AP data by asking whether each finding is new, worsening, or outside the expected range for that client. Age-based norms (older adults 15–20/min) and disease-specific oxygen targets (often 88–92% in COPD) make some numbers acceptable. New restlessness, few-word speech, and unresolved desaturation are signs of hypoxia that require the RN at the bedside now.",
    "takeaway": "Interpret each number against the client’s age, baseline, and prescribed target — then go first to new signs of hypoxia.",
@@ -478,9 +478,9 @@
    ],
    "optionRationales": [
     "Correct. Opioids slow breathing; checking rate, depth, and sedation before each dose detects hypoventilation early.",
-    "Lying flat worsens airway obstruction in sleep apnea.",
+    "Incorrect. Lying flat worsens airway obstruction in sleep apnea.",
     "Correct. Continuous pulse oximetry detects desaturation during sleep, when apneic pauses and opioid effects combine.",
-    "Adding another sedating drug increases the risk of respiratory depression.",
+    "Incorrect. Adding another sedating drug increases the risk of respiratory depression.",
     "Correct. Elevating the head of the bed helps keep the airway open and the lungs expanded.",
     "Correct. A rate below 10/min (bradypnea) with heavy sedation signals opioid-induced hypoventilation and rising CO₂."
    ],
@@ -516,9 +516,9 @@
    "optionRationales": [
     "Correct. Inhale through the nose for about 2 counts.",
     "Correct. Exhale slowly through pursed lips, about twice as long as inhalation.",
-    "Forceful exhalation collapses the damaged small airways and traps more air.",
-    "Pursed-lip breathing is most useful during exertion, such as walking or climbing stairs, or whenever dyspnea starts; saving it for rest misses the time air trapping is worst.",
-    "Prolonged breath-holding is not part of pursed-lip breathing and worsens air hunger.",
+    "Incorrect. Forceful exhalation collapses the damaged small airways and traps more air.",
+    "Incorrect. Pursed-lip breathing is most useful during exertion, such as walking or climbing stairs, or whenever dyspnea starts; saving it for rest misses the time air trapping is worst.",
+    "Incorrect. Prolonged breath-holding is not part of pursed-lip breathing and worsens air hunger.",
     "Correct. The gentle back-pressure keeps small airways open so trapped air can escape."
    ],
    "rationale": "Emphysema damages alveoli and the small airways lose support, so they collapse on forceful exhalation and trap air. Pursed-lip breathing — in through the nose, out slowly and gently through pursed lips for twice as long — keeps those airways open, lets trapped air out, and enhances the breathing pattern during exertion.",
@@ -650,11 +650,11 @@
     5
    ],
    "optionRationales": [
-    "An early-morning specimen is preferred when timing allows, but the first antibiotic is due now. Waiting overnight would either delay the antibiotic or force it to be given before the culture, so the nurse coaches the client to produce the specimen now.",
+    "Incorrect. An early-morning specimen is preferred when timing allows, but the first antibiotic is due now. Waiting overnight would either delay the antibiotic or force it to be given before the culture, so the nurse coaches the client to produce the specimen now.",
     "Correct. Rinsing with water reduces mouth contamination without killing the organisms.",
-    "Antiseptic mouthwash can kill organisms and alter the culture results.",
+    "Incorrect. Antiseptic mouthwash can kill organisms and alter the culture results.",
     "Correct. Deep breaths followed by a deep cough bring up sputum from the lower airways rather than saliva.",
-    "Saliva is not a sputum specimen and will not identify the organism in the lungs.",
+    "Incorrect. Saliva is not a sputum specimen and will not identify the organism in the lungs.",
     "Correct. Antibiotics given first can prevent the organism from growing in culture; the first dose should follow promptly."
    ],
    "rationale": "A useful culture needs true lower-airway sputum that has not been altered by antiseptics or antibiotics. Airway-clearance techniques (deep breathing, then a deep cough) produce the specimen, the timing (before the first antibiotic) protects the result, and pneumonia care requires that the antibiotic still be started without delay — so the nurse does not wait for an early-morning specimen when the first dose is due now.",
@@ -693,9 +693,9 @@
    "optionRationales": [
     "Correct. Sudden pleuritic pain with dyspnea after a needle entered the pleural space suggests a pneumothorax.",
     "Correct. Absent breath sounds on the procedure side suggest air in the pleural space and lung collapse.",
-    "A dry dressing with mild tenderness at the puncture site is expected.",
+    "Incorrect. A dry dressing with mild tenderness at the puncture site is expected.",
     "Correct. A sudden drop in SpO₂ shows impaired gas exchange from lung collapse.",
-    "Return of breath sounds to the base is the expected result of removing fluid.",
+    "Incorrect. Return of breath sounds to the base is the expected result of removing fluid.",
     "Correct. Asymmetric chest movement is a sign that the right lung is not expanding."
    ],
    "rationale": "Thoracentesis removes fluid from the pleural space, but the needle can let air in and break the negative pressure that holds the lung open — a pneumothorax. Its classic signs are sudden pleuritic pain, decreased or absent breath sounds, asymmetric chest movement, dyspnea, and falling SpO₂. Improved breath sounds in the base and a dry dressing show the procedure worked as intended.",
@@ -730,10 +730,10 @@
    ],
    "optionRationales": [
     "Correct. Low pH with high PaCO₂ (opposite directions) is respiratory acidosis; hypoventilation from oversedation retained CO₂.",
-    "High pH with low PaCO₂ is respiratory alkalosis from hyperventilation.",
-    "Low pH with low HCO₃⁻ (same direction) is metabolic acidosis; the low PaCO₂ is Kussmaul compensation.",
+    "Incorrect. High pH with low PaCO₂ is respiratory alkalosis from hyperventilation.",
+    "Incorrect. Low pH with low HCO₃⁻ (same direction) is metabolic acidosis; the low PaCO₂ is Kussmaul compensation.",
     "Correct. Low pH with high PaCO₂ is respiratory acidosis; the elevated HCO₃⁻ reflects chronic partial compensation. Excess oxygen in a CO₂ retainer raised the CO₂ further, causing drowsiness (CO₂ narcosis).",
-    "Low pH with low HCO₃⁻ is metabolic acidosis; the deep, rapid breathing is respiratory compensation."
+    "Incorrect. Low pH with low HCO₃⁻ is metabolic acidosis; the deep, rapid breathing is respiratory compensation."
    ],
    "rationale": "ROME: in respiratory problems, pH and PaCO₂ move in opposite directions; in metabolic problems, pH and HCO₃⁻ move in the same direction. Breathing patterns tie in: hypoventilation (oversedation) retains CO₂; hyperventilation blows it off; Kussmaul breathing is compensation for metabolic acidosis. Uncontrolled oxygen in a client with chronic CO₂ retention can push CO₂ higher and cause narcosis.",
    "takeaway": "Respiratory acidosis = pH ↓ with PaCO₂ ↑ — look for hypoventilation or CO₂ retention as the cause.",
@@ -869,9 +869,9 @@
     "Correct. An SpO₂ of 87% on the maximum nasal cannula flow shows persistent hypoxemia; a higher-concentration device may be needed.",
     "Correct. Tachypnea with accessory muscle use shows increased work of breathing.",
     "Correct. New restlessness and confusion are signs of hypoxia affecting the brain.",
-    "Speaking in full sentences indicates adequate air movement — a sign of improvement.",
-    "A falling heart rate suggests less compensatory demand — a sign of improvement.",
-    "Pink oral mucosa and warm, dry skin indicate adequate oxygenation."
+    "Incorrect. Speaking in full sentences indicates adequate air movement — a sign of improvement.",
+    "Incorrect. A falling heart rate suggests less compensatory demand — a sign of improvement.",
+    "Incorrect. Pink oral mucosa and warm, dry skin indicate adequate oxygenation."
    ],
    "rationale": "A nasal cannula tops out at about 6 L/min. Pneumonia fills alveoli with exudate, and if the client stays hypoxemic at that flow — low SpO₂, tachypnea with accessory muscles, and new confusion — the therapy is not working and the provider must escalate to a higher-concentration device or more support. Full sentences, falling HR, and pink mucosa would show a good response.",
    "takeaway": "Still hypoxic on 6 L by cannula = the device has maxed out; report and escalate.",
@@ -972,9 +972,9 @@
     5
    ],
    "optionRationales": [
-    "Nasal stuffiness (rhinitis of pregnancy) is an expected change in the upper respiratory mucosa.",
+    "Incorrect. Nasal stuffiness (rhinitis of pregnancy) is an expected change in the upper respiratory mucosa.",
     "Correct. Fever with influenza increases maternal oxygen demand and can harm the fetus.",
-    "Mild dyspnea on exertion is expected because the rising diaphragm limits lung expansion.",
+    "Incorrect. Mild dyspnea on exertion is expected because the rising diaphragm limits lung expansion.",
     "Correct. A rate of 28/min at rest is tachypnea beyond the modest increase expected in pregnancy.",
     "Correct. An SpO₂ below 95% in pregnancy needs follow-up; decreased residual capacity means the client can desaturate quickly.",
     "Correct. Fetal tachycardia can signal fetal stress from maternal fever and hypoxemia."
@@ -1046,9 +1046,9 @@
     5
    ],
    "optionRationales": [
-    "A rate of 32/min is within the expected 20–40/min range for a toddler.",
+    "Incorrect. A rate of 32/min is within the expected 20–40/min range for a toddler.",
     "Correct. Head bobbing shows accessory muscle use and increased work of breathing.",
-    "Children under 6 breathe primarily with the diaphragm; abdominal breathing is expected.",
+    "Incorrect. Children under 6 breathe primarily with the diaphragm; abdominal breathing is expected.",
     "Correct. Retractions show significant effort to move air through narrowed airways.",
     "Correct. Stridor at rest signals upper airway narrowing, which is especially dangerous in a small airway.",
     "Correct. Grunting is an effort to keep alveoli open and signals distress."
@@ -1120,8 +1120,8 @@
     "Correct. Sitting upright lowers the diaphragm and improves lung expansion.",
     "Correct. Pacing activities and monitoring activity tolerance reduce oxygen demand.",
     "Correct. Pursed-lip breathing slows exhalation and reduces air trapping.",
-    "Medication doses require a prescription; this is not an independent intervention.",
-    "The SpO₂ is already within the prescribed 88–92% target; raising the flow requires an order and risks CO₂ retention.",
+    "Incorrect. Medication doses require a prescription; this is not an independent intervention.",
+    "Incorrect. The SpO₂ is already within the prescribed 88–92% target; raising the flow requires an order and risks CO₂ retention.",
     "Correct. Assisting with ADLs is an independent intervention that saves the client’s energy for breathing."
    ],
    "rationale": "Independent interventions focus on improving gas exchange and enhancing breathing patterns: positioning, breathing techniques, pacing, and assisting with ADLs. Because the SpO₂ is within the prescribed COPD target, the oxygen is not changed; medication and oxygen changes are collaborative and need an order.",
@@ -1159,9 +1159,9 @@
    ],
    "optionRationales": [
     "Correct. New confusion below baseline is a common atypical sign of pneumonia and hypoxemia in older adults.",
-    "Kyphosis is a common age-related finding; the nurse assesses for it, but it is not new.",
+    "Incorrect. Kyphosis is a common age-related finding; the nurse assesses for it, but it is not new.",
     "Correct. Tachycardia and tachypnea are compensatory responses to infection and hypoxemia.",
-    "Inspiratory crackles at the bases that clear with coughing are common with aging.",
+    "Incorrect. Inspiratory crackles at the bases that clear with coughing are common with aging.",
     "Correct. Localized crackles that persist after coughing with diminished sounds over one lobe suggest consolidation — here, likely from aspiration.",
     "Correct. An SpO₂ of 89% indicates hypoxemia."
    ],
@@ -1272,8 +1272,8 @@
     "Correct. Oxygen is titrated to the prescribed target to correct hypoxemia.",
     "Correct. An elevated head of bed reduces reflux and aspiration and improves lung expansion.",
     "Correct. A weak cough and decreased gag reflex in older adults can require suctioning to keep the airway clear.",
-    "Nothing is given by mouth before the swallow screen, and straws increase aspiration risk.",
-    "Confusion from hypoxia and infection is treated by correcting the cause; restraints increase agitation and injury risk."
+    "Incorrect. Nothing is given by mouth before the swallow screen, and straws increase aspiration risk.",
+    "Incorrect. Confusion from hypoxia and infection is treated by correcting the cause; restraints increase agitation and injury risk."
    ],
    "rationale": "The plan links several pieces: pneumonia treatment (cultures before a prompt first antibiotic), oxygen therapy titrated to target, aspiration precautions for an older adult with GERD (HOB ≥ 30°, swallow screen before oral intake, no straws), and airway clearance for a weak cough (oropharyngeal suction as needed). Confusion improves as hypoxia and infection are treated.",
    "takeaway": "Aspiration pneumonia in an older adult: cultures → antibiotic, O₂ to target, HOB up, NPO until swallow screen, suction as needed.",
@@ -1340,9 +1340,9 @@
     4
    ],
    "optionRationales": [
-    "Return to baseline orientation shows improvement, because confusion was an atypical sign of the pneumonia.",
-    "An SpO₂ of 94% on room air shows improved gas exchange.",
-    "Normalizing HR and RR show less compensatory demand.",
+    "Incorrect. Return to baseline orientation shows improvement, because confusion was an atypical sign of the pneumonia.",
+    "Incorrect. An SpO₂ of 94% on room air shows improved gas exchange.",
+    "Incorrect. Normalizing HR and RR show less compensatory demand.",
     "Correct. Persistent localized crackles with a new fever suggest the infection is not resolving and needs to be reported.",
     "Correct. Choking on thin liquids shows ongoing aspiration risk; aspiration precautions and the swallowing plan need to be reassessed."
    ],
@@ -1351,7 +1351,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "hintContent": "Compare each current finding with the admission findings, and remember the atypical presentation of pneumonia and aspiration risk in older adults.",
-   "hintStrategy": "Label each finding as improved or not improved relative to admission, and select the ones that are not improved."
+   "hintStrategy": "Label each finding as improved or not improved relative to admission, and select the ones that are not improved.",
+   "guide": [
+    "asthma-copd-pneumonia|What happens in pneumonia?",
+    "lifespan-considerations|Older adults: what changes with age?"
+   ],
+   "hl": [
+    "Aspiration prevention (older adults, stroke, GERD): swallow screen before anything by mouth, NPO until then.",
+    "crackles and bronchial sounds over one lobe"
+   ]
   }
  ]
 }

@@ -161,7 +161,9 @@
      "body": "<p>A <b>stressor</b> is anything that threatens the body’s balance. Your course sorts stressors two ways (Everly and Lating, 2019).</p><p><b>Biogenic stressors</b> trigger the stress response directly. The person does not have to think of them as stressful. Caffeine, amphetamines, and extreme heat or cold are the course examples. A client who drinks many energy drinks can have a fast pulse and tremors even on a calm day.</p><p><b>Psychosocial stressors</b> are real or imagined events. They work only through <b>cognitive appraisal</b>, meaning how the person sees them. A ladder does not frighten everyone. For a person afraid of heights, cleaning the gutters sets off the full stress response.</p><p>Two more rules from your course matter on exams:</p>",
      "bullets": [
       "<b>Duration counts.</b> How long a client is exposed to a stressor shapes the response as much as how severe it is.",
-      "<b>Anticipation counts.</b> Expecting a stressor, such as an attack or tomorrow’s surgery, causes the same body response as facing it."
+      "<b>Anticipation counts.</b> Expecting a stressor, such as an attack or tomorrow’s surgery, causes the same body response as facing it.",
+      "<b>Fast, irregular pulse after energy drinks?</b> Put the client on a cardiac monitor and check blood pressure first. Teach about caffeine later.",
+      "<b>Anxious before surgery, with no pain or fever?</b> Ask what worries the client most before giving a drug or calling the surgeon."
      ],
      "check": {
       "q": "A client the night before surgery has a pulse of 108 and sweaty palms but no pain or fever. What is a likely cause?",
@@ -201,7 +203,11 @@
         "Long-term adaptation, grief support, meaning-focused coping"
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Losses piling up plus hopeless words,</b> such as “Everyone would be better off without me”? Ask directly about suicide before any coping plan.",
+      "<b>Caregiver strain clues:</b> rising blood pressure, headaches, stomach upset, and giving up friends. Shared duties and regular exercise are strengths."
+     ]
     },
     {
      "heading": "Sources of stress: hassles, internal, environmental",
@@ -213,8 +219,8 @@
     {
      "heading": "Diabetes distress: an internal stressor to screen",
      "keyIdea": "Burnout from daily diabetes self-care raises A1C and lowers adherence; ask about it before you assume a knowledge gap.",
-     "source": "Module 31 study guide §3, Box 31.1; ADA Standards of Care 2025 (added for the NCLEX)",
-     "body": "<p><b>Diabetes distress</b> is the negative emotional state that comes from managing diabetes every day. The checks, shots, food choices, and worry never stop. Your course links it to a <b>higher A1C</b> and <b>lower adherence</b>.</p><p>On an exam, a client whose A1C is rising may know exactly what to do. They may simply be worn out. Re-teaching the same skills will not fix that. First, ask how they feel about managing diabetes.</p><p>Diabetes distress is <b>not the same as depression</b>, though they can occur together. The American Diabetes Association’s 2025 Standards of Care call for screening for diabetes distress at least once a year. They also call for screening for depression and anxiety. Report positive screens so the team can respond.</p>",
+     "source": "Module 31 study guide §3, Box 31.1; ADA Standards of Care 2026 (added for the NCLEX)",
+     "body": "<p><b>Diabetes distress</b> is the negative emotional state that comes from managing diabetes every day. The checks, shots, food choices, and worry never stop. Your course links it to a <b>higher A1C</b> and <b>lower adherence</b>.</p><p>On an exam, a client whose A1C is rising may know exactly what to do. They may simply be worn out. Re-teaching the same skills will not fix that. First, ask how they feel about managing diabetes.</p><p>Diabetes distress is <b>not the same as depression</b>, though they can occur together. The American Diabetes Association’s 2026 Standards of Care call for screening for diabetes distress at least once a year. They also call for screening for depression and anxiety. Report positive screens so the team can respond.</p>",
      "bullets": [
       "Cues: “I’m sick of this,” “It controls my life,” skipped checks or doses, guilt about numbers.",
       "Helpful actions: listen without blame, set one small goal, link to diabetes education and support, involve family if the client agrees."
@@ -228,7 +234,8 @@
      "bullets": [
       "Give <b>anticipatory guidance</b> about routines, child behavior, and stress.",
       "Offer emotional and social support, and help parents find community resources.",
-      "Boost perceived control: small, doable plans and choices the parent makes."
+      "Boost perceived control: small, doable plans and choices the parent makes.",
+      "<b>A parent fears hurting a child?</b> First ask directly about past harm and any plan. Resources and breathing exercises come after safety."
      ],
      "example": "<p><b>North Carolina practice note:</b> under NC G.S. 7B-301, <b>any person</b> who suspects a child is abused, neglected, or dependent must report it to the county Department of Social Services. This duty belongs to you personally. Follow your agency’s process too, but it does not replace your report.</p>"
     },
@@ -276,7 +283,11 @@
      "check": {
       "q": "A client says, “I got through my divorce by joining a walking group.” Which factor is this, and how do you use it?",
       "a": "Past experience and a history of coping success, an individual strength. Ask what helped then, and build on it now."
-     }
+     },
+     "bullets": [
+      "<b>Culture:</b> ask which customs or practices would bring comfort. Do not assume from a guide or a country of origin.",
+      "<b>Cost keeps a stable client from medicine?</b> Request a social work referral. It fixes the cause of the stress."
+     ]
     },
     {
      "heading": "Maslow’s hierarchy and its caveat",
@@ -289,6 +300,9 @@
       "<b>Love and belonging.</b>",
       "<b>Self-esteem.</b>",
       "<b>Self-actualization</b> (top of the five-level pyramid)."
+     ],
+     "bullets": [
+      "<b>Physiological also covers</b> fast breathing and missed life-sustaining medicine, such as insulin. See these clients before housing, family, or esteem concerns."
      ]
     },
     {
@@ -299,7 +313,9 @@
      "bullets": [
       "<b>Irrelevant:</b> no meaningful effect.",
       "<b>Benign-positive:</b> keeps or improves well-being, like a driver’s ed class.",
-      "<b>Stressful:</b> harmful, threatening, or disturbing, like a family death. Stressful appraisals are seen as harm or loss, threat, or challenge."
+      "<b>Stressful:</b> harmful, threatening, or disturbing, like a family death. Stressful appraisals are seen as harm or loss, threat, or challenge.",
+      "<b>Support secondary appraisal:</b> ask who can help, ask what worked before, explain what recovery involves, and bring in a case manager.",
+      "<b>Healthy adaptation looks like</b> regained function, going to therapy, and seeking support. Some anger is normal. Nightly alcohol or never thinking about it is not healthy."
      ],
      "steps": [
       "<b>Secondary appraisal:</b> the person predicts how much coping is needed, how hard, and for how long, and picks a response.",
@@ -356,7 +372,12 @@
         "Seeking control; regulating emotional response"
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Minimizing can hide danger.</b> Chest tightness with exertion needs assessment and a call to the provider before the client leaves.",
+      "<b>Right after bad news,</b> do not force facts or a “bright side.” Accept the feeling, offer your presence, and ask what is hardest.",
+      "<b>Avoiding a needed test?</b> Explore the fear first. Then teach and reschedule."
+     ]
     },
     {
      "heading": "Holmes and Rahe: the stimulus-based model",
@@ -471,7 +492,7 @@
       "Your course materials say Koltko-Rivera (2006) expanded Maslow’s hierarchy to six levels. Clarification: Maslow himself described self-transcendence in his later writings; Koltko-Rivera brought this later version back to attention.",
       "Table 31.3 has some overlapping cells. For example, “seeking control” appears under both approach and meaning-focused coping. Learn each type by its purpose, not by a single cell.",
       "Your course materials say receiving government assistance went with higher perceived stress and abuse risk. Current standard: in the published study (Brown et al., 2020), aid went with higher child abuse potential, while COVID-19 stressors went with higher perceived stress. Both are links, not causes. Screen every family the same way and avoid stereotyping.",
-      "Your course materials say diabetes distress is linked to a higher A1C and lower adherence. Current standard: the ADA’s 2025 Standards of Care recommend screening for diabetes distress at least once a year.",
+      "Your course materials say diabetes distress is linked to a higher A1C and lower adherence. Current standard: the ADA’s 2026 Standards of Care recommend screening for diabetes distress at least once a year.",
       "Holmes and Rahe’s SRRS dates from 1967. Some items and point values are dated, and updated versions exist. The core idea, that life changes add up, still holds.",
       "Added for the NCLEX: Peplau role examples, suicide screening, the NC notes (G.S. 7B-301 reporting; Hope4NC), the sample item, and the Darnell case. The course says “patient”; this lesson says “client.”"
      ]

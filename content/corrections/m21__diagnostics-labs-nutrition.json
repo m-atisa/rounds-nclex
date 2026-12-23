@@ -1,0 +1,106 @@
+[
+ {
+  "lesson": "m21/diagnostics-labs-nutrition",
+  "find": "is injected just under the skin",
+  "replace": "is injected into the top layers of the skin (the dermis)",
+  "why": "Intradermal means into the dermis; under the skin is subcutaneous."
+ },
+ {
+  "lesson": "m21/diagnostics-labs-nutrition",
+  "append": {
+   "section": "How do allergy tests work?",
+   "field": "bullets",
+   "value": "<b>Before scratch or intradermal tests:</b> ask about antihistamines. They can hide a reaction, so the provider usually has the client stop them several days before."
+  },
+  "why": "High-yield preparation step missing from the lesson."
+ },
+ {
+  "lesson": "m21/diagnostics-labs-nutrition",
+  "append": {
+   "section": "Which labs predict wound healing?",
+   "field": "bullets",
+   "value": "<b>Albumin has limits.</b> It also falls with infection, inflammation, liver disease, and kidney disease. So judge nutrition by weight change and food intake too, not by albumin alone."
+  },
+  "why": "Current nutrition guidance (ASPEN) no longer treats albumin as a stand-alone nutrition marker."
+ },
+ {
+  "lesson": "m21/diagnostics-labs-nutrition",
+  "append": {
+   "section": "How do you prevent wound infection?",
+   "field": "bullets",
+   "value": "<b>Infection is clearing when</b> temperature and pulse return to normal, redness shrinks, the WBC falls toward normal, and the bed is beefy red with little clear drainage."
+  },
+  "why": "m21d-006 asks the student to judge improvement; no part taught it here."
+ },
+ {
+  "id": "m21-x3-022",
+  "set": {
+   "rationale": "Intradermal testing injects a small amount of allergen into the top layers of the skin. It is more sensitive than a scratch test, so the nurse watches for a serious reaction and keeps emergency equipment available. Throat tightness and wheezing mean the airway is involved, so the nurse stays, calls for help, and prepares emergency treatment per protocol. Measuring wheals is tempting because it is the purpose of the test, but airway always comes before the test result."
+  },
+  "why": "Intradermal means into the dermis."
+ },
+ {
+  "id": "m21-x3-043",
+  "set": {
+   "difficulty": 2,
+   "rationale": "There are three skin allergy tests. In a scratch (prick) test, allergen is placed on the skin and lightly scratched, with a wheal within about 15–20 minutes. In an intradermal test, a small amount is injected into the top layers of the skin; it is more sensitive, so the nurse keeps emergency equipment available. Patch tests tape allergens to the upper back to detect delayed contact allergy, staying on and dry for about 48 hours with a second reading days later."
+  },
+  "why": "Intradermal means into the dermis; item is recall of test facts."
+ },
+ {
+  "id": "m21d-001",
+  "set": {
+   "guide": [
+    "wound-types-classification|How do you check a treated wound?",
+    "diagnostics-labs-nutrition|Which labs predict wound healing?"
+   ],
+   "hl": [
+    "spreading redness, warmth, swelling, pus, odor, dead tissue, and fever.",
+    "high blood glucose matters too."
+   ]
+  },
+  "why": "Guide opened healing labs; the key cues are spreading infection."
+ },
+ {
+  "id": "m21d-006",
+  "set": {
+   "guide": [
+    "diagnostics-labs-nutrition|How do you prevent wound infection?",
+    "diagnostics-labs-nutrition|How does food help a wound heal?"
+   ],
+   "hl": [
+    "temperature and pulse return to normal, redness shrinks, the WBC falls toward normal, and the bed is beefy red with little clear drainage.",
+    "A working plan shows rising albumin, better intake, weight gain, and a smaller wound."
+   ]
+  },
+  "why": "Guide opened lab ranges; the item is about improvement."
+ },
+ {
+  "id": "m21a-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal value, first step, or test match; not competing priorities."
+ },
+ {
+  "id": "m21a-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal value, first step, or test match; not competing priorities."
+ },
+ {
+  "id": "m21d-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal value, first step, or test match; not competing priorities."
+ },
+ {
+  "id": "m21-x3-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One abnormal value, first step, or test match; not competing priorities."
+ }
+]

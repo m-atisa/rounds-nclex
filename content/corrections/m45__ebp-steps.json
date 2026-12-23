@@ -1,0 +1,361 @@
+[
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client before protocol:</b> if a client is unsafe, stop that step. Sit a dizzy client down, or hold fluids if they are vomiting. Then reassess and call the provider.",
+   "section": "Step 4: Apply the evidence and share findings"
+  },
+  "why": "m45-pro-046, m45-x1-068 and -073 key this; it sat only in red flags."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A screening tool supports you; it does not rank clients for you.</b> See the client with a positive screen and low blood pressure first.",
+   "section": "Step 4: Apply the evidence and share findings"
+  },
+  "why": "m45-x1-071 tests this; guide opened an unrelated part."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>No improvement?</b> First check if staff are doing each step. If a step is missed, find out why before you judge the protocol or retrain.",
+   "section": "Step 4: Apply the evidence and share findings"
+  },
+  "why": "m45-x1-066 keys this."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Just approved?</b> Prepare champions and teach staff first, then pilot, then audit.",
+   "section": "Step 4: Apply the evidence and share findings"
+  },
+  "why": "m45-x1-072 tests the order."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Main goal met, but one group got worse?</b> Look at that group first, then modify the protocol.",
+   "section": "Step 4: Apply the evidence and share findings"
+  },
+  "why": "m45-x1-070 tests this."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Do the participants match your clients?</b> A fall study in young athletes may not fit frail older adults.",
+   "section": "Step 3: Evaluate the evidence"
+  },
+  "why": "m45-x1-074 keys this; it was not taught in this lesson."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Small study, big difference, p above 0.05?</b> It may be chance. Wait for larger studies. It does not prove the treatment fails.",
+   "section": "Step 3: Evaluate the evidence"
+  },
+  "why": "m45-x1-078 keys this."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Cannot ethically assign people to a risk,</b> such as night shifts or smoking? A cohort study gives the best evidence.",
+   "section": "How strong is the evidence?"
+  },
+  "why": "m45-x1-083 keys this."
+ },
+ {
+  "lesson": "m45/ebp-steps",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client already using a red-rated product?</b> Assess the site and how often they use it. Then teach and tell the provider.",
+   "section": "How strong is the evidence?"
+  },
+  "why": "m45-x1-065 keys assess first."
+ },
+ {
+  "id": "m45-pro-046",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "if a client is unsafe, stop that step.",
+    "Sit a dizzy client down, or hold fluids if they are vomiting."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-073",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Sit a dizzy client down, or hold fluids if they are vomiting.",
+    "Then reassess and call the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-068",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "if a client is unsafe, stop that step.",
+    "Measure intended outcomes and watch for unexpected ones."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-071",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "See the client with a positive screen and low blood pressure first."
+   ]
+  },
+  "why": "Guide opened the delegation note and other unrelated parts."
+ },
+ {
+  "id": "m45-x1-066",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "If a step is missed, find out why before you judge the protocol or retrain.",
+    "is the change done the way the evidence describes?"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-072",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Prepare champions and teach staff first, then pilot, then audit."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-070",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Look at that group first, then modify the protocol.",
+    "Measure intended outcomes and watch for unexpected ones."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-074",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 3: Evaluate the evidence"
+   ],
+   "hl": [
+    "A fall study in young athletes may not fit frail older adults."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-078",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 3: Evaluate the evidence"
+   ],
+   "hl": [
+    "It may be chance. Wait for larger studies.",
+    "only means the result is unlikely to be chance."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-083",
+  "set": {
+   "guide": [
+    "ebp-steps|How strong is the evidence?",
+    "ebp-steps|The four steps, starting with the question"
+   ],
+   "hl": [
+    "A cohort study gives the best evidence.",
+    "it follows an exposed group and an unexposed group forward over time."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-065",
+  "set": {
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "Assess the site and how often they use it.",
+    "Avoid it and teach why."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-034",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "Decide: accept, reject, or modify, based on the data.",
+    "Blend the evidence with assessment findings and client preferences.",
+    "watch for unexpected ones.",
+    "Share results informally"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-033",
+  "set": {
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "Meta-analysis of 15 RCTs",
+    "Opinions of well-known experts"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-075",
+  "set": {
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "One small randomized trial",
+    "no randomization",
+    "Opinions of well-known experts"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-091",
+  "set": {
+   "guide": [
+    "ebp-steps|Step 4: Apply the evidence and share findings"
+   ],
+   "hl": [
+    "creates new, generalizable knowledge using strict controls. It also needs IRB approval.",
+    "It often uses local data and quick cycles"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-069",
+  "set": {
+   "guide": [
+    "ebp-steps|The four steps, starting with the question",
+    "ebp-steps|Step 2: Retrieve the evidence"
+   ],
+   "hl": [
+    "search databases for studies."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-165",
+  "set": {
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "not enough evidence to know if it helps or harms. Use caution and involve the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-066",
+  "set": {
+   "options[3]": "Find out why the oral-care step is being missed.",
+   "optionRationales[3]": "Correct. The audit already shows a missed step. The team learns the cause, such as time, supplies, or training, before it chooses a fix or judges the protocol."
+  },
+  "why": "The old key (\"Check whether the protocol is being carried out as designed\") asked for something the stem's audit had already shown; the rationale already says to examine why."
+ },
+ {
+  "id": "m45-pro-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught distinction."
+ },
+ {
+  "id": "m45-pro-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught definition with the same example in the lesson."
+ },
+ {
+  "id": "m45-x1-075",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Uses a taught ranking."
+ },
+ {
+  "id": "m45-x1-087",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Uses the two taught examples."
+ },
+ {
+  "id": "m45-x1-089",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Uses a taught ranking."
+ },
+ {
+  "id": "m45-x1-092",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught distinction."
+ },
+ {
+  "id": "m45-pro-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Same case is taught."
+ }
+]

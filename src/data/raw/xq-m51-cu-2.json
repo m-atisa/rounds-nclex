@@ -136,7 +136,15 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-adults-home|Adult prevention habits: Table 51.7 in action"
+   ],
+   "hl": [
+    "Herbs and supplements can interact with drugs.",
+    "Ginkgo, for example, can raise bleeding risk with warfarin.",
+    "Teach clients to ask a pharmacist or HCP before starting any supplement."
+   ]
   },
   {
    "id": "m51-ipa-005",
@@ -165,9 +173,16 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-adults-home|Adult prevention habits: Table 51.7 in action"
+   ],
+   "hl": [
+    "a clean, minor cut needs a booster if the last one was 10 or more years ago.",
+    "Td or Tdap every 10 years"
+   ]
   },
   {
    "id": "m51-ipa-006",
@@ -198,7 +213,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-adults-home|Adult prevention habits: Table 51.7 in action"
+   ],
+   "hl": [
+    "Back injury emergency: new leg numbness or weakness, numbness in the groin, or trouble passing urine.",
+    "Go to the emergency department now."
+   ]
   },
   {
    "id": "m51-ipa-007",
@@ -333,7 +355,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "injury-prevention-adults-home|Home care and a safer home",
+    "injury-prevention-adults-home|Older adults: falls, aging, and community supports"
+   ],
+   "hl": [
+    "Handrails along walls and grab bars in the bathroom",
+    "Scatter rugs removed, or nonslip padding underneath",
+    "Often-used items kept within easy reach, so no climbing",
+    "Good lighting, including night-lights",
+    "Skid-resistant shoes"
+   ]
   },
   {
    "id": "m51-ipa-011",
@@ -666,7 +699,16 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-adults-home|Older adults: falls, aging, and community supports",
+    "injury-prevention-adults-home|Home care and a safer home"
+   ],
+   "hl": [
+    "cane, walker, glasses, hearing aids in use",
+    "Good lighting, including night-lights",
+    "Water heater set at 120°F or lower to prevent scalds"
+   ]
   },
   {
    "id": "m51-ipa-021",
@@ -763,7 +805,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Management of Care",
    "bestAnswer": true
   },
@@ -830,7 +872,16 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-adults-home|Elder abuse, neglect, and exploitation",
+    "injury-prevention-adults-home|Safety plans for people with disabilities"
+   ],
+   "hl": [
+    "If a caregiver admits losing control, stay calm and ask what happened.",
+    "Check that the client is safe.",
+    "Help families find community resources and respite care"
+   ]
   },
   {
    "id": "m51-ipa-026",
@@ -1100,7 +1151,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safety and Infection Control"
   },
   {
@@ -1167,7 +1218,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "injury-prevention-adults-home|Seclusion, chemical restraint, and wrong-site surgery"
+   ],
+   "hl": [
+    "A lap tray the client cannot remove is a restraint.",
+    "First ask why the client keeps getting up: toilet, pain, thirst, or fear."
+   ]
   },
   {
    "id": "m51-ipa-036",
@@ -1341,7 +1399,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {

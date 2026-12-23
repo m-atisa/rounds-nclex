@@ -137,7 +137,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-tract-infection|CAUTI: how catheters let germs in"
+   ],
+   "hl": [
+    "Incontinence alone, convenience, and getting a sample from a client who can void are not reasons.",
+    "review need daily; use nurse-driven removal protocols"
+   ]
   },
   {
    "id": "m9-uti-005",
@@ -834,7 +841,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-tract-infection|Surgery and ureteral stent care"
+   ],
+   "hl": [
+    "If output drops, first check the tubing for kinks, then call the surgeon."
+   ]
   },
   {
    "id": "m9-uti-026",
@@ -1074,7 +1087,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "urinary-tract-infection|Common traps: look-alikes and wrong moves",
+    "urinary-tract-infection|Cystitis vs pyelonephritis: reading the signs"
+   ],
+   "hl": [
+    "CAUTI has fever, rigors, new confusion, or flank pain; bacteriuria alone is not treated"
+   ]
   },
   {
    "id": "m9-uti-033",
@@ -1240,7 +1260,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-tract-infection|Infants, children, and adolescents"
+   ],
+   "hl": [
+    "about 1 mL/kg/hour in a young child"
+   ]
   },
   {
    "id": "m9-uti-038",
@@ -1310,7 +1336,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-tract-infection|Pregnancy, postpartum, and older adults"
+   ],
+   "hl": [
+    "Regular uterine tightening during a UTI may be preterm labor, so report it first."
+   ]
   },
   {
    "id": "m9-uti-040",
@@ -1377,7 +1409,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "urinary-tract-infection|Pregnancy, postpartum, and older adults"
+   ],
+   "hl": [
+    "Only two groups are treated without symptoms: pregnant clients and clients about to have a urologic procedure that may cause bleeding."
+   ]
   },
   {
    "id": "m9-uti-042",
@@ -1410,7 +1448,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-tract-infection|Worked case: Mrs. Brock, stroke, catheter, and fever",
+    "urinary-tract-infection|CAUTI: how catheters let germs in"
+   ],
+   "hl": [
+    "UAP may give perineal care, empty and measure the bag, and keep it low. The RN assesses."
+   ]
   }
  ]
 }

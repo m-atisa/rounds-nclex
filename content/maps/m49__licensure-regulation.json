@@ -1,0 +1,85 @@
+{
+ "center": "Licensure and the student nurse",
+ "note": "State law defines nursing. The Board protects the public. Know your limits and get help first.",
+ "branches": [
+  {
+   "title": "Nurse Practice Act",
+   "link": "is set by",
+   "kind": "concept",
+   "points": [
+    "State law; every state has its own",
+    "Defines scope, licensure, and discipline",
+    "Employers may narrow scope, never widen it"
+   ]
+  },
+  {
+   "title": "Board of Nursing",
+   "link": "is enforced by",
+   "kind": "concept",
+   "points": [
+    "Protects the public, not nurses",
+    "Licenses, investigates, and disciplines",
+    "Reprimand, probation, suspension, revocation"
+   ]
+  },
+  {
+   "title": "NCSBN and credentials",
+   "link": "also involves",
+   "kind": "concept",
+   "points": [
+    "NCSBN writes the NCLEX; it never licenses",
+    "License: required by law",
+    "Certification: optional, never widens scope"
+   ]
+  },
+  {
+   "title": "Compact license",
+   "link": "crosses states by",
+   "kind": "action",
+   "points": [
+    "Must legally live in a compact state",
+    "Follow the laws where the client is",
+    "Noncompact state: get its own license"
+   ]
+  },
+  {
+   "title": "What costs a license",
+   "link": "can be lost through",
+   "kind": "danger",
+   "points": [
+    "Impairment, diversion, or false records",
+    "Working beyond scope or with a lapsed license",
+    "No-contest plea: disclose it; treated like guilty"
+   ]
+  },
+  {
+   "title": "Student role",
+   "link": "holds students to",
+   "kind": "teach",
+   "points": [
+    "Same standard as a licensed nurse",
+    "Prepare: condition, medicines, policies",
+    "New skill: get help before starting",
+    "Instructor away: the staff nurse does it"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 4,
+   "label": "the Board investigates and gives a chance to respond"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "each state keeps its own practice law"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "scope limits apply to students too"
+  }
+ ],
+ "nclex": "Choose the action that stays within scope and gets qualified help now. No order, policy, or certificate can widen legal scope."
+}

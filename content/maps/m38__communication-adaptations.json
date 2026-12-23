@@ -1,0 +1,90 @@
+{
+ "center": "Adapting communication to the client",
+ "note": "Find the real barrier, fix access, and keep the client’s own voice.",
+ "branches": [
+  {
+   "title": "Find the barrier",
+   "link": "begins by asking",
+   "kind": "test",
+   "points": [
+    "Hearing, vision, language, or thinking?",
+    "Test understanding and speaking separately",
+    "Hearing aids in, glasses on, noise down",
+    "Treat pain before teaching"
+   ]
+  },
+  {
+   "title": "Aphasia types",
+   "link": "may be caused by",
+   "kind": "concept",
+   "points": [
+    "Expressive: understands, cannot get words out",
+    "Receptive: words flow, meaning is lost",
+    "Yes-or-no questions, pictures, time",
+    "Do not finish their sentences"
+   ]
+  },
+  {
+   "title": "Match the age",
+   "link": "changes with",
+   "kind": "concept",
+   "points": [
+    "Infant: turning away means pause",
+    "Toddler: one step, show on a toy",
+    "School-age: honest words, handle supplies",
+    "Teen: private time, limits of confidentiality"
+   ]
+  },
+  {
+   "title": "Interpreters and aids",
+   "link": "is supported by",
+   "kind": "action",
+   "points": [
+    "Qualified interpreter, never a child",
+    "Speak to the client, short segments",
+    "Deaf client: ask preference, ASL interpreter",
+    "Goal met when the aid is truly used"
+   ]
+  },
+  {
+   "title": "Respect older adults",
+   "link": "is kept respectful by",
+   "kind": "teach",
+   "points": [
+    "Preferred name; no “sweetie”",
+    "Face the client, low normal pitch",
+    "Do not shout",
+    "Talk to the client, not only family"
+   ]
+  },
+  {
+   "title": "New change: emergency",
+   "link": "is an emergency when",
+   "kind": "danger",
+   "points": [
+    "Sudden aphasia or garbled speech",
+    "New arm weakness or facial droop",
+    "Call stroke alert or rapid response",
+    "Partner present? Screen for violence alone"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "old aphasia: adapt; new aphasia: call for help"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "the barrier decides which aid fits"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "speak to the client directly every time"
+  }
+ ],
+ "nclex": "Ask “Is this new?” first. If it is new, get urgent help. If not, fix access and wait."
+}

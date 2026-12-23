@@ -142,7 +142,7 @@
      "heading": "Pounds to kilograms",
      "keyIdea": "Divide pounds by 2.2 to get kilograms, and carry the full number until the final answer unless the question says to round the weight.",
      "source": "Standard conversion factors used in Rounds questions (metric, household, weight)",
-     "body": "<p>Many drugs are dosed by weight in kilograms. Scales and clients often give weight in pounds. A kilogram is heavier than a pound, so the kg number is always smaller. Divide pounds by 2.2.</p><p>To go the other way, multiply kg by 2.2. A client who weighs 68 kg weighs 149.6 lb.</p><p>Rounding the weight too early can shift the final dose. Keep the full number in your calculator. Round the weight only when the question tells you to, such as “round the weight to the nearest tenth.” If it does, round the weight, then use that rounded weight in the rest of the problem.</p>",
+     "body": "<p>Many drugs are dosed by weight in kilograms. Scales and clients often give weight in pounds. A kilogram is heavier than a pound, so the kg number is always smaller. Divide pounds by 2.2. For a newborn, change ounces to pounds first: 16 oz of weight = 1 lb.</p><p>To go the other way, multiply kg by 2.2. A client who weighs 68 kg weighs 149.6 lb.</p><p>Rounding the weight too early can shift the final dose. Keep the full number in your calculator. Round the weight only when the question tells you to, such as “round the weight to the nearest tenth.” If it does, round the weight, then use that rounded weight in the rest of the problem.</p>",
      "example": "<p><b>Problem:</b> A child weighs 45 lb. What is the weight in kg, rounded to the tenth?</p><p>45 ÷ 2.2 = 20.4545…<br>Look at the hundredths digit: 5. Five or more rounds up.<br><b>Answer:</b> 20.5 kg.</p><p><b>Quick check:</b> the kg number should be a bit less than half the pounds. Half of 45 is 22.5, so 20.5 makes sense.</p>",
      "check": {
       "q": "A client weighs 33 lb. What is the weight in kg?",
@@ -153,7 +153,7 @@
      "heading": "Household measures and intake and output",
      "keyIdea": "Turn every spoon, ounce, and cup into mL, then add; I&O is always recorded in mL.",
      "source": "Standard nursing documentation practice (24-hour clock, intake and output)",
-     "body": "<p>Clients and families think in cups, ounces, and spoons. Your chart uses mL. Convert each item first, then add.</p><p>Intake counts anything that is liquid at room temperature. That includes water, coffee, juice, milk, broth, gelatin, ice pops, and ice cream. It also includes IV fluids, piggybacks, and tube feedings. Ice chips count as about half their volume as water.</p><p>Output counts urine, emesis, liquid stool, drain output, and suction. Compare the two totals. Intake much higher than output may mean fluid retention. Output much higher than intake may mean fluid loss. Adults should make at least 30 mL of urine per hour.</p>",
+     "body": "<p>Clients and families think in cups, ounces, and spoons. Your chart uses mL. Convert each item first, then add.</p><p>Intake counts anything that is liquid at room temperature. That includes water, coffee, juice, milk, broth, gelatin, ice pops, and ice cream. It also includes IV fluids, piggybacks, and tube feedings. Ice chips count as about half their volume as water.</p><p>Output counts urine, emesis, liquid stool, drain output, and suction. Compare the two totals. Intake much higher than output may mean fluid retention. Output much higher than intake may mean fluid loss. Adults should make at least 30 mL of urine per hour. By weight, that is about 0.5 mL/kg/hr: divide the mL by the hours, then by the kg.</p>",
      "example": "<p><b>Problem:</b> Over 8 hours a client drinks 8 oz of coffee, 6 oz of juice, and 360 mL of water. She voids 350 mL and 400 mL. Find intake and output.</p><p>Coffee: 8 × 30 = 240 mL<br>Juice: 6 × 30 = 180 mL<br>Water: 360 mL<br><b>Intake:</b> 240 + 180 + 360 = 780 mL<br><b>Output:</b> 350 + 400 = 750 mL</p><p>Intake is 30 mL more than output. That is close to balanced.</p>"
     },
     {
@@ -488,7 +488,7 @@
       "Read the label: strength per tablet or per volume.",
       "Check that the units match. If not, convert first.",
       "Set up (D ÷ H) × Q and solve.",
-      "Ask: does this make sense?"
+      "Ask: does this make sense? Reread whether the question wants one dose or the day’s total. For the day, multiply one dose by the doses per day."
      ],
      "example": "<p><b>Order:</b> furosemide 40 mg PO daily. <b>On hand:</b> furosemide 20 mg tablets.</p><p><b>Desired over have:</b> (40 mg ÷ 20 mg) × 1 tablet = 2 tablets.</p><p><b>Dimensional analysis:</b> 40 mg × (1 tablet ÷ 20 mg) = 2 tablets. The mg cancels, leaving tablets.</p><p><b>Sense check:</b> the order is twice the tablet strength, so 2 tablets fits.</p>"
     },
@@ -526,7 +526,7 @@
      "heading": "Oral liquids labeled in mg per 5 mL",
      "keyIdea": "For liquids, the quantity is the volume on the label, so the answer comes out in mL, not tablets.",
      "source": "Standard dosage-calculation method (desired-over-have / dimensional analysis)",
-     "body": "<p>Liquid labels give the strength in a volume, such as amoxicillin 250 mg/5 mL. That means every 5 mL holds 250 mg. In the formula, Have is 250 mg and Quantity is 5 mL.</p><p>Be careful: the same drug can come in more than one strength. Amoxicillin comes as 250 mg/5 mL and 400 mg/5 mL. Using the wrong bottle changes the volume. Always read the label in your hand, not the one in your memory.</p><p>Round the answer the way the question asks. With no rule given, round volumes over 1 mL to the tenth.</p>",
+     "body": "<p>Liquid labels give the strength in a volume, such as amoxicillin 250 mg/5 mL. That means every 5 mL holds 250 mg. In the formula, Have is 250 mg and Quantity is 5 mL. If the label reads per 1 mL, such as 100 mg/mL, Quantity is 1 mL.</p><p>Be careful: the same drug can come in more than one strength. Amoxicillin comes as 250 mg/5 mL and 400 mg/5 mL. Using the wrong bottle changes the volume. Always read the label in your hand, not the one in your memory.</p><p>Round the answer the way the question asks. With no rule given, round volumes over 1 mL to the tenth.</p>",
      "example": "<p><b>Order:</b> amoxicillin 500 mg PO. <b>On hand:</b> amoxicillin 250 mg/5 mL.<br>(500 ÷ 250) × 5 mL = 10 mL.</p><p><b>Order:</b> amoxicillin 300 mg PO. <b>On hand:</b> amoxicillin 400 mg/5 mL.<br>(300 ÷ 400) × 5 mL = 3.75 mL. Over 1 mL, so round to the tenth: 3.8 mL.</p><p><b>Dimensional analysis:</b> 300 mg × (5 mL ÷ 400 mg) = 3.75 mL, rounded to 3.8 mL.</p>",
      "check": {
       "q": "Order: 75 mg. On hand: 25 mg/5 mL. How many mL?",
@@ -537,7 +537,7 @@
      "heading": "Measuring liquids: oral syringes, not spoons",
      "keyIdea": "Use an oral syringe or a marked medicine cup; kitchen spoons vary in size and cause dosing errors, especially in children.",
      "source": "Standard pediatric dosing references (safe dose range)",
-     "body": "<p>A kitchen teaspoon can hold far more or less than 5 mL. For a child, that difference matters. Teach families to use the oral syringe or dosing cup that comes with the drug. Doses should be written in mL, not teaspoons.</p><p>Use an oral syringe for any dose under 5 mL or any odd volume like 4.7 mL. Medicine cups are hard to read below 5 mL. Oral syringes do not fit IV ports, so they help prevent giving an oral drug into a vein.</p><p>Shake suspensions well. Give a small amount at a time into the side of a child’s cheek.</p>",
+     "body": "<p>A kitchen teaspoon can hold far more or less than 5 mL. For a child, that difference matters. Teach families to use the oral syringe or dosing cup that comes with the drug. Doses should be written in mL, not teaspoons.</p><p>Use an oral syringe for any dose under 5 mL or any odd volume like 4.7 mL. Medicine cups are hard to read below 5 mL. Oral syringes do not fit IV ports, so they help prevent giving an oral drug into a vein. Concentrated oral morphine (20 mg/mL) is high-alert. A mix-up of mg and mL can kill, so double-check the strength.</p><p>Shake suspensions well. Give a small amount at a time into the side of a child’s cheek. Do not mix the dose into a full bottle, because the baby may not finish it. Give every antibiotic dose, even after the fever is gone.</p>",
      "example": "<p><b>Order:</b> acetaminophen 150 mg PO every 6 hours PRN fever, for a child who weighs 22 lb. <b>On hand:</b> acetaminophen 160 mg/5 mL. A common safe range is 10 to 15 mg/kg per dose.</p><p><b>Weight:</b> 22 ÷ 2.2 = 10 kg.<br><b>Safe range:</b> 10 × 10 = 100 mg to 10 × 15 = 150 mg per dose. The ordered 150 mg is within range.<br><b>Volume:</b> (150 ÷ 160) × 5 mL = 4.6875 mL. Round to the tenth: 4.7 mL.</p><p>Draw up 4.7 mL in an oral syringe.</p>"
     },
     {
@@ -758,7 +758,7 @@
      "heading": "Calculating mL from a vial",
      "keyIdea": "When the label reads per mL, divide the ordered dose by the strength per mL; the answer is the mL to draw up.",
      "source": "Standard dosage-calculation method (desired-over-have / dimensional analysis)",
-     "body": "<p>Injectable labels give the strength per mL. Morphine may be 4 mg/mL or 10 mg/mL. Ketorolac is often 30 mg/mL. In the formula, Have is the amount per mL and Quantity is 1 mL.</p><p>The same drug can come in several strengths. Morphine 4 mg/mL and 10 mg/mL may sit side by side. Read the vial in your hand, then do the math from that label.</p><p>Opioids are high-alert drugs. Check the dose, the client’s pain and sedation level, and the respiratory rate before you give one. Many facilities require a second nurse to check.</p>",
+     "body": "<p>Injectable labels give the strength per mL. Morphine may be 4 mg/mL or 10 mg/mL. Ketorolac is often 30 mg/mL. In the formula, Have is the amount per mL and Quantity is 1 mL. If the label reads 125 mg/2 mL, Have is 125 mg and Quantity is 2 mL.</p><p>The same drug can come in several strengths. Morphine 4 mg/mL and 10 mg/mL may sit side by side. Read the vial in your hand, then do the math from that label. Epinephrine 1 mg/mL is for IM use. The IV push strength is ten times weaker (0.1 mg/mL).</p><p>Opioids are high-alert drugs. Check the dose, the client’s pain and sedation level, and the respiratory rate before you give one. Many facilities require a second nurse to check.</p>",
      "example": "<p><b>Order:</b> morphine 4 mg IV now. <b>On hand:</b> morphine 10 mg/mL.<br>(4 ÷ 10) × 1 mL = 0.4 mL.<br><b>Dimensional analysis:</b> 4 mg × (1 mL ÷ 10 mg) = 0.4 mL.</p><p><b>Order:</b> ketorolac 15 mg IV. <b>On hand:</b> ketorolac 30 mg/mL.<br>(15 ÷ 30) × 1 mL = 0.5 mL.</p><p><b>Order:</b> furosemide 30 mg IV. <b>On hand:</b> furosemide 10 mg/mL.<br>(30 ÷ 10) × 1 mL = 3 mL.</p>"
     },
     {
@@ -824,7 +824,9 @@
      "bullets": [
       "Rapid-acting insulin (lispro, aspart) is given when the meal is in front of the client, usually within 15 minutes of eating.",
       "Regular insulin IV is mixed by pharmacy, often 100 units/100 mL (1 unit/mL). That is an IV topic covered later.",
-      "Concentrated insulins, such as U-500, need special pens or syringes. Never convert them by hand on a U-100 syringe."
+      "Concentrated insulins, such as U-500, need special pens or syringes. Never convert them by hand on a U-100 syringe.",
+      "Mixing regular (clear) and NPH (cloudy): put air in the NPH vial, then air in the regular vial. Draw up regular first, then NPH. Roll NPH gently; never shake it.",
+      "The syringe should read the total of both doses: 10 units of regular plus 20 units of NPH reads 30 units."
      ]
     },
     {
@@ -993,7 +995,8 @@
     "A heparin vial strength that does not match what you expected. Stop and recheck.",
     "A client with a respiratory rate under 12 or who is hard to wake before an opioid dose. Hold and report.",
     "A ceftriaxone vial mixed with lidocaine headed for an IV line.",
-    "A low blood glucose (under 70 mg/dL) before a mealtime insulin dose. Hold and treat."
+    "A low blood glucose (under 70 mg/dL) before a mealtime insulin dose. Hold and treat.",
+    "An order for potassium chloride by IV push or IM. Never give it. Hold it and call the prescriber."
    ],
    "checks": [
     {

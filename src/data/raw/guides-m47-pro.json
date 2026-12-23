@@ -172,7 +172,14 @@
        ]
       ]
      },
-     "example": "A float nurse hears, “Our unit lets aides adjust oxygen.” Policy alone is not enough. The task must be on the aide’s approved list, competency must be documented, and the RN must judge it safe. Titrating oxygen to a goal takes nursing judgment, so the nurse does it and asks for a policy review."
+     "example": "A float nurse hears, “Our unit lets aides adjust oxygen.” Policy alone is not enough. The task must be on the aide’s approved list, competency must be documented, and the RN must judge it safe. Titrating oxygen to a goal takes nursing judgment, so the nurse does it and asks for a policy review.",
+     "bullets": [
+      [
+       "<b>Before you delegate:</b> the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise. New confusion or falling oxygen means you assess the client yourself.",
+       "<b>Reportable disease, such as measles:</b> the law requires a report to the health department. The client’s consent is not needed. Share only what the law requires.",
+       "<b>“Give whatever dose you think”:</b> choosing a dose is prescribing. Get the drug, dose, route, and frequency, then read it back."
+      ]
+     ]
     },
     {
      "heading": "What makes a policy proposal strong?",
@@ -183,7 +190,8 @@
       "<b>Target population:</b> Who benefits? Is the group large or small? Is it underserved and economically disadvantaged?",
       "<b>Cost versus benefit:</b> What will it cost to put in place? Do the benefits outweigh that cost?",
       "<b>Stakeholders:</b> Who are they? Do they support it? If not, what issues are in question?",
-      "<b>Scientific evidence:</b> Is there a body of evidence that the policy works? Have similar models succeeded?"
+      "<b>Scientific evidence:</b> Is there a body of evidence that the policy works? Have similar models succeeded?",
+      "<b>Teach naloxone users:</b> call 911, give naloxone, and stay. It can wear off before the opioid does. Naloxone nasal spray is also sold over the counter."
      ],
      "example": "One nurse tells a county board, “This is unfair.” Another says, “It affects 4,000 uninsured children, costs less than the ER visits it prevents, has school nurse support, and worked in two nearby states.” The second answers all four questions.",
      "analogy": "Evidence without values is a car with no driver. Values without evidence is a driver with no car."
@@ -246,7 +254,11 @@
       "Facility policies and procedures",
       "Staffing policies",
       "Public health policies (immunization, disease reporting, smoking bans)",
-      "Access to care, plus nursing education, workforce development, and research"
+      "Access to care, plus nursing education, workforce development, and research",
+      [
+       "<b>After a PDSA test:</b> study why it worked or failed. If staff could not carry it out, adapt the process and test again.",
+       "<b>When a policy limits a client:</b> state the rule, then meet the need. Example: no smoking on campus, but ask about nicotine replacement."
+      ]
      ],
      "check": {
       "q": "An RN finds her license expired at midnight. She has five clients. What first?",
@@ -390,7 +402,11 @@
       "The RN may delegate tasks, not the nursing process or judgment. NCBON has a Decision Tree for Delegation to UAP and a scope decision tree.",
       "NC is a <b>Nurse Licensure Compact</b> state. A nurse with a multistate license must follow the practice laws of the state where the client is.",
       "Box 47.1’s naloxone standing order (2018) is an NC policy.",
-      "<b>Good Samaritan law (G.S. 90-21.14)</b>: protects unpaid emergency care unless gross negligence, wanton conduct, or intentional wrongdoing. It does not cover paid employment."
+      "<b>Good Samaritan law (G.S. 90-21.14)</b>: protects unpaid emergency care unless gross negligence, wanton conduct, or intentional wrongdoing. It does not cover paid employment.",
+      [
+       "<b>Nurse Aide I and Nurse Aide II</b> have separate task lists. Sterile dressing changes are on the Nurse Aide II list, not the Nurse Aide I list.",
+       "<b>LPN assignment:</b> stable clients with predictable outcomes. The LPN reinforces teaching the RN started. New admissions, first teaching, and unstable clients stay with the RN."
+      ]
      ]
     },
     {
@@ -620,7 +636,13 @@
      "check": {
       "q": "A client asks where to report a serious reaction to a new drug. Which agency program applies?",
       "a": "The FDA’s MedWatch program. The nurse also follows facility reporting steps."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Sick client first, agency second.</b> Treat low blood pressure or bleeding before you call any agency.",
+       "<b>“Everyone would be better off without me”:</b> ask directly about suicide and a plan. Then share 988."
+      ]
+     ]
     },
     {
      "heading": "What do state and local agencies do?",
@@ -635,7 +657,11 @@
       "State OEMS: set training and certification standards for EMS staff, accredit training programs, oversee trauma systems, and license medical transport",
       "County: sanitation, retail food safety, waste disposal, child care sanitation",
       "County: injury and disease prevention, like smoke detectors, bike helmets, infant car seats, and lead poisoning prevention",
-      "City: free clinics, sexual health and HIV/AIDS testing, TB clinics, dental clinics; enforce citywide health codes"
+      "City: free clinics, sexual health and HIV/AIDS testing, TB clinics, dental clinics; enforce citywide health codes",
+      [
+       "<b>Minors and sexual health:</b> a minor can consent to testing and treatment for a sexually transmitted infection. City clinics offer confidential care.",
+       "<b>Emergency at a routine visit:</b> pregnancy with severe headache, seeing spots, and blood pressure of 160/110 or higher needs obstetric care now. The WIC visit waits."
+      ]
      ],
      "table": {
       "caption": "Match the need to the level",
@@ -705,7 +731,10 @@
      "check": {
       "q": "A nurse joins a privately funded relief charity after an earthquake abroad. What type of group is it?",
       "a": "An NGO (PVO), because no government controls it. Do not let size or fame decide; WHO is famous but governmental."
-     }
+     },
+     "bullets": [
+      "<b>Update:</b> in July 2025, USAID’s foreign aid work moved to the U.S. State Department. Course exams may still use USAID as the bilateral example."
+     ]
     },
     {
      "heading": "Licensure vs. accreditation: what is the difference?",
@@ -765,7 +794,13 @@
       "Use medications and alarms safely",
       "Prevent infection, including CAUTI",
       "Identify suicide risk",
-      "Prevent surgical mistakes (Universal Protocol)"
+      "Prevent surgical mistakes (Universal Protocol)",
+      [
+       "<b>Error in progress:</b> stop the drug or infusion, then assess the client. Reports to the facility, the FDA, or anyone else come later.",
+       "<b>Critical result by phone:</b> write it down, read it back with two identifiers, and call the provider.",
+       "<b>Two identifiers:</b> use name, birth date, or record number. Never use a room number or a yes-or-no question.",
+       "<b>Report near misses and falls now,</b> even with no harm and even before a survey. If told to wait, file the report and tell the manager."
+      ]
      ],
      "example": "Clinical Example B in brief: Darren Langdon, RN, updates his unit’s outdated CAUTI policy using current research. See the CAUTI worked case for the full reasoning.",
      "check": {
@@ -919,7 +954,11 @@
       "NCBON uses a <b>Just Culture</b> Complaint Evaluation Tool: human error vs. at-risk vs. reckless behavior.",
       "Conduct issues (diversion, impairment, fraud, boundary or sexual misconduct, confidentiality breaches) go to the Board, not just the employer. NCBON has alternative-to-discipline programs for substance use.",
       "<b>G.S. 7B-301:</b> NC is a universal reporting state. Anyone who suspects a juvenile (under 18) is abused, neglected, or dependent must report to county DSS. Report suspicion; do not wait for proof. Good-faith reporters are immune; knowingly failing to report is a crime.",
-      "<b>G.S. 108A-102:</b> anyone with reasonable cause to believe a disabled adult needs protective services must report to county DSS."
+      "<b>G.S. 108A-102:</b> anyone with reasonable cause to believe a disabled adult needs protective services must report to county DSS.",
+      [
+       "<b>Impaired coworker:</b> stop them from giving care and tell the charge nurse at once. The Board report follows.",
+       "<b>Just Culture response:</b> console after human error and fix the system. Coach at-risk behavior. Discipline reckless behavior. Judge the behavior, not the outcome."
+      ]
      ]
     },
     {
@@ -1170,7 +1209,13 @@
      "check": {
       "q": "A client going home after pneumonia was laid off; his coverage ends this month. He needs an inhaler. What should the nurse do?",
       "a": "Treat the lapse as a safety risk. Refer him today to review COBRA, a Marketplace special enrollment, or Medicaid, and confirm he can get the inhaler."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Hidden cost signs:</b> leftover pills past the refill date, tablets cut to last longer, or choosing between food and medicine.",
+       "<b>“I make my pills last”:</b> first ask which medicines changed and how each one is taken. Then call the prescriber."
+      ]
+     ]
     },
     {
      "heading": "What does Medicare cover, and what not?",
@@ -1260,12 +1305,7 @@
        [
         "VA",
         "Eligible veterans",
-        "Veterans Affairs"
-       ],
-       [
-        "VA",
-        "Eligible veterans",
-        "Veterans Administration (now Department of Veterans Affairs)"
+        "Department of Veterans Affairs"
        ],
        [
         "FEHB",
@@ -1360,6 +1400,15 @@
       "A delays care. C is unsafe driving and delay. D is the wrong level of care.",
       "The answer is B: call 911; emergencies are covered without a referral.",
       "Strategy: safety first, coverage questions later."
+     ],
+     "bullets": [
+      [
+       "<b>Treat first, money second.</b> Low glucose: 15 g of fast sugar if the client can swallow. Low oxygen: the ordered inhaled treatment.",
+       "<b>Fast, deep breathing with fruity breath after cutting insulin:</b> this is an emergency.",
+       "<b>Very high blood pressure:</b> check for headache, chest pain, vision change, or weakness. If any is present, tell the provider at once.",
+       "<b>Pregnant with high blood pressure and headache:</b> check for vision change, upper belly pain, and swelling. Notify the provider before any referral.",
+       "<b>Which client first?</b> The one who has no blood thinner comes before clients with paperwork questions."
+      ]
      ]
     },
     {
@@ -1389,7 +1438,8 @@
       "<b>G.S. 90-21.5:</b> a minor may consent to care for STIs and other reportable diseases, pregnancy (not sterilization or abortion), substance or alcohol abuse, and emotional disturbance.",
       "Emancipated minors may consent. The age of majority is 18.",
       "Insurance statements sent to a parent could reveal a teen’s confidential visit. Coordinate with billing or free public health clinics.",
-      "Suspected child abuse or neglect: report to county DSS (G.S. 7B-301). A disabled adult needing protection: report to county DSS (G.S. 108A-102)."
+      "Suspected child abuse or neglect: report to county DSS (G.S. 7B-301). A disabled adult needing protection: report to county DSS (G.S. 108A-102).",
+      "<b>Update:</b> North Carolina expanded Medicaid to more low-income adults in December 2023. Its CHIP program, NC Health Choice, moved into Medicaid in April 2023."
      ]
     },
     {

@@ -195,7 +195,7 @@ export function DosagePage() {
           </div>
           <p className="faint small">
             {pool.length} question{pool.length === 1 ? '' : 's'} in {label.toLowerCase() === 'everything' ? 'all skill sets' : label}
-            {pool.length && pool.length < count ? ` — you’ll get all ${pool.length}` : ''}.
+            {pool.length && pool.length < count ? `, so you’ll get all ${pool.length}` : ''}.
           </p>
           {mode === 'exam' && (
             <div className="stack dose-exam-opts">

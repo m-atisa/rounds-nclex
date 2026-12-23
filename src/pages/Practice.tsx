@@ -83,7 +83,7 @@ export function PracticeBuilder() {
       <Link to="/dosage" className="card dose-banner">
         <Icon name="beaker" />
         <span>
-          <b>Dosage calculation</b> — practice weight-based, IV, or any mix of fill-in math problems.
+          <b>Dosage calculation</b>: practice weight-based, IV, or any mix of fill-in math problems.
         </span>
         <Icon name="chevronRight" />
       </Link>
@@ -154,7 +154,7 @@ export function PracticeBuilder() {
           </section>
 
           <details className="more-options" open={f.focus.length + f.cjmm.length + f.types.length + f.difficulty.length > 0 || f.pool !== 'smart'}>
-            <summary>More options <span className="faint">— skill, clinical-judgment step, format, difficulty, which questions</span></summary>
+            <summary>More options <span className="faint">Skill, clinical-judgment step, format, difficulty, which questions</span></summary>
             <div className="more-body">
           <section className="opt-group">
             <h3>Nursing skill</h3>
@@ -246,7 +246,7 @@ export function PracticeBuilder() {
               </button>
             ))}
           </div>
-          <p className="faint small">{matches.length} question{matches.length === 1 ? '' : 's'} match your choices{matches.length && matches.length < count ? ` — you’ll get all ${matches.length}` : ''}.</p>
+          <p className="faint small">{matches.length} question{matches.length === 1 ? '' : 's'} match your choices{matches.length && matches.length < count ? `, so you’ll get all ${matches.length}` : ''}.</p>
           {activeFilterCount > 0 && (
             <button
               className="btn btn-ghost btn-sm"

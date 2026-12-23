@@ -1,0 +1,85 @@
+{
+ "center": "Advance directives",
+ "note": "If the client can decide, ask the client. The paper speaks only when the client cannot.",
+ "branches": [
+  {
+   "title": "What it is",
+   "link": "is defined as",
+   "kind": "concept",
+   "points": [
+    "Legal paper stating care wishes ahead of time",
+    "Used only when the client cannot decide",
+    "Client may change it any time, even before a procedure"
+   ]
+  },
+  {
+   "title": "Two main types",
+   "link": "comes in two forms:",
+   "kind": "concept",
+   "points": [
+    "Living will says what treatments are wanted",
+    "Health care power of attorney says who decides",
+    "Five Wishes: plain words, comfort, messages to family"
+   ]
+  },
+  {
+   "title": "Who decides?",
+   "link": "names a decider:",
+   "kind": "concept",
+   "points": [
+    "Client first, then guardian or named agent",
+    "No agent, usual order: spouse, adult children, parents, siblings; state law decides",
+    "Agent follows the client’s wishes, not their own"
+   ]
+  },
+  {
+   "title": "Nurse’s role",
+   "link": "is supported by",
+   "kind": "action",
+   "points": [
+    "Ask at admission; get copies on the chart",
+    "Never require one; same care either way",
+    "Check understanding of life support",
+    "Report when orders do not match wishes"
+   ]
+  },
+  {
+   "title": "Wishes or orders?",
+   "link": "is not the same as",
+   "kind": "danger",
+   "points": [
+    "DNR is a provider order; it covers only CPR",
+    "DNI is separate: covers the breathing tube",
+    "No order in hand: continue CPR, tell provider"
+   ]
+  },
+  {
+   "title": "Teach the family",
+   "link": "needs clear teaching:",
+   "kind": "teach",
+   "points": [
+    "DNR does not mean \"do not treat\"",
+    "Pain medicine, oxygen, antibiotics can continue",
+    "Portable order form: keep where responders see it"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 4,
+   "label": "a living will needs a matching provider order"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "the nurse makes sure the team knows the agent"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "families often confuse no CPR with no care"
+  }
+ ],
+ "nclex": "Client able to decide? Their words win. If not, follow the written wishes and named agent, and call the provider about any mismatch."
+}

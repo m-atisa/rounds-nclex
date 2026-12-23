@@ -1,0 +1,174 @@
+[
+ {
+  "lesson": "m16/promotion-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>No chest pain does not prove the heart is safe.</b> Silent ischemia is low blood flow without pain. It is common in clients with diabetes because nerve damage hides pain. Teach them to report new tiredness or shortness of breath and to keep screening visits.",
+   "section": "Which screenings find problems early?"
+  },
+  "why": "Course-test item 225 tests silent ischemia; not taught."
+ },
+ {
+  "lesson": "m16/promotion-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Pills do not replace habits.</b> A client who starts a statin or BP medicine still needs the diet and daily activity.",
+   "section": "Which lifestyle changes protect blood flow?"
+  },
+  "why": "Course-test item 005 tests this."
+ },
+ {
+  "lesson": "m16/promotion-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Needs an order or referral:</b> medicines, surgery, and cardiac rehab. <b>Nurse can start alone:</b> teaching, ankle pumps, intake and output, emotional support, and CPR.",
+   "section": "What does the whole team provide?"
+  },
+  "why": "Item 017 sorts independent from collaborative care."
+ },
+ {
+  "lesson": "m16/promotion-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Report urine under 30 mL/hr.</b> It can mean the kidneys are not getting enough blood.",
+   "section": "Monitoring, devices, and delegation"
+  },
+  "why": "Items 004 and d-004 need the number."
+ },
+ {
+  "lesson": "m16/promotion-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Too much fluid removed:</b> BP drops with dizziness on standing, and creatinine rises. Report both.",
+   "section": "Monitoring, devices, and delegation"
+  },
+  "why": "Item d-006 needs this."
+ },
+ {
+  "lesson": "m16/promotion-interventions",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Heart failure with swelling:</b> give the prescribed diuretic even with a fast pulse, spread the fluid allowance over the day, and offer mouth care. Avoid salty broth and raising the legs above the heart.",
+   "section": "Monitoring, devices, and delegation"
+  },
+  "why": "Item d-004 needs this."
+ },
+ {
+  "id": "nur111-final-225",
+  "set": {
+   "guide": [
+    "promotion-interventions|Which screenings find problems early?"
+   ],
+   "hl": [
+    "Silent ischemia is low blood flow without pain. It is common in clients with diabetes"
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-005",
+  "set": {
+   "guide": [
+    "promotion-interventions|Which lifestyle changes protect blood flow?"
+   ],
+   "hl": [
+    "still needs the diet and daily activity."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16-x3-017",
+  "set": {
+   "guide": [
+    "promotion-interventions|What does the whole team provide?"
+   ],
+   "hl": [
+    "medicines, surgery, and cardiac rehab.",
+    "teaching, ankle pumps, intake and output, emotional support, and CPR."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16-x3-004",
+  "set": {
+   "guide": [
+    "promotion-interventions|Monitoring, devices, and delegation"
+   ],
+   "hl": [
+    "Report urine under 30 mL/hr.",
+    "More urine after a diuretic is expected."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16d-006",
+  "set": {
+   "guide": [
+    "promotion-interventions|Monitoring, devices, and delegation",
+    "blood-pressure|What is orthostatic hypotension?"
+   ],
+   "hl": [
+    "BP drops with dizziness on standing, and creatinine rises. Report both."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16d-004",
+  "set": {
+   "guide": [
+    "promotion-interventions|Monitoring, devices, and delegation"
+   ],
+   "hl": [
+    "give the prescribed diuretic even with a fast pulse, spread the fluid allowance over the day, and offer mouth care.",
+    "Report urine under 30 mL/hr."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16d-039",
+  "set": {
+   "guide": [
+    "promotion-interventions|What do clients need to know at home?"
+   ],
+   "hl": [
+    "Weight gain of about 1 kg (2–3 lb) in a day or 2 kg (5 lb) in a week.",
+    "Needing more pillows to sleep, or waking up short of breath.",
+    "New or worse swelling in ankles or feet, like tight shoes or sock marks."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16d-032",
+  "set": {
+   "guide": [
+    "promotion-interventions|Which lifestyle changes protect blood flow?",
+    "promotion-interventions|What do clients need to know at home?"
+   ],
+   "hl": [
+    "No smoking, a heart-healthy diet, BMI below 25, daily activity, limited alcohol, and real stress relief.",
+    "Teach the client to sit on the bed edge, dangle the legs, and pump the ankles before standing."
+   ]
+  },
+  "why": "Guide or highlight missed the deciding line."
+ },
+ {
+  "id": "m16d-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught report list."
+ },
+ {
+  "id": "m16-x3-003",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught sign set and one rule."
+ }
+]

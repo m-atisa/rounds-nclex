@@ -1,0 +1,86 @@
+{
+ "center": "HIPAA, privacy, and confidentiality",
+ "note": "Privacy is the client’s right. Confidentiality is your duty.",
+ "branches": [
+  {
+   "title": "Protected information",
+   "link": "protects",
+   "kind": "concept",
+   "points": [
+    "Any health, care, or payment detail that identifies someone",
+    "Age, place, and date can identify without a name",
+    "Even being a client on the unit is private"
+   ]
+  },
+  {
+   "title": "Two key words",
+   "link": "uses two ideas:",
+   "kind": "concept",
+   "points": [
+    "Privacy: client chooses who knows",
+    "Confidentiality: nurse guards what was shared",
+    "Look, talk, speak up: three daily actions"
+   ]
+  },
+  {
+   "title": "Sharing allowed",
+   "link": "permits sharing with",
+   "kind": "action",
+   "points": [
+    "The client, treating team, and payers",
+    "Family if the client agrees",
+    "Law: abuse, certain infections, court orders",
+    "Verify callers; call back at a listed number"
+   ]
+  },
+  {
+   "title": "Minimum necessary",
+   "link": "limits sharing to",
+   "kind": "action",
+   "points": [
+    "Share only what the task needs",
+    "Handoff for treatment is not limited",
+    "Curiosity in a chart is already a breach"
+   ]
+  },
+  {
+   "title": "After a breach",
+   "link": "if broken, requires",
+   "kind": "danger",
+   "points": [
+    "Stop it: close, retrieve, or recall",
+    "Report to supervisor or privacy officer now",
+    "Never hide it or delete evidence"
+   ]
+  },
+  {
+   "title": "Phones and posts",
+   "link": "needs safe habits:",
+   "kind": "teach",
+   "points": [
+    "No client posts, even without names",
+    "No personal phones for photos or texts",
+    "Own login only; lock the screen",
+    "Voicemail: name, clinic, call-back number"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "before opening it, ask what the job needs"
+  },
+  {
+   "from": 5,
+   "to": 4,
+   "label": "small shortcuts cause most breaches"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "the client’s choice decides what family may hear"
+  }
+ ],
+ "nclex": "Ask: does this person have a work reason or the client’s permission? If not, share nothing and offer another way to help."
+}

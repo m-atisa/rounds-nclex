@@ -133,7 +133,7 @@ function Choices({ q, response, perm, revealed, locked, onChange }: Props & { q:
             <span className="opt-text">
               <Html html={q.options[orig]} />
               {revealed && (state === 'correct' || state === 'missed') && (
-                <span className="opt-flag good">{state === 'missed' ? 'Correct answer — not selected' : 'Correct'}</span>
+                <span className="opt-flag good">{state === 'missed' ? (selected.size ? 'Correct answer, not selected' : 'Correct answer') : 'Correct'}</span>
               )}
               {revealed && state === 'wrong' && <span className="opt-flag bad">Your answer</span>}
               <AnimatePresence>
@@ -416,7 +416,7 @@ function Highlight({ q, response, revealed, locked, onChange }: Props & { q: Hig
         <ul className="hl-notes">
           {notes.map((n) => (
             <li key={n.i} className={key.has(n.i) ? 'good' : 'bad'}>
-              <b>{n.text}</b> — <Html html={q.optionRationales![n.i]} />
+              <b>{n.text}</b>: <Html html={q.optionRationales![n.i]} />
             </li>
           ))}
         </ul>

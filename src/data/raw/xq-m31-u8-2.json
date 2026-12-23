@@ -72,7 +72,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Biogenic vs psychosocial stressors"
+   ],
+   "hl": [
+    "Ask what worries the client most before giving a drug or calling the surgeon.",
+    "Anticipation counts."
+   ]
   },
   {
    "id": "m31-sc-003",
@@ -162,7 +169,7 @@
     "Incorrect. A support group can help with diabetes distress, but referring before assessing skips the first step and may not fit his needs."
    ],
    "priority": true,
-   "rationale": "Diabetes distress is the negative emotional state that comes from managing diabetes day after day. It is linked with a higher A1C and lower adherence. When a client shows correct skills but voices burnout, re-teaching will not help. The nurse first explores how diabetes management is affecting him. The ADA’s 2025 Standards of Care call for screening for diabetes distress at least yearly. Depression and anxiety should also be screened.",
+   "rationale": "Diabetes distress is the negative emotional state that comes from managing diabetes day after day. It is linked with a higher A1C and lower adherence. When a client shows correct skills but voices burnout, re-teaching will not help. The nurse first explores how diabetes management is affecting him. The ADA’s 2026 Standards of Care call for screening for diabetes distress at least yearly. Depression and anxiety should also be screened.",
    "takeaway": "Rising A1C plus “I’m tired of this” suggests diabetes distress; assess feelings before re-teaching or changing medicine.",
    "hintContent": "He knows how to manage his diabetes. So what is getting in the way?",
    "hintStrategy": "When a client shows the skill but voices emotion, choose the option that assesses the emotion before any teaching.",
@@ -170,7 +177,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -209,7 +216,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stressors-coping|Diabetes distress: an internal stressor to screen"
+   ],
+   "hl": [
+    "skipped checks or doses, guilt about numbers.",
+    "It controls my life"
+   ]
   },
   {
    "id": "m31-sc-007",
@@ -273,7 +287,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Parenting stress and perceived control"
+   ],
+   "hl": [
+    "First ask directly about past harm and any plan. Resources and breathing exercises come after safety."
+   ]
   },
   {
    "id": "m31-sc-009",
@@ -313,7 +333,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stressors-coping|Parenting stress and perceived control"
+   ],
+   "hl": [
+    "Give anticipatory guidance about routines, child behavior, and stress.",
+    "help parents find community resources.",
+    "Boost perceived control: small, doable plans",
+    "Screen every family the same way."
+   ]
   },
   {
    "id": "m31-sc-010",
@@ -386,7 +415,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stressors-coping|Factors that shape the stress response"
+   ],
+   "hl": [
+    "Family support and connectedness",
+    "Financial resources",
+    "Community resources",
+    "Access to healthcare and education"
+   ]
   },
   {
    "id": "m31-sc-012",
@@ -417,7 +455,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Maslow’s hierarchy and its caveat"
+   ],
+   "hl": [
+    "missed life-sustaining medicine, such as insulin.",
+    "Physiological (base): oxygen, water, food, shelter."
+   ]
   },
   {
    "id": "m31-sc-013",
@@ -450,7 +495,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Maslow’s hierarchy and its caveat"
+   ],
+   "hl": [
+    "fast breathing",
+    "Physiological (base): oxygen, water, food, shelter."
+   ]
   },
   {
    "id": "m31-sc-014",
@@ -479,7 +531,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -668,7 +720,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Accept the feeling, offer your presence, and ask what is hardest."
+   ]
   },
   {
    "id": "m31-sc-021",
@@ -768,7 +826,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Explore the fear first. Then teach and reschedule.",
+    "it is harmful when it blocks care."
+   ]
   },
   {
    "id": "m31-sc-024",
@@ -799,7 +864,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3",
+    "stressors-coping|Maslow’s hierarchy and its caveat"
+   ],
+   "hl": [
+    "Chest tightness with exertion needs assessment and a call to the provider before the client leaves."
+   ]
   },
   {
    "id": "m31-sc-025",
@@ -832,7 +904,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3",
+    "anxiety-defenses|Responding therapeutically to a defense"
+   ],
+   "hl": [
+    "do not force facts",
+    "offer your presence"
+   ]
   },
   {
    "id": "m31-sc-026",
@@ -863,7 +943,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Finding positive changes, such as illness bringing a family closer"
+   ]
   },
   {
    "id": "m31-sc-027",
@@ -933,7 +1019,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Factors that shape the stress response",
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Request a social work referral. It fixes the cause of the stress.",
+    "Problem-focused coping fits a stressor the client can change."
+   ]
   },
   {
    "id": "m31-sc-029",
@@ -1135,7 +1229,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -1169,7 +1263,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Factors that shape the stress response"
+   ],
+   "hl": [
+    "ask which customs or practices would bring comfort."
+   ]
   },
   {
    "id": "m31-sc-036",
@@ -1207,7 +1307,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "stressors-coping|Sources of stress: hassles, internal, environmental",
+    "stressors-coping|Biogenic vs psychosocial stressors"
+   ],
+   "hl": [
+    "a poor night’s sleep, caring for a small child, pets, work duties, bills, traffic, and neighbors.",
+    "Caffeine, amphetamines, and extreme heat or cold"
+   ]
   },
   {
    "id": "m31-sc-037",
@@ -1247,7 +1355,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stressors-coping|Cognitive appraisal: primary, secondary, reappraisal",
+    "stressors-coping|Factors that shape the stress response"
+   ],
+   "hl": [
+    "ask who can help, ask what worked before, explain what recovery involves, and bring in a case manager."
+   ]
   },
   {
    "id": "m31-sc-038",
@@ -1280,7 +1395,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Stressors by duration: Table 31.1",
+    "stress-nursing-care|Screening for suicide and substance use"
+   ],
+   "hl": [
+    "Ask directly about suicide before any coping plan."
+   ]
   },
   {
    "id": "m31-sc-039",
@@ -1309,7 +1431,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1344,7 +1466,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stressors-coping|Biogenic vs psychosocial stressors"
+   ],
+   "hl": [
+    "Put the client on a cardiac monitor and check blood pressure first.",
+    "Caffeine, amphetamines, and extreme heat or cold"
+   ]
   },
   {
    "id": "m31-sc-041",
@@ -1381,7 +1510,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "stressors-coping|Cognitive appraisal: primary, secondary, reappraisal"
+   ],
+   "hl": [
+    "regained function, going to therapy, and seeking support. Some anger is normal."
+   ]
   },
   {
    "id": "m31-sc-042",
@@ -1419,7 +1554,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "stressors-coping|Stressors by duration: Table 31.1"
+   ],
+   "hl": [
+    "rising blood pressure, headaches, stomach upset, and giving up friends."
+   ]
   }
  ]
 }

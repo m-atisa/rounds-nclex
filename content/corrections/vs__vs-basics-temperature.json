@@ -1,0 +1,226 @@
+[
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "find": "No living body is 134 °F.",
+    "replace": "No living body is 127.8 °F.",
+    "why": "The check answer named a different number than the question."
+  },
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "append": {
+      "section": "How often: order, protocol, and judgment",
+      "field": "bullets",
+      "value": "<b>Before an opioid:</b> check respirations, SpO2, blood pressure, and sedation now. A set from hours ago is not enough."
+    },
+    "why": "vs-bt-027 tests this."
+  },
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "append": {
+      "section": "Who measures, who decides, who reports",
+      "field": "bullets",
+      "value": "<b>Keep the task when risk is high,</b> such as the first 15 minutes of a blood transfusion."
+    },
+    "why": "vs-bt-026 tests this."
+  },
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "append": {
+      "section": "Core vs surface temperature: a quick review",
+      "field": "bullets",
+      "value": "<b>Before an oral reading:</b> wait 15 to 30 minutes after eating, drinking, or smoking, or use another site. Ice lowers the reading. Hot drinks raise it."
+    },
+    "why": "vs-bt-025 and vs-bt-038 test this."
+  },
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "append": {
+      "section": "Normal range, daily rhythm, and danger zones",
+      "field": "bullets",
+      "value": [
+        "<b>Hypothermia:</b> take off damp clothes first, then cover with warm blankets. Do not rub the arms or legs.",
+        "<b>Heatstroke:</b> very hot after heat exposure, with confusion. Start rapid cooling and call for help. Fever medicine does not fix it."
+      ]
+    },
+    "why": "vs-bt-017 and vs-bt-018 test these."
+  },
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "append": {
+      "section": "Convert, then interpret: what comes next",
+      "field": "bullets",
+      "value": "<b>Did the fever medicine work?</b> Look for a lower temperature, a slower pulse, and no chills. A lower temperature with a faster pulse or new confusion is a warning."
+    },
+    "why": "vs-bt-030 tests this."
+  },
+  {
+    "id": "vs-bt-017",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Normal range, daily rhythm, and danger zones"
+      ],
+      "hl": [
+        "take off damp clothes first, then cover with warm blankets.",
+        "Below 35 °C (95 °F) is hypothermia."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-018",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Normal range, daily rhythm, and danger zones"
+      ],
+      "hl": [
+        "very hot after heat exposure, with confusion. Start rapid cooling and call for help. Fever medicine does not fix it."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-025",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Core vs surface temperature: a quick review"
+      ],
+      "hl": [
+        "wait 15 to 30 minutes after eating, drinking, or smoking, or use another site. Ice lowers the reading."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-026",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Who measures, who decides, who reports"
+      ],
+      "hl": [
+        "such as the first 15 minutes of a blood transfusion.",
+        "Keep the task when the client is unstable."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-027",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|How often: order, protocol, and judgment"
+      ],
+      "hl": [
+        "check respirations, SpO2, blood pressure, and sedation now. A set from hours ago is not enough."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-028",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Convert, then interpret: what comes next"
+      ],
+      "hl": [
+        "Look at the whole client.",
+        "compare the value with normal, the site, the client’s baseline, and the orders, then decide what to do."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-030",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Convert, then interpret: what comes next"
+      ],
+      "hl": [
+        "Look for a lower temperature, a slower pulse, and no chills. A lower temperature with a faster pulse or new confusion is a warning."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-036",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Infants and older adults need closer watching"
+      ],
+      "hl": [
+        "Infants have a large skin surface for their size, little fat, and immature control. Newborns cannot shiver well."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-037",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Normal range, daily rhythm, and danger zones",
+        "vs-basics-temperature|Fahrenheit to Celsius, step by step"
+      ],
+      "hl": [
+        "38.0 °C (100.4 °F) or higher a fever",
+        "100.4 °F − 32 = 68.4."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-bt-038",
+    "set": {
+      "guide": [
+        "vs-basics-temperature|Normal range, daily rhythm, and danger zones",
+        "vs-basics-temperature|Core vs surface temperature: a quick review"
+      ],
+      "hl": [
+        "Exercise, heat, stress, and ovulation also raise it a little.",
+        "Hot drinks raise it.",
+        "highest in the late afternoon or early evening"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "vs-calc-012",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One conversion skill or one taught rule."
+  },
+  {
+    "id": "vs-bt-012",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One conversion skill or one taught rule."
+  },
+  {
+    "id": "vs-bt-015",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "One conversion skill or one taught rule."
+  },
+  {
+    "lesson": "vs/vs-basics-temperature",
+    "find": "The swing is often up to about 0.5–1 °C.",
+    "replace": "The swing is about 0.5 °C (0.9 °F).",
+    "why": "Merck Manual gives a daily swing of about 0.6 °C at most."
+  },
+  {
+    "id": "vs-bt-019",
+    "set": {
+      "rationale": "Body temperature follows a daily rhythm. It is lowest in the early morning, during sleep, and highest in the late afternoon or early evening. The swing is about 0.5 °C (0.9 °F). So 37.5 °C at 1800 is expected, but the same value at 0400 is high for that time. It is not a fever, but it is a cue. The nurse watches the trend, looks for other signs, and reports if the temperature keeps rising or symptoms appear."
+    },
+    "why": "Merck Manual gives a daily swing of about 0.6 °C at most."
+  },
+  {
+    "id": "vs-bt-034",
+    "set": {
+      "stem": "A healthy adult’s home log shows an oral temperature of 99.9 °F most evenings and 99.0 °F most mornings. The client feels well. The clinic records in Celsius. Which interpretation is best?",
+      "rationale": "First convert: (99.9 − 32) ÷ 1.8 = 37.7 °C. That is just above the course’s normal oral range of 36.4–37.5 °C and below the NCLEX fever threshold of 38.0 °C. The morning value of 99.0 °F is about 37.2 °C. Temperature is normally lowest in the early morning and highest in the late afternoon or evening. In a healthy adult who feels well, this pattern fits normal daily variation. It also becomes the client’s baseline for judging future readings."
+    },
+    "why": "Merck Manual gives a daily swing of about 0.6 °C at most. The old readings were 1 °C apart."
+  }
+]

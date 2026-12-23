@@ -1,0 +1,186 @@
+[
+ {
+  "lesson": "m51/injury-prevention-adults-home",
+  "append": {
+   "section": "Adult prevention habits: Table 51.7 in action",
+   "field": "bullets",
+   "value": [
+    "<b>Tetanus and wounds:</b> a clean, minor cut needs a booster if the last one was 10 or more years ago. A deep or dirty wound needs one at 5 or more years.",
+    "<b>Back injury emergency:</b> new leg numbness or weakness, numbness in the groin, or trouble passing urine. Nerves may be pressed. Go to the emergency department now."
+   ]
+  },
+  "why": "m51-ipa-005 and m51-ipa-006 test these facts."
+ },
+ {
+  "lesson": "m51/injury-prevention-adults-home",
+  "append": {
+   "section": "Elder abuse, neglect, and exploitation",
+   "field": "bullets",
+   "value": "<b>Caregiver strain raises the risk.</b> If a caregiver admits losing control, stay calm and ask what happened. Check that the client is safe. Then offer respite and report if needed."
+  },
+  "why": "m51-ipa-025 needs this; the lesson did not teach it."
+ },
+ {
+  "lesson": "m51/injury-prevention-adults-home",
+  "append": {
+   "section": "Seclusion, chemical restraint, and wrong-site surgery",
+   "field": "bullets",
+   "value": "<b>A lap tray the client cannot remove is a restraint.</b> First ask why the client keeps getting up: toilet, pain, thirst, or fear."
+  },
+  "why": "m51-ipa-035 tests this; the lesson gave only the opposite case."
+ },
+ {
+  "id": "m51-ipa-004",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Adult prevention habits: Table 51.7 in action"
+   ],
+   "hl": [
+    "Herbs and supplements can interact with drugs.",
+    "Ginkgo, for example, can raise bleeding risk with warfarin.",
+    "Teach clients to ask a pharmacist or HCP before starting any supplement."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipa-005",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Adult prevention habits: Table 51.7 in action"
+   ],
+   "difficulty": 2,
+   "hl": [
+    "a clean, minor cut needs a booster if the last one was 10 or more years ago.",
+    "Td or Tdap every 10 years"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipa-006",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Adult prevention habits: Table 51.7 in action"
+   ],
+   "hl": [
+    "Back injury emergency: new leg numbness or weakness, numbness in the groin, or trouble passing urine.",
+    "Go to the emergency department now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipa-010",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Home care and a safer home",
+    "injury-prevention-adults-home|Older adults: falls, aging, and community supports"
+   ],
+   "hl": [
+    "Handrails along walls and grab bars in the bathroom",
+    "Scatter rugs removed, or nonslip padding underneath",
+    "Often-used items kept within easy reach, so no climbing",
+    "Good lighting, including night-lights",
+    "Skid-resistant shoes"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipa-020",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Older adults: falls, aging, and community supports",
+    "injury-prevention-adults-home|Home care and a safer home"
+   ],
+   "hl": [
+    "cane, walker, glasses, hearing aids in use",
+    "Good lighting, including night-lights",
+    "Water heater set at 120°F or lower to prevent scalds"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipa-025",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Elder abuse, neglect, and exploitation",
+    "injury-prevention-adults-home|Safety plans for people with disabilities"
+   ],
+   "hl": [
+    "If a caregiver admits losing control, stay calm and ask what happened.",
+    "Check that the client is safe.",
+    "Help families find community resources and respite care"
+   ]
+  },
+  "why": "Guide opened the disability part; assessing abuse risk decides."
+ },
+ {
+  "id": "m51-ipa-035",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Seclusion, chemical restraint, and wrong-site surgery"
+   ],
+   "hl": [
+    "A lap tray the client cannot remove is a restraint.",
+    "First ask why the client keeps getting up: toilet, pain, thirst, or fear."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-298",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|Medicines, confusion, and falls in older adults",
+    "injury-prevention-adults-home|Older adults: falls, aging, and community supports"
+   ],
+   "hl": [
+    "Sedating drugs: sleep aids, benzodiazepines, opioids, and some antidepressants.",
+    "Others cause dizziness, sleepiness",
+    "Risk is highest with memory loss, weak muscles"
+   ]
+  },
+  "why": "Guide opened restraints; fall risk decides."
+ },
+ {
+  "id": "nur111-final-141",
+  "set": {
+   "guide": [
+    "injury-prevention-adults-home|In the hospital: older adults and SPEAK UP",
+    "injury-prevention-adults-home|Home care and a safer home",
+    "injury-prevention-adults-home|Common traps on adult and home safety questions"
+   ],
+   "hl": [
+    "Call light used to get up, walk, or go to the bathroom.",
+    "Bed low and locked with the two upper side rails up.",
+    "Good lighting, including night-lights",
+    "Four can be a restraint and invite climbing."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipa-023",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m51-ipa-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m51-ipa-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ }
+]

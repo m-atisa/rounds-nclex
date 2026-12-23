@@ -1,0 +1,231 @@
+[
+ {
+  "lesson": "m7/fitness-exercise",
+  "append": {
+   "section": "When must activity stop?",
+   "field": "bullets",
+   "value": "<b>First walk after surgery or illness:</b> the RN checks vital signs, pain, and dizziness on standing first. Then start with a short, supervised walk. Wanting to walk far does not prove the client is ready."
+  },
+  "why": "x1-052 deciding fact not taught"
+ },
+ {
+  "lesson": "m7/fitness-exercise",
+  "append": {
+   "section": "When must activity stop?",
+   "field": "bullets",
+   "value": "<b>Pregnancy warning signs:</b> vaginal bleeding, leaking fluid, regular painful contractions, chest pain, or dizziness. Stop exercise and be seen the same day."
+  },
+  "why": "x1-051; signs were not named"
+ },
+ {
+  "lesson": "m7/fitness-exercise",
+  "append": {
+   "section": "How do I assess and support activity?",
+   "field": "bullets",
+   "value": "<b>Practice the skill the client wants back.</b> For gardening, practice standing up from a chair and carrying a light watering can."
+  },
+  "why": "x1-064 not taught"
+ },
+ {
+  "lesson": "m7/fitness-exercise",
+  "append": {
+   "section": "How do I assess and support activity?",
+   "field": "bullets",
+   "value": "<b>Client with a disability:</b> first ask what they can do, what they enjoy, and any restrictions. Then suggest activities or a referral."
+  },
+  "why": "x1-053 not taught"
+ },
+ {
+  "lesson": "m7/fitness-exercise",
+  "append": {
+   "section": "What are fitness, activity, and exercise?",
+   "field": "bullets",
+   "value": "<b>Depression:</b> activity can help mood, stress, and sleep. It works along with treatment and does not replace it."
+  },
+  "why": "x1-063 not taught"
+ },
+ {
+  "id": "m7-u6-012",
+  "set": {
+   "guide": [
+    "fitness-exercise|When must activity stop?",
+    "fitness-exercise|How the NCLEX tests this"
+   ],
+   "hl": [
+    "New chest discomfort, severe breathlessness, dizziness, or near-fainting means stop now and assess."
+   ]
+  },
+  "why": "two highlights did not apply"
+ },
+ {
+  "id": "m7-u6-013",
+  "set": {
+   "guide": [
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How do I assess and support activity?"
+   ],
+   "hl": [
+    "Start with short, doable bouts. Build up slowly.",
+    "Older adults (65+) follow the adult guidelines as able and add balance training to prevent falls."
+   ]
+  },
+  "why": "highlighted the child row"
+ },
+ {
+  "id": "m7-u6-041",
+  "set": {
+   "guide": [
+    "fitness-exercise|Isotonic, isometric, or isokinetic?",
+    "fitness-exercise|Course source & clinical clarification"
+   ],
+   "hl": [
+    "Isokinetic exercise is controlled movement at a constant speed using equipment.",
+    "true isokinetic rehab devices hold the speed constant whatever force the client uses."
+   ]
+  },
+  "why": "clarifies the bicycle example"
+ },
+ {
+  "id": "m7-u6-043",
+  "set": {
+   "guide": [
+    "fitness-exercise|How much activity is recommended?"
+   ],
+   "hl": [
+    "These are weekly totals.",
+    "Explain that 150 is a weekly total. Start with shorter walks and build up."
+   ]
+  },
+  "why": "HL included pregnancy line"
+ },
+ {
+  "id": "m7-x1-051",
+  "set": {
+   "guide": [
+    "fitness-exercise|When must activity stop?"
+   ],
+   "hl": [
+    "Pregnancy warning signs: vaginal bleeding",
+    "Stop exercise and be seen the same day."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-052",
+  "set": {
+   "guide": [
+    "fitness-exercise|When must activity stop?"
+   ],
+   "hl": [
+    "the RN checks vital signs, pain, and dizziness on standing first.",
+    "Wanting to walk far does not prove the client is ready."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-053",
+  "set": {
+   "guide": [
+    "fitness-exercise|How do I assess and support activity?",
+    "fitness-exercise|How much activity is recommended?"
+   ],
+   "hl": [
+    "first ask what they can do, what they enjoy, and any restrictions."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-056",
+  "set": {
+   "guide": [
+    "fitness-exercise|When must activity stop?",
+    "fitness-exercise|Common traps"
+   ],
+   "hl": [
+    "Dizziness or near-fainting",
+    "New chest discomfort, severe breathlessness, dizziness, or near-fainting means stop now and assess."
+   ]
+  },
+  "why": "trim unrelated lines"
+ },
+ {
+  "id": "m7-x1-057",
+  "set": {
+   "guide": [
+    "fitness-exercise|How do I assess and support activity?"
+   ],
+   "hl": [
+    "A client may be strong enough to walk but afraid of falling.",
+    "Ability and confidence differ."
+   ]
+  },
+  "why": "trim"
+ },
+ {
+  "id": "m7-x1-061",
+  "set": {
+   "guide": [
+    "fitness-exercise|Worked case: function before a target"
+   ],
+   "hl": [
+    "Evaluate with details, like “walked 5 minutes with one rest, no symptoms.”"
+   ]
+  },
+  "why": "GUIDE opened the stop-signs part"
+ },
+ {
+  "id": "m7-x1-063",
+  "set": {
+   "guide": [
+    "fitness-exercise|What are fitness, activity, and exercise?"
+   ],
+   "hl": [
+    "activity can help mood, stress, and sleep. It works along with treatment and does not replace it."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-064",
+  "set": {
+   "guide": [
+    "fitness-exercise|How do I assess and support activity?",
+    "fitness-exercise|What are fitness, activity, and exercise?"
+   ],
+   "hl": [
+    "For gardening, practice standing up from a chair and carrying a light watering can."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-127",
+  "set": {
+   "guide": [
+    "fitness-exercise|How much activity is recommended?"
+   ],
+   "hl": [
+    "Adults (18–64) aim for 150–300 minutes a week of moderate activity, or 75–150 minutes of vigorous activity.",
+    "Add muscle strengthening on 2 or more days."
+   ]
+  },
+  "why": "HL included pregnancy line"
+ },
+ {
+  "id": "m7-u6-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one clear red flag, one step"
+ },
+ {
+  "id": "m7-x1-051",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one warning sign, one step"
+ }
+]

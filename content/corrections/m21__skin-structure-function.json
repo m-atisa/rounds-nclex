@@ -1,0 +1,106 @@
+[
+ {
+  "lesson": "m21/skin-structure-function",
+  "append": {
+   "section": "How do you turn layers into actions?",
+   "field": "bullets",
+   "value": "<b>Report now:</b> a new blister, red or warm area, crack, or open area on skin that cannot feel. The client gets no pain warning, so infection can spread unnoticed. Teaching comes after."
+  },
+  "why": "Questions 002, 007, and 029 need this action; it was only a red flag."
+ },
+ {
+  "lesson": "m21/skin-structure-function",
+  "append": {
+   "section": "How do you turn layers into actions?",
+   "field": "bullets",
+   "value": "<b>See first:</b> a numb foot with pus or fever. That suggests an infection that is spreading."
+  },
+  "why": "m21-x1-007 needs this."
+ },
+ {
+  "lesson": "m21/skin-structure-function",
+  "append": {
+   "section": "What are the skin's five jobs?",
+   "field": "bullets",
+   "value": "<b>To help the skin cool a client with a fever who is not shivering:</b> remove extra blankets, use light cotton clothing, and keep the room cool. Do not cover the skin with plastic."
+  },
+  "why": "m21-x1-026 tested actions that only a self-check mentioned."
+ },
+ {
+  "lesson": "m21/skin-structure-function",
+  "find": "It is drier and less stretchy than normal skin.",
+  "replace": "It is drier, weaker, and less stretchy than normal skin.",
+  "why": "m21-x1-028 tests scar strength."
+ },
+ {
+  "id": "m21-x1-002",
+  "set": {
+   "guide": [
+    "skin-structure-function|How do you turn layers into actions?"
+   ],
+   "hl": [
+    "a new blister, red or warm area, crack, or open area on skin that cannot feel.",
+    "Teaching comes after."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x1-029",
+  "set": {
+   "guide": [
+    "skin-structure-function|How do you turn layers into actions?"
+   ],
+   "hl": [
+    "a new blister, red or warm area, crack, or open area on skin that cannot feel.",
+    "Teaching comes after."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x1-007",
+  "set": {
+   "guide": [
+    "skin-structure-function|How do you turn layers into actions?"
+   ],
+   "hl": [
+    "a numb foot with pus or fever. That suggests an infection that is spreading."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x1-026",
+  "set": {
+   "guide": [
+    "skin-structure-function|What are the skin's five jobs?"
+   ],
+   "hl": [
+    "remove extra blankets, use light cotton clothing, and keep the room cool. Do not cover the skin with plastic.",
+    "Sweat cools you as it evaporates."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x1-028",
+  "set": {
+   "guide": [
+    "skin-structure-function|What does the dermis do?"
+   ],
+   "hl": [
+    "Scar tissue has no hair follicles and no sweat or oil glands.",
+    "It is drier, weaker, and less stretchy than normal skin."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x1-003",
+  "set": {
+   "stem": "A nurse in the birthing center is helping a mother give her 24-hour-old newborn a first sponge bath. The newborn's axillary temperature before the bath was 36.6 °C (97.9 °F). Which action is most important as soon as the bath is finished?"
+  },
+  "why": "Current guidance (WHO, AWHONN, AAP) delays the first bath; a bath at 2 hours modelled outdated care."
+ }
+]

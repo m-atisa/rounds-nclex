@@ -32,7 +32,14 @@
    "cjmm": "Take Action",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "childhood-infections-vpd|Pertussis care: monitor, stay close, protect contacts",
+    "childhood-infections-vpd|Pertussis: three stages, and infants who stop breathing"
+   ],
+   "hl": [
+    "If breathing stops: suction the mouth and nose, stimulate, give oxygen, and use the bag-valve mask if breaths do not return."
+   ]
   },
   {
    "id": "m9-ped2-002",
@@ -1211,7 +1218,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "childhood-infections-vpd|Pertussis care: monitor, stay close, protect contacts"
+   ],
+   "hl": [
+    "Success is no apnea or slow heart rate, SpO2 that recovers after fits, and steady weight.",
+    "Antibiotics shorten spread more than they shorten the cough."
+   ]
   },
   {
    "id": "m9-ped2-037",
@@ -1283,7 +1297,15 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "childhood-infections-vpd|Precautions and reporting at a glance",
+    "infection-control-hai|Droplet and contact: the fine print"
+   ],
+   "hl": [
+    "Droplet (course adds contact)",
+    "7 days, or 24 h after fever and symptoms end if longer"
+   ]
   },
   {
    "id": "m9-ped2-039",
@@ -1383,7 +1405,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "childhood-infections-vpd|Tetanus: spasms, a dark quiet room, and wound rules"
+   ],
+   "hl": [
+    "ask every family what they plan to put on the cord stump and what it means to them"
+   ]
   },
   {
    "id": "m9-ped2-042",

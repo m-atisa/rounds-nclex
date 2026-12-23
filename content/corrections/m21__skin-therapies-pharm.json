@@ -1,0 +1,109 @@
+[
+ {
+  "lesson": "m21/skin-therapies-pharm",
+  "append": {
+   "section": "Why might darker skin need a different plan?",
+   "field": "bullets",
+   "value": "<b>The dark spots are the main worry.</b> Any swelling or picking can leave one. So treat acne early, be gentle, and use sunscreen every day so spots do not get darker."
+  },
+  "why": "States the clinical reason (dark marks after inflammation) behind the different plan."
+ },
+ {
+  "lesson": "m21/skin-therapies-pharm",
+  "append": {
+   "section": "What are nonpharmacologic therapies?",
+   "field": "bullets",
+   "value": "<b>New foul odor, pus, or fever during NPWT</b> points to infection. Report it even if the wound is getting smaller."
+  },
+  "why": "m21-x3-073 needs this and the lesson did not teach it."
+ },
+ {
+  "id": "m21a-032",
+  "set": {
+   "guide": [
+    "skin-therapies-pharm|How do acne medicines work?",
+    "inflammatory-skin-disorders|How is acne treated?"
+   ],
+   "hl": [
+    "Never scrub, and don't pick or squeeze pimples.",
+    "Benzoyl peroxide kills bacteria and unplugs ducts; salicylic acid peels away dead skin and calms redness."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21d-031",
+  "set": {
+   "guide": [
+    "skin-therapies-pharm|How do you apply a topical steroid safely?"
+   ],
+   "hl": [
+    "apply a thin layer only to the plaques. Use it only for the 2 weeks ordered. Keep it off the face and skin folds.",
+    "Report thin, shiny, or easily bruised skin.",
+    "unless prescribed. Covering increases absorption."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x3-061",
+  "set": {
+   "guide": [
+    "skin-therapies-pharm|Which medicines change the skin itself?",
+    "skin-cancer-sun-protection|How do you teach sun protection?"
+   ],
+   "hl": [
+    "increase sun sensitivity, like the antibiotic doxycycline.",
+    "Teach broad-spectrum SPF 30 or higher"
+   ]
+  },
+  "why": "Guide opened general sun care; the drug effect decides the item."
+ },
+ {
+  "id": "m21-x3-069",
+  "set": {
+   "guide": [
+    "skin-therapies-pharm|How do you apply a topical steroid safely?"
+   ],
+   "hl": [
+    "Thin layer, clean dry skin, gloves, and no airtight cover unless ordered.",
+    "Rub it in gently in the direction of hair growth."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x3-073",
+  "set": {
+   "guide": [
+    "skin-therapies-pharm|What are nonpharmacologic therapies?"
+   ],
+   "hl": [
+    "It works when the wound gets smaller, drains less, and has healthier red tissue.",
+    "points to infection. Report it even if the wound is getting smaller."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x3-051",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Expected versus abnormal or role matching; one step."
+ },
+ {
+  "id": "m21-x3-060",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Expected versus abnormal or role matching; one step."
+ },
+ {
+  "id": "m21-x3-071",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Expected versus abnormal or role matching; one step."
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "Some, such as isotretinoin and valproate, cause birth defects.",
+  "replace": "Some, such as isotretinoin and valproate, cause birth defects. Never stop a seizure medicine suddenly; see the provider first.",
+  "why": "m51-ipc-005 needs the abrupt-stop danger."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "append": {
+   "section": "Safe sleep: alone, on the back, bare crib",
+   "field": "bullets",
+   "value": "<b>No wedges or positioners:</b> they are soft items that can block breathing, even when sold for safe sleep."
+  },
+  "why": "m51-ipc-003 tests this and the lesson did not teach it."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "append": {
+   "section": "Drowning, poisoning, and choking in young children",
+   "field": "bullets",
+   "value": "<b>Arm floats are not life jackets.</b> Swim lessons help, but they never replace an adult within reach."
+  },
+  "why": "m51-ipc-016 tests both points."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "append": {
+   "section": "Adolescents: driving, substances, mood, sex, vaccines",
+   "field": "bullets",
+   "value": "<b>Clues to self-induced vomiting:</b> worn enamel on the back of the front teeth, mouth sores, and calluses on the fingers. Assess in private, without blame."
+  },
+  "why": "m51-ipc-034 cues were not taught."
+ },
+ {
+  "id": "m51-ipc-003",
+  "set": {
+   "guide": [
+    "injury-prevention-children|Safe sleep: alone, on the back, bare crib"
+   ],
+   "hl": [
+    "Back for every sleep until age 1.",
+    "Alone: room-share, ideally for 6 months, but never bed-share.",
+    "No wedges or positioners:",
+    "offer a pacifier at sleep, keep the home smoke-free",
+    "Dress the baby in no more than one layer more than an adult would wear."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipc-005",
+  "set": {
+   "guide": [
+    "injury-prevention-children|Before and during pregnancy: change what you can"
+   ],
+   "hl": [
+    "Medicines: review all drugs with the provider.",
+    "Never stop a seizure medicine suddenly; see the provider first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipc-016",
+  "set": {
+   "guide": [
+    "injury-prevention-children|Drowning, poisoning, and choking in young children"
+   ],
+   "hl": [
+    "Drowning is fast and silent, so teach touch supervision: an adult within arm’s reach, with no phone in hand.",
+    "Empty buckets.",
+    "Use life jackets.",
+    "Arm floats are not life jackets.",
+    "often with alcohol involved."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipc-034",
+  "set": {
+   "guide": [
+    "injury-prevention-children|Adolescents: driving, substances, mood, sex, vaccines"
+   ],
+   "hl": [
+    "Clues to self-induced vomiting:",
+    "Assess in private, without blame."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-ipc-038",
+  "set": {
+   "guide": [
+    "injury-prevention-children|Hospital safety: children, pregnant clients, and newborns"
+   ],
+   "hl": [
+    "After about 20 weeks, have her lie tilted to the left, not flat on her back."
+   ]
+  },
+  "why": "Extra sections did not help answer the item."
+ },
+ {
+  "id": "m51-ipc-021",
+  "set": {
+   "guide": [
+    "injury-prevention-children|Burns, hot cars, falls, and firearms",
+    "injury-prevention-children|Adolescents: driving, substances, mood, sex, vaccines"
+   ],
+   "hl": [
+    "Store guns unloaded and locked, with ammunition locked apart.",
+    "Ask directly about suicide"
+   ]
+  },
+  "why": "Added the teen suicide section."
+ },
+ {
+  "id": "m51-ipc-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Conflicting orders: one step to the answer."
+ }
+]

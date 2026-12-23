@@ -1,0 +1,92 @@
+[
+ {
+  "lesson": "m5/urinary-lifespan",
+  "find": "Beginning in the <b>second trimester</b>, GFR rises by <b>as much as 50%</b>. It stays high until birth.",
+  "replace": "GFR starts to rise early in pregnancy. By the <b>second trimester</b> it is up by <b>as much as 50%</b>. It stays high until birth.",
+  "why": "GFR begins rising in the first trimester; the lesson and m5-x1-071 disagreed."
+ },
+ {
+  "lesson": "m5/urinary-lifespan",
+  "find": "Your exemplar slides say it is not diagnosed until age 7, because night control takes longer.",
+  "replace": "Your exemplar slides say it is not diagnosed until age 7, because night control takes longer. Some references diagnose it from age 5. An alarm may be tried at 5 to 7 if the child is motivated; medicine usually waits until 7.",
+  "why": "AAFP 2014 enuresis review; MSD Manual supports the slide ages."
+ },
+ {
+  "lesson": "m5/urinary-lifespan",
+  "find": "If a newborn has not voided, assess fluid intake, bladder distention, restlessness, and pain.",
+  "replace": "If a newborn has not voided, assess first: fluid intake, bladder distention, restlessness, and pain. Then report what you found.",
+  "why": "Makes the first action in m5q-028 explicit."
+ },
+ {
+  "id": "m5q-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-031",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-060",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-061",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-065",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-072",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-034",
+  "set": {
+   "stem": "An 84-year-old client taking hydrochlorothiazide (HCTZ) for hypertension is newly confused. The client has dry mucous membranes, has been getting up several times a night to void, and reports drinking little \"so I don't have to get up.\" Urine specific gravity is 1.032. Which problem should the nurse address first?",
+   "guide": [
+    "urinary-lifespan|Worked case: the older adult on a diuretic",
+    "urinary-lifespan|How can you protect older adults' urinary health?"
+   ],
+   "hl": [
+    "dehydration and hyponatremia are causing the confusion until proven otherwise.",
+    "aging kidneys lose water and sodium easily. The thiazide adds to both.",
+    "the specific gravity is 1.032. You suspect dehydration."
+   ]
+  },
+  "why": "Large volumes of pale urine contradict a specific gravity of 1.032."
+ },
+ {
+  "id": "m5-x1-064",
+  "set": {
+   "stem": "An 80-year-old client asks, \"Why do I get up at night to urinate now, when I never used to?\" The client has no burning or leaking. Which explanation by the nurse is accurate?"
+  },
+  "why": "\"Suddenly\" suggests a new problem, not gradual aging."
+ }
+]

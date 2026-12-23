@@ -552,7 +552,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "promotion-change|What are the stages of change?",
+    "promotion-change|How do I write a SMART-EST goal?"
+   ],
+   "hl": [
+    "Relapse is common and expected. It is a reason to find triggers and revise the plan, not proof that change is impossible."
+   ]
   },
   {
    "id": "m7-u6-010",
@@ -652,10 +659,17 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|When must activity stop?",
+    "fitness-exercise|How the NCLEX tests this"
+   ],
+   "hl": [
+    "New chest discomfort, severe breathlessness, dizziness, or near-fainting means stop now and assess."
+   ]
   },
   {
    "id": "m7-u6-013",
@@ -694,7 +708,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How do I assess and support activity?"
+   ],
+   "hl": [
+    "Start with short, doable bouts. Build up slowly.",
+    "Older adults (65+) follow the adult guidelines as able and add balance training to prevent falls."
+   ]
   },
   {
    "id": "m7-u6-014",
@@ -791,7 +813,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "bestAnswer": true
@@ -935,7 +957,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "Persistent sores, tooth pain, swelling, pus, unexplained bleeding, or loose teeth need evaluation.",
+    "facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing."
+   ]
   },
   {
    "id": "m7-u6-021",
@@ -968,7 +997,15 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|How do I assess a sleep problem?",
+    "sleep-rest|Common traps"
+   ],
+   "hl": [
+    "Sleep quantity is the total hours slept. Sleep quality is how rested you feel.",
+    "Eight hours in bed can include many awakenings."
+   ]
   },
   {
    "id": "m7-u6-022",
@@ -1101,7 +1138,14 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "A client who cannot be awakened is not just in deep sleep. Assess right away",
+    "slowed breathing are emergencies, not sleep problems."
+   ]
   },
   {
    "id": "m7-u6-025",
@@ -1332,7 +1376,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wellness-context|Common traps",
+    "wellness-context|Acute or chronic: what is the difference?"
+   ],
+   "hl": [
+    "New confusion is a change from baseline. Assess it right away.",
+    "A chronic illness can still change suddenly."
+   ]
   },
   {
    "id": "m7-u6-032",
@@ -1466,7 +1518,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "promotion-change|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "Vaccines and helmets are classic examples.",
+    "daily foot checks for a client who already has diabetes are tertiary."
+   ]
   },
   {
    "id": "m7-u6-036",
@@ -1529,7 +1588,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
    "bestAnswer": true
@@ -1661,7 +1720,15 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "fitness-exercise|Isotonic, isometric, or isokinetic?",
+    "fitness-exercise|Course source & clinical clarification"
+   ],
+   "hl": [
+    "Isokinetic exercise is controlled movement at a constant speed using equipment.",
+    "true isokinetic rehab devices hold the speed constant whatever force the client uses."
+   ]
   },
   {
    "id": "m7-u6-042",
@@ -1731,7 +1798,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fitness-exercise|How much activity is recommended?"
+   ],
+   "hl": [
+    "These are weekly totals.",
+    "Explain that 150 is a weekly total. Start with shorter walks and build up."
+   ]
   },
   {
    "id": "m7-u6-044",
@@ -1961,7 +2035,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing. Get help right away."
+   ]
   },
   {
    "id": "m7-u6-051",
@@ -2031,7 +2111,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "oral-health|Who does oral care, and did it work?",
+    "oral-health|Common traps"
+   ],
+   "hl": [
+    "The outcome is the client using it, with less pain and healthier tissue.",
+    "Ask about comfort. Look for less debris and dryness."
+   ]
   },
   {
    "id": "m7-u6-053",
@@ -2197,7 +2285,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "check vital signs, oxygen level, pain, and recent medicines first. Do not blame poor sleep."
+   ]
   },
   {
    "id": "m7-u6-058",
@@ -2227,7 +2321,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "sleep-rest|How does sleep change with age?"
+   ],
+   "hl": [
+    "Natural delay in sleep onset causes sleep loss.",
+    "8–10 hours"
+   ]
   },
   {
    "id": "m7-u6-059",
@@ -2264,7 +2365,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "Fewer awakenings and better alertness are outcomes.",
+    "“Room darkened” is an intervention."
+   ]
   },
   {
    "id": "m7-u6-060",

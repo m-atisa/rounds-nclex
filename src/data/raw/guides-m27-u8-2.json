@@ -74,7 +74,7 @@
     },
     {
      "term": "Medical examiner",
-     "def": "A physician appointed to investigate sudden, violent, unexplained, or suspicious deaths. North Carolina has a statewide medical examiner system; only Yadkin County still has an elected coroner."
+     "def": "A physician appointed to investigate sudden, violent, unexplained, or suspicious deaths. North Carolina has a statewide medical examiner system."
     },
     {
      "term": "False reassurance",
@@ -316,7 +316,13 @@
      "check": {
       "q": "Why ask about past losses when the client came in for a new one?",
       "a": "Past grief patterns help predict this one. Unresolved or piled-up losses raise the risk of complicated grief."
-     }
+     },
+     "bullets": [
+      [
+       "<b>New chest tightness or trouble breathing is never “just grief.”</b> Assess it first as a possible heart or lung emergency.",
+       "<b>Follow up in the exam:</b> cuts, weight loss, poor hygiene, and headaches or stomach pain with no clear cause."
+      ]
+     ]
     },
     {
      "heading": "Normal or concerning? Reading your findings",
@@ -353,7 +359,7 @@
      "heading": "Culture, religion, and care after death",
      "keyIdea": "Never impose your own beliefs; ask the client and family what their faith and culture require before, at, and after death.",
      "source": "Grief and Loss slides 17, 19; Module 27 study guide, pp. 1932–1935; NC law added for the NCLEX",
-     "body": "<p>Your study guide states the core rule: never impose your own worldview. Always ask the client and family about their wishes. Misreading cultural grief can lead you to promote coping that does not fit them. Loud wailing may be expected mourning in one family. Quiet calm may be expected in another. Neither is a problem by itself.</p><p>Practices vary within every faith. Use the list below as a starting point for questions, not a rule about any person. The chaplain can help reach faith leaders.</p><p><b>North Carolina practice note:</b> NC has a statewide medical examiner system; only Yadkin County still has an elected coroner. Deaths from accident, violence, poisoning, suicide, or homicide go to the county medical examiner (G.S. 130A-383). So do sudden deaths in a healthy person, unattended deaths, deaths in custody, and suspicious deaths. No one may disturb the body until the examiner allows it, so leave tubes and lines in place per policy. The examiner releases the body and may order an autopsy.</p>",
+     "body": "<p>Your study guide states the core rule: never impose your own worldview. Always ask the client and family about their wishes. Misreading cultural grief can lead you to promote coping that does not fit them. Loud wailing may be expected mourning in one family. Quiet calm may be expected in another. Neither is a problem by itself.</p><p>Practices vary within every faith. Use the list below as a starting point for questions, not a rule about any person. The chaplain can help reach faith leaders.</p><p><b>North Carolina practice note:</b> NC has a statewide medical examiner system. Deaths from accident, violence, poisoning, suicide, or homicide go to the county medical examiner (G.S. 130A-383). So do sudden deaths in a healthy person, unattended deaths, deaths in custody, and suspicious deaths. No one may disturb the body until the examiner allows it, so leave tubes and lines in place per policy. The examiner releases the body and may order an autopsy.</p>",
      "bullets": [
       "<b>Judaism:</b> close family may sit <b>shiva</b>, 7 days of mourning at home while receiving visitors. Some observant families ask that the body not be moved on the Sabbath. Many want burial soon after death. Ask, and follow policy.",
       "<b>Catholicism:</b> a dying client may ask for a priest for the <b>Anointing of the Sick</b>, often called last rites. Call promptly, while the client is alive.",
@@ -513,7 +519,7 @@
       "Your course materials say PGD is grief lasting more than 6 months. Current standard: ICD-11 uses at least 6 months; DSM-5-TR uses at least 12 months for adults and 6 months for children and teens.",
       "Your study guide’s assessment table says grief is intense for 2 to 6 months. Its timeline and slide 11 say 3 to 6 months, which this unit uses.",
       "Your course materials say be honest “unless not culturally acceptable.” Current standard: ask each client how much they want to know and who should hear it. Do not decide by culture alone.",
-      "Your course materials say “local coroner’s office.” Current standard in North Carolina: a statewide medical examiner system handles these deaths (G.S. 130A-383). Only Yadkin County still has an elected coroner.",
+      "Your course materials say “local coroner’s office.” Current standard in North Carolina: a statewide medical examiner system handles these deaths (G.S. 130A-383).",
       "Your course materials say “Sacrament of the Sick.” Current standard: the Catholic name is Anointing of the Sick.",
       "Slide 21’s heading “Different tasks” is unclear. This lesson teaches it as the team’s shared tasks."
      ]

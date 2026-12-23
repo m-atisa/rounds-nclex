@@ -130,7 +130,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -200,7 +200,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "consent-laws-lifespan|Reporting abuse and keeping teen confidences",
+    "mandatory-reporting|How does a report travel?"
+   ],
+   "hl": [
+    "Make sure the report reaches the proper agency. Telling a supervisor may not meet your legal duty.",
+    "injuries in different stages of healing"
+   ]
   },
   {
    "id": "m49-u7-007",
@@ -239,7 +247,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   }
  ]

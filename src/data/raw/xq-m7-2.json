@@ -94,7 +94,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|Worked case: poor intake starts in the mouth",
+    "oral-health|Why does the mouth matter?"
+   ],
+   "hl": [
+    "Mouth pain may stop her from eating.",
+    "When intake drops and the mouth hurts, treat the mouth problem as a possible cause."
+   ]
   },
   {
    "id": "m7-x2-004",
@@ -187,7 +195,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|What changes in pregnancy and older age?"
+   ],
+   "hl": [
+    "ice chips count as fluid. Try mouth care and a saliva substitute first."
+   ]
   },
   {
    "id": "m7-x2-007",
@@ -249,7 +263,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing. Get help right away."
+   ]
   },
   {
    "id": "m7-x2-008",
@@ -280,7 +300,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|Plaque, tartar, cavities, or gum disease?",
+    "oral-health|How do I protect teeth from infancy to adulthood?"
+   ],
+   "hl": [
+    "are signs of decay. Arrange a dental visit now."
+   ]
   },
   {
    "id": "m7-x2-009",
@@ -347,7 +374,14 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "the RN does the first oral care, because the choking risk is unknown.",
+    "The RN can delegate routine oral care for stable clients to unlicensed assistive personnel (UAP)."
+   ]
   },
   {
    "id": "m7-x2-010",
@@ -409,7 +443,14 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "oral-health|What should the oral assessment include?"
+   ],
+   "hl": [
+    "Report it and the start date to the provider.",
+    "Never stop a prescribed drug on your own."
+   ]
   },
   {
    "id": "m7-x2-011",
@@ -530,10 +571,16 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wellness-context|What are social determinants of health?"
+   ],
+   "hl": [
+    "Then match each barrier to a resource, such as social work or a low-cost pharmacy program."
+   ]
   },
   {
    "id": "m7-x2-015",
@@ -594,7 +641,13 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "priority": false
+   "priority": false,
+   "guide": [
+    "oral-health|Why does the mouth matter?"
+   ],
+   "hl": [
+    "With less saliva, acid stays on the teeth longer and decay risk rises."
+   ]
   },
   {
    "id": "m7-x2-017",
@@ -662,7 +715,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "oral-health|How do I give oral care safely?"
+   ],
+   "hl": [
+    "Set up the brush, give one step at a time, and show each step.",
+    "Do not skip care or switch to foam swabs, which clean poorly."
+   ]
   },
   {
    "id": "m7-x2-019",
@@ -732,7 +792,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "oral-health|Plaque, tartar, cavities, or gum disease?"
+   ],
+   "hl": [
+    "sipping sweet drinks all day, little fluoride (such as some well water), dry mouth, and poor brushing."
+   ]
   },
   {
    "id": "m7-x2-021",
@@ -769,7 +835,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
   },
   {
@@ -807,8 +873,15 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "difficulty": 2,
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "oral-health|What should the oral assessment include?"
+   ],
+   "hl": [
+    "At risk: after oral surgery or radiation therapy.",
+    "At risk: chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders."
+   ]
   },
   {
    "id": "m7-x2-023",
@@ -845,7 +918,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "oral-health|Who does oral care, and did it work?",
+    "oral-health|Common traps"
+   ],
+   "hl": [
+    "Can the client eat or speak more easily?",
+    "Ask about comfort. Look for less debris and dryness."
+   ]
   },
   {
    "id": "m7-x2-024",
@@ -880,7 +961,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "oral-health|What changes in pregnancy and older age?"
+   ],
+   "hl": [
+    "use a labeled cup, never a napkin or meal tray.",
+    "A red, sore spot under a denture needs inspection and a fit check."
+   ]
   },
   {
    "id": "m7-x2-025",
@@ -1035,7 +1123,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "point to worsening heart failure. Check lung sounds, oxygen level, and weight"
+   ]
   },
   {
    "id": "m7-x2-029",
@@ -1066,7 +1160,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "stay with the client. Check orientation, vital signs, and oxygen level. Then call the provider."
+   ]
   },
   {
    "id": "m7-x2-030",
@@ -1128,7 +1228,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|How do I assess a sleep problem?"
+   ],
+   "hl": [
+    "First, sort the problem. Is it trouble falling asleep or staying asleep?"
+   ]
   },
   {
    "id": "m7-x2-032",
@@ -1382,7 +1488,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "For shift workers, teach a dark room, a regular sleep period, and no caffeine or alcohol before sleep.",
+    "skip coffee near the end of the shift, limit bright light on the way home"
+   ]
   },
   {
    "id": "m7-x2-039",
@@ -1444,7 +1557,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "Fewer awakenings and better alertness are outcomes.",
+    "“Room darkened” is an intervention."
+   ]
   },
   {
    "id": "m7-x2-041",
@@ -1513,7 +1633,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "sleep-rest|How do I assess a sleep problem?"
+   ],
+   "hl": [
+    "bedtime, wake time, naps, awakenings and why, caffeine and alcohol with times, and how alert the client felt that day."
+   ]
   },
   {
    "id": "m7-x2-043",
@@ -1552,7 +1678,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "use the same short routine and bedtime each night. Keep the nap, but not late in the day. No bottle in bed."
+   ]
   },
   {
    "id": "m7-x2-044",
@@ -1588,7 +1720,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance"
   },
   {
@@ -1627,7 +1759,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "drink most fluids earlier in the day, use the toilet right before bed",
+    "Time pain medicine so it works at bedtime."
+   ]
   },
   {
    "id": "m7-x2-046",
@@ -1664,7 +1803,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "sleep-rest|Why does sleep matter so much?"
+   ],
+   "hl": [
+    "dozing while driving, missed medicines, irritability, and trouble focusing."
+   ]
   },
   {
    "id": "m7-x2-047",
@@ -1741,7 +1886,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "sleep-rest|What are NREM and REM sleep?"
+   ],
+   "hl": [
+    "Deep sleep is most common early in the night.",
+    "REM periods grow longer toward morning.",
+    "Today these are combined into one stage, N3. So there are three NREM stages."
+   ]
   }
  ]
 }

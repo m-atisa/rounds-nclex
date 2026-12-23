@@ -32,7 +32,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "If you hear about an unstable client during report, stop. Go to the bedside with the outgoing nurse, then assess and escalate."
+   ]
   },
   {
    "id": "m38-x2-002",
@@ -63,7 +70,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "An aide may not take a medicine order. Take the phone yourself.",
+    "Many allow only RNs to receive telephone orders."
+   ]
   },
   {
    "id": "m38-x2-003",
@@ -133,7 +144,12 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Never leave the Recommendation blank.",
+    "Make the urgency clear.",
+    "“I am requesting that you assess the client at the bedside now.”"
+   ]
   },
   {
    "id": "m38-x2-005",
@@ -164,7 +180,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "No callback and still worried? Do not keep paging. Tell the charge nurse and go up the pathway."
+   ]
   },
   {
    "id": "m38-x2-006",
@@ -235,7 +257,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "What needs reassessment, when, and who is responsible.",
+    "If a test is pending, say it is pending."
+   ]
   },
   {
    "id": "m38-x2-008",
@@ -296,7 +322,10 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "It does not prove the order is safe. Question any drug, dose, or change that does not seem right for the client."
+   ]
   },
   {
    "id": "m38-x2-010",
@@ -333,8 +362,12 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hl": [
+    "A complete medicine order has the drug, dose with unit, route, and how often. A PRN order also needs a reason.",
+    "Question any drug, dose, or change that does not seem right for the client."
+   ]
   },
   {
    "id": "m38-x2-011",
@@ -396,7 +429,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "If you hear about an unstable client during report, stop.",
+    "Significant changes in condition and newly started HCP orders."
+   ]
   },
   {
    "id": "m38-x2-012",
@@ -424,7 +465,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false
   },
@@ -498,7 +539,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "If the client is awake and stable, go assess and recheck it yourself, then call.",
+    "Assess the client first. Know your specific concern and request."
+   ]
   },
   {
    "id": "m38-x2-015",
@@ -568,7 +613,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "reporting|How do I receive a phone result?",
+    "reporting|What if the client worsens after reporting?"
+   ],
+   "hl": [
+    "Writing “notified” does not show the concern was understood.",
+    "Document reports, orders, clarifications, actions, and outcomes with exact times."
+   ]
   },
   {
    "id": "m38-x2-017",
@@ -599,7 +652,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting|How do I prepare for a call?"
+   ],
+   "hl": [
+    "Say the most urgent first. Example: urine output below about 30 mL an hour after surgery."
+   ]
   },
   {
    "id": "m38-x2-018",
@@ -630,7 +689,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "reporting|What are the four parts of SBAR?"
+   ],
+   "hl": [
+    "A concise statement of the problem."
+   ]
   },
   {
    "id": "m38-x2-019",
@@ -701,7 +766,10 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "If read-back finds an error, fix the written order and read it all back again."
+   ]
   },
   {
    "id": "m38-x2-021",
@@ -739,7 +807,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "guide": [
+    "reporting|What are the four parts of SBAR?"
+   ],
+   "hl": [
+    "Assessment is your analysis and the options you see, within your role.",
+    "Background is information relevant to the situation, not the full history."
+   ]
   },
   {
    "id": "m38-x2-022",
@@ -902,7 +977,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "reporting|What goes in shift and transfer reports?"
+   ],
+   "hl": [
+    "Report to an aide: which tasks, what times, safety needs, and the exact findings to report at once. Keep assessment, teaching, and evaluation yourself."
+   ]
   },
   {
    "id": "m38-x2-026",
@@ -968,7 +1049,11 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A complete medicine order has the drug, dose with unit, route, and how often.",
+    "If any part is missing, ask while the prescriber is still on the line."
+   ]
   }
  ]
 }

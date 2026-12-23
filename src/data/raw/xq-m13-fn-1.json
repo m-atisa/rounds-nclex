@@ -32,7 +32,14 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-foundations|Joints, ligaments, tendons, and cartilage"
+   ],
+   "hl": [
+    "No blood vessels (avascular); heals poorly.",
+    "Poor blood supply; heals slowly. Injury = sprain"
+   ]
   },
   {
    "id": "m13-mf-002",
@@ -169,7 +176,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "about 1,000 mg a day for most adults; 1,200 mg for women over 50 and adults over 70. Add vitamin D (600–800 IU).",
+    "150 minutes of moderate activity a week plus strength work on 2 days.",
+    "smoking and heavy drinking. Both weaken bone."
+   ]
   },
   {
    "id": "m13-mf-006",
@@ -531,9 +543,16 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mobility-foundations|Physical exam: posture, inspection, and range of motion",
+    "mobility-tests-meds|Aging, pregnancy, and patterns across the lifespan"
+   ],
+   "hl": [
+    "kyphosis and height loss in an older adult suggest osteoporosis."
+   ]
   },
   {
    "id": "m13-mf-017",
@@ -863,7 +882,10 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Stand close. Swaying or stepping with eyes closed is positive."
+   ]
   },
   {
    "id": "m13-mf-027",
@@ -901,7 +923,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hl": [
+    "bed low and locked, call light in reach, nonskid footwear, good light, a clear path, and hourly rounding.",
+    "Do not raise all four side rails to prevent falls."
+   ]
   },
   {
    "id": "m13-mf-028",
@@ -932,7 +958,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "a toileting schedule",
+    "Do not raise all four side rails to prevent falls.",
+    "Many call 45 or more high risk."
+   ]
   },
   {
    "id": "m13-mf-029",
@@ -963,7 +994,10 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Dizzy or pale while dangling? Help the client lie back down and check blood pressure."
+   ]
   },
   {
    "id": "m13-mf-030",
@@ -1160,7 +1194,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "If you see it, stop the move first, then teach and report.",
+    "Use a friction-reducing sheet and at least two staff to move a client up in bed."
+   ]
   },
   {
    "id": "m13-mf-036",
@@ -1268,7 +1306,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "mobility-foundations|Gait, balance, and fall-risk screening",
+    "mobility-foundations|Muscle strength and the 5 Ps"
+   ],
+   "hl": [
+    "Expected with age: a slightly slower gait, shorter steps, some muscle loss, and brief morning stiffness.",
+    "Report new weakness on one side or fast height loss with back pain."
+   ]
   },
   {
    "id": "m13-mf-039",
@@ -1402,7 +1448,10 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "When arteries are narrowed, working muscle runs short of oxygen. The calf cramps with walking and eases within minutes of rest (claudication)."
+   ]
   }
  ]
 }

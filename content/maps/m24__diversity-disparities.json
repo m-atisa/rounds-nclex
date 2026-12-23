@@ -1,0 +1,90 @@
+{
+ "center": "Diversity and health disparities",
+ "note": "The same illness can get unequal care. Find the barrier, close the gap, and speak up.",
+ "branches": [
+  {
+   "title": "Why gaps happen",
+   "link": "grow from",
+   "kind": "cause",
+   "points": [
+    "Poverty is a major factor",
+    "Bias in people and in policies",
+    "No insurance, transport, or shared language",
+    "Risks add up like weights in a backpack"
+   ]
+  },
+  {
+   "title": "Who is vulnerable",
+   "link": "is highest in",
+   "kind": "concept",
+   "points": [
+    "Children and older adults",
+    "Unhoused, undocumented, or low-income clients",
+    "People with disabilities or mental illness",
+    "People living with abuse"
+   ]
+  },
+  {
+   "title": "Assess fairly",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Ask about food, housing, rides, and safety",
+    "Rate pain with the same scale for everyone",
+    "Ask the name, pronouns, and support people",
+    "New behavior or confusion: look for a physical cause"
+   ]
+  },
+  {
+   "title": "Close the gap",
+   "link": "is reduced by",
+   "kind": "action",
+   "points": [
+    "Equity: give each client what they need",
+    "Fit the plan to real life; call social work",
+    "Emergencies and labor: treat whatever the legal status",
+    "Unfair pattern: use the quality reporting process"
+   ]
+  },
+  {
+   "title": "Safer births",
+   "link": "is protected by",
+   "kind": "danger",
+   "points": [
+    "Danger signs matter for a full year after birth",
+    "Call 911: chest pain, trouble breathing, seizure, self-harm thoughts",
+    "Headache with vision changes: urgent check now",
+    "Believe her when something feels wrong"
+   ]
+  },
+  {
+   "title": "Do not miss",
+   "link": "can hide",
+   "kind": "sign",
+   "points": [
+    "Women: fatigue, nausea, jaw or back pain",
+    "Get a heart tracing per protocol",
+    "Calm behavior does not mean no pain",
+    "Family rejection: ask directly about suicide"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Fix the cause, not only the symptom"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "The same full assessment catches what bias misses"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Black mothers die about three times as often"
+  }
+ ],
+ "nclex": "Safety first. Then assess the client's own barriers, fit the plan, and connect resources. Never blame."
+}

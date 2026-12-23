@@ -838,7 +838,7 @@
     "lifespan-skin"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: Overview, Causes & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "stem": "A nurse is teaching a nursing student about clients on a medical unit. Which statements correctly link the client's risk factor to the reason it raises the risk of pressure injury? Select all that apply.",
    "options": [
@@ -868,7 +868,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "Recall the slide risk factors (incontinence, fever, poor nutrition, diminished sensation, advanced age), the normal albumin level, and how aging changes the skin.",
-   "hintStrategy": "Each option has two parts. Mark it true only if the client is truly at risk AND the explanation is physiologically accurate."
+   "hintStrategy": "Each option has two parts. Mark it true only if the client is truly at risk AND the explanation is physiologically accurate.",
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed",
+    "pressure-injuries-pathophysiology-risk|More risk factors: heat, age, disease, handling"
+   ],
+   "hl": [
+    "Wet skin softens (maceration). Stool enzymes digest the skin.",
+    "Weight loss and muscle atrophy remove padding.",
+    "The client cannot feel the discomfort that normally says “shift your weight.”",
+    "raises the metabolic rate, so cells need more oxygen."
+   ]
   },
   {
    "id": "m21b-003",
@@ -912,7 +922,7 @@
     "skin-assessment-lesions"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: The Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "The nurse inspects and palpates the pressure points of several clients on bed rest in good light. Which findings are correctly matched with their meaning? Select all that apply.",
    "options": [
@@ -975,7 +985,15 @@
    "hintContent": "Recall what a subscale score of 1 means, what a normal albumin is, and which prevention measure targets moisture.",
    "hintStrategy": "Find the single worst piece of data in the stem, then choose the option that directly addresses it.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-pathophysiology-risk|Common traps"
+   ],
+   "hl": [
+    "if moisture scores 1 from constant incontinence, that area needs action now. Cleanse promptly and apply a barrier cream.",
+    "A 1 in any area is the worst score for that area."
+   ]
   },
   {
    "id": "m21b-006",
@@ -1019,7 +1037,7 @@
     "pressure-injuries-pathophysiology-risk"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injury Prevention: Nutrition, Skin Hygiene, Repositioning & Devices",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "stem": "A 78-year-old client on bed rest after a stroke has an area of nonblanchable redness on intact skin over the right heel. The Braden score is 12. Which supportive measures should the nurse include in the plan? Select all that apply.",
    "options": [
@@ -1058,7 +1076,7 @@
     "pressure-injuries-pathophysiology-risk"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injury Prevention: Nutrition, Skin Hygiene, Repositioning & Devices",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "stem": "A client with a Braden score of 10 is placed on a low-air-loss mattress. The nurse is orienting a newly hired nurse to the client's care. Which statement by the new nurse indicates a need for further teaching?",
    "options": [
@@ -1199,7 +1217,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injury Prevention: Nutrition, Skin Hygiene, Repositioning & Devices",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "stem": "A bedbound client has nonblanchable erythema on intact skin over the right greater trochanter, documented by the RN this morning. The RN observes an unlicensed assistive personnel (UAP) providing care. Which action by the UAP requires the RN's immediate intervention?",
    "options": [
@@ -1298,7 +1316,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A client with darkly pigmented skin has been on bed rest for 3 days. Over the left heel, the nurse notes an intact area that looks slightly darker and more purplish than the surrounding skin. Which approach should the nurse use to decide whether this is a Stage 1 pressure injury?",
    "options": [
@@ -1360,7 +1378,7 @@
    "topic": "pressure-injuries-staging",
    "alsoTests": [],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "The nurse is assessing residents in a long-term care facility. Which findings indicate full-thickness skin loss (a Stage 3 or Stage 4 pressure injury)? Select all that apply.",
    "options": [
@@ -1390,7 +1408,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the deepest tissue that defines each of the four stages, what ‘full thickness’ means, and why wound depth varies by body location.",
-   "hintStrategy": "Ask of each finding: which tissue is exposed? Judge by the tissue named, not by words like ‘shallow’ or ‘deep.’"
+   "hintStrategy": "Ask of each finding: which tissue is exposed? Judge by the tissue named, not by words like ‘shallow’ or ‘deep.’",
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "goes through the whole skin into fat",
+    "Over the heel or ankle, there is little fat.",
+    "means you can see or feel muscle, tendon, bone, or other supporting structures."
+   ]
   },
   {
    "id": "m21b-020",
@@ -1581,7 +1608,7 @@
     "pressure-injuries-staging"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: The Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A client has a Stage 3 ischial pressure injury with visible fat and no muscle, tendon, or bone seen or felt. During the weekly assessment, the nurse finds tissue destroyed 2 cm beneath the intact skin along the lower wound edge. Which documentation and measurement practices are correct? Select all that apply.",
    "options": [
@@ -1686,7 +1713,7 @@
     "wound-healing-intention-phases"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Wound Care: RYB Color Guide & Debridement",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "stem": "A provider prescribes wet-to-dry dressings every 6 hours for a client's Stage 3 pressure injury. On assessment, the wound bed is 100% beefy red granulation with a thin pink rim at the edges and scant serous drainage. Which statement best explains why the nurse should clarify this prescription?",
    "options": [
@@ -1918,7 +1945,15 @@
    "hintContent": "Recall the expected findings of the inflammatory and proliferative phases, the exudate types, and the timing and signs of dehiscence.",
    "hintStrategy": "Sort the findings into expected versus unexpected for their postoperative day; the unexpected one is the priority.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "wound-healing-complications|Dehiscence: what if the wound reopens?",
+    "wound-healing-intention-phases|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A “pop” after coughing plus a gush of pink drainage means the wound may be opening; protect it and call the surgeon.",
+    "Edges pulling apart on a closed incision suggest dehiscence."
+   ]
   },
   {
    "id": "m21b-037",
@@ -1999,7 +2034,7 @@
     "skin-therapies-pharm"
    ],
    "ref": "Module 21 · Exemplar 21.C Wound Healing · Health Promotion, Factors Affecting Healing & Exudate Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "stem": "A 68-year-old client with an open leg wound healing by secondary intention brings a medication list to the wound clinic. Which statements correctly identify a medication that may delay healing and the reason? Select all that apply.",
    "options": [

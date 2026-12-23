@@ -182,7 +182,8 @@
      "bullets": [
       "Noise exposure → hearing loss",
       "Puncture wound → tetanus",
-      "Asbestos inhalation → chronic lung disease"
+      "Asbestos inhalation → chronic lung disease",
+      "<b>Treat today’s injury before preventing the next one.</b> After a fall with hip pain and a shortened leg, check pain, circulation, and sensation first. Ask about loose rugs later."
      ]
     },
     {
@@ -207,7 +208,9 @@
       "<b>Neighborhood and built environment:</b> safe housing, clean air and water, and freedom from violence.",
       "<b>Health care access and quality:</b> culturally competent, affordable, evidence-based care.",
       "<b>Social and community context:</b> support systems, recreation, discrimination, and isolation.",
-      "<b>Education access and quality:</b> quality schooling, technology access, and literacy."
+      "<b>Education access and quality:</b> quality schooling, technology access, and literacy.",
+      "<b>Urgent body problem first, barrier second.</b> A client who rations insulin and has a high glucose with nausea needs assessment and a call to the provider now. Then get social work for the cost.",
+      "<b>No safe place to sleep or no food today:</b> act today. Ask where the client will sleep tonight and contact social work before teaching."
      ],
      "table": {
       "headers": [
@@ -560,7 +563,10 @@
        ]
       ]
      },
-     "example": "A student says a balance class for adults who never fell is secondary “because they are high risk.” Correct the student. No fall has happened yet, so the class is primary prevention."
+     "example": "A student says a balance class for adults who never fell is secondary “because they are high risk.” Correct the student. No fall has happened yet, so the class is primary prevention.",
+     "bullets": [
+      "<b>Same teaching, new level:</b> daily foot checks for a client who already has diabetes are tertiary. The disease is there, and the goal is to prevent harm from it."
+     ]
     },
     {
      "heading": "How do national goals and populations guide care?",
@@ -680,7 +686,10 @@
         "Affirm the change. Keep routine follow-up."
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Typical time frames:</b> precontemplation means no plan to change in the next 6 months. Contemplation means within 6 months. Preparation means within the next month. Action is the first 6 months of doing it. Maintenance is after 6 months."
+     ]
     },
     {
      "heading": "How do I talk to build motivation?",
@@ -723,6 +732,9 @@
       "Agree on an action, amount, frequency, and review date.",
       "Plan support and a response to likely barriers.",
       "Compare results with the goal and revise together."
+     ],
+     "bullets": [
+      "<b>Safety before goals:</b> new chest tightness or shortness of breath with activity needs a prompt provider visit before any exercise plan, even a walking plan."
      ]
     },
     {
@@ -989,7 +1001,10 @@
         "Better memory, focus, sleep, and mood. ↓ anxiety, depression, dementia, Parkinson disease risk. Builds new brain connections (neuroplasticity)."
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>Depression:</b> activity can help mood, stress, and sleep. It works along with treatment and does not replace it."
+     ]
     },
     {
      "heading": "What types of exercise are there?",
@@ -1110,7 +1125,9 @@
       "Encourage family and community participation.",
       "Teach safe use of exercise tools and equipment.",
       "Advocate for access to gyms, parks, and safe spaces.",
-      "Support motivation, acknowledge barriers, and celebrate progress."
+      "Support motivation, acknowledge barriers, and celebrate progress.",
+      "<b>Practice the skill the client wants back.</b> For gardening, practice standing up from a chair and carrying a light watering can.",
+      "<b>Client with a disability:</b> first ask what they can do, what they enjoy, and any restrictions. Then suggest activities or a referral."
      ]
     },
     {
@@ -1122,7 +1139,9 @@
       "New chest discomfort or pressure",
       "Severe or new shortness of breath",
       "Dizziness or near-fainting",
-      "Sharp new pain"
+      "Sharp new pain",
+      "<b>First walk after surgery or illness:</b> the RN checks vital signs, pain, and dizziness on standing first. Then start with a short, supervised walk. Wanting to walk far does not prove the client is ready.",
+      "<b>Pregnancy warning signs:</b> vaginal bleeding, leaking fluid, regular painful contractions, chest pain, or dizziness. Stop exercise and be seen the same day."
      ]
     },
     {
@@ -1360,7 +1379,8 @@
       "<b>Mastication</b> (chewing) is the first step in digestion.",
       "<b>Saliva</b> moistens food and starts starch breakdown with the enzyme amylase.",
       "The soft palate and uvula direct food into the esophagus during swallowing.",
-      "<b>Development:</b> 20 deciduous (baby) teeth by age 2. Permanent teeth replace them by about age 6–7. Enamel wears with age, which raises decay risk."
+      "<b>Development:</b> 20 deciduous (baby) teeth by age 2. Permanent teeth start to replace them at about age 6–7. Enamel wears with age, which raises decay risk.",
+      "<b>Why dry mouth harms teeth:</b> saliva rinses away food and bacteria. With less saliva, acid stays on the teeth longer and decay risk rises."
      ]
     },
     {
@@ -1401,7 +1421,11 @@
         "Dental restoration is needed."
        ]
       ]
-     }
+     },
+     "bullets": [
+      "<b>What raises cavity risk:</b> sipping sweet drinks all day, little fluoride (such as some well water), dry mouth, and poor brushing.",
+      "<b>Chalky white bands or brown spots</b> near the gumline of a young child are signs of decay. Arrange a dental visit now."
+     ]
     },
     {
      "heading": "What should the oral assessment include?",
@@ -1415,7 +1439,8 @@
       "<b>At risk:</b> poor nutrition or hydration.",
       "<b>At risk:</b> after oral surgery or radiation therapy.",
       "<b>At risk:</b> medicine side effects (diuretics, antihistamines, anticonvulsants).",
-      "<b>At risk:</b> limited access to dental care or low income."
+      "<b>At risk:</b> limited access to dental care or low income.",
+      "<b>Look at the timing.</b> Dry mouth that starts after a new medicine, such as oxybutynin or an antihistamine, points to the drug. Report it and the start date to the provider."
      ],
      "example": "A resident with advanced dementia cannot describe pain. She has refused meals for 3 days and guards her jaw. Inspect her mouth first. Pain there may be the cause."
     },
@@ -1454,7 +1479,10 @@
       "<b>Dentures:</b> clean daily with denture cleaner or mild toothpaste.",
       "Store dentures safely, and offer privacy during removal.",
       "A red, sore spot under a denture needs inspection and a fit check.",
-      "<b>Moisture:</b> saliva substitutes for xerostomia, and sips of water through the day if swallowing is safe."
+      "<b>Moisture:</b> saliva substitutes for xerostomia, and sips of water through the day if swallowing is safe.",
+      "<b>Fluid restriction:</b> ice chips count as fluid. Try mouth care and a saliva substitute first.",
+      "<b>Denture safety:</b> use a labeled cup, never a napkin or meal tray. Clean dentures over a sink lined with a towel or partly filled with water, so they do not break.",
+      "<b>After vomiting:</b> rinse with water, or with 1 teaspoon of baking soda in a cup of water. Do not brush right away, because acid softens enamel. Wait at least 30 minutes; some guides say an hour."
      ]
     },
     {
@@ -1469,7 +1497,10 @@
       "Inspect dentures and tissues, and add safe moisture.",
       "Record findings, help given, tolerance, and follow-up."
      ],
-     "example": "Right after oral care, a client with low alertness starts gurgling and the oxygen level drops. Clear the airway first. Call for help and document after."
+     "example": "Right after oral care, a client with low alertness starts gurgling and the oxygen level drops. Clear the airway first. Call for help and document after.",
+     "bullets": [
+      "<b>Dementia:</b> choose a calm, regular time. Set up the brush, give one step at a time, and show each step. If the client refuses, try again later. Do not skip care or switch to foam swabs, which clean poorly."
+     ]
     },
     {
      "heading": "Who does oral care, and did it work?",
@@ -1480,7 +1511,9 @@
       "Ask about comfort. Look for less debris and dryness.",
       "Can the client eat or speak more easily?",
       "Persistent sores, tooth pain, swelling, pus, unexplained bleeding, or loose teeth need evaluation.",
-      "Oral and body disease are linked, but do not claim one always causes the other."
+      "Oral and body disease are linked, but do not claim one always causes the other.",
+      "<b>Airway emergency:</b> facial or neck swelling with fever, drooling, a muffled voice, or trouble swallowing. Get help right away.",
+      "<b>New stroke with no swallow screen yet:</b> the RN does the first oral care, because the choking risk is unknown."
      ]
     },
     {
@@ -1704,7 +1737,8 @@
      "bullets": [
       "Obesity and type 2 diabetes",
       "High blood pressure, stroke, and heart disease",
-      "Depression, anxiety, and impaired judgment"
+      "Depression, anxiety, and impaired judgment",
+      "<b>Signs that sleep loss is now unsafe:</b> dozing while driving, missed medicines, irritability, and trouble focusing. Ask family caregivers about these."
      ]
     },
     {
@@ -1833,7 +1867,8 @@
       "<b>Bedtime habits:</b> avoid work, screens, or caffeine before bed.",
       "<b>Stress and illness:</b> anxiety and pain reduce deep and REM sleep.",
       "<b>Substances:</b> caffeine, nicotine, alcohol, and some medicines disrupt sleep. Alcohol may cause drowsiness at first but breaks up sleep later. Never suggest it as a sleep aid.",
-      "<b>Environment:</b> a cool, dark, quiet room improves sleep."
+      "<b>Environment:</b> a cool, dark, quiet room improves sleep.",
+      "<b>What goes in a sleep diary:</b> bedtime, wake time, naps, awakenings and why, caffeine and alcohol with times, and how alert the client felt that day."
      ]
     },
     {
@@ -1846,14 +1881,22 @@
       "Reduce nighttime disruptions and noise.",
       "Suggest a sleep diary to find patterns.",
       "Promote relaxation, such as music, deep breathing, or mindfulness.",
-      "Teach healthy sleep hygiene."
+      "Teach healthy sleep hygiene.",
+      "<b>Nocturia plan:</b> drink most fluids earlier in the day, use the toilet right before bed, keep a dim night-light on, and keep the walker within reach. Time pain medicine so it works at bedtime.",
+      "<b>Toddlers:</b> use the same short routine and bedtime each night. Keep the nap, but not late in the day. No bottle in bed.",
+      "<b>Night-shift workers:</b> skip coffee near the end of the shift, limit bright light on the way home, and keep the same sleep time on days off if possible."
      ]
     },
     {
      "heading": "When is sleepiness a danger sign?",
      "keyIdea": "New confusion, hard-to-wake clients, and slowed breathing are emergencies, not sleep problems.",
      "source": "Added for the NCLEX — not in course materials",
-     "body": "<p>A sleeping pill is not the first answer to every complaint. A client asking for one at 2330 before surgery may be anxious. Ask about the cause first.</p><p>Before any sedative, check breathing and recent opioids. Hold the sedative if breathing is already slow or shallow, and report it. Breathing pauses with low oxygen after an opioid outrank other sleep needs.</p><p>A client who cannot be awakened is not just in deep sleep. Assess right away for causes such as low blood sugar.</p><p>New confusion after a sedative is an adverse effect. Keep the client safe, assess, and report. Do not give more sedation or use restraints as the answer. New confusion in a post-op client also needs a search for a physical cause.</p>"
+     "body": "<p>A sleeping pill is not the first answer to every complaint. A client asking for one at 2330 before surgery may be anxious. Ask about the cause first.</p><p>Before any sedative, check breathing and recent opioids. Hold the sedative if breathing is already slow or shallow, and report it. Breathing pauses with low oxygen after an opioid outrank other sleep needs.</p><p>A client who cannot be awakened is not just in deep sleep. Assess right away for causes such as low blood sugar.</p><p>New confusion after a sedative is an adverse effect. Keep the client safe, assess, and report. Do not give more sedation or use restraints as the answer. New confusion in a post-op client also needs a search for a physical cause.</p>",
+     "bullets": [
+      "<b>Waking up gasping</b>, needing more pillows, and swollen ankles point to worsening heart failure. Check lung sounds, oxygen level, and weight before you think about a sleeping pill.",
+      "<b>Confused and climbing out of bed after a sedative:</b> stay with the client. Check orientation, vital signs, and oxygen level. Then call the provider.",
+      "<b>New confusion after surgery:</b> check vital signs, oxygen level, pain, and recent medicines first. Do not blame poor sleep."
+     ]
     },
     {
      "heading": "Common traps",

@@ -1,0 +1,87 @@
+{
+ "center": "How oxygen reaches the cells",
+ "note": "Air moves in, oxygen crosses into blood, and blood carries it to every cell.",
+ "branches": [
+  {
+   "title": "Air in: the airways",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Nose warms, moistens, and filters; cilia sweep mucus out",
+    "Cartilage holds the trachea open; bronchioles have muscle that can spasm",
+    "Right bronchus is shorter, wider, straighter: aspiration goes right",
+    "Negative pleural pressure keeps the lung open"
+   ]
+  },
+  {
+   "title": "Across: gas exchange",
+   "link": "continues with",
+   "kind": "concept",
+   "points": [
+    "Oxygen moves from alveoli into blood; carbon dioxide moves out",
+    "Alveoli must be open and air-filled",
+    "Capillaries around them must have good blood flow"
+   ]
+  },
+  {
+   "title": "Mismatch of air and blood",
+   "link": "fails because of",
+   "kind": "cause",
+   "points": [
+    "Low V/Q: airflow blocked by mucus, fluid, or collapsed alveoli",
+    "High V/Q: blood flow blocked by a clot",
+    "Sudden low SpO₂ with clear lungs: think clot"
+   ]
+  },
+  {
+   "title": "Drive to breathe",
+   "link": "is controlled by",
+   "kind": "concept",
+   "points": [
+    "Carbon dioxide is the main signal to breathe",
+    "High carbon dioxide: faster, deeper; low: slower",
+    "Adults 12–20; infants 30–60, count a full minute",
+    "Oxygen can hide slow breathing after opioids"
+   ]
+  },
+  {
+   "title": "Low oxygen: blood or tissue",
+   "link": "when low, shows as",
+   "kind": "sign",
+   "points": [
+    "Hypoxemia: low oxygen in blood (PaO₂, SaO₂)",
+    "Hypoxia: low oxygen in tissues; tired, irritable, confused",
+    "Low hemoglobin: SpO₂ 98% but tissues still starve"
+   ]
+  },
+  {
+   "title": "First nursing actions",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Snoring and no chest rise: open the airway first",
+    "Choking on tube feeding: stop feeding, sit up",
+    "Suspected clot: stay, sit up, oxygen, call provider",
+    "Shallow breathing from pain: treat pain, then deep breathe"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "mucus or collapse blocks air from reaching blood"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "any mismatch sends blood out low on oxygen"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "slow breathing needs action even when SpO₂ looks normal"
+  }
+ ],
+ "nclex": "When SpO₂ drops, ask: can air get in, can gas cross, can blood reach it? The normal findings point to the broken step."
+}

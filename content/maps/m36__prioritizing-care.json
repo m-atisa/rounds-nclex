@@ -1,0 +1,86 @@
+{
+ "center": "Prioritizing care",
+ "note": "Rank by how soon a delay would harm the client, not by ease or personality.",
+ "branches": [
+  {
+   "title": "Look before you rank",
+   "link": "starts with",
+   "kind": "action",
+   "points": [
+    "After report, make a quick safety round of everyone.",
+    "Check breathing, lines, alarms, call lights, and fall risks.",
+    "Learn timed tasks, staff, supplies, and client wishes."
+   ]
+  },
+  {
+   "title": "Rank by urgency",
+   "link": "is ranked by",
+   "kind": "concept",
+   "points": [
+    "High: threat to life, airway, breathing, or circulation.",
+    "Medium: harmful but not life threatening.",
+    "Low: minor and easy to fix.",
+    "New or falling values beat stable, long-standing ones."
+   ]
+  },
+  {
+   "title": "Rank your tasks",
+   "link": "sorts tasks into",
+   "kind": "action",
+   "points": [
+    "Must do: first sepsis antibiotic, new confusion, mealtime insulin.",
+    "Should do: routine dressing, daily weight.",
+    "Nice to do: hair care, tidying. Often delegate."
+   ]
+  },
+  {
+   "title": "Emergency triage",
+   "link": "uses",
+   "kind": "test",
+   "points": [
+    "Emergent: levels 1–2, life threatening or high risk.",
+    "Urgent: level 3, stable but needs two or more resources.",
+    "Nonurgent: levels 4–5, one resource or none."
+   ]
+  },
+  {
+   "title": "Real-world limits",
+   "link": "must weigh",
+   "kind": "teach",
+   "points": [
+    "Fairness: need sets the order, not likability.",
+    "Short staff or supplies: tell the manager.",
+    "Delegate within scope, then check the result.",
+    "Take your breaks. Plan around client routines."
+   ]
+  },
+  {
+   "title": "Traps that harm",
+   "link": "goes wrong with",
+   "kind": "danger",
+   "points": [
+    "Doing the easiest task first.",
+    "Trusting report without looking yourself.",
+    "Skipping rechecks after a change or a treatment."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Your own quick look prevents old-data errors"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Urgent clients turn into must-do tasks"
+  },
+  {
+   "from": 4,
+   "to": 1,
+   "label": "Life threats come before emotional needs"
+  }
+ ],
+ "nclex": "Ask three questions: Is it airway, breathing, or circulation? Is it new? Who is harmed soonest by waiting?"
+}

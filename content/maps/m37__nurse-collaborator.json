@@ -1,0 +1,90 @@
+{
+ "center": "The nurse as collaborator",
+ "note": "One shared goal, combined skills, no duplicate work, and the client as partner.",
+ "branches": [
+  {
+   "title": "What collaboration is",
+   "link": "means",
+   "kind": "concept",
+   "points": [
+    "Set goals with the client, not for them",
+    "Nurse, providers, and client share one plan",
+    "Good verbs: involve, encourage, agree on",
+    "QSEN: know it, do it, value it"
+   ]
+  },
+  {
+   "title": "Who owns the problem",
+   "link": "starts by matching",
+   "kind": "test",
+   "points": [
+    "PT: walking, stairs. OT: dressing, cooking",
+    "SLP: swallowing. RD: disease diets",
+    "Social worker: money, coping, protection",
+    "Case manager: home health and services"
+   ]
+  },
+  {
+   "title": "Partners beyond the unit",
+   "link": "also includes",
+   "kind": "concept",
+   "points": [
+    "Peers, professions, nursing groups, legislators",
+    "ACT: serious mental illness",
+    "PACE: older adults staying home",
+    "Schools and long-term care"
+   ]
+  },
+  {
+   "title": "Delegate safely",
+   "link": "is done through",
+   "kind": "action",
+   "points": [
+    "Right task, circumstance, person, directions, supervision",
+    "UAP: routine task, stable client",
+    "LPN: stable, predictable client",
+    "Tell the aide exactly what to report"
+   ]
+  },
+  {
+   "title": "What teamwork gains",
+   "link": "leads to",
+   "kind": "teach",
+   "points": [
+    "Fewer errors, complications, and deaths",
+    "Shorter stays, fewer repeat tests, lower cost",
+    "Staff stay longer and feel respected",
+    "Client follows the plan better"
+   ]
+  },
+  {
+   "title": "RN never hands off",
+   "link": "fails when",
+   "kind": "danger",
+   "points": [
+    "Assessment, teaching, evaluation, unstable clients",
+    "Aide reports a change: assess first",
+    "Wet voice or cough: stop oral intake",
+    "Conflicting teaching: agree on one method"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "scope decides who can do each task"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "the RN keeps accountability for the outcome"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "shared goals lead to better outcomes"
+  }
+ ],
+ "nclex": "Assess the client first, then call the right expert, and choose the answer that includes the client."
+}

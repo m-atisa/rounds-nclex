@@ -1,0 +1,114 @@
+[
+  {
+    "lesson": "m27/grief-nursing-care",
+    "append": {
+      "section": "Assessing the grieving client",
+      "field": "bullets",
+      "value": [
+        "<b>New chest tightness or trouble breathing is never “just grief.”</b> Assess it first as a possible heart or lung emergency.",
+        "<b>Follow up in the exam:</b> cuts, weight loss, poor hygiene, and headaches or stomach pain with no clear cause."
+      ]
+    },
+    "why": "m27-gc-041 and m27-gc-018 test these."
+  },
+  {
+    "id": "m27-gc-041",
+    "set": {
+      "guide": [
+        "grief-nursing-care|Assessing the grieving client"
+      ],
+      "hl": [
+        "New chest tightness or trouble breathing is never “just grief.” Assess it first as a possible heart or lung emergency."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m27-gc-018",
+    "set": {
+      "guide": [
+        "grief-nursing-care|Assessing the grieving client"
+      ],
+      "hl": [
+        "cuts, weight loss, poor hygiene, and headaches or stomach pain with no clear cause.",
+        "Look for signs of self-harm and self-neglect."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m27-gc-007",
+    "set": {
+      "guide": [
+        "grief-nursing-care|Normal or concerning? Reading your findings"
+      ],
+      "hl": [
+        "Report a plan, hopeless statements, or giving away belongings right away.",
+        "Screen all grieving older adults for depression"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m27-gc-008",
+    "set": {
+      "guide": [
+        "grief-nursing-care|Age, sex, culture, and substance use"
+      ],
+      "hl": [
+        "But sex alone does not predict a grief reaction. Ask; do not assume.",
+        "Some cultures discourage men from crying."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m27-gc-036",
+    "set": {
+      "guide": [
+        "grief-nursing-care|Worked case: Josie, three months after Tasha",
+        "grief-nursing-care|Normal or concerning? Reading your findings"
+      ],
+      "hl": [
+        "Safety comes first: ask about suicidal thoughts and alcohol or drug use.",
+        "screen every grieving client for suicidal thoughts and substance use."
+      ],
+      "rationale": "This client has several risk factors: the death of a child, weak support, avoidance coping through overwork, weight loss, and new insomnia triggered by the holidays. Further questions should cover suicidal thoughts, substance or alcohol use, daily nutrition, and support. Safety comes first, so the nurse asks directly about suicidal thoughts, then assesses nutrition and supports. At 3 months, her intense grief is still within the expected window, but she is at high risk if untreated."
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m27-gc-021",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught distinction or rule."
+  },
+  {
+    "id": "m27-gc-034",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught distinction or rule."
+  },
+  {
+    "id": "m27-gc-040",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught distinction or rule."
+  },
+  {
+    "lesson": "m27/grief-nursing-care",
+    "find": "; only Yadkin County still has an elected coroner.",
+    "replace": ".",
+    "why": "Sources are from about 2021 and current status could not be confirmed; the detail is not needed.",
+    "all": true
+  },
+  {
+    "lesson": "m27/grief-nursing-care",
+    "find": "(G.S. 130A-383). Only Yadkin County still has an elected coroner.",
+    "replace": "(G.S. 130A-383).",
+    "why": "Current status could not be confirmed; the detail is not needed."
+  }
+]

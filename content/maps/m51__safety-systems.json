@@ -1,0 +1,87 @@
+{
+ "center": "Safety actions, teamwork, and national goals",
+ "note": "Once a risk is found, act: protect first, restrict least, and report clearly.",
+ "branches": [
+  {
+   "title": "Clean hands and safe supplies",
+   "link": "starts with",
+   "kind": "action",
+   "points": [
+    "Alcohol rub for most care",
+    "Soap and water: soiled hands, C. difficile, norovirus",
+    "Latex: ask about bananas, kiwi, avocado"
+   ]
+  },
+  {
+   "title": "Prevent falls",
+   "link": "includes",
+   "kind": "action",
+   "points": [
+    "Bed low and locked, call light in reach",
+    "Hourly rounds; offer the toilet",
+    "After a fall: assess before moving"
+   ]
+  },
+  {
+   "title": "Restraints last",
+   "link": "limits",
+   "kind": "danger",
+   "points": [
+    "Find the cause and try other steps first",
+    "Timed order, never as needed",
+    "Quick-release knot on the bed frame",
+    "Release every 2 hours; check blood flow"
+   ]
+  },
+  {
+   "title": "Fire",
+   "link": "responds to",
+   "kind": "danger",
+   "points": [
+    "Rescue, alarm, contain, extinguish",
+    "Pull, aim at base, squeeze, sweep",
+    "No flames or petroleum near oxygen"
+   ]
+  },
+  {
+   "title": "Clear communication",
+   "link": "depends on",
+   "kind": "action",
+   "points": [
+    "Situation, background, assessment, recommendation",
+    "Read back phone orders and critical results",
+    "Speak up twice, then go up the chain",
+    "Client getting worse: rapid response team"
+   ]
+  },
+  {
+   "title": "Rules and goals",
+   "link": "is guided by",
+   "kind": "concept",
+   "points": [
+    "Two identifiers, never the room number",
+    "Time-out before the cut",
+    "Report near misses; keep reports out of chart",
+    "OSHA enforces; NIOSH studies"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Meeting needs early avoids restraints"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Speaking up makes the time-out work"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Hand cleaning is also a national goal"
+  }
+ ],
+ "nclex": "New agitation: look for low oxygen, pain, or a full bladder before you restrain or sedate."
+}

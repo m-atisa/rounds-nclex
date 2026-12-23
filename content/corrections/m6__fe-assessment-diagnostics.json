@@ -1,0 +1,149 @@
+[
+ {
+  "lesson": "m6/fe-assessment-diagnostics",
+  "append": {
+   "section": "What do vital signs tell you?",
+   "field": "bullets",
+   "value": "<b>Orthostatic drop:</b> within 3 minutes of standing, systolic BP falls 20 mm Hg or more, or diastolic falls 10 or more. This suggests low volume."
+  },
+  "why": "defines the finding tested in x2-072"
+ },
+ {
+  "lesson": "m6/fe-assessment-diagnostics",
+  "append": {
+   "section": "What does hematocrit show?",
+   "field": "bullets",
+   "value": "<b>Sudden bleeding:</b> the first hematocrit can look normal, because red cells and plasma are lost together. It falls later, as fluid moves in. Watch the trend, vital signs, and perfusion."
+  },
+  "why": "course-test 038; not taught"
+ },
+ {
+  "lesson": "m6/fe-assessment-diagnostics",
+  "find": "An 18-month-old has had diarrhea",
+  "replace": "A 10-month-old has had diarrhea",
+  "why": "soft spot may already be closed at 18 months"
+ },
+ {
+  "id": "nur111-final-038",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|What does hematocrit show?",
+    "fe-assessment-diagnostics|What do vital signs tell you?"
+   ],
+   "hl": [
+    "the first hematocrit can look normal, because red cells and plasma are lost together.",
+    "Watch the trend, vital signs, and perfusion."
+   ]
+  },
+  "why": "deciding line now taught"
+ },
+ {
+  "id": "m6r-023",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?",
+    "fe-assessment-diagnostics|Common traps"
+   ],
+   "hl": [
+    "Fever, heat, and fast breathing raise them. Daily weight catches them."
+   ]
+  },
+  "why": "own lesson has the deciding line"
+ },
+ {
+  "id": "m6-x2-064",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "foods liquid at room temperature (gelatin, ice cream, popsicles). Record ice chips as half their volume."
+   ]
+  },
+  "why": "HL missed the ice chip rule"
+ },
+ {
+  "id": "m6-x2-062",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "Assistive personnel (AP) can measure and record",
+    "The nurse interprets the totals."
+   ]
+  },
+  "why": "HL missed the nurse role"
+ },
+ {
+  "id": "m6r-027",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "Infant fontanels: soft and flat is normal. Sunken suggests dehydration.",
+    "Infants: weigh diapers to measure output. Each gram of added weight is about 1 mL."
+   ]
+  },
+  "why": "HL was only the bedside story"
+ },
+ {
+  "id": "m6-x2-068",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|What do vital signs tell you?",
+    "fe-assessment-diagnostics|How concentrated are the body fluids?"
+   ],
+   "hl": [
+    "Dry and sticky suggests a fluid deficit.",
+    "when blood volume drops, the heart beats faster",
+    "When the body is short on water, serum osmolality, urine osmolality, and specific gravity rise together."
+   ]
+  },
+  "why": "answer uses three parts"
+ },
+ {
+  "id": "m6-x2-072",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|What do vital signs tell you?"
+   ],
+   "hl": [
+    "A rising pulse, a blood pressure drop on standing, fever, and fast breathing all point to low volume",
+    "systolic BP falls 20 mm Hg or more, or diastolic falls 10 or more"
+   ]
+  },
+  "why": "adds the cutoff"
+ },
+ {
+  "id": "m6-x2-074",
+  "set": {
+   "stem": "A 45-year-old client's serum osmolality is 308 mOsm/kg after several days of low fluid intake. Which responses would the nurse expect the body to make? Select all that apply.",
+   "rationale": "Serum osmolality above 300 mOsm/kg means the blood is too concentrated. The body responds by triggering thirst and releasing ADH so the kidneys hold on to water, producing a smaller volume of concentrated urine with a higher specific gravity. Older adults have a decreased thirst sensation, so they may not drink enough even when the blood is concentrated. Pale, dilute urine is tempting because the kidneys are \"responding,\" but that response belongs to excess water."
+  },
+  "why": "at 79, increased thirst was arguable because the course teaches weaker thirst in older adults"
+ },
+ {
+  "id": "nur111-final-007",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How concentrated are the body fluids?"
+   ],
+   "hl": [
+    "When blood is too dilute, the opposite happens.",
+    "Specific gravity · 1.005–1.030 · Concentrated urine · Dilute urine"
+   ]
+  },
+  "why": "HL showed the water-deficit line"
+ },
+ {
+  "id": "nur111-final-007",
+  "set": {
+   "note": "Dilute urine with low sodium fits drinking too much water. In SIADH, the body holds water, so the urine is usually concentrated (high specific gravity) even though the sodium is low. The keyed answer is still correct."
+  },
+  "why": "printed rationale links dilute urine with SIADH"
+ }
+]

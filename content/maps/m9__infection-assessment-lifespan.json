@@ -1,0 +1,90 @@
+{
+ "center": "Finding and confirming infection",
+ "note": "Who is at risk, what signs to look for at each age, and which tests prove it.",
+ "branches": [
+  {
+   "title": "Weakened defenses",
+   "link": "is more likely with",
+   "kind": "cause",
+   "points": [
+    "Chemotherapy, leukemia: too few working white cells",
+    "Steroids block inflammation and hide its signs",
+    "Diabetes, COPD, burns, poor blood flow weaken barriers",
+    "Lines, catheters, and procedures open a way in"
+   ]
+  },
+  {
+   "title": "Signs change with age",
+   "link": "looks different because",
+   "kind": "sign",
+   "points": [
+    "Young infant: poor feeding, sleepy, low temperature, maybe no fever",
+    "Under 3 months: 38°C (100.4°F) needs prompt evaluation",
+    "Older adult: new confusion, falls, incontinence, little fever",
+    "Neutropenia: fever may be the only sign"
+   ]
+  },
+  {
+   "title": "White cell clues",
+   "link": "is read from",
+   "kind": "test",
+   "points": [
+    "Total WBC normal is about 4,500 to 11,000/mm³",
+    "Neutrophils and bands up: acute bacterial infection",
+    "Lymphocytes up: often viral; eosinophils up: parasites or allergy",
+    "Low WBC in a sick client is a danger sign"
+   ]
+  },
+  {
+   "title": "Specimens and drug levels",
+   "link": "is confirmed by",
+   "kind": "test",
+   "points": [
+    "Stable client: cultures first, then antibiotic right away",
+    "Septic shock: antibiotic within 1 hour, never delayed",
+    "Trough: just before the next dose; high trough, hold and call",
+    "Antigen tests find the germ; serology finds antibodies"
+   ]
+  },
+  {
+   "title": "Nursing care",
+   "link": "is managed with",
+   "kind": "action",
+   "points": [
+    "Observe first, then ask about exposures, medicines, and procedures",
+    "Fluids, protein, rest, and comfort measures",
+    "Seizure: turn on side, check airway first",
+    "Isolated client: assess stimulation and visit often"
+   ]
+  },
+  {
+   "title": "Prevent and teach",
+   "link": "is lowered by",
+   "kind": "teach",
+   "points": [
+    "Flu vaccine yearly; pneumococcal vaccine from age 50",
+    "Pregnancy: no live MMR, no unpasteurized dairy, wash after diapers",
+    "Sinus rinse: distilled, sterile, or boiled and cooled water",
+    "Finish antibiotics; report fever during chemotherapy at once"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Weak immune response means muted or missing signs"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Subtle signs still need cultures and fast treatment"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "A low neutrophil count makes any fever an emergency"
+  }
+ ],
+ "nclex": "Draw cultures before antibiotics in a stable client. In septic shock, never let a culture delay the antibiotic."
+}

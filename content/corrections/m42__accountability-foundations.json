@@ -1,0 +1,341 @@
+[
+ {
+  "lesson": "m42/accountability-foundations",
+  "find": "such as handoffs and discharges.",
+  "replace": "such as handoffs and discharges. A safe discharge means the client can show the skills needed at home. A safe handoff means talking with the receiving nurse, not just sending papers.",
+  "why": "pro-014 and x1-027 test this; not taught"
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "append": {
+   "section": "What is accountability?",
+   "field": "bullets",
+   "value": "Sign only what is true. Witness a signature or a drug waste only if you saw it happen."
+  },
+  "why": "pro-007 and x1-012 test this; not taught in a section"
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "append": {
+   "section": "What is accountability?",
+   "field": "bullets",
+   "value": "Charting late? Label it a late entry, use the current date and time, and say when the care was given. Fix a wrong-chart entry through the facility’s correction process. Never delete or back-time an entry."
+  },
+  "why": "x1-013 and x1-028 test this; not taught"
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "append": {
+   "section": "What is accountability?",
+   "field": "bullets",
+   "value": "If you receive a critical result near shift change, act on it before you hand off."
+  },
+  "why": "x1-022 tests this; not taught"
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "find": "In many organizations, nurses are responsible for making sure",
+  "replace": "If the client is too ill to take in the information, give it to family or a surrogate now, and to the client later if able. In many organizations, nurses are responsible for making sure",
+  "why": "u7-005 tests this; it was only in the source notes"
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "find": "If an order conflicts with evidence, clarify it with the prescriber.",
+  "replace": "If an order conflicts with evidence or no longer fits the client, clarify it with the prescriber. After any practice change, check that client outcomes improved.",
+  "why": "x1-025 and x1-030 test these; not taught"
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "find": "reporting your own error.",
+  "replace": "reporting your own error, an impaired coworker, or opioid charting that does not match clients’ pain relief.",
+  "why": "x1-006 and x1-029 test possible diversion; not taught"
+ },
+ {
+  "id": "m42-x1-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule applied to a case"
+ },
+ {
+  "id": "m42-x1-017",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One rule applied to a case"
+ },
+ {
+  "id": "m42-u7-005",
+  "set": {
+   "guide": [
+    "accountability-foundations|How do laws and staffing shape nursing?"
+   ],
+   "hl": [
+    "If the client is too ill to take in the information, give it to family or a surrogate now, and to the client later if able."
+   ],
+   "difficulty": 2
+  },
+  "why": "One rule applied to a case; guide now shows it"
+ },
+ {
+  "id": "m42-pro-001",
+  "set": {
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "Then notify the provider, chart the facts, and file an event report."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-pro-007",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is accountability?",
+    "accountability-foundations|Who sets the rules and standards?"
+   ],
+   "hl": [
+    "Witness a signature or a drug waste only if you saw it happen.",
+    "Refuse to co-sign, since that is falsification and a diversion risk."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-pro-010",
+  "set": {
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "Stop her from giving care and tell the charge nurse or supervisor right away.",
+    "Friendship does not outweigh client safety."
+   ]
+  },
+  "why": "Old highlight was about Magnet hospitals"
+ },
+ {
+  "id": "m42-pro-011",
+  "set": {
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "She does the check now, charts the real time, and tells the charge nurse."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-pro-014",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is top-of-license practice?"
+   ],
+   "hl": [
+    "A safe discharge means the client can show the skills needed at home."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-001",
+  "set": {
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "Then notify the provider, chart the facts, and file an event report."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-005",
+  "set": {
+   "guide": [
+    "accountability-foundations|What does autonomy mean in nursing?",
+    "accountability-foundations|Common traps"
+   ],
+   "hl": [
+    "You may perform needed nursing actions within scope, like repositioning, teaching, or holding an opioid when breathing is slow.",
+    "Needs a medical order or a skill you lack? Out of scope."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-006",
+  "set": {
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "reporting your own error, an impaired coworker, or opioid charting that does not match clients’ pain relief."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-012",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Witness a signature or a drug waste only if you saw it happen."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-013",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Charting late? Label it a late entry, use the current date and time, and say when the care was given."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-015",
+  "set": {
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "Then notify the provider, chart the facts, and file an event report.",
+    "A missed dose is an omission."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-020",
+  "set": {
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Assess and treat the client first.",
+    "When these conflict, client safety wins."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-022",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "If you receive a critical result near shift change, act on it before you hand off."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-024",
+  "set": {
+   "guide": [
+    "accountability-practice|What do you answer for with medications?",
+    "accountability-foundations|How the NCLEX tests this"
+   ],
+   "hl": [
+    "Then notify the provider, chart the facts, and file an event report.",
+    "Never mention the report in the chart.",
+    "It discloses, documents truthfully, and reports."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-025",
+  "set": {
+   "guide": [
+    "accountability-foundations|Why habit is not a defense"
+   ],
+   "hl": [
+    "If an order conflicts with evidence or no longer fits the client, clarify it with the prescriber."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-027",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is top-of-license practice?"
+   ],
+   "hl": [
+    "A safe handoff means talking with the receiving nurse, not just sending papers."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-028",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is accountability?"
+   ],
+   "hl": [
+    "Fix a wrong-chart entry through the facility’s correction process.",
+    "Never delete or back-time an entry."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-029",
+  "set": {
+   "guide": [
+    "accountability-foundations|What are the five components?"
+   ],
+   "hl": [
+    "reporting your own error, an impaired coworker, or opioid charting that does not match clients’ pain relief.",
+    "Stop her from giving care and tell the charge nurse or supervisor right away."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-x1-030",
+  "set": {
+   "guide": [
+    "accountability-foundations|Why habit is not a defense"
+   ],
+   "hl": [
+    "After any practice change, check that client outcomes improved."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m42-u7-003",
+  "set": {
+   "guide": [
+    "accountability-foundations|What is socialization to nursing?"
+   ],
+   "hl": [
+    "Students copy the culture around them.",
+    "Charting care not done is falsification.",
+    "If it continues, tell your clinical instructor."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ }
+]

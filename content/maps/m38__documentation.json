@@ -1,0 +1,90 @@
+{
+ "center": "Documentation: an accurate care story",
+ "note": "Act first, then chart what really happened, in order, under your own login.",
+ "branches": [
+  {
+   "title": "Why we chart",
+   "link": "exists for",
+   "kind": "concept",
+   "points": [
+    "Legal record of care given",
+    "Shares one picture with the team",
+    "Supports planning, audits, payment, research",
+    "Never replaces a direct call"
+   ]
+  },
+  {
+   "title": "A good entry",
+   "link": "is judged by",
+   "kind": "test",
+   "points": [
+    "Date, time, facts, sequence",
+    "Quote the client; name the source",
+    "Finding, action, who was told, response",
+    "“Provider aware” is incomplete"
+   ]
+  },
+  {
+   "title": "Systems and records",
+   "link": "is organized as",
+   "kind": "concept",
+   "points": [
+    "PIE, focus (DAR), problem-oriented",
+    "By exception: norms plus flow sheets",
+    "Pathway: chart a variance",
+    "Care plan, flow sheets, progress notes"
+   ]
+  },
+  {
+   "title": "Fix it openly",
+   "link": "is corrected by",
+   "kind": "action",
+   "points": [
+    "Follow policy; keep the original visible",
+    "Paper: one line, date, time, initials",
+    "Late entry: both times, clearly labeled",
+    "Never erase, hide, or backdate"
+   ]
+  },
+  {
+   "title": "Teaching and transfer",
+   "link": "continues care through",
+   "kind": "teach",
+   "points": [
+    "Chart content, method, learner, response",
+    "Teach-back or demonstration result",
+    "Send medicines, limits, needs, teaching",
+    "Failed demonstration: reteach first"
+   ]
+  },
+  {
+   "title": "Never do this",
+   "link": "is damaged by",
+   "kind": "danger",
+   "points": [
+    "Precharting or charting for others",
+    "Labels: “noncompliant,” “hostile”",
+    "Sharing logins or opening unneeded charts",
+    "Exposed record: secure first, then report"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "clear facts make errors easy to spot"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "a false entry must be corrected openly"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "the next team depends on complete notes"
+  }
+ ],
+ "nclex": "Choose the entry a stranger could act on: facts, quotes, times, and results. Safety comes before charting."
+}

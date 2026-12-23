@@ -250,7 +250,7 @@
      "body": "<p>A plan only helps if the team can find it. It may sit at the bedside, but it is usually in the medical record. In an <b>electronic health record (EHR)</b>, anyone with the right access can see it. The EHR also shows demographic data, daily care routines, diagnostic studies, social history, and monitoring needs. Examples are oxygen, medications, IV fluids, and surgical drains.</p><p>Some facilities still use paper plans. Either way, the plan supports continuity when the client moves to another unit or facility. Each facility chooses its format. Follow these guidelines:</p>",
      "bullets": [
       "Date and sign the plan.",
-      "Use category headings, approved abbreviations, and key words, not full sentences.",
+      "Use category headings, approved abbreviations, and key words, not full sentences. Never use banned ones: write “daily,” not “QD,” and “units,” not “U.”",
       "Be specific, short, and concise.",
       "Refer to the procedure manual instead of copying every step.",
       "Customize the plan with the client’s choices.",

@@ -1,0 +1,89 @@
+{
+ "center": "Alterations in self",
+ "note": "You cannot judge these by looks. Check body danger and self-harm first.",
+ "branches": [
+  {
+   "title": "Eating patterns",
+   "link": "can show as",
+   "kind": "concept",
+   "points": [
+    "Anorexia: self-starvation, distorted body image",
+    "Bulimia: binges, then purging, fasting, or exercise",
+    "Binge-eating: binges without purging"
+   ]
+  },
+  {
+   "title": "Other eating problems",
+   "link": "may also be",
+   "kind": "concept",
+   "points": [
+    "ARFID: avoids food from fear or texture",
+    "Pica: eats nonfood; check for lead",
+    "Rumination: rechews food brought back up"
+   ]
+  },
+  {
+   "title": "Body danger",
+   "link": "becomes urgent with",
+   "kind": "danger",
+   "points": [
+    "Purging: low potassium, unsafe heart rhythm",
+    "Restriction: slow heart rate, dizzy on standing",
+    "Refeeding: phosphorus, potassium, magnesium fall"
+   ]
+  },
+  {
+   "title": "SCOFF screen",
+   "link": "is screened with",
+   "kind": "test",
+   "points": [
+    "Five questions, asked privately as written",
+    "Two or more yes: refer",
+    "A screen does not diagnose"
+   ]
+  },
+  {
+   "title": "Personality disorders",
+   "link": "may involve",
+   "kind": "sign",
+   "points": [
+    "Rigid patterns that harm relationships",
+    "Firm, steady, respectful limits",
+    "Chart behavior and words, not labels"
+   ]
+  },
+  {
+   "title": "Nursing care",
+   "link": "is helped by",
+   "kind": "action",
+   "points": [
+    "Hopeless words: ask directly about suicide",
+    "Build trust and set small goals",
+    "Work with mental health and dietitian"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Purging and restriction harm the heart"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Positive screen leads to referral"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Assess self-harm risk first"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Any restriction can harm nutrition"
+  }
+ ],
+ "nclex": "Report low potassium, low phosphorus, fainting, or self-harm words before body-image teaching. Normal weight does not mean safe."
+}

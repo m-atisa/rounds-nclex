@@ -109,7 +109,7 @@
      "source": "Module 36 study guide §1, p. 2493; §2 (report now or wait), p. 2494",
      "body": "<p><b>Clinical decision making</b> is the process nurses use to evaluate and select the best actions when choices are available. It applies even when you evaluate a situation and decide <b>not</b> to act. Choosing to watch and reassess is a real decision. You are accountable for it, so document what you saw and why you waited.</p><p>Decisions happen in two kinds of situations. Some are routine, such as when to give a bath. Others are complex. They have no clear answer, no standard procedure, and competing demands. A full assignment is a good example. Every client needs something, and you cannot do it all at once.</p><p>Decision making touches every part of nursing. It shapes bedside care, professional behavior, and accountability. You weigh each client’s needs, preferences, and time-bound tasks, such as medicines. One common choice is whether a new finding must be reported to the provider now or can wait until morning rounds.</p>",
      "bullets": [
-      "<b>Report now:</b> a new, unexpected, or worsening finding, or one that could harm the client before rounds.",
+      "<b>Report now:</b> a new, unexpected, or worsening finding, or one that could harm the client before rounds. Urine output under 30 mL/hr for 2 hours is one example.",
       "<b>Can wait:</b> a stable, expected, or chronic finding with no change from baseline, documented and rechecked."
      ],
      "check": {
@@ -121,7 +121,7 @@
      "heading": "Five types of decisions nurses make",
      "keyIdea": "Nurses make ethical and value-based, prioritization, time management, scheduling, and personal and professional decisions; naming the type helps you pick the right tool.",
      "source": "Module 36 study guide §3, pp. 2499–2500",
-     "body": "<p>Your course sorts nursing decisions into five types. Many real choices mix more than one type. Naming the main type helps you choose how to decide.</p>",
+     "body": "<p>Your course sorts nursing decisions into five types. Many real choices mix more than one type. Naming the main type helps you choose how to decide. When a competent adult refuses treatment, make sure the refusal is informed. Then respect it, tell the provider, and document.</p>",
      "table": {
       "headers": [
        "Type",
@@ -303,7 +303,7 @@
      "bullets": [
       "Give clear directions: what to do, when, and which results to report right away.",
       "When a UAP reports an abnormal finding, assess the client yourself.",
-      "For deeper delegation content, see <b>Module 39 Managing Care</b>."
+      "Give a float nurse stable clients with predictable needs. For deeper delegation content, see <b>Module 39 Managing Care</b>."
      ],
      "check": {
       "q": "Which task can the RN delegate to a UAP: teaching insulin injection, checking vital signs on a stable client, or assessing a new admission?",
@@ -457,7 +457,7 @@
       "<b>Recognize cues:</b> Ms. Grant has severe pain, falling SpO2, and new pain on breathing in. Others look stable from report.",
       "<b>Analyze:</b> In sickle cell disease, chest pain, low oxygen, and new breathing symptoms can mean acute chest syndrome. That is a breathing emergency.",
       "<b>Prioritize:</b> see Ms. Grant first. Mr. Lee is next for expected pain. Then Mrs. Shaw: crying may mean pain, fear, or depression. Then Mr. Ortiz, then Mr. Kent.",
-      "<b>Act:</b> assess Ms. Grant’s breathing and lungs, give oxygen and pain medicine as prescribed, and report to the provider now. Keep her warm and avoid cold packs.",
+      "<b>Act:</b> assess Ms. Grant’s breathing and lungs, give oxygen, fluids, and pain medicine as prescribed, and report to the provider now. Keep her warm and avoid cold packs.",
       "<b>Delegate:</b> ask the UAP to take vital signs on Mr. Kent and help Mr. Lee walk after his pain is controlled. Tell the UAP to report any pulse over 100 or SpO2 under 94% at once.",
       "<b>Manage time:</b> cluster Mr. Ortiz’s assessment and medicines into one visit in full protective equipment.",
       "<b>Evaluate:</b> Ms. Grant’s SpO2 is 95% on oxygen and pain is 6/10. Mrs. Shaw shares fear about a new diagnosis. You plan time to talk and offer support."

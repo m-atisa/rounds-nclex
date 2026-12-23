@@ -286,19 +286,23 @@
       "q": "A UAP reports a pulse of 118 on a stable post-op client. Who interprets it?",
       "a": "The RN. The UAP collected and reported data. Interpreting it and acting is nursing judgment, which cannot be delegated."
      },
-     "source": "Added for the NCLEX — not in course materials (NCSBN–ANA delegation guidelines; builds on the delegation function, study guide p. 2621)"
+     "source": "Added for the NCLEX — not in course materials (NCSBN–ANA delegation guidelines; builds on the delegation function, study guide p. 2621)",
+     "bullets": [
+      "<b>Unsafe task in progress:</b> step in and make the client safe first. Give the UAP feedback in private afterward."
+     ]
     },
     {
      "heading": "What if the unit is short-staffed?",
      "keyIdea": "Protect RN-only work, delegate only routine tasks, and escalate for help.",
-     "body": "<p>Both the number of nurses and their academic and clinical qualifications directly affect <b>morbidity</b> (complications), <b>mortality</b> (death), and cost. Too many clients per nurse means more medication errors, falls, missed assessments, and delayed interventions.</p><p>Staffing is measured by nurse-to-patient ratio or nursing hours per patient day. Shortages come from retirements, rising demand in psychiatric, geriatric, and pediatric care, and pandemic burnout. They raise stress and adverse events. So <b>skill mix</b> must match <b>acuity</b>.</p><p>Your course guide says 14 U.S. states have staffing rules, but only California mandates hospital nurse-to-patient ratios. Current standard: Oregon also passed hospital ratios in 2023, phased in from 2024, and Massachusetts sets ICU ratios. On a course exam, expect \"14 states, only California.\" On the NCLEX, state laws are not tested; safe staffing is.</p><p>When a unit suddenly loses three licensed staff, \"work faster\" is not the answer. Do this:</p>",
+     "body": "<p>Both the number of nurses and their academic and clinical qualifications directly affect <b>morbidity</b> (complications), <b>mortality</b> (death), and cost. Too many clients per nurse means more medication errors, falls, missed assessments, and delayed interventions.</p><p>Staffing is measured by nurse-to-patient ratio or nursing hours per patient day. Shortages come from retirements, rising demand in psychiatric, geriatric, and pediatric care, and pandemic burnout. They raise stress and adverse events. So <b>skill mix</b> must match <b>acuity</b>.</p><p>Your course guide says 14 U.S. states have staffing rules, but only California mandates hospital nurse-to-patient ratios. Current standard: Oregon also passed hospital ratios in 2023, phased in from 2024. Massachusetts and New York set ICU ratios. On a course exam, expect \"14 states, only California.\" On the NCLEX, state laws are not tested; safe staffing is.</p><p>When a unit suddenly loses three licensed staff, \"work faster\" is not the answer. Do this:</p>",
      "bullets": [
       "Escalate through the chain of command for more staff.",
       "Reallocate RNs to unstable clients, admissions, high-acuity assessments, and medications.",
       "Give stable, routine clients to the LPN.",
       "Use differentiated practice: delegate stable, routine tasks to UAP with clear report rules.",
       "Cluster care. Use case management and critical pathways to protect key safety and discharge steps.",
-      "Never push RN-only work onto UAP."
+      "Never push RN-only work onto UAP.",
+      "<b>Float nurse:</b> assign stable clients whose care uses skills the nurse already has, such as a day-2 post-op client on oral medications. Do not assign drips, new tubes, or new admissions that need unit-specific training."
      ],
      "example": "Three nurses call out at 0700. The charge nurse calls the supervisor first. RNs take fresh post-op clients and a heparin drip. The LPN takes stable clients on oral medications. UAP do hygiene and routine vital signs.",
      "check": {
@@ -323,7 +327,10 @@
       "q": "A competent client with heart failure removes the nasal cannula because it hurts the ears. SpO2 is 90%. What should the nurse do?",
       "a": "Ask why, explain the risk, and offer fixes like ear padding, or ask the provider about another device. If the client still declines, respect it, notify the provider, and document the talk. Do not force the oxygen, and do not just leave it off without discussing the risk."
      },
-     "source": "Module 39 study guide, p. 2623 (Safety Alerts: patient-focused care, handoffs); SBAR added for the NCLEX"
+     "source": "Module 39 study guide, p. 2623 (Safety Alerts: patient-focused care, handoffs); SBAR added for the NCLEX",
+     "bullets": [
+      "<b>Impaired coworker:</b> slurred speech, unsteady walk, or alcohol smell is a danger to clients now. Tell the charge nurse or supervisor right away so the person is removed from care. Do not wait, cover, or handle it alone."
+     ]
     },
     {
      "heading": "Six related concepts that decide close calls",
@@ -424,7 +431,8 @@
       "<b>Delegation:</b> which task fits a UAP?",
       "<b>Assignment:</b> which client fits the LPN?",
       "<b>Model fit:</b> which model fixes this unit's problem?",
-      "<b>Leadership:</b> short staffing, unsafe requests, or handoffs."
+      "<b>Leadership:</b> short staffing, unsafe requests, or handoffs.",
+      "<b>Who do I see first?</b> The client with a new change in breathing, oxygen level, circulation, or alertness. New restlessness with a low SpO2, or a slow breathing rate after an opioid, comes before pain, scheduled medicines, or teaching."
      ],
      "steps": [
       "<b>Read the stem:</b> Which task can go to the UAP? (A) Teach a new incentive spirometer. (B) Get a clean-catch urine from a stable client. (C) Determine whether a foot wound is healing. (D) Feed a client who began coughing at breakfast.",
@@ -501,7 +509,7 @@
      "heading": "Course source & clinical clarification",
      "body": "<p>Source: Module 39 study guide, pp. 2621–2625: glossary, managed care goals and nurse functions, HMO vs. PPO (p. 2622), care models (pp. 2622–2624), Safety Alerts (p. 2623), staffing evidence (p. 2624), related concepts (p. 2625). Scenarios: loss of three licensed staff (p. 2624) and SNF care (p. 2626).</p>",
      "bullets": [
-      "Your course guide says 14 states have staffing rules and only California mandates hospital ratios. Current standard: Oregon passed hospital ratios in 2023 (phased in from 2024), and Massachusetts mandates ICU ratios. On a course exam, expect \"only California\"; the NCLEX does not test state laws.",
+      "Your course guide says 14 states have staffing rules and only California mandates hospital ratios. Current standard: Oregon passed hospital ratios in 2023 (phased in from 2024). Massachusetts and New York mandate ICU ratios. On a course exam, expect \"only California\"; the NCLEX does not test state laws.",
       "Most states still use staffing committees or disclosure.",
       "Added the five rights and delegation vs. assignment (NCSBN–ANA guidelines).",
       "Added SBAR for the Safety Alert on verbal handoffs.",
@@ -672,7 +680,10 @@
       "q": "A new case manager orders a hospital bed and oxygen before meeting a client with COPD. What was skipped?",
       "a": "Holistic assessment. The client may already own oxygen, have no room for a bed, or have barriers that change the plan. Referrals come after assessment."
      },
-     "source": "Module 39 study guide, p. 2626 (core responsibilities of the nurse case manager; Scenario 3, Mr. Montoya)"
+     "source": "Module 39 study guide, p. 2626 (core responsibilities of the nurse case manager; Scenario 3, Mr. Montoya)",
+     "bullets": [
+      "<b>Language and family:</b> use a professional interpreter, not a relative. Ask the client whom to include in decisions."
+     ]
     },
     {
      "heading": "What makes a program work?",
@@ -682,7 +693,8 @@
       "High-volume or high-risk diagnoses, such as total hip replacement or a traumatic brain injury seen in the ED.",
       "Multiple comorbidities, or an acute stay of 3 days or more.",
       "Need for ventilator support or home health care.",
-      "Functional decline during the stay. Example: a client with Parkinson disease, admitted for an infection, loses function over 4 days. Now the client needs home health or a rehab facility."
+      "Functional decline during the stay. Example: a client with Parkinson disease, admitted for an infection, loses function over 4 days. Now the client needs home health or a rehab facility.",
+      "<b>Going home on a ventilator:</b> before discharge, confirm the ventilator and backup power, tell the power company, watch caregivers show suctioning and alarm steps, and set up home nursing."
      ],
      "table": {
       "headers": [
@@ -791,7 +803,11 @@
       "q": "On day 2 of a hip pathway, the client gets lightheaded after 10 feet. What should the bedside nurse do?",
       "a": "Sit the client down safely and assess (orthostatic vital signs, pain). Then notify per the pathway, start the next steps, and document the variance."
      },
-     "source": "Module 39 study guide, p. 2628 (Managing Variances); variance sources added"
+     "source": "Module 39 study guide, p. 2628 (Managing Variances); variance sources added",
+     "bullets": [
+      "<b>Variances that can be emergencies:</b> a fast pulse with low blood pressure can mean bleeding. Put the client back to bed and assess now. A warm, swollen, painful calf can mean a clot. Stop walking, keep the client in bed, and notify the provider.",
+      "<b>Record it now.</b> Chart the variance, what you did, and whom you told. Do not leave it for the next shift."
+     ]
     },
     {
      "heading": "Case management across the lifespan",
@@ -836,7 +852,13 @@
       "q": "A 28-year-old with a moderate intellectual disability lives with an aging parent and wants to work. What should the plan include?",
       "a": "Vocational or supported employment, transportation, and future housing options planned with the client and parent. Avoid unrealistic goals and avoid deciding for the client."
      },
-     "source": "Module 39 study guide, pp. 2628–2629 (Case Management Across the Lifespan; Scenario 4); abuse and DSS reporting added"
+     "source": "Module 39 study guide, pp. 2628–2629 (Case Management Across the Lifespan; Scenario 4); abuse and DSS reporting added",
+     "bullets": [
+      "<b>Opioid use in pregnancy:</b> link the client to prenatal care plus medicine treatment, such as methadone or buprenorphine. Withdrawal or a taper often leads to relapse and overdose.",
+      "<b>Cleft lip and palate:</b> arrange feeding help and special bottles first. Plan both repairs, then hearing and speech follow-up. Do not close the case after the lip repair.",
+      "<b>Many medicines, many prescribers:</b> ask a pharmacist to review them all, look for duplicates, and send one list to every prescriber. Do not tell the client to stop a medicine.",
+      "<b>Abuse told in secret:</b> do not promise to keep it secret. Say kindly that you must report it so the client can get help."
+     ]
     },
     {
      "heading": "Common traps: look-alikes to tell apart",
@@ -1183,7 +1205,7 @@
     {
      "heading": "How does the U.S. compare with other countries?",
      "keyIdea": "The U.S. spends the most, yet its outcomes lag other high-income countries, so spending more does not equal better health.",
-     "body": "<p>The Commonwealth Fund compares the U.S. with other high-income countries. The U.S. spends the most on health care, but its results lag. Unlike Canada and the UK, the U.S. does not use a nationalized (socialized) system. The key facts are listed below.</p><p>Your course guide says the U.S. has the highest obesity rate, chronic disease burden, and suicide rate, and the lowest life expectancy. Current data: these rankings are among high-income peer countries, not every country in the world. On a course exam, expect the guide's list. On the NCLEX, the point is that more spending does not mean better health.</p><p>Countries pay for care in four main ways, shown in the table. The key question is who pays and who owns the hospitals.</p>",
+     "body": "<p>The Commonwealth Fund compares the U.S. with other high-income countries. The U.S. spends the most on health care, but its results lag. Unlike Canada and the UK, the U.S. does not use a nationalized (socialized) system. The key facts are listed below.</p><p>Your course guide says the U.S. has the highest obesity rate, chronic disease burden, and suicide rate, and the lowest life expectancy. Current data: these comparisons are with high-income peer countries, not every country in the world. The U.S. suicide rate is above average for peers but not the highest; South Korea’s is higher (OECD, 2025). On a course exam, expect the guide's list. On the NCLEX, the point is that more spending does not mean better health.</p><p>Countries pay for care in four main ways, shown in the table. The key question is who pays and who owns the hospitals.</p>",
      "table": {
       "headers": [
        "System",
@@ -1223,8 +1245,8 @@
       "a": "Socialized insurance. The government pays, but delivery is private. In socialized medicine, the state also owns facilities and employs physicians."
      },
      "bullets": [
-      "<b>The U.S. paradox:</b> the most spending, yet the highest obesity rate, the highest chronic disease burden, the highest suicide rate, and the lowest life expectancy.",
-      "<b>Disease burden:</b> in 2017 the U.S. DALY rate was 31% higher than in other developed countries.",
+      "<b>The U.S. paradox:</b> the most spending, yet the highest obesity rate, the highest chronic disease burden, a high suicide rate, and the lowest life expectancy.",
+      "<b>Disease burden:</b> the U.S. loses more healthy years of life to illness and early death (DALYs) than similar wealthy countries. Your course guide gives 31% more in 2017.",
       "<b>Cost drivers:</b> administrative waste, high drug prices, and public health shocks. COVID-19 was estimated to cost the U.S. economy more than $16 trillion.",
       "<b>Cost-containment and access strategies:</b> more telehealth, more transparency, ongoing quality monitoring, small-business insurance pools, buying insurance across state lines, and Medicare-for-All or public options."
      ],
@@ -1380,7 +1402,14 @@
       "<b>Avoid repeats:</b> check for labs already drawn; cluster care and lab draws.",
       "<b>Prepare for discharge:</b> teach-back, an affordability check, follow-up within 7 days, home health or telehealth.",
       "<b>Advocate:</b> social work, case management, and a lower-cost equal drug discussed with the provider.",
-      "<b>Never:</b> reuse single-use devices, skip assessments, delegate outside scope, or use a product that is wrong for the client."
+      "<b>Never:</b> reuse single-use devices, skip assessments, delegate outside scope, or use a product that is wrong for the client.",
+      "<b>Emergency first, bill later.</b> Chest pressure or other emergency signs need emergency transport now, even if the client fears the cost. Emergency departments must screen and stabilize everyone.",
+      "<b>Client is stretching insulin:</b> check the glucose and ask about nausea and vomiting first. Then work on the cost.",
+      "<b>Not ready for discharge:</b> new confusion or a falling SpO2 goes to the provider before the client leaves, no matter the planned date.",
+      "<b>Teach-back fails:</b> reteach right away and have the client show you again before discharge.",
+      "<b>Cheaper product, poor fit:</b> thin film cannot hold heavy wound drainage. Ask for the product that fits the wound and explain why.",
+      "<b>One sitter, many clients:</b> give the scarce resource to the client in the most danger now, such as one with delirium who is climbing out of bed.",
+      "<b>Did it work?</b> Look for better results and lower use: fewer infections, ED visits, and catheter days. Lower spending with more falls is not success."
      ],
      "example": "During discharge, a client with COPD says the new inhaler costs $350 a month. The nurse does not suggest skipping doses. The nurse asks about coverage, tells the provider so a covered option can be considered, and refers to social work before discharge.",
      "check": {
@@ -1486,7 +1515,7 @@
      "heading": "Course source & clinical clarification",
      "body": "<p>Source: Module 39 study guide, Exemplar 39.B, p. 2630: public and private insurance, socialized medicine and insurance, the U.S. cost crisis, payment and cost-sharing terms, and international views. The source notes DRGs, PPS, mandatory and voluntary insurance continue on pp. 2631–2632. DRGs also appear on p. 2627.</p>",
      "bullets": [
-      "Your course guide says the U.S. has the highest obesity, chronic disease, and suicide rates and the lowest life expectancy. Current data: these rankings are among high-income peer countries. On a course exam, expect the guide's list; on the NCLEX, the idea that spending does not equal health.",
+      "Your course guide says the U.S. has the highest obesity, chronic disease, and suicide rates and the lowest life expectancy. Current data: these comparisons are with high-income peer countries, and the U.S. suicide rate is high but not the highest. On a course exam, expect the guide's list; on the NCLEX, the idea that spending does not equal health.",
       "The source's two definitions of socialized insurance are combined: government pays, providers largely private (Canada).",
       "Added mandatory and voluntary insurance with standard examples, plus a PPS definition, to complete the framework.",
       "Added coinsurance, premium, Medicare parts, Medicaid long-term care, and CMS hospital-acquired condition and readmission policies.",

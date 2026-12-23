@@ -391,7 +391,16 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "enteral-tube-feeding|Aspiration and tube displacement",
+    "enteral-tube-feeding|Worked case: Mr. Brooks, PEG feeds, meds, then coughing"
+   ],
+   "hl": [
+    "Assess breathing, SpO2, lung sounds, and vital signs.",
+    "SpO2 is 94% on 2 L, and he is coughing less.",
+    "The feed stays off until the provider reviews him."
+   ]
   },
   {
    "id": "m5-et-013",
@@ -459,7 +468,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -490,7 +499,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -662,7 +671,17 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "enteral-tube-feeding|Refeeding syndrome: feeding a starved body too fast",
+    "enteral-tube-feeding|Worked case: Ms. Dale’s refeeding labs"
+   ],
+   "hl": [
+    "weakness, trouble breathing, heart rhythm changes",
+    "Low phosphate is the hallmark.",
+    "Report falling levels right away.",
+    "Notify the provider now with the trend."
+   ]
   },
   {
    "id": "m5-et-021",
@@ -857,7 +876,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "enteral-tube-feeding|Aspiration and tube displacement"
+   ],
+   "hl": [
+    "A new PEG that comes out is urgent.",
+    "The tract has not healed, and stomach contents can leak into the abdomen.",
+    "Cover the site and notify the provider at once. Do not try to put it back in."
+   ]
   },
   {
    "id": "m5-et-027",
@@ -1166,24 +1193,24 @@
    "id": "m5-et-036",
    "topic": "enteral-tube-feeding",
    "type": "mcq",
-   "stem": "A nursing student plans to give four medications through a client’s gastrostomy tube and says, “I’ll flush 5 mL between each one to save fluid.” The client has no fluid restriction. Facility policy calls for at least 15 mL between medications. Which response by the nurse is best?",
+   "stem": "A nursing student plans to give four medications through a client’s gastrostomy tube and says, “I’ll flush 5 mL between each one to save fluid.” The client has no fluid restriction, and facility policy follows current ASPEN guidance. Which response by the nurse is best?",
    "options": [
     "“Use 5 mL, since keeping fluid low prevents abdominal fullness.”",
-    "“Follow our policy of at least 15 mL between each medication.”",
+    "“Flush with at least 15 mL of water between each medication.”",
     "“If the medicines are all liquids, you can skip the flush between them.”",
     "“Use 60 mL between each one so the tube is less likely to clog.”"
    ],
    "answer": 1,
    "optionRationales": [
-    "Incorrect. Smaller volumes can matter for clients on fluid limits, and older teaching used 5–10 mL. This client has no restriction, and policy sets a larger flush.",
-    "Correct. Current guidance suggests at least 15 mL of water before, between, and after medicines, adjusted to fluid status. The facility policy matches it.",
+    "Incorrect. Smaller volumes can matter for clients on fluid limits, and older teaching used 5–10 mL. This client has no restriction, so the larger current flush applies.",
+    "Correct. ASPEN guidance suggests at least 15 mL of water before, between, and after medicines, adjusted to fluid status. This client has no restriction.",
     "Incorrect. Liquid forms do lower clog risk. But liquids can still interact in the tube, so a flush is still needed between them.",
     "Incorrect. Flushing well prevents clogs, so the goal is right. But 60 mL between each of four medicines adds a lot of fluid and is not the policy."
    ],
    "priority": false,
    "rationale": "Water flushes between medicines keep each drug separate and prevent clogs. Some course protocols list 5–10 mL between medicines. ASPEN guidance suggests at least 15 mL before, between, and after each medicine, adjusted to the client’s fluid status. Nurses follow facility policy and provider orders, and they adjust for clients on fluid restriction with the provider. Every flush is recorded as intake.",
    "takeaway": "Flush between every medicine; follow policy, with current guidance at least 15 mL unless fluid is restricted.",
-   "hintContent": "The stem gives you both the client’s fluid status and the policy.",
+   "hintContent": "The stem gives you the client’s fluid status and tells you which guidance the policy follows.",
    "hintStrategy": "When guidance differs, follow the facility policy that reflects current evidence.",
    "ref": "Module 5 · Elimination · Enteral Tubes: Placement, Feedings, Meds & Complications · Unit 5 Elimination Lab slides 8–9; ASPEN 2017 flush volume added for the NCLEX",
    "alsoTests": [],
@@ -1253,7 +1280,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "enteral-tube-feeding|Flushes, free water, and intake and output"
+   ],
+   "hl": [
+    "Formula is not all water.",
+    "A client who cannot drink cannot answer thirst.",
+    "New confusion with a rising sodium means the brain is affected. Notify the provider now."
+   ]
   },
   {
    "id": "m5-et-039",
@@ -1321,7 +1356,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "enteral-tube-feeding|Refeeding syndrome: feeding a starved body too fast",
+    "enteral-tube-feeding|Worked case: Ms. Dale’s refeeding labs"
+   ],
+   "hl": [
+    "weakness, trouble breathing, heart rhythm changes, fluid overload, confusion, and seizures",
+    "Low phosphate is the hallmark."
+   ]
   },
   {
    "id": "m5-et-041",
@@ -1357,7 +1400,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "enteral-tube-feeding|Checking placement: X-ray first, then every use",
+    "enteral-tube-feeding|Formulas, setup, and “start low, go slow”"
+   ],
+   "hl": [
+    "Not valid: pushing air in and listening for a “whoosh.”",
+    "Never microwave it; hot spots can burn."
+   ]
   },
   {
    "id": "m5-et-042",

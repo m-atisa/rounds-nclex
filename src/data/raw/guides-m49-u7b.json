@@ -227,7 +227,10 @@
      "check": {
       "q": "A unit clerk asks for a client’s full diagnosis list to schedule a ride home. What should the nurse share?",
       "a": "Only what the ride needs: discharge time, mobility needs like a wheelchair, and who to contact. The diagnosis list is not needed."
-     }
+     },
+     "bullets": [
+      "A diagnosis does not change standard precautions. Staff use them with every client, so they do not need to know who has HIV."
+     ]
     },
     {
      "heading": "When may PHI be shared?",
@@ -239,7 +242,11 @@
       "<b>Health care providers involved in care:</b> for treatment, handoff, consults, and referrals.",
       "<b>Insurance and payers:</b> for billing and authorization, such as prior approval for a test.",
       "<b>Required by law:</b> suspected abuse, certain diseases to public health, and court orders. These are covered in the mandatory reporting lesson.",
-      "<b>Needs written authorization:</b> employers, the media, life insurance companies, and most others not involved in care."
+      "<b>Needs written authorization:</b> employers, the media, life insurance companies, and most others not involved in care.",
+      "Being a client is private too. On a psychiatric or substance use unit, or if the client opted out of the directory, do not confirm or deny that the person is there.",
+      "Caller says they are a pharmacist or provider? Call back at the listed number before you share.",
+      "Voicemail: leave only your name, the clinic name, and a call-back number. Leave out the test, the result, and the type of clinic.",
+      "Serious risk of harm, such as thoughts of suicide: ask about it directly, stay honest, and tell the care team. Never promise to keep it secret."
      ],
      "table": {
       "caption": "Practice sorting requests",
@@ -287,7 +294,10 @@
       "Do not try to fix it quietly or delete evidence. Covering up makes it worse.",
       "Learn from it. Follow the agency’s plan to prevent a repeat."
      ],
-     "example": "A nurse faxes a discharge summary to the wrong clinic. She calls the clinic, asks them to destroy it, and tells her charge nurse and the privacy officer the same hour."
+     "example": "A nurse faxes a discharge summary to the wrong clinic. She calls the clinic, asks them to destroy it, and tells her charge nurse and the privacy officer the same hour.",
+     "bullets": [
+      "Prevent common slips: check the name and second identifier on every page before you hand over papers, and check the number before you fax."
+     ]
     },
     {
      "heading": "Social media, phones, and devices",
@@ -365,6 +375,9 @@
       "Rule out rude answers like “I can’t talk to you.” The nurse should still help.",
       "Choose: “I can’t share information without her permission. I can let her know you called.”",
       "Remember the patterns: verify identity, check the client’s wishes, share the minimum, and offer another way to help."
+     ],
+     "bullets": [
+      "A client in physical danger comes before any privacy task. Treat low oxygen first, then return the calls."
      ]
     },
     {
@@ -638,7 +651,8 @@
       ]
      },
      "bullets": [
-      "Course vs. current: your study guide says bruising in infants indicates physical abuse. Current standard: any bruise on an infant who is not yet mobile is a red flag. Older, mobile babies can bruise shins and foreheads in normal play."
+      "Course vs. current: your study guide says bruising in infants indicates physical abuse. Current standard: any bruise on an infant who is not yet mobile is a red flag. Older, mobile babies can bruise shins and foreheads in normal play.",
+      "Burns that need a report: sharp edges in a sock or glove pattern (forced into hot water), or small round burns the size of a cigarette tip."
      ]
     },
     {
@@ -677,7 +691,8 @@
      "bullets": [
       "Common examples: tuberculosis, measles, pertussis, syphilis, gonorrhea, chlamydia, HIV, and hepatitis.",
       "Some diseases must be reported right away by phone. Others can be reported within days. The state list sets the timing.",
-      "A minor who consents to STI care on their own still has the disease reported to public health."
+      "A minor who consents to STI care on their own still has the disease reported to public health.",
+      "Contain first, then report. For suspected measles, mask the client and move them to an airborne isolation room, then call the health department."
      ],
      "check": {
       "q": "A client with new active tuberculosis says, “Please don’t tell anyone.” What should the nurse explain?",
@@ -694,7 +709,8 @@
       "Frequent breaks, late arrivals, or absences after weekends.",
       "Signs out more opioids than peers, or often wastes without a witness.",
       "Clients say pain is not relieved on that nurse’s shift.",
-      "Wrong counts, altered records, or mood swings."
+      "Wrong counts, altered records, or mood swings.",
+      "After an impaired nurse is removed, reassess every client that nurse cared for. The nurse must not drive home."
      ],
      "steps": [
       "If the nurse is unsafe now, tell the charge nurse or supervisor right away so the nurse is removed from client care.",
@@ -717,7 +733,11 @@
       "Document that the report was made: date, time, agency, and who took it.",
       "Don’t confront the suspected abuser, promise secrecy, or investigate yourself."
      ],
-     "example": "Good charting: “Three round bruises, 1 cm each, on inner left upper arm. Client states, ‘He grabs me when he’s mad.’” Poor charting: “Client is being abused by husband.”"
+     "example": "Good charting: “Three round bruises, 1 cm each, on inner left upper arm. Client states, ‘He grabs me when he’s mad.’” Poor charting: “Client is being abused by husband.”",
+     "bullets": [
+      "Someone else tells you about marks? Look at them yourself first. It takes minutes and is not an investigation.",
+      "A caregiver tries to leave with a child at risk: call security and the charge nurse at once. Do not block the door yourself."
+     ]
     },
     {
      "heading": "Common traps",
@@ -777,6 +797,9 @@
       "Rule out “Wait for a dietitian consult to confirm.” You do not need proof.",
       "Choose: report suspected neglect to Adult Protective Services, per facility policy, and document findings.",
       "Remember the order: safety and care first, then report, then document the report."
+     ],
+     "bullets": [
+      "Several reports waiting? Act first on the one where a client could be harmed soon, such as a child about to go home with a suspected abuser."
      ]
     },
     {

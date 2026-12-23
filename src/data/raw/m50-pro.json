@@ -472,7 +472,7 @@
    "id": "m50-pro-004",
    "topic": "qi-foundations",
    "type": "mcq",
-   "stem": "The nurse is preparing to administer a unit of packed red blood cells to a client who has been on the unit for a week and is well known to the staff. Which action best meets The Joint Commission National Patient Safety Goal for client identification?",
+   "stem": "The nurse is preparing to administer a unit of packed red blood cells to a client who has been on the unit for a week and is well known to the staff. Which action best meets The Joint Commission safety goal for client identification?",
    "options": [
     "Match the name and record number on the band to the blood bank requisition",
     "Have the client state his name and match it to the band and the blood label",
@@ -482,11 +482,11 @@
    "answer": 2,
    "optionRationales": [
     "Incorrect. Two identifiers on the band are appropriate, but the requisition is a paper request, not the product; the band must be matched to the blood label itself.",
-    "Incorrect. Having the client state his name is good practice, but one identifier does not meet the NPSG requirement for at least two.",
-    "Correct. Two client-specific identifiers stated by the client and matched to the wristband and the product meet the NPSG and prevent wrong-client transfusion.",
+    "Incorrect. Having the client state his name is good practice, but one identifier does not meet the requirement for at least two.",
+    "Correct. Two client-specific identifiers stated by the client and matched to the wristband and the product meet the goal and prevent wrong-client transfusion.",
     "Incorrect. A second verifier checking the product against the prescription is part of safe transfusion, but it confirms the right product, not the right client."
    ],
-   "rationale": "The NPSG for identification requires at least two client-specific identifiers, such as full name and date of birth, matched to the client’s band and to the medication or blood product. Having the client state the identifiers avoids the false agreement that a yes/no question can produce. Stating only one identifier, or matching the band to a requisition instead of the product, leaves the check incomplete, and checking the label against the prescription confirms the product, not the client. For blood, the product label is also verified against the client with a second qualified verifier per policy.",
+   "rationale": "The safety goal for identification requires at least two client-specific identifiers, such as full name and date of birth, matched to the client’s band and to the medication or blood product. Having the client state the identifiers avoids the false agreement that a yes/no question can produce. Stating only one identifier, or matching the band to a requisition instead of the product, leaves the check incomplete, and checking the label against the prescription confirms the product, not the client. For blood, the product label is also verified against the client with a second qualified verifier per policy.",
    "takeaway": "Use two client-specific identifiers stated by the client and matched to the band and the product, every time, regardless of familiarity.",
    "hintContent": "Think about which option would still work if the client were confused or the staff were mistaken about who is in the bed.",
    "hintStrategy": "For safety-goal items, eliminate options that rely on location, assumptions, or someone else’s memory; choose the standardized verification.",
@@ -624,10 +624,17 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Tell the provider and start the ethics and legal process at once.",
+    "Some preferences are not ethical to honor, such as refusing lifesaving blood for a child."
+   ]
   },
   {
    "id": "m50-pro-009",
@@ -664,7 +671,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -762,7 +769,15 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "qi-foundations|What is the National Quality Strategy?"
+   ],
+   "hl": [
+    "CLABSI bundles, fall rounds",
+    "Structured handoff to home health",
+    "Blood pressure control programs"
+   ]
   },
   {
    "id": "m50-pro-013",
@@ -897,7 +912,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|Worked case: Mrs. Davison’s dressing",
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "assess the client: the wound, bleeding, signs of infection, and hand movement and feeling."
+   ]
   },
   {
    "id": "m50-pro-017",
@@ -1204,7 +1226,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "When several indicators miss, target the biggest harmful gap first."
+   ]
   },
   {
    "id": "m50-pro-025",
@@ -1396,13 +1424,13 @@
    ],
    "optionRationales": [
     "Incorrect. A late dose without harm is a medication error to report, but it is not a sentinel event.",
-    "Correct. Suicide within 72 hours of discharge from a staffed around-the-clock setting is a sentinel event.",
+    "Correct. Suicide within 7 days of discharge from inpatient care is a sentinel event.",
     "Incorrect. A wrong-client medication stopped by scanning is a near miss that should be reported, not a sentinel event.",
     "Incorrect. A caught slip without a fall or injury is a near miss, not a sentinel event.",
     "Correct. A procedure on the wrong site is a sentinel event.",
     "Correct. Unintended retention of a foreign object after a procedure is a sentinel event."
    ],
-   "rationale": "The Joint Commission defines a sentinel event as a patient safety event, not primarily related to the natural course of the client’s illness, that reaches the client and results in death, permanent harm, or severe temporary harm. It also lists events that always qualify, including retained foreign objects, wrong-site procedures, and suicide within 72 hours of discharge from a staffed around-the-clock setting. These require immediate investigation and a comprehensive root cause analysis. The near misses and the late dose should still be reported because they reveal system weaknesses, but they did not reach the client with serious harm. The barcode near miss is tempting because a wrong-client error is serious, but scanning caught it before it reached the client.",
+   "rationale": "The Joint Commission defines a sentinel event as a patient safety event, not primarily related to the natural course of the client’s illness, that reaches the client and results in death, severe harm, or permanent harm. It also lists events that always qualify, including retained foreign objects, wrong-site procedures, and suicide within 7 days of discharge from inpatient care. These require immediate investigation and a comprehensive root cause analysis. The near misses and the late dose should still be reported because they reveal system weaknesses, but they did not reach the client with serious harm. The barcode near miss is tempting because a wrong-client error is serious, but scanning caught it before it reached the client.",
    "takeaway": "Sentinel events reach the client and cause death or serious harm, or are on the Joint Commission’s always-qualifying list; near misses are reported but are not sentinel events.",
    "hintContent": "For each event, ask whether it reached the client and whether it caused or is listed as causing serious harm.",
    "hintStrategy": "In classification SATA items, apply the definition strictly to each option; seriousness of the potential error is not the same as actual serious harm.",
@@ -1411,7 +1439,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "patient-safety-culture|What is a sentinel event?",
+    "patient-safety-culture|Sentinel events: course wording vs. current rules"
+   ],
+   "hl": [
+    "Invasive procedure on the wrong client or wrong site",
+    "Unintended retention of a foreign object",
+    "suicide 2 days after psychiatric discharge"
+   ]
   },
   {
    "id": "m50-pro-031",
@@ -1481,7 +1518,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -1510,7 +1547,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
    "bestAnswer": true
@@ -1544,7 +1581,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Then assess the client first: vital signs and the drug’s effects."
+   ]
   },
   {
    "id": "m50-pro-035",
@@ -1609,7 +1652,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
    "bestAnswer": true
@@ -1679,7 +1722,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1874,7 +1917,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "Tell the charge nurse or instructor about the gap and ask for a suitable task.",
+    "Never perform an act you are uncertain how to perform."
+   ]
   },
   {
    "id": "m50-pro-045",
@@ -1904,7 +1954,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "bestAnswer": true

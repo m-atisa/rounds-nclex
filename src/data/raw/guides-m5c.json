@@ -176,7 +176,7 @@
       "Reach a healthy weight, exercise, and stop smoking.",
       "Eat a high-fiber diet to prevent constipation, which presses on the bladder.",
       "Avoid bladder irritants: alcohol, caffeine, artificial sweeteners, and acidic or spicy foods.",
-      "Drink enough: <b>more than 2,000 mL/day</b>, spaced throughout the day. Do NOT limit fluids.",
+      "Drink enough: <b>more than 2,000 mL/day</b>, spaced throughout the day. Do NOT limit fluids. The exception is a client with a fluid limit order, such as in heart failure or kidney disease.",
       "Limit fluids at night to prevent nocturia."
      ],
      "steps": [
@@ -208,13 +208,13 @@
         "Stress",
         "Relaxed pelvic muscles and a weak urethra lower urethral resistance. Extra pressure comes from pregnancy, obesity, a cystocele, or a urethrocele.",
         "Leaks with sneezing, coughing, or lifting; uncontrollable leaking",
-        "Lifestyle changes, behavior therapy, Kegels, estrogen, pessary, urethral insert, surgery"
+        "Lifestyle changes, behavior therapy, Kegels, vaginal estrogen after menopause, pessary, urethral insert, surgery"
        ],
        [
         "Urge",
         "Overactive detrusor raises bladder pressure; the client cannot stop voiding",
         "Strong, sudden urge and can't hold it; nocturia",
-        "Lifestyle changes, behavior therapy, Kegels, anticholinergic and estrogen medicines"
+        "Lifestyle changes, behavior therapy, Kegels, anticholinergic medicines, vaginal estrogen after menopause"
        ],
        [
         "Reflex",
@@ -241,7 +241,7 @@
      "heading": "Stress vs. urge: strain or sudden urge?",
      "source": "Elimination Exemplars slides 9–10",
      "keyIdea": "Stress incontinence leaks with physical strain; urge incontinence leaks after a strong, sudden need to go.",
-     "body": "<p><b>Stress incontinence</b> has nothing to do with emotional stress. 'Stress' means physical strain on the belly. The pelvic muscles have relaxed and the urethra is weak, so urethral resistance is low. Pregnancy, obesity, a cystocele, or a urethrocele add pressure and push urine past the weak seal. The client leaks with a sneeze, cough, or lift. The leaking can be uncontrollable.</p><p>Treatment strengthens or supports the seal. Options include Kegels, estrogen, a pessary or urethral insert, behavior therapy, and surgery.</p><p><b>Urge incontinence</b> is the 'gotta go NOW' type. The detrusor is overactive. It squeezes when it should rest, so the client cannot hold it once the urge hits. Nocturia is common. Treatment includes cutting irritants, bladder training, Kegels, and medicines: <b>anticholinergics</b> to calm the detrusor, and estrogen.</p><p>Some clients have both types. This is <b>mixed incontinence</b>, so always ask about both triggers.</p>",
+     "body": "<p><b>Stress incontinence</b> has nothing to do with emotional stress. 'Stress' means physical strain on the belly. The pelvic muscles have relaxed and the urethra is weak, so urethral resistance is low. Pregnancy, obesity, a cystocele, or a urethrocele add pressure and push urine past the weak seal. The client leaks with a sneeze, cough, or lift. The leaking can be uncontrollable.</p><p>Treatment strengthens or supports the seal. Options include Kegels, vaginal estrogen after menopause, a pessary or urethral insert, behavior therapy, and surgery.</p><p><b>Urge incontinence</b> is the 'gotta go NOW' type. The detrusor is overactive. It squeezes when it should rest, so the client cannot hold it once the urge hits. Nocturia is common. Treatment includes cutting irritants, bladder training, Kegels, and medicines: <b>anticholinergics</b> to calm the detrusor, and vaginal estrogen after menopause.</p><p>Some clients have both types. This is <b>mixed incontinence</b>, so always ask about both triggers.</p>",
      "example": "Ms. K, 45, a mother of three, leaks a little when she jumps on the trampoline or sneezes. That is stress incontinence, so Kegels are first-line teaching. Mr. P, 70, says, 'When I have to go, I have to go. I barely make it, and I'm up three times a night.' That is urge incontinence with nocturia. Expect bladder training, less caffeine, and maybe an anticholinergic."
     },
     {
@@ -548,7 +548,7 @@
        [
         "Cholinergics (bethanechol [Urecholine])",
         "Promote urination; used for retention, not urge incontinence",
-        "Can raise liver and pancreatic enzyme levels"
+        "Do not give if the urinary tract is blocked or the client has asthma or a peptic ulcer. Watch for cramps, sweating, slow pulse, low BP, and wheezing."
        ],
        [
         "Topical estrogen",
@@ -558,7 +558,7 @@
        [
         "BPH smooth-muscle relaxers",
         "Relax muscle at the bladder neck and prostate so urine flows out more easily",
-        "Watch for low BP. Teach to rise slowly; dizziness can cause falls."
+        "Watch for low BP, especially after the first dose. Teach to rise slowly; dizziness can cause falls."
        ],
        [
         "UTI medicines (antibiotics)",
@@ -567,8 +567,8 @@
        ],
        [
         "Urinary antispasmodic (mirabegron [Myrbetriq])",
-        "Treats bladder spasms (concept slides)",
-        "Slides warn of significant side effects. It can also raise BP, so monitor it."
+        "Relaxes the bladder as it fills; treats urge incontinence and overactive bladder",
+        "It can raise BP, so check BP regularly. Report trouble emptying the bladder."
        ]
       ]
      },
@@ -921,7 +921,7 @@
      "heading": "How is retention treated?",
      "source": "Elimination Exemplars slide 23; Elimination slide 17",
      "keyIdea": "First relieve the pressure by draining the bladder, then fix whatever caused the retention.",
-     "body": "<p>In acute retention, the first priority is <b>bladder decompression by catheter</b>. Draining the urine relieves pain and protects the bladder and kidneys. Then the team treats the cause.</p><p>The concept slides also list a <b>cholinergic</b> drug, <b>bethanechol (Urecholine)</b>. It makes the detrusor squeeze to promote voiding. It is for a weak bladder with an open outlet, not a blockage. It is working when the client voids well with a small residual. It can raise liver and pancreatic enzyme levels, so report rising values. Think of it as the opposite of an anticholinergic.</p>",
+     "body": "<p>In acute retention, the first priority is <b>bladder decompression by catheter</b>. Draining the urine relieves pain and protects the bladder and kidneys. After a large volume drains, watch for low blood pressure and bloody urine. Then the team treats the cause.</p><p>The concept slides also list a <b>cholinergic</b> drug, <b>bethanechol (Urecholine)</b>. It makes the detrusor squeeze to promote voiding. It is for a weak bladder with an open outlet, not a blockage. Clients with asthma should not take it, because it can tighten the airways. It is working when the client voids well with a small residual. Report wheezing, a slow pulse, low BP, or severe cramps. Think of it as the opposite of an anticholinergic.</p>",
      "bullets": [
       "<b>Antibiotics</b> when a UTI is present.",
       "<b>Resection of the prostate</b> (such as TURP) for a blocking enlarged prostate.",
@@ -1095,7 +1095,7 @@
     "Liquid, foul-smelling seepage with no formed stool in a constipated client = impaction until proven otherwise. No antidiarrheal.",
     "Fiber goal: 25 g/day for women, 38 g/day for men, always with enough fluid.",
     "During manual removal, watch for a vasovagal response (slow pulse, low BP, fainting). Stop if it happens.",
-    "Laxatives: avoid long-term use and for simple constipation. Never give them when a blockage is suspected.",
+    "Laxatives: avoid long-term use, and try fiber, fluid, and activity first. Never give them when a blockage is suspected.",
     "Encopresis in a child: treat the constipation, and always consider abuse."
    ],
    "keyTerms": [
@@ -1230,7 +1230,7 @@
      "heading": "Constipation or impaction: how can you tell?",
      "source": "Elimination Exemplars slides 30–31, 33",
      "keyIdea": "Liquid, foul-smelling seepage with no formed stool in a constipated client means impaction, not diarrhea.",
-     "body": "<p>A constipated client normally does not have loose stool. Your slides say <b>loose stools are atypical without laxatives</b>. So when liquid appears, think impaction. Liquid stool from higher in the colon <b>seeps around the hard mass</b>.</p><p>This is a classic trap. Staff see liquid stool, call it 'diarrhea,' and give an antidiarrheal. That makes the impaction worse. Instead, ask when the last formed BM was, examine the abdomen, and do a rectal exam per policy.</p><p>For <b>chronic constipation</b>, your slides use the <b>Rome IV criteria</b>. The client needs 2 or more of the Rome IV signs listed after the table. Symptoms must be present for at least 12 weeks.</p>",
+     "body": "<p>A constipated client normally does not have loose stool. Your slides say <b>loose stools are atypical without laxatives</b>. So when liquid appears, think impaction. Liquid stool from higher in the colon <b>seeps around the hard mass</b>.</p><p>This is a classic trap. Staff see liquid stool, call it 'diarrhea,' and give an antidiarrheal. That makes the impaction worse. Instead, ask when the last formed BM was, examine the abdomen, and do a rectal exam per policy.</p><p>For <b>chronic constipation</b>, your slides use the <b>Rome IV criteria</b>. The client needs 2 or more of the Rome IV signs listed after the table. Symptoms must be present for the last 3 months, and the first signs must have started at least 6 months ago.</p>",
      "table": {
       "headers": [
        "Constipation",
@@ -1315,7 +1315,7 @@
      "body": "<p>Your slides give three laxative rules. Before any PRN laxative, check the bowel history and abdomen. Vomiting, distention, and no gas suggest a blockage. Report it instead of giving a laxative.</p><p>For <b>opioid-induced constipation</b>, a stool softener alone usually is not enough. Expect a stimulant laxative such as senna to be added.</p>",
      "bullets": [
       "<b>Avoid long-term use.</b> The bowel becomes dependent.",
-      "<b>Avoid for simple constipation.</b> Laxatives interfere with normal bowel reflexes. Try fiber, fluid, activity, and routine first.",
+      "<b>Do not start with them for simple constipation.</b> Laxatives interfere with normal bowel reflexes. Try fiber, fluid, activity, and routine first.",
       "<b>Never use with a blockage or obstruction.</b> Forcing the bowel against a blockage can cause perforation."
      ],
      "table": {
@@ -1627,7 +1627,7 @@
      "heading": "Which procedures and surgeries help?",
      "source": "Elimination Exemplars slide 42",
      "keyIdea": "Sugar shrinks a swollen rectal prolapse; sphincteroplasty repairs the muscle; a colostomy diverts stool.",
-     "body": "<p>When basic care doesn't help, your slides list three options.</p><p><b>Rectal prolapse: apply sugar.</b> Part of the rectum slides out through the anus and can swell. Swollen tissue is hard to push back in. Plain table sugar on the tissue works by <b>osmosis</b>. It pulls water out, the swelling shrinks, and the provider can gently push it back in. It is a simple bedside step used per provider direction. Surgical repair is the long-term fix if it keeps happening.</p><p><b>Anal sphincteroplasty</b> repairs a damaged sphincter, often torn during childbirth, so it can close tightly. It is a surgery specifically for fecal incontinence.</p><p><b>Colostomy</b> sends stool out through a stoma on the belly into a pouch. For severe incontinence nothing else controls, it can restore predictability and dignity. If a client reacts with strong emotion to the idea, reflect the feeling and explore the concern before teaching.</p>",
+     "body": "<p>When basic care doesn't help, your slides list three options.</p><p><b>Rectal prolapse: apply sugar.</b> Part of the rectum slides out through the anus and can swell. Swollen tissue is hard to push back in. Plain table sugar on the tissue works by <b>osmosis</b>. It pulls water out, the swelling shrinks, and the provider can gently push it back in. It is a simple bedside step used per provider direction. Tissue that turns dark red, purple, or black, or becomes very painful, may have lost its blood supply. Do not use sugar then. Notify the provider urgently. Surgical repair is the long-term fix if it keeps happening.</p><p><b>Anal sphincteroplasty</b> repairs a damaged sphincter, often torn during childbirth, so it can close tightly. It is a surgery specifically for fecal incontinence.</p><p><b>Colostomy</b> sends stool out through a stoma on the belly into a pouch. For severe incontinence nothing else controls, it can restore predictability and dignity. If a client reacts with strong emotion to the idea, reflect the feeling and explore the concern before teaching.</p>",
      "analogy": "Sugar on a prolapse works like sugar on sliced strawberries. Soon the berries sit in their own juice, because sugar pulled water out. Swollen tissue gives up its extra water the same way.",
      "check": {
       "q": "Why is sugar applied to a swollen rectal prolapse?",

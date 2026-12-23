@@ -1,0 +1,103 @@
+[
+ {
+  "lesson": "m16/cv-clot-lipid-medications",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Any blow to the head:</b> go to the emergency department now, even if you feel fine. A slow brain bleed can take hours or days to show.",
+   "section": "Bleeding precautions for every blood thinner"
+  },
+  "why": "Item 039 tests this; no part taught it."
+ },
+ {
+  "id": "m16-ccl-039",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|Bleeding precautions for every blood thinner"
+   ],
+   "hl": [
+    "go to the emergency department now, even if you feel fine.",
+    "Hidden bleeding is the most dangerous."
+   ]
+  },
+  "why": "Guide opened the hemostasis map, which does not cover head injury."
+ },
+ {
+  "lesson": "m16/cv-clot-lipid-medications",
+  "find": "Trend hemoglobin, hematocrit, and platelets.",
+  "replace": "Trend hemoglobin, hematocrit, and platelets. A hemoglobin drop of 2 g/dL or more suggests bleeding. Report it before any blood thinner is given.",
+  "why": "Item 037 needs the meaning of a hemoglobin drop and the action."
+ },
+ {
+  "id": "m16-ccl-037",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|Bleeding precautions for every blood thinner",
+    "cv-clot-lipid-medications|Factor Xa inhibitors: apixaban and rivaroxaban"
+   ],
+   "hl": [
+    "A hemoglobin drop of 2 g/dL or more suggests bleeding.",
+    "Instead, check kidney function, liver function, and a CBC."
+   ]
+  },
+  "why": "Deciding cue is the hemoglobin drop; guide opened missed-dose rules."
+ },
+ {
+  "id": "m16-ccl-018",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|Thrombolytics: alteplase and tenecteplase for stroke",
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "BP must be below 185/110."
+   ]
+  },
+  "why": "The pre-drug BP limit is in the thrombolytics part, not the after-care part."
+ },
+ {
+  "lesson": "m16/cv-clot-lipid-medications",
+  "find": "The provider will check a CK level.",
+  "replace": "Hold the statin and call the same day. The provider will check a CK level. Some drugs, such as clarithromycin, raise statin levels and this risk.",
+  "why": "Item 024 needs the action and the drug interaction."
+ },
+ {
+  "id": "m16-ccl-024",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|Statins: lowering LDL safely"
+   ],
+   "hl": [
+    "Teach the client to report unexplained muscle pain, weakness, or dark, cola-colored urine.",
+    "Hold the statin and call the same day."
+   ]
+  },
+  "why": "Highlight missed the deciding lines."
+ },
+ {
+  "id": "m16-ccl-010",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|Warfarin: INR, vitamin K, and interactions"
+   ],
+   "hl": [
+    "An INR below the goal means clot risk.",
+    "Missed doses"
+   ]
+  },
+  "why": "Highlight pointed at the high-INR rule for a low-INR item."
+ },
+ {
+  "id": "m16-ccl-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One recognition step (Xa inhibitor bleed) then one reversal fact."
+ },
+ {
+  "id": "m16-ccl-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule: no DOAC with a mechanical valve."
+ }
+]

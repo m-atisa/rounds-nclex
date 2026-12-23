@@ -1,0 +1,127 @@
+[
+ {
+  "lesson": "m7/promotion-change",
+  "append": {
+   "section": "What are the three levels of prevention?",
+   "field": "bullets",
+   "value": "<b>Same teaching, new level:</b> daily foot checks for a client who already has diabetes are tertiary. The disease is there, and the goal is to prevent harm from it."
+  },
+  "why": "u6-035 and x1-043"
+ },
+ {
+  "lesson": "m7/promotion-change",
+  "append": {
+   "section": "What are the stages of change?",
+   "field": "bullets",
+   "value": "<b>Typical time frames:</b> precontemplation means no plan to change in the next 6 months. Contemplation means within 6 months. Preparation means within the next month. Action is the first 6 months of doing it. Maintenance is after 6 months."
+  },
+  "why": "course-test 055 and 134 use these; not taught"
+ },
+ {
+  "lesson": "m7/promotion-change",
+  "append": {
+   "section": "How do I write a SMART-EST goal?",
+   "field": "bullets",
+   "value": "<b>Safety before goals:</b> new chest tightness or shortness of breath with activity needs a prompt provider visit before any exercise plan, even a walking plan."
+  },
+  "why": "x1-029; only in red flags"
+ },
+ {
+  "id": "nur111-final-055",
+  "set": {
+   "guide": [
+    "promotion-change|What are the stages of change?"
+   ],
+   "hl": [
+    "Preparation: committed, planning next steps",
+    "Help with concrete first steps and resources.",
+    "Preparation means within the next month."
+   ]
+  },
+  "why": "adds time frame"
+ },
+ {
+  "id": "nur111-final-134",
+  "set": {
+   "guide": [
+    "promotion-change|What are the stages of change?"
+   ],
+   "hl": [
+    "Explore beliefs. Offer information with permission.",
+    "precontemplation means no plan to change in the next 6 months."
+   ]
+  },
+  "why": "adds time frame"
+ },
+ {
+  "id": "m7-x1-029",
+  "set": {
+   "guide": [
+    "promotion-change|How do I write a SMART-EST goal?"
+   ],
+   "hl": [
+    "needs a prompt provider visit before any exercise plan, even a walking plan."
+   ]
+  },
+  "why": "own lesson has the deciding line"
+ },
+ {
+  "id": "m7-x1-030",
+  "set": {
+   "guide": [
+    "promotion-change|How do beliefs and thoughts shape choices?"
+   ],
+   "hl": [
+    "It is external when they believe outside factors control it.",
+    "“My health is in God’s hands.” Ask what that belief means for their care before building a plan."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x1-038",
+  "set": {
+   "guide": [
+    "promotion-change|How do national goals and populations guide care?",
+    "promotion-change|Common traps"
+   ],
+   "hl": [
+    "A population goal is not a personal prescription. Strategies must fit the person’s age and condition."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-u6-009",
+  "set": {
+   "guide": [
+    "promotion-change|What are the stages of change?",
+    "promotion-change|How do I write a SMART-EST goal?"
+   ],
+   "hl": [
+    "Relapse is common and expected. It is a reason to find triggers and revise the plan, not proof that change is impossible."
+   ]
+  },
+  "why": "one highlight was unrelated"
+ },
+ {
+  "id": "m7-u6-035",
+  "set": {
+   "guide": [
+    "promotion-change|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "Vaccines and helmets are classic examples.",
+    "daily foot checks for a client who already has diabetes are tertiary."
+   ]
+  },
+  "why": "covers the trap option"
+ },
+ {
+  "id": "m7-u6-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "matches one belief to one response"
+ }
+]

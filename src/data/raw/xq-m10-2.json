@@ -34,7 +34,14 @@
    "takeaway": "With any mediator-driven skin reaction, check the airway and breathing before treating the itch.",
    "hintContent": "Think about where else mast cells release the same mediators besides the skin.",
    "hintStrategy": "When every option is reasonable, choose the assessment that rules out a life-threatening problem before comfort measures.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|When do mediators go overboard?",
+    "mediators|What do histamine and heparin do?"
+   ],
+   "hl": [
+    "With any skin reaction, check airway and breathing first."
+   ]
   },
   {
    "id": "m10-x2-002",
@@ -67,7 +74,14 @@
    "takeaway": "Mediator release that is body-wide or involves the airway outranks local pain, fever, or itch.",
    "hintContent": "Ask which mediator effect, in which location, could kill within minutes.",
    "hintStrategy": "Apply the ABCs: the client with a possible airway or breathing threat is seen first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "A sudden, body-wide release is anaphylaxis.",
+    "Airway muscle tightens, causing wheezing. It can kill within minutes."
+   ]
   },
   {
    "id": "m10-x2-003",
@@ -76,7 +90,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -100,7 +114,14 @@
    "takeaway": "Blocking prostaglandins removes their stomach protection; signs of GI bleeding on an NSAID mean hold and report.",
    "hintContent": "Remember the protective jobs prostaglandins have outside the inflamed tissue.",
    "hintStrategy": "When a finding signals harm from a drug, stop the harm before choosing ways to make the drug easier to tolerate.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Prostaglandins also protect the stomach lining and support kidney blood flow.",
+    "Report black stools or vomiting blood."
+   ]
   },
   {
    "id": "m10-x2-004",
@@ -205,7 +226,14 @@
    "takeaway": "Better itching on an antihistamine does not mean the reaction is controlled; any airway sign means epinephrine now.",
    "hintContent": "Think about what an antihistamine can and cannot block.",
    "hintStrategy": "When a new airway finding appears, it overrides earlier signs of improvement.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "Antihistamines block only one mediator and act too slowly. Less itching does not mean the reaction is controlled.",
+    "immediate epinephrine"
+   ]
   },
   {
    "id": "m10-x2-006",
@@ -239,7 +267,15 @@
    "takeaway": "Airway signs after a sting at home mean call 911 and give epinephrine; never wait and see with an antihistamine.",
    "hintContent": "Decide whether the reaction is still local or has spread to another body system.",
    "hintStrategy": "In telephone triage, choose the instruction that gets emergency care moving fastest when the ABCs are threatened.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|When do mediators go overboard?",
+    "anaphylaxis|What if it happens outside the hospital?"
+   ],
+   "hl": [
+    "immediate epinephrine, plus calling EMS if outside a hospital.",
+    "swelling, wheezing, trouble breathing."
+   ]
   },
   {
    "id": "m10-x2-007",
@@ -281,7 +317,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "alsoTests": [
@@ -337,7 +373,14 @@
    "takeaway": "NSAIDs remove prostaglandins' support of kidney blood flow; falling urine output and rising creatinine mean hold and report.",
    "hintContent": "Prostaglandins have a protective job in the kidneys, too.",
    "hintStrategy": "Trend the data across columns; a doubled value plus low output signals harm that needs action, not more monitoring.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Falling urine output or rising creatinine means hold and report.",
+    "Food protects the stomach, not the kidneys."
+   ]
   },
   {
    "id": "m10-x2-009",
@@ -498,7 +541,13 @@
    "takeaway": "Ibuprofen works by lowering prostaglandins, so evaluate it by pain, swelling, and fever.",
    "hintContent": "Link the drug's target mediator to that mediator's signature effects.",
    "hintStrategy": "For 'effective' questions, choose the finding that matches the drug's mechanism.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Judge ibuprofen by pain, swelling, and fever."
+   ]
   },
   {
    "id": "m10-x2-014",
@@ -665,7 +714,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -688,7 +737,14 @@
    "rationale": "Aspirin is a salicylate that blocks the COX enzyme, so less prostaglandin is made, relieving pain and fever. Allergic itching and watering of the eyes are caused by histamine released from mast cells, a different mediator that aspirin does not block. The higher-dose option is tempting because the client believes the drug is simply too weak, but no dose of aspirin blocks histamine, and higher doses raise the risk of stomach injury. Matching the symptom to its mediator explains why different drugs are needed.",
    "takeaway": "Aspirin and NSAIDs block prostaglandins (pain, fever); antihistamines block histamine (itch, hives).",
    "hintContent": "Name the mediator behind each of her symptoms.",
-   "hintStrategy": "When a client asks why a drug helps one symptom but not another, look for an answer that names two different mediators."
+   "hintStrategy": "When a client asks why a drug helps one symptom but not another, look for an answer that names two different mediators.",
+   "guide": [
+    "mediators|Common traps",
+    "mediators|Which mediator causes what I see?"
+   ],
+   "hl": [
+    "NSAIDs lower prostaglandins (pain, fever, swelling). Antihistamines block histamine (itch, hives)."
+   ]
   },
   {
    "id": "m10-x2-020",
@@ -721,7 +777,14 @@
    "takeaway": "For inflammatory pain and swelling, choose the drug that lowers prostaglandins.",
    "hintContent": "Identify the mediator behind pain and swelling, then the drug class that blocks it.",
    "hintStrategy": "Eliminate options that treat a cause not present in the stem, such as infection.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "mediators|Common traps",
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Both ease pain and fever. Only NSAIDs reduce swelling."
+   ]
   },
   {
    "id": "m10-x2-021",
@@ -797,7 +860,15 @@
    "rationale": "Teaching about an NSAID should explain how it works and how to use it safely. It reduces pain and swelling by lowering prostaglandin production, but because prostaglandins also protect the stomach lining and support kidney blood flow, doses are taken with food and signs of GI bleeding are reported. NSAIDs do not prevent infection or block histamine. Doubling a dose is tempting for a client in pain, but it raises the risk of harm without addressing the cause.",
    "takeaway": "NSAID teaching: take with food, report GI bleeding, and expect relief of pain and swelling, not infection control.",
    "hintContent": "Consider both what prostaglandins do at the injury and what they protect elsewhere.",
-   "hintStrategy": "Treat each option as true or false on its own; reject any that claim antimicrobial or antihistamine effects."
+   "hintStrategy": "Treat each option as true or false on its own; reject any that claim antimicrobial or antihistamine effects.",
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Teach clients to take them with food.",
+    "Report black stools or vomiting blood.",
+    "They do not kill germs or block histamine."
+   ]
   },
   {
    "id": "m10-x2-023",
@@ -805,7 +876,7 @@
    "ref": "Module 10 · Inflammation · Chemical Mediators",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "alsoTests": [
@@ -834,7 +905,13 @@
    "rationale": "Anaphylaxis is the same set of mediator actions seen in local inflammation, released body-wide at once. Widespread vasodilation drops the BP, capillary leak swells the lips, tongue, and throat and pulls fluid out of the bloodstream, and airway smooth muscle tightening causes wheezing. The heparin and fever options are tempting because heparin and prostaglandins are real mediators, but their effects do not explain the findings of anaphylaxis. Understanding these mechanisms explains why epinephrine, which constricts vessels and opens the airways, is first-line.",
    "takeaway": "Anaphylaxis is local inflammation gone body-wide: vasodilation drops BP, leak swells the airway, and smooth muscle tightening causes wheezing.",
    "hintContent": "Picture what vasodilation, leakage, and airway tightening would look like if they happened everywhere at once.",
-   "hintStrategy": "Check both halves of each option: the finding must belong to anaphylaxis, and the mechanism must be correct."
+   "hintStrategy": "Check both halves of each option: the finding must belong to anaphylaxis, and the mechanism must be correct.",
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "Vessels dilate everywhere, so blood pressure drops. Vessels leak everywhere, so lips, tongue, and throat swell. Airway muscle tightens, causing wheezing."
+   ]
   },
   {
    "id": "m10-x2-024",
@@ -910,7 +987,14 @@
    "rationale": "Salicylates (aspirin), NSAIDs (ibuprofen, naproxen), and corticosteroids all reduce prostaglandin production, which is why they relieve pain, fever, and swelling. Because prostaglandins also protect the stomach lining, combining these drugs raises the risk of GI bleeding, so the nurse reports the combination. Antihistamines are tempting because they are also used for reactions and comfort, but they block histamine only. Antibiotics have no effect on mediators.",
    "takeaway": "Aspirin, NSAIDs, and corticosteroids all lower prostaglandins; antihistamines and antibiotics do not.",
    "hintContent": "Sort each drug by the mediator it targets.",
-   "hintStrategy": "Group the options by drug class first, then decide which classes share the mechanism."
+   "hintStrategy": "Group the options by drug class first, then decide which classes share the mechanism.",
+   "guide": [
+    "mediators|What do prostaglandins do?",
+    "mediators|Common traps"
+   ],
+   "hl": [
+    "when a client takes two of these drugs together, such as ibuprofen with aspirin, naproxen, or prednisone."
+   ]
   },
   {
    "id": "m10-x2-026",
@@ -947,7 +1031,15 @@
    "rationale": "A sting normally causes a local response: mast cells at the site release histamine, producing a red, warm, itchy, swollen wheal. When mediators are released body-wide, findings appear far from the site or in other systems: generalized hives (skin), hoarseness and throat tightness (airway), and dizziness with hypotension (circulation). These indicate anaphylaxis and require epinephrine and emergency help. Local warmth and swelling are tempting because they are real inflammation, but they are expected at the sting.",
    "takeaway": "Findings far from the sting or in the airway or circulation mean mediator release has gone body-wide.",
    "hintContent": "Separate what is happening at the sting site from what is happening elsewhere.",
-   "hintStrategy": "Ask of each finding: is it at the site (expected) or in another place or body system (danger)?"
+   "hintStrategy": "Ask of each finding: is it at the site (expected) or in another place or body system (danger)?",
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "A sudden, body-wide release is anaphylaxis.",
+    "swelling, wheezing, trouble breathing.",
+    "low blood pressure, abnormal rhythm, dizziness, shock."
+   ]
   },
   {
    "id": "m10-x2-027",
@@ -955,7 +1047,7 @@
    "ref": "Module 10 · Inflammation · Chemical Mediators",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "alsoTests": [],
@@ -1018,7 +1110,13 @@
    "rationale": "Antihistamines such as diphenhydramine block histamine, the mast-cell mediator that causes itching and hives in a local allergic reaction. The expected outcomes are less itching and fading wheals. Antihistamines do not affect prostaglandin-driven pain or fever, and they do not change the WBC count. The pain option is tempting because the client feels better overall, but it does not reflect the drug's mechanism.",
    "takeaway": "Evaluate an antihistamine by itching and hives, the effects of histamine.",
    "hintContent": "Link the drug to the one mediator it blocks.",
-   "hintStrategy": "For evaluation items, select only outcomes that the drug's mechanism can produce."
+   "hintStrategy": "For evaluation items, select only outcomes that the drug's mechanism can produce.",
+   "guide": [
+    "mediators|What do histamine and heparin do?"
+   ],
+   "hl": [
+    "They relieve itching and hives. Judge them by itching and hives."
+   ]
   },
   {
    "id": "m10-x2-029",
@@ -1026,7 +1124,7 @@
    "ref": "Module 10 · Inflammation · Chemical Mediators",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -1229,7 +1327,14 @@
    "takeaway": "In chronic inflammation, compare with baseline: new or acute changes, especially in the ABCs, are what need immediate action.",
    "hintContent": "Compare the two columns and find what is new.",
    "hintStrategy": "Findings that are unchanged from baseline in a chronic disease are rarely the priority.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "acute-chronic|What if acute strikes on top of chronic?"
+   ],
+   "hl": [
+    "short breath at rest, fast breathing, falling oxygen, or confusion.",
+    "daily cough, barrel chest, short breath with walking."
+   ]
   },
   {
    "id": "m10-x2-034",
@@ -1336,7 +1441,14 @@
    "takeaway": "In chronic inflammatory disease, a new sign of organ damage outranks abnormal-but-stable baseline findings.",
    "hintContent": "Which organ can SLE inflame, and which result changed the most?",
    "hintStrategy": "Abnormal does not equal priority; look for the value that has changed significantly from baseline.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "acute-chronic|What if acute strikes on top of chronic?"
+   ],
+   "hl": [
+    "A new sign of organ damage outranks abnormal-but-stable baseline findings.",
+    "rising creatinine means the kidneys are being harmed. Report it."
+   ]
   },
   {
    "id": "m10-x2-036",
@@ -1433,7 +1545,15 @@
    "takeaway": "When acute inflammation appears on top of a stable chronic disease, the acute process is the priority.",
    "hintContent": "Which process started hours ago, and which has been present for years?",
    "hintStrategy": "Prioritize the problem that is new, systemic, and potentially unstable.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "acute-chronic|What if acute strikes on top of chronic?",
+    "acute-chronic|What does acute inflammation look like?"
+   ],
+   "hl": [
+    "Stable, known problems are not the emergency. New or sudden changes are, especially in the ABCs.",
+    "Systemic signs or an organ needing surgery mean hospital care."
+   ]
   },
   {
    "id": "m10-x2-039",
@@ -1496,7 +1616,15 @@
    "rationale": "Acute inflammation starts quickly, shows the classic signs, and resolves once the cause is neutralized; removing the inflamed appendix removed the cause. Chronic inflammation, such as SLE, lasts months to years, often arises independently, and needs long-term control and self-management. The lifelong-treatment option is tempting because the client sees his wife's experience, but the two types of inflammation behave very differently. Explaining the difference addresses his concern accurately.",
    "takeaway": "Acute inflammation resolves once its cause is removed; chronic inflammation needs long-term management.",
    "hintContent": "Compare how acute and chronic inflammation end.",
-   "hintStrategy": "In 'best response' items, choose the option that is accurate and directly answers the client's concern."
+   "hintStrategy": "In 'best response' items, choose the option that is accurate and directly answers the client's concern.",
+   "guide": [
+    "acute-chronic|How do acute and chronic differ?",
+    "acute-chronic|How do nursing goals differ?"
+   ],
+   "hl": [
+    "Short; resolves once the cause is neutralized",
+    "Chronic inflammation is controlled, not cured."
+   ]
   },
   {
    "id": "m10-x2-041",
@@ -1537,7 +1665,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "alsoTests": [],
@@ -1559,7 +1687,15 @@
    "takeaway": "Neutrophils mean acute inflammation; lymphocytes, macrophages, and scarring mean chronic inflammation.",
    "hintContent": "Which white cells lead each type of inflammation?",
    "hintStrategy": "Use the cell type in the data as the deciding cue between acute and chronic.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "acute-chronic|How do acute and chronic differ?",
+    "acute-chronic|What does chronic inflammation look like?"
+   ],
+   "hl": [
+    "Lymphocytes and macrophages",
+    "The constant inflammation damages the tissue itself. The body patches it with scar"
+   ]
   },
   {
    "id": "m10-x2-043",
@@ -1629,7 +1765,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "alsoTests": [],
@@ -1931,7 +2067,14 @@
    "rationale": "Nonmodifiable risk factors are those the client cannot change: genetics, age, and family history. A mother with RA and a sister with SLE are both family history, and age 68 adds to baseline inflammation. Smoking, obesity, and diet are modifiable; obesity is the tempting choice because it is linked to chronic inflammation, but weight can change. Identifying nonmodifiable risks tells the nurse whom to watch closely and who benefits most from changing the modifiable ones.",
    "takeaway": "Nonmodifiable: genetics, age, family history. Modifiable: smoking, weight, diet, and activity.",
    "hintContent": "Ask of each factor: can the client change it?",
-   "hintStrategy": "Separate 'linked to inflammation' from 'cannot be changed'; the question asks for the second."
+   "hintStrategy": "Separate 'linked to inflammation' from 'cannot be changed'; the question asks for the second.",
+   "guide": [
+    "acute-chronic|How common is it? Who is at risk?",
+    "acute-chronic|Common traps"
+   ],
+   "hl": [
+    "Nonmodifiable risks are genetics, age, and family history."
+   ]
   },
   {
    "id": "m10-x2-054",
@@ -1976,7 +2119,7 @@
    "ref": "Module 10 · Inflammation · Acute vs. Chronic Inflammation",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "alsoTests": [
@@ -2044,7 +2187,14 @@
    "rationale": "Chronic inflammation persists when its cause never goes away. In COPD, cigarette smoke is inhaled every day, restarting the response before the tissue can recover, so the most effective intervention is smoking cessation. Antibiotics treat acute infections on top of COPD but do not stop the chronic process. Believing the lungs will heal completely after antibiotics is tempting, but it confuses chronic tissue damage with acute inflammation that resolves.",
    "takeaway": "Chronic inflammation from a persistent irritant continues until the irritant is removed; antibiotics do not stop it.",
    "hintContent": "What keeps restarting the inflammation in COPD?",
-   "hintStrategy": "Select statements that link the persistent cause to the chronic process; reject those that expect a cure."
+   "hintStrategy": "Select statements that link the persistent cause to the chronic process; reject those that expect a cure.",
+   "guide": [
+    "acute-chronic|Why doesn't chronic inflammation shut off?"
+   ],
+   "hl": [
+    "The most effective way to slow it is smoking cessation. Antibiotics treat a new infection on top of COPD, but they do not stop the chronic process.",
+    "Ongoing smoke keeps the inflammation going."
+   ]
   },
   {
    "id": "m10-x2-057",
@@ -2052,7 +2202,7 @@
    "ref": "Module 10 · Inflammation · Acute vs. Chronic Inflammation",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "alsoTests": [],
@@ -2079,7 +2229,14 @@
    "rationale": "In chronic inflammation, lymphocytes and macrophages keep releasing mediators instead of finishing the job, so constant inflammation damages the tissue. The body repairs it with fibrous scar, and the joint gradually loses its normal structure, which is how RA produces deformity. The neutrophil option is tempting because neutrophils are the best-known inflammatory cells, but they lead short-lived acute inflammation. RA is autoimmune, so infection does not explain the deformity.",
    "takeaway": "Chronic inflammation deforms tissue through ongoing lymphocyte and macrophage activity and scar repair.",
    "hintContent": "Recall the cells and outcome of chronic inflammation.",
-   "hintStrategy": "Check each explanation for the right cell type and the right type of inflammation."
+   "hintStrategy": "Check each explanation for the right cell type and the right type of inflammation.",
+   "guide": [
+    "acute-chronic|What does chronic inflammation look like?"
+   ],
+   "hl": [
+    "Lymphocytes and macrophages lead. Instead of finishing and leaving, they keep releasing mediators.",
+    "The body patches it with scar, so the organ slowly loses structure and function."
+   ]
   },
   {
    "id": "m10-x2-058",
@@ -2251,7 +2408,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -2357,7 +2514,14 @@
    "takeaway": "A biphasic anaphylactic reaction is treated like the first: epinephrine IM and call for help.",
    "hintContent": "Compare 1630 with 1330 and decide whether the reaction has returned.",
    "hintStrategy": "Trend the data across time; a return of airway and circulation signs calls for the first-line action again.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|How do you know epinephrine is working?"
+   ],
+   "hl": [
+    "Symptoms can return hours later without a new exposure. This is a biphasic reaction.",
+    "Treat a second wave like the first."
+   ]
   },
   {
    "id": "m10-x2-065",
@@ -2388,7 +2552,14 @@
    "takeaway": "Outside the hospital: give epinephrine and activate EMS at once; antihistamines and monitoring come after.",
    "hintContent": "Which drug reverses airway narrowing and hypotension?",
    "hintStrategy": "When a standing order exists for an emergency, act on it immediately rather than seeking new orders.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|What does the nurse do first?",
+    "anaphylaxis|What if it happens outside the hospital?"
+   ],
+   "hl": [
+    "immediate epinephrine, plus EMS activation if outside the hospital."
+   ]
   },
   {
    "id": "m10-x2-066",
@@ -2419,7 +2590,14 @@
    "takeaway": "A hypotensive client with anaphylaxis stays flat; use a bedpan, never a walk to the bathroom.",
    "hintContent": "Consider what standing does to blood pressure in a client with widespread vasodilation.",
    "hintStrategy": "Meet the client's need in the way that does not compromise circulation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|Common traps: look-alikes to tell apart",
+    "anaphylaxis|How do you know epinephrine is working?"
+   ],
+   "hl": [
+    "Low BP: flat, legs raised. Breathing trouble with stable BP: sit up. Never stand or walk."
+   ]
   },
   {
    "id": "m10-x2-067",
@@ -2561,7 +2739,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "alsoTests": [
@@ -2616,7 +2794,14 @@
    "takeaway": "Document the type of reaction: airway or circulation involvement after a trigger indicates anaphylaxis, not a side effect.",
    "hintContent": "Which description involves the airway or circulation?",
    "hintStrategy": "Separate true allergic reactions from expected side effects by the body systems involved.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|How do you recognize anaphylaxis?",
+    "anaphylaxis|What can trigger it?"
+   ],
+   "hl": [
+    "Airway trouble or low BP alone is enough."
+   ]
   },
   {
    "id": "m10-x2-072",
@@ -2697,7 +2882,7 @@
    "ref": "Module 10 · Inflammation · Anaphylaxis",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "alsoTests": [],
@@ -2864,7 +3049,15 @@
    "takeaway": "In clients taking steroids, subtle changes such as increasing pain may be the only sign of infection; report them.",
    "hintContent": "Ask how this client's medication changes the classic signs of inflammation.",
    "hintStrategy": "When the stem includes a drug that suppresses inflammation, read 'normal-looking' findings with suspicion.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|How do you put it all together?",
+    "assessment-diagnostics|What are the local signs?"
+   ],
+   "hl": [
+    "In these clients, small changes, like more pain or a slightly higher HR, may be the only clue.",
+    "Swelling and pain that increase over time"
+   ]
   },
   {
    "id": "m10-x2-079",
@@ -2930,7 +3123,13 @@
    "takeaway": "With a swollen, inflamed limb, check circulation and sensation beyond the site and compare with the other side.",
    "hintContent": "What can severe swelling do to the structures beyond the inflamed area?",
    "hintStrategy": "When a new finding appears, assess it fully before acting on or dismissing it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|What are the local signs?"
+   ],
+   "hl": [
+    "New numbness, tingling, coolness, or a weak pulse is not expected. Check circulation and feeling on both sides, then report it."
+   ]
   },
   {
    "id": "m10-x2-081",
@@ -3013,7 +3212,16 @@
    "takeaway": "Always read the differential: increased bands mean a left shift even when the total WBC is normal.",
    "hintContent": "Look past the total WBC to the parts of the differential.",
    "hintStrategy": "Do not accept a colleague's interpretation without checking the data yourself.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|What does the WBC with differential tell you?",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "A normal total WBC does not rule out infection",
+    "Bands are young neutrophils (normal about 0–5%).",
+    "Report them promptly, especially when new or worsening."
+   ]
   },
   {
    "id": "m10-x2-082",
@@ -3183,7 +3391,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -3279,7 +3487,14 @@
    "takeaway": "ESR normal: men 0–15 mm/hr, women 0–20 mm/hr; interpret by the client's sex.",
    "hintContent": "Check whether the normal range is the same for every client.",
    "hintStrategy": "When lab values look similar, look for a client characteristic that changes the reference range.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|What do ESR and CRP measure?"
+   ],
+   "hl": [
+    "Read it against the client’s sex.",
+    "Men 0–15 mm/hr; women 0–20 mm/hr (slides)"
+   ]
   },
   {
    "id": "m10-x2-088",
@@ -3349,7 +3564,16 @@
    "rationale": "Interview questions about chronic conditions, medications, diet, recent procedures, fatigue, appetite, and stress each have a purpose. Diabetes slows healing, prednisone can hide fever and redness, and a Western diet promotes inflammation while poor protein and vitamin C intake slow repair. The tonsillectomy is tempting because the nurse asks about procedures, but the concern is recent procedures, which create a door for infection. Daily walking supports health.",
    "takeaway": "Interview for chronic conditions, medications, diet, and recent procedures because each changes inflammation or healing.",
    "hintContent": "Think about why each interview question is asked.",
-   "hintStrategy": "Look for the time frame: 'recent' procedures matter; remote ones usually do not."
+   "hintStrategy": "Look for the time frame: 'recent' procedures matter; remote ones usually do not.",
+   "guide": [
+    "assessment-diagnostics|Where do you start? Look and ask"
+   ],
+   "hl": [
+    "Diabetes slows healing.",
+    "Steroids and NSAIDs can hide fever and swelling.",
+    "A Western diet (fast food, sugar, low fiber) promotes inflammation.",
+    "Recent procedures or surgeries"
+   ]
   },
   {
    "id": "m10-x2-090",
@@ -3386,7 +3610,15 @@
    "rationale": "Good technique makes findings useful: measure the area of redness or swelling, compare with the other side, and check circulation beyond the site (pulses, color, warmth, capillary refill, movement, and sensation). These steps allow the team to trend findings and detect compression. Assessing only the affected knee is tempting because it seems efficient, but without a comparison the nurse cannot tell how much the joint has changed. Gentle palpation, not firm massage, is used to assess tenderness.",
    "takeaway": "Assess an inflamed site by measuring, comparing with the other side, and checking circulation beyond it.",
    "hintContent": "How will the next nurse know whether the knee is better or worse?",
-   "hintStrategy": "Select techniques that produce objective, comparable data and protect the client."
+   "hintStrategy": "Select techniques that produce objective, comparable data and protect the client.",
+   "guide": [
+    "assessment-diagnostics|What are the local signs?"
+   ],
+   "hl": [
+    "Measure the red or swollen area.",
+    "Compare with the other side, such as both ankles or both knees.",
+    "Check circulation beyond the site"
+   ]
   },
   {
    "id": "m10-x2-091",
@@ -3462,7 +3694,15 @@
    "rationale": "Skin testing identifies allergens so the client can avoid them. Antihistamines block the wheal-and-flare reaction, so the client is usually told to stop them for several days before the test, as the allergist directs; otherwise results may be falsely negative. Because allergens are deliberately applied, epinephrine must be immediately available. Taking an antihistamine the morning of the test is tempting because it seems to prevent discomfort, but it defeats the purpose of the test.",
    "takeaway": "Before skin testing, hold antihistamines as directed; during testing, keep epinephrine ready.",
    "hintContent": "How would an antihistamine change the skin's response to the test allergens?",
-   "hintStrategy": "For teaching items, check each option for accuracy and for whether it would change the test result."
+   "hintStrategy": "For teaching items, check each option for accuracy and for whether it would change the test result.",
+   "guide": [
+    "assessment-diagnostics|Which screening tests are on the slides?"
+   ],
+   "hl": [
+    "Skin testing identifies allergens so the client can avoid them.",
+    "Clients usually stop antihistamines for several days before testing, as the allergist directs.",
+    "epinephrine must be ready"
+   ]
   },
   {
    "id": "m10-x2-093",
@@ -3470,7 +3710,7 @@
    "ref": "Module 10 · Inflammation · Nursing Assessment and Diagnostic Tests",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "alsoTests": [

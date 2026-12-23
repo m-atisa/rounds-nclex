@@ -1,0 +1,433 @@
+[
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Who first at a health fair?</b> New numbness, slurred speech, or chest pain is an emergency. Call 911 before any screening or referral.",
+   "section": "How the NCLEX tests this"
+  },
+  "why": "m46-x1-028 tests this and its guide opened the level definitions only."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Several needs in one visit?</b> A new breast lump or other possible cancer sign comes before a routine vaccine or a stable, long-term problem.",
+   "section": "How the NCLEX tests this"
+  },
+  "why": "m46-x1-005 keys this; not taught."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>ACEs also include</b> parents divorcing, seeing violence at home, and a brother or sister in detention. A move to a better home is not one.",
+   "section": "What are ACEs, and what builds resiliency?"
+  },
+  "why": "m46-x1-012 keys divorce and an incarcerated sibling; the lesson did not name them."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Hint of suicide,</b> such as “better off without me”? Ask directly about thoughts of killing themselves before any referral.",
+   "section": "What are ACEs, and what builds resiliency?"
+  },
+  "why": "m46-x1-022 keys this; not taught."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Liquid medicine for a child:</b> give an oral syringe marked in mL. Have the parent draw up the dose. No kitchen spoons.",
+   "section": "What is health literacy?"
+  },
+  "why": "m46-x1-020 keys this; not taught."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Cannot measure insulin safely?</b> Discharge is not safe yet. Tell the provider and case manager.",
+   "section": "What is health literacy?"
+  },
+  "why": "m46-x1-029 keys this; it was only a red flag."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Band will not scan?</b> Check two identifiers, print a new band, scan it, and report the problem.",
+   "section": "How are people and technology changing care?"
+  },
+  "why": "m46-x1-015 keys these steps."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Scan accepted, but the client looks unsafe?</b> Hold the dose and assess. For a beta blocker with a pulse of 48, check the apical pulse and BP, then call the provider.",
+   "section": "How are people and technology changing care?"
+  },
+  "why": "m46-x1-024 keys this; not taught."
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Home care</b> fits a stable client with a willing helper, even for weeks of IV antibiotics. It costs less than a hospital or nursing facility.",
+   "section": "Is primary care the same as primary prevention?"
+  },
+  "why": "m46-x1-014 keys this; not taught."
+ },
+ {
+  "id": "m46-pro-004",
+  "set": {
+   "guide": [
+    "prevention-settings|How the NCLEX tests this"
+   ],
+   "hl": [
+    "BP 186/118 with severe headache at a health fair means activate emergency care."
+   ]
+  },
+  "why": "Guide opened a stable BP case whose step was \"recheck it,\" the opposite of the key."
+ },
+ {
+  "id": "m46-x1-028",
+  "set": {
+   "guide": [
+    "prevention-settings|How the NCLEX tests this"
+   ],
+   "hl": [
+    "New numbness, slurred speech, or chest pain is an emergency."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-005",
+  "set": {
+   "guide": [
+    "prevention-settings|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A new breast lump or other possible cancer sign comes before a routine vaccine"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-012",
+  "set": {
+   "guide": [
+    "prevention-settings|What are ACEs, and what builds resiliency?"
+   ],
+   "hl": [
+    "parents divorcing, seeing violence at home, and a brother or sister in detention.",
+    "a parent with addiction or mental illness."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-022",
+  "set": {
+   "guide": [
+    "prevention-settings|What are ACEs, and what builds resiliency?"
+   ],
+   "hl": [
+    "Ask directly about thoughts of killing themselves before any referral."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-020",
+  "set": {
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "give an oral syringe marked in mL. Have the parent draw up the dose."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-029",
+  "set": {
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "Discharge is not safe yet. Tell the provider and case manager."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-015",
+  "set": {
+   "guide": [
+    "prevention-settings|How are people and technology changing care?"
+   ],
+   "hl": [
+    "Check two identifiers, print a new band, scan it, and report the problem."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-024",
+  "set": {
+   "guide": [
+    "prevention-settings|How are people and technology changing care?"
+   ],
+   "hl": [
+    "Hold the dose and assess.",
+    "check the apical pulse and BP, then call the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-014",
+  "set": {
+   "guide": [
+    "prevention-settings|Is primary care the same as primary prevention?"
+   ],
+   "hl": [
+    "fits a stable client with a willing helper, even for weeks of IV antibiotics."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-013",
+  "set": {
+   "guide": [
+    "prevention-settings|North Carolina practice note"
+   ],
+   "hl": [
+    "anyone with reasonable cause to believe a disabled adult needs protective services must report"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-004",
+  "set": {
+   "guide": [
+    "prevention-settings|Is primary care the same as primary prevention?"
+   ],
+   "hl": [
+    "hospitals, rehab centers, and extended care facilities",
+    "Every setting can deliver all three levels."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-006",
+  "set": {
+   "guide": [
+    "prevention-settings|What are social determinants of health?"
+   ],
+   "hl": [
+    "Skips doses to stretch pills",
+    "Cannot read discharge papers",
+    "No primary provider; uses the ED",
+    "food desert"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-014",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?",
+    "prevention-settings|Course Table 46.1: every example by level"
+   ],
+   "hl": [
+    "lead removal",
+    "Remove lead from housing."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-027",
+  "set": {
+   "guide": [
+    "prevention-settings|Course Table 46.1: every example by level"
+   ],
+   "hl": [
+    "Teach employers and workers about job safety."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-002",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "Vaccines, healthy-habit teaching",
+    "A screening test or self-exam is secondary."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-018",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "focus on symptom control and the highest quality of life.",
+    "PT, rehab, palliative care."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-021",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A flu shot for a client with COPD is still primary.",
+    "cardiac rehab",
+    "Hospice and palliative symptom care",
+    "Mammogram"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-023",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-025",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-001",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary.",
+    "Disease may be silent."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-013",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary.",
+    "BP and vision screenings"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-258",
+  "set": {
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "Vaccines, healthy-habit teaching, quit-smoking help, prenatal care, job safety"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-008",
+  "set": {
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "Tell me how you will take this tomorrow morning."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-pro-012",
+  "set": {
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "You cannot judge it by looks or schooling."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-026",
+  "set": {
+   "guide": [
+    "prevention-settings|What is health literacy?"
+   ],
+   "hl": [
+    "You cannot judge it by looks or schooling.",
+    "Teach 2–3 key points, safety first.",
+    "Written sheets back up, never replace, teaching."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m46-x1-004",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught distinction."
+ },
+ {
+  "id": "m46-x1-017",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule."
+ },
+ {
+  "id": "m46-x1-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts by a taught definition."
+ }
+]

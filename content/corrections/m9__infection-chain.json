@@ -1,0 +1,225 @@
+[
+ {
+  "lesson": "m9/infection-chain",
+  "find": "dedicated stethoscope and BP cuff; for C. diff",
+  "replace": "dedicated stethoscope and BP cuff; before transport, cover wounds and tell the receiving department; for C. diff",
+  "why": "Q035 tests transport; not taught"
+ },
+ {
+  "lesson": "m9/infection-chain",
+  "append": {
+   "section": "Common traps: look-alikes to tell apart",
+   "field": "bullets",
+   "value": "<b>Trap:</b> giving a client with a low white cell count the negative-pressure room. <b>Better:</b> save it for airborne germs. It pulls hallway air in, so it does not protect this client."
+  },
+  "why": "Q017 distractor not explained"
+ },
+ {
+  "lesson": "m9/infection-chain",
+  "append": {
+   "section": "Medical vs surgical asepsis",
+   "field": "bullets",
+   "value": "<b>Soiled linen:</b> hold it away from your uniform, roll the dirty side inward, and bag it at the bedside. Never shake it."
+  },
+  "why": "Q027 tests linen handling; not taught"
+ },
+ {
+  "lesson": "m9/infection-chain",
+  "append": {
+   "section": "Medical vs surgical asepsis",
+   "field": "bullets",
+   "value": "A torn or wet package is not sterile, even if the contents look clean."
+  },
+  "why": "Q010 deciding fact"
+ },
+ {
+  "lesson": "m9/infection-chain",
+  "append": {
+   "section": "The chain of infection: six links to break",
+   "field": "bullets",
+   "value": "<b>After a dirty task,</b> take gloves off and clean your hands before you touch anything clean. Dirty gloves carry germs to pillows, tubing, and pumps."
+  },
+  "why": "Q037 deciding fact"
+ },
+ {
+  "lesson": "m9/infection-chain",
+  "append": {
+   "section": "The chain of infection: six links to break",
+   "field": "bullets",
+   "value": "<b>Teach at home:</b> cover a draining wound and do not share towels or razors. Wash breathing equipment in soapy water, rinse, and air-dry it. For malaria, use repellent, a treated bed net, and preventive medicine."
+  },
+  "why": "Q034, Q038, Q041 facts not taught"
+ },
+ {
+  "id": "m9-ch-005",
+  "set": {
+   "guide": [
+    "infection-chain|Four kinds of microorganisms"
+   ],
+   "hl": [
+    "They trigger fever, inflammation, clotting problems, bleeding, and low blood pressure.",
+    "Endotoxins sit in the cell wall of gram-negative bacteria."
+   ]
+  },
+  "why": "HL missed the deciding line"
+ },
+ {
+  "id": "m9-ch-010",
+  "set": {
+   "guide": [
+    "infection-chain|Medical vs surgical asepsis"
+   ],
+   "hl": [
+    "A torn or wet package is not sterile, even if the contents look clean.",
+    "If a break occurs, stop, discard the item, and start again with new supplies."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ch-019",
+  "set": {
+   "guide": [
+    "infection-chain|Standard precautions and the PPE order"
+   ],
+   "hl": [
+    "Take off the dirtiest items first",
+    "Gloves (most contaminated)"
+   ]
+  },
+  "why": "HL missed the removal row that answers it"
+ },
+ {
+  "id": "m9-ch-027",
+  "set": {
+   "guide": [
+    "infection-chain|Medical vs surgical asepsis"
+   ],
+   "hl": [
+    "hold it away from your uniform, roll the dirty side inward, and bag it at the bedside. Never shake it."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ch-034",
+  "set": {
+   "guide": [
+    "infection-chain|The chain of infection: six links to break"
+   ],
+   "hl": [
+    "Wash breathing equipment in soapy water, rinse, and air-dry it."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ch-035",
+  "set": {
+   "guide": [
+    "infection-chain|Contact, droplet, and airborne precautions"
+   ],
+   "hl": [
+    "before transport, cover wounds and tell the receiving department"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ch-036",
+  "set": {
+   "guide": [
+    "infection-chain|From colonization to infectious disease",
+    "infection-chain|Four kinds of microorganisms"
+   ],
+   "hl": [
+    "causes disease mainly when defenses are weak, as with HIV, cancer care, or a transplant."
+   ]
+  },
+  "why": "HL pointed at communicable disease"
+ },
+ {
+  "id": "m9-ch-037",
+  "set": {
+   "guide": [
+    "infection-chain|The chain of infection: six links to break"
+   ],
+   "hl": [
+    "take gloves off and clean your hands before you touch anything clean"
+   ]
+  },
+  "why": "HL was about clean vs sterile gloves"
+ },
+ {
+  "id": "m9-ch-038",
+  "set": {
+   "guide": [
+    "infection-chain|The chain of infection: six links to break"
+   ],
+   "hl": [
+    "For malaria, use repellent, a treated bed net, and preventive medicine."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ch-041",
+  "set": {
+   "guide": [
+    "infection-chain|The chain of infection: six links to break"
+   ],
+   "hl": [
+    "cover a draining wound and do not share towels or razors"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ch-039",
+  "set": {
+   "guide": [
+    "infection-chain|The chain of infection: six links to break",
+    "urinary-tract-infection|CAUTI: how catheters let germs in"
+   ],
+   "hl": [
+    "Sterile technique for catheters, injections, and open wounds"
+   ]
+  },
+  "why": "HL showed portal of exit"
+ },
+ {
+  "id": "m9-ch-004",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "one fact applied, not multi-cue analysis"
+ },
+ {
+  "id": "m9-ch-031",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies one end-point rule"
+ },
+ {
+  "id": "m9-ch-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "priority application, not recall"
+ },
+ {
+  "id": "m9-ch-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies a rule in a scenario"
+ },
+ {
+  "id": "m9-ch-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "evaluates teaching, not recall"
+ }
+]

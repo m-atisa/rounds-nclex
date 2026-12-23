@@ -1,0 +1,87 @@
+{
+ "center": "Managing urinary incontinence",
+ "note": "Start with teaching and habits, add devices or drugs, and use surgery last.",
+ "branches": [
+  {
+   "title": "Treatment ladder",
+   "link": "is treated by a",
+   "kind": "concept",
+   "points": [
+    "Habits and training first, then devices and drugs, then surgery.",
+    "Match the treatment to the type and cause.",
+    "A catheter is not for keeping a client dry."
+   ]
+  },
+  {
+   "title": "Kegel exercises",
+   "link": "improves with",
+   "kind": "action",
+   "points": [
+    "Squeeze 3–10 seconds, relax 10–15 seconds, repeat 10 times.",
+    "Empty bladder. Keep breathing. Belly and buttocks stay relaxed.",
+    "Stop the urine stream only to find the muscles."
+   ]
+  },
+  {
+   "title": "Toileting plans",
+   "link": "is managed with",
+   "kind": "action",
+   "points": [
+    "Bladder training: start a diary, stretch toward 3–4 hours.",
+    "Early urge: stay still, quick squeezes, breathe slowly.",
+    "Habit training: go when the diary shows leaks happen.",
+    "Scheduled toileting: fixed times, good for dementia."
+   ]
+  },
+  {
+   "title": "Devices and catheters",
+   "link": "may need",
+   "kind": "action",
+   "points": [
+    "Pessary supports from the vagina; urethral insert is removed to void.",
+    "Catheters are for a bladder that will not empty.",
+    "Bag below the bladder, off the floor, no kinks."
+   ]
+  },
+  {
+   "title": "Medicines",
+   "link": "may be treated with",
+   "kind": "med",
+   "points": [
+    "Oxybutynin calms urge; causes dryness, constipation, confusion, retention.",
+    "Avoid oxybutynin in glaucoma: question the order.",
+    "Bethanechol makes the bladder squeeze; for retention only.",
+    "Prostate muscle relaxers lower BP: rise slowly."
+   ]
+  },
+  {
+   "title": "Children and warnings",
+   "link": "needs a closer look with",
+   "kind": "danger",
+   "points": [
+    "Night wetting is usually outgrown; alarms work best.",
+    "Dry 6 months then wet again: find the trigger.",
+    "Wetting with thirst and weight loss: possible diabetes.",
+    "No urine on oxybutynin: assess the bladder first."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Oxybutynin can turn leaking into retention"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Quick squeezes hold off an early urge"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Catheters carry infection risk, so benefit must be clear"
+  }
+ ],
+ "nclex": "Pick the least invasive plan that fits the client. Bladder training needs an alert client; dementia needs scheduled toileting."
+}

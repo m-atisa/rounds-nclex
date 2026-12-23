@@ -1,0 +1,80 @@
+[
+ {
+  "lesson": "m15/asthma-copd-pneumonia",
+  "append": {
+   "section": "How do you treat an asthma attack?",
+   "field": "bullets",
+   "value": "Pregnant client: the fetus depends on her oxygen. Keep SpO₂ at 95% or higher, keep her off her back, and check each drug for safety in pregnancy."
+  },
+  "why": "Question m15d-041 needs the higher oxygen goal; the lesson only touched it in a self-check."
+ },
+ {
+  "id": "m15-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Tests two taught facts (controller role, dry-powder technique), not multi-cue analysis."
+ },
+ {
+  "id": "m15d-043",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One-step use of a taught order."
+ },
+ {
+  "id": "m15d-041",
+  "set": {
+   "guide": [
+    "asthma-copd-pneumonia|How do you treat an asthma attack?",
+    "lifespan-considerations|How do you care for a pregnant client?"
+   ],
+   "hl": [
+    "Keep SpO₂ at 95% or higher, keep her off her back, and check each drug for safety in pregnancy.",
+    "Check every medicine before giving it. Some are not safe in pregnancy."
+   ]
+  },
+  "why": "Opens the asthma care line for pregnancy that covers every option."
+ },
+ {
+  "id": "nur111-final-068",
+  "set": {
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?",
+    "asthma-copd-pneumonia|Common traps"
+   ],
+   "hl": [
+    "Failing: decreased or absent breath sounds (silent chest), slowing and shallow breathing, drowsiness, cyanosis."
+   ]
+  },
+  "why": "Points to the silent chest line and the fading wheeze trap."
+ },
+ {
+  "id": "m15d-005",
+  "set": {
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?",
+    "asthma-copd-pneumonia|Worked case: M.L. Part 2, the night she collapsed"
+   ],
+   "hl": [
+    "Failing: decreased or absent breath sounds (silent chest), slowing and shallow breathing, drowsiness, cyanosis.",
+    "This is not improvement. Call the rapid response team and stay."
+   ]
+  },
+  "why": "The old guide opened the clinic visit; the item is about the failing client."
+ },
+ {
+  "id": "m15c-050",
+  "set": {
+   "guide": [
+    "asthma-copd-pneumonia|What happens in pneumonia?",
+    "lifespan-considerations|Older adults: what changes with age?"
+   ],
+   "hl": [
+    "Aspiration prevention (older adults, stroke, GERD): swallow screen before anything by mouth, NPO until then.",
+    "crackles and bronchial sounds over one lobe"
+   ]
+  },
+  "why": "Needs infection signs plus aspiration risk."
+ }
+]

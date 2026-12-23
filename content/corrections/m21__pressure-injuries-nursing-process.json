@@ -1,0 +1,243 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "Stage III",
+  "replace": "Stage 3",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "Stage IV",
+  "replace": "Stage 4",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "Stage II",
+  "replace": "Stage 2",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "Stage I",
+  "replace": "Stage 1",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "append": {
+   "section": "How do you measure and describe a wound?",
+   "field": "bullets",
+   "value": [
+    "<b>Plan for pain.</b> If dressing changes hurt, give the ordered pain medicine ahead of time so it is working when you start. For many oral medicines that is about 30 minutes before.",
+    "<b>Breathing beats the wound.</b> After an opioid, a client who is hard to wake with slow breaths is in danger. Stop the dressing change, stimulate the client, check breathing, and call for help. The protocol may include naloxone."
+   ]
+  },
+  "why": "m21-x4-070 and 074 test these and no part taught them."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "append": {
+   "section": "Infection, nutrition, and teaching",
+   "field": "bullets",
+   "value": [
+    "<b>Change a soiled, wet, or loose dressing now.</b> Do not wait for the next scheduled change.",
+    "<b>Sudden drop in eating?</b> Ask why first. Nausea, pain, trouble swallowing, or low mood each need a different fix."
+   ]
+  },
+  "why": "m21-x4-077, 090, and 073 depend on these."
+ },
+ {
+  "id": "m21-x4-072",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Is the plan working?",
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "Bigger or deeper; more undermining",
+    "More or purulent drainage, odor"
+   ]
+  },
+  "why": "Guide opened measuring steps; worsening signs decide."
+ },
+ {
+  "id": "m21-x4-073",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "Ask why first. Nausea, pain, trouble swallowing, or low mood each need a different fix."
+   ]
+  },
+  "why": "Guide opened nursing diagnoses."
+ },
+ {
+  "id": "m21-x4-074",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|How do you measure and describe a wound?"
+   ],
+   "hl": [
+    "Stop the dressing change, stimulate the client, check breathing, and call for help."
+   ]
+  },
+  "why": "Guide opened delegation; breathing decides."
+ },
+ {
+  "id": "m21-x4-070",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|How do you measure and describe a wound?"
+   ],
+   "hl": [
+    "give the ordered pain medicine ahead of time so it is working when you start."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-076",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?",
+    "pressure-injuries-nursing-process|Who does what on the team?"
+   ],
+   "hl": [
+    "Client in a chair: full reposition",
+    "Every 1 hour",
+    "Never place a client on an existing pressure injury or a red area."
+   ]
+  },
+  "why": "Guide opened team roles; chair timing decides."
+ },
+ {
+  "id": "m21-x4-077",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "Do not wait for the next scheduled change."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-079",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Is the plan working?",
+    "pressure-injuries-nursing-process|How do you write a good outcome?"
+   ],
+   "hl": [
+    "sacral redness now blanches and fades within 30 minutes.",
+    "Correct: observable, with a time frame"
+   ]
+  },
+  "why": "Guide opened diagnoses; item is evaluation."
+ },
+ {
+  "id": "m21-x4-085",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Who does what on the team?"
+   ],
+   "hl": [
+    "Turn and reposition, bathe, give incontinence care, help with meals, report redness or changes",
+    "Assess, stage, plan care, write the teaching plan, evaluate"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-088",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "More pain.",
+    "Redness and swelling.",
+    "More drainage, or purulent (pus-like) drainage, with odor.",
+    "Fever and a rising white blood cell (WBC) count."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-089",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-nursing-process|Which nursing diagnosis fits?"
+   ],
+   "hl": [
+    "a pressure injury exists.",
+    "the skin barrier is open, so germs can get in.",
+    "Check BMI before choosing it.",
+    "the client's view of self drops because of the wound, such as avoiding visitors."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-090",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "means hygiene, hydration, early recognition, and reporting changes to the provider.",
+    "Do not wait for the next scheduled change."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-091",
+  "set": {
+   "guide": [
+    "pressure-injuries-nursing-process|Is the plan working?"
+   ],
+   "hl": [
+    "Is the skin healing, with smaller, shallower wounds and new pink edges? Is pain controlled? Is turning actually happening?"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21b-004",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule to each option."
+ },
+ {
+  "id": "m21b-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule to each option."
+ },
+ {
+  "id": "m21e-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule to each option."
+ },
+ {
+  "id": "m21-x4-084",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule to each option."
+ }
+]

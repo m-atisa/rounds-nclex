@@ -150,7 +150,8 @@
       "<b>Cast care:</b> elevate and ice early. Keep it dry. Never push objects inside. Report a hot spot, foul smell, or drainage.",
       "<b>Compartment syndrome:</b> pain out of proportion, worse with passive stretch, and not relieved by opioids. Lost pulses come late. Keep the limb at heart level and call the provider now.",
       "<b>Fat embolism:</b> after long-bone or pelvic fractures, often within 72 hours. Watch for low oxygen, confusion, and petechiae on the chest.",
-      "<b>Open fracture:</b> cover with a sterile dressing. Expect antibiotics and a tetanus check."
+      "<b>Open fracture:</b> cover with a sterile dressing. Expect antibiotics and a tetanus check.",
+      "Fat embolism or lung clot with low oxygen: raise the head of the bed, give oxygen, and stay with the client while you call for rapid response."
      ],
      "check": {
       "q": "Six hours after a cast is applied, a client says the pain is worse than ever, and the opioid did not help. What do you do?",
@@ -213,7 +214,12 @@
      "check": {
       "q": "A client with Parkinson disease shuffles and freezes in doorways. Which safety teaching fits best?",
       "a": "Remove throw rugs, use a wide stance, lift the feet, and rock side to side to restart after freezing."
-     }
+     },
+     "bullets": [
+      "Parkinson disease: take carbidopa-levodopa at the same times each day, apart from high-protein meals. Do not stop it suddenly.",
+      "Parkinson disease: coughing or a wet voice at meals means possible aspiration. Stop the meal, sit the client upright, and ask for a swallowing evaluation.",
+      "MS relapse: high-dose IV steroids can raise blood glucose a lot. Report a high reading. A metallic taste, flushing, and poor sleep are expected."
+     ]
     },
     {
      "heading": "Osteoarthritis and other joint disorders",
@@ -291,7 +297,10 @@
      "check": {
       "q": "A runner sprained an ankle 1 hour ago. Which first steps fit PEACE?",
       "a": "Protect it from painful movement, elevate above the heart, and wrap with an elastic bandage. Teach that gradual, pain-guided loading starts after the first few days."
-     }
+     },
+     "bullets": [
+      "A rotator cuff tear limits lifting the arm out to the side. The client may shrug the shoulder to make up for it."
+     ]
     },
     {
      "heading": "Amputation: residual limb care and complications",
@@ -308,7 +317,10 @@
      "check": {
       "q": "On day 3 after an above-knee amputation, a client rests with a pillow under the residual limb for comfort. What do you do?",
       "a": "Remove the pillow and explain why: it bends the hip and can cause a flexion contracture that blocks prosthesis use. Offer other comfort measures."
-     }
+     },
+     "bullets": [
+      "Bright red blood soaking the dressing is an emergency. Apply direct pressure, check vital signs, and call the surgeon."
+     ]
     },
     {
      "heading": "Hazards of immobility, system by system",
@@ -362,7 +374,14 @@
      "check": {
       "q": "A client on bed rest for 5 days has a swollen, warm right calf. What do you do first?",
       "a": "Keep the client in bed, do not massage the leg, and notify the provider. Ask about chest pain and dyspnea."
-     }
+     },
+     "bullets": [
+      "Possible leg clot: keep the client in bed, do not massage, and do not put a compression device on that leg. To prevent clots, keep pillows out from under the knees.",
+      "Enoxaparin: inject into the belly at least 2 inches from the navel. Leave the air bubble in the prefilled syringe. Do not pull back or rub.",
+      "Distended belly with no bowel sounds: hold food, drink, and oral medicines, and notify the provider.",
+      "Braden score of 18 or less means risk. Keep the head of the bed as low as the client's condition allows, and float the heels. Never rub red skin or use a donut cushion.",
+      "Bone without weight bearing loses calcium into the urine. Stones can form and cause sudden flank pain that spreads to the groin."
+     ]
     },
     {
      "heading": "Common traps on mobility questions",

@@ -1,0 +1,224 @@
+[
+  {
+    "lesson": "m20/thermo-alterations",
+    "append": {
+      "section": "Fever care: comfort, fluids, and trends",
+      "field": "bullets",
+      "value": "<b>Dizzy after the fever breaks:</b> help the client lie down first to prevent a fall. Then check blood pressure, give fluids, and change damp linens."
+    },
+    "why": "m20-ta-015 tests this."
+  },
+  {
+    "lesson": "m20/thermo-alterations",
+    "append": {
+      "section": "Heat stroke: cool first, then everything else",
+      "field": "bullets",
+      "value": [
+        "<b>After cooling:</b> the temperature can rise again. New agitation or confusion means reassess now and restart cooling.",
+        "<b>Recovery looks like:</b> alert and oriented, core temperature near normal, and plenty of light yellow urine.",
+        "<b>If the client shivers:</b> report it and treat it. Shivering works against cooling."
+      ]
+    },
+    "why": "m20-ta-012, 025, and 040 test these."
+  },
+  {
+    "lesson": "m20/thermo-alterations",
+    "append": {
+      "section": "Related concepts: what temperature touches",
+      "field": "bullets",
+      "value": [
+        "<b>Highest risk of getting cold in surgery:</b> older age, low body weight, long operations, open belly or chest, and cold fluids.",
+        "<b>A Nurse Aide I may also</b> measure intake and output and offer fluids. Assessing, teaching, and deciding on PRN medicine stay with the nurse."
+      ]
+    },
+    "why": "m20-ta-027 and m20-ta-037 test these."
+  },
+  {
+    "lesson": "m20/thermo-alterations",
+    "setSection": "Rewarming safely: trunk first, handle gently",
+    "set": {
+      "table": {
+        "headers": [
+          "Method",
+          "Used for",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Passive external",
+            "Mild",
+            "Dry clothes, warm blankets, warm room, covered head"
+          ],
+          [
+            "Active external",
+            "Moderate; older adults with mild",
+            "Forced warm air, radiant heat, warming blanket, warm bath"
+          ],
+          [
+            "Active internal (core)",
+            "Severe; warmed IV fluids are often added in moderate too",
+            "Warmed IV fluids (40–42°C), warmed oxygen, peritoneal or chest lavage, endovascular catheter"
+          ],
+          [
+            "Extracorporeal",
+            "Extreme, or cardiac arrest",
+            "ECMO, cardiopulmonary bypass, hemodialysis, CAVR"
+          ]
+        ]
+      }
+    },
+    "why": "Three questions use warmed IV fluids in moderate hypothermia, which the table limited to severe."
+  },
+  {
+    "id": "m20-ta-022",
+    "set": {
+      "rationale": "Rewarming is matched to the stage. Mild hypothermia, from 32 to 35°C, usually responds to passive external rewarming. Moderate hypothermia, from 28 to 32°C, or mild hypothermia in older adults, needs active external rewarming, such as forced warm air or radiant heat. Warmed IV fluids are often added. Severe hypothermia, below 28°C, adds active internal methods, such as warmed IV fluids, lavage, or endovascular catheters. Extreme cases may need ECMO or bypass. In every stage, warm the trunk first and handle the client gently."
+    },
+    "why": "The rationale limited warmed IV fluids to severe cases, but the key uses them in moderate."
+  },
+  {
+    "id": "m20-ta-001",
+    "set": {
+      "guide": [
+        "thermo-alterations|Heat stroke: cool first, then everything else",
+        "thermo-alterations|Heat exhaustion vs heat stroke: check the brain"
+      ],
+      "hl": [
+        "The fastest method is cold-water immersion in an ice-water tub.",
+        "exertional heat stroke often sweats"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-004",
+    "set": {
+      "guide": [
+        "thermo-alterations|Rewarming safely: trunk first, handle gently"
+      ],
+      "hl": [
+        "Warming the arms and legs first opens their vessels. Blood pools there, and pressure drops.",
+        "So warm the trunk first"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-012",
+    "set": {
+      "guide": [
+        "thermo-alterations|Heat stroke: cool first, then everything else",
+        "thermo-alterations|Heat exhaustion vs heat stroke: check the brain"
+      ],
+      "hl": [
+        "New agitation or confusion means reassess now and restart cooling.",
+        "Mental status is the deciding cue."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-015",
+    "set": {
+      "guide": [
+        "thermo-alterations|Fever care: comfort, fluids, and trends"
+      ],
+      "hl": [
+        "help the client lie down first to prevent a fall."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-025",
+    "set": {
+      "guide": [
+        "thermo-alterations|Heat stroke: cool first, then everything else"
+      ],
+      "hl": [
+        "alert and oriented, core temperature near normal, and plenty of light yellow urine."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-027",
+    "set": {
+      "guide": [
+        "thermo-alterations|Related concepts: what temperature touches"
+      ],
+      "hl": [
+        "older age, low body weight, long operations, open belly or chest, and cold fluids."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-030",
+    "set": {
+      "guide": [
+        "thermo-alterations|Heat stroke: cool first, then everything else"
+      ],
+      "hl": [
+        "Put ice packs on the neck, armpits, and groin.",
+        "rectal or esophageal probe",
+        "give cold IV fluids as prescribed. Monitor the ECG.",
+        "a benzodiazepine may be prescribed to stop it. Do not give antipyretics."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-037",
+    "set": {
+      "guide": [
+        "thermo-alterations|Related concepts: what temperature touches"
+      ],
+      "hl": [
+        "measure intake and output and offer fluids. Assessing, teaching, and deciding on PRN medicine stay with the nurse.",
+        "Measuring temperature is on the NCBON Nurse Aide I task list."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-040",
+    "set": {
+      "guide": [
+        "thermo-alterations|Heat stroke: cool first, then everything else"
+      ],
+      "hl": [
+        "put a sheet between skin and blanket. Check core temperature often and skin for cold injury.",
+        "report it and treat it. Shivering works against cooling."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m20-ta-032",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Recall of taught early signs."
+  },
+  {
+    "lesson": "m20/thermo-alterations",
+    "find": "Keep urine output near 2 mL/kg per hour",
+    "replace": "Keep urine output above 1 mL/kg per hour",
+    "why": "Current MHAUS crisis steps say above 1 mL/kg per hour."
+  },
+  {
+    "lesson": "m20/thermo-alterations",
+    "find": "Current standard (CDC): give nothing to drink in heat stroke; sips of fluid are for alert clients with heat exhaustion.",
+    "replace": "Safer rule: give nothing by mouth to a confused or drowsy client, who may choke. Cooling comes first. Sips of fluid are for alert clients.",
+    "why": "CDC pages opened do not ban all drinks; CDC travel guidance allows them if the person can drink."
+  },
+  {
+    "id": "m20-ta-009",
+    "set": {
+      "rationale": "Malignant hyperthermia causes nonstop skeletal muscle contraction. Muscle breakdown releases potassium and myoglobin, leading to hyperkalemia, dysrhythmias, dark urine, and kidney injury. After a crisis, the client stays in the ICU for at least 24 hours because signs can return. Hyperkalemia with ECG changes is an immediate threat to life and is treated first. Mild temperature changes, expected weakness from dantrolene, and dark urine all need follow-up, with urine output kept above 1 mL/kg per hour, but they are less urgent.",
+      "optionRationales[3]": "Incorrect. Dark urine may mean myoglobin, so this needs prompt follow-up: after MH, fluids and diuretics aim for more than 1 mL/kg per hour. But kidney injury builds over hours, while hyperkalemia with ECG changes can cause a fatal rhythm within minutes."
+    },
+    "why": "Current MHAUS crisis steps say above 1 mL/kg per hour."
+  }
+]

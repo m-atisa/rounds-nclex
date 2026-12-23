@@ -1,0 +1,250 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "append": {
+   "section": "Stage II: shallow, partial skin loss",
+   "field": "bullets",
+   "value": "<b>Leave an intact blister alone.</b> Its roof works like a natural dressing. Do not pop it. Take the pressure off, such as by floating the heel."
+  },
+  "why": "m21-x4-044 tests this and the lesson did not teach it."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "append": {
+   "section": "Stage IV: down to muscle, tendon, or bone",
+   "field": "bullets",
+   "value": "<b>Call the provider</b> for fever, more pain, or foul or pus-like drainage from a deep wound. These point to infection."
+  },
+  "why": "m21-x4-046 and 065 depend on it; it was only in the red flags."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "append": {
+   "section": "How do you stage any wound?",
+   "field": "bullets",
+   "value": [
+    "<b>Getting worse means a new stage.</b> If a Stage 2 wound now shows fat, chart Stage 3, tell the provider, and change the plan.",
+    "<b>Getting better does not lower the stage.</b> A Stage 4 wound that is filling in is charted as a healing Stage 4, not Stage 3."
+   ]
+  },
+  "why": "NPIAP rule against reverse staging, plus the action when a wound deepens."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stage III or IV",
+  "replace": "Stage 3 or 4",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stage I or II.",
+  "replace": "Stage 1 or 2.",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stages III and IV",
+  "replace": "Stages 3 and 4",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stages I to IV",
+  "replace": "Stages 1 to 4",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stage III",
+  "replace": "Stage 3",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stage IV",
+  "replace": "Stage 4",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stage II",
+  "replace": "Stage 2",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-staging",
+  "find": "Stage I",
+  "replace": "Stage 1",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "id": "m21b-019",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "goes through the whole skin into fat",
+    "Over the heel or ankle, there is little fat.",
+    "means you can see or feel muscle, tendon, bone, or other supporting structures."
+   ]
+  },
+  "why": "Highlight missed bone and the heel clue; one rule applied to each option."
+ },
+ {
+  "id": "m21-x4-044",
+  "set": {
+   "guide": [
+    "pressure-injuries-staging|Stage 2: shallow, partial skin loss"
+   ],
+   "hl": [
+    "Its roof works like a natural dressing. Do not pop it. Take the pressure off, such as by floating the heel."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-045",
+  "set": {
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|How do you stage any wound?"
+   ],
+   "hl": [
+    "goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+    "now shows fat, chart Stage 3, tell the provider, and change the plan."
+   ]
+  },
+  "why": "Guide opened Stage 4; the wound is Stage 3."
+ },
+ {
+  "id": "m21-x4-046",
+  "set": {
+   "guide": [
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "for fever, more pain, or foul or pus-like drainage from a deep wound. These point to infection."
+   ]
+  },
+  "why": "Guide opened deep tissue injury; infection signs decide."
+ },
+ {
+  "id": "m21-x4-052",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+    "These describe the wound but do not set the stage."
+   ]
+  },
+  "why": "Guide opened Stage 4; the wound is Stage 3."
+ },
+ {
+  "id": "m21-x4-065",
+  "set": {
+   "guide": [
+    "pressure-injuries-staging|How do you stage any wound?",
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "slough or eschar covers the base so you cannot see the deepest tissue.",
+    "now shows fat, chart Stage 3, tell the provider, and change the plan.",
+    "for fever, more pain, or foul or pus-like drainage from a deep wound."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-067",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone",
+    "pressure-injuries-staging|How do you stage any wound?"
+   ],
+   "hl": [
+    "These describe the wound but do not set the stage.",
+    "Color (slough, eschar) tells you how to TREAT. Deepest tissue tells you the STAGE."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-213",
+  "set": {
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|How do you stage any wound?"
+   ],
+   "hl": [
+    "goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+    "patches of yellow slough."
+   ]
+  },
+  "why": "Guide opened Stage 4; the answer is Stage 3."
+ },
+ {
+  "id": "m21b-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ },
+ {
+  "id": "m21e-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ },
+ {
+  "id": "m21e-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ },
+ {
+  "id": "m21-x4-050",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ },
+ {
+  "id": "m21-x4-055",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ },
+ {
+  "id": "m21-x4-063",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ },
+ {
+  "id": "m21-x4-064",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one staging rule."
+ }
+]

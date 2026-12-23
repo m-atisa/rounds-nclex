@@ -1,0 +1,88 @@
+{
+ "center": "Antibiotics: match drug to danger",
+ "note": "Each class blocks one bacterial target and has one signature harm the nurse checks for.",
+ "branches": [
+  {
+   "title": "Four bacterial targets",
+   "link": "works by blocking",
+   "kind": "concept",
+   "points": [
+    "Cell wall: penicillins, cephalosporins, carbapenems, vancomycin",
+    "Protein: gentamicin, doxycycline, azithromycin, clindamycin, linezolid",
+    "DNA copying: ciprofloxacin and other floxacins",
+    "Folate: trimethoprim-sulfamethoxazole"
+   ]
+  },
+  {
+   "title": "Before the first dose",
+   "link": "is made safe by",
+   "kind": "action",
+   "points": [
+    "Ask what the past reaction was; nausea is not an allergy",
+    "Collect cultures first in a stable client",
+    "Check creatinine, pregnancy, and the medication list",
+    "Stay near and watch for anaphylaxis"
+   ]
+  },
+  {
+   "title": "Kidneys, ears, and drug levels",
+   "link": "needs monitoring of",
+   "kind": "test",
+   "points": [
+    "Gentamicin: hearing, balance, creatinine, urine output",
+    "Trough just before the dose; high trough, hold and call",
+    "Vancomycin: over at least 60 minutes; watch creatinine"
+   ]
+  },
+  {
+   "title": "Signature drug dangers",
+   "link": "can harm through",
+   "kind": "danger",
+   "points": [
+    "Floxacins: tendon rupture, long QT, low blood sugar",
+    "Linezolid with an SSRI: serotonin syndrome",
+    "Trimethoprim-sulfamethoxazole: blistering rash, high potassium",
+    "Carbapenems: seizures, and they lower valproic acid"
+   ]
+  },
+  {
+   "title": "Reactions: stop first",
+   "link": "is stopped for",
+   "kind": "action",
+   "points": [
+    "Hives, wheeze, low BP: stop, epinephrine IM, airway",
+    "Flushing on fast vancomycin: stop, then restart slower",
+    "Rash, tendon pain, or ringing ears: hold and call"
+   ]
+  },
+  {
+   "title": "C. diff and client teaching",
+   "link": "requires teaching about",
+   "kind": "teach",
+   "points": [
+    "Three watery stools in 24 hours: suspect C. diff",
+    "Contact precautions, soap and water, no loperamide",
+    "Space floxacins and tetracyclines from calcium, iron, and antacids",
+    "Take every dose; never save or share"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "The drug’s class predicts its main harm"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "A high trough or rising creatinine means hold the dose"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Cultures let the provider narrow the drug, lowering C. diff risk"
+  }
+ ],
+ "nclex": "When a drug may be causing harm, stop or hold it first, then assess and call the provider."
+}

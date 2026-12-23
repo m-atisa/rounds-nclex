@@ -1,0 +1,195 @@
+[
+ {
+  "lesson": "m16/hemostasis",
+  "add": {
+   "after": "Which drugs affect which step?",
+   "section": {
+    "heading": "DIC: clotting and bleeding at once",
+    "keyIdea": "In DIC, tiny clots form all over the body and use up platelets and clotting factors, so the client then bleeds everywhere.",
+    "body": "<p><b>Disseminated intravascular coagulation (DIC)</b> is not a disease by itself. Another serious illness sets it off. The illness releases clotting signals into the blood. Tiny clots form in small vessels all over the body.</p><p>Those clots <b>use up platelets and clotting factors</b>. Little is left to seal new holes, so the client oozes and bleeds. The tiny clots also block blood flow, so organs such as the kidneys can fail.</p>",
+    "bullets": [
+     "<b>Triggers:</b> severe infection (sepsis), severe burns or trauma, some cancers such as acute promyelocytic leukemia, and birth problems such as placental abruption or amniotic fluid embolism.",
+     "<b>Signs:</b> oozing from IV sites and gums, tiny red skin dots (petechiae), large bruises, blood in the urine or stool.",
+     "<b>Labs:</b> low platelets, low fibrinogen, long PT and aPTT, high D-dimer.",
+     "<b>Act:</b> report new oozing from several sites right away. Expect treatment of the cause and blood products as prescribed. Limit needle sticks and hold pressure longer."
+    ],
+    "source": "NUR 111 final practice test, items 237 and 262; DIC summary added for the NCLEX"
+   }
+  },
+  "why": "Course-test items final-237 and final-262 test DIC; no lesson taught it."
+ },
+ {
+  "lesson": "m16/hemostasis",
+  "find": "This makes a <b>larger, stronger patch</b>: a true clot.",
+  "replace": "This makes a <b>larger, stronger patch</b>: a true clot. The chain can start two ways. The <b>extrinsic</b> path starts with tissue factor and factor VII from damaged tissue. The <b>intrinsic</b> path starts when blood touches exposed collagen inside the vessel. Both meet at <b>factor X</b>. Then <b>thrombin</b> turns fibrinogen into fibrin.",
+  "why": "Course-test item final-096 tests both pathways; no part taught them."
+ },
+ {
+  "id": "nur111-final-096",
+  "set": {
+   "guide": [
+    "hemostasis|Step 3: What does the clotting cascade do?",
+    "hemostasis|How does the body dissolve a clot?"
+   ],
+   "hl": [
+    "The extrinsic path starts with tissue factor and factor VII from damaged tissue.",
+    "The intrinsic path starts when blood touches exposed collagen inside the vessel.",
+    "Then thrombin turns fibrinogen into fibrin."
+   ]
+  },
+  "why": "Follows the added pathway teaching."
+ },
+ {
+  "id": "nur111-final-237",
+  "set": {
+   "guide": [
+    "hemostasis|DIC: clotting and bleeding at once"
+   ],
+   "hl": [
+    "Those clots use up platelets and clotting factors.",
+    "oozing from IV sites and gums"
+   ]
+  },
+  "why": "New part teaches DIC."
+ },
+ {
+  "id": "nur111-final-262",
+  "set": {
+   "guide": [
+    "hemostasis|DIC: clotting and bleeding at once"
+   ],
+   "hl": [
+    "severe infection (sepsis), severe burns or trauma, some cancers such as acute promyelocytic leukemia, and birth problems"
+   ]
+  },
+  "why": "Guide opened a blood pressure part that does not cover DIC."
+ },
+ {
+  "id": "nur111-final-142",
+  "set": {
+   "guide": [
+    "hemostasis|Which drugs affect which step?"
+   ],
+   "hl": [
+    "Vessel narrows, platelet plug forms, cascade forms fibrin, tPA released, plasmin dissolves fibrin."
+   ]
+  },
+  "why": "Highlight now shows the full order."
+ },
+ {
+  "lesson": "m16/hemostasis",
+  "append": {
+   "field": "bullets",
+   "value": "<b>If a clot moves to the lungs:</b> sudden trouble breathing, chest pain, fast pulse, low oxygen, and anxiety. Raise the head of the bed, give oxygen, and call for help first.",
+   "section": "Why do clots form in the legs?"
+  },
+  "why": "Item 017 needs the signs of pulmonary embolism and the first action."
+ },
+ {
+  "id": "m16-x2-017",
+  "set": {
+   "guide": [
+    "hemostasis|Why do clots form in the legs?"
+   ],
+   "hl": [
+    "sudden trouble breathing, chest pain, fast pulse, low oxygen, and anxiety.",
+    "Raise the head of the bed, give oxygen, and call for help first."
+   ]
+  },
+  "why": "Highlight now shows the action."
+ },
+ {
+  "lesson": "m16/hemostasis",
+  "find": "Check that tubing is not kinked and the pump cycles.",
+  "replace": "Check that tubing is not kinked and the pump cycles. Numbness, tingling, or cool toes mean it is too tight: remove the sleeve first, then check circulation.",
+  "why": "Item 024 needs the action."
+ },
+ {
+  "id": "m16-x2-024",
+  "set": {
+   "guide": [
+    "hemostasis|How do nurses keep leg blood moving?"
+   ],
+   "hl": [
+    "Numbness, tingling, or cool toes mean it is too tight: remove the sleeve first, then check circulation."
+   ]
+  },
+  "why": "Highlight now shows the action."
+ },
+ {
+  "id": "m16-017",
+  "set": {
+   "guide": [
+    "hemostasis|How do nurses keep leg blood moving?",
+    "hemostasis|Why do clots form in the legs?"
+   ],
+   "hl": [
+    "a leg with signs of a clot. Hold the device, limit movement of that leg, and notify the provider.",
+    "new swelling of one leg, warmth, redness, and calf pain or tenderness."
+   ]
+  },
+  "why": "Guide opened a sample question that is the same item."
+ },
+ {
+  "id": "m16-x2-001",
+  "set": {
+   "guide": [
+    "cv-clot-lipid-medications|Thrombolytics: alteplase and tenecteplase for stroke",
+    "hemostasis|How does the body dissolve a clot?"
+   ],
+   "hl": [
+    "BP must be below 185/110.",
+    "Its main danger is bleeding, including in the brain."
+   ]
+  },
+  "why": "The BP limit that decides the key is in the clot-drug lesson."
+ },
+ {
+  "id": "m16-x2-022",
+  "set": {
+   "guide": [
+    "hemostasis|How does the body dissolve a clot?",
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "Its main danger is bleeding, including in the brain. Watch for a new headache, neuro changes, or bleeding. Report them at once."
+   ]
+  },
+  "why": "Guide now opens the danger sign first."
+ },
+ {
+  "id": "nur111-final-020",
+  "set": {
+   "note": "Resting the leg applies until the provider evaluates it. Once anticoagulation has started and the client is stable, current guidelines favor early walking rather than bed rest. Never massage the leg."
+  },
+  "why": "Clarifies outdated bed-rest idea after treatment starts."
+ },
+ {
+  "id": "m16-x2-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One organ linked to one step."
+ },
+ {
+  "id": "m16-x2-003",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one taught mechanism."
+ },
+ {
+  "id": "m16-x2-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one taught sequence."
+ },
+ {
+  "id": "m16-x2-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recognizes one taught sign set with one look-alike."
+ }
+]

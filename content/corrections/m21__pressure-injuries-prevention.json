@@ -1,0 +1,245 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "find": "Stage II",
+  "replace": "Stage 2",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "find": "Stage I",
+  "replace": "Stage 1",
+  "all": true,
+  "why": "NPIAP uses Arabic numerals (1 to 4), and the questions do too."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "find": "<b>Petroleum ointments</b>: listed on your slides as products to avoid.",
+  "replace": "<b>Petroleum ointments</b>: your course lists these as products to avoid. They can clog pads and briefs. Some facilities do stock petroleum barriers, so follow policy. On exams, pick a barrier such as dimethicone.",
+  "why": "Petrolatum barriers are used in practice; keeps the course answer but states the limit."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "append": {
+   "section": "How does food protect the skin?",
+   "field": "bullets",
+   "value": "<b>Food picks:</b> chicken, eggs, and beans for protein; beans for iron and zinc; oranges and strawberries for vitamin C; carrots and sweet potatoes for vitamin A."
+  },
+  "why": "m21-x4-039 asks for foods; the lesson listed only nutrients."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "append": {
+   "section": "How often should you reposition?",
+   "field": "bullets",
+   "value": "<b>Client refuses to turn?</b> Ask why and work with them. Give pain medicine first if pain is the reason. Time turns with waking and use small pillow shifts. Do not skip turns until morning."
+  },
+  "why": "m21-x4-028 tests this and no part taught it."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "append": {
+   "section": "How do you prevent friction and shear?",
+   "field": "bullets",
+   "value": "<b>Breathing comes first.</b> If the client is short of breath, raise the HOB until breathing eases. Then raise the knee gatch and check the sacrum more often."
+  },
+  "why": "m21-x4-031 depends on this exception to the 30° rule."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "append": {
+   "section": "Which support devices help?",
+   "field": "bullets",
+   "value": "<b>Check under the device.</b> Tight straps can cause a new injury. If you see marks, take the device off, look at the skin, then refit it."
+  },
+  "why": "m21-x4-032 tests device-caused pressure."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "append": {
+   "section": "Sitting clients and home caregivers",
+   "field": "bullets",
+   "value": "<b>Ways to shift in a wheelchair:</b> do a push-up off the seat, lean side to side, or lean the chest toward the thighs. Hold long enough for blood to return, often 1 to 2 minutes."
+  },
+  "why": "m21-x4-040 asks how to shift; lesson only said how often."
+ },
+ {
+  "id": "m21e-004",
+  "set": {
+   "stem": "An 81-year-old client with dysphagia after a stroke receives a pureed diet with an order to sit fully upright for meals and keep the head of the bed at 30° or higher for 1 hour afterward. The client is incontinent, has a Stage 1 sacral pressure injury, eats about 30% of meals, and has a serum albumin of 2.9 g/dL. Which interventions should the nurse include in the plan of care? Select all that apply.",
+   "options": [
+    "Sit the client upright for meals, then keep the head of the bed at 30° with the knee gatch slightly raised",
+    "Massage the reddened sacral area at each turn to bring blood back to the tissue",
+    "Cleanse with a mild cleanser, pat dry, and apply a barrier cream after each incontinent episode",
+    "Turn the client to a 90° side-lying position to keep all weight off the sacrum",
+    "Offer a high-protein supplement between meals and trend weight and albumin",
+    "Float the heels with pillows placed lengthwise under the calves"
+   ],
+   "optionRationales": [
+    "Correct. Sitting upright protects the airway while eating. After meals, 30° meets the order and limits sacral shear, and the knee gatch keeps the client from sliding.",
+    "Incorrect. Massage over reddened bony prominences breaks fragile capillaries and worsens deep damage.",
+    "Correct. Urine and stool bring moisture and enzymes that macerate skin; gentle cleansing and a barrier product protect it.",
+    "Incorrect. A 90° side-lying position loads the greater trochanter; a 30° lateral tilt with pillows takes weight off the sacrum and the hip.",
+    "Correct. Poor intake and low albumin show nutritional compromise; supplements and trending nutrition markers support skin integrity.",
+    "Correct. The heels are high-risk prominences in a bed-bound client; floating them offloads pressure."
+   ],
+   "rationale": "This plan must balance competing needs. A client with dysphagia sits fully upright to eat. After meals the order requires 30° or higher, and shear prevention calls for 30° or lower, so 30° with the knee gatch meets both. Each remaining intervention targets one of the client's risk factors: moisture (barrier cream), poor nutrition (supplements, trending albumin), and pressure on the heels (floating). Massage and 90° side-lying cause harm.",
+   "takeaway": "Dysphagia: upright to eat, then 30° with the knee gatch. Target each other risk factor the client has."
+  },
+  "why": "Feeding a client with dysphagia at 30° is unsafe and contradicted the lesson."
+ },
+ {
+  "id": "m21-x4-028",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?"
+   ],
+   "hl": [
+    "Time turns with waking and use small pillow shifts. Do not skip turns until morning."
+   ]
+  },
+  "why": "Highlight showed an unrelated turning case."
+ },
+ {
+  "id": "m21-x4-031",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How do you prevent friction and shear?",
+    "pressure-injuries-pathophysiology-risk|What are friction and shear?"
+   ],
+   "hl": [
+    "If the client is short of breath, raise the HOB until breathing eases. Then raise the knee gatch and check the sacrum more often."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-032",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|Which support devices help?"
+   ],
+   "hl": [
+    "If you see marks, take the device off, look at the skin, then refit it."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-037",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How should you care for at-risk skin?",
+    "pressure-injuries-prevention|What should never go on the skin?"
+   ],
+   "hl": [
+    "Cleanse gently with a mild cleanser and warm water. Pat dry; do not rub.",
+    "Put lotion on dry skin.",
+    "strip natural oils and damage fragile skin"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-039",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How does food protect the skin?"
+   ],
+   "hl": [
+    "chicken, eggs, and beans for protein; beans for iron and zinc; oranges and strawberries for vitamin C; carrots and sweet potatoes for vitamin A."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-040",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|Sitting clients and home caregivers"
+   ],
+   "hl": [
+    "do a push-up off the seat, lean side to side, or lean the chest toward the thighs.",
+    "He must shift on a schedule, about every 15 minutes, not by feel."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21e-022",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-prevention|What should never go on the skin?",
+    "pressure-injuries-prevention|How do you prevent friction and shear?"
+   ],
+   "hl": [
+    "strip natural oils and damage fragile skin",
+    "clump when wet and make a gritty paste in skin folds.",
+    "Use one breathable pad, not several."
+   ]
+  },
+  "why": "Highlight missed the stacked pads; judging five actions is application."
+ },
+ {
+  "id": "nur111-final-044",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-prevention|How should you care for at-risk skin?"
+   ],
+   "hl": [
+    "a lower score means a higher risk.",
+    "15–18",
+    "Mild risk",
+    "Start with a baseline risk check, such as the Braden scale. It tells you how hard to push prevention."
+   ]
+  },
+  "why": "Highlight showed a different score."
+ },
+ {
+  "id": "nur111-final-211",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?",
+    "pressure-injuries-prevention|How do you prevent friction and shear?",
+    "pressure-injuries-prevention|What should never go on the skin?"
+   ],
+   "hl": [
+    "Bed every 2 hours, chair every 1 hour",
+    "Keep the HOB at 30° or lower when possible, keep surfaces smooth, and always lift instead of drag.",
+    "can break fragile vessels and make deep damage worse."
+   ]
+  },
+  "why": "Guide opened chair care; item is about bed care."
+ },
+ {
+  "id": "m21b-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One prevention rule applied to each option."
+ },
+ {
+  "id": "m21b-008",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One prevention rule applied to each option."
+ },
+ {
+  "id": "m21b-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One prevention rule applied to each option."
+ },
+ {
+  "id": "m21e-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One prevention rule applied to each option."
+ }
+]

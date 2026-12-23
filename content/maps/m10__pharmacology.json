@@ -1,0 +1,90 @@
+{
+ "center": "Anti-inflammatory drugs: help and harm",
+ "note": "Most block prostaglandins, which cause symptoms but also protect the body.",
+ "branches": [
+  {
+   "title": "Prostaglandins",
+   "link": "work by blocking",
+   "kind": "concept",
+   "points": [
+    "Bad jobs: swelling, pain, fever",
+    "Good jobs: protect stomach, kidney blood flow, clotting",
+    "Blocking the good jobs explains the side effects",
+    "Opioids treat severe pain, not inflammation"
+   ]
+  },
+  {
+   "title": "NSAIDs",
+   "link": "include",
+   "kind": "med",
+   "points": [
+    "Treat swelling, pain, and fever",
+    "With food; no alcohol; never two NSAIDs",
+    "Risks: GI bleed, kidney injury, fluid gain, heart events",
+    "Black stools: hold the drug and notify provider"
+   ]
+  },
+  {
+   "title": "Aspirin and acetaminophen",
+   "link": "include",
+   "kind": "med",
+   "points": [
+    "Aspirin also stops platelets; tinnitus means toxicity",
+    "No aspirin for a child or teen with a virus",
+    "Acetaminophen: pain and fever, not swelling",
+    "Acetaminophen harms the liver; count hidden doses"
+   ]
+  },
+  {
+   "title": "Question the order",
+   "link": "needs a check for",
+   "kind": "danger",
+   "points": [
+    "Warfarin or another anticoagulant",
+    "Kidney disease or rising creatinine",
+    "Ulcer or GI bleeding",
+    "Heart disease; dehydrated older adult"
+   ]
+  },
+  {
+   "title": "Corticosteroids",
+   "link": "include the strongest",
+   "kind": "med",
+   "points": [
+    "Glucose up, potassium down, bones thin",
+    "Infection hides: report pain or low-grade fever",
+    "Also: weight gain, round face, high BP, ulcers",
+    "Clients with diabetes may need more insulin"
+   ]
+  },
+  {
+   "title": "Teach steroid safety",
+   "link": "needs teaching on",
+   "kind": "teach",
+   "points": [
+    "Morning, with food",
+    "Never skip, double, or stop suddenly; taper",
+    "Weakness, dizziness, low BP: adrenal insufficiency",
+    "Tell every provider, even the dentist"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Lost protection leads to bleeding and kidney injury"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Side effects tell you which orders to question"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Long use puts the adrenal glands to sleep"
+  }
+ ],
+ "nclex": "Match each drug to its famous danger: NSAID and black stools, aspirin and tinnitus, acetaminophen and liver, steroid stopped suddenly and low BP."
+}

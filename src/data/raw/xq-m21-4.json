@@ -75,7 +75,7 @@
     "pressure-injuries-staging"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: Overview, Causes & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -261,7 +261,16 @@
    ],
    "rationale": "The Braden scale is scored backward, so low numbers mean high risk, and a 1 in any subscale is the worst possible score for that area. This client's total of 19 looks reassuring, but nutrition scored 1 after days without food and a recent weight loss, which means less padding and poor tissue repair. The subscales tell the nurse where to aim the plan, so nutrition support and a dietitian consult come first. Waiting for the total to fall is tempting because 19 is above the at-risk cutoff, but the total hides the one area at its worst level.",
    "takeaway": "Use Braden subscales to target care; a subscale of 1 needs action even when the total is in the not-at-risk range.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-pathophysiology-risk|Common traps"
+   ],
+   "hl": [
+    "Use the subscales to target care.",
+    "A 1 in any area is the worst score for that area.",
+    "A subscale of 1 still needs a targeted action now."
+   ]
   },
   {
    "id": "m21-x4-007",
@@ -322,7 +331,14 @@
     "Correct. This is backward; a lower Braden score means higher risk, so her risk rose sharply."
    ],
    "rationale": "The most common Braden error is reading it like a typical score where higher is worse. On the Braden scale, a lower score means higher risk, so a fall from 20 to 12 moves this client from no risk to high risk. Surgery, anesthesia, and new immobility often cause exactly this kind of drop. The other statements are accurate details about how the tool is built and used, including the point that it predicts risk rather than describing an injury that already exists.",
-   "takeaway": "Braden runs backward: a falling score means rising risk and calls for stronger prevention."
+   "takeaway": "Braden runs backward: a falling score means rising risk and calls for stronger prevention.",
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?"
+   ],
+   "hl": [
+    "The Braden scale scores six risk areas from 6 to 23, and a lower score means a higher risk.",
+    "High risk"
+   ]
   },
   {
    "id": "m21-x4-009",
@@ -355,7 +371,14 @@
    ],
    "rationale": "A sudden drop in the Braden score after surgery, sedation, new incontinence, or fever means the client's risk has changed now. This client cannot feel pressure in the lower body, cannot move freely after a long procedure, and has skin exposed to moisture, so damage can begin within hours. The nurse increases turning, skin checks, and moisture control this shift. Rechecking the score before acting is tempting because it seems careful, but the causes of the drop are clear, and care must match the current assessment now.",
    "takeaway": "When the Braden score drops, intensify prevention immediately; the current score, not the admission score, drives care.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed"
+   ],
+   "hl": [
+    "means risk is higher now. Step up turning, skin checks, and moisture care this shift. Do not wait for a repeat score."
+   ]
   },
   {
    "id": "m21-x4-010",
@@ -365,7 +388,7 @@
     "pressure-injuries-prevention"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: Overview, Causes & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
@@ -639,7 +662,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: Overview, Causes & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -712,7 +735,7 @@
     "pressure-injuries-prevention"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: Overview, Causes & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -880,7 +903,7 @@
     "pressure-injuries-staging"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: Overview, Causes & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -1081,7 +1104,13 @@
    ],
    "rationale": "Clients have the right to make decisions about their care, and the nurse's job is to understand the reason for a refusal and find a safe alternative. Clustering care, timing turns with natural waking, and using small pillow-supported shifts can protect the skin while preserving sleep. Agreeing to skip turns until morning is tempting because it honors the request, but it leaves a high-risk client in one position too long without exploring options. Simply restating the benefit of turning, or documenting the refusal, does not address the client's concern.",
    "takeaway": "When a client refuses repositioning, acknowledge the reason and negotiate a safe plan rather than either forcing or abandoning care.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?"
+   ],
+   "hl": [
+    "Time turns with waking and use small pillow shifts. Do not skip turns until morning."
+   ]
   },
   {
    "id": "m21-x4-029",
@@ -1176,7 +1205,14 @@
    ],
    "rationale": "Keeping the head of the bed at 30° or lower reduces shear, but the rule applies \"when possible.\" A client with acute heart failure who is short of breath and hypoxic needs the head of the bed raised to ease breathing, because airway and breathing come first. The nurse then reduces the shear that follows by raising the knee gatch and checking the sacrum more often. Keeping the bed at 30° is tempting because it follows the prevention rule, but it ignores an ABC problem.",
    "takeaway": "Breathing outranks shear prevention; raise the head of the bed as needed and offset shear with a knee gatch and closer skin checks.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-prevention|How do you prevent friction and shear?",
+    "pressure-injuries-pathophysiology-risk|What are friction and shear?"
+   ],
+   "hl": [
+    "If the client is short of breath, raise the HOB until breathing eases. Then raise the knee gatch and check the sacrum more often."
+   ]
   },
   {
    "id": "m21-x4-032",
@@ -1209,7 +1245,13 @@
    ],
    "rationale": "Incorrect use of pressure-relieving devices is itself a risk factor for pressure injury. Heel protectors should float the heels without creating new pressure points, but straps fastened too tightly compress the tissue at the ankles. The nurse removes the boots, assesses the ankles and heels, and then refits the device correctly or floats the heels with pillows under the calves. Loosening the straps is tempting because it fixes the device, but the indentations show possible damage that must be assessed first.",
    "takeaway": "A pressure-relief device used incorrectly can cause injury; remove it, assess the skin, and then refit it correctly.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-prevention|Which support devices help?"
+   ],
+   "hl": [
+    "If you see marks, take the device off, look at the skin, then refit it."
+   ]
   },
   {
    "id": "m21-x4-033",
@@ -1370,7 +1412,16 @@
    ],
    "rationale": "Skin should be kept clean, dry, and moisturized. For an older adult whose skin is already dry and flaky, that means a mild cleanser, warm rather than hot water, patting rather than rubbing, and lotion on the dry areas so the skin does not crack. Hot water strips natural oils, and rubbing adds friction that can tear fragile older skin. The option with powder is tempting because it begins with the correct cleansing step, but powder clumps and irritates and does nothing for dry skin.",
    "takeaway": "For dry skin: mild cleanser, warm water, pat dry, moisturize; no hot water, powder, or petroleum.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-prevention|How should you care for at-risk skin?",
+    "pressure-injuries-prevention|What should never go on the skin?"
+   ],
+   "hl": [
+    "Cleanse gently with a mild cleanser and warm water. Pat dry; do not rub.",
+    "Put lotion on dry skin.",
+    "strip natural oils and damage fragile skin"
+   ]
   },
   {
    "id": "m21-x4-038",
@@ -1445,7 +1496,13 @@
     "Correct. These provide vitamin A, which supports new skin cells and healing."
    ],
    "rationale": "The key nutrients for skin integrity are protein, calories, vitamin A, vitamin C, zinc, and iron. Meat, eggs, and legumes supply protein, and legumes also provide iron and zinc; citrus and berries provide vitamin C for collagen; orange vegetables provide vitamin A. Plain rice cakes are tempting because they seem like a light, healthy snack, but they offer little of what the skin needs. Adequate fluids also help, but zero-calorie drinks add no nutrients.",
-   "takeaway": "Skin-protective foods supply protein, calories, vitamins A and C, zinc, and iron."
+   "takeaway": "Skin-protective foods supply protein, calories, vitamins A and C, zinc, and iron.",
+   "guide": [
+    "pressure-injuries-prevention|How does food protect the skin?"
+   ],
+   "hl": [
+    "chicken, eggs, and beans for protein; beans for iron and zinc; oranges and strawberries for vitamin C; carrots and sweet potatoes for vitamin A."
+   ]
   },
   {
    "id": "m21-x4-040",
@@ -1484,7 +1541,14 @@
     "Correct. Side leans shift weight off one ischial area at a time."
    ],
    "rationale": "Clients who can move themselves should shift weight about every 15 minutes while sitting, using push-ups, side leans, or forward leans to take pressure off the ischial tuberosities. After a spinal cord injury, the client cannot feel the warning discomfort, so shifts must follow a schedule, not sensation. The every-2-hours option is tempting because 2 hours is the turning rule for clients in bed, but a chair concentrates weight on small areas and needs far more frequent relief.",
-   "takeaway": "Wheelchair users shift weight about every 15 minutes by push-ups, side leans, or forward leans, on a schedule rather than by feel."
+   "takeaway": "Wheelchair users shift weight about every 15 minutes by push-ups, side leans, or forward leans, on a schedule rather than by feel.",
+   "guide": [
+    "pressure-injuries-prevention|Sitting clients and home caregivers"
+   ],
+   "hl": [
+    "do a push-up off the seat, lean side to side, or lean the chest toward the thighs.",
+    "He must shift on a schedule, about every 15 minutes, not by feel."
+   ]
   },
   {
    "id": "m21-x4-041",
@@ -1628,7 +1692,13 @@
    ],
    "rationale": "A clear-fluid blister, intact or broken, is a Stage 2 pressure injury because the epidermis has separated from the dermis. While it is intact, the roof acts like a natural dressing, so the nurse protects it and removes the pressure that caused it by floating the heel. Puncturing a blister is not an AP task and creates an opening for infection. Telling the AP to leave it alone is tempting because it stops the harm, but it does nothing about the pressure that caused the blister.",
    "takeaway": "An intact blister is Stage 2; keep it intact and offload the site.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-staging|Stage 2: shallow, partial skin loss"
+   ],
+   "hl": [
+    "Its roof works like a natural dressing. Do not pop it. Take the pressure off, such as by floating the heel."
+   ]
   },
   {
    "id": "m21-x4-045",
@@ -1661,7 +1731,15 @@
    ],
    "rationale": "Wounds are staged by the deepest tissue the nurse can see or feel. Yellow adipose tissue at the base, without muscle, tendon, or bone, means full-thickness loss into the subcutaneous layer, which is Stage 3. A wound that has become deeper is a red flag that the plan is not working, so the nurse notifies the provider and revises positioning, support surfaces, and nutrition. Calling it Stage 4 is tempting because the wound clearly worsened, but no structure below the fat is involved.",
    "takeaway": "A wound that now shows fat is Stage 3, and any deepening means the plan is failing and must be revised.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|How do you stage any wound?"
+   ],
+   "hl": [
+    "goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+    "now shows fat, chart Stage 3, tell the provider, and change the plan."
+   ]
   },
   {
    "id": "m21-x4-046",
@@ -1694,7 +1772,13 @@
    ],
    "rationale": "Deep pressure injuries can become infected, and exposed bone and deep tissue raise the risk of serious, spreading infection. Fever, increasing pain, and foul or purulent drainage from a Stage 3 or 4 wound must be reported to the provider promptly. The other residents show expected healing: a shrinking Stage 2, a Stage 1 that now blanches, and a Stage 3 with red granulation. The Stage 3 resident is tempting because the wound is deep, but its findings are healthy.",
    "takeaway": "Fever plus foul or purulent drainage from a deep pressure injury signals infection and needs prompt provider follow-up.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "for fever, more pain, or foul or pus-like drainage from a deep wound. These point to infection."
+   ]
   },
   {
    "id": "m21-x4-047",
@@ -1803,7 +1887,7 @@
     "pressure-injuries-pathophysiology-risk"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1869,7 +1953,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -1930,7 +2014,15 @@
     "Incorrect. Undermining does not make a wound Stage 4; muscle, tendon, or bone must be seen or felt."
    ],
    "rationale": "Stage is set by the deepest tissue the nurse can see or feel. Yellow adipose tissue along the wall, with no muscle, tendon, or bone seen or palpable, means full-thickness skin loss into the subcutaneous layer: Stage 3. Undermining, slough, granulation, and drainage describe the wound and guide treatment, but they do not change the stage. Stage 4 is tempting because the wound has 2 cm of undermining and a 1.2-cm depth, but neither finding means a deeper structure is involved.",
-   "takeaway": "Undermining, slough, and depth describe a wound; only the deepest tissue involved sets the stage."
+   "takeaway": "Undermining, slough, and depth describe a wound; only the deepest tissue involved sets the stage.",
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+    "These describe the wound but do not set the stage."
+   ]
   },
   {
    "id": "m21-x4-053",
@@ -2001,7 +2093,7 @@
    "type": "mcq",
    "alsoTests": [],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2269,7 +2361,7 @@
     "pressure-injuries-wound-care-debridement"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2306,7 +2398,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
@@ -2419,7 +2511,16 @@
     "Incorrect. A Stage 1 area that now blanches is resolving."
    ],
    "rationale": "Red flags in pressure-injury care include a wound that has become deeper, signs of infection in a deep wound, and new wounds that cannot be staged. A Stage 3 wound with palpable bone has progressed to Stage 4, a deep wound with foul purulent drainage and more pain may be infected, and an unstageable wound needs the team's plan. The healing Stage 2 and the resolving Stage 1 do not need provider notification. The unstageable heel is easy to overlook because no stage can be assigned, but a new wound with a hidden base must still be reported.",
-   "takeaway": "Report wounds that deepen, show infection, or are newly unstageable or deep tissue injuries."
+   "takeaway": "Report wounds that deepen, show infection, or are newly unstageable or deep tissue injuries.",
+   "guide": [
+    "pressure-injuries-staging|How do you stage any wound?",
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
+   ],
+   "hl": [
+    "slough or eschar covers the base so you cannot see the deepest tissue.",
+    "now shows fat, chart Stage 3, tell the provider, and change the plan.",
+    "for fever, more pain, or foul or pus-like drainage from a deep wound."
+   ]
   },
   {
    "id": "m21-x4-066",
@@ -2468,7 +2569,7 @@
     "pressure-injuries-nursing-process"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · The Four Stages of Pressure Injuries",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -2498,7 +2599,15 @@
     "Correct. Granulation describes the bed and healing; it does not set the stage."
    ],
    "rationale": "The stage of a pressure injury is set by the deepest tissue the nurse can see or feel: fat for Stage 3, and muscle, tendon, or bone for Stage 4. Undermining, granulation, drainage, and patchy slough are important to document because they show whether the wound is healing, but they do not change the stage. Slough is the tempting exception, because a base that is completely covered makes the wound unstageable, but partial slough does not hide the deepest tissue.",
-   "takeaway": "Only the deepest tissue sets the stage; undermining, granulation, drainage, and partial slough are descriptors."
+   "takeaway": "Only the deepest tissue sets the stage; undermining, granulation, drainage, and partial slough are descriptors.",
+   "guide": [
+    "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone",
+    "pressure-injuries-staging|How do you stage any wound?"
+   ],
+   "hl": [
+    "These describe the wound but do not set the stage.",
+    "Color (slough, eschar) tells you how to TREAT. Deepest tissue tells you the STAGE."
+   ]
   },
   {
    "id": "m21-x4-068",
@@ -2711,7 +2820,13 @@
    ],
    "rationale": "Pain is part of every wound assessment, including pain during dressing changes. When a client has had significant procedural pain, the nurse plans ahead by giving the prescribed analgesic so its effect peaks during the dressing change, then reassesses pain with a rating scale. Giving the drug only on request is tempting because the order is as needed, but waiting until pain is severe makes it much harder to control. Breathing techniques help but add to medication rather than replace it, and giving the analgesic afterward misses the painful part entirely.",
    "takeaway": "Premedicate before painful dressing changes so the analgesic peaks during the procedure.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-nursing-process|How do you measure and describe a wound?"
+   ],
+   "hl": [
+    "give the ordered pain medicine ahead of time so it is working when you start."
+   ]
   },
   {
    "id": "m21-x4-071",
@@ -2777,7 +2892,15 @@
    ],
    "rationale": "Signs that a pressure injury is deteriorating include larger or deeper measurements and odor, and odor that persists after cleansing raises concern for infection. These findings mean the plan is not working and the provider needs to know. Because the nurse must assess before deciding what to change, a prompt visit is needed rather than advice over the phone. Doubling dressing changes is tempting because it seems proactive, but it delays assessment of a possibly infected wound.",
    "takeaway": "A wound that is larger or has odor after cleansing needs prompt nurse assessment and provider notification.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-nursing-process|Is the plan working?",
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "Bigger or deeper; more undermining",
+    "More or purulent drainage, odor"
+   ]
   },
   {
    "id": "m21-x4-073",
@@ -2810,7 +2933,13 @@
    ],
    "rationale": "Nutrition is a key part of pressure injury care, and the nurse assesses intake as part of the plan. When intake suddenly drops, the first step is to find out why: nausea, pain, difficulty chewing or swallowing, disliked foods, depression, or a new illness each lead to different interventions. The dietitian consult is tempting because supplements are often part of the plan, but it may not fix the actual cause.",
    "takeaway": "When intake drops, assess the cause before choosing a nutrition intervention.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "Ask why first. Nausea, pain, trouble swallowing, or low mood each need a different fix."
+   ]
   },
   {
    "id": "m21-x4-074",
@@ -2841,7 +2970,13 @@
    ],
    "rationale": "Airway and breathing come before every other concern, including wound care. A respiratory rate of 8/min with decreased responsiveness after an opioid suggests opioid-induced respiratory depression. The nurse stops the procedure, stimulates the client, and assesses airway, breathing, and oxygen saturation, then follows the facility's protocol, which may include naloxone and notifying the provider. Finishing the dressing quickly is tempting because the wound is open, but a covered wound can wait while breathing cannot.",
    "takeaway": "ABCs come first: stop wound care when a client shows signs of respiratory depression.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-nursing-process|How do you measure and describe a wound?"
+   ],
+   "hl": [
+    "Stop the dressing change, stimulate the client, check breathing, and call for help."
+   ]
   },
   {
    "id": "m21-x4-075",
@@ -2906,7 +3041,16 @@
    ],
    "rationale": "The nurse prioritizes the client in whom harm is accumulating right now. Sitting directly on a Stage 1 ischial injury for 2 hours, when chair sitting is limited to about an hour, adds pressure to tissue that is already damaged and can turn a reversible Stage 1 into an open wound. The itchy heel is tempting because it is a new symptom, but it is not a sign of urgent harm and can be assessed next. Routine and stable concerns follow.",
    "takeaway": "Ongoing pressure on an existing injury outranks stable or routine wound concerns.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?",
+    "pressure-injuries-nursing-process|Who does what on the team?"
+   ],
+   "hl": [
+    "Client in a chair: full reposition",
+    "Every 1 hour",
+    "Never place a client on an existing pressure injury or a red area."
+   ]
   },
   {
    "id": "m21-x4-077",
@@ -2937,7 +3081,13 @@
    ],
    "rationale": "An open pressure injury is a portal for infection, and preventing infection includes good hygiene and clean dressings. Stool under a dressing edge means bacteria have reached the wound, so the nurse removes the soiled dressing, cleanses the wound and surrounding skin, and applies a fresh dressing, then reviews moisture management. Leaving the dressing until the scheduled change is tempting because it follows the order, but dressings must be changed when soiled regardless of the schedule.",
    "takeaway": "Change a wound dressing whenever it becomes soiled, regardless of the schedule.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "Do not wait for the next scheduled change."
+   ]
   },
   {
    "id": "m21-x4-078",
@@ -3001,7 +3151,15 @@
    ],
    "rationale": "Evaluation compares the client's current status with the exact wording of the expected outcome. This outcome concerns new nonblanchable redness, so the nurse looks at whether all red areas still blanch and fade. If they do, there are no new Stage 1 injuries and the outcome is met. The rising Braden score is tempting because it shows improvement, but it measures risk, not the presence of injury.",
    "takeaway": "Evaluate an outcome by the data it names; for \"no new nonblanchable erythema,\" check that all redness blanches.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pressure-injuries-nursing-process|Is the plan working?",
+    "pressure-injuries-nursing-process|How do you write a good outcome?"
+   ],
+   "hl": [
+    "sacral redness now blanches and fades within 30 minutes.",
+    "Correct: observable, with a time frame"
+   ]
   },
   {
    "id": "m21-x4-080",
@@ -3178,7 +3336,7 @@
     "pressure-injuries-staging"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: The Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -3240,7 +3398,14 @@
     "Incorrect. Evaluating the wound's progress requires nursing judgment."
    ],
    "rationale": "APs can carry out routine care such as positioning, hygiene, applying barrier products, assisting with meals, and recording and reporting what they observe. Assessment, wound measurement and description, teaching, and evaluation of progress require nursing judgment and remain with the nurse. Measuring the wound is tempting to delegate because it seems like a simple data task, but describing a wound bed and drainage is part of wound assessment.",
-   "takeaway": "APs position, bathe, apply barrier products, and record intake; nurses assess, measure wounds, teach, and evaluate."
+   "takeaway": "APs position, bathe, apply barrier products, and record intake; nurses assess, measure wounds, teach, and evaluate.",
+   "guide": [
+    "pressure-injuries-nursing-process|Who does what on the team?"
+   ],
+   "hl": [
+    "Turn and reposition, bathe, give incontinence care, help with meals, report redness or changes",
+    "Assess, stage, plan care, write the teaching plan, evaluate"
+   ]
   },
   {
    "id": "m21-x4-086",
@@ -3329,7 +3494,7 @@
     "pressure-injuries-staging"
    ],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: The Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
@@ -3359,7 +3524,16 @@
     "Correct. Increasing pain is a sign of possible wound infection."
    ],
    "rationale": "Signs that a pressure injury may be infected include increasing pain, spreading redness and warmth, purulent or foul-smelling drainage, fever, and a rising white blood cell count. These findings need to be reported to the provider promptly, especially in a Stage 4 wound with deep tissue exposed. Beefy red granulation is tempting to read as inflamed tissue, but it is healthy new tissue. Scant serous drainage is also expected.",
-   "takeaway": "Infection signs: more pain, spreading redness and warmth, purulent or foul drainage, fever, and rising WBC."
+   "takeaway": "Infection signs: more pain, spreading redness and warmth, purulent or foul drainage, fever, and rising WBC.",
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "More pain.",
+    "Redness and swelling.",
+    "More drainage, or purulent (pus-like) drainage, with odor.",
+    "Fever and a rising white blood cell (WBC) count."
+   ]
   },
   {
    "id": "m21-x4-089",
@@ -3367,7 +3541,7 @@
    "type": "sata",
    "alsoTests": [],
    "ref": "Module 21 · Exemplar 21.B Pressure Injuries · Pressure Injuries: The Nursing Process",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "clientNeed": "Psychosocial Integrity",
@@ -3397,7 +3571,16 @@
     "Incorrect. Nothing in the data suggests a breathing or oxygenation problem."
    ],
    "rationale": "Several nursing diagnoses can apply to a client with a pressure injury. Impaired skin integrity fits any existing pressure injury, risk for infection applies when the skin barrier is open, underweight fits because weight loss has dropped the BMI below normal, and situational low self-esteem describes a drop in self-view related to the wound, such as avoiding visitors. Potential for impaired skin integrity is tempting because the client remains at risk for new injuries, but once damage is present, impaired skin integrity is the accurate label.",
-   "takeaway": "Match each diagnosis to supporting data: open wound (impaired skin, risk for infection), weight loss with a low BMI (underweight), negative self-view (low self-esteem)."
+   "takeaway": "Match each diagnosis to supporting data: open wound (impaired skin, risk for infection), weight loss with a low BMI (underweight), negative self-view (low self-esteem).",
+   "guide": [
+    "pressure-injuries-nursing-process|Which nursing diagnosis fits?"
+   ],
+   "hl": [
+    "a pressure injury exists.",
+    "the skin barrier is open, so germs can get in.",
+    "Check BMI before choosing it.",
+    "the client's view of self drops because of the wound, such as avoiding visitors."
+   ]
   },
   {
    "id": "m21-x4-090",
@@ -3435,7 +3618,14 @@
     "Correct. Clean, intact dressings keep bacteria out of the wound."
    ],
    "rationale": "Preventing infection in a client with an open pressure injury includes good hygiene, clean dressings, adequate hydration, early recognition of infection, and reporting changes to the provider. Fluid restriction is tempting because it sounds like it would reduce drainage, but adequate hydration supports tissue repair and immune defense. Dressings must be changed whenever they are soiled, not only on schedule.",
-   "takeaway": "Infection prevention: hand hygiene, clean dressings, adequate hydration, and early reporting of infection signs."
+   "takeaway": "Infection prevention: hand hygiene, clean dressings, adequate hydration, and early reporting of infection signs.",
+   "guide": [
+    "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
+   ],
+   "hl": [
+    "means hygiene, hydration, early recognition, and reporting changes to the provider.",
+    "Do not wait for the next scheduled change."
+   ]
   },
   {
    "id": "m21-x4-091",
@@ -3473,7 +3663,13 @@
     "Incorrect. Visitor numbers do not measure the effectiveness of pressure-injury care."
    ],
    "rationale": "Evaluating a pressure-injury plan means looking at skin healing, comfort and pain control, compliance with the repositioning schedule, and nutritional intake. If these show that goals are not met, the nurse modifies the plan. Checking the repositioning record is easy to overlook because it measures staff actions rather than the client, but a plan that is not carried out cannot work. Visitor numbers do not reflect wound care.",
-   "takeaway": "Evaluate wound healing, pain, repositioning compliance, and nutrition, then revise the plan if goals are not met."
+   "takeaway": "Evaluate wound healing, pain, repositioning compliance, and nutrition, then revise the plan if goals are not met.",
+   "guide": [
+    "pressure-injuries-nursing-process|Is the plan working?"
+   ],
+   "hl": [
+    "Is the skin healing, with smaller, shallower wounds and new pink edges? Is pain controlled? Is turning actually happening?"
+   ]
   }
  ]
 }

@@ -1,0 +1,56 @@
+[
+ {
+  "lesson": "m21/wound-types-classification",
+  "append": {
+   "section": "How do you treat a fresh bleeding wound?",
+   "field": "bullets",
+   "value": "<b>Still bleeding heavily from an arm or leg?</b> Get help and use a tourniquet, 5 to 8 cm (2 to 3 inches) above the wound and not over a joint. Write down the time it went on."
+  },
+  "why": "Current bleeding-control teaching (Stop the Bleed, AHA/Red Cross first aid) adds a tourniquet when pressure fails."
+ },
+ {
+  "lesson": "m21/wound-types-classification",
+  "append": {
+   "section": "How do you treat a fresh bleeding wound?",
+   "field": "bullets",
+   "value": "<b>Tetanus:</b> ask about the last shot after bleeding is controlled. A booster is due after 10 years, or after 5 years if the wound is dirty or deep."
+  },
+  "why": "Tetanus appears in two items but was never taught (CDC wound guidance)."
+ },
+ {
+  "id": "m21d-004",
+  "set": {
+   "guide": [
+    "wound-types-classification|Worked case: a dog bite gone bad",
+    "wound-healing-complications|How do you treat infection and check progress?"
+   ],
+   "hl": [
+    "Some home remedies harm wounds.",
+    "clean with saline, collect a wound culture, then give the antibiotic promptly.",
+    "the dead tissue may need surgical removal. The wound may be left open so drainage can escape."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21a-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One classification rule applied to one client."
+ },
+ {
+  "id": "m21-x3-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One classification rule applied to one client."
+ },
+ {
+  "id": "m21-x3-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One classification rule applied to one client."
+ }
+]

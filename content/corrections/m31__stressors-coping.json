@@ -1,0 +1,422 @@
+[
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Fast, irregular pulse after energy drinks?</b> Put the client on a cardiac monitor and check blood pressure first. Teach about caffeine later.",
+   "section": "Biogenic vs psychosocial stressors"
+  },
+  "why": "m31-sc-040 keys this action."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Anxious before surgery, with no pain or fever?</b> Ask what worries the client most before giving a drug or calling the surgeon.",
+   "section": "Biogenic vs psychosocial stressors"
+  },
+  "why": "m31-sc-002 keys this action."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Losses piling up plus hopeless words,</b> such as “Everyone would be better off without me”? Ask directly about suicide before any coping plan.",
+   "section": "Stressors by duration: Table 31.1"
+  },
+  "why": "m31-sc-038 keys this; not taught in the part opened."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Caregiver strain clues:</b> rising blood pressure, headaches, stomach upset, and giving up friends. Shared duties and regular exercise are strengths.",
+   "section": "Stressors by duration: Table 31.1"
+  },
+  "why": "m31-sc-042 tests these cues."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A parent fears hurting a child?</b> First ask directly about past harm and any plan. Resources and breathing exercises come after safety.",
+   "section": "Parenting stress and perceived control"
+  },
+  "why": "m31-sc-008 keys this; not in the lesson body."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Culture:</b> ask which customs or practices would bring comfort. Do not assume from a guide or a country of origin.",
+   "section": "Factors that shape the stress response"
+  },
+  "why": "m31-sc-035 keys this."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Cost keeps a stable client from medicine?</b> Request a social work referral. It fixes the cause of the stress.",
+   "section": "Factors that shape the stress response"
+  },
+  "why": "m31-sc-028 keys this."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Physiological also covers</b> fast breathing and missed life-sustaining medicine, such as insulin. See these clients before housing, family, or esteem concerns.",
+   "section": "Maslow’s hierarchy and its caveat"
+  },
+  "why": "m31-sc-012 and -013 depend on this."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Support secondary appraisal:</b> ask who can help, ask what worked before, explain what recovery involves, and bring in a case manager.",
+   "section": "Cognitive appraisal: primary, secondary, reappraisal"
+  },
+  "why": "m31-sc-037 tests these actions."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Healthy adaptation looks like</b> regained function, going to therapy, and seeking support. Some anger is normal. Nightly alcohol or never thinking about it is not healthy.",
+   "section": "Cognitive appraisal: primary, secondary, reappraisal"
+  },
+  "why": "m31-sc-041 tests these cues."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Minimizing can hide danger.</b> Chest tightness with exertion needs assessment and a call to the provider before the client leaves.",
+   "section": "Five types of coping: Table 31.3"
+  },
+  "why": "m31-sc-024 keys this."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Right after bad news,</b> do not force facts or a “bright side.” Accept the feeling, offer your presence, and ask what is hardest.",
+   "section": "Five types of coping: Table 31.3"
+  },
+  "why": "m31-sc-020 and -025 key this."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Avoiding a needed test?</b> Explore the fear first. Then teach and reschedule.",
+   "section": "Five types of coping: Table 31.3"
+  },
+  "why": "m31-sc-023 keys this order."
+ },
+ {
+  "id": "m31-sc-040",
+  "set": {
+   "guide": [
+    "stressors-coping|Biogenic vs psychosocial stressors"
+   ],
+   "hl": [
+    "Put the client on a cardiac monitor and check blood pressure first.",
+    "Caffeine, amphetamines, and extreme heat or cold"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-002",
+  "set": {
+   "guide": [
+    "stressors-coping|Biogenic vs psychosocial stressors"
+   ],
+   "hl": [
+    "Ask what worries the client most before giving a drug or calling the surgeon.",
+    "Anticipation counts."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-038",
+  "set": {
+   "guide": [
+    "stressors-coping|Stressors by duration: Table 31.1",
+    "stress-nursing-care|Screening for suicide and substance use"
+   ],
+   "hl": [
+    "Ask directly about suicide before any coping plan."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-042",
+  "set": {
+   "guide": [
+    "stressors-coping|Stressors by duration: Table 31.1"
+   ],
+   "hl": [
+    "rising blood pressure, headaches, stomach upset, and giving up friends."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-008",
+  "set": {
+   "guide": [
+    "stressors-coping|Parenting stress and perceived control"
+   ],
+   "hl": [
+    "First ask directly about past harm and any plan. Resources and breathing exercises come after safety."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-009",
+  "set": {
+   "guide": [
+    "stressors-coping|Parenting stress and perceived control"
+   ],
+   "hl": [
+    "Give anticipatory guidance about routines, child behavior, and stress.",
+    "help parents find community resources.",
+    "Boost perceived control: small, doable plans",
+    "Screen every family the same way."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-035",
+  "set": {
+   "guide": [
+    "stressors-coping|Factors that shape the stress response"
+   ],
+   "hl": [
+    "ask which customs or practices would bring comfort."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-028",
+  "set": {
+   "guide": [
+    "stressors-coping|Factors that shape the stress response",
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Request a social work referral. It fixes the cause of the stress.",
+    "Problem-focused coping fits a stressor the client can change."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-011",
+  "set": {
+   "guide": [
+    "stressors-coping|Factors that shape the stress response"
+   ],
+   "hl": [
+    "Family support and connectedness",
+    "Financial resources",
+    "Community resources",
+    "Access to healthcare and education"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-012",
+  "set": {
+   "guide": [
+    "stressors-coping|Maslow’s hierarchy and its caveat"
+   ],
+   "hl": [
+    "missed life-sustaining medicine, such as insulin.",
+    "Physiological (base): oxygen, water, food, shelter."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-013",
+  "set": {
+   "guide": [
+    "stressors-coping|Maslow’s hierarchy and its caveat"
+   ],
+   "hl": [
+    "fast breathing",
+    "Physiological (base): oxygen, water, food, shelter."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-037",
+  "set": {
+   "guide": [
+    "stressors-coping|Cognitive appraisal: primary, secondary, reappraisal",
+    "stressors-coping|Factors that shape the stress response"
+   ],
+   "hl": [
+    "ask who can help, ask what worked before, explain what recovery involves, and bring in a case manager."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-041",
+  "set": {
+   "guide": [
+    "stressors-coping|Cognitive appraisal: primary, secondary, reappraisal"
+   ],
+   "hl": [
+    "regained function, going to therapy, and seeking support. Some anger is normal."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-024",
+  "set": {
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3",
+    "stressors-coping|Maslow’s hierarchy and its caveat"
+   ],
+   "hl": [
+    "Chest tightness with exertion needs assessment and a call to the provider before the client leaves."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-020",
+  "set": {
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Accept the feeling, offer your presence, and ask what is hardest."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-025",
+  "set": {
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3",
+    "anxiety-defenses|Responding therapeutically to a defense"
+   ],
+   "hl": [
+    "do not force facts",
+    "offer your presence"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-023",
+  "set": {
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Explore the fear first. Then teach and reschedule.",
+    "it is harmful when it blocks care."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-026",
+  "set": {
+   "guide": [
+    "stressors-coping|Five types of coping: Table 31.3"
+   ],
+   "hl": [
+    "Finding positive changes, such as illness bringing a family closer"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-036",
+  "set": {
+   "guide": [
+    "stressors-coping|Sources of stress: hassles, internal, environmental",
+    "stressors-coping|Biogenic vs psychosocial stressors"
+   ],
+   "hl": [
+    "a poor night’s sleep, caring for a small child, pets, work duties, bills, traffic, and neighbors.",
+    "Caffeine, amphetamines, and extreme heat or cold"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-006",
+  "set": {
+   "guide": [
+    "stressors-coping|Diabetes distress: an internal stressor to screen"
+   ],
+   "hl": [
+    "skipped checks or doses, guilt about numbers.",
+    "It controls my life"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m31-sc-005",
+  "set": {
+   "difficulty": 2,
+   "rationale": "Diabetes distress is the negative emotional state that comes from managing diabetes day after day. It is linked with a higher A1C and lower adherence. When a client shows correct skills but voices burnout, re-teaching will not help. The nurse first explores how diabetes management is affecting him. The ADA’s 2026 Standards of Care call for screening for diabetes distress at least yearly. Depression and anxiety should also be screened."
+  },
+  "why": "The first question is taught directly. ADA Standards of Care 2026, recs 5.45 and 5.46 (yearly distress and anxiety screening)."
+ },
+ {
+  "id": "m31-sc-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught caveat."
+ },
+ {
+  "id": "m31-sc-034",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one taught role table."
+ },
+ {
+  "id": "m31-sc-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught example."
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "find": "2025 Standards of Care",
+  "replace": "2026 Standards of Care",
+  "why": "ADA Standards of Care 2026, recs 5.45 and 5.46 (yearly distress and anxiety screening).",
+  "all": true
+ },
+ {
+  "lesson": "m31/stressors-coping",
+  "find": "ADA Standards of Care 2025",
+  "replace": "ADA Standards of Care 2026",
+  "why": "ADA Standards of Care 2026, recs 5.45 and 5.46 (yearly distress and anxiety screening)."
+ }
+]

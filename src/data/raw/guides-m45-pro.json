@@ -177,7 +177,10 @@
       "<b>Change agents and patient-care champions:</b> respected peers model the new practice.",
       "<b>Staff education:</b> teach the evidence and the new steps. Journal clubs and early leader support also help.",
       "<b>Patient education:</b> teach clients what to expect and why.",
-      "<b>Protect safety:</b> pilot on one unit and track outcomes, so safety and quality do not slip."
+      "<b>Protect safety:</b> pilot on one unit and track outcomes, so safety and quality do not slip.",
+      "<b>Habits evidence has retired:</b> rubbing red skin, shaving a surgical site with a razor, tummy or side sleeping for babies, holding feedings for small residuals.",
+      "<b>Do this instead:</b> offload red skin; use clippers just before surgery; put babies on their backs to lower sudden infant death risk.",
+      "<b>Staff not following a new protocol?</b> First ask what makes it hard. Then pick the fix, such as a champion, training, or supplies."
      ],
      "example": "Nurses hold tube feedings for any residual over 150 mL “because we always have.” A champion shares guidelines: routine holding at low residuals causes underfeeding without reducing aspiration in most adults. The unit pilots a new protocol through the policy committee.",
      "check": {
@@ -232,7 +235,8 @@
      "bullets": [
       "Keep the same bed and wake times every day.",
       "Limit caffeine in the afternoon and evening; keep screens out of bed.",
-      "Avoid alcohol at bedtime, long naps, and hard exercise right before bed."
+      "Avoid alcohol at bedtime, long naps, and hard exercise right before bed.",
+      "<b>Policy conflicts with strong new evidence?</b> Take it to the manager or practice council. Do not switch methods alone."
      ],
      "check": {
       "q": "A nurse keeps using a wound method the facility retired because it delays healing. The wound worsens. Which concept is most at issue?",
@@ -272,7 +276,13 @@
      "check": {
       "q": "A client on antiemetics asks if acupuncture could also help her nausea. What is the best response?",
       "a": "Welcome the question. Explain that some evidence supports it as an addition to, not a replacement for, her antiemetics. Offer to discuss it with the provider."
-     }
+     },
+     "bullets": [
+      "<b>Client says no?</b> First ask why and what they understand of the risks. Then tell the provider, document, and offer options.",
+      "<b>Stopped a proven treatment for a “natural” cure?</b> Follow up first and tell the provider. High glucose, nausea, and fruity breath after stopping insulin is an emergency.",
+      "<b>Ginkgo with warfarin</b> raises bleeding risk. Ask about all supplements, tell the provider and pharmacist, and teach bleeding signs.",
+      "<b>Religious fasting with diabetes?</b> Do not forbid it. Work with the provider on medicine timing, and teach low-glucose signs."
+     ]
     },
     {
      "heading": "Box 45.1: Oxygen for clients with COPD",
@@ -283,7 +293,7 @@
       "Give oxygen when SpO2 is 88% or less. Do not wait for a blood gas.",
       "Current guidelines: titrate (adjust) to about 88–92%, or the range the provider orders.",
       "Check arterial blood gases (ABGs) often. Watch for rising PaCO2 (CO2 retention) and falling pH (worse acidosis).",
-      "Watch mental status and breathing effort. New sleepiness is a warning sign, so report it promptly."
+      "Watch mental status and breathing effort. New sleepiness is a warning sign, so report it promptly. If SpO2 is above target, lower the flow into range first. Do not shut oxygen off."
      ],
      "table": {
       "headers": [
@@ -640,7 +650,9 @@
       "Prisoners (restricted liberty makes pressure easy)",
       "Educationally disadvantaged people",
       "Cognitively impaired people (need a legal representative’s permission plus assent when able)",
-      "Pregnant women (added: special protection under federal rules)"
+      "Pregnant women (added: special protection under federal rules)",
+      "<b>A participant says no or pulls away?</b> Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
+      "<b>Pressure on a prisoner to join?</b> Report it to the IRB. Prisoners who understand a study still consent for themselves."
      ],
      "check": {
       "q": "A prisoner is told he may get an earlier parole hearing if he joins a drug trial. Why is this wrong?",
@@ -691,7 +703,11 @@
      "check": {
       "q": "Before signing a research consent, a client says, “I don’t really know what this study is, but my doctor wants me in it.” What does the nurse do first?",
       "a": "Hold the signing and ask the investigator to return and explain. Consent would be neither informed nor voluntary."
-     }
+     },
+     "bullets": [
+      "<b>Not ready to sign:</b> drowsy from opioids, confused, or sure the drug will cure them. Consent waits, and a spouse does not sign for a client who will soon be alert.",
+      "<b>Study dose or sample before consent and IRB approval?</b> Decline or hold it, then notify the investigator."
+     ]
     },
     {
      "heading": "Belmont principles and privacy",
@@ -726,7 +742,13 @@
      "check": {
       "q": "A research assistant leaves a list of participants’ names and HIV results at the nurses’ station. What does the nurse do first?",
       "a": "Secure the sheets out of public view, then report the breach per policy. Confidentiality and HIPAA privacy are violated."
-     }
+     },
+     "bullets": [
+      "<b>Client before protocol:</b> a participant with a bad reaction gets normal emergency care first. Airway, low glucose, or bleeding comes before any study sample or form.",
+      "<b>Then</b> hold the study drug, call the provider and research team, and document.",
+      "<b>Upset during an interview?</b> Pause it and support the person. Data can wait.",
+      "<b>Privacy breach?</b> Stop it first: secure the papers or end the hallway talk. Then report it per policy."
+     ]
     },
     {
      "heading": "What makes nursing a profession?",
@@ -1149,7 +1171,11 @@
      "check": {
       "q": "A large study finds a new protocol lowers pain from 5.2 to 4.8 (p less than 0.01), but it adds 20 minutes of nursing time per client each shift. What should the nurse conclude?",
       "a": "It is statistically significant but may not be clinically significant. The small benefit may not justify the extra time."
-     }
+     },
+     "bullets": [
+      "<b>Do the participants match your clients?</b> A fall study in young athletes may not fit frail older adults.",
+      "<b>Small study, big difference, p above 0.05?</b> It may be chance. Wait for larger studies. It does not prove the treatment fails."
+     ]
     },
     {
      "heading": "How strong is the evidence?",
@@ -1203,7 +1229,9 @@
      "bullets": [
       "<b>Green:</b> strong evidence the intervention is likely effective and helpful. Use it.",
       "<b>Yellow:</b> not enough evidence to know if it helps or harms. Use caution and involve the provider.",
-      "<b>Red:</b> strong evidence it is likely ineffective or possibly harmful. Avoid it and teach why."
+      "<b>Red:</b> strong evidence it is likely ineffective or possibly harmful. Avoid it and teach why.",
+      "<b>Cannot ethically assign people to a risk,</b> such as night shifts or smoking? A cohort study gives the best evidence.",
+      "<b>Client already using a red-rated product?</b> Assess the site and how often they use it. Then teach and tell the provider."
      ],
      "check": {
       "q": "Researchers find 200 nursing-home residents with pressure injuries and 200 without, then compare past nutrition. Which design is this?",
@@ -1250,7 +1278,14 @@
      "check": {
       "q": "After a new oral-care protocol, pneumonia falls but clients report more mouth soreness. What should the team do?",
       "a": "Evaluate the unexpected effect and likely modify the protocol, such as a different product. Evaluation covers both intended and unintended results."
-     }
+     },
+     "bullets": [
+      "<b>Client before protocol:</b> if a client is unsafe, stop that step. Sit a dizzy client down, or hold fluids if they are vomiting. Then reassess and call the provider.",
+      "<b>A screening tool supports you; it does not rank clients for you.</b> See the client with a positive screen and low blood pressure first.",
+      "<b>No improvement?</b> First check if staff are doing each step. If a step is missed, find out why before you judge the protocol or retrain.",
+      "<b>Just approved?</b> Prepare champions and teach staff first, then pilot, then audit.",
+      "<b>Main goal met, but one group got worse?</b> Look at that group first, then modify the protocol."
+     ]
     },
     {
      "heading": "Common traps: look-alikes in the steps",

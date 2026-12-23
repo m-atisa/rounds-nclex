@@ -142,7 +142,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {
@@ -1132,8 +1132,15 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
-   "clientNeed": "Safety and Infection Control"
+   "difficulty": 2,
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "infection-control-hai|Sterile technique: the details that trip students"
+   ],
+   "hl": [
+    "a wet drape wicks germs up from below",
+    "an item that rolls or falls past the edge is unsterile and never goes back on"
+   ]
   },
   {
    "id": "m9-hai-035",
@@ -1298,7 +1305,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-control-hai|History, oversight, and staff safety"
+   ],
+   "hl": [
+    "first wash the site with soap and water. Then report it at once"
+   ]
   },
   {
    "id": "m9-hai-040",
@@ -1329,7 +1342,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-control-hai|History, oversight, and staff safety"
+   ],
+   "hl": [
+    "fever, chest pain, and a wide mediastinum on x-ray in several people from one place",
+    "Report a cluster of unusual illness at once"
+   ]
   },
   {
    "id": "m9-hai-041",
@@ -1396,7 +1416,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "infection-control-hai|Sterile technique: the details that trip students"
+   ],
+   "hl": [
+    "a sterile field that is left alone or out of view is unsterile, even if it looks untouched"
+   ]
   }
  ]
 }

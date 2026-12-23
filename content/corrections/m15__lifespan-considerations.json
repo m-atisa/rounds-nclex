@@ -1,0 +1,142 @@
+[
+ {
+  "lesson": "m15/lifespan-considerations",
+  "find": "Your slides say vesicular sounds with a longer breathing-in phase may reflect an obstructive problem, such as COPD or asthma. Many textbooks say obstruction lengthens breathing out instead. Follow your course materials. The main idea is the same: a change in the normal sound pattern needs a closer look.",
+  "replace": "Name the level of the airway. Narrow <b>lower</b> airways, as in asthma, bronchiolitis, or COPD, make breathing <b>out</b> longer, often with a wheeze. A narrow <b>upper</b> airway, as in croup or epiglottitis, makes breathing <b>in</b> longer, often with stridor. Your slides link asthma and COPD to a longer breath in, but the standard finding is a longer breath out. Any change from this client's usual sounds needs a closer look.",
+  "why": "Slide is wrong for asthma and COPD: lower airway narrowing prolongs expiration; upper airway narrowing prolongs inspiration (Merck Manual)."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "append": {
+   "section": "Normal child or child in distress?",
+   "field": "bullets",
+   "value": "<b>Slow heart rate</b>: an infant whose fast heart rate drops, or who turns quiet or dusky, is running out of oxygen. This is not rest. Support breathing with oxygen, and call for emergency help."
+  },
+  "why": "Course-test items final-049 and final-085 test bradycardia as a late hypoxia sign; the lesson never said it."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "find": "Rate in range: infant 30–60, toddler 20–40, preschool 20–35",
+  "replace": "Rate in range: infant 30–60, toddler 20–40, preschool 20–35, school age 16–22, teen 12–20",
+  "why": "Question m15-047 needs the teen rate; matches the physiology lesson."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "find": "Repeat until the object comes out or the infant becomes unresponsive. Then begin CPR per protocol.",
+  "replace": "Repeat until the object comes out or the infant becomes unresponsive. Then begin CPR per protocol. Never sweep the mouth blindly; remove an object only if you can see it.",
+  "why": "Blind sweeps are a tested wrong option in two items."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "append": {
+   "section": "What do you do when a child chokes?",
+   "field": "bullets",
+   "value": "Child over 1 year (and adults) who cannot cough, cry, or speak: 5 back blows, then 5 abdominal thrusts. Repeat. This is the 2025 American Heart Association sequence."
+  },
+  "why": "The lesson taught only infants; AHA 2025 added back blows first for children and adults."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "append": {
+   "section": "Why are young children at higher risk?",
+   "field": "bullets",
+   "value": "The cartilage around a child's airway is soft. Bending the neck too far may narrow the airway."
+  },
+  "why": "Course-test item final-154 tests flexible cartilage."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "append": {
+   "section": "Older adults: what changes with age?",
+   "field": "bullets",
+   "value": "Stiffer chest wall, so breaths may be shallower"
+  },
+  "why": "Course-test item final-278 tests the chest wall change."
+ },
+ {
+  "id": "m15-x2-023",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule: unresponsive means start CPR."
+ },
+ {
+  "id": "m15-x2-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Distractors are plainly unsafe; applies taught rules directly."
+ },
+ {
+  "id": "m15-x2-039",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Compares two values with two printed ranges."
+ },
+ {
+  "id": "nur111-final-049",
+  "set": {
+   "guide": [
+    "lifespan-considerations|Normal child or child in distress?",
+    "respiratory-assessment|Why does behavior change first?"
+   ],
+   "hl": [
+    "Slow heart rate: an infant whose fast heart rate drops, or who turns quiet or dusky, is running out of oxygen.",
+    "Support breathing with oxygen, and call for emergency help."
+   ]
+  },
+  "why": "Opened the choking steps; the item is about hypoxic bradycardia."
+ },
+ {
+  "id": "nur111-final-085",
+  "set": {
+   "guide": [
+    "lifespan-considerations|Normal child or child in distress?",
+    "respiratory-assessment|Why does behavior change first?"
+   ],
+   "hl": [
+    "Slow heart rate: an infant whose fast heart rate drops, or who turns quiet or dusky, is running out of oxygen."
+   ]
+  },
+  "why": "Highlight missed the bradycardia point."
+ },
+ {
+  "id": "nur111-final-154",
+  "set": {
+   "hl": [
+    "Shorter, narrower airway. A little swelling or mucus raises airway resistance a lot.",
+    "Lung tissue is not fully developed at birth.",
+    "Children under 6 breathe mainly with the diaphragm.",
+    "The cartilage around a child's airway is soft."
+   ]
+  },
+  "why": "Covers every option."
+ },
+ {
+  "id": "m15-047",
+  "set": {
+   "hl": [
+    "infant 30–60, toddler 20–40, preschool 20–35, school age 16–22, teen 12–20",
+    "No barrel chest after age 6",
+    "Newborns: feel near the collarbones for crepitus"
+   ]
+  },
+  "why": "Covers all three follow-up findings."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "append": {
+   "section": "Normal child or child in distress?",
+   "field": "bullets",
+   "value": "The rate ranges here are your course's numbers. Other charts differ by a few breaths, so use your facility's chart at the bedside."
+  },
+  "why": "Published pediatric ranges vary."
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "find": "Give up to 5 chest thrusts on the lower half of the breastbone, just below the nipple line.",
+  "replace": "Give up to 5 chest thrusts with the heel of one hand on the lower half of the breastbone, just below the nipple line.",
+  "why": "2025 AHA guideline: heel of one hand for infant chest thrusts."
+ }
+]

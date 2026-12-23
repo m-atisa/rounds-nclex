@@ -1,0 +1,89 @@
+{
+ "center": "The heart’s electrical system",
+ "note": "Wiring that tells the heart when to squeeze, so blood keeps moving.",
+ "branches": [
+  {
+   "title": "Path of the signal",
+   "link": "follows",
+   "kind": "concept",
+   "points": [
+    "SA node, atria, AV node pause, bundle branches, Purkinje fibers",
+    "The AV pause lets the ventricles fill",
+    "Heart cells can fire without nerves",
+    "Electricity comes first, then the squeeze"
+   ]
+  },
+  {
+   "title": "How a cell fires",
+   "link": "depends on",
+   "kind": "cause",
+   "points": [
+    "Sodium and calcium rush in: the cell fires",
+    "Potassium moves out: the cell recharges",
+    "Rest period prevents a cramped heart",
+    "Potassium too low or too high causes bad rhythms"
+   ]
+  },
+  {
+   "title": "Reading the ECG strip",
+   "link": "is measured by",
+   "kind": "test",
+   "points": [
+    "P wave: atria. QRS: ventricles. T wave: recharge",
+    "PR 0.12 to 0.20 s; longer means a slow AV node",
+    "QRS under 0.12 s; wider means a ventricle path problem"
+   ]
+  },
+  {
+   "title": "Backup pacemakers",
+   "link": "can be replaced by",
+   "kind": "sign",
+   "points": [
+    "SA node: 60 to 100 a minute",
+    "AV junction: 40 to 60, narrow QRS",
+    "Ventricles: 20 to 40, wide QRS, often no P waves",
+    "Lower backup means slower rate and less output"
+   ]
+  },
+  {
+   "title": "Look at the client first",
+   "link": "is judged by",
+   "kind": "action",
+   "points": [
+    "Trouble signs: dizzy, low BP, chest pain, confused",
+    "Lethal alarm but talking: check electrodes",
+    "No response and no pulse: call for help, start CPR",
+    "Faint while standing: help the client down first"
+   ]
+  },
+  {
+   "title": "Pulse and electrolytes",
+   "link": "is checked with",
+   "kind": "action",
+   "points": [
+    "Irregular radial pulse: count apical a full minute",
+    "Pulse deficit: apical rate higher than radial",
+    "New irregular beats: check potassium and report",
+    "Hold AV-slowing drugs for new long PR and symptoms"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Abnormal potassium disturbs firing, so check it with new beats"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "A slow backup rhythm shows up as poor perfusion"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Each wave on the strip matches one part of the path"
+  }
+ ],
+ "nclex": "Treat the client, not the monitor. A new rhythm plus symptoms comes before any stable or long-standing rhythm."
+}

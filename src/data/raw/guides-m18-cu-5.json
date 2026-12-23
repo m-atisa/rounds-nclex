@@ -176,7 +176,8 @@
      "bullets": [
       "Expect brief vertigo and nausea during the maneuver; stay close.",
       "Current guidelines do not require sleeping upright or other limits afterward.",
-      "Teach: rise slowly, sit on the bed edge before standing, and use a night-light."
+      "Teach: rise slowly, sit on the bed edge before standing, and use a night-light.",
+      "<b>Still off balance weeks after neuritis?</b> Vestibular rehab with a physical therapist retrains the brain. Long-term meclizine slows that recovery."
      ],
      "check": {
       "q": "A client has 20-second spells of spinning when she rolls to the left in bed. Hearing is normal. Which problem fits best?",
@@ -215,7 +216,10 @@
      "check": {
       "q": "An 80-year-old takes meclizine three times a day for “dizziness.” What do you report?",
       "a": "The risk: meclizine sedates, causes confusion and urinary retention, and raises fall risk. It is on the Beers list. Ask the provider to review it and find the cause of the dizziness."
-     }
+     },
+     "bullets": [
+      "<b>Trouble starting urine</b> on meclizine: scan the bladder first, then report the volume and the drug."
+     ]
     },
     {
      "heading": "Ménière disease: too much inner-ear fluid",
@@ -306,7 +310,7 @@
        [
         "Labyrinthectomy",
         "Removes the inner-ear balance organ",
-        "Destroys hearing in that ear; used when hearing is already poor"
+        "Destroys hearing in that ear; used when hearing is already poor. Dizziness is expected at first, so prevent falls"
        ]
       ]
      },
@@ -362,7 +366,10 @@
      "check": {
       "q": "A client with no sense of smell lives alone and cooks with a gas stove. What is the priority teaching?",
       "a": "Install and test smoke and natural gas detectors and have the stove checked for leaks. The client cannot rely on smell to detect fire or gas."
-     }
+     },
+     "bullets": [
+      "<b>Nurse aide may</b> help with toileting, keep the walker in reach, and measure vital signs. The RN assesses balance, interprets results, and teaches."
+     ]
     },
     {
      "heading": "Peripheral neuropathy: causes and the stocking-glove pattern",
@@ -464,7 +471,10 @@
      "check": {
       "q": "A client with neuropathy says, “I always check the bath with my toes first.” What do you teach?",
       "a": "Numb toes cannot sense heat. Use a bath thermometer or the elbow, and keep the water heater at or below 120°F."
-     }
+     },
+     "bullets": [
+      "<b>New foot wound:</b> look at it first for size, drainage, redness, and warmth. Then take off the pressure and notify the provider."
+     ]
     },
     {
      "heading": "Pain medicines for neuropathic pain",
@@ -498,7 +508,10 @@
      "check": {
       "q": "An older client starts gabapentin and now feels sleepy and unsteady. What safety step comes first?",
       "a": "Put fall precautions in place and assess for oversedation and breathing. Report it; the dose may need a change, especially with kidney disease or opioids."
-     }
+     },
+     "bullets": [
+      "<b>Very drowsy or breathing slowly?</b> Stay with the client and check oxygen saturation first. Then notify the provider and hold the next dose."
+     ]
     },
     {
      "heading": "Common traps: look-alikes to tell apart",

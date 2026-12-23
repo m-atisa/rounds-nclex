@@ -32,7 +32,14 @@
    "takeaway": "A client on long-term steroids who suddenly cannot take them and becomes weak, dizzy, and hypotensive needs immediate provider notification for possible adrenal insufficiency.",
    "hintContent": "Think about what months of an outside steroid do to the body's own cortisol production.",
    "hintStrategy": "When the stem gives a clear cause for unstable vital signs that the nurse cannot fix independently, choose the action that gets the provider involved now.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "The body still needs the steroid. Call the provider, who can order it by another route, such as IV.",
+    "weakness, dizziness, and low BP. Report these signs right away."
+   ]
   },
   {
    "id": "m10-x3-002",
@@ -63,7 +70,14 @@
    "takeaway": "Always count the acetaminophen hidden in combination products, especially when a client drinks alcohol regularly.",
    "hintContent": "Which organ is at risk with acetaminophen, and what makes that risk higher in this client?",
    "hintStrategy": "Assess before acting: when a stem hints at a hidden overdose, the first step is to gather the missing data that confirms it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pharmacology|How is acetaminophen different?"
+   ],
+   "hl": [
+    "The limit is lower with regular alcohol use or liver disease",
+    "Teach clients to count the acetaminophen hidden in combination cold and pain products."
+   ]
   },
   {
    "id": "m10-x3-003",
@@ -197,7 +211,13 @@
    "takeaway": "Child or teen + viral illness + aspirin + vomiting and confusion = possible Reye syndrome; send for emergency care.",
    "hintContent": "Connect the drug, the type of illness, and the child's age to a specific syndrome.",
    "hintStrategy": "In phone triage, a change in level of consciousness always means the client must be seen now.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pharmacology|What must you know about aspirin?"
+   ],
+   "hl": [
+    "It starts with vomiting, lethargy, and confusion, and can injure the brain and liver. Send the child for emergency care now."
+   ]
   },
   {
    "id": "m10-x3-005",
@@ -395,7 +415,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "alsoTests": [],
@@ -490,7 +510,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "alsoTests": [],
@@ -547,7 +567,16 @@
    "rationale": "Acetaminophen relieves pain and fever but does little for inflammation, so swelling will not improve with it. Its main danger is liver damage, which is more likely when clients exceed the daily maximum, take hidden doses in combination products, or drink alcohol regularly. A client who understands will read labels, respect the limit, and know what the drug will and will not do. The \"over the counter\" statement is tempting because many clients believe OTC means safe, but OTC products still have dose limits.",
    "takeaway": "Acetaminophen: pain and fever only, respect the daily maximum, count hidden doses, and use less with alcohol.",
    "hintContent": "Think about the liver and what acetaminophen does not treat.",
-   "hintStrategy": "For SATA teaching items, judge each statement on its own as true or false; do not try to guess how many are correct."
+   "hintStrategy": "For SATA teaching items, judge each statement on its own as true or false; do not try to guess how many are correct.",
+   "guide": [
+    "pharmacology|How is acetaminophen different?"
+   ],
+   "hl": [
+    "It will not bring down swelling.",
+    "Healthy adults take no more than 4 g/day",
+    "The limit is lower with regular alcohol use or liver disease",
+    "Teach clients to count the acetaminophen hidden in combination cold and pain products."
+   ]
   },
   {
    "id": "m10-x3-015",
@@ -555,7 +584,7 @@
    "ref": "Module 10 · Inflammation · Anti-inflammatory Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "alsoTests": [
@@ -658,7 +687,16 @@
    "rationale": "Long-term corticosteroids affect almost every body system, including bone, immune function, and the adrenal glands. Calcium, vitamin D, and weight-bearing exercise protect against bone loss, and avoiding sick contacts while reporting subtle changes protects against masked infection. Clients never stop or change the dose on their own. Stopping for moon face is tempting because the change upsets many clients, but sudden withdrawal is dangerous; the body-image concern should be discussed with the provider instead.",
    "takeaway": "Long-term steroids: protect bones, guard against masked infection, and never change the dose on your own.",
    "hintContent": "Think about which body systems long-term steroids harm and what protects each one.",
-   "hintStrategy": "Reject any SATA option in which the client changes or stops a long-term steroid without the prescriber."
+   "hintStrategy": "Reject any SATA option in which the client changes or stops a long-term steroid without the prescriber.",
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?",
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "Avoid sick people. Report small changes, like more pain or low-grade fever.",
+    "Calcium, vitamin D, and weight-bearing exercise as prescribed.",
+    "Never skip doses or stop suddenly."
+   ]
   },
   {
    "id": "m10-x3-018",
@@ -666,7 +704,7 @@
    "ref": "Module 10 · Inflammation · Anti-inflammatory Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "alsoTests": [],
@@ -693,7 +731,16 @@
    "rationale": "Corticosteroids raise blood glucose and lower potassium. A client with diabetes therefore needs more frequent glucose checks and may need more insulin, and potassium should be monitored. The dose is taken in the morning with food. Reducing insulin is tempting because clients on new drugs are sometimes at risk for hypoglycemia, but steroids push glucose up, not down.",
    "takeaway": "Steroids raise glucose and lower potassium; clients with diabetes often need more insulin and closer monitoring.",
    "hintContent": "Recall the direction steroids push glucose and potassium.",
-   "hintStrategy": "For anticipate-the-plan SATA items, first state the drug's effect, then select actions that respond to that effect."
+   "hintStrategy": "For anticipate-the-plan SATA items, first state the drug's effect, then select actions that respond to that effect.",
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?",
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "Check glucose more often. Clients with diabetes may need more insulin.",
+    "Monitor potassium (normal about 3.5–5.0 mEq/L).",
+    "in the morning with food"
+   ]
   },
   {
    "id": "m10-x3-019",
@@ -701,7 +748,7 @@
    "ref": "Module 10 · Inflammation · Anti-inflammatory Pharmacology",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "alsoTests": [
@@ -764,7 +811,13 @@
    "takeaway": "Numbness, pallor, coolness, or slow capillary refill beyond a wrap or ice pack: loosen or remove it first, then reassess.",
    "hintContent": "Ask what is causing the poor circulation and whether the nurse can remove that cause.",
    "hintStrategy": "When the nurse can independently correct a harmful cause, do that before calling or documenting.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nursing-interventions|How do you reduce swelling and pain?"
+   ],
+   "hl": [
+    "If the area beyond the ice or wrap turns pale, cool, numb, or tingly, loosen the wrap and remove the ice first."
+   ]
   },
   {
    "id": "m10-x3-021",
@@ -928,7 +981,15 @@
    "takeaway": "Hand hygiene before and after wound care is the key teaching for preventing infection.",
    "hintContent": "Which prevention measure works for nearly every infection risk?",
    "hintStrategy": "When several options sound protective, choose the one that is most basic and broadly effective.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?",
+    "nursing-interventions|How do you help prevent inflammation?"
+   ],
+   "hl": [
+    "hand hygiene before and after every dressing change.",
+    "Hand hygiene is the key to preventing infection"
+   ]
   },
   {
    "id": "m10-x3-025",
@@ -989,7 +1050,13 @@
    "rationale": "For peptic ulcer disease, prevention means avoiding the food and beverage triggers that cause flares. NSAIDs also worsen ulcers because they block the prostaglandins that protect the stomach lining. Switching to naproxen is tempting because it is a different brand, but it is still an NSAID and carries the same GI risk.",
    "takeaway": "Preventing ulcer flares means avoiding food, drink, and NSAID triggers.",
    "hintContent": "Think about what preventing flares of a trigger-sensitive condition mainly involves.",
-   "hintStrategy": "For \"shows understanding,\" reject statements that return to a trigger or substitute a look-alike drug from the same class."
+   "hintStrategy": "For \"shows understanding,\" reject statements that return to a trigger or substitute a look-alike drug from the same class.",
+   "guide": [
+    "nursing-interventions|How do you help prevent inflammation?"
+   ],
+   "hl": [
+    "avoid food and drink triggers. For ulcers, NSAIDs are a trigger too."
+   ]
   },
   {
    "id": "m10-x3-027",
@@ -998,7 +1065,7 @@
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "alsoTests": [],
@@ -1119,7 +1186,14 @@
    "rationale": "UAP may elevate and reposition a limb, apply a prescribed ice pack, and measure vital signs on a stable client, reporting findings to the RN. Assessment, teaching, and evaluation require nursing judgment and cannot be delegated. Assessing the knee after ice is tempting because the UAP is already at the bedside, but deciding what the findings mean is assessment, which belongs to the RN.",
    "takeaway": "UAP can elevate, apply prescribed ice, and take vital signs; the RN assesses, teaches, and evaluates.",
    "hintContent": "Look for the verbs assess, teach, and evaluate.",
-   "hintStrategy": "In delegation SATA, eliminate any task that requires judgment; keep routine, standardized tasks for stable clients."
+   "hintStrategy": "In delegation SATA, eliminate any task that requires judgment; keep routine, standardized tasks for stable clients.",
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?"
+   ],
+   "hl": [
+    "apply a prescribed ice pack, elevate and reposition a limb, measure vital signs, and report findings.",
+    "RN only: assessment, teaching, and evaluation."
+   ]
   },
   {
    "id": "m10-x3-031",
@@ -1157,7 +1231,18 @@
    "rationale": "RICE guides care of an acute soft-tissue injury: rest, ice with a barrier for 15–20 minutes at a time, compression that is snug but not tight with circulation checks, and elevation above the heart. Ice causes vasoconstriction, which limits swelling and numbs pain. Heat is tempting because it is soothing, but on a fresh injury it widens the vessels and increases swelling.",
    "takeaway": "Fresh sprain = RICE: rest, barrier ice 15–20 minutes, snug compression with circulation checks, elevation above the heart.",
    "hintContent": "Recall each letter of RICE and the safety rule that goes with it.",
-   "hintStrategy": "In the first 24–48 hours, eliminate any option that adds heat or removes the safety limits on cold."
+   "hintStrategy": "In the first 24–48 hours, eliminate any option that adds heat or removes the safety limits on cold.",
+   "guide": [
+    "nursing-interventions|How do you reduce swelling and pain?",
+    "nursing-interventions|Ice or heat: which one, when?"
+   ],
+   "hl": [
+    "Elevate the part above the heart.",
+    "Compress with a snug, not tight, elastic wrap.",
+    "Always put a cloth barrier between the ice and the skin",
+    "15–20 minutes at a time",
+    "On a fresh, swollen injury or a suspected inflamed appendix"
+   ]
   },
   {
    "id": "m10-x3-032",
@@ -1165,7 +1250,7 @@
    "ref": "Module 10 · Inflammation · Nursing Interventions and Collaborative Care",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -1194,7 +1279,16 @@
    "rationale": "Discharge teaching after surgery for inflammation covers medications, nutrition and hydration, wound care, and activity limits. Antibiotics must be finished even when the client feels better, steroids must be tapered, lifting limits continue until the provider clears the client, and a healing body needs nutrient-dense food. Clients on steroids also need to report subtle infection signs because steroids mask them. The prednisone taper statement may be tempting to select because steroid errors are common, but this statement is correct.",
    "takeaway": "Discharge after surgery for inflammation: finish antibiotics, taper steroids, respect activity limits, eat to heal, and report wound changes.",
    "hintContent": "Check each statement against the four discharge teaching topics: medications, nutrition, wound care, and activity.",
-   "hintStrategy": "For \"needs further teaching,\" select the incorrect statements; read carefully so you do not select the correct ones."
+   "hintStrategy": "For \"needs further teaching,\" select the incorrect statements; read carefully so you do not select the correct ones.",
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?",
+    "nursing-interventions|What happens after surgery?"
+   ],
+   "hl": [
+    "finish the full course, even when feeling better.",
+    "Follow activity limits until cleared.",
+    "A plan to eat mostly fast food needs more teaching."
+   ]
   },
   {
    "id": "m10-x3-033",
@@ -1262,7 +1356,14 @@
    "takeaway": "Young child with drooling, muffled voice, or stridor = airway threat: keep calm and upright, call for help, and do not examine the throat.",
    "hintContent": "Think about how much swelling it takes to block a child's narrow airway.",
    "hintStrategy": "When the airway is threatened, choose the action that protects it, and avoid any action that might make the child cry or lie down.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|Why are children's airways at higher risk?"
+   ],
+   "hl": [
+    "Drooling, a muffled voice, or stridor = airway threat. Keep the child calm and upright.",
+    "Do not look in the throat, which can trigger a full blockage."
+   ]
   },
   {
    "id": "m10-x3-035",
@@ -1423,7 +1524,16 @@
    "takeaway": "In older adults, a temperature below 36 °C with rising HR, RR, and new confusion is a systemic warning, not reassurance.",
    "hintContent": "Check each value against the systemic cutoffs at both ends of the normal range.",
    "hintStrategy": "Do not let one \"normal-looking\" value, such as BP, override a cluster of worsening findings.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How does infection look in older adults?",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Infection may cause little or no fever, or even a low temperature. Remember, below 36 °C is a systemic sign on the slides.",
+    "new confusion, falls, weakness",
+    "Report them promptly, especially when new or worsening."
+   ]
   },
   {
    "id": "m10-x3-039",
@@ -1488,7 +1598,7 @@
          "Every 8 hours PRN nausea"
         ],
         [
-         "Dextrose 5% in 0.45% NaCl",
+         "Dextrose 5% in 0.9% NaCl",
          "60 mL/hr IV",
          "Continuous"
         ]
@@ -1514,7 +1624,13 @@
    "takeaway": "Check every pediatric dose against the child's weight in kilograms, and clarify any dose that does not match.",
    "hintContent": "Compare the prescribed dose with the child's weight.",
    "hintStrategy": "When a prescription is unsafe, the nurse neither gives it nor changes it alone; the nurse clarifies it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How do you care for a sick child?"
+   ],
+   "hl": [
+    "Clarify any dose that does not match. Acetaminophen is usually 10–15 mg/kg per dose, so a 20 kg child gets 200–300 mg."
+   ]
   },
   {
    "id": "m10-x3-040",
@@ -1523,7 +1639,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "alsoTests": [],
@@ -1585,7 +1701,7 @@
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "alsoTests": [
@@ -1649,7 +1765,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "alsoTests": [],
@@ -1671,7 +1787,14 @@
    "takeaway": "In children, hypotension is a late sign of fluid loss; do not wait for the BP to drop before acting.",
    "hintContent": "When in the course of dehydration does a child's BP usually fall?",
    "hintStrategy": "For \"best response,\" choose the accurate correction delivered in plain words, not false reassurance.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|Why do children dry out faster?"
+   ],
+   "hl": [
+    "tachycardia is usually an early sign and hypotension is a late sign",
+    "Children keep BP normal until they are close to collapse."
+   ]
   },
   {
    "id": "m10-x3-045",
@@ -1742,7 +1865,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -1830,7 +1953,15 @@
    "takeaway": "UAP can measure and record output in a dehydrated child; the RN assesses perfusion and teaches.",
    "hintContent": "Which task is a measurement rather than a judgment?",
    "hintStrategy": "Delegate tasks that are routine and measurable; keep anything that requires interpreting findings.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|How do you care for a sick child?",
+    "lifespan|Why do children dry out faster?"
+   ],
+   "hl": [
+    "The UAP can measure and record output. The RN assesses perfusion and teaches.",
+    "Urine output is an early, easy measure."
+   ]
   },
   {
    "id": "m10-x3-050",
@@ -1990,7 +2121,7 @@
    "ref": "Module 10 · Inflammation · Lifespan Considerations",
    "clientNeed": "Health Promotion and Maintenance",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "alsoTests": [
@@ -2021,7 +2152,16 @@
    "rationale": "Gut inflammation decreases nutrient absorption, which can slow a child's growth and weight gain. The plan includes growth monitoring, a dietitian referral for high-calorie, nutrient-dense meals, and private conversations about body image, since teens may stop steroids that cause a round face and acne. Talking only with a parent present is tempting because parents manage care, but adolescents need private time to share concerns that affect adherence.",
    "takeaway": "Teens with chronic gut inflammation need growth tracking, nutrition support, and private conversations about body image.",
    "hintContent": "Think about growth, nutrition, and what makes adolescents stop taking steroids.",
-   "hintStrategy": "For adolescent items, favor options that respect privacy and developmental concerns."
+   "hintStrategy": "For adolescent items, favor options that respect privacy and developmental concerns.",
+   "guide": [
+    "lifespan|How do children's gut and immunity differ?"
+   ],
+   "hl": [
+    "Plot height and weight on a growth chart at each visit.",
+    "Refer to a dietitian for high-calorie, nutrient-dense meals. Never encourage skipping meals.",
+    "Ask teens privately about body image, school, and friends.",
+    "Avoid aspirin and NSAIDs such as ibuprofen for joint pain"
+   ]
   },
   {
    "id": "m10-x3-054",
@@ -2066,7 +2206,7 @@
    "ref": "Module 10 · Inflammation · Lifespan Considerations",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "alsoTests": [
@@ -2105,7 +2245,7 @@
    "ref": "Module 10 · Inflammation · Lifespan Considerations",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "sata",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "alsoTests": [],
@@ -2134,7 +2274,14 @@
    "rationale": "Preeclampsia is an inflammation-mediated disorder that damages the blood vessel lining, causing high BP and organ stress. A severe headache, visual changes, and severe-range BP are warning signs that the disorder is affecting the brain and becoming severe, so they are reported immediately. Heartburn may be tempting to select because upper abdominal symptoms can matter in pregnancy, but heartburn after large meals is a common, expected discomfort.",
    "takeaway": "In preeclampsia, report severe headache, visual changes, or severe-range BP immediately.",
    "hintContent": "Which findings suggest that the vessel damage is affecting the brain or worsening?",
-   "hintStrategy": "Separate common pregnancy discomforts from findings that signal organ involvement."
+   "hintStrategy": "Separate common pregnancy discomforts from findings that signal organ involvement.",
+   "guide": [
+    "lifespan|How does pregnancy change inflammation?"
+   ],
+   "hl": [
+    "report a severe headache, vision changes, or severe-range BP right away.",
+    "Severe-range BP is 160/110 mm Hg or higher."
+   ]
   }
  ]
 }

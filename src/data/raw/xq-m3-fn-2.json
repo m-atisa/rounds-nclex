@@ -192,7 +192,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -295,7 +295,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "FLACC (2 months–7 years)",
+    "Ages 3 and up; language barriers"
+   ]
   },
   {
    "id": "m3-ca-010",
@@ -462,7 +466,10 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Sit upright; oxygen and inhalers as prescribed; pursed-lip breathing; stay present"
+   ]
   },
   {
    "id": "m3-ca-015",
@@ -559,7 +566,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Start continuous oxygen monitoring and report it.",
+    "snoring with pauses in breathing"
+   ]
   },
   {
    "id": "m3-ca-018",
@@ -590,7 +601,14 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-alterations|Exam, diagnostic tests, and lifespan considerations",
+    "comfort-alterations|Physical alterations: dyspnea, fatigue, GI, and sleep"
+   ],
+   "hl": [
+    "GI discomfort may be a medication side effect, so check medicines and allergies."
+   ]
   },
   {
    "id": "m3-ca-019",
@@ -791,7 +809,10 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "First ask when the last drink was and how much they usually drink."
+   ]
   },
   {
    "id": "m3-ca-025",
@@ -1027,7 +1048,11 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Chart the tool, the score, and what you saw",
+    "It does not equal a self-reported rating."
+   ]
   },
   {
    "id": "m3-ca-032",
@@ -1061,7 +1086,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hl": [
+    "Self-report is the gold standard. If the client can rate pain, use that rating.",
+    "Older adults; mild cognitive impairment",
+    "PAINAD (advanced dementia), CPOT (critically ill adults)"
+   ]
   },
   {
    "id": "m3-ca-033",
@@ -1156,7 +1186,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hl": [
+    "Anemia that causes fatigue",
+    "Sleep disorders such as sleep apnea"
+   ]
   },
   {
    "id": "m3-ca-036",
@@ -1284,7 +1318,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
    "bestAnswer": true
   },
@@ -1353,7 +1387,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-alterations|Opening the comfort interview",
+    "comfort-alterations|Worked case: Ms. Daves after her car crash"
+   ],
+   "hl": [
+    "Ask what pain level would let the client do what matters, such as walk or sleep.",
+    "pain at or below her goal, more sleep, less daytime sleepiness, better ADL function"
+   ]
   },
   {
    "id": "m3-ca-042",
@@ -1384,7 +1426,14 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-alterations|How the NCLEX tests this",
+    "comfort-alterations|When the client cannot self-report"
+   ],
+   "hl": [
+    "See the one with a sudden, unexpected change first, such as new confusion after surgery."
+   ]
   }
  ]
 }

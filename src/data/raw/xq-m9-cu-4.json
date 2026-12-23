@@ -100,7 +100,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antimicrobials-nonbacterial|Herpes antivirals: suppress outbreaks, never cure"
+   ],
+   "hl": [
+    "For shingles, start within 72 hours of the rash.",
+    "Until every blister has crusted, the client can give chickenpox"
+   ]
   },
   {
    "id": "m9-amx-004",
@@ -574,7 +581,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antimicrobials-nonbacterial|Interferons: flu-like illness and mood changes"
+   ],
+   "hl": [
+    "Ask about mood at every visit, and teach the family to report changes."
+   ]
   },
   {
    "id": "m9-amx-018",
@@ -808,7 +821,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antimicrobials-nonbacterial|Azoles and echinocandins: oral and IV options"
+   ],
+   "hl": [
+    "blurred vision, color changes, sun sensitivity, and hallucinations. No driving at night."
+   ]
   },
   {
    "id": "m9-amx-025",
@@ -839,7 +858,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antimicrobials-nonbacterial|Azoles and echinocandins: oral and IV options"
+   ],
+   "hl": [
+    "A QTc over 500 ms with palpitations can become torsades, so see that client first."
+   ]
   },
   {
    "id": "m9-amx-026",
@@ -973,7 +998,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antimicrobials-nonbacterial|Urinary antiseptics: nitrofurantoin and its cousins"
+   ],
+   "hl": [
+    "Avoid when kidney function is poor (creatinine clearance under 30 mL/min)"
+   ]
   },
   {
    "id": "m9-amx-030",
@@ -1276,7 +1307,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "antimicrobials-nonbacterial|Anthelmintics: treat the worm and the household"
+   ],
+   "hl": [
+    "Albendazole can harm a fetus, so rule out pregnancy first."
+   ]
   },
   {
    "id": "m9-amx-039",

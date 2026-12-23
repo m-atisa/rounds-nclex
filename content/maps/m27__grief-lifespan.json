@@ -1,0 +1,90 @@
+{
+ "center": "Grief in children and older adults",
+ "note": "Age changes how grief looks and what helps. Tell the truth kindly and check safety.",
+ "branches": [
+  {
+   "title": "Child: ages 2 to 7",
+   "link": "is seen in",
+   "kind": "concept",
+   "points": [
+    "Ages 2 to 4: thinks death is temporary",
+    "Ages 5 to 7: “My thought caused it”",
+    "Play, nightmares, or bed-wetting can be normal",
+    "Keep routine; say “not your fault”"
+   ]
+  },
+  {
+   "title": "Child: ages 8 to 18",
+   "link": "is seen in",
+   "kind": "sign",
+   "points": [
+    "Ages 8 to 11: acting out or withdrawing",
+    "May see death as punishment",
+    "Teens: anger at parents, lean on friends",
+    "Alcohol or danger-seeking: refer"
+   ]
+  },
+  {
+   "title": "Talk with children",
+   "link": "is explained with",
+   "kind": "teach",
+   "points": [
+    "Say “died,” never “went to sleep”",
+    "Parents lead on beliefs and burial details",
+    "Invite talk, art, play; never force",
+    "Say who will take care of them"
+   ]
+  },
+  {
+   "title": "A dying child or baby",
+   "link": "is eased by",
+   "kind": "action",
+   "points": [
+    "Treat pain on time; keep parents close",
+    "Ask what the child is thinking first",
+    "Stillbirth: privacy, name, offer holding, keepsakes",
+    "Oozing blood, low pressure: report now"
+   ]
+  },
+  {
+   "title": "Older adults",
+   "link": "piles up in",
+   "kind": "sign",
+   "points": [
+    "Many losses: spouse, driving, home, pets",
+    "Watch weight, hygiene, and missed medicines",
+    "Depression is never normal aging",
+    "Dementia: respond to the feeling"
+   ]
+  },
+  {
+   "title": "Danger and treatment",
+   "link": "needs help for",
+   "kind": "danger",
+   "points": [
+    "Hopeless words or a gun: ask about suicide",
+    "Terror and avoidance after violent death: refer",
+    "Antidepressants under 25: watch for suicidal thoughts",
+    "Avoid sleep aids; falls and confusion"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "False beliefs need simple, true words"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Self-neglect can hide suicide risk"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Teen drinking is a warning, not a phase"
+  }
+ ],
+ "nclex": "Match the answer to the age, use the word “died,” and choose safety before teaching."
+}

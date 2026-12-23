@@ -1,0 +1,195 @@
+[
+ {
+  "lesson": "m10/classic-signs",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Airway warning signs:</b> muffled or hoarse voice, drooling, swelling under the tongue, or noisy breathing. Act now and call for help.",
+   "section": "Why does it swell?"
+  },
+  "why": "Item x1-029 needs these cues."
+ },
+ {
+  "id": "m10-x1-029",
+  "set": {
+   "guide": [
+    "classic-signs|Why does it swell?"
+   ],
+   "hl": [
+    "Swelling of the lips, tongue, or throat can block breathing.",
+    "muffled or hoarse voice, drooling, swelling under the tongue, or noisy breathing. Act now and call for help."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-002",
+  "set": {
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "Loosen the wrap. Keep the limb at about heart level, not raised above it.",
+    "Recheck and notify the provider at once."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-034",
+  "set": {
+   "guide": [
+    "classic-signs|Did the care work?"
+   ],
+   "hl": [
+    "skin that stays pale and cool long after the cold is removed, even if swelling improves."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-035",
+  "set": {
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "If assistive personnel report cool toes below a wrap, do your own neurovascular check before any other step."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-045",
+  "set": {
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "Refill should be under 3 seconds.",
+    "If the toes or fingers are pale, cool, numb, or tingling, act now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-038",
+  "set": {
+   "guide": [
+    "classic-signs|Common traps",
+    "classic-signs|What are the five classic signs?"
+   ],
+   "hl": [
+    "In inflammation, tumor means swelling. Calor means heat."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-049",
+  "set": {
+   "guide": [
+    "classic-signs|Why is it red and warm?"
+   ],
+   "hl": [
+    "In darker skin, redness can be hard to see.",
+    "The area may look darker, purplish, or shinier. Rely more on warmth, swelling, and tenderness."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-048",
+  "set": {
+   "guide": [
+    "classic-signs|Why is it red and warm?"
+   ],
+   "hl": [
+    "Always compare with the same spot on the other side. Asking the client or using a thermometer on the skin is not accurate.",
+    "Outline redness with a skin marker and note the date and time."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-050",
+  "set": {
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "circulation, motion, and sensation. Look at color and temperature, pulses, and capillary refill."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-047",
+  "set": {
+   "guide": [
+    "classic-signs|Why does it swell?",
+    "classic-signs|Why does it hurt and stop working?"
+   ],
+   "hl": [
+    "It also lowers pressure in the capillaries.",
+    "it narrows vessels, slows the leak, and numbs pain."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-051",
+  "set": {
+   "guide": [
+    "classic-signs|What are the five classic signs?",
+    "classic-signs|Common traps"
+   ],
+   "hl": [
+    "Red and hot come from more blood flow, swelling from leaky vessels, pain from chemicals and pressure.",
+    "Loss of function is the result of the others."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x1-044",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One timing rule."
+ },
+ {
+  "id": "m10-x1-047",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught reasons."
+ },
+ {
+  "id": "m10-x1-049",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught assessment rule."
+ },
+ {
+  "id": "m10-x1-033",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches a taught table row."
+ },
+ {
+  "id": "m10-040",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Airway rule decides among taught rows."
+ },
+ {
+  "id": "m10-x1-036",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught sign set and action."
+ }
+]

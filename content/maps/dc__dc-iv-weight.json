@@ -1,0 +1,84 @@
+{
+ "center": "Weight-based IV drips",
+ "note": "Dose × kg × 60 ÷ concentration = mL/hr. Skip the 60 if hourly.",
+ "branches": [
+  {
+   "title": "Core formula",
+   "link": "set up the",
+   "kind": "concept",
+   "points": [
+    "Dose × kg × 60 ÷ mcg/mL = mL/hr",
+    "Pounds ÷ 2.2 = kilograms first",
+    "Bag mg × 1,000 ÷ mL = mcg/mL"
+   ]
+  },
+  {
+   "title": "Heart and pressure drips",
+   "link": "titrate",
+   "kind": "med",
+   "points": [
+    "Dopamine, dobutamine, norepinephrine, milrinone",
+    "Check blood pressure often while titrating",
+    "Central line is best for vasopressors"
+   ]
+  },
+  {
+   "title": "Heparin protocol",
+   "link": "follow the",
+   "kind": "med",
+   "points": [
+    "Bolus 80 units/kg, then 18 units/kg/hr",
+    "No × 60: the order is hourly",
+    "Adjust by lab result and protocol table"
+   ]
+  },
+  {
+   "title": "Insulin in ketoacidosis",
+   "link": "start at",
+   "kind": "med",
+   "points": [
+    "Often 0.1 units/kg/hr",
+    "Hold if potassium is below 3.5",
+    "Check glucose every hour"
+   ]
+  },
+  {
+   "title": "Fluids for children",
+   "link": "size",
+   "kind": "action",
+   "points": [
+    "Shock bolus: 20 mL/kg, then reassess",
+    "Newborn or heart disease: 10 mL/kg",
+    "Hourly fluid: 4, then 2, then 1 mL/kg"
+   ]
+  },
+  {
+   "title": "Errors and harm",
+   "link": "watch for",
+   "kind": "danger",
+   "points": [
+    "Missing × 60: rate 60 times too low",
+    "Pale, cool, swollen site: stop the drip",
+    "Work backward to check the dose at handoff"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "These orders are per kilogram per minute"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Both are ordered per hour, so skip the 60"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Each skipped step gives a wrong rate"
+  }
+ ],
+ "nclex": "Expect pounds, a bag in mg, and a dose in mcg/kg/min. Convert everything first and round only at the end."
+}

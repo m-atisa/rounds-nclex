@@ -89,7 +89,7 @@
      "heading": "Per dose versus per day",
      "keyIdea": "A per-dose order is given each time; a per-day order is the 24-hour total, which you divide by the number of doses.",
      "source": "Standard dosage-calculation method (desired-over-have / dimensional analysis)",
-     "body": "<p>Read the units in the order very slowly. <b>mg/kg/dose</b> (or just “mg/kg”) means you give that amount every time. <b>mg/kg/day</b> means that amount covers the whole day. You must split it into the ordered number of doses.</p><p>To divide, count the doses in 24 hours. Divide 24 by the hours between doses. Every 8 hours gives 3 doses. Every 6 hours gives 4. Every 12 hours gives 2. Every 4 hours gives 6.</p><p>Then turn the dose into a volume with desired-over-have. Desired ÷ Have × Quantity. The “have” is the strength on the bottle, such as 400 mg per 5 mL.</p>",
+     "body": "<p>Read the units in the order very slowly. <b>mg/kg/dose</b> (or just “mg/kg”) means you give that amount every time. <b>mg/kg/day</b> means that amount covers the whole day. You must split it into the ordered number of doses.</p><p>To divide, count the doses in 24 hours. Divide 24 by the hours between doses. Every 8 hours gives 3 doses. Every 6 hours gives 4. Every 12 hours gives 2. Every 4 hours gives 6.</p><p>For a plain mg/kg order, multiply by the weight once. Example: 0.1 mg/kg × 30 kg = 3 mg. Then turn the dose into a volume with desired-over-have. From a 2 mg/mL vial, 3 ÷ 2 × 1 mL = 1.5 mL. Desired ÷ Have × Quantity. The “have” is the strength on the bottle, such as 400 mg per 5 mL.</p>",
      "table": {
       "caption": "Doses in 24 hours",
       "headers": [
@@ -577,7 +577,7 @@
      "heading": "The weight-based formula",
      "keyIdea": "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL.",
      "source": "Standard dosage-calculation method (desired-over-have / dimensional analysis)",
-     "body": "<p>A weight-based order has three parts: a dose, a weight, and a time unit. To reach mL/hr, you must deal with all three.</p><p>First, get the weight in kg. Divide pounds by 2.2. Next, get the concentration in mcg/mL. Multiply the mg in the bag by 1,000, then divide by the mL. Then multiply the dose by the weight and by 60. That gives mcg per hour. Last, divide by the concentration.</p><p>Dimensional analysis lines up the same steps as fractions, and units cancel. If any unit is left over besides mL/hr, a step is missing.</p>",
+     "body": "<p>A weight-based order has three parts: a dose, a weight, and a time unit. To reach mL/hr, you must deal with all three.</p><p>First, get the weight in kg. Divide pounds by 2.2. Next, get the concentration in mcg/mL. Multiply the mg in the bag by 1,000, then divide by the mL. Then multiply the dose by the weight and by 60. That gives mcg per hour. If the order is already per hour, such as mcg/kg/hr, leave out the 60. Last, divide by the concentration.</p><p>Dimensional analysis lines up the same steps as fractions, and units cancel. If any unit is left over besides mL/hr, a step is missing.</p>",
      "example": "<p><b>Problem.</b> Dopamine 5 mcg/kg/min is ordered for an 80-kg client. The bag is 400 mg in 250 mL. What is the rate?</p><p><b>Step 1.</b> Concentration: 400 × 1,000 = 400,000 mcg; 400,000 ÷ 250 = 1,600 mcg/mL.</p><p><b>Step 2.</b> Dose per hour: 5 × 80 × 60 = 24,000 mcg/hr.</p><p><b>Step 3.</b> Rate: 24,000 ÷ 1,600 = 15 mL/hr.</p><p><b>Dimensional analysis.</b> 5 mcg/kg/min × 80 kg × 60 min/hr × 1 mL/1,600 mcg = 15 mL/hr.</p>"
     },
     {
@@ -738,7 +738,8 @@
       "<b>Bag in mg.</b> Convert to mcg/mL before you divide.",
       "<b>Per-kg order read as per-minute only.</b> Norepinephrine 0.1 mcg/kg/min is not 0.1 mcg/min.",
       "<b>Whole weight times 4.</b> The 4-2-1 rule splits the weight into bands.",
-      "<b>Skipping the reverse check.</b> Always confirm the running dose at handoff."
+      "<b>Skipping the reverse check.</b> Always confirm the running dose at handoff.",
+      "<b>Volume and time already given.</b> For a mg/kg dose in a set bag over a set time, the pump rate is mL ÷ hours. Use the mg as a safety check. Vancomycin should run no faster than 10 mg/min."
      ]
     },
     {

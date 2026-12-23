@@ -29,6 +29,8 @@ export interface SessionItem {
   hints: HintKind[];
   confidence: Confidence | null;
   flagged: boolean;
+  /** Practice: the student asked to see the answer instead of answering. Never scored. */
+  revealed?: boolean;
 }
 
 export interface Session {
@@ -133,7 +135,7 @@ export const useProgress = create<ProgressState>()(
 
       discardActive: () => set({ active: null }),
 
-      reset: () => set({ attempts: {}, read: {}, cards: {}, vocab: {}, sessions: [], days: {}, active: null }),
+      reset: () => set({ attempts: {}, read: {}, cards: {}, vocab: {}, sessions: [], days: {}, active: null, lastTopic: null }),
     }),
     {
       name: 'rounds.progress.v1',
@@ -152,7 +154,7 @@ export const useProgress = create<ProgressState>()(
           };
         }
       }),
-      partialize: ({ attempts, read, cards, vocab, sessions, days, active }) => ({ attempts, read, cards, vocab, sessions, days, active }),
+      partialize: ({ attempts, read, cards, vocab, sessions, days, active, lastTopic }) => ({ attempts, read, cards, vocab, sessions, days, active, lastTopic }),
     },
   ),
 );

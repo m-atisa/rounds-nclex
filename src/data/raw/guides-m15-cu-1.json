@@ -277,7 +277,7 @@
       "<b>Levels rise with:</b> ciprofloxacin, erythromycin, clarithromycin, cimetidine, heart failure, liver disease, older age, and quitting smoking.",
       "<b>Levels fall with:</b> smoking tobacco or cannabis, phenytoin, carbamazepine, and rifampin.",
       "<b>Caffeine</b> adds to the effects. Limit coffee, tea, cola, and energy drinks.",
-      "<b>First signs of toxicity:</b> nausea, vomiting, restlessness, and a fast heart rate. Hold the dose, get a level, and report."
+      "<b>First signs of toxicity:</b> nausea, vomiting, restlessness, and a fast heart rate. Hold the oral dose or stop the infusion first. Then get a level and report."
      ],
      "check": {
       "q": "A client on theophylline quit smoking 2 weeks ago and now has nausea and a pulse of 118. Why?",
@@ -379,7 +379,7 @@
        ],
        [
         "Tezepelumab (Tezspire)",
-        "TSLP, an alarm signal from airway lining cells",
+        "TSLP, an alarm signal from airway lining cells; approved for any type of severe asthma, no IgE or eosinophil marker needed",
         "SC every 4 weeks",
         "Sore throat, joint and back pain"
        ]
@@ -387,8 +387,8 @@
      },
      "bullets": [
       "<b>Not a rescue drug.</b> Biologics lower attacks over months. The client keeps the rescue inhaler and daily controller.",
-      "<b>Do not stop steroids suddenly</b> when a biologic starts. The provider tapers them slowly.",
-      "<b>Anaphylaxis</b> can follow any dose, even after a year of use, and can start hours later.",
+      "<b>Do not stop steroids suddenly</b> when a biologic starts. Weeks of steroids quiet the adrenal glands, so a sudden stop can cause a crisis. The provider tapers them slowly.",
+      "<b>Anaphylaxis</b> can follow any dose, even after a year of use, and can start hours later. Throat tightness, hives, hoarseness, or low blood pressure: give IM epinephrine first, then call for help.",
       "<b>Worm infections</b> are treated before starting.",
       "<b>Cost</b> is high. Ask about coverage and link the client to assistance programs."
      ]
@@ -397,7 +397,7 @@
      "heading": "Stepwise care today: GINA, NAEPP, and GOLD",
      "keyIdea": "Asthma care now pairs reliever doses with a steroid, while COPD care starts most clients on LAMA plus LABA and adds an ICS only for select clients.",
      "source": "Module 15 slide 23 (LABA plus ICS for chronic problems); GINA 2025 report, NAEPP 2020 focused update, and GOLD 2025 report (added for the NCLEX)",
-     "body": "<p>Asthma is driven by inflammation. A SABA opens the airway but does not treat the inflammation. SABA-only care raises the risk of severe attacks. So <b>GINA 2025</b> does not recommend SABA-only treatment for adults and teens. Its preferred reliever is <b>as-needed low-dose ICS-formoterol</b>. Each puff for symptoms also delivers a steroid. Using one ICS-formoterol inhaler daily and as needed is called <b>MART</b>. In the US, this reliever use is off-label, but national guidelines endorse it.</p><p>The US <b>NAEPP 2020</b> update calls this <b>SMART</b>. It prefers SMART with budesonide-formoterol at steps 3 and 4 for ages 4 and up. The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11.</p><p>COPD is different. The <b>GOLD</b> report starts most clients who have symptoms on <b>LAMA plus LABA</b>. An ICS is added mainly for repeated flare-ups with high blood eosinophils. An ICS raises pneumonia risk in COPD, so it is not routine.</p>",
+     "body": "<p>Asthma is driven by inflammation. A SABA opens the airway but does not treat the inflammation. SABA-only care raises the risk of severe attacks. So <b>GINA 2025</b> does not recommend SABA-only treatment for adults and teens. Its preferred reliever is <b>as-needed low-dose ICS-formoterol</b>. Each puff for symptoms also delivers a steroid. Using one ICS-formoterol inhaler daily and as needed is called <b>MART</b>. In the US, this reliever use is off-label, but national guidelines endorse it.</p><p>The US <b>NAEPP 2020</b> update calls this <b>SMART</b>. It prefers SMART with budesonide-formoterol at steps 3 and 4 for ages 4 and up. The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11.</p><p>COPD is different. The <b>GOLD</b> report starts most clients who have symptoms on <b>LAMA plus LABA</b>. An ICS is added mainly for repeated flare-ups with high blood eosinophils (about 300 cells/µL or more). An ICS raises pneumonia risk in COPD, so it is not routine.</p>",
      "table": {
       "headers": [
        "Situation",
@@ -467,7 +467,7 @@
         "Soft-mist (Respimat)",
         "Slow, deep breath",
         "Weak breath or poor timing",
-        "Slow mist lasts about 1.5 seconds; steps are turn, open, press"
+        "Slow mist lasts about 1.5 seconds; steps are turn, open, press. Twisting the base takes hand strength"
        ],
        [
         "Nebulizer",
@@ -482,7 +482,7 @@
       "Some breath-actuated MDIs, such as beclomethasone (QVAR RediHaler), are not used with a spacer. Follow each device’s instructions."
      ],
      "check": {
-      "q": "An 82-year-old with severe COPD cannot make the Ellipta inhaler “click” in her mouth and coughs when she tries a fast breath. What do you suggest to the provider?",
+      "q": "An 82-year-old with severe COPD cannot pull a fast, deep breath through her Ellipta inhaler and coughs each time she tries. What do you suggest to the provider?",
       "a": "A device that needs less breath force, such as a soft-mist inhaler or a nebulized LAMA. Then watch a return demonstration."
      }
     },

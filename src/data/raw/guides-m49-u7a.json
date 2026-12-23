@@ -174,7 +174,7 @@
      "heading": "What does the NCSBN do?",
      "keyIdea": "The NCSBN is a national nonprofit of state boards; it develops the NCLEX but does not issue your license.",
      "source": "Legal Issues slides 13–14 (NGN judgment steps and Nursys added for the NCLEX)",
-     "body": "<p>The <b>National Council of State Boards of Nursing (NCSBN)</b> is a national nonprofit. Its members are the state Boards of Nursing. It is not a government agency, and it does not license anyone.</p><p>The NCSBN develops the licensure exams, the NCLEX-RN and NCLEX-PN. It also oversees the design of the <b>Next Generation NCLEX (NGN)</b>, which started in April 2023. The NGN tests clinical judgment with case-based questions. That is exactly the skill of applying what you know.</p><p>The NCSBN also offers continuing education, research, and policy guidance for safe practice. It runs Nursys, a national database where employers can check a nurse’s license.</p>",
+     "body": "<p>The <b>National Council of State Boards of Nursing (NCSBN)</b> is a national nonprofit. Its members are the state Boards of Nursing. It is not a government agency, and it does not license anyone.</p><p>The NCSBN develops the licensure exams, the NCLEX-RN and NCLEX-PN. It also oversees the design of the <b>Next Generation NCLEX (NGN)</b>, which started in April 2023. The NGN tests clinical judgment with case-based questions. That is exactly the skill of applying what you know.</p><p>The NCSBN also offers continuing education, research, and policy guidance for safe practice. It runs Nursys, a national database. Employers and the public can use it to check a nurse’s license and public discipline.</p>",
      "steps": [
       "Recognize cues: what matters in the data?",
       "Analyze cues: what could the data mean?",
@@ -227,7 +227,7 @@
      "heading": "How does the Nurse Licensure Compact work?",
      "keyIdea": "One multistate license lets you practice in all compact states, but only if you legally live in a compact state.",
      "source": "Legal Issues slide 15 (client-location rule added for the NCLEX)",
-     "body": "<p>The <b>Nurse Licensure Compact (NLC)</b> is an agreement among member states. It uses a <b>mutual recognition model</b>. Each member state honors a multistate license issued by another member state.</p><p>With one multistate license, you may practice in other NLC states. That includes being there in person or giving care by telehealth, such as a phone or video visit.</p><p>There is one key rule. You must legally reside in an NLC state to hold a compact license. Your license comes from your primary state of residence. If you move to another compact state, you apply for a license there.</p><p>Where is care given? Where the client is located. So you follow the practice laws of the client’s state.</p>",
+     "body": "<p>The <b>Nurse Licensure Compact (NLC)</b> is an agreement among member states. It uses a <b>mutual recognition model</b>. Each member state honors a multistate license issued by another member state.</p><p>With one multistate license, you may practice in other NLC states. That includes being there in person or giving care by telehealth, such as a phone or video visit.</p><p>There is one key rule. You must legally reside in an NLC state to hold a compact license. Your license comes from your primary state of residence. If you move to another compact state, you apply for a license there within 60 days.</p><p>Where is care given? Where the client is located. So you follow the practice laws of the client’s state.</p>",
      "bullets": [
       "One multistate license, issued by your home state.",
       "Practice in other compact states, in person or by telehealth.",
@@ -546,7 +546,8 @@
       "It is written ahead of time, while the person has capacity.",
       "It guides care only when the person cannot decide or speak.",
       "The two main types are a living will and a durable power of attorney for health care.",
-      "A person may have one type, both, or neither."
+      "A person may have one type, both, or neither.",
+      "A dementia diagnosis alone does not stop a person from making one. What matters is whether the person understands the choice now."
      ],
      "analogy": "An advance directive is like a letter the client writes to the care team in advance. It is opened only if the client cannot speak for themselves.",
      "check": {
@@ -627,7 +628,8 @@
       "Hire or discharge health care providers.",
       "Approve comfort measures and pain control.",
       "Access medical records.",
-      "Carry out other health care wishes expressed by the client."
+      "Carry out other health care wishes expressed by the client.",
+      "If the client’s capacity comes back, the client decides again. The proxy steps back."
      ],
      "example": "Mr. Lee has advanced lung disease and is now unresponsive. His wife is his named proxy. His living will refuses long-term ventilation. She tells the team, “He told me he never wanted a machine to breathe for him.” She consents to comfort care and strong pain control. This is her job: voicing his wishes.",
      "check": {
@@ -682,7 +684,11 @@
      "check": {
       "q": "A client with a DNR order has new chest pain. Should the nurse still assess and treat it?",
       "a": "Yes. DNR means no CPR if the heart or breathing stops. It does not mean no care. Assess, notify, and treat per orders and the client’s wishes."
-     }
+     },
+     "bullets": [
+      "A do-not-intubate (DNI) order is separate from a DNR. DNR covers a stopped heart or breathing. If a client still has a pulse and may need a breathing tube, check for a DNI order and clarify with the provider.",
+      "No order in hand? Start or continue CPR, and tell the provider at once what the family or paper says."
+     ]
     },
     {
      "heading": "Clients can change their minds",
@@ -731,7 +737,8 @@
       "Then adult children.",
       "Then parents.",
       "Then adult siblings.",
-      "Then other close relatives or friends, as state law allows."
+      "Then other close relatives or friends, as state law allows.",
+      "North Carolina: after a guardian, a named agent, and a spouse, most of the available parents and adult children decide together. Adult siblings come next."
      ],
      "check": {
       "q": "An unconscious client has no proxy. His adult son and his sister disagree about surgery. Who usually decides under a typical hierarchy?",

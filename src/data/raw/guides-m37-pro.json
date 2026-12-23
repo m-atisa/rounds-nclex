@@ -297,7 +297,11 @@
      "check": {
       "q": "A client with rheumatoid arthritis walks well with a cane but cannot button her blouse or open jars. Who should she see?",
       "a": "Occupational therapy, for adaptive devices and daily-task training. PT is for walking, which she already manages."
-     }
+     },
+     "bullets": [
+      "Owning a problem does not mean waiting. If a mask leaks and oxygen falls, reseat it and assess the client yourself while someone calls the respiratory therapist.",
+      "Herbs and supplements can interact with drugs. Ginkgo may raise bleeding risk with warfarin. Ask the pharmacist and provider before the client starts one."
+     ]
     },
     {
      "heading": "Table 37.1 in full: what each member does",
@@ -400,7 +404,11 @@
       "<b>Right circumstance:</b> the client is stable and predictable.",
       "<b>Right person:</b> the worker is competent and allowed by policy.",
       "<b>Right directions:</b> what, when, and what to report.",
-      "<b>Right supervision:</b> check the result and reassess the client yourself."
+      "<b>Right supervision:</b> check the result and reassess the client yourself.",
+      "When an aide reports a change, thank them and go assess the client yourself first. Then call the provider or the expert.",
+      "A new symptom makes a client unstable, even if the task is routine. Example: lip tingling after thyroid surgery may mean low calcium.",
+      "If an aide has never done a task, do it yourself now and arrange training before you delegate it.",
+      "The first 15 minutes of a blood transfusion stay with the RN."
      ],
      "example": "A client 4 days after a below-knee amputation needs a scheduled dressing change: that fits the LPN. A new admission needing assessment stays with the RN.",
      "check": {
@@ -498,7 +506,8 @@
       "Skilled nursing, rehab, and long-term care: clients who need care from many disciplines. Team: nursing; medical staff (physician, NP, specialist); physical, occupational, speech-language, and respiratory therapy; social services; and mental health or psychiatric services.",
       "Schools: children with disabilities, medically fragile children, or children with acute or chronic conditions. Team: nurses, teachers, school administrators, counselors, mental health specialists, PTs, OTs, SLPs, and physicians.",
       "ACT (Assertive Community Treatment): people with serious mental illness, such as schizophrenia or bipolar disorder, so they function well at home and in the community. Team: psychiatrists, psychologists, social workers, pharmacists, APRNs, employment counselors, and peer support specialists.",
-      "PACE (Programs of All-Inclusive Care for the Elderly): older adults in the community. Services: medical care, respite (caregiver relief), transportation, and mental health care. Team: physicians, nurses, therapists, social workers, and mental health professionals."
+      "PACE (Programs of All-Inclusive Care for the Elderly): older adults in the community. Services: medical care, respite (caregiver relief), transportation, and mental health care. Team: physicians, nurses, therapists, social workers, and mental health professionals.",
+      "The plan for heart failure is working when weight falls, the lungs clear, and the client can name low-sodium foods."
      ],
      "check": {
       "q": "A 34-year-old with schizophrenia keeps stopping his medicine. An 82-year-old wants to stay home, but her caregiver needs relief. Which program fits each?",
@@ -876,7 +885,7 @@
      "heading": "Call-out, checkback, and safe handoffs",
      "keyIdea": "Call-out tells the whole team at once; checkback confirms one exact message; handoffs need a set structure.",
      "source": "Module 37 study guide, p. 2 (glossary: handoff, call-out, checkback) and p. 9 (TeamSTEPPS box: I PASS THE BATON)",
-     "body": "<p>In an emergency, everyone needs key facts at once. A <b>call-out</b> says a critical value aloud to the whole team at the same time. Then everyone can plan the next step together.</p><p>A <b>checkback</b> closes the loop on one message. The receiver repeats it, and the sender confirms. Use it for critical information, especially medication orders. Do not save it for when you are unsure.</p><p>A <b>handoff</b> is the transfer and acceptance of responsibility for a client from one nurse or provider to another (The Joint Commission, 2017). Shift change and transfers are examples. Handoffs are risky, and QSEN asks nurses to accept that. Tools like SBAR and I PASS THE BATON give a set order, so safety items are not skipped.</p>",
+     "body": "<p>In an emergency, everyone needs key facts at once. A <b>call-out</b> says a critical value aloud to the whole team at the same time. Then everyone can plan the next step together.</p><p>A <b>checkback</b> closes the loop on one message. The receiver repeats it, and the sender confirms. Use it for critical information, especially medication orders. That means every verbal or phone order and every critical result. Do not save it for when you are unsure.</p><p>A <b>handoff</b> is the transfer and acceptance of responsibility for a client from one nurse or provider to another (The Joint Commission, 2017). Shift change and transfers are examples. Handoffs are risky, and QSEN asks nurses to accept that. Tools like SBAR and I PASS THE BATON give a set order, so safety items are not skipped.</p>",
      "table": {
       "caption": "I PASS THE BATON",
       "headers": [
@@ -946,7 +955,12 @@
       "q": "In handoff, which belongs under Safety issues: a latex allergy, high fall risk, or 15 years of hypertension?",
       "a": "The allergy and fall risk. Long-term hypertension is Background."
      },
-     "example": "Call-out (course example): At the bedside of a client with chest pain, the physician asks, “Blood pressure?” The nurse answers, “86 over 60,” so the whole team hears it at once. Checkback (course example): The physician says, “Atropine 0.5 mg IV push.” The nurse repeats, “Atropine 0.5 mg IV push.” The physician confirms, “You are right, atropine 0.5 mg push.” The loop is now closed."
+     "example": "Call-out (course example): At the bedside of a client with chest pain, the physician asks, “Blood pressure?” The nurse answers, “86 over 60,” so the whole team hears it at once. Checkback (course example): The physician says, “Atropine 0.5 mg IV push.” The nurse repeats, “Atropine 0.5 mg IV push.” The physician confirms, “You are right, atropine 0.5 mg push.” The loop is now closed.",
+     "bullets": [
+      "Closed-loop task in an emergency: name one person, give the task, and ask them to tell you when it is done.",
+      "Critical result with no owner at handoff? Act on it first. A low potassium with digoxin or a diuretic can cause dangerous rhythms. Check rhythm and symptoms, then notify the provider now.",
+      "At bedside handoff, compare each high-alert drip with the order together. If the pump and the report differ, check the order before changing the rate."
+     ]
     },
     {
      "heading": "How do you speak up when ignored?",
@@ -964,7 +978,11 @@
      "check": {
       "q": "The consent says left knee, but the right knee is prepped. The nurse has said so twice. The surgeon says, “We don’t have time.” What now?",
       "a": "Stop the procedure by calling a time-out, a pause to verify the procedure. Escalate right away to the charge nurse or perioperative supervisor."
-     }
+     },
+     "bullets": [
+      "Client getting worse and meeting rapid response criteria? Activate the team right away. You do not need the provider’s permission.",
+      "Students can speak up too. Name what you saw and offer the fix: “The tip touched the sheet. Can we open a new kit?”"
+     ]
     },
     {
      "heading": "What blocks teamwork, and what fixes it?",
@@ -1003,7 +1021,8 @@
      "bullets": [
       "Invite families to bedside rounds and ask which goals matter most.",
       "Pause during rounds to answer their questions.",
-      "Signs a program works: fewer handoff errors, more staff who feel safe to speak up, and steady read-back of orders."
+      "Signs a program works: fewer handoff errors, more staff who feel safe to speak up, and steady read-back of orders.",
+      "If a client or family member questions a drug, stop. Recheck the order, the drug, and the identifiers before giving it."
      ],
      "check": {
       "q": "At rounds, the pharmacist raises a possible interaction between a new antibiotic and warfarin. How should the decision be made?",
@@ -1179,7 +1198,8 @@
       "Your course guide calls the BATON “S” step “Safety issues”; some TeamSTEPPS materials say “Safety concerns.” Same content.",
       "Chain-of-command steps and rapid response were added as expected next steps.",
       "The 89.9% physician speaking time comes from one pediatric ICU study. It shows a trend, not a rule.",
-      "Your course guide lists “THE — Background” as one BATON step. TeamSTEPPS treats “THE” as a linking word and “B” as Background. The content is the same."
+      "Your course guide lists “THE — Background” as one BATON step. TeamSTEPPS treats “THE” as a linking word and “B” as Background. The content is the same.",
+      "The course checkback example uses atropine 0.5 mg. Current adult bradycardia care uses 1 mg per dose (AHA). Use the example only to learn checkback."
      ]
     }
    ],
@@ -1360,7 +1380,8 @@
       "Between nurses and other team members",
       "Within a unit or department",
       "Across a whole organization",
-      "Between an organization and the community"
+      "Between an organization and the community",
+      "Torn between helping the team and being too tired to work safely? Client safety decides. Tell the supervisor you are too fatigued and decline the extra hours."
      ]
     },
     {
@@ -1529,7 +1550,11 @@
      "check": {
       "q": "After a charge nurse helps two nurses settle a dispute, which statement shows collaboration worked: “We each gave up something” or “We built a plan we both support and will check it Friday”?",
       "a": "The second. Collaboration fully meets both people’s needs. “Each gave up something” is compromise."
-     }
+     },
+     "bullets": [
+      "During an emergency, the team leader decides who does what right now. Save the talk about roles until the client is safe.",
+      "When a client refuses care, find the reason first. If it is pain, treat it, then let the client choose the time."
+     ]
     },
     {
      "heading": "What are incivility and bullying?",
@@ -1540,7 +1565,8 @@
       "<b>Incivility:</b> rude, discourteous, or disrespectful speech or behavior at work. It breaks norms of mutual respect and harms team communication and client safety. Examples: eye-rolling, sarcasm, public criticism.",
       "<b>Verbal abuse:</b> words, tone, or manner that humiliate, degrade, or intimidate a person, or attack their dignity.",
       "<b>Horizontal violence</b> (also called lateral violence): hostile, aggressive, harmful behavior by a nurse or group of nurses toward a peer of equal standing. It is the old “nurses eat their young.”",
-      "<b>Workplace bullying:</b> <em>repeated</em>, health-harming mistreatment of one or more people by one or more others. It includes verbal abuse, offensive conduct, intimidation, or sabotage that gets in the way of work, such as withholding report details."
+      "<b>Workplace bullying:</b> <em>repeated</em>, health-harming mistreatment of one or more people by one or more others. It includes verbal abuse, offensive conduct, intimidation, or sabotage that gets in the way of work, such as withholding report details.",
+      "Overt bullying is open: name-calling, belittling, cliques, or open gossip. Covert bullying is hidden: failing to help on purpose, unfair or divisive assignments, or unspoken hostility."
      ],
      "table": {
       "headers": [

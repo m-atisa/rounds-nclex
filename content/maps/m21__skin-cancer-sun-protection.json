@@ -1,0 +1,90 @@
+{
+ "center": "Skin cancer and sun protection",
+ "note": "UV light damages skin cells over years; most skin cancer can be prevented or found early.",
+ "branches": [
+  {
+   "title": "Who is at risk",
+   "link": "is more likely with",
+   "kind": "cause",
+   "points": [
+    "Sunburns, tanning beds, and years of outdoor work",
+    "Fair skin, many moles, parent with melanoma, older age",
+    "Every skin tone can get it; darker skin is diagnosed later",
+    "Doxycycline and griseofulvin make skin burn faster"
+   ]
+  },
+  {
+   "title": "Three cancers",
+   "link": "has three types",
+   "kind": "concept",
+   "points": [
+    "Basal cell: pearly bump, most common, rarely spreads",
+    "Squamous cell: rough, scaly, crusted, can spread",
+    "Melanoma: changing dark spot, most serious, spreads early",
+    "Actinic keratosis: scaly pink patch, precancer"
+   ]
+  },
+  {
+   "title": "ABCDE of moles",
+   "link": "is spotted with",
+   "kind": "sign",
+   "points": [
+    "Asymmetry, ragged Border, mixed Color",
+    "Diameter over 6 mm, about a pencil eraser",
+    "Evolving matters most, at any size",
+    "Itching, crusting, or bleeding counts as change"
+   ]
+  },
+  {
+   "title": "Find it early",
+   "link": "is caught by",
+   "kind": "test",
+   "points": [
+    "Monthly head-to-toe self-exam with mirrors or a partner",
+    "Include scalp, palms, soles, between toes, and nails",
+    "Report new spots and sores that do not heal",
+    "High risk: add a yearly provider exam"
+   ]
+  },
+  {
+   "title": "Protect the skin",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Broad-spectrum SPF 30 or higher, cloudy days too",
+    "Reapply every 2 hours and after swimming or sweating",
+    "Hat, long sleeves, shade 10 a.m. to 4 p.m.",
+    "Under 6 months: shade and clothing first; no tanning beds"
+   ]
+  },
+  {
+   "title": "After a biopsy",
+   "link": "is confirmed by biopsy",
+   "kind": "action",
+   "points": [
+    "Keep the site clean and covered",
+    "Bleeding: press firmly about 10 minutes, then call",
+    "Report redness, swelling, or drainage",
+    "Keep using sunscreen whatever the result"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "UV damage adds up, so protection helps at every age"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "label": "A changing mole may be melanoma"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "A suspicious spot leads to a biopsy"
+  }
+ ],
+ "nclex": "Any changing mole needs a prompt check, even a tiny one. Most common is basal cell; most serious is melanoma."
+}

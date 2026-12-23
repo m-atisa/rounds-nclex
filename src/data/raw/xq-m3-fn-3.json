@@ -132,7 +132,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Stay, keep them seated, and call for help.",
+    "May cause faintness; call light in reach"
+   ]
   },
   {
    "id": "m3-cc-005",
@@ -163,7 +167,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Stop for blisters, numbness, mottling, or more pain.",
+    "The RN assesses first, teaches, and evaluates the response."
+   ]
   },
   {
    "id": "m3-cc-006",
@@ -291,9 +299,13 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Awake in bed for about 20 minutes? Get up, do something calm in dim light, and go back when sleepy.",
+    "Use the bed only for sleep and sex."
+   ]
   },
   {
    "id": "m3-cc-010",
@@ -355,7 +367,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -494,7 +506,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "lower the bed, put the call light in reach, and tell the client to call before getting up",
+    "sleep medicines raise the risk of falls and delirium"
+   ]
   },
   {
    "id": "m3-cc-016",
@@ -592,7 +608,11 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Check the room and equipment first. Then ask short yes-or-no questions",
+    "Watch for a nod, a hand squeeze, or a blink."
+   ]
   },
   {
    "id": "m3-cc-019",
@@ -951,7 +971,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -1023,7 +1043,13 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-care|Collaborative therapies: teach and watch for harm"
+   ],
+   "hl": [
+    "Let the client rest 5 minutes, recheck, then notify the provider if it stays high."
+   ]
   },
   {
    "id": "m3-cc-032",
@@ -1052,7 +1078,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -1227,7 +1253,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "guide": [
+    "comfort-care|Teaching sleep hygiene (Box 3.1)",
+    "comfort-care|Worked case: Ms. Daves at the orthopedic clinic"
+   ],
+   "hl": [
+    "Keep regular bed and wake times. Avoid daytime naps.",
+    "For fatigue, teach sleep hygiene, pacing, and daylight exposure during the day."
+   ]
   },
   {
    "id": "m3-cc-038",
@@ -1256,7 +1290,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "bestAnswer": true
   },
@@ -1361,7 +1395,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-care|Worked case, part 2: fibromyalgia and discharge teaching",
+    "comfort-alterations|Emotional, spiritual, and social alterations"
+   ],
+   "hl": [
+    "Ask directly about suicide before other care.",
+    "ask directly about suicide"
+   ]
   },
   {
    "id": "m3-cc-042",
@@ -1392,7 +1434,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "comfort-care|Worked case, part 2: fibromyalgia and discharge teaching"
+   ],
+   "hl": [
+    "Judge the plan by function: hours of sleep, work, and self-care."
+   ]
   }
  ]
 }

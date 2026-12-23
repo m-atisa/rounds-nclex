@@ -1,0 +1,100 @@
+[
+ {
+  "lesson": "m16/cardiac-output",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Bleeding you can see:</b> press firmly on the site first, then call for help. Stopping the loss protects preload. Watch for a fast pulse and a narrowing pulse pressure.",
+   "section": "What is preload?"
+  },
+  "why": "Item 055 needs direct pressure first; it was only in tips."
+ },
+ {
+  "id": "m16-x1-055",
+  "set": {
+   "guide": [
+    "cardiac-output|What is preload?",
+    "cardiac-output|How does heart rate change cardiac output?"
+   ],
+   "hl": [
+    "press firmly on the site first, then call for help.",
+    "This is why a bleeding client becomes tachycardic."
+   ]
+  },
+  "why": "Guide opened heart-rate control; the deciding rule is stop the bleeding."
+ },
+ {
+  "id": "m16-x1-050",
+  "set": {
+   "guide": [
+    "cardiac-output|How do you judge cardiac output at the bedside?",
+    "cardiac-output|Worked case: low urine after surgery"
+   ],
+   "hl": [
+    "Kidneys: urine output 30 mL/hr or more in adults.",
+    "Three organ systems point to low CO.",
+    "then report to the provider now."
+   ]
+  },
+  "why": "Adds the worked case that shows this exact pattern."
+ },
+ {
+  "id": "nur111-final-276",
+  "set": {
+   "guide": [
+    "cardiac-output|What is afterload?"
+   ],
+   "hl": [
+    "Afterload is the force the ventricles must overcome to push blood out.",
+    "As workload rises, the heart uses more oxygen."
+   ]
+  },
+  "why": "Highlight missed the oxygen-use line that decides the key."
+ },
+ {
+  "id": "m16-x1-059",
+  "set": {
+   "guide": [
+    "cardiac-output|How does heart rate change cardiac output?"
+   ],
+   "hl": [
+    "Follow any hold parameters on the order.",
+    "Do not change the dose on your own."
+   ]
+  },
+  "why": "Old highlight showed \"Hold the dose\", the opposite of the key."
+ },
+ {
+  "lesson": "m16/cardiac-output",
+  "find": "Follow any hold parameters on the order.",
+  "replace": "Follow any hold parameters on the order. If the rate and BP are above the limits and the client feels well, give the dose.",
+  "why": "Item 059 tests giving when parameters are met."
+ },
+ {
+  "id": "m16-x1-061",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One cause-and-effect link taught directly."
+ },
+ {
+  "id": "m16-x1-065",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Classifies factors with one rule."
+ },
+ {
+  "id": "m16-x1-068",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls and applies one taught mechanism."
+ },
+ {
+  "id": "m16c-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Classifies situations with one rule."
+ }
+]

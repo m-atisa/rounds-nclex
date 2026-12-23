@@ -9,6 +9,7 @@ import { CaseLayout } from '../components/question/Exhibit';
 import { QuestionBody, QuestionMeta } from '../components/question/QuestionView';
 import { Feedback } from '../components/question/Support';
 import { TopicsToWork } from '../components/TopicsToWork';
+import { useGuidePanel } from '../lib/guide';
 import { lessonHref } from '../lib/links';
 import { Bar, CountUp, Modal, Ring, celebrate, stagger } from '../components/ui';
 import { groupStats, statusOf, type Dimension, type GroupStat, type PerfRecord } from '../lib/analytics';
@@ -22,6 +23,8 @@ interface Row extends PerfRecord {
   i: number;
   item: SessionItem;
   answered: boolean;
+  /** Practice: the answer was revealed instead of answered. Listed for review, never scored. */
+  revealed: boolean;
 }
 
 const MASTERY_META: Record<Mastery, { label: string; color: string; desc: string }> = {
@@ -53,6 +56,7 @@ export function buildRows(session: Session): Row[] {
         q,
         item,
         answered,
+        revealed: !!item.revealed,
         score: answered ? sc.score : 0,
         correct,
         ms: item.ms,
@@ -62,7 +66,7 @@ export function buildRows(session: Session): Row[] {
     .filter((r): r is Row => r !== null);
 }
 
-type ReviewFilter = 'missed' | 'shaky' | 'all';
+type ReviewFilter = 'missed' | 'shaky' | 'revealed' | 'all';
 
 export function Results() {
   const { id = '' } = useParams();
@@ -70,12 +74,14 @@ export function Results() {
   const startSession = useProgress((s) => s.startSession);
   const attempts = useProgress((s) => s.attempts);
   const navigate = useNavigate();
-  const rows = useMemo(() => (session ? buildRows(session) : []), [session]);
+  const allRows = useMemo(() => (session ? buildRows(session) : []), [session]);
+  const rows = useMemo(() => allRows.filter((r) => !r.revealed), [allRows]);
+  const revealed = allRows.filter((r) => r.revealed);
   const [dim, setDim] = useState<Dimension>('type');
   const [open, setOpen] = useState<{ list: Row[]; i: number } | null>(null);
   const missedRows = rows.filter((r) => isMiss(r.mastery));
   const fragile = rows.filter((r) => r.mastery === 'fragile');
-  const [filter, setFilter] = useState<ReviewFilter>(() => (missedRows.length ? 'missed' : fragile.length ? 'shaky' : 'all'));
+  const [filter, setFilter] = useState<ReviewFilter>(() => (missedRows.length ? 'missed' : fragile.length ? 'shaky' : revealed.length ? 'revealed' : 'all'));
   const weak = useMemo(() => weakTopics(rows), [rows]);
   // Picked once per visit so the count on the button matches the set that starts.
   const retakeSet = useMemo(
@@ -108,12 +114,15 @@ export function Results() {
   const overconfident = rows.filter((r) => !r.correct && r.item.confidence === 'sure').length;
   const weakest = isDosage ? null : weakestArea(rows, scopeModules);
 
-  const shown = filter === 'missed' ? missedRows : filter === 'shaky' ? fragile : rows;
+  const shown = filter === 'missed' ? missedRows : filter === 'shaky' ? fragile : filter === 'revealed' ? revealed : allRows;
 
-  const headline =
-    score >= 0.9 ? 'Outstanding work' : score >= 0.8 ? 'Strong performance' : score >= 0.65 ? 'Solid foundation' : score >= 0.5 ? 'Keep building' : 'Every expert started here';
-  const sub =
-    score >= 0.8
+  const nothingScored = rows.length === 0;
+  const headline = nothingScored
+    ? 'You read through these answers'
+    : score >= 0.9 ? 'Outstanding work' : score >= 0.8 ? 'Strong performance' : score >= 0.65 ? 'Solid foundation' : score >= 0.5 ? 'Keep building' : 'Every expert started here';
+  const sub = nothingScored
+    ? 'You revealed every answer, so there is nothing to score. Try a set on your own next.'
+    : score >= 0.8
       ? fragile.length
         ? 'You’re thinking like a nurse. Lock it in by clearing the shaky ones below.'
         : 'You’re thinking like a nurse. Keep it going with a new set.'
@@ -159,7 +168,7 @@ export function Results() {
       <motion.section className="card results-hero" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}>
         <Ring value={score} size={170} stroke={9} className="ring-lg" color={score >= 0.8 ? 'var(--good)' : score >= 0.6 ? 'var(--brand)' : 'var(--accent)'}>
           <span>
-            <CountUp to={Math.round(score * 100)} suffix="%" />
+            {nothingScored ? '–' : <CountUp to={Math.round(score * 100)} suffix="%" />}
             <small>score</small>
           </span>
         </Ring>
@@ -167,7 +176,7 @@ export function Results() {
           <span className={cx('mode-tag', session.mode)}>{isExam ? 'Exam report' : 'Practice report'}</span>
           <h1>{headline}</h1>
           <p className="muted">{sub}</p>
-          <div className="stat-row">
+          {!nothingScored && <div className="stat-row">
             <div className="stat">
               <b>
                 {correct}/{rows.length}
@@ -186,11 +195,11 @@ export function Results() {
               <b>{isExam ? rows.filter((r) => r.item.flagged).length : hints}</b>
               <span>{isExam ? 'flagged' : 'hints used'}</span>
             </div>
-          </div>
+          </div>}
         </div>
       </motion.section>
 
-      <section className="section">
+      {!nothingScored && <section className="section">
         <div className="mastery-strip" role="img" aria-label="Mastery breakdown">
           {(Object.keys(counts) as Mastery[])
             .filter((k) => counts[k])
@@ -220,17 +229,17 @@ export function Results() {
             <Icon name="target" width={16} />
             {lucky > 0 && (
               <span>
-                <b>{lucky}</b> correct answer{lucky > 1 ? 's were' : ' was a'} guess{lucky > 1 ? 'es' : ''} — treat {lucky > 1 ? 'them' : 'it'} as not yet learned.{' '}
+                <b>{lucky}</b> correct answer{lucky > 1 ? 's were' : ' was a'} guess{lucky > 1 ? 'es' : ''}. Treat {lucky > 1 ? 'them' : 'it'} as not yet learned.{' '}
               </span>
             )}
             {overconfident > 0 && (
               <span>
-                <b>{overconfident}</b> confident answer{overconfident > 1 ? 's were' : ' was'} wrong — these are misconceptions worth re-reading.
+                <b>{overconfident}</b> confident answer{overconfident > 1 ? 's were' : ' was'} wrong. These are misconceptions worth re-reading.
               </span>
             )}
           </p>
         )}
-      </section>
+      </section>}
 
       <section className="section" id="review">
         <div className="section-head">
@@ -243,9 +252,10 @@ export function Results() {
               [
                 { v: 'missed', label: 'Missed', n: missedRows.length },
                 { v: 'shaky', label: 'Shaky', n: fragile.length },
-                { v: 'all', label: 'All', n: rows.length },
-              ] as const
-            ).map((f) => (
+                { v: 'revealed', label: 'Revealed', n: revealed.length },
+                { v: 'all', label: 'All', n: allRows.length },
+              ] as { v: ReviewFilter; label: string; n: number }[]
+            ).filter((f) => f.v !== 'revealed' || f.n > 0).map((f) => (
               <button key={f.v} type="button" aria-pressed={filter === f.v} onClick={() => setFilter(f.v)}>
                 {filter === f.v && <motion.span layoutId="review-pill" className="seg-pill" />}
                 <span>
@@ -256,6 +266,11 @@ export function Results() {
           </div>
         </div>
         {isExam && <p className="faint small review-note">Exam mode hid the explanations. Open any question to see your answer, the correct answer, and why.</p>}
+        {revealed.length > 0 && (
+          <p className="faint small review-note">
+            You revealed {revealed.length} answer{revealed.length === 1 ? '' : 's'} without answering. {revealed.length === 1 ? 'It isn’t' : 'They aren’t'} counted in your score or progress.
+          </p>
+        )}
         {shown.length ? (
           <div className="stack">
             {shown.map((r, i) => (
@@ -287,7 +302,7 @@ export function Results() {
             <p className="weakest-line">
               <Icon name="target" width={16} />
               <span>
-                {weakest.dim === 'cjmm' ? 'Clinical-judgment step' : 'Question format'} to watch: <b>{weakest.label}</b> — {weakest.mastered + weakest.fragile} of {weakest.n} right.{' '}
+                {weakest.dim === 'cjmm' ? 'Clinical-judgment step' : 'Question format'} to watch: <b>{weakest.label}</b>, {weakest.mastered + weakest.fragile} of {weakest.n} right.{' '}
                 <Link to={`/practice?${weakest.practiceQuery}`}>Practice it</Link>
               </span>
             </p>
@@ -295,7 +310,7 @@ export function Results() {
         </section>
       )}
 
-      <section className="section">
+      {!nothingScored && <section className="section">
         <div className="section-head">
           <div>
             <span className="eyebrow">Try again</span>
@@ -347,11 +362,11 @@ export function Results() {
             </div>
           </div>
         )}
-      </section>
+      </section>}
 
       <details className="more-options section results-more">
         <summary>
-          More detail <span className="faint">— by question format, clinical judgment, skill, topic, and time on each question</span>
+          More detail <span className="faint">By question format, clinical judgment, skill, topic, and time on each question</span>
         </summary>
         <div className="more-body">
           <section>
@@ -429,6 +444,16 @@ function ReviewModal({ open, setOpen }: { open: { list: Row[]; i: number } | nul
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open, go]);
+  // The study guide follows the question being reviewed, and closes with the dialog.
+  const guide = useGuidePanel();
+  const guideOpen = !!guide.q;
+  const openGuide = guide.open;
+  const closeGuide = guide.close;
+  useEffect(() => {
+    if (!r) closeGuide();
+    else if (guideOpen) openGuide(r.q);
+  }, [r, guideOpen, openGuide, closeGuide]);
+  useEffect(() => closeGuide, [closeGuide]);
   const topic = r ? getTopic(r.q.moduleId, r.q.topic) : undefined;
   return (
     <Modal
@@ -453,6 +478,7 @@ function ReviewModal({ open, setOpen }: { open: { list: Row[]; i: number } | nul
               <QuestionBody q={r.q} response={r.item.response} perm={r.item.perm} revealed locked onChange={() => {}} />
               <Feedback
                 q={r.q}
+                revealedOnly={r.revealed}
                 score={r.answered ? scoreResponse(r.q, r.item.response) : { score: 0, correct: false, earned: 0, possible: 1 }}
                 extra={
                   <div className="pace-note">
@@ -460,7 +486,7 @@ function ReviewModal({ open, setOpen }: { open: { list: Row[]; i: number } | nul
                       <Icon name="clock" width={13} /> {fmtDuration(r.ms)}
                     </span>
                     {r.item.confidence && <span className="badge">Confidence: {r.item.confidence}</span>}
-                    {!r.answered && <span className="badge badge-bad">Not answered</span>}
+                    {!r.answered && !r.revealed && <span className="badge badge-bad">Not answered</span>}
                   </div>
                 }
               />
@@ -502,7 +528,8 @@ function AnswerCompare({ r }: { r: Row }) {
   const resp = item.response;
   const pos = (orig: number) => (item.perm.length ? item.perm.indexOf(orig) : orig);
   let text: React.ReactNode = null;
-  if (!r.answered) text = 'You didn’t answer this one. The correct answer is marked below.';
+  if (r.revealed) text = 'The correct answer is marked below.';
+  else if (!r.answered) text = 'You didn’t answer this one. The correct answer is marked below.';
   else if (q.type === 'mcq' && resp.type === 'mcq' && resp.value !== null) {
     text = r.correct ? (
       <>
@@ -536,15 +563,15 @@ function AnswerCompare({ r }: { r: Row }) {
       </>
     );
   } else text = r.correct ? 'You got this one fully right.' : 'Your answer is marked below: green is correct, red is wrong.';
-  const cls = r.mastery === 'mastered' ? 'good' : r.mastery === 'fragile' ? 'part' : 'bad';
+  const cls = r.revealed ? 'seen' : r.mastery === 'mastered' ? 'good' : r.mastery === 'fragile' ? 'part' : 'bad';
   return (
     <p className={cx('answer-compare', cls)}>
       <span className={cx('review-dot', cls)}>
-        <Icon name={r.correct ? 'check' : r.score > 0 ? 'minus' : 'x'} />
+        <Icon name={r.revealed ? 'eye' : r.correct ? 'check' : r.score > 0 ? 'minus' : 'x'} />
       </span>
       <span>
         <b className="answer-verdict">
-          {MASTERY_META[r.mastery].label}
+          {r.revealed ? 'You revealed this answer' : MASTERY_META[r.mastery].label}
           {r.mastery === 'missed' && r.score > 0 ? ', partial credit' : ''}.
         </b>{' '}
         {text}
@@ -628,11 +655,11 @@ function PaceChart({ rows, onPick }: { rows: Row[]; onPick: (r: Row) => void }) 
 }
 
 function ReviewItem({ r, onOpen, reasons }: { r: Row; onOpen: () => void; reasons?: string[] }) {
-  const cls = r.mastery === 'mastered' ? 'good' : r.mastery === 'fragile' ? 'part' : 'bad';
+  const cls = r.revealed ? 'seen' : r.mastery === 'mastered' ? 'good' : r.mastery === 'fragile' ? 'part' : 'bad';
   return (
     <button className="review-item" onClick={onOpen}>
       <span className={cx('review-dot', cls)}>
-        <Icon name={r.correct ? 'check' : r.score > 0 ? 'minus' : 'x'} />
+        <Icon name={r.revealed ? 'eye' : r.correct ? 'check' : r.score > 0 ? 'minus' : 'x'} />
       </span>
       <div style={{ minWidth: 0, flex: 1 }}>
         <p>

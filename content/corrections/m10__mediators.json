@@ -1,0 +1,232 @@
+[
+ {
+  "lesson": "m10/mediators",
+  "find": "So NSAIDs can harm both. Teach clients to take them with food.",
+  "replace": "So NSAIDs can harm both. Teach clients to take them with food. Food protects the stomach, not the kidneys. The risk of a bleed climbs when a client takes two of these drugs together, such as ibuprofen with aspirin, naproxen, or prednisone.",
+  "why": "Items x2-008 and x2-025 need these facts."
+ },
+ {
+  "id": "m10-x2-001",
+  "set": {
+   "guide": [
+    "mediators|When do mediators go overboard?",
+    "mediators|What do histamine and heparin do?"
+   ],
+   "hl": [
+    "With any skin reaction, check airway and breathing first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-005",
+  "set": {
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "Antihistamines block only one mediator and act too slowly. Less itching does not mean the reaction is controlled.",
+    "immediate epinephrine"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-006",
+  "set": {
+   "guide": [
+    "mediators|When do mediators go overboard?",
+    "anaphylaxis|What if it happens outside the hospital?"
+   ],
+   "hl": [
+    "immediate epinephrine, plus calling EMS if outside a hospital.",
+    "swelling, wheezing, trouble breathing."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-002",
+  "set": {
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "A sudden, body-wide release is anaphylaxis.",
+    "Airway muscle tightens, causing wheezing. It can kill within minutes."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-003",
+  "set": {
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Prostaglandins also protect the stomach lining and support kidney blood flow.",
+    "Report black stools or vomiting blood."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-008",
+  "set": {
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Falling urine output or rising creatinine means hold and report.",
+    "Food protects the stomach, not the kidneys."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-025",
+  "set": {
+   "guide": [
+    "mediators|What do prostaglandins do?",
+    "mediators|Common traps"
+   ],
+   "hl": [
+    "when a client takes two of these drugs together, such as ibuprofen with aspirin, naproxen, or prednisone."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-026",
+  "set": {
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "A sudden, body-wide release is anaphylaxis.",
+    "swelling, wheezing, trouble breathing.",
+    "low blood pressure, abnormal rhythm, dizziness, shock."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-023",
+  "set": {
+   "guide": [
+    "mediators|When do mediators go overboard?"
+   ],
+   "hl": [
+    "Vessels dilate everywhere, so blood pressure drops. Vessels leak everywhere, so lips, tongue, and throat swell. Airway muscle tightens, causing wheezing."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-028",
+  "set": {
+   "guide": [
+    "mediators|What do histamine and heparin do?"
+   ],
+   "hl": [
+    "They relieve itching and hives. Judge them by itching and hives."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-019",
+  "set": {
+   "guide": [
+    "mediators|Common traps",
+    "mediators|Which mediator causes what I see?"
+   ],
+   "hl": [
+    "NSAIDs lower prostaglandins (pain, fever, swelling). Antihistamines block histamine (itch, hives)."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-013",
+  "set": {
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Judge ibuprofen by pain, swelling, and fever."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-020",
+  "set": {
+   "guide": [
+    "mediators|Common traps",
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Both ease pain and fever. Only NSAIDs reduce swelling."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-022",
+  "set": {
+   "guide": [
+    "mediators|What do prostaglandins do?"
+   ],
+   "hl": [
+    "Teach clients to take them with food.",
+    "Report black stools or vomiting blood.",
+    "They do not kill germs or block histamine."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m10-x2-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one drug to one mediator."
+ },
+ {
+  "id": "m10-x2-023",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to taught effects."
+ },
+ {
+  "id": "m10-x2-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught table."
+ },
+ {
+  "id": "m10-x2-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught screening line."
+ },
+ {
+  "id": "m10-x2-003",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One side effect and one rule."
+ },
+ {
+  "id": "m10-x2-008",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One side effect and one rule."
+ }
+]

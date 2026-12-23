@@ -203,7 +203,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "prioritizing-care|The urgency factor: four levels"
+   ],
+   "hl": [
+    "It rises when the client’s condition changes, when health declines, and when the problem is complex."
+   ]
   },
   {
    "id": "m36-pc-007",
@@ -462,7 +468,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prioritizing-care|Weighing ethics, safety, and resources",
+    "prioritizing-care|Common traps on prioritizing questions"
+   ],
+   "hl": [
+    "A life-threatening problem comes before a psychosocial one."
+   ]
   },
   {
    "id": "m36-pc-015",
@@ -561,7 +574,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
    "hint": "Find the options that save time by creating a new risk."
   },
@@ -1177,7 +1190,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prioritizing-care|Worked case: ranking clients A to D"
+   ],
+   "hl": [
+    "D’s mean arterial pressure is about 60, which points to shock, often from bleeding.",
+    "check pulse, mental status, dressing, and drains. Call rapid response, keep the client flat, and give fluids as ordered."
+   ]
   },
   {
    "id": "m36-pc-037",
@@ -1246,7 +1266,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "prioritizing-care|Worked case: ranking clients A to D",
+    "prioritizing-care|High, medium, and low priority"
+   ],
+   "hl": [
+    "Rising pain or numbness can mean compartment syndrome.",
+    "Do neurovascular checks now and call the provider."
+   ]
   },
   {
    "id": "m36-pc-039",

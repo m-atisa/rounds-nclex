@@ -1,0 +1,108 @@
+[
+ {
+  "lesson": "m9/antimicrobials-nonbacterial",
+  "find": "For shingles, start within 72 hours of the rash.",
+  "replace": "For shingles, start within 72 hours of the rash. Until every blister has crusted, the client can give chickenpox to newborns, pregnant people without immunity, and people with weak immune systems, so avoid those visits.",
+  "why": "Q003 option tests contagion; not taught"
+ },
+ {
+  "lesson": "m9/antimicrobials-nonbacterial",
+  "find": "Avoid when kidney function is poor, because",
+  "replace": "Avoid when kidney function is poor (creatinine clearance under 30 mL/min), because",
+  "why": "Q029 gives a creatinine clearance"
+ },
+ {
+  "lesson": "m9/antimicrobials-nonbacterial",
+  "find": "Can cause anxiety, nightmares, and dizziness; avoid with seizures or psychiatric illness.",
+  "replace": "Start at least 2 weeks before travel and continue 4 weeks after. Can cause anxiety, nightmares, and dizziness, so report these; avoid with seizures or psychiatric illness.",
+  "why": "Q040 needs timing"
+ },
+ {
+  "lesson": "m9/antimicrobials-nonbacterial",
+  "append": {
+   "section": "Antimalarials: prevent, screen G6PD, watch the heart",
+   "field": "bullets",
+   "value": "<b>Fever after travel:</b> get care the same day, even if every pill was taken. No drug prevents malaria completely."
+  },
+  "why": "Q040 option"
+ },
+ {
+  "lesson": "m9/antimicrobials-nonbacterial",
+  "find": "azoles can prolong the QT interval. Check the ECG and potassium.",
+  "replace": "azoles can prolong the QT interval. Check the ECG and potassium. A QTc over 500 ms with palpitations can become torsades, so see that client first.",
+  "why": "Q025 depends on this"
+ },
+ {
+  "id": "m9-amx-003",
+  "set": {
+   "guide": [
+    "antimicrobials-nonbacterial|Herpes antivirals: suppress outbreaks, never cure"
+   ],
+   "hl": [
+    "For shingles, start within 72 hours of the rash.",
+    "Until every blister has crusted, the client can give chickenpox"
+   ]
+  },
+  "why": "deciding lines"
+ },
+ {
+  "id": "m9-amx-017",
+  "set": {
+   "guide": [
+    "antimicrobials-nonbacterial|Interferons: flu-like illness and mood changes"
+   ],
+   "hl": [
+    "Ask about mood at every visit, and teach the family to report changes."
+   ]
+  },
+  "why": "HL missed the mood line"
+ },
+ {
+  "id": "m9-amx-024",
+  "set": {
+   "guide": [
+    "antimicrobials-nonbacterial|Azoles and echinocandins: oral and IV options"
+   ],
+   "hl": [
+    "blurred vision, color changes, sun sensitivity, and hallucinations. No driving at night."
+   ]
+  },
+  "why": "HL missed voriconazole line"
+ },
+ {
+  "id": "m9-amx-025",
+  "set": {
+   "guide": [
+    "antimicrobials-nonbacterial|Azoles and echinocandins: oral and IV options"
+   ],
+   "hl": [
+    "A QTc over 500 ms with palpitations can become torsades, so see that client first."
+   ]
+  },
+  "why": "HL missed QT line"
+ },
+ {
+  "id": "m9-amx-029",
+  "set": {
+   "guide": [
+    "antimicrobials-nonbacterial|Urinary antiseptics: nitrofurantoin and its cousins"
+   ],
+   "hl": [
+    "Avoid when kidney function is poor (creatinine clearance under 30 mL/min)"
+   ]
+  },
+  "why": "HL missed kidney line"
+ },
+ {
+  "id": "m9-amx-038",
+  "set": {
+   "guide": [
+    "antimicrobials-nonbacterial|Anthelmintics: treat the worm and the household"
+   ],
+   "hl": [
+    "Albendazole can harm a fetus, so rule out pregnancy first."
+   ]
+  },
+  "why": "HL missed pregnancy line"
+ }
+]

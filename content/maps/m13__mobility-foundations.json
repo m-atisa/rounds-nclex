@@ -1,0 +1,90 @@
+{
+ "center": "Normal mobility and safe movement",
+ "note": "If the client cannot help, choose equipment plus enough staff.",
+ "branches": [
+  {
+   "title": "Three systems move us",
+   "link": "depends on",
+   "kind": "concept",
+   "points": [
+    "Nerves fire, muscles pull, bones and joints move",
+    "Blood brings oxygen and calcium",
+    "Ligament: bone to bone (sprain)",
+    "Tendon: muscle to bone (strain)"
+   ]
+  },
+  {
+   "title": "Look and measure",
+   "link": "is assessed by",
+   "kind": "test",
+   "points": [
+    "Watch the client walk in first",
+    "Head to toe, proximal to distal, compare sides",
+    "ROM: stop at resistance or pain",
+    "Strength 0–5; grade 3 beats gravity only"
+   ]
+  },
+  {
+   "title": "Fall risk",
+   "link": "is screened with",
+   "kind": "sign",
+   "points": [
+    "TUG 12 seconds or more: at risk",
+    "Morse 45 or more: often high risk",
+    "Shuffling, past fall, sedative, confusion",
+    "Dizzy when dangling: lie back down, check BP"
+   ]
+  },
+  {
+   "title": "Safe handling",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Over about 35 lb of client weight: use equipment",
+    "Cannot bear weight: full-body lift, two staff",
+    "Some weight, follows directions: sit-to-stand lift",
+    "Falling client: ease down, guard the head"
+   ]
+  },
+  {
+   "title": "Stay strong",
+   "link": "is kept by teaching",
+   "kind": "teach",
+   "points": [
+    "150 minutes a week plus strength twice",
+    "Calcium 1,000–1,200 mg with vitamin D",
+    "Lose weight to spare the knees",
+    "Folic acid 400 mcg before pregnancy"
+   ]
+  },
+  {
+   "title": "5 Ps: report now",
+   "link": "is threatened by",
+   "kind": "danger",
+   "points": [
+    "Pain, pulses, pallor, paresthesia, paralysis",
+    "Pain out of proportion: compartment syndrome",
+    "Lost pulse is a late sign",
+    "New one-sided weakness"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 5,
+   "label": "comparing sides shows a new nerve or blood flow problem"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "risk level decides the help and device"
+  },
+  {
+   "from": 4,
+   "to": 0,
+   "label": "loading keeps bone and muscle working"
+  }
+ ],
+ "nclex": "Make the client safe first, assess next, and never wait for a missing pulse to report."
+}

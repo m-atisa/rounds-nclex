@@ -65,10 +65,10 @@
    "optionRationales": [
     "Correct. Anuria is less than 100 mL of urine per day.",
     "Correct. Oliguria is scant output: less than 400 mL per day (or less than 30 mL/hr).",
-    "Large volumes of urine describe polyuria. Polydipsia is extreme thirst, which often goes along with polyuria.",
+    "Incorrect. Large volumes of urine describe polyuria. Polydipsia is extreme thirst, which often goes along with polyuria.",
     "Correct. Nocturia means voiding at night.",
-    "A sudden, strong desire to void is urgency. Dysuria is painful or difficult voiding.",
-    "Burning pain with voiding fits dysuria. Hesitancy is difficulty or delay in starting the urine stream."
+    "Incorrect. A sudden, strong desire to void is urgency. Dysuria is painful or difficult voiding.",
+    "Incorrect. Burning pain with voiding fits dysuria. Hesitancy is difficulty or delay in starting the urine stream."
    ],
    "rationale": "Accurate terms keep the care team working from the same picture. Anuria (<100 mL/day) and oliguria (<400 mL/day or <30 mL/hr) describe how much urine is produced. Nocturia, urgency, dysuria, and hesitancy describe problems with how urine is eliminated. Polyuria is excess urine and polydipsia is excess thirst. They often occur together, but they are not the same thing.",
    "takeaway": "Anuria <100 mL/day; oliguria <400 mL/day or <30 mL/hr; polyuria = too much urine, polydipsia = too much thirst.",
@@ -138,7 +138,16 @@
    "takeaway": "Oliguria plus rising BUN and creatinine means notify the provider. Rule out a blocked catheter first, then report.",
    "hintContent": "Combine the oliguria definition, the weight-based expected output, and the normal ranges for BUN and creatinine.",
    "hintStrategy": "Ask whether the data show a real problem. Then ask what has already been done and which remaining action is safe and within nursing scope.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-physiology-alterations|Worked case: low output the day after surgery",
+    "urinary-physiology-alterations|How much urine is enough?"
+   ],
+   "hl": [
+    "Rule out a blocked catheter first, then report low output with rising kidney labs to the provider.",
+    "The client is below it.",
+    "Low output with rising kidney labs may signal kidney injury."
+   ]
   },
   {
    "id": "m5q-005",
@@ -169,10 +178,10 @@
    ],
    "optionRationales": [
     "Correct. Surgical procedures and anesthesia affect urinary elimination and can interfere with the urge to void.",
-    "Adequate fluid intake spaced through the day supports normal urinary elimination.",
+    "Incorrect. Adequate fluid intake spaced through the day supports normal urinary elimination.",
     "Correct. Psychosocial factors such as lack of privacy and embarrassment can make a client delay or be unable to void.",
     "Correct. Medications affect urinary elimination. A loop diuretic increases urine production.",
-    "Regular activity supports muscle tone and is not a risk factor.",
+    "Incorrect. Regular activity supports muscle tone and is not a risk factor.",
     "Correct. Parkinson disease is a pathologic condition that is a nonmodifiable risk factor for altered urinary elimination."
    ],
    "rationale": "Urinary elimination is affected by fluid and food intake, muscle tone, psychosocial factors, pathologic conditions, surgical and diagnostic procedures, and medications. Anesthesia, embarrassment about privacy, a diuretic, and Parkinson disease each fit one of these categories. Adequate fluids and regular activity are protective, not risks.",
@@ -220,7 +229,7 @@
     "urinary-lifespan"
    ],
    "ref": "Module 5 · Elimination · Urinary Elimination: Physiology & Alterations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
@@ -243,8 +252,8 @@
     "Correct. Prostate enlargement in men is listed among age-related changes, which are nonmodifiable.",
     "Correct. A family history of incontinence cannot be changed.",
     "Correct. Parkinson disease is a nonmodifiable risk factor for altered urinary elimination.",
-    "Obesity is a modifiable risk factor. Reaching a healthy weight lowers pressure on the bladder.",
-    "Caffeine is a bladder irritant the client can reduce, so it is modifiable.",
+    "Incorrect. Obesity is a modifiable risk factor. Reaching a healthy weight lowers pressure on the bladder.",
+    "Incorrect. Caffeine is a bladder irritant the client can reduce, so it is modifiable.",
     "Correct. Decreased bladder capacity occurs with aging in both men and women and cannot be changed."
    ],
    "rationale": "Nonmodifiable factors are those the client cannot change: aging and its changes (prostate enlargement in men, weakened pelvic support in women, decreased bladder capacity in both), neurologic disease such as Parkinson or Alzheimer disease, disability, and family history. Weight and bladder irritants such as caffeine are modifiable, and these are where teaching can make a difference.",
@@ -282,10 +291,10 @@
    "optionRationales": [
     "Correct. Urinary elimination rids the body of excess fluid and electrolytes.",
     "Correct. The urinary process maintains the ion concentrations needed for nerve and muscle function, bone strength, and cell regeneration.",
-    "Unused portions of solid ingested material are removed through bowel elimination, not urinary elimination.",
+    "Incorrect. Unused portions of solid ingested material are removed through bowel elimination, not urinary elimination.",
     "Correct. Urinary elimination supports homeostatic regulation of blood pressure so oxygen and nutrients circulate.",
     "Correct. Urinary elimination controls blood concentration and composition by removing solute waste from the blood.",
-    "Forming stool happens in the intestines as part of bowel elimination."
+    "Incorrect. Forming stool happens in the intestines as part of bowel elimination."
    ],
    "rationale": "Elimination is shared between two systems. The kidneys remove solute waste and excess liquid from the blood, keep ion levels right for nerves, muscles, and bones, and help regulate blood pressure. The intestines remove the unused solid portion of food. A client with nonfunctioning kidneys loses the urinary functions but not the bowel ones.",
    "takeaway": "Kidneys: blood composition, fluid and electrolytes, ions, blood pressure. Intestines: solid waste.",
@@ -317,7 +326,7 @@
     "Incorrect. Encouraging fluids after the test is appropriate later, so this is the right action at the wrong time.",
     "Incorrect. NPO teaching is part of normal preparation, but it does not prevent an allergic reaction or a metformin complication, which must be addressed first."
    ],
-   "rationale": "An IVP uses contrast. The nurse checks for iodine or shellfish allergies, and clients with diabetes must stop metformin before the procedure. This client has both risk factors, and the test is tomorrow, so the provider must be told before the test can proceed safely. Teaching and post-procedure care matter, but they come after preventing an allergic reaction and a medication complication.",
+   "rationale": "An IVP uses contrast. The nurse checks for iodine or shellfish allergies and for metformin, which may need to be held around the test. Whether it is held depends on kidney function and the provider's order. This client has both risk factors, and the test is tomorrow, so the provider must be told first. Teaching and post-procedure care matter, but they come after preventing an allergic reaction and a medication complication.",
    "takeaway": "Before contrast tests such as an IVP: check iodine or shellfish allergy and metformin use, and report both before the procedure.",
    "hintContent": "Recall the two safety checks the slides list for an IVP and connect them to this client's history.",
    "hintStrategy": "Find the options that prevent harm before the procedure. Teaching and post-procedure care come after safety.",
@@ -385,7 +394,15 @@
    "takeaway": "Kidney biopsy = bleeding risk. A rising heart rate after biopsy needs assessment first.",
    "hintContent": "Recall the main complication of each procedure listed and which cue signals that complication.",
    "hintStrategy": "Separate expected post-procedure findings from early signs of a complication, and choose the client whose problem threatens physical stability.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "The kidney is full of blood vessels. That is why bleeding is the big worry after a biopsy.",
+    "Pulse up and BP down is the body losing blood."
+   ],
+   "guide": [
+    "urinary-assessment-diagnostics|What about KUB, cystoscopy, and kidney biopsy?",
+    "urinary-assessment-diagnostics|How the NCLEX tests this"
+   ]
   },
   {
    "id": "m5q-012",
@@ -414,12 +431,12 @@
     4
    ],
    "optionRationales": [
-    "A BUN of 14 mg/dL is within the normal range of 8–20 mg/dL.",
+    "Incorrect. A BUN of 14 mg/dL is within the normal range of 8–20 mg/dL.",
     "Correct. A creatinine above 1.2 mg/dL is elevated, which suggests renal disease.",
     "Correct. A specific gravity above 1.030 means concentrated urine. With dry mucous membranes, this points to dehydration.",
-    "A GFR of 98 mL/min is within the normal range of 90–110 mL/min.",
+    "Incorrect. A GFR of 98 mL/min is within the normal range of 90–110 mL/min.",
     "Correct. A BUN above 20 mg/dL and a creatinine above 1.2 mg/dL both rise in renal disease. Seeing them together makes the concern stronger.",
-    "A creatinine of 0.8 mg/dL is within the normal range of 0.5–1.2 mg/dL."
+    "Incorrect. A creatinine of 0.8 mg/dL is within the normal range of 0.5–1.2 mg/dL."
    ],
    "rationale": "Normal values: BUN 8–20 mg/dL, creatinine 0.5–1.2 mg/dL, GFR 90–110 mL/min, and specific gravity 1.005–1.030. BUN and creatinine rise when the kidneys fail to clear waste, and a high specific gravity reflects dehydration. Comparing each value with its range, and with the client's other cues, identifies which results need reporting.",
    "takeaway": "BUN 8–20, creatinine 0.5–1.2, GFR 90–110, specific gravity 1.005–1.030 (high with dehydration).",
@@ -433,7 +450,7 @@
    "topic": "urinary-assessment-diagnostics",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Urinary Assessment, Diagnostic Tests & Labs",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -454,7 +471,15 @@
    "rationale": "A creatinine clearance test compares the creatinine in the blood with the creatinine the kidneys cleared into the urine over 24 hours. The specimen must contain exactly the urine made during those 24 hours. That means discarding the first void, saving every void after it, keeping the specimen cold, and adding the final void at the end time. Saving the first void adds urine made before the test began.",
    "takeaway": "24-hour urine: discard the first void, save everything after it, add the final void, and keep it cold.",
    "hintContent": "Think about what a 24-hour creatinine clearance test compares, and why the specimen must contain only urine made during the test period.",
-   "hintStrategy": "'Needs further teaching' means looking for the incorrect statement. Check each step against the goal of collecting exactly 24 hours of urine."
+   "hintStrategy": "'Needs further teaching' means looking for the incorrect statement. Check each step against the goal of collecting exactly 24 hours of urine.",
+   "hl": [
+    "Have the client void and discard that first urine. Note the time. The test starts now.",
+    "Keep it on ice or refrigerated.",
+    "If any void is thrown away, restart the collection and tell the lab."
+   ],
+   "guide": [
+    "urinary-assessment-diagnostics|How does a creatinine clearance test work?"
+   ]
   },
   {
    "id": "m5q-014",
@@ -465,7 +490,7 @@
     "urinary-physiology-alterations"
    ],
    "ref": "Module 5 · Elimination · Urinary Assessment, Diagnostic Tests & Labs",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -520,9 +545,9 @@
     "Correct. The interview includes the voiding pattern and any changes.",
     "Correct. Medications are a factor that influences urinary elimination, and diuretics increase urine volume.",
     "Correct. The physical exam includes the urethral meatus and the soft tissues of the genital and perianal areas, which can break down with leakage.",
-    "Carotid bruits relate to circulation, not urinary elimination.",
+    "Incorrect. Carotid bruits relate to circulation, not urinary elimination.",
     "Correct. Examining the abdomen can reveal a distended bladder, which can cause overflow leakage.",
-    "Arm reflexes are not part of a focused urinary assessment."
+    "Incorrect. Arm reflexes are not part of a focused urinary assessment."
    ],
    "rationale": "A focused urinary assessment combines an interview (voiding pattern, description of urine, problems, and influencing factors such as medications) with a physical exam of the abdomen, genital and perianal tissues, urethral meatus, urine, and fluid volume status. Bladder distention is especially important because a full bladder can overflow and leak. Carotid and arm reflex checks belong to other body systems.",
    "takeaway": "Urinary assessment: interview (pattern, urine, factors) plus exam (abdomen, genitalia and perianal skin, meatus, fluid status).",
@@ -627,7 +652,17 @@
    "takeaway": "Low output plus specific gravity above 1.030 plus an empty bladder suggests a fluid deficit, not retention.",
    "hintContent": "Combine the I&O totals, the weight-based output formula, specific gravity, heart rate, and the bladder scan result.",
    "hintStrategy": "Calculate the hourly urine output, then use the bladder scan to decide whether the kidneys are making too little urine or the bladder is holding it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-assessment-diagnostics|What do the kidney labs tell you?",
+    "urinary-assessment-diagnostics|Common traps: look-alikes to tell apart",
+    "urinary-physiology-alterations|How much urine is enough?"
+   ],
+   "hl": [
+    "Up with dehydration (concentrated urine).",
+    "Low output with high specific gravity and an empty bladder: fluid deficit.",
+    "Multiply by 0.5 to get the minimum mL per hour."
+   ]
   },
   {
    "id": "m5q-019",
@@ -638,7 +673,7 @@
     "urinary-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Urinary Interventions, Medications & Dialysis",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -656,10 +691,10 @@
    ],
    "optionRationales": [
     "Correct. Oxybutynin is an anticholinergic, which should be avoided in clients with glaucoma.",
-    "Frequency is one of the problems this drug is meant to reduce. It is the reason for the prescription, not a reason to hold it.",
+    "Incorrect. Frequency is one of the problems this drug is meant to reduce. It is the reason for the prescription, not a reason to hold it.",
     "Correct. Anticholinergics reduce bladder contractions. A bladder that is already retaining 500 mL after voiding could retain even more, so the provider needs to know.",
-    "Nighttime voiding is part of the urge incontinence picture the medication is treating.",
-    "Leaking after a strong urge is the urge incontinence the drug is prescribed to treat."
+    "Incorrect. Nighttime voiding is part of the urge incontinence picture the medication is treating.",
+    "Incorrect. Leaking after a strong urge is the urge incontinence the drug is prescribed to treat."
    ],
    "rationale": "Anticholinergic drugs such as oxybutynin reduce urinary frequency and treat incontinence by calming bladder contractions. The slides note significant side effects and say to avoid them in glaucoma. A large post-void residual means the bladder is already not emptying, and a drug that relaxes the bladder could make retention worse. Symptoms of urge incontinence are the reason to give it.",
    "takeaway": "Oxybutynin (anticholinergic): reduces frequency and incontinence. Avoid in glaucoma, and watch for retention.",
@@ -694,11 +729,14 @@
     "Incorrect. Reddish-orange urine is the expected effect of phenazopyridine (Pyridium), not bethanechol.",
     "Incorrect. Less burning would reflect a urinary analgesic, which treats pain rather than retention."
    ],
-   "rationale": "Cholinergic medications such as bethanechol stimulate the bladder to contract and promote urination, so effectiveness shows up as better emptying: a good voided volume and a small post-void residual. The nurse also monitors for elevated liver and pancreatic enzyme levels. Fewer voids, discolored urine, and pain relief are the effects of other drug classes.",
+   "rationale": "Cholinergic medications such as bethanechol stimulate the bladder to contract and promote urination. Effectiveness shows up as better emptying: a good voided volume and a small post-void residual. Fewer voids, discolored urine, and pain relief are the effects of other drug classes.",
    "takeaway": "Bethanechol (cholinergic) promotes urination. Success is good voiding with a low residual.",
    "hintContent": "Contrast cholinergic and anticholinergic effects on the bladder, and link each urinary drug class to its expected effect.",
    "hintStrategy": "Name the drug's purpose (it treats retention), then choose the finding that shows that problem is resolving.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Success is good voiding with a low residual."
+   ]
   },
   {
    "id": "m5q-021",
@@ -740,7 +778,7 @@
     "urinary-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Urinary Interventions, Medications & Dialysis",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
@@ -761,10 +799,10 @@
    "optionRationales": [
     "Correct. Spironolactone is potassium-sparing, and most salt substitutes contain potassium, so the combination can raise potassium too high.",
     "Correct. Loop diuretics such as furosemide require monitoring of BUN, creatinine, potassium, and sodium.",
-    "Spironolactone keeps potassium in the body. Adding potassium from a salt substitute is the danger the slides warn against.",
+    "Incorrect. Spironolactone keeps potassium in the body. Adding potassium from a salt substitute is the danger the slides warn against.",
     "Correct. Thiazide diuretics such as HCTZ require the same monitoring of BUN, creatinine, potassium, and sodium.",
-    "Furosemide changes fluid and electrolyte balance, which is why labs are monitored.",
-    "Potassium replacement for a diuretic is ordered by the provider based on lab results. Clients should not start using a salt substitute on their own."
+    "Incorrect. Furosemide changes fluid and electrolyte balance, which is why labs are monitored.",
+    "Incorrect. Potassium replacement for a diuretic is ordered by the provider based on lab results. Clients should not start using a salt substitute on their own."
    ],
    "rationale": "All three diuretic types change fluid and electrolyte balance, so BUN, creatinine, potassium, and sodium are monitored for each. The key difference is that spironolactone is potassium-sparing. Clients taking it must avoid salt substitutes, which are potassium-based. Clients should not change their potassium intake on their own. Lab results guide any change.",
    "takeaway": "Lasix, HCTZ, Aldactone: monitor BUN, creatinine, K⁺, and Na⁺. Aldactone spares K⁺, so no salt substitutes.",
@@ -812,7 +850,7 @@
     "urinary-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Urinary Interventions, Medications & Dialysis",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -866,10 +904,10 @@
    "optionRationales": [
     "Correct. A home health nurse is one of the referrals the slides list for continuing care after discharge.",
     "Correct. A medical supply company provides the catheter supplies the client will need at home.",
-    "Teaching should happen before discharge, so the caregiver is prepared and problems are prevented.",
+    "Incorrect. Teaching should happen before discharge, so the caregiver is prepared and problems are prevented.",
     "Correct. An occupational therapist can help the client adapt daily activities, including toileting.",
     "Correct. Family members and caregivers should be included in collaborative care.",
-    "A respiratory therapist is not the right discipline for urinary catheter teaching."
+    "Incorrect. A respiratory therapist is not the right discipline for urinary catheter teaching."
    ],
    "rationale": "Collaborative care for urinary problems often includes referrals before or after discharge: a wound and ostomy nurse, an occupational therapist, a home health nurse, and a medical supply company. Family members and caregivers are included. This collaboration matters most when the client goes home or to long-term care. Teaching is done ahead of time, not after a problem happens.",
    "takeaway": "Discharge for urinary problems: home health, OT, wound and ostomy nurse, medical supplies, and teach the caregiver early.",
@@ -978,7 +1016,7 @@
    "topic": "urinary-lifespan",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
@@ -1001,9 +1039,9 @@
     "Correct. Newborn urine may be cloudy.",
     "Correct. Most children develop urinary control between 2 and 5 years, and daytime control normally comes before nighttime control.",
     "Correct. School-age children urinate six to eight times a day.",
-    "Daytime (diurnal) enuresis in a school-age child may be pathologic and needs follow-up.",
+    "Incorrect. Daytime (diurnal) enuresis in a school-age child may be pathologic and needs follow-up.",
     "Correct. Nighttime bedwetting is common in deep sleepers and is not considered a problem until after 7 years of age.",
-    "Urine in early infancy should be straw-colored. Persistently dark urine suggests the infant may not be getting enough fluid."
+    "Incorrect. Urine in early infancy should be straw-colored. Persistently dark urine suggests the infant may not be getting enough fluid."
    ],
    "rationale": "Normal urinary patterns change with age. Newborn urine may be cloudy, and in early infancy it is straw-colored. Toddlers and preschoolers gain daytime control before nighttime control. School-age children void six to eight times a day, and nocturnal enuresis is not a problem until after age 7. Diurnal enuresis in a school-age child, or dark urine in an infant, needs follow-up.",
    "takeaway": "Day control before night control. Bedwetting is OK until age 7, but daytime wetting in school-age children may be pathologic.",
@@ -1052,7 +1090,7 @@
     "urinary-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -1118,7 +1156,7 @@
     "bowel-interventions-prevention"
    ],
    "ref": "Module 5 · Elimination · Urinary Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
@@ -1141,8 +1179,8 @@
     "Correct. Older kidneys excrete more fluid at night, so increased urine may interrupt sleep.",
     "Correct. Reduced blood flow and a decreased ability to concentrate urine make it more dilute.",
     "Correct. A more fibrous bladder leads to an increase in residual urine.",
-    "Urinary incontinence is never considered normal and often signals another medical problem.",
-    "Sudden, painful inability to void is acute retention, a medical emergency and not a normal change.",
+    "Incorrect. Urinary incontinence is never considered normal and often signals another medical problem.",
+    "Incorrect. Sudden, painful inability to void is acute retention, a medical emergency and not a normal change.",
     "Correct. A more fibrous bladder has decreased capacity."
    ],
    "rationale": "Aging reduces blood flow to the kidneys, so urine becomes more dilute, and more fluid is excreted at night. The bladder becomes more fibrous, with decreased capacity and more residual urine. Incontinence and painful acute retention are never normal, even in older adults. They need follow-up because they often signal another medical problem.",
@@ -1164,7 +1202,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "stem": "An 84-year-old client taking hydrochlorothiazide (HCTZ) for hypertension is newly confused. The client has dry mucous membranes, has been voiding large amounts of pale urine at night, and reports drinking little \"so I don't have to get up.\" Urine specific gravity is 1.032. Which problem should the nurse address first?",
+   "stem": "An 84-year-old client taking hydrochlorothiazide (HCTZ) for hypertension is newly confused. The client has dry mucous membranes, has been getting up several times a night to void, and reports drinking little \"so I don't have to get up.\" Urine specific gravity is 1.032. Which problem should the nurse address first?",
    "options": [
     "Fluid volume deficit related to diuretic use and aging kidneys",
     "Acute confusion related to a possible urinary tract infection",
@@ -1182,7 +1220,16 @@
    "takeaway": "Older adult plus diuretic plus limited fluids leads to dehydration. A specific gravity above 1.030 supports it.",
    "hintContent": "Connect age-related changes in urine concentration, diuretic effects, fluid intake, and specific gravity.",
    "hintStrategy": "Cluster the cues. Choose the problem that explains the most findings, including the new confusion.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-lifespan|Worked case: the older adult on a diuretic",
+    "urinary-lifespan|How can you protect older adults' urinary health?"
+   ],
+   "hl": [
+    "dehydration and hyponatremia are causing the confusion until proven otherwise.",
+    "aging kidneys lose water and sodium easily. The thiazide adds to both.",
+    "the specific gravity is 1.032. You suspect dehydration."
+   ]
   },
   {
    "id": "m5q-035",
@@ -1278,9 +1325,9 @@
     "Correct. Diarrhea comes with cramps and more frequent bowel sounds because peristalsis is increased.",
     "Correct. Frequent liquid stool irritates the skin and creates a risk for skin breakdown.",
     "Correct. Diarrhea causes fluid and electrolyte losses, which show up as signs of dehydration.",
-    "Hard, dry stools describe constipation.",
-    "With diarrhea, the urge is difficult or impossible to control.",
-    "Increased motility produces more frequent bowel sounds, not fewer."
+    "Incorrect. Hard, dry stools describe constipation.",
+    "Incorrect. With diarrhea, the urge is difficult or impossible to control.",
+    "Incorrect. Increased motility produces more frequent bowel sounds, not fewer."
    ],
    "rationale": "Diarrhea is the passage of liquid feces with increased frequency. Faster peristalsis causes cramps, more frequent bowel sounds, and an urge that is hard to control. The main risks are fluid and electrolyte losses and perianal skin breakdown, so the nurse monitors hydration and skin.",
    "takeaway": "Diarrhea: more frequent bowel sounds, a hard-to-control urge, fluid and electrolyte loss, and skin breakdown.",
@@ -1317,9 +1364,9 @@
     "Correct. Normal feces are brown.",
     "Correct. Normal feces are soft but formed.",
     "Correct. Seeds, meat fiber, and fat may be present in small amounts in normal stool.",
-    "Hard, dry stools suggest constipation.",
-    "Blood is an abnormal constituent that needs follow-up.",
-    "Watery, unformed stool describes diarrhea."
+    "Incorrect. Hard, dry stools suggest constipation.",
+    "Incorrect. Blood is an abnormal constituent that needs follow-up.",
+    "Incorrect. Watery, unformed stool describes diarrhea."
    ],
    "rationale": "Normal feces are about 75% water and 25% solid material (bile, intestinal secretions, shed cells, bacteria, and minerals). They are brown and soft but formed, and they depend on normal fluid intake. Small amounts of seeds, meat fiber, or fat can be normal. Hard pellets, watery stool, and blood are not.",
    "takeaway": "Normal stool: brown, soft, formed, about 75% water. Small amounts of seeds or fiber are OK. Blood is not.",
@@ -1334,7 +1381,7 @@
     "bowel-lifespan"
    ],
    "ref": "Module 5 · Elimination · Bowel Elimination: Physiology & Alterations",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -1355,8 +1402,8 @@
     "Correct. Adhesions physically block or kink the bowel, which makes them a mechanical cause.",
     "Correct. A hernia is a physical blockage and a mechanical cause.",
     "Correct. Intussusception, in which the bowel telescopes into itself, is mechanical and is the most common cause of intestinal obstruction in children under 3.",
-    "When the intestinal muscles fail to propel contents after surgery, the obstruction is functional, not mechanical.",
-    "Paralytic ileus from drugs is a functional obstruction. Nothing is physically blocking the bowel. Peristalsis has stopped."
+    "Incorrect. When the intestinal muscles fail to propel contents after surgery, the obstruction is functional, not mechanical.",
+    "Incorrect. Paralytic ileus from drugs is a functional obstruction. Nothing is physically blocking the bowel. Peristalsis has stopped."
    ],
    "rationale": "A mechanical obstruction is a physical blockage, from adhesions, hernias, intussusception, volvulus, or tumors. A functional obstruction is a failure of peristalsis to push contents forward, as in paralytic ileus, where the intestinal muscles stop moving after surgery or drugs. Both risk bowel necrosis and perforation, but the cause is different.",
    "takeaway": "Mechanical = something blocks the bowel. Functional = the bowel stops moving (paralytic ileus).",
@@ -1425,8 +1472,8 @@
     "Correct. Both lead to swallowed air, a cause of flatulence.",
     "Correct. Abdominal surgery is a cause of flatulence because it slows bowel activity.",
     "Correct. Certain foods are a cause of flatulence through bacterial action in the bowel.",
-    "Activity helps move gas through the bowel. It does not cause flatulence.",
-    "Adequate fluid supports normal bowel elimination and is not a cause of gas."
+    "Incorrect. Activity helps move gas through the bowel. It does not cause flatulence.",
+    "Incorrect. Adequate fluid supports normal bowel elimination and is not a cause of gas."
    ],
    "rationale": "Flatulence is excessive gas in the intestines or colon. Causes include bacterial action on chyme, swallowed air, gas diffusing from the bloodstream, certain foods, and abdominal surgery. Walking and adequate fluids support bowel function rather than causing gas.",
    "takeaway": "Gas causes: bacteria acting on chyme, swallowed air, blood diffusion, foods, abdominal surgery.",
@@ -1540,7 +1587,7 @@
     "bowel-physiology-alterations"
    ],
    "ref": "Module 5 · Elimination · Bowel Assessment, Ostomies & Diagnostic Tests",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
@@ -1559,9 +1606,9 @@
    "optionRationales": [
     "Correct. A healthy stoma is moist and pink to red, which shows good blood supply.",
     "Correct. An ileostomy diverts stool from the small intestine before the colon absorbs water, so output is liquid to mushy.",
-    "Formed stool comes from a stoma farther along the colon, where water has been absorbed, not from an ileostomy.",
-    "A dusky or black stoma suggests poor blood supply and must be reported.",
-    "Red, weeping skin around the stoma is breakdown, often from contact with output, and needs ostomy care."
+    "Incorrect. Formed stool comes from a stoma farther along the colon, where water has been absorbed, not from an ileostomy.",
+    "Incorrect. A dusky or black stoma suggests poor blood supply and must be reported.",
+    "Incorrect. Red, weeping skin around the stoma is breakdown, often from contact with output, and needs ostomy care."
    ],
    "rationale": "Assessing an ostomy (ileostomy or colostomy) is part of the bowel assessment. Because the colon absorbs water, output becomes more formed the farther along the bowel the stoma is placed. An ileostomy, from the small intestine, produces liquid to mushy output and carries more risk of fluid loss. A healthy stoma is moist and pink to red. A dark stoma or broken-down skin around it is not expected.",
    "takeaway": "Ileostomy: liquid output and a moist pink-red stoma. A dark stoma or weeping skin is not expected.",
@@ -1599,7 +1646,16 @@
    "takeaway": "After colonoscopy: cramping and gas are expected. A rigid, painful abdomen with fever suggests perforation, so report it.",
    "hintContent": "Recall what colonoscopy involves and which findings signal bowel perforation.",
    "hintStrategy": "Eliminate expected recovery findings and choose the one that matches a life-threatening complication.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-assessment-diagnostics|Scope and x-ray tests: before and after",
+    "bowel-assessment-diagnostics|Common traps"
+   ],
+   "hl": [
+    "After a biopsy, a small amount of blood with the first stool is expected.",
+    "Report severe pain, a distended or rigid belly, fever, or heavy bleeding.",
+    "Gas and cramps are expected. Severe pain, a rigid belly, or fever is not."
+   ]
   },
   {
    "id": "m5q-047",
@@ -1662,14 +1718,23 @@
     "Correct. Iron is a medication known to contribute to constipation.",
     "Correct. Ongoing laxative use inhibits the natural bowel reflexes and can cause constipation rather than relieve it.",
     "Correct. Defecation habits matter, and ignoring or delaying the urge lets more water be absorbed from the stool, making it harder.",
-    "Adequate fluid is protective.",
-    "Regular activity supports bowel motility.",
-    "Fiber from whole grains and fruit is protective."
+    "Incorrect. Adequate fluid is protective.",
+    "Incorrect. Regular activity supports bowel motility.",
+    "Incorrect. Fiber from whole grains and fruit is protective."
    ],
    "rationale": "The bowel history covers the defecation pattern, use of elimination aids, diet, fluid, exercise, medications, and stress. Iron, chronic laxative use, and ignoring the urge each contribute to constipation. Fluid, activity, and fiber are protective, so they are not contributing cues.",
    "takeaway": "Constipation cues: medications (such as iron), chronic laxatives, and ignoring the urge. Fluid, fiber, and exercise protect.",
    "hintContent": "Recall the components of a bowel history and which habits help or hurt bowel elimination.",
-   "hintStrategy": "Sort each statement into 'risk' or 'protective' for constipation."
+   "hintStrategy": "Sort each statement into 'risk' or 'protective' for constipation.",
+   "guide": [
+    "bowel-assessment-diagnostics|What do you ask in a bowel history?",
+    "bowel-physiology-alterations|What changes a person's bowel habits?"
+   ],
+   "hl": [
+    "Daily laxatives can weaken the bowel's own reflexes.",
+    "Ignoring the urge lets stool dry out.",
+    "Opioids and iron constipate."
+   ]
   },
   {
    "id": "m5q-049",
@@ -1734,11 +1799,11 @@
    ],
    "optionRationales": [
     "Correct. Maintaining a healthy weight is a preventive lifestyle habit.",
-    "Prevention includes avoiding the use of pelvic floor muscles to force urine flow.",
+    "Incorrect. Prevention includes avoiding the use of pelvic floor muscles to force urine flow.",
     "Correct. Good toileting habits include avoiding delayed voiding and defecation.",
-    "Routine laxative use inhibits natural bowel reflexes and can cause constipation.",
+    "Incorrect. Routine laxative use inhibits natural bowel reflexes and can cause constipation.",
     "Correct. Not smoking is on the list of preventive habits.",
-    "Adequate fluid intake is recommended. Limiting fluids concentrates urine and hardens stool."
+    "Incorrect. Adequate fluid intake is recommended. Limiting fluids concentrates urine and hardens stool."
    ],
    "rationale": "Prevention focuses on healthy lifestyle habits: a healthy weight, regular exercise, good toileting habits (not delaying voiding or defecation and not straining to force urine), adequate fluid and fiber, treating constipation or diarrhea as it occurs, not smoking, and avoiding bladder and bowel irritants. Nightly laxatives and fluid limits are common misconceptions that make problems worse.",
    "takeaway": "Prevention: healthy weight, exercise, respond to the urge, fluids and fiber, no smoking, avoid irritants.",
@@ -1810,7 +1875,15 @@
    "takeaway": "Suspected obstruction: no laxatives. Hold the dose and notify the provider.",
    "hintContent": "Connect the signs of bowel obstruction with the contraindication for laxatives.",
    "hintStrategy": "Ask whether the findings fit simple constipation or something more serious, then choose the option that prevents harm.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-interventions-prevention|Bowel medications: when to give, when to hold",
+    "bowel-interventions-prevention|Common traps"
+   ],
+   "hl": [
+    "Never give a laxative when obstruction is suspected",
+    "Hold it and notify the provider. These are signs of possible obstruction. A laxative raises pressure behind the block and the risk of perforation."
+   ]
   },
   {
    "id": "m5q-053",
@@ -1854,7 +1927,7 @@
     "bowel-lifespan"
    ],
    "ref": "Module 5 · Elimination · Bowel Interventions, Prevention & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
@@ -1875,13 +1948,22 @@
     "Correct. Bowel training uses the gastrocolic reflex after meals, which is especially important for older adults.",
     "Correct. Pelvic floor exercises strengthen the muscles that control the anal sphincter.",
     "Correct. Personal hygiene prevents skin breakdown from contact with stool.",
-    "Routine enemas require an order, interfere with natural reflexes, and are not an independent intervention.",
-    "Limiting fluids hardens stool and promotes constipation and impaction."
+    "Incorrect. Routine enemas require an order, interfere with natural reflexes, and are not an independent intervention.",
+    "Incorrect. Limiting fluids hardens stool and promotes constipation and impaction."
    ],
    "rationale": "Independent bowel interventions include encouraging fluid and fiber, teaching about diet, bowel training, pelvic floor exercises, personal hygiene, and ostomy care. Scheduling toileting after meals uses the gastrocolic reflex, which older adults benefit from responding to. Routine enemas and fluid limits interfere with normal bowel function.",
    "takeaway": "Bowel training, Kegels, and hygiene are independent. Use the gastrocolic reflex after meals.",
    "hintContent": "Recall the independent bowel interventions and the role of the gastrocolic reflex in older adults.",
-   "hintStrategy": "Pick the options a nurse can start without an order that support natural bowel control."
+   "hintStrategy": "Pick the options a nurse can start without an order that support natural bowel control.",
+   "guide": [
+    "bowel-interventions-prevention|How does bowel training work?",
+    "bowel-interventions-prevention|Pelvic floor exercises and hygiene"
+   ],
+   "hl": [
+    "ideally after a meal, often breakfast.",
+    "They help both fecal and urinary incontinence.",
+    "Clean the perineal area gently after every stool and pat it dry."
+   ]
   },
   {
    "id": "m5q-055",
@@ -1892,7 +1974,7 @@
     "bowel-lifespan"
    ],
    "ref": "Module 5 · Elimination · Bowel Interventions, Prevention & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
@@ -1913,8 +1995,8 @@
     "Correct. No standard screening procedures currently exist, so the nurse relies on assessment.",
     "Correct. Verbal screening during regular checkups is recommended, especially for older adults.",
     "Correct. Clients may be embarrassed and not volunteer symptoms, so direct questions are needed.",
-    "Urinary incontinence is never considered normal and often indicates another medical problem.",
-    "Urinary retention is never considered normal at any age."
+    "Incorrect. Urinary incontinence is never considered normal and often indicates another medical problem.",
+    "Incorrect. Urinary retention is never considered normal at any age."
    ],
    "rationale": "Because there is no standard screening test, nurses screen verbally at regular checkups, especially for older adults, and ask direct questions, since clients often do not bring elimination problems up on their own. Incontinence and retention are never normal and often point to another medical problem.",
    "takeaway": "No standard screening exists. Ask directly at checkups. Incontinence and retention are never normal.",
@@ -2013,11 +2095,11 @@
    ],
    "optionRationales": [
     "Correct. Elevated progesterone delays gastric emptying and decreases peristalsis, which can cause bloating and constipation.",
-    "Hemorrhoids are associated with late pregnancy.",
+    "Incorrect. Hemorrhoids are associated with late pregnancy.",
     "Correct. Flatulence is common after cesarean birth.",
-    "Bowels are sluggish after giving birth.",
+    "Incorrect. Bowels are sluggish after giving birth.",
     "Correct. Pain may lead to delaying elimination, which allows stool to harden.",
-    "The enlarging uterus aggravates symptoms rather than relieving them."
+    "Incorrect. The enlarging uterus aggravates symptoms rather than relieving them."
    ],
    "rationale": "During pregnancy, elevated progesterone delays gastric emptying and slows peristalsis, causing bloating and constipation, and the enlarging uterus makes this worse. Hemorrhoids appear late in pregnancy. After birth, bowels are sluggish, fear of pain may cause the client to delay elimination, and flatulence is common after cesarean birth.",
    "takeaway": "Pregnancy: progesterone slows the bowel and hemorrhoids come late. Postpartum: sluggish bowels, pain-related delay, gas after cesarean.",
@@ -2066,7 +2148,7 @@
     "bowel-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Bowel Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",

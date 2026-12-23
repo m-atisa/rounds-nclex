@@ -1,0 +1,84 @@
+{
+ "center": "Bedside accountability",
+ "note": "Assess, clarify, speak up, and follow up. The RN keeps the outcome.",
+ "branches": [
+  {
+   "title": "Core duties",
+   "link": "covers",
+   "kind": "concept",
+   "points": [
+    "Wellness, physical comfort, and safety",
+    "Abuse and suicide screening",
+    "Teaching and infection prevention"
+   ]
+  },
+  {
+   "title": "Words and cues differ",
+   "link": "do not accept",
+   "kind": "sign",
+   "points": [
+    "“I’m fine” with shaking or guarding",
+    "Finish the assessment before leaving",
+    "Refusal: explore fears and offer other options"
+   ]
+  },
+  {
+   "title": "Unsafe order",
+   "link": "question an",
+   "kind": "danger",
+   "points": [
+    "Hold it and call the prescriber",
+    "Never change a dose or rate yourself",
+    "Unresolved: charge nurse, supervisor, medical director"
+   ]
+  },
+  {
+   "title": "Delegate or assign",
+   "link": "decide what to",
+   "kind": "action",
+   "points": [
+    "Stable, routine tasks can go",
+    "Keep assessment, first teaching, and evaluation",
+    "Give clear directions, then check results"
+   ]
+  },
+  {
+   "title": "Medicines and errors",
+   "link": "answer for",
+   "kind": "med",
+   "points": [
+    "Dose within the order; reassess at peak",
+    "Error: client first, then provider and event report",
+    "Never mention the report in the chart"
+   ]
+  },
+  {
+   "title": "Must report",
+   "link": "has a duty to",
+   "kind": "action",
+   "points": [
+    "Suspected child or vulnerable adult abuse",
+    "Suspicion is enough; do not investigate",
+    "Gunshot wounds, per state law"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Questioning an order prevents an error"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "The RN still follows up on results"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Private screening finds what to report"
+  }
+ ],
+ "nclex": "Client first. Keep assessment, teaching, evaluation, and unstable clients with the RN. Hold unsafe orders and escalate."
+}

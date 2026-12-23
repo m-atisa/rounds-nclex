@@ -268,7 +268,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Spiritual self-care for nurses"
+   ],
+   "hl": [
+    "If you see these signs in a coworker and clients are safe, talk privately first and ask how they are coping.",
+    "Then offer resources."
+   ]
   },
   {
    "id": "m30-sh-009",
@@ -297,7 +304,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -605,7 +612,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Common traps: look-alikes to tell apart",
+    "spiritual-health|Mindfulness and resilience: tools that protect you"
+   ],
+   "hl": [
+    "Meet physical safety needs first, then spiritual needs",
+    "New chest pain always needs a medical check."
+   ]
   },
   {
    "id": "m30-sh-019",
@@ -772,7 +787,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Spiritual distress: what causes it?"
+   ],
+   "hl": [
+    "A client with dementia may become upset when a familiar practice is lost.",
+    "Stay calm and help find the rosary or prayer book before you think of medicine."
+   ]
   },
   {
    "id": "m30-sh-024",
@@ -901,7 +923,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Recognizing spiritual distress: the cues"
+   ],
+   "hl": [
+    "An AP may tell you what a client said, but the RN does the assessment.",
+    "Ask directly about thoughts of self-harm before you make a chaplain referral."
+   ]
   },
   {
    "id": "m30-sh-028",
@@ -934,7 +963,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Spiritual distress: what causes it?",
+    "spiritual-health|Creating a healthy, healing environment"
+   ],
+   "hl": [
+    "Clients often feel a loss of control and isolation.",
+    "Let the client wash their own face or choose bath time. It restores a sense of control."
+   ]
   },
   {
    "id": "m30-sh-029",
@@ -1004,7 +1041,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Mindfulness and resilience: tools that protect you"
+   ],
+   "hl": [
+    "If a coworker seems impaired, stop them from giving care and notify the supervisor."
+   ]
   },
   {
    "id": "m30-sh-031",
@@ -1033,7 +1076,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1167,7 +1210,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1237,7 +1280,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-health|Recognizing spiritual distress: the cues"
+   ],
+   "hl": [
+    "Report your findings, including fast weight loss or a client who stops taking needed medicine.",
+    "Changes in eating and sleeping patterns."
+   ]
   },
   {
    "id": "m30-sh-038",
@@ -1305,7 +1355,16 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "spiritual-health|Recognizing spiritual distress: the cues",
+    "spiritual-health|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "Hopelessness, withdrawal, and “What’s the point?” can also signal depression or suicide risk.",
+    "Report your findings, including fast weight loss or a client who stops taking needed medicine.",
+    "Meet physical safety needs first, then spiritual needs"
+   ]
   },
   {
    "id": "m30-sh-040",

@@ -501,7 +501,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "teaching-plan|Common traps",
+    "teaching-plan|How do I write a measurable goal?"
+   ],
+   "hl": [
+    "Can explain but cannot open supplies? Adapt equipment or get help.",
+    "the goal may involve a trained caregiver or adapted equipment."
+   ]
   },
   {
    "id": "m41-u6-011",
@@ -534,7 +542,14 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "Before relying on a tool, assess internet, device, language, accessibility, privacy, and confidence.",
+    "Offer print or in-person follow-up when needed."
+   ]
   },
   {
    "id": "m41-u6-012",
@@ -605,7 +620,15 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "lifespan-digital-learning|How do I teach older adults?"
+   ],
+   "hl": [
+    "check what the client can see. Then try aids, good light, and large print.",
+    "Allow enough time to process information, and repeat key points.",
+    "Include the patient in building the plan and setting goals."
+   ]
   },
   {
    "id": "m41-u6-014",
@@ -639,7 +662,15 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-digital-learning|How the NCLEX tests this",
+    "lifespan-digital-learning|How do I teach children?"
+   ],
+   "hl": [
+    "A return demonstration verifies the person who will actually give care.",
+    "A parent watching a demonstration does not prove they can do it."
+   ]
   },
   {
    "id": "m41-u6-015",
@@ -775,7 +806,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance"
   },
   {
@@ -881,7 +912,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "learning-theories|Common traps",
+    "learning-theories|What are teaching and learning?"
+   ],
+   "hl": [
+    "“Brochure given” is teaching. “Client demonstrated correctly” is learning.",
+    "A signed education form does not prove learning either."
+   ]
   },
   {
    "id": "m41-u6-022",
@@ -1020,7 +1059,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "teaching-plan|What do I assess before teaching?"
+   ],
+   "hl": [
+    "prior experience, usual routines, and misbeliefs.",
+    "can they see labels, open containers, coordinate movements, and remember steps?",
+    "native language, education level, and cultural influences.",
+    "home environment, support system, supplies, money, and transportation."
+   ]
   },
   {
    "id": "m41-u6-026",
@@ -1365,7 +1413,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "lifespan-digital-learning|Worked case: a link does not create access",
+    "lifespan-digital-learning|How do I choose usable technology?"
+   ],
+   "hl": [
+    "Assess technology, language, supplies, and who will actually give care.",
+    "Choose a credible resource that matches the real task and supplies."
+   ]
   },
   {
    "id": "m41-u6-036",

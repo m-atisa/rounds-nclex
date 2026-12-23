@@ -1,0 +1,87 @@
+{
+ "center": "Urinary elimination",
+ "note": "How the kidneys make urine, how the bladder empties, and what changes in either one tell you.",
+ "branches": [
+  {
+   "title": "Why kidneys matter",
+   "link": "depends on",
+   "kind": "concept",
+   "points": [
+    "Remove dissolved waste, extra water, and extra electrolytes from the blood.",
+    "Keep potassium, sodium, and calcium safe for the heart and muscles.",
+    "Control blood pressure and help balance calcium and phosphate."
+   ]
+  },
+  {
+   "title": "What changes voiding",
+   "link": "is changed by",
+   "kind": "cause",
+   "points": [
+    "Fluids, caffeine, alcohol, and diuretics raise output.",
+    "Anesthesia, opioids, and anticholinergics can cause retention.",
+    "No privacy or a bedpan can block the stream.",
+    "Enlarged prostate squeezes the urethra."
+   ]
+  },
+  {
+   "title": "How much is enough",
+   "link": "is measured by",
+   "kind": "test",
+   "points": [
+    "Minimum: 0.5 mL per kg per hour. Use the real weight.",
+    "30 mL per hour is only an average.",
+    "Oliguria: under 400 mL a day. Anuria: under 100 mL a day.",
+    "Polyuria: a large total. Frequency: voiding often, normal total."
+   ]
+  },
+  {
+   "title": "Emptying problems",
+   "link": "shows trouble as",
+   "kind": "sign",
+   "points": [
+    "Frequency, urgency, and burning suggest a bladder infection.",
+    "Hesitancy and a weak stream suggest an enlarged prostate.",
+    "Neurogenic bladder: no feeling of fullness, leaks or over-fills."
+   ]
+  },
+  {
+   "title": "Low output: act",
+   "link": "needs action when low",
+   "kind": "action",
+   "points": [
+    "First check the catheter for kinks and loops.",
+    "Then assess weight, BP, pulse, mouth, skin, and edema.",
+    "Low for 2 hours or more: notify the provider.",
+    "Rising creatinine makes it more urgent."
+   ]
+  },
+  {
+   "title": "Report now",
+   "link": "becomes dangerous with",
+   "kind": "danger",
+   "points": [
+    "High potassium in kidney failure can stop the heart.",
+    "Fever with flank pain: the kidney may be infected.",
+    "Thirst, large urine volume, weight loss: dehydration; check glucose."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Failing kidneys hold potassium and water"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Drugs and blocked flow keep urine in the bladder"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "Do the weight math before deciding output is safe"
+  }
+ ],
+ "nclex": "When weight is given, calculate 0.5 mL per kg per hour. For low output with a catheter, check the tubing first, then assess and notify."
+}

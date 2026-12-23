@@ -1,0 +1,90 @@
+{
+ "center": "Body fluids and where they live",
+ "note": "Water with dissolved salts keeps every cell working. Age changes how much there is.",
+ "branches": [
+  {
+   "title": "Jobs of body fluid",
+   "link": "works by",
+   "kind": "concept",
+   "points": [
+    "Cools the body through sweat",
+    "Carries oxygen, food, and wastes",
+    "Keeps cell shape; cushions brain, joints, and fetus",
+    "Fluid gained should equal fluid lost"
+   ]
+  },
+  {
+   "title": "Where fluid sits",
+   "link": "is divided into",
+   "kind": "concept",
+   "points": [
+    "Inside cells: about two-thirds of body water",
+    "Between cells: largest part outside cells; edema collects here",
+    "In vessels: about 5 L of blood",
+    "Special spaces: spinal, lung lining, joint, eye fluid"
+   ]
+  },
+  {
+   "title": "What balance means",
+   "link": "is measured by",
+   "kind": "test",
+   "points": [
+    "Volume: intake and output, weight, assessment",
+    "Concentration: which IV fluid is ordered",
+    "Electrolytes: lab values",
+    "Sodium is mostly outside cells, potassium inside"
+   ]
+  },
+  {
+   "title": "Body water by age",
+   "link": "falls with",
+   "kind": "cause",
+   "points": [
+    "Premature infant 90%, newborn 75%",
+    "Adult 60%, older adult 45 to 50%",
+    "Muscle holds water; fat holds very little",
+    "Smaller reserve means the same loss hurts more"
+   ]
+  },
+  {
+   "title": "Who dries out fastest",
+   "link": "endangers",
+   "kind": "danger",
+   "points": [
+    "Infants: large surface area, immature kidneys, cry for thirst",
+    "Older adults: weak thirst, fewer working kidney units",
+    "Few wet diapers plus sleepiness: seen today",
+    "Fast bleeding drains the vessels first"
+   ]
+  },
+  {
+   "title": "What the nurse does",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Offer fluids on a schedule; do not wait for thirst",
+    "Keep drinks in reach on the stronger side",
+    "Do not trust skin turgor in older adults",
+    "Long time without food or drink: call for fluids"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Age extremes plus an ongoing loss mean highest risk"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Fluid between cells is the first reserve to refill vessels"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "Aides measure and record; the nurse interprets"
+  }
+ ],
+ "nclex": "Pick the client at an extreme of age with an ongoing loss. “Not thirsty” does not mean hydrated."
+}

@@ -1,0 +1,210 @@
+[
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "A steady level takes about four to five half-lives.",
+  "replace": "A steady level takes about four to five half-lives. After the last dose, the drug takes about that long to clear.",
+  "why": "m51-mb-036 asks about clearing, not steady level."
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "For an IV drug, stop the infusion but keep the IV access.",
+  "replace": "For an IV drug, stop the infusion but keep the IV access. Do not flush the old tubing, because it still holds the drug.",
+  "why": "m51-mb-020 tests this."
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "thin skin with a large surface area takes in more of a topical drug.",
+  "replace": "thin skin with a large surface area takes in more of a topical drug. A tight cover, such as plastic pants, raises it more.",
+  "why": "m51-mb-009 tests this."
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "append": {
+   "section": "ADME: how a drug moves through the body",
+   "field": "bullets",
+   "value": "<b>Genes and codeine:</b> some people turn codeine into morphine very fast. A normal dose can slow their breathing. If a relative had this reaction, tell the provider before giving codeine."
+  },
+  "why": "m51-mb-038 tests this."
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "append": {
+   "section": "Drug-drug and drug-food interactions",
+   "field": "bullets",
+   "value": "<b>INR above target:</b> hold the warfarin, check for bleeding, and call the provider."
+  },
+  "why": "m51-mb-026 tests this action."
+ },
+ {
+  "id": "m51-mb-009",
+  "set": {
+   "guide": [
+    "med-safety-basics|Infants and children: immature systems, weight-based doses"
+   ],
+   "hl": [
+    "thin skin with a large surface area takes in more of a topical drug.",
+    "A tight cover, such as plastic pants, raises it more."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-012",
+  "set": {
+   "guide": [
+    "med-safety-basics|Tolerance, cumulative effects, and toxicity",
+    "med-safety-basics|Liver or kidney disease: when clearance fails"
+   ],
+   "hl": [
+    "Rising sedation, then slow, shallow breathing",
+    "Assess sedation before each dose; naloxone if breathing is depressed",
+    "Sedatives and opioids can push a client into confusion and over-sedation."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-013",
+  "set": {
+   "guide": [
+    "med-safety-basics|Side effects, adverse effects, and teratogens"
+   ],
+   "hl": [
+    "Examples are anaphylaxis, low blood pressure, toxicity, stomach bleeding, and anemia. Report it promptly.",
+    "Side effects are expected secondary effects"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-022",
+  "set": {
+   "guide": [
+    "med-safety-basics|Worked case: Mrs. Harper’s slow pulse",
+    "med-safety-basics|Tolerance, cumulative effects, and toxicity"
+   ],
+   "hl": [
+    "Weak kidneys clear less drug. Erythromycin raises the digoxin level. Low potassium from furosemide makes toxicity more likely."
+   ],
+   "difficulty": 2
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-026",
+  "set": {
+   "guide": [
+    "med-safety-basics|Drug-drug and drug-food interactions"
+   ],
+   "hl": [
+    "INR rises; bleeding risk",
+    "hold the warfarin, check for bleeding, and call the provider."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-030",
+  "set": {
+   "guide": [
+    "med-safety-admin|Lifespan and home safety",
+    "med-safety-basics|Older adults: start low, go slow"
+   ],
+   "hl": [
+    "Use one pharmacy. Keep a current list.",
+    "Many take five or more drugs from several prescribers.",
+    "A new fall, confusion, or loss of appetite may be the first sign."
+   ]
+  },
+  "why": "Highlight showed teens, not older adults."
+ },
+ {
+  "id": "m51-mb-032",
+  "set": {
+   "guide": [
+    "safety-systems|Preventing falls, and responding to one",
+    "med-safety-basics|Liver or kidney disease: when clearance fails"
+   ],
+   "hl": [
+    "Move the client only after assessment, with enough help.",
+    "Look for injury: head strike, pain, bleeding",
+    "Build up in kidney disease: digoxin, lithium, gentamicin, vancomycin, enoxaparin, gabapentin, and metformin."
+   ]
+  },
+  "why": "The first action is post-fall assessment, taught elsewhere."
+ },
+ {
+  "id": "m51-mb-034",
+  "set": {
+   "guide": [
+    "med-safety-basics|Older adults: start low, go slow",
+    "med-safety-basics|ADME: how a drug moves through the body"
+   ],
+   "hl": [
+    "More free warfarin or phenytoin: bleeding or toxicity",
+    "Only the free, unbound drug can act."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-036",
+  "set": {
+   "guide": [
+    "med-safety-basics|Half-life, blood levels, and the therapeutic range"
+   ],
+   "hl": [
+    "After the last dose, the drug takes about that long to clear.",
+    "half-life is the time it takes for its blood level to fall by half."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-038",
+  "set": {
+   "guide": [
+    "med-safety-basics|ADME: how a drug moves through the body"
+   ],
+   "hl": [
+    "If a relative had this reaction, tell the provider before giving codeine.",
+    "Genes affect how fast this happens."
+   ],
+   "difficulty": 2
+  },
+  "why": "Guide opened tolerance; drug genetics decides."
+ },
+ {
+  "id": "m51-mb-040",
+  "set": {
+   "guide": [
+    "med-safety-basics|Worked case: Mrs. Harper’s slow pulse"
+   ],
+   "hl": [
+    "pulse 64, nausea gone, potassium 4.0."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m51-mb-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught list or definition."
+ },
+ {
+  "id": "m51-mb-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught list or definition."
+ },
+ {
+  "id": "m51-mb-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught list or definition."
+ }
+]

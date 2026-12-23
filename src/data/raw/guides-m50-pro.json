@@ -62,7 +62,7 @@
     },
     {
      "term": "National Patient Safety Goals (NPSGs)",
-     "def": "Yearly Joint Commission safety requirements, such as two client identifiers and prompt reporting of critical results."
+     "def": "Joint Commission safety requirements, such as two client identifiers and prompt reporting of critical results. For hospitals, National Performance Goals replaced them in January 2026."
     },
     {
      "term": "Affordable Care Act (ACA, 2010)",
@@ -177,11 +177,12 @@
     {
      "heading": "Who leads and measures nursing quality?",
      "keyIdea": "NDNQI compares unit data, the AHRQ handbook gives evidence, NPSGs set required practices, and honest reporting keeps data true.",
-     "body": "<p>Major quality groups include the U.S. Department of Health and Human Services (DHHS), the American Medical Association (AMA), and the American Nurses Association (ANA). The course names three major quality efforts (see the list).</p><p>Quality programs track key indicators, such as infection rates, fall rates, and pressure injury incidence. <b>Core measures</b> track key clinical benchmarks. Examples are discharge medications and follow-up after a stroke or MI (heart attack).</p><p>Data are only honest when staff report problems. The <b>AHRQ Patient Safety Culture Survey</b> is used to see whether staff feel comfortable reporting errors. If staff fear punishment, they hide near misses, and leaders cannot see weak spots. The fix is not to discipline staff who do not report. Make reporting safe, and show that reports lead to fixes.</p>",
+     "body": "<p>Major quality groups include the U.S. Department of Health and Human Services (DHHS), the American Medical Association (AMA), and the American Nurses Association (ANA). The course names three major quality efforts (see the list).</p><p>Quality programs track key indicators, such as infection rates, fall rates, and pressure injury incidence. <b>Core measures</b> track key clinical benchmarks. Examples are discharge medications and follow-up after a stroke or MI (heart attack). After an MI, aspirin, a statin, and a beta blocker are expected unless a reason not to give them is charted.</p><p>Data are only honest when staff report problems. The <b>AHRQ Patient Safety Culture Survey</b> is used to see whether staff feel comfortable reporting errors. If staff fear punishment, they hide near misses, and leaders cannot see weak spots. The fix is not to discipline staff who do not report. Make reporting safe, and show that reports lead to fixes.</p>",
      "bullets": [
       "<b>NDNQI</b> (National Database of Nursing Quality Indicators): its development was the first effort. It is a national database of nursing-sensitive measures (falls with injury, pressure injuries, CAUTI (catheter-associated urinary tract infection), RN skill mix). Use it to compare your unit with similar units.",
       "<b>The nurses’ handbook</b>: publication of <i>Patient Safety and Quality: An Evidence-Based Handbook for Nurses</i> (from AHRQ). It gives the evidence on how nurses prevent harm.",
-      "<b>NPSGs</b> (National Patient Safety Goals, by The Joint Commission): yearly required safety practices. Learn the behavior, not the goal number."
+      "<b>NPSGs</b> (National Patient Safety Goals, by The Joint Commission): required safety practices. For hospitals, <b>National Performance Goals</b> replaced them in January 2026. Learn the behavior, not the goal name or number.",
+      "<b>A manager shames someone who reported?</b> Talk with that manager first about how blame stops reporting. Go higher only if it continues."
      ],
      "table": {
       "headers": [
@@ -191,15 +192,15 @@
       "rows": [
        [
         "Identify clients correctly",
-        "Use two identifiers, such as name and birth date. Never the room number."
+        "Use two identifiers, such as name and birth date. Never the room number. No band? Get a verified band before the dose. Label blood tubes at the bedside."
        ],
        [
         "Improve staff communication",
-        "Report critical results promptly. Read back verbal and phone orders."
+        "Report critical results promptly. Write down and read back every phone order or phoned result before acting on it."
        ],
        [
         "Use medicines safely",
-        "Label drugs off the sterile field. Take care with anticoagulants. Reconcile medications at every transition."
+        "Label drugs off the sterile field. Take care with anticoagulants. Reconcile medications at every transition; clarify any gap with the provider."
        ],
        [
         "Use alarms safely",
@@ -211,11 +212,11 @@
        ],
        [
         "Identify safety risks",
-        "Screen at-risk clients for suicide risk."
+        "Screen at-risk clients for suicide risk. If positive, observe continuously, remove harmful items, then notify the provider."
        ],
        [
         "Prevent surgical mistakes",
-        "Verify, mark the site, and take a time-out (Universal Protocol)."
+        "Verify, mark the site, and take a time-out (Universal Protocol). If the client, consent, or mark disagree, stop and call the surgeon."
        ]
       ]
      },
@@ -234,7 +235,10 @@
       "Bundled payments reward pre-op teaching, early mobility, complication prevention, early discharge planning, and clean handoffs. Many organizations use bundled payments. They are proven to cut costs, especially for orthopedic procedures such as joint replacement.",
       "States are partly responsible for health insurance programs for low-income individuals and families, such as Medicaid.",
       "States may also set up a Basic Health Program (BHP) for low-income adults and legal immigrants. The federal government subsidizes it.",
-      "During COVID-19 (2020), CMS and other federal agencies temporarily paused quality data reporting requirements. They also paused using quality data as a requirement for payment."
+      "During COVID-19 (2020), CMS and other federal agencies temporarily paused quality data reporting requirements. They also paused using quality data as a requirement for payment.",
+      "<b>Heart failure at home:</b> weigh every morning. Call for a gain of 2 pounds overnight or new ankle swelling. Do not wait or take extra pills.",
+      "<b>Cannot afford a discharge medicine?</b> Tell the case manager and provider before the client leaves.",
+      "<b>Limited English?</b> Use a qualified medical interpreter for teaching and teach-back, never a child or relative."
      ],
      "example": "A client with heart failure is going home. You use teach-back (the client explains it back in their own words) for daily weights and diet, confirm the client can get the medicines, and book follow-up within 7 days. Each step targets a known reason for return visits.",
      "check": {
@@ -314,14 +318,20 @@
        ]
       ]
      },
-     "source": "Module 50 study guide, §50.3 (concepts table), p. 2"
+     "source": "Module 50 study guide, §50.3 (concepts table), p. 2",
+     "bullets": [
+      "<b>Adult with capacity refuses blood?</b> Support the decision, tell the provider, and explore other options. The refusal still holds if the client passes out.",
+      "<b>Parent refuses lifesaving care for a child?</b> Tell the provider and start the ethics and legal process at once.",
+      "<b>Charted care you did not give?</b> Do the assessment now. Then correct the entry per policy; never delete it.",
+      "<b>Client reports a new allergy?</b> Hold the dose, update the record, and notify the provider."
+     ]
     },
     {
      "heading": "North Carolina practice note",
      "keyIdea": "NC law shapes advance directives, abuse reporting, and how the Board of Nursing views practice errors.",
      "body": "<p>The NCLEX is national and will not ask NC statute numbers. But you will practice under these rules.</p>",
      "bullets": [
-      "<b>Advance directives:</b> Health Care Power of Attorney (G.S. Chapter 32A, Article 3) and Declaration of a Desire for a Natural Death (living will, G.S. 90-321). The portable medical order form is the <b>MOST</b> (Medical Orders for Scope of Treatment).",
+      "<b>Advance directives:</b> Health Care Power of Attorney (G.S. Chapter 32A, Article 3) and Declaration of a Desire for a Natural Death (living will, G.S. 90-321). The portable medical order form is the <b>MOST</b> (Medical Orders for Scope of Treatment). Put a copy in the record and tell the provider so the orders match.",
       "<b>Child abuse:</b> universal reporting (G.S. 7B-301). Anyone who suspects a juvenile (under 18) is abused, neglected, or dependent reports to the county DSS director.",
       "Report suspicion without waiting for proof. Knowingly failing to report is a crime. Good-faith reporters are immune.",
       "<b>Disabled adults:</b> anyone with reasonable cause to believe a disabled adult needs protective services reports to the county DSS director (G.S. 108A-102).",
@@ -420,7 +430,7 @@
       "The IOM is now the National Academy of Medicine. The NDNQI is now run by Press Ganey.",
       "The transfusion example is a surrogate refusing for a child; an adult with capacity may refuse for themselves.",
       "The National Quality Strategy (HHS, 2011) has been updated by CMS; the aims and priorities taught here still apply.",
-      "From 2026, The Joint Commission is folding NPSGs into “National Performance Goals”; the bedside behaviors are unchanged."
+      "You may still hear the name NPSGs. In January 2026, The Joint Commission replaced the hospital NPSGs with National Performance Goals. Using two identifiers and reporting critical results promptly are still required."
      ],
      "source": "Module 50 study guide, §50.1–50.3, pp. 1–2"
     }
@@ -604,7 +614,8 @@
      "bullets": [
       "Reviewers are <b>peers</b> in similar roles.",
       "Care is judged against <b>standards set in advance</b>, not personal style.",
-      "The purpose is <b>learning, not punishment</b>, in a safe, nonpunitive setting."
+      "The purpose is <b>learning, not punishment</b>, in a safe, nonpunitive setting.",
+      "<b>An audit finds a gap that could hurt a client now?</b> Check that client first. Record, report, and coach afterward. This holds even if the client has gone home: call today."
      ],
      "table": {
       "headers": [
@@ -649,7 +660,8 @@
      "bullets": [
       "<b>Overuse:</b> a service given when it will not help, such as urinary catheters in incontinent clients who can walk. This also raises the risk of CAUTI (catheter-associated urinary tract infection). An expensive scan when a simpler test would answer the question is also overuse.",
       "<b>Underuse:</b> a helpful service not given, such as missed VTE (clot) prevention or inadequate staffing (the course’s underuse example).",
-      "<b>Misuse</b> (example added): a right service done wrong, causing a preventable problem, such as an indicated anticoagulant at the wrong dose."
+      "<b>Misuse</b> (example added): a right service done wrong, causing a preventable problem, such as an indicated anticoagulant at the wrong dose.",
+      "<b>You find missed clot prevention?</b> Call the surgeon to clarify. Do not start the drug without an order."
      ],
      "example": "Utilization review finds clients stay 1.5 days longer than benchmark because physical therapy is ordered late. A hospitalist, RN, PT, and case manager agree that nurses will screen mobility on admission and trigger PT by protocol.",
      "check": {
@@ -694,7 +706,9 @@
      "bullets": [
       "Structure standards: material resources, human resources, and general organizational structure. They show the capacity and systems for giving care. Quick recall: staff, equipment, facility.",
       "Process standards: the steps used to reach an outcome. Do the required steps exist, and are they followed? Quick recall: how care is delivered.",
-      "Outcome standards: the performance of a process. Example: the number of bedridden clients who develop a pressure injury. Quick recall: the end result for the client."
+      "Outcome standards: the performance of a process. Example: the number of bedridden clients who develop a pressure injury. Quick recall: the end result for the client.",
+      "<b>Work out a rate:</b> events ÷ device days × 1,000. Example: 4 infections ÷ 2,000 catheter days × 1,000 = 2.0. Match the benchmark’s denominator.",
+      "<b>Benchmark missed after a change?</b> Look backward before adding steps. Were the steps done? Did staff and supplies support them?"
      ],
      "source": "Module 50 study guide, §50.4 steps 2 and 4 (Box 50.2), pp. 3–4; High-Yield Comparisons (Donabedian triad), p. 5"
     },
@@ -754,7 +768,11 @@
       "q": "A team piloted bedside shift report for a month and collected data. What comes next?",
       "a": "Study: analyze the data and compare it with the predictions before deciding whether to adopt."
      },
-     "source": "Module 50 study guide, §50.5 (PDSA, Figure 50.2), p. 5; worked rounding example added"
+     "source": "Module 50 study guide, §50.5 (PDSA, Figure 50.2), p. 5; worked rounding example added",
+     "bullets": [
+      "<b>A test never outranks a client.</b> If the new script delays insulin, give the insulin on time and log the delay.",
+      "<b>Which Act choice?</b> Goal met: adopt. Mostly working with one clear barrier: adapt and retest. Results got worse: stop and plan a revised test."
+     ]
     },
     {
      "heading": "Quality assurance and sorting the programs",
@@ -792,7 +810,10 @@
       "q": "One team maps every step from blood order to transfusion and removes useless steps. Another compares infection data with the benchmark six months after a new bundle. Name each.",
       "a": "The first is Lean (removing waste). The second is quality assurance (checking results against the standard)."
      },
-     "source": "Module 50 study guide, §50.5 (QA and programs table), p. 5; DMAIC and sorting tips added"
+     "source": "Module 50 study guide, §50.5 (QA and programs table), p. 5; DMAIC and sorting tips added",
+     "bullets": [
+      "<b>Lean cuts waste, never safety.</b> Keep barcode scanning, hand hygiene, and medication reconciliation. If a safety step drops after a redesign, find out why first."
+     ]
     },
     {
      "heading": "North Carolina practice note",
@@ -987,7 +1008,7 @@
    ],
    "bigPicture": "<p>Errors happen in every hospital. A safe hospital is one where errors and near misses are seen, reported, studied, and fixed. This lesson covers the tools that do that: sentinel event reviews, risk management, root cause analysis, and medication safety systems.</p><p>It also covers the human side. Punishing every mistake drives errors underground. Ignoring everything tolerates reckless acts. <b>Just Culture</b> finds the middle: console the slip, coach the shortcut, and discipline the reckless choice. At the bedside, the rule is simple. If an error happens, <b>assess the client first</b>.</p>",
    "recap": [
-    "A sentinel event is harm from care that reaches the client: death, permanent harm, or severe temporary harm. It needs immediate RCA.",
+    "A sentinel event is harm from care that reaches the client: death, severe harm, or permanent harm. It needs immediate RCA.",
     "A near miss is caught before reaching the client; report it anyway.",
     "After any error: assess the client first, then notify, chart facts, and file an incident report.",
     "Incident reports are factual, prompt, blame-free, and never in the chart.",
@@ -999,7 +1020,7 @@
    "keyTerms": [
     {
      "term": "Sentinel event",
-     "def": "A safety event, not mainly from the illness, that reaches the client and causes death, permanent harm, or severe temporary harm. Needs immediate RCA."
+     "def": "A safety event, not mainly from the illness, that reaches the client and causes death, severe harm, or permanent harm. Needs immediate RCA."
     },
     {
      "term": "Near miss",
@@ -1106,7 +1127,7 @@
         "Brain damage after missed follow-up"
        ],
        [
-        "Elopement from a setting staffed around the clock that leads to death, permanent harm, or severe temporary harm",
+        "Elopement from a setting staffed around the clock that leads to death, severe harm, or permanent harm",
         "Resident with dementia leaves and is killed"
        ]
       ]
@@ -1121,7 +1142,7 @@
     {
      "heading": "Sentinel events: course wording vs. current rules",
      "keyIdea": "Learn the course wording for course exams and the current Joint Commission wording for the NCLEX; the nursing actions are the same.",
-     "body": "<p>Your course guide and the current Joint Commission policy word two points differently. Both students need both versions.</p><p>Definition. Your course guide says a sentinel event is an unexpected occurrence involving death or serious physical or psychological injury, or the risk thereof, including loss of limb or function. Current standard: a patient safety event, not mainly related to the illness, that reaches the client and causes death, permanent harm, or severe temporary harm. On a course exam, expect the course wording. On the NCLEX, expect the current one.</p><p>The 72-hour window. Your course guide groups abduction, rape, assault, homicide, and suicide as events “in the facility or within 72 hours of discharge.” Current standard: the 72-hour window applies to suicide. Abduction, rape, assault, and homicide count when they happen on site. On a course exam, expect the course grouping. The steps below apply the current test.</p>",
+     "body": "<p>Your course guide and the current Joint Commission policy word two points differently. Both students need both versions.</p><p>Definition. Your course guide says a sentinel event is an unexpected occurrence involving death or serious physical or psychological injury, or the risk thereof, including loss of limb or function. Current standard: a patient safety event, not mainly related to the illness, that reaches the client and causes death, severe harm, or permanent harm. On a course exam, expect the course wording. On the NCLEX, expect the current one.</p><p>The discharge window. Your course guide groups abduction, rape, assault, homicide, and suicide as events “in the facility or within 72 hours of discharge.” Current standard: the window is <b>7 days</b>, and it applies to suicide. Abduction, rape, assault, and homicide count when they happen while the client is under the facility’s care. On a course exam, expect the course grouping. The steps below apply the current test.</p>",
      "table": {
       "headers": [
        "Point",
@@ -1132,12 +1153,12 @@
        [
         "Definition",
         "Unexpected occurrence with death or serious physical or psychological injury, or the risk thereof (including loss of limb or function)",
-        "Safety event not mainly related to the illness that reaches the client and causes death, permanent harm, or severe temporary harm"
+        "Safety event not mainly related to the illness that reaches the client and causes death, severe harm, or permanent harm"
        ],
        [
-        "72-hour window",
+        "Discharge window",
         "Abduction, rape, assault, homicide, or suicide in the facility or within 72 hours of discharge",
-        "Suicide in a 24-hour staffed setting or within 72 hours of discharge (including from the ED); the others count on site"
+        "Suicide in a health care setting or within 7 days of discharge (including from the ED); the others count while under the facility’s care"
        ],
        [
         "Required response",
@@ -1147,13 +1168,13 @@
       ]
      },
      "check": {
-      "q": "A client attempts suicide 2 days after discharge from an inpatient psychiatric unit and has permanent harm. Is this a sentinel event under both versions?",
-      "a": "Yes. Suicide or attempt with serious harm within 72 hours of discharge from a 24-hour setting counts in both the course and current versions."
+      "q": "A client dies by suicide 2 days after discharge from an inpatient psychiatric unit. Is this a sentinel event under both versions?",
+      "a": "Yes. Two days is inside both windows: 72 hours in the course guide and 7 days in the current policy."
      },
      "steps": [
       "Current test, step 1: did the event reach the client? If not, it is a near miss.",
       "Was the harm caused by care, not by the natural course of the illness?",
-      "Was the result death, permanent harm, or severe temporary harm, or is it on the always-counts list? If yes to all, it is a sentinel event."
+      "Was the result death, severe harm, or permanent harm, or is it on the always-counts list? If yes to all, it is a sentinel event."
      ],
      "source": "Module 50 study guide, §50.4 step 3, p. 3; current Joint Commission policy added for the NCLEX"
     },
@@ -1192,7 +1213,9 @@
       "No opinions or blame.",
       "Send it to risk management per policy.",
       "Never put it in the chart, copy it, or chart “incident report filed.”",
-      "Report near misses too."
+      "Report near misses too.",
+      "<b>Client on the floor?</b> Check for injury, including the head, before moving them. Blood thinners raise bleeding risk.",
+      "<b>Door alarm broken and a resident is exit-seeking?</b> Assign constant observation now. Then report the alarm. Checks every 15 minutes leave gaps."
      ],
      "check": {
       "q": "A client says, “My call light has been on 30 minutes. I’m calling a lawyer.” Best response?",
@@ -1255,18 +1278,23 @@
       ]
      },
      "steps": [
-      "Assess the client first: vital signs and the drug’s effects.",
+      "Drug or blood still running? Stop it. Then assess the client first: vital signs and the drug’s effects.",
       "Act for safety: hold the next dose; call a rapid response if unstable.",
       "Notify the provider and charge nurse; follow new orders.",
       "Chart the facts, without mentioning the incident report.",
       "Complete the incident report.",
-      "Disclose to the client per policy, usually with the provider."
+      "Disclose to the client per policy, usually with the provider. If the client asks you directly, answer honestly and say how you are watching them."
      ],
      "check": {
       "q": "A nurse realizes she gave a client another client’s metoprolol 50 mg. What does she do first?",
       "a": "Assess the client: heart rate, blood pressure, and signs of slow heart rate or low BP. Safety comes before reporting."
      },
-     "source": "Module 50 study guide, §50.4 step 4 (reducing medication errors), p. 4; error-response steps and nurse’s role added"
+     "source": "Module 50 study guide, §50.4 step 4 (reducing medication errors), p. 4; error-response steps and nurse’s role added",
+     "bullets": [
+      "<b>Transfusion reaction:</b> chills, fever, back pain, or dark urine. Stop the blood, keep the vein open with normal saline through new tubing, then call the provider and blood bank.",
+      "<b>Client says a pill looks wrong?</b> Hold it and check the order and pharmacy record. A good scan does not prove the order is right.",
+      "<b>Chart it like this:</b> “10 units given; 4 units prescribed. Glucose 62. Juice given; provider notified.” No reasons, no blame."
+     ]
     },
     {
      "heading": "How do staffing and personal habits affect safety?",
@@ -1278,7 +1306,9 @@
       "Effective decision-making",
       "Appropriate staffing",
       "Meaningful recognition",
-      "Authentic leadership"
+      "Authentic leadership",
+      "<b>Client getting worse?</b> Assign an RN. LPNs and aides fit stable clients with expected outcomes.",
+      "<b>Floated or asked beyond your skill?</b> Tell the charge nurse or instructor about the gap and ask for a suitable task. Do not accept it, and do not walk out."
      ],
      "example": "A busy RN asks a nursing student to remove a chest tube. The student has never been taught or supervised in this skill. The student declines to do it alone and calls the clinical instructor.",
      "table": {
@@ -1372,7 +1402,8 @@
       "Conduct issues go to the Board, not only the employer: drug diversion, impairment on duty, fraud, boundary or sexual misconduct, and confidentiality breaches.",
       "Alternative-to-discipline programs exist for substance use, so reporting an impaired colleague protects both clients and the colleague.",
       "NC is a Nurse Licensure Compact state.",
-      "Elopement or abuse of a disabled adult may require a report to the county DSS director (G.S. 108A-102)."
+      "Elopement or abuse of a disabled adult may require a report to the county DSS director (G.S. 108A-102).",
+      "<b>A colleague tells you in secret about taking drugs?</b> Say you care, that you must report it, and that treatment programs exist."
      ],
      "source": "Added for the NCLEX — not in course materials (North Carolina rules)"
     },
@@ -1488,8 +1519,8 @@
      "bullets": [
       "Source: Module 50 study guide, §50.4 step 3 (sentinel events, breach of care, risk management, Exemplar B) and step 4 (RCA2, medication errors, staffing and Box 50.2, resource utilization, blame-free vs. Just Culture, EBP and personal responsibility); study guide pp. 3–5.",
       "Added: incident report rules, error-response steps, FMEA, near misses, strong vs. weak actions, the substitution test, the worked cases, and the North Carolina notes.",
-      "Course guide: sentinel event = “unexpected occurrence involving death or serious physical or psychological injury, or the risk thereof (including loss of limb or function).” Current Joint Commission: a safety event that reaches the client and causes death, permanent harm, or severe temporary harm. Expect the course wording on course exams.",
-      "Course guide: abduction, rape, assault, homicide, or suicide “in facility or within 72 hours of discharge.” Current: the 72-hour window applies to suicide; the others count on site.",
+      "Course guide: sentinel event = “unexpected occurrence involving death or serious physical or psychological injury, or the risk thereof (including loss of limb or function).” Current Joint Commission: a safety event that reaches the client and causes death, severe harm, or permanent harm. Expect the course wording on course exams.",
+      "Course guide: abduction, rape, assault, homicide, or suicide “in facility or within 72 hours of discharge.” Current: suicide counts within 7 days of discharge; the others count while the client is under the facility’s care. From January 2027, suicide attempts count too.",
       "The full RCA2 title is “Improving Root Cause Analysis and Actions to Prevent Harm.” It was published by the National Patient Safety Foundation, now part of IHI.",
       "The course says “high-risk medications”; ISMP’s term is “high-alert medications.” Both mean drugs with a higher risk of serious harm when misused."
      ],

@@ -1,0 +1,90 @@
+{
+ "center": "Delirium: sudden, fluctuating, often reversible",
+ "note": "An alarm that something is wrong in the body. Quiet does not mean better.",
+ "branches": [
+  {
+   "title": "Why it happens",
+   "link": "is triggered by",
+   "kind": "cause",
+   "points": [
+    "Low oxygen, infection, dehydration, low glucose",
+    "New drugs, withdrawal, untreated pain",
+    "Full bladder, missing glasses or hearing aids",
+    "Higher risk: older age, dementia, surgery"
+   ]
+  },
+  {
+   "title": "What it looks like",
+   "link": "shows up as",
+   "kind": "sign",
+   "points": [
+    "Hyperactive: restless, pulling at lines",
+    "Hypoactive: quiet, drowsy, drifts off",
+    "Mixed: switches between both",
+    "Sundowning is timing, not a cause"
+   ]
+  },
+  {
+   "title": "CAM screen",
+   "link": "is screened with",
+   "kind": "test",
+   "points": [
+    "Sudden or fluctuating, plus inattention",
+    "Plus disorganized thinking or altered alertness",
+    "Positive: needs prompt evaluation",
+    "Negative does not erase a decline"
+   ]
+  },
+  {
+   "title": "First actions",
+   "link": "needs right away",
+   "kind": "action",
+   "points": [
+    "Stay with an unsafe client",
+    "Airway, oxygen, vital signs, glucose, neuro",
+    "Check pain, bladder, new medicines",
+    "Escalate; restraints are not first"
+   ]
+  },
+  {
+   "title": "Support the brain",
+   "link": "improves with",
+   "kind": "teach",
+   "points": [
+    "Glasses, hearing aids, clock, calendar",
+    "Same staff, short sentences",
+    "Bright days, dark quiet nights",
+    "Recovery: attention and function return"
+   ]
+  },
+  {
+   "title": "Drug dangers",
+   "link": "can worsen with",
+   "kind": "danger",
+   "points": [
+    "Question diphenhydramine",
+    "Benzodiazepines: mainly for withdrawal",
+    "Haloperidol: question the order in Parkinson disease or Lewy body dementia",
+    "Harder to wake: check breathing, report"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "look for several causes at once"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "quiet signs are found by screening"
+  },
+  {
+   "from": 5,
+   "to": 1,
+   "label": "drugs can turn restless into too sleepy"
+  }
+ ],
+ "nclex": "New confusion: stay, check oxygen and vital signs, find the cause. Calm but hard to wake is worse, not better."
+}

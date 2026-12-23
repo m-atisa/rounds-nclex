@@ -1,0 +1,88 @@
+{
+ "center": "Skin assessment and lesions",
+ "note": "Look, feel, compare sides, and describe what you find in exact, measurable words.",
+ "branches": [
+  {
+   "title": "How to assess",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Ask about onset, itch, new products, drugs, and contacts first",
+    "Good light; feel temperature with the back of the hand",
+    "Compare both sides; one-sided change stands out",
+    "Describe size, color, shape, place, drainage; do not diagnose"
+   ]
+  },
+  {
+   "title": "Darker skin tones",
+   "link": "must be adjusted for",
+   "kind": "concept",
+   "points": [
+    "Cyanosis looks gray: check lips, inner cheeks, nail beds",
+    "Pallor looks ashen: check inner eyelids, lips, nail beds",
+    "Jaundice: hard palate, palms, soles, not sclera edges alone",
+    "Early pressure damage: feel for warmth, swelling, firmness"
+   ]
+  },
+  {
+   "title": "Primary lesions",
+   "link": "names first-appearing",
+   "kind": "sign",
+   "points": [
+    "Macule is flat; papule is raised and under 1 cm",
+    "Vesicle: clear fluid under 1 cm; bulla: over 1 cm",
+    "Pustule holds pus; wheal is raised, itchy, comes and goes"
+   ]
+  },
+  {
+   "title": "Secondary lesions",
+   "link": "names later-changing",
+   "kind": "sign",
+   "points": [
+    "Crust is dried fluid; scale is flaking skin",
+    "Fissure is a crack in a line",
+    "Erosion: epidermis only, no bleeding, no scar",
+    "Ulcer: deeper, may bleed, may scar"
+   ]
+  },
+  {
+   "title": "Tests",
+   "link": "can be confirmed by",
+   "kind": "test",
+   "points": [
+    "KOH prep finds fungus; Tzanck checks herpes viruses",
+    "Patch test finds allergy; biopsy finds cancer",
+    "Wood lamp: dark room, painless, no lotion or makeup"
+   ]
+  },
+  {
+   "title": "Skin signs of an emergency",
+   "link": "can uncover",
+   "kind": "danger",
+   "points": [
+    "Hives with hoarse voice, wheeze, or tight throat: airway",
+    "Ashen, clammy skin with fast pulse, low pressure: shock",
+    "Cool, pale foot after a groin catheter: lost blood flow",
+    "Mole that changes or bleeds: prompt visit"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Scratching or healing turns a primary lesion into a secondary one"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Gray lips are easy to miss, so check mucous membranes"
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Your description guides which test is ordered"
+  }
+ ],
+ "nclex": "Match the skin finding to the vital signs. Airway signs or shock come before any rash, and in dark skin you feel as well as look."
+}

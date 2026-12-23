@@ -1,0 +1,275 @@
+[
+ {
+  "lesson": "m29/self-development",
+  "find": "Hopelessness, self-harm talk, or a big drop in function needs a safety assessment and mental-health support.",
+  "replace": "Hopelessness, self-harm talk, or a big drop in function needs a safety assessment and mental-health support. Giving away valued belongings is a suicide warning sign. Ask directly about suicide.",
+  "why": "x1-004 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-development",
+  "find": "Ask who the client wants involved and what may be shared.",
+  "replace": "Ask who the client wants involved, how decisions are made, and what may be shared. Use a trained interpreter when needed.",
+  "why": "x1-023 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-development",
+  "find": "Invite their stories. Do not assume every older adult is retired, lonely, or dependent.",
+  "replace": "Invite their stories. Ask how they want to be addressed and what help they want. Do not use names like “sweetie.” Do not assume every older adult is retired, lonely, or dependent.",
+  "why": "x1-006 tests this; not taught in this lesson"
+ },
+ {
+  "lesson": "m29/self-development",
+  "find": "A new disability can disrupt these roles.",
+  "replace": "A new disability can disrupt these roles. A caregiver may want to leave the hospital because someone at home depends on them. Ask what worries them most, then call social work.",
+  "why": "x1-010 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-development",
+  "find": "Do not dismiss the concern as vanity.",
+  "replace": "Do not dismiss the concern as vanity. Trying new looks and questioning values is common. Still ask about mood, school, and friends.",
+  "why": "x1-013 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-development",
+  "append": {
+   "section": "School-age children and teens",
+   "field": "bullets",
+   "value": "<b>Safety first:</b> a teen may stop a medicine because of how it changes their looks. Stopping a steroid suddenly after months can cause weakness, dizziness, and nausea. Check for these, tell the provider the same day, then talk about the teasing."
+  },
+  "why": "x1-008 tests this; not taught"
+ },
+ {
+  "lesson": "m29/self-development",
+  "find": "Give simple explanations and let them touch safe supplies.",
+  "replace": "Give simple explanations and let them touch safe supplies. They may think illness is a punishment. Correct this with a short, true reason, such as “Germs made you sick.”",
+  "why": "x1-011 tests this; not taught in this lesson"
+ },
+ {
+  "lesson": "m29/self-development",
+  "find": "Offer safe, limited choices, like which arm goes in the sleeve first.",
+  "replace": "Offer safe, limited choices, like which arm goes in the sleeve first. Let a toddler who can eat self-feed, even if it is messy.",
+  "why": "x1-012 tests this; not taught"
+ },
+ {
+  "id": "m29-u6-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "The same case is taught in the lesson"
+ },
+ {
+  "id": "m29-u6-004",
+  "set": {
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "The task is to contribute to society and nurture the next generation.",
+    "Themes can overlap.",
+    "An older adult may find meaning in mentoring."
+   ]
+  },
+  "why": "Old highlight pointed to integrity, a wrong option"
+ },
+ {
+  "id": "m29-u6-005",
+  "set": {
+   "guide": [
+    "self-development|How do you assess and support self?"
+   ],
+   "hl": [
+    "Ask how the client describes themselves.",
+    "Ask about valued roles, mood, coping, and recent changes.",
+    "Ask who the client wants involved, how decisions are made, and what may be shared."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-u6-020",
+  "set": {
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "Support life review, dignity, and legacy.",
+    "Invite their stories."
+   ]
+  },
+  "why": "Old highlight showed the same question with its answer; now shows the teaching"
+ },
+ {
+  "id": "m29-x1-001",
+  "set": {
+   "guide": [
+    "self-development|How do you assess and support self?",
+    "self-development|What is self-concept?"
+   ],
+   "hl": [
+    "Hopelessness, self-harm talk, or a big drop in function needs a safety assessment and mental-health support.",
+    "“Nothing about me matters.”"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-004",
+  "set": {
+   "guide": [
+    "self-development|How do you assess and support self?",
+    "self-development|How the self develops"
+   ],
+   "hl": [
+    "Giving away valued belongings is a suicide warning sign.",
+    "Ask directly about suicide."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-006",
+  "set": {
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "Ask how they want to be addressed and what help they want.",
+    "Do not use names like “sweetie.”"
+   ]
+  },
+  "why": "Old highlight was about the nurse’s values"
+ },
+ {
+  "id": "m29-x1-007",
+  "set": {
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "Adults may grieve lost relationships, roles, or purpose; ask what gives meaning now."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-008",
+  "set": {
+   "guide": [
+    "self-development|School-age children and teens"
+   ],
+   "hl": [
+    "Stopping a steroid suddenly after months can cause weakness, dizziness, and nausea.",
+    "Check for these, tell the provider the same day, then talk about the teasing."
+   ]
+  },
+  "why": "Old highlight was about purging"
+ },
+ {
+  "id": "m29-x1-010",
+  "set": {
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "A caregiver may want to leave the hospital because someone at home depends on them.",
+    "Ask what worries them most, then call social work."
+   ],
+   "difficulty": 2
+  },
+  "why": "Old highlight was about teens; the step is now taught"
+ },
+ {
+  "id": "m29-x1-011",
+  "set": {
+   "guide": [
+    "self-development|Infants, toddlers, and preschoolers"
+   ],
+   "hl": [
+    "They may think illness is a punishment.",
+    "Correct this with a short, true reason, such as “Germs made you sick.”"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-012",
+  "set": {
+   "guide": [
+    "self-development|Infants, toddlers, and preschoolers"
+   ],
+   "hl": [
+    "Let a toddler who can eat self-feed, even if it is messy.",
+    "Support safe exploration."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-013",
+  "set": {
+   "guide": [
+    "self-development|School-age children and teens"
+   ],
+   "hl": [
+    "Trying new looks and questioning values is common.",
+    "Still ask about mood, school, and friends."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-015",
+  "set": {
+   "guide": [
+    "self-development|Adults and older adults"
+   ],
+   "hl": [
+    "Support life review, dignity, and legacy.",
+    "Invite their stories."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-016",
+  "set": {
+   "guide": [
+    "self-development|Real, ideal, and public self, and body image"
+   ],
+   "hl": [
+    "The real self is who a person believes they are.",
+    "The public self is how they present themselves to others."
+   ],
+   "difficulty": 2
+  },
+  "why": "Matches one case to a definition"
+ },
+ {
+  "id": "m29-x1-018",
+  "set": {
+   "guide": [
+    "self-development|How do you assess and support self?"
+   ],
+   "hl": [
+    "Ask what a change means, recognize negative self-image early, and build on strengths.",
+    "Ask how the client describes themselves."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ },
+ {
+  "id": "m29-x1-023",
+  "set": {
+   "guide": [
+    "self-development|How do you assess and support self?",
+    "self-development|Common traps"
+   ],
+   "hl": [
+    "Ask who the client wants involved, how decisions are made, and what may be shared.",
+    "Use a trained interpreter when needed.",
+    "A different family pattern is not a problem if the client chooses it."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this"
+ }
+]

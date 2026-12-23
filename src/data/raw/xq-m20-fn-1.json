@@ -32,7 +32,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-physiology|Losing heat: four ways heat leaves the body"
+   ],
+   "hl": [
+    "Water on the skin turns to vapor",
+    "Dry a newborn right away; change damp linens."
+   ]
   },
   {
    "id": "m20-tp-002",
@@ -130,7 +137,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -335,7 +342,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance"
   },
   {
@@ -369,7 +376,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-physiology|The temperature scale: from normal to danger"
+   ],
+   "hl": [
+    "Emergency. Confusion, seizures, or coma.",
+    "Thinking stays clear."
+   ]
   },
   {
    "id": "m20-tp-012",
@@ -469,7 +483,15 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-physiology|The temperature scale: from normal to danger",
+    "thermo-alterations|Rewarming safely: trunk first, handle gently"
+   ],
+   "hl": [
+    "worse, not better. Keep the client flat, handle gently, and start a heart monitor.",
+    "Shivering slows or stops; lethargy, slow pulse, low blood pressure"
+   ]
   },
   {
    "id": "m20-tp-015",
@@ -567,7 +589,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-physiology|Noninvasive sites: oral, axillary, tympanic, temporal",
+    "thermo-physiology|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "Earwax lowers the reading.",
+    "treating a number that does not match the client. Better: recheck with good technique or another site first."
+   ]
   },
   {
    "id": "m20-tp-018",
@@ -636,7 +666,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "thermo-physiology|Noninvasive sites: oral, axillary, tympanic, temporal"
+   ],
+   "hl": [
+    "Pull the ear up and back for adults",
+    "Use the same ear.",
+    "use a new probe cover each time. Skip the ear the client was just lying on"
+   ]
   },
   {
    "id": "m20-tp-020",
@@ -833,7 +871,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -931,7 +969,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "thermo-physiology|Core sites: most accurate, most invasive",
+    "thermo-alterations|Teaching at home and across care settings"
+   ],
+   "hl": [
+    "Insert it only ½ to 1 inch, hold the baby still, and never force it. Keep that thermometer for rectal use only.",
+    "use a digital thermometer with water-soluble lubricant."
+   ]
   },
   {
    "id": "m20-tp-029",
@@ -1202,7 +1248,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -1210,22 +1256,22 @@
    "id": "m20-tp-037",
    "topic": "thermo-physiology",
    "type": "mcq",
-   "stem": "A nursing student notes that a client's oral temperature was 36.2 °C (97.2 °F) at 0600 and 37.3 °C (99.1 °F) at 1800. The client has no new symptoms. The student asks whether the client is developing a fever. Which response by the nurse is accurate?",
+   "stem": "A nursing student notes that a client's oral temperature was 36.5 °C (97.7 °F) at 0600 and 37.1 °C (98.8 °F) at 1800. The client has no new symptoms. The student asks whether the client is developing a fever. Which response by the nurse is accurate?",
    "options": [
-    "“Yes. Any rise of 1 °C in one day suggests infection.”",
+    "“Yes. Any rise during the day suggests infection.”",
     "“No. Temperature is lowest early and highest late in the day.”",
     "“Yes. The evening reading is above 37 °C, which is fever.”",
     "“No. Oral readings are too unreliable to compare across a day.”"
    ],
    "answer": 1,
    "optionRationales": [
-    "Incorrect. A rise from baseline can matter, especially in older adults. But a 1.1 °C daily swing with no symptoms fits normal daily rhythm.",
+    "Incorrect. A rise from baseline can matter, especially in older adults. But a 0.6 °C daily swing with no symptoms fits normal daily rhythm.",
     "Correct. Body temperature follows a daily rhythm. It is lowest in the early morning and highest in the late afternoon or evening.",
     "Incorrect. 37 °C is the traditional average, not a fever line. Fever is 38.0 °C or higher on the NCLEX.",
     "Incorrect. Oral readings are reliable with good technique. Using the same site keeps them comparable over the day."
    ],
    "priority": false,
-   "rationale": "Body temperature varies across the day. It is lowest in the early morning and highest in the late afternoon or evening. A swing of about 1 °C can be normal. Exercise, meals, hormones, and the environment also shift readings. The nurse interprets each value against the client's own pattern and symptoms, using the same site and device for fair trends.",
+   "rationale": "Body temperature varies across the day. It is lowest in the early morning and highest in the late afternoon or evening. A swing of about 0.5 °C (0.9 °F) is normal. Exercise, meals, hormones, and the environment also shift readings. The nurse interprets each value against the client's own pattern and symptoms, using the same site and device for fair trends.",
    "takeaway": "Temperature is lowest in early morning and highest in late afternoon or evening.",
    "hintContent": "When in the day is temperature usually lowest and highest?",
    "hintStrategy": "Compare the value with the expected daily pattern before calling it abnormal.",
@@ -1297,7 +1343,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-physiology|The temperature scale: from normal to danger"
+   ],
+   "hl": [
+    "treat it as heatstroke now.",
+    "Thinking stays clear."
+   ]
   },
   {
    "id": "m20-tp-040",
@@ -1330,7 +1383,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "thermo-physiology|Core sites: most accurate, most invasive"
+   ],
+   "hl": [
+    "stop at the target using the esophageal reading. The rectal reading lags"
+   ]
   },
   {
    "id": "m20-tp-041",
@@ -1395,7 +1454,17 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "thermo-physiology|The temperature scale: from normal to danger",
+    "thermo-physiology|What else moves the reading"
+   ],
+   "hl": [
+    "38.0 °C (100.4 °F) or higher",
+    "hypothermia below 35 °C",
+    "highest in the late afternoon or evening",
+    "Exercise, a hot bath, a hot room, and acute stress raise it for a while."
+   ]
   }
  ]
 }

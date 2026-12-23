@@ -1,0 +1,152 @@
+[
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "find": "foods liquid at room temperature (ice chips, gelatin, ice cream, soup), IV fluids, and tube feedings.",
+  "replace": "foods liquid at room temperature (ice chips, gelatin, ice cream, soup), IV fluids, and tube feedings. Record ice chips as half their volume, because ice melts down.",
+  "why": "Common NCLEX fact missing beside ice chips."
+ },
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "append": {
+   "section": "How do the two types of dialysis differ?",
+   "field": "bullets",
+   "value": "<b>Peritoneal drain is short:</b> less fluid came out than went in. Check the tubing for kinks, make sure the drain bag is below the abdomen, and turn the client side to side. Mild fullness during the dwell is expected."
+  },
+  "why": "m5-x1-040 uses both findings as distractors; the lesson taught neither."
+ },
+ {
+  "id": "m5q-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5q-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-049",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m5-x1-054",
+  "set": {
+   "difficulty": 2,
+   "options[3]": "A history of peptic ulcer disease",
+   "optionRationales[3]": "Correct. Peptic ulcer disease is a labeled contraindication, because cholinergic drugs increase stomach acid and gut movement.",
+   "rationale": "Bethanechol is a cholinergic that boosts the signal that makes the detrusor contract, so it promotes urination. Its other effects include sweating, salivation, flushing, cramping, a slow heart rate, and low blood pressure. It is avoided with asthma, a peptic ulcer, and a slow heart rate. It is not used if something physically blocks urine flow, because a contracting bladder cannot push past a blockage. The large residual is tempting to report, but it is the reason for the drug, not a contraindication.",
+   "takeaway": "Before bethanechol, report asthma, a peptic ulcer, an outflow obstruction, or a slow heart rate.",
+   "hl": [
+    "report asthma, a peptic ulcer, a blockage of urine flow, low BP, or a slow heart rate."
+   ]
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options. Swapped the unsupported liver-enzyme option for a labeled contraindication; key positions unchanged."
+ },
+ {
+  "id": "m5-x1-047",
+  "set": {
+   "guide": [
+    "urinary-interventions-pharm|How do you keep a catheter infection-free?"
+   ],
+   "hl": [
+    "Ask every day whether it is still needed. Remind the provider when it may not be.",
+    "Ask the provider whether the catheter is still needed. Prompt removal lowers infection risk."
+   ]
+  },
+  "why": "Highlight missed the action."
+ },
+ {
+  "id": "m5-x1-040",
+  "set": {
+   "guide": [
+    "urinary-interventions-pharm|How do the two types of dialysis differ?"
+   ],
+   "hl": [
+    "Cloudy drained fluid, fever, or belly pain suggests infection; report it.",
+    "Mild fullness during the dwell is expected.",
+    "less fluid came out than went in."
+   ]
+  },
+  "why": "Highlight pointed at the hemodialysis cell."
+ },
+ {
+  "id": "m5-x1-038",
+  "set": {
+   "guide": [
+    "urinary-interventions-pharm|Worked case: new confusion after a bladder drug",
+    "urinary-interventions-pharm|Which drugs calm or empty the bladder?"
+   ],
+   "hl": [
+    "new confusion, constipation, dry mouth, and a full bladder.",
+    "hold the next dose. Do a bladder scan."
+   ]
+  },
+  "why": "The worked case matches this client exactly."
+ },
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "find": "helps the bladder empty. It can raise liver and pancreatic enzymes.",
+  "replace": "helps the bladder empty. Do not give it with asthma, a peptic ulcer, or blocked urine flow.",
+  "why": "The FDA bethanechol label does not list enzyme rises; it lists asthma, peptic ulcer, obstruction, bradycardia, and low BP."
+ },
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "find": "report asthma, a blockage of urine flow, high liver enzymes, or a slow heart rate.",
+  "replace": "report asthma, a peptic ulcer, a blockage of urine flow, low BP, or a slow heart rate.",
+  "why": "The FDA bethanechol label does not list enzyme rises; it lists asthma, peptic ulcer, obstruction, bradycardia, and low BP."
+ },
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "find": "can raise liver and pancreatic enzymes. Not for a blocked outflow. Watch for sweating, drooling, flushing, cramps, slow pulse, low BP. Avoid in asthma.",
+  "replace": "not for a blocked outflow, asthma, or a peptic ulcer. Watch for sweating, drooling, flushing, cramps, slow pulse, low BP, and wheezing. Your slides add that it can raise liver and pancreatic enzymes; the FDA label does not list this.",
+  "why": "The FDA bethanechol label does not list enzyme rises; it lists asthma, peptic ulcer, obstruction, bradycardia, and low BP."
+ },
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "find": "Treat bladder spasms",
+  "replace": "Treat overactive bladder (urgency, frequency)",
+  "why": "FDA mirabegron label indication."
+ },
+ {
+  "lesson": "m5/urinary-interventions-pharm",
+  "find": "which relaxes the bladder: significant side effects. It can raise BP, so monitor it.",
+  "replace": "which relaxes the bladder: can raise BP, so check it regularly. Report trouble emptying the bladder.",
+  "why": "FDA mirabegron label warnings."
+ },
+ {
+  "id": "m5q-020",
+  "set": {
+   "rationale": "Cholinergic medications such as bethanechol stimulate the bladder to contract and promote urination. Effectiveness shows up as better emptying: a good voided volume and a small post-void residual. Fewer voids, discolored urine, and pain relief are the effects of other drug classes.",
+   "hl": [
+    "Success is good voiding with a low residual."
+   ]
+  },
+  "why": "Removed the enzyme claim; the FDA label does not list it."
+ },
+ {
+  "id": "m5-x1-045",
+  "set": {
+   "stem": "A 60-year-old client is started on mirabegron (Myrbetriq) for overactive bladder. Which assessment is most important for the nurse to monitor?",
+   "optionRationales[1]": "Incorrect. Liver enzymes are not the routine check for this drug; its key warning is a rise in blood pressure.",
+   "rationale": "Mirabegron is a beta-3 agonist. It relaxes the detrusor as the bladder fills, which eases urgency and frequency. It can raise blood pressure, so the nurse checks BP regularly. Intraocular pressure is tempting because it is a caution for another bladder-calming drug, but that concern belongs to anticholinergics.",
+   "hl": [
+    "can raise BP, so check it regularly."
+   ]
+  },
+  "why": "Labeled use is overactive bladder; bethanechol enzyme claim removed."
+ }
+]

@@ -1,0 +1,90 @@
+{
+ "center": "Fever and cold at each age",
+ "note": "The same reading means different things at different ages. Treat the client, not the number.",
+ "branches": [
+  {
+   "title": "Newborns chill fast",
+   "link": "begin with",
+   "kind": "cause",
+   "points": [
+    "Thin skin, little fat, barely shiver",
+    "Burn brown fat; use oxygen and glucose",
+    "Cold leads to low glucose and acid",
+    "Preterm and small babies: highest risk"
+   ]
+  },
+  {
+   "title": "Who needs care now",
+   "link": "is assessed for",
+   "kind": "sign",
+   "points": [
+    "Under 3 months: 38°C or higher",
+    "Stiff neck, purple rash, hard to wake",
+    "No urine for 8 hours, no tears",
+    "Older adult: new confusion or low temperature"
+   ]
+  },
+  {
+   "title": "Treat comfort",
+   "link": "is eased by",
+   "kind": "action",
+   "points": [
+    "Acetaminophen by weight; ibuprofen from 6 months",
+    "Light clothes and plenty of fluids",
+    "No aspirin: risk of Reye syndrome",
+    "No cold baths or alcohol rubs"
+   ]
+  },
+  {
+   "title": "Febrile seizure",
+   "link": "can trigger",
+   "kind": "danger",
+   "points": [
+    "Turn on side; clear the area; time it",
+    "Nothing in the mouth; do not restrain",
+    "Call 911 at 5 minutes",
+    "Fever medicine does not prevent another"
+   ]
+  },
+  {
+   "title": "Pregnancy",
+   "link": "needs care in",
+   "kind": "teach",
+   "points": [
+    "Early fever is linked to spine defects",
+    "Folic acid 400 mcg daily before conceiving",
+    "Call the provider for any fever",
+    "Avoid long, extreme heat"
+   ]
+  },
+  {
+   "title": "Cold rescue",
+   "link": "is reversed by",
+   "kind": "action",
+   "points": [
+    "Remove wet clothes; warm the trunk first",
+    "Handle gently: the heart is irritable",
+    "Not dead until warm: keep up CPR",
+    "After cardiac arrest: 32 to 37.5°C, then no fever"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 2,
+   "label": "Check for warning signs before treating at home"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Both need warmth, glucose, and rhythm checks"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Medicine gives comfort, not seizure prevention"
+  }
+ ],
+ "nclex": "Match the answer to the client’s age. Very young, pregnant, and older clients need earlier reporting, even with a small change."
+}

@@ -1,0 +1,227 @@
+[
+ {
+  "lesson": "dc/dc-iv-weight",
+  "find": "That gives mcg per hour.",
+  "replace": "That gives mcg per hour. If the order is already per hour, such as mcg/kg/hr, leave out the 60.",
+  "why": "dc-wtiv-019 and 020 are ordered per hour; only units/kg/hr was covered"
+ },
+ {
+  "lesson": "dc/dc-iv-weight",
+  "append": {
+   "section": "Common traps with weight-based drips",
+   "field": "bullets",
+   "value": "<b>Volume and time already given.</b> For a mg/kg dose in a set bag over a set time, the pump rate is mL ÷ hours. Use the mg as a safety check. Vancomycin should run no faster than 10 mg/min."
+  },
+  "why": "dc-wtiv-027 tests this; not taught"
+ },
+ {
+  "id": "dc-wtiv-005",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Same steps as dc-wtiv-001"
+ },
+ {
+  "id": "dc-wtiv-009",
+  "set": {
+   "guide": [
+    "dc-iv-weight|Weight-based heparin protocol"
+   ],
+   "hl": [
+    "The drip often comes as 25,000 units in 250 mL, or 100 units/mL.",
+    "Drip: 18 × 70 = 1,260 units/hr; 1,260 ÷ 100 = 12.6 mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-010",
+  "set": {
+   "guide": [
+    "dc-iv-weight|Weight-based heparin protocol"
+   ],
+   "hl": [
+    "Weight: 154 ÷ 2.2 = 70 kg.",
+    "Drip: 18 × 70 = 1,260 units/hr; 1,260 ÷ 100 = 12.6 mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-011",
+  "set": {
+   "guide": [
+    "dc-iv-weight|Weight-based heparin protocol",
+    "dc-iv-weight|Worked case: heparin for a pulmonary embolism"
+   ],
+   "hl": [
+    "Increase by 2 units/kg/hr",
+    "New dose: 18 + 2 = 20 units/kg/hr; 20 × 90 = 1,800 units/hr = 18 mL/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-012",
+  "set": {
+   "rationale": "Concentration: 100 units ÷ 100 mL = 1 unit/mL. Dose per hour: 0.1 units/kg/hr × 70 kg = 7 units/hr. Rate: 7 ÷ 1 unit/mL = 7 mL/hr. Confirm potassium is at least 3.5 mEq/L before starting insulin, and check glucose hourly.",
+   "guide": [
+    "dc-iv-weight|Insulin by weight: 0.1 units/kg/hr"
+   ],
+   "hl": [
+    "Multiply 0.1 by the weight.",
+    "Protocols hold insulin if potassium is below 3.5 mEq/L until it is replaced."
+   ]
+  },
+  "why": "Rationale said potassium 3.3; the lesson and the 2024 consensus use 3.5 mEq/L"
+ },
+ {
+  "id": "dc-wtiv-013",
+  "set": {
+   "guide": [
+    "dc-iv-weight|Sedation and heart drips: propofol, esmolol, milrinone",
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Esmolol 2,500 mg in 250 mL is 10 mg/mL, or 10,000 mcg/mL.",
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-014",
+  "set": {
+   "guide": [
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL.",
+    "Multiply the mg in the bag by 1,000, then divide by the mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-015",
+  "set": {
+   "guide": [
+    "dc-iv-weight|Reverse it: mL/hr back to mcg/kg/min"
+   ],
+   "hl": [
+    "The reverse formula is mcg/kg/min = mL/hr × mcg/mL ÷ 60 ÷ kg",
+    "Hourly: 22 × 1,600 = 35,200 mcg/hr."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-016",
+  "set": {
+   "guide": [
+    "dc-iv-weight|Reverse it: mL/hr back to mcg/kg/min"
+   ],
+   "hl": [
+    "The reverse formula is mcg/kg/min = mL/hr × mcg/mL ÷ 60 ÷ kg"
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-018",
+  "set": {
+   "guide": [
+    "dc-iv-weight|The weight-based formula",
+    "dc-iv-weight|Vasoactive drips: dopamine, dobutamine, norepinephrine"
+   ],
+   "hl": [
+    "Divide pounds by 2.2.",
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-019",
+  "set": {
+   "guide": [
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "If the order is already per hour, such as mcg/kg/hr, leave out the 60."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-020",
+  "set": {
+   "guide": [
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "If the order is already per hour, such as mcg/kg/hr, leave out the 60."
+   ]
+  },
+  "why": "Point the guide at the part that teaches this step"
+ },
+ {
+  "id": "dc-wtiv-021",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-weight|Sedation and heart drips: propofol, esmolol, milrinone",
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Milrinone 20 mg in 100 mL is 200 mcg/mL.",
+    "Multiply the dose by weight and 60 to get mcg per hour, then divide by the concentration in mcg/mL."
+   ]
+  },
+  "why": "Same steps as dc-wtiv-014"
+ },
+ {
+  "id": "dc-wtiv-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "The rule is given in the stem; one application"
+ },
+ {
+  "id": "dc-wtiv-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "The rule is given in the stem; one application"
+ },
+ {
+  "id": "dc-wtiv-027",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-weight|Common traps with weight-based drips",
+    "dc-iv-pump|The pump formula: volume divided by hours"
+   ],
+   "hl": [
+    "For a mg/kg dose in a set bag over a set time, the pump rate is mL ÷ hours.",
+    "Vancomycin should run no faster than 10 mg/min."
+   ]
+  },
+  "why": "One division once the extra data are ignored; guide taught neither point"
+ },
+ {
+  "id": "dc-wtiv-028",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "dc-iv-weight|Common traps with weight-based drips",
+    "dc-iv-weight|The weight-based formula"
+   ],
+   "hl": [
+    "Leaving it out gives a rate 60 times too low.",
+    "Dose per hour: 5 × 80 × 60 = 24,000 mcg/hr."
+   ]
+  },
+  "why": "Works backward to find the error"
+ }
+]

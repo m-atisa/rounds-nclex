@@ -1,0 +1,90 @@
+{
+ "center": "Urinary tract infection (UTI)",
+ "note": "Germs, usually from the bowel, climb the urethra and multiply in the bladder or kidney.",
+ "branches": [
+  {
+   "title": "Why germs win",
+   "link": "is caused by",
+   "kind": "cause",
+   "points": [
+    "E. coli causes most; it climbs from the perineum",
+    "Stasis: holding urine, enlarged prostate, stones, pregnancy",
+    "Short female urethra, diabetes, spermicide, diaphragm",
+    "Every catheter day raises the risk"
+   ]
+  },
+  {
+   "title": "Bladder or kidney?",
+   "link": "is located by",
+   "kind": "sign",
+   "points": [
+    "Bladder: burning, urgency, frequency, pain over the pubic bone",
+    "Kidney: fever, chills, flank pain, vomiting",
+    "Infant: fever, poor feeding, irritable",
+    "Older adult: new confusion, falls, new incontinence"
+   ]
+  },
+  {
+   "title": "Get a good specimen",
+   "link": "is confirmed by",
+   "kind": "test",
+   "points": [
+    "Collect before the first antibiotic",
+    "Midstream clean catch; catheter port, never the bag",
+    "To the lab within 1 hour or refrigerate",
+    "Negative nitrite does not rule out a UTI"
+   ]
+  },
+  {
+   "title": "Drugs and comfort",
+   "link": "is treated with",
+   "kind": "med",
+   "points": [
+    "Bladder: one dose to 5 days; kidney: 7 to 14 days",
+    "Phenazopyridine: orange-red urine, 2 days, not an antibiotic",
+    "Nitrofurantoin: brown urine is fine; report cough",
+    "No symptoms: treat only in pregnancy or before urologic procedures"
+   ]
+  },
+  {
+   "title": "Prevent and teach",
+   "link": "is prevented by",
+   "kind": "teach",
+   "points": [
+    "Remove the catheter early; ask every day if needed",
+    "Bag below the bladder, off the floor, system closed",
+    "Void every 3 to 4 hours, wipe front to back",
+    "Drink 2 to 2.5 liters a day unless restricted"
+   ]
+  },
+  {
+   "title": "Call now",
+   "link": "turns dangerous with",
+   "kind": "danger",
+   "points": [
+    "New confusion, low BP, fast pulse: possible sepsis",
+    "Pregnant with regular tightening: possible preterm labor",
+    "Sudden drop in stent or catheter output with flank pain",
+    "Child under 2 with fever and no clear source"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "Fewer catheter days and regular voiding remove the cause"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Kidney infection needs longer or IV treatment"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "The culture shows which drug will work"
+  }
+ ],
+ "nclex": "Ask if the catheter is still needed, and treat new confusion or low blood pressure with a UTI as sepsis until ruled out."
+}

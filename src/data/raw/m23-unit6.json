@@ -157,7 +157,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "bestAnswer": true
@@ -220,7 +220,12 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "Motor and executive function: how we plan, organize, and carry out actions.",
+    "Cannot sequence medication tasks",
+    "Check if self-managing medicines is safe."
+   ]
   },
   {
    "id": "m23-u6-003",
@@ -258,7 +263,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hl": [
+    "Hearing aids or glasses missing or not working.",
+    "The client’s language and how well they speak the test language.",
+    "Education and cultural background.",
+    "Pain, fatigue, or medication effects."
+   ]
   },
   {
    "id": "m23-u6-004",
@@ -360,7 +371,7 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "exhibit": {
@@ -390,7 +401,16 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hl": [
+    "A client with dementia can get delirium from an infection.",
+    "A change over hours, with inattention, is delirium until proven otherwise.",
+    "Delirium is an acute, sudden onset of confusion or mental status change."
+   ],
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|Common traps"
+   ]
   },
   {
    "id": "m23-u6-007",
@@ -492,10 +512,19 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|What is normal at each age?",
+    "cognition-assessment|Sudden change: what comes first?"
+   ],
+   "hl": [
+    "A sudden drop, new psychotic signs, or self-harm risk needs action.",
+    "A new change in thinking is never just “bad behavior” or “old age.”",
+    "Do not delay care to finish a long memory test."
+   ]
   },
   {
    "id": "m23-u6-010",
@@ -532,7 +561,11 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "Universal targets everyone, selective targets high-risk groups, and indicated targets people with early signs.",
+    "Public campaigns for seat-belt and helmet use"
+   ]
   },
   {
    "id": "m23-u6-011",
@@ -563,7 +596,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
    "exhibit": {
@@ -589,7 +622,15 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|What does delirium look like?"
+   ],
+   "hl": [
+    "Then assess airway, breathing, circulation, vital signs, oxygen level, and a focused neuro exam.",
+    "Withdrawn, drowsy, slow to answer, drifts off mid-conversation"
+   ]
   },
   {
    "id": "m23-u6-012",
@@ -619,7 +660,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
    "bestAnswer": true
@@ -662,7 +703,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hl": [
+    "Glasses, hearing aids, and other assistive devices available",
+    "support normal sleep-wake cycles",
+    "Adequate pain management",
+    "familiar items without clutter"
+   ]
   },
   {
    "id": "m23-u6-014",
@@ -692,10 +739,17 @@
    ],
    "cjmm": "Take Action",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Can medicines help or harm?"
+   ],
+   "hl": [
+    "Nondrug calming and safety steps come first when they fit.",
+    "A prescriber uses them short-term only for severe distress or danger."
+   ]
   },
   {
    "id": "m23-u6-015",
@@ -725,10 +779,18 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Common traps",
+    "delirium|Nursing diagnoses, goals, and recovery"
+   ],
+   "hl": [
+    "Recovery means better attention and function. Harder to wake is a new problem.",
+    "“Client calm” is not enough if the client is now too sedated to engage."
+   ]
   },
   {
    "id": "m23-u6-016",
@@ -761,7 +823,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-assessment|What do screening tools tell you?",
+    "cognition-assessment|Common traps"
+   ],
+   "hl": [
+    "Hearing aids or glasses missing or not working.",
+    "Fix the hearing aids, then retest."
+   ]
   },
   {
    "id": "m23-u6-017",
@@ -894,7 +964,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
    "bestAnswer": true
@@ -1029,10 +1099,18 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|Common traps"
+   ],
+   "hl": [
+    "Depression also starts gradually. Attention may be decreased, but orientation is usually intact, and it is usually reversible.",
+    "Clients often answer “I don’t know.”"
+   ]
   },
   {
    "id": "m23-u6-025",
@@ -1071,7 +1149,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hl": [
+    "Teach families to report any sudden change.",
+    "It is not lying on purpose.",
+    "A client may need help sorting pills but can still choose meals and clothes.",
+    "Keep days predictable."
+   ]
   },
   {
    "id": "m23-u6-026",
@@ -1167,7 +1251,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cognition-alterations|Delirium, dementia, or depression?",
+    "cognition-alterations|What is psychosis?"
+   ],
+   "hl": [
+    "Delirium is an acute, sudden onset of confusion or mental status change.",
+    "Delirium, illness, drugs, withdrawal, and medicines can cause similar signs."
+   ]
   },
   {
    "id": "m23-u6-029",
@@ -1205,7 +1297,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hl": [
+    "Avoid alcohol throughout pregnancy. No amount is known to be safe.",
+    "Go to prenatal care and screening, and take folic acid as advised.",
+    "Use a correctly installed car seat and a helmet for wheeled sports.",
+    "Keep the child’s immunizations up to date."
+   ]
   },
   {
    "id": "m23-u6-030",
@@ -1334,10 +1432,18 @@
    ],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Delirium across the lifespan",
+    "delirium|Common traps"
+   ],
+   "hl": [
+    "Check blood pressure and mental status, and get the provider now.",
+    "New disorientation after birth is urgent until proven otherwise."
+   ]
   },
   {
    "id": "m23-u6-034",
@@ -1370,7 +1476,15 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "delirium|Nursing diagnoses, goals, and recovery"
+   ],
+   "hl": [
+    "Recovery means no injury, orientation, clear communication, and ADLs back toward baseline, not just calm behavior.",
+    "The client speaks clearly and moves logically between topics",
+    "The client performs ADLs"
+   ]
   },
   {
    "id": "m23-u6-035",
@@ -1437,7 +1551,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
    "bestAnswer": true

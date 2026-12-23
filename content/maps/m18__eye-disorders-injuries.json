@@ -1,0 +1,90 @@
+{
+ "center": "Eye disorders: slow or sudden?",
+ "note": "Painless and slow can wait for a visit. Painful and sudden cannot.",
+ "branches": [
+  {
+   "title": "Cataract",
+   "link": "may slowly be",
+   "kind": "concept",
+   "points": [
+    "Cloudy lens: painless blur, glare, faded colors",
+    "After surgery: shield at night, no rubbing",
+    "No bending at the waist, lifting, or straining",
+    "Report pain, nausea, vision loss, or a curtain"
+   ]
+  },
+  {
+   "title": "Open-angle glaucoma",
+   "link": "may silently be",
+   "kind": "concept",
+   "points": [
+    "No early symptoms; side vision goes first",
+    "Lost vision never returns; drops for life",
+    "Risks: over 60, family history, Black or Hispanic heritage",
+    "Press inner corner after each drop"
+   ]
+  },
+  {
+   "title": "Macula and retina",
+   "link": "may involve",
+   "kind": "concept",
+   "points": [
+    "AMD takes central vision; Amsler grid daily",
+    "Wavy lines: seen the same day",
+    "Wet AMD: anti-VEGF injections",
+    "Diabetes: silent damage, yearly dilated exam"
+   ]
+  },
+  {
+   "title": "Angle-closure emergency",
+   "link": "becomes urgent with",
+   "kind": "danger",
+   "points": [
+    "Severe eye pain, halos, vomiting, fixed mid-dilated pupil",
+    "Emergency care now; lower the eye pressure",
+    "No atropine, scopolamine, or diphenhydramine",
+    "Keep the room lit; iridotomy follows"
+   ]
+  },
+  {
+   "title": "Eye injuries",
+   "link": "becomes urgent with",
+   "kind": "action",
+   "points": [
+    "Chemical: flush first, 15 minutes, neutral pH",
+    "Impaled object: leave it, shield, cover both eyes",
+    "Blood in front of eye: head up, shield, no NSAIDs",
+    "Orbital fracture: do not blow the nose"
+   ]
+  },
+  {
+   "title": "Drops and low vision",
+   "link": "is managed with",
+   "kind": "med",
+   "points": [
+    "Timolol: slow pulse, wheezing; avoid in asthma",
+    "Latanoprost: bedtime, darkens iris",
+    "Pilocarpine: small pupil, poor night vision",
+    "Low vision: say your name, offer your arm"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Same disease family, very different speed"
+  },
+  {
+   "from": 5,
+   "to": 1,
+   "label": "Drops prevent more loss but never restore sight"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "Both threaten sight within minutes to hours"
+  }
+ ],
+ "nclex": "Sudden plus painful plus vision change goes first. Flush chemicals before any exam. An eye drop can slow the heart."
+}

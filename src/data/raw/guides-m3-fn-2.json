@@ -179,7 +179,10 @@
      "check": {
       "q": "A client says, “I slept nine hours and I’m still exhausted.” Fatigue or a sleep problem?",
       "a": "Fatigue. Rest did not restore her energy. Look for causes such as anemia."
-     }
+     },
+     "bullets": [
+      "Snoring with pauses in a client on opioids is a breathing risk. Start continuous oxygen monitoring and report it."
+     ]
     },
     {
      "heading": "Emotional, spiritual, and social alterations",
@@ -213,7 +216,10 @@
      "check": {
       "q": "A wife caring for her husband at home says, “I can’t remember the last time I saw my own doctor.” Which alteration is this?",
       "a": "Caregiver burden. Explore her needs and offer respite resources."
-     }
+     },
+     "bullets": [
+      "Client says they cannot stop drinking? First ask when the last drink was and how much they usually drink. Withdrawal can be deadly."
+     ]
     },
     {
      "heading": "Home and hospital environment alterations",
@@ -304,7 +310,10 @@
      "check": {
       "q": "A client with advanced dementia pulls at her hip dressing and moans when turned. Which tool fits?",
       "a": "PAINAD. She cannot self-report and has a painful cause."
-     }
+     },
+     "bullets": [
+      "Chart the tool, the score, and what you saw: “PAINAD 6 with turning: grimace, moaning.” Do not write it as “pain 6/10.”"
+     ]
     },
     {
      "heading": "Exam, diagnostic tests, and lifespan considerations",
@@ -403,6 +412,9 @@
       "D can mask pain and raises fall and delirium risk.",
       "The answer is B. PAINAD is built for advanced dementia.",
       "Strategy: when a client cannot self-report, look for pain first."
+     ],
+     "bullets": [
+      "Several clients? See the one with a sudden, unexpected change first, such as new confusion after surgery. Usual pain and expected nausea can wait briefly."
      ]
     },
     {

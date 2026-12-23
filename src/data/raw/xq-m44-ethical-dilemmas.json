@@ -34,7 +34,15 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-dilemmas|What is an ethical dilemma?",
+    "ethical-dilemmas|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "The classic pair is autonomy vs beneficence.",
+    "Abuse or a threat to harm someone must be reported"
+   ]
   },
   {
    "id": "m44-ed-002",
@@ -140,7 +148,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?",
+    "ethical-principles|Advance directives, ethics committees, and decisions"
+   ],
+   "hl": [
+    "So may a surrogate using the client’s wishes.",
+    "A surrogate should decide based on what the client would have wanted."
+   ]
   },
   {
    "id": "m44-ed-005",
@@ -532,7 +548,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -664,7 +680,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "bestAnswer": true
   },
@@ -838,7 +854,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation"
   },
   {
@@ -870,9 +886,17 @@
    ],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-dilemmas|Organ donation: who decides, and when?",
+    "ethical-dilemmas|Worked case: Marcus, brain death, and donation"
+   ],
+   "hl": [
+    "family cannot override a person’s own recorded choice to donate.",
+    "The OPO or a specially trained requester talks with the family."
+   ]
   },
   {
    "id": "m44-ed-024",
@@ -990,7 +1014,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -1022,7 +1046,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1314,7 +1338,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-dilemmas|Teens and pregnant clients: whose rights?"
+   ],
+   "hl": [
+    "must be shared. If a teen mentions suicide, stay, and ask directly about a plan and means."
+   ]
   },
   {
    "id": "m44-ed-036",

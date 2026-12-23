@@ -1,0 +1,117 @@
+[
+ {
+  "lesson": "m44/ethical-dilemmas",
+  "find": "Abuse, or a risk of suicide or of harming others, must be shared.",
+  "replace": "Abuse, or a risk of suicide or of harming others, must be shared. If a teen mentions suicide, stay, and ask directly about a plan and means.",
+  "why": "m44-ed-035 needs this action."
+ },
+ {
+  "lesson": "m44/ethical-dilemmas",
+  "find": "but they must not abandon the client.",
+  "replace": "but they must not abandon the client. Stay, ask what is driving the request, and tell the provider.",
+  "why": "final-110 and m44-x1-062 need this action."
+ },
+ {
+  "id": "m44-ed-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-ed-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-ed-022",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-ed-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-ed-027",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-ed-023",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "ethical-dilemmas|Organ donation: who decides, and when?",
+    "ethical-dilemmas|Worked case: Marcus, brain death, and donation"
+   ],
+   "hl": [
+    "family cannot override a person’s own recorded choice to donate.",
+    "The OPO or a specially trained requester talks with the family."
+   ]
+  },
+  "why": "The lesson works this case; highlight adds both rules."
+ },
+ {
+  "id": "m44-ed-001",
+  "set": {
+   "guide": [
+    "ethical-dilemmas|What is an ethical dilemma?",
+    "ethical-dilemmas|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "The classic pair is autonomy vs beneficence.",
+    "Abuse or a threat to harm someone must be reported"
+   ]
+  },
+  "why": "Points to the pair and the legal duties."
+ },
+ {
+  "id": "m44-ed-004",
+  "set": {
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?",
+    "ethical-principles|Advance directives, ethics committees, and decisions"
+   ],
+   "hl": [
+    "So may a surrogate using the client’s wishes.",
+    "A surrogate should decide based on what the client would have wanted."
+   ]
+  },
+  "why": "Points to the client’s wishes."
+ },
+ {
+  "id": "m44-ed-035",
+  "set": {
+   "guide": [
+    "ethical-dilemmas|Teens and pregnant clients: whose rights?"
+   ],
+   "hl": [
+    "must be shared. If a teen mentions suicide, stay, and ask directly about a plan and means."
+   ]
+  },
+  "why": "Points to the first action."
+ },
+ {
+  "id": "nur111-final-110",
+  "set": {
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?"
+   ],
+   "hl": [
+    "Stay, ask what is driving the request, and tell the provider.",
+    "Another person gives a drug to cause death"
+   ]
+  },
+  "why": "Highlight was a case detail."
+ }
+]

@@ -185,7 +185,8 @@
      "bullets": [
       "Assess pain with a standard scale for every client, and treat by the client's report and the protocol, not by appearance or calmness.",
       "Never assume a diagnosis or drug response from how someone looks.",
-      "Notice your own <b>implicit bias</b>: automatic attitudes you did not choose but can correct."
+      "Notice your own <b>implicit bias</b>: automatic attitudes you did not choose but can correct.",
+      "<b>Example of structural racism:</b> an older kidney function formula adjusted results by race. It made some Black clients look healthier than they were and delayed transplant listing. Race-free formulas are now the standard."
      ],
      "check": {
       "q": "Two clients after the same surgery rate pain 8/10. One is Black and chatting calmly with family. The nurse gives him half the ordered dose range. What went wrong?",
@@ -221,7 +222,11 @@
        ]
       ]
      },
-     "example": "<p><b>Emergency care is a right:</b> the federal law EMTALA requires hospitals with emergency departments that take Medicare to screen and stabilize anyone with an emergency. This applies regardless of ability to pay or immigration status. Staff may not delay care to ask about payment or legal status.</p>"
+     "example": "<p><b>Emergency care is a right:</b> the federal law EMTALA requires hospitals with emergency departments that take Medicare to screen and stabilize anyone with an emergency. This applies regardless of ability to pay or immigration status. Staff may not delay care to ask about payment or legal status.</p>",
+     "bullets": [
+      "<b>EMTALA covers active labor too.</b> Screen and stabilize her first, whatever her insurance or legal status.",
+      "<b>No vaccine records?</b> Treat an adult as not vaccinated and start catch-up vaccines. Do not wait for papers from another country."
+     ]
     },
     {
      "heading": "Sexual orientation and LGBTQ+ health",
@@ -232,7 +237,10 @@
       "Ask, do not assume: \"Who are the important people in your life?\" Use the name and pronouns the client gives you.",
       "Recognize same-sex partners as family and support people.",
       "Screen in private for depression, suicide risk, and alcohol or drug use. Nurses can be a key source of support and referral.",
-      "Advocate for an affirming setting: inclusive forms, privacy, and no tolerance for staff mocking."
+      "Advocate for an affirming setting: inclusive forms, privacy, and no tolerance for staff mocking.",
+      "<b>Sexual history:</b> ask about behavior, not labels: “Do you have sex with men, women, or both?”",
+      "<b>Visitors:</b> hospitals that take Medicare must let clients choose their visitors, including a same-sex or unmarried partner. If a policy shuts a partner out, advocate for the client.",
+      "<b>Family rejection or losing a home raises suicide risk.</b> Ask directly about suicidal thoughts first. Housing and support groups come next."
      ],
      "check": {
       "q": "A transgender client says, \"Last time, staff kept calling me by my old name, so I stopped coming.\" What does this show, and what does the nurse do?",
@@ -352,7 +360,11 @@
        ]
       ]
      },
-     "example": "<p><b>Teach POST-BIRTH warning signs (AWHONN).</b> Call 911 for: <b>P</b>ain in the chest, <b>O</b>bstructed breathing, <b>S</b>eizures, or <b>T</b>houghts of hurting herself or her baby. Call the provider for: <b>B</b>leeding that soaks a pad in an hour or clots egg-size or bigger, an <b>I</b>ncision that is not healing, a <b>R</b>ed or swollen leg, a <b>T</b>emperature of 100.4°F or higher, or a <b>H</b>eadache that medicine does not help or that comes with vision changes.</p>"
+     "example": "<p><b>Teach POST-BIRTH warning signs (AWHONN).</b> Call 911 for: <b>P</b>ain in the chest, <b>O</b>bstructed breathing, <b>S</b>eizures, or <b>T</b>houghts of hurting herself or her baby. Call the provider for: <b>B</b>leeding that soaks a pad in an hour or clots egg-size or bigger, an <b>I</b>ncision that is not healing, a <b>R</b>ed or swollen leg, a <b>T</b>emperature of 100.4°F or higher, or a <b>H</b>eadache that medicine does not help or that comes with vision changes.</p>",
+     "bullets": [
+      "<b>Income does not explain the whole gap.</b> It remains even for Black women with college degrees. Bias and dismissed symptoms play a role.",
+      "<b>“Everyone would be better off without me”</b> is a warning sign. Ask directly if she is thinking about killing herself, even if her vital signs are normal."
+     ]
     },
     {
      "heading": "North Carolina practice note",

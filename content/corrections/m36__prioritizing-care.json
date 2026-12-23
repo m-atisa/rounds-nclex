@@ -1,0 +1,86 @@
+[
+ {
+  "id": "m36-pc-017",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m36-pc-038",
+  "set": {
+   "guide": [
+    "prioritizing-care|Worked case: ranking clients A to D",
+    "prioritizing-care|High, medium, and low priority"
+   ],
+   "hl": [
+    "Rising pain or numbness can mean compartment syndrome.",
+    "Do neurovascular checks now and call the provider."
+   ]
+  },
+  "why": "Opened triage levels; these lines give the action."
+ },
+ {
+  "id": "m36-pc-006",
+  "set": {
+   "guide": [
+    "prioritizing-care|The urgency factor: four levels"
+   ],
+   "hl": [
+    "It rises when the client’s condition changes, when health declines, and when the problem is complex."
+   ]
+  },
+  "why": "Points to the three factors tested."
+ },
+ {
+  "id": "m36-pc-014",
+  "set": {
+   "guide": [
+    "prioritizing-care|Weighing ethics, safety, and resources",
+    "prioritizing-care|Common traps on prioritizing questions"
+   ],
+   "hl": [
+    "A life-threatening problem comes before a psychosocial one."
+   ]
+  },
+  "why": "Points to the deciding rule."
+ },
+ {
+  "id": "m36-pc-036",
+  "set": {
+   "guide": [
+    "prioritizing-care|Worked case: ranking clients A to D"
+   ],
+   "hl": [
+    "D’s mean arterial pressure is about 60, which points to shock, often from bleeding.",
+    "check pulse, mental status, dressing, and drains. Call rapid response, keep the client flat, and give fluids as ordered."
+   ]
+  },
+  "why": "Adds the action."
+ },
+ {
+  "id": "nur111-final-069",
+  "set": {
+   "guide": [
+    "prioritizing-care|The urgency factor: four levels"
+   ],
+   "hl": [
+    "Medium-high urgency; could become life threatening if delayed"
+   ]
+  },
+  "why": "Highlight skipped the critical row."
+ },
+ {
+  "id": "nur111-final-095",
+  "set": {
+   "guide": [
+    "prioritizing-care|High, medium, and low priority",
+    "prioritizing-care|The urgency factor: four levels"
+   ],
+   "hl": [
+    "Life-threatening, an ABC problem, or likely to become life threatening soon"
+   ]
+  },
+  "why": "Points to the high-priority rule."
+ }
+]

@@ -65,7 +65,15 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Children’s grief by developmental stage",
+    "grief-lifespan|Talking with children about death"
+   ],
+   "hl": [
+    "A 5- to 7-year-old may believe a bad thought caused the death.",
+    "“It’s not your fault. Nothing you thought or did made this happen.”"
+   ]
   },
   {
    "id": "m27-gl-003",
@@ -100,7 +108,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "grief-lifespan|Children’s grief by developmental stage",
+    "grief-lifespan|Complicated and traumatic grief in children"
+   ],
+   "hl": [
+    "Guilt, eating and sleep changes, more nightmares, fear others will die, acting as if nothing happened",
+    "prolonged mutism or total silence, preoccupation with death",
+    "Talk of wanting to die"
+   ]
   },
   {
    "id": "m27-gl-004",
@@ -301,7 +318,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "grief-lifespan|Who died matters: the significance of the loss",
+    "grief-lifespan|Talking with children about death"
+   ],
+   "hl": [
+    "Reassure about who will care for them; keep routines; involve the surviving caregiver",
+    "“You will be taken care of. Here is who will take care of you.”"
+   ]
   },
   {
    "id": "m27-gl-010",
@@ -571,7 +596,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Caring for a dying child and the family"
+   ],
+   "hl": [
+    "Give pain medicine on time and as needed. Use a pain scale that fits the child’s age. Do not wait for the child to ask."
+   ]
   },
   {
    "id": "m27-gl-018",
@@ -682,7 +713,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Caring for a dying child and the family"
+   ],
+   "hl": [
+    "First ask what the child has noticed or is thinking. Then answer honestly at the child’s level, with the parents involved.",
+    "Children who are dying often sense it, even when no one says so."
+   ]
   },
   {
    "id": "m27-gl-021",
@@ -880,7 +918,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Perinatal loss: when a baby dies",
+    "grief-lifespan|Worked case: Mr. Ellis, four months a widower"
+   ],
+   "hl": [
+    "Screen for depression and suicidal thoughts.",
+    "ask directly, “Are you thinking about killing yourself?”"
+   ]
   },
   {
    "id": "m27-gl-027",
@@ -986,7 +1032,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Assessing and caring for grieving older adults",
+    "grief-lifespan|Prolonged grief disorder: when grief gets stuck"
+   ],
+   "hl": [
+    "In older adults they can cause falls and confusion. A client who falls after taking them needs a call right away.",
+    "Avoid sleep aids and sedatives"
+   ]
   },
   {
    "id": "m27-gl-030",
@@ -1015,7 +1069,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1048,7 +1102,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1293,7 +1347,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Assessing and caring for grieving older adults"
+   ],
+   "hl": [
+    "the client shares memories, eats and regains weight, and stays connected. Hiding all reminders or sleeping all day is not healing."
+   ]
   },
   {
    "id": "m27-gl-039",
@@ -1431,7 +1491,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "grief-lifespan|Who died matters: the significance of the loss"
+   ],
+   "hl": [
+    "the loss can feel like losing a parent. Plan the same level of support.",
+    "Often the first death; sparks fear of losing parents"
+   ]
   }
  ]
 }

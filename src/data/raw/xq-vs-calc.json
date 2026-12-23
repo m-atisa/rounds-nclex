@@ -273,7 +273,7 @@
    "id": "vs-calc-012",
    "topic": "vs-basics-temperature",
    "ref": "Vital Signs · Vital Signs Basics, Temperature & Conversions · Unit 1 temperature conversion practice",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
@@ -341,7 +341,15 @@
    "rationale": "MAP weights the diastolic pressure more because the heart spends about two-thirds of each beat in diastole: add one-third of the pulse pressure to the diastolic. Averaging systolic and diastolic (72) overstates it. A MAP of 67 is just above the 65 mm Hg minimum for organ perfusion, so reassess often and report a falling trend.",
    "takeaway": "MAP = diastolic + one-third of the pulse pressure. Below 65 mm Hg, organs are underperfused.",
    "hintContent": "Find the pulse pressure (systolic minus diastolic), take one-third of it, and add it to the diastolic.",
-   "hintStrategy": "Sense-check: the MAP always sits closer to the diastolic than to the systolic number."
+   "hintStrategy": "Sense-check: the MAP always sits closer to the diastolic than to the systolic number.",
+   "guide": [
+    "vs-blood-pressure-map|Calculating MAP step by step",
+    "vs-blood-pressure-map|MAP: a measure of organ perfusion"
+   ],
+   "hl": [
+    "MAP = DBP + 1/3 (SBP − DBP): subtract, divide by three, add to the diastolic, and round to a whole number.",
+    "Below 60–65, organs may not get enough blood."
+   ]
   },
   {
    "id": "vs-calc-015",
@@ -397,7 +405,7 @@
    "id": "vs-calc-017",
    "topic": "vs-blood-pressure-map",
    "ref": "Vital Signs · Blood Pressure Categories, Accurate Readings & MAP · Unit 1 vital signs slides (MAP)",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
@@ -497,7 +505,7 @@
    "id": "vs-calc-021",
    "topic": "vs-blood-pressure-map",
    "ref": "Vital Signs · Blood Pressure Categories, Accurate Readings & MAP · Unit 1 vital signs slides (MAP)",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
@@ -516,7 +524,15 @@
    "rationale": "MAP weights the diastolic pressure more because the heart spends about two-thirds of each beat in diastole: add one-third of the pulse pressure to the diastolic. Averaging systolic and diastolic (67) overstates it. A MAP below 65 mm Hg means the organs may not be getting enough blood. Recheck, assess the client (mental status, skin, urine output), and notify the provider or rapid response now.",
    "takeaway": "MAP = diastolic + one-third of the pulse pressure. Below 65 mm Hg, organs are underperfused.",
    "hintContent": "Find the pulse pressure (systolic minus diastolic), take one-third of it, and add it to the diastolic.",
-   "hintStrategy": "Sense-check: the MAP always sits closer to the diastolic than to the systolic number."
+   "hintStrategy": "Sense-check: the MAP always sits closer to the diastolic than to the systolic number.",
+   "guide": [
+    "vs-blood-pressure-map|Calculating MAP step by step",
+    "vs-blood-pressure-map|MAP: a measure of organ perfusion"
+   ],
+   "hl": [
+    "MAP = DBP + 1/3 (SBP − DBP): subtract, divide by three, add to the diastolic, and round to a whole number.",
+    "Below 60–65, organs may not get enough blood."
+   ]
   },
   {
    "id": "vs-calc-022",

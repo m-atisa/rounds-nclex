@@ -32,7 +32,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The client with a new change in breathing, oxygen level, circulation, or alertness."
+   ]
   },
   {
    "id": "m39-x1-002",
@@ -427,7 +433,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ],
+   "hl": [
+    "step in and make the client safe first. Give the UAP feedback in private afterward."
+   ]
   },
   {
    "id": "m39-x1-013",
@@ -493,7 +505,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -525,7 +537,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|What if the unit is short-staffed?"
+   ],
+   "hl": [
+    "assign stable clients whose care uses skills the nurse already has"
+   ]
   },
   {
    "id": "m39-x1-016",
@@ -618,7 +636,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|Who does what: RN, LPN, or UAP?"
+   ],
+   "hl": [
+    "Initial assessment, care plan, first teaching, unstable clients",
+    "The LPN collects data and reinforces teaching the RN already did."
+   ]
   },
   {
    "id": "m39-x1-019",
@@ -653,7 +678,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "managing-care|Seven ways to organize nursing care",
+    "managing-care|Two safety alerts: client choices and handoffs"
+   ],
+   "hl": [
+    "Client and family at the center of planning and decisions; respects culture and religion"
+   ]
   },
   {
    "id": "m39-x1-020",
@@ -715,7 +747,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|How the NCLEX tests this"
+   ],
+   "hl": [
+    "or a slow breathing rate after an opioid, comes before pain, scheduled medicines, or teaching."
+   ]
   },
   {
    "id": "m39-x1-021",
@@ -921,7 +959,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|Two safety alerts: client choices and handoffs",
+    "managing-care|North Carolina practice note"
+   ],
+   "hl": [
+    "Tell the charge nurse or supervisor right away so the person is removed from care."
+   ]
   },
   {
    "id": "m39-x1-026",
@@ -952,7 +997,15 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "managing-care|Who does what: RN, LPN, or UAP?",
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ],
+   "hl": [
+    "Assessment, teaching, medications, interpreting findings, unstable clients",
+    "If a task needs judgment, or the client is new or unstable, it stays with the RN."
+   ]
   },
   {
    "id": "m39-x1-027",
@@ -1117,7 +1170,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "a fast pulse with low blood pressure can mean bleeding. Put the client back to bed and assess now."
+   ]
   },
   {
    "id": "m39-x1-032",
@@ -1316,7 +1375,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1414,7 +1473,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "guide": [
+    "case-management|Case management across the lifespan"
+   ],
+   "hl": [
+    "ask a pharmacist to review them all, look for duplicates, and send one list to every prescriber."
+   ]
   },
   {
    "id": "m39-x1-040",
@@ -1639,7 +1704,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "A warm, swollen, painful calf can mean a clot. Stop walking, keep the client in bed, and notify the provider."
+   ]
   },
   {
    "id": "m39-x1-047",
@@ -1700,7 +1771,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "case-management|Case management across the lifespan"
+   ],
+   "hl": [
+    "link the client to prenatal care plus medicine treatment, such as methadone or buprenorphine."
+   ]
   },
   {
    "id": "m39-x1-049",
@@ -1738,7 +1815,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "case-management|Case management across the lifespan"
+   ],
+   "hl": [
+    "arrange feeding help and special bottles first.",
+    "Do not close the case after the lip repair."
+   ]
   },
   {
    "id": "m39-x1-050",
@@ -1836,7 +1920,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "case-management|Case management across the lifespan",
+    "case-management|North Carolina practice note"
+   ],
+   "hl": [
+    "do not promise to keep it secret. Say kindly that you must report it so the client can get help."
+   ]
   },
   {
    "id": "m39-x1-052",
@@ -1867,7 +1958,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "case-management|The case manager's four core jobs"
+   ],
+   "hl": [
+    "use a professional interpreter, not a relative. Ask the client whom to include in decisions."
+   ]
   },
   {
    "id": "m39-x1-053",
@@ -1905,7 +2002,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "case-management|What makes a program work?"
+   ],
+   "hl": [
+    "confirm the ventilator and backup power, tell the power company"
+   ]
   },
   {
    "id": "m39-x1-054",
@@ -2066,7 +2169,14 @@
       }
      }
     ]
-   }
+   },
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "The bedside nurse assesses, keeps the client safe, and notifies per the pathway; the case manager adjusts the plan and studies trends.",
+    "Chart the variance, what you did, and whom you told."
+   ]
   },
   {
    "id": "m39-x1-058",
@@ -2097,7 +2207,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "check the glucose and ask about nausea and vomiting first. Then work on the cost."
+   ]
   },
   {
    "id": "m39-x1-059",
@@ -2126,7 +2242,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "exhibit": {
     "tabs": [
@@ -2155,7 +2271,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What do deductible, co-pay, and coinsurance mean?"
+   ],
+   "hl": [
+    "The client pays the first $1,000. Of the remaining $2,000, the client pays 20%, or $400."
+   ]
   },
   {
    "id": "m39-x1-060",
@@ -2250,7 +2372,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "exhibit": {
     "tabs": [
@@ -2354,7 +2476,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|How do DRGs and prospective payment work?"
+   ],
+   "hl": [
+    "new confusion or a falling SpO2 goes to the provider before the client leaves, no matter the planned date."
+   ]
   },
   {
    "id": "m39-x1-065",
@@ -2658,7 +2787,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "Ask for the product that fits the wound and explain why."
+   ]
   },
   {
    "id": "m39-x1-073",
@@ -2724,7 +2859,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "need emergency transport now, even if the client fears the cost."
+   ]
   },
   {
    "id": "m39-x1-075",
@@ -2793,7 +2934,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "cost-effective-care|How do DRGs and prospective payment work?",
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "Examples are stage 3 or 4 pressure injuries, falls with injury, catheter urinary infections (CAUTI), and central line bloodstream infections (CLABSI).",
+    "Turning every 2 hours, a skin check each shift, and nutrition support would have cost far less."
+   ]
   },
   {
    "id": "m39-x1-077",
@@ -2824,7 +2973,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "reteach right away and have the client show you again before discharge."
+   ]
   },
   {
    "id": "m39-x1-078",
@@ -2855,7 +3010,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|How does the U.S. compare with other countries?"
+   ],
+   "hl": [
+    "fewer infections, ED visits, and catheter days."
+   ]
   },
   {
    "id": "m39-x1-079",
@@ -2921,7 +3083,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -3025,7 +3187,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "give the scarce resource to the client in the most danger now"
+   ]
   },
   {
    "id": "m39-x1-084",
@@ -3060,7 +3228,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|How do DRGs and prospective payment work?"
+   ],
+   "hl": [
+    "Lower spending with more falls is not success."
+   ]
   },
   {
    "id": "m39-x1-085",
@@ -3095,7 +3270,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "cost-effective-care|What can the bedside nurse do?",
+    "cost-effective-care|Who pays for care?"
+   ],
+   "hl": [
+    "When a client cannot afford care, assess the barrier.",
+    "teach-back, an affordability check, follow-up within 7 days"
+   ]
   },
   {
    "id": "m39-x1-086",
@@ -3384,7 +3567,7 @@
     "Incorrect. The U.S. spends more than any of these countries.",
     "Correct. The U.S. spends the most but has the highest chronic disease burden and the lowest life expectancy."
    ],
-   "rationale": "Commonwealth Fund comparisons show the U.S. spends more on health care than other high-income countries, yet has the highest obesity rate, chronic disease burden, and suicide rate, and the lowest life expectancy. Its 2017 DALY rate was 31% higher than in other developed countries. The idea that more spending buys longer lives is tempting but wrong. Preventive care is a solution to cost, not a driver; the main drivers are administrative waste, high drug prices, and public health shocks.",
+   "rationale": "Commonwealth Fund comparisons show the U.S. spends more on health care than other high-income countries. Yet it has the highest obesity rate and chronic disease burden, a high suicide rate, and the lowest life expectancy. It also loses more healthy years of life to illness and early death. The idea that more spending buys longer lives is tempting but wrong. Preventive care is a solution to cost, not a driver. The main drivers are administrative waste, high drug prices, and public health shocks.",
    "takeaway": "In the U.S., the highest spending does not produce the best health outcomes.",
    "hintContent": "Does more money spent mean better health in the U.S.?",
    "hintStrategy": "For teaching evaluation items, pick the statement that matches the facts and reject common assumptions.",
@@ -3393,7 +3576,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "cost-effective-care|How does the U.S. compare with other countries?"
+   ],
+   "hl": [
+    "the most spending, yet the highest obesity rate, the highest chronic disease burden, a high suicide rate, and the lowest life expectancy."
+   ]
   },
   {
    "id": "m39-x1-095",

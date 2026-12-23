@@ -1,0 +1,93 @@
+[
+ {
+  "lesson": "m21/infectious-skin-disorders",
+  "find": "acetaminophen, never aspirin, because aspirin is linked to Reye syndrome.",
+  "replace": "acetaminophen, never aspirin, because aspirin is linked to Reye syndrome. Vomiting, confusion, or unusual sleepiness needs urgent care now.",
+  "why": "m21-x1-059 turns on these signs."
+ },
+ {
+  "lesson": "m21/infectious-skin-disorders",
+  "append": {
+   "section": "How do you manage scabies?",
+   "field": "bullets",
+   "value": "Stop contact precautions 24 hours after effective treatment, per policy. Do not wait for the itching to stop."
+  },
+  "why": "m21c-021 tests when precautions end; the lesson never said."
+ },
+ {
+  "lesson": "m21/infectious-skin-disorders",
+  "find": "Some HPV types are linked to cancers, such as cervical cancer.",
+  "replace": "Some other HPV types, not the ones that cause common hand warts, are linked to cancers, such as cervical cancer.",
+  "why": "The old wording implied that finger warts can turn into cancer."
+ },
+ {
+  "id": "m21-x1-074",
+  "set": {
+   "options[0]": "\"Picking spreads warts. They come from HPV, and some other HPV types raise cancer risk.\""
+  },
+  "why": "Clarifies that common wart types are not the cancer types."
+ },
+ {
+  "id": "m21-x1-065",
+  "set": {
+   "guide": [
+    "infectious-skin-disorders|How do you stop the spread?",
+    "infectious-skin-disorders|Worked case: a sick child at school"
+   ],
+   "hl": [
+    "Fever with spreading redness means the infection may be moving beyond the skin. Notify the provider promptly.",
+    "the infection may be spreading into the body.",
+    "Meaning: impetigo. Contagious, but stable."
+   ]
+  },
+  "why": "Guide opened chickenpox; the question is about a spreading wound infection."
+ },
+ {
+  "id": "m21-x1-077",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "infectious-skin-disorders|What are shingles, herpes, and warts?",
+    "infectious-skin-disorders|What is chickenpox?"
+   ],
+   "hl": [
+    "A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff.",
+    "airborne plus contact precautions in a negative-pressure room until all lesions crust."
+   ]
+  },
+  "why": "Main part is shingles; one-rule application."
+ },
+ {
+  "id": "m21c-021",
+  "set": {
+   "guide": [
+    "infectious-skin-disorders|How do you manage scabies?"
+   ],
+   "hl": [
+    "Start contact precautions, treat everyone at the same time from neck to toes, and expect itching to linger.",
+    "Hot-wash and dry recent bedding, clothes, and towels, or seal them in a bag for several days.",
+    "Stop contact precautions 24 hours after effective treatment, per policy. Do not wait for the itching to stop."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x1-059",
+  "set": {
+   "guide": [
+    "infectious-skin-disorders|What is chickenpox?"
+   ],
+   "hl": [
+    "aspirin is linked to Reye syndrome. Vomiting, confusion, or unusual sleepiness needs urgent care now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21a-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies taught care steps to one client."
+ }
+]

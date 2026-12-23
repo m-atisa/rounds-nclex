@@ -1,0 +1,154 @@
+[
+ {
+  "lesson": "m6/fe-iv-tonicity-safety",
+  "find": "Faster correction risks osmotic demyelination syndrome.",
+  "replace": "Faster correction risks osmotic demyelination syndrome. If sodium climbs too fast, pause the infusion and call the provider, even if the client looks better.",
+  "why": "Q004 action"
+ },
+ {
+  "lesson": "m6/fe-iv-tonicity-safety",
+  "find": "Clients with heart or kidney disease handle the extra volume poorly.",
+  "replace": "Clients with heart or kidney disease handle the extra volume poorly. For new crackles or dyspnea, stop the infusion, sit the client up, give oxygen, and call.",
+  "why": "Q027 action"
+ },
+ {
+  "lesson": "m6/fe-iv-tonicity-safety",
+  "find": "and recheck the volume infused each hour.",
+  "replace": "and recheck the volume infused each hour. If the rate is wrong, fix the rate first. Then assess the client, call the provider, and file a report.",
+  "why": "Q038 order of actions"
+ },
+ {
+  "lesson": "m6/fe-iv-tonicity-safety",
+  "find": "Include any additives, the date and time hung, and your initials.",
+  "replace": "Include any additives, the date and time hung, and your initials. First check the bag for leaks, cloudiness, and its expiration date. Chart the fluid, the rate, and how the site looks now.",
+  "why": "Q023 and Q031 facts"
+ },
+ {
+  "id": "m6-ivt-004",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "If sodium climbs too fast, pause the infusion and call the provider, even if the client looks better.",
+    "providers usually cap the rise at about 8 to 10 mEq/L in 24 hours"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-ivt-017",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Matching the fluid to the sodium",
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "Often fluid restriction, not more saline"
+   ]
+  },
+  "why": "deciding row is in part 6"
+ },
+ {
+  "id": "m6-ivt-024",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Hypotonic fluids: never for brain or third-space risk",
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "a change in level of consciousness (often first), motor or sensory deficits, and pupils that change size or react slowly to light"
+   ]
+  },
+  "why": "brain signs are in part 4"
+ },
+ {
+  "id": "m6-ivt-027",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "For new crackles or dyspnea, stop the infusion, sit the client up, give oxygen, and call."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-ivt-031",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Sterile technique, labels, and tubing changes"
+   ],
+   "hl": [
+    "Include any additives, the date and time hung, and your initials.",
+    "Chart the fluid, the rate, and how the site looks now."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-ivt-038",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Macrodrip, microdrip, and setting the pump"
+   ],
+   "hl": [
+    "If the rate is wrong, fix the rate first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-ivt-041",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Infiltration vs. phlebitis"
+   ],
+   "hl": [
+    "Strong fluids such as 3% saline and D10 or higher fall in this group.",
+    "Cool, pale, swollen, painful; may be taut"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-ivt-042",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Sterile technique, labels, and tubing changes"
+   ],
+   "hl": [
+    "Keep the spike and tubing ends sterile. If one touches anything, replace it."
+   ]
+  },
+  "why": "HL missed the spike rule"
+ },
+ {
+  "id": "nur111-final-019",
+  "set": {
+   "guide": [
+    "fe-iv-tonicity-safety|Isotonic fluids and colloids: filling the vessels"
+   ],
+   "hl": [
+    "especially in older adults and clients with heart failure, edema, or kidney disease",
+    "crackles, new shortness of breath, distended neck veins, or a quick weight gain"
+   ]
+  },
+  "why": "GUIDE opened hypertonic fluids; item is 0.9% saline"
+ },
+ {
+  "id": "m6-ivt-037",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "interprets several cues and picks a fluid"
+ },
+ {
+  "id": "m6-ivt-007",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies cues to choose a first action"
+ }
+]

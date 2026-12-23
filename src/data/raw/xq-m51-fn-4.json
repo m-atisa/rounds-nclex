@@ -63,7 +63,16 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Order types and unclear orders",
+    "med-safety-admin|How the NCLEX tests this"
+   ],
+   "hl": [
+    "STAT",
+    "Given immediately, and only once",
+    "rank by risk to the client, then by order type."
+   ]
   },
   {
    "id": "m51-ma-003",
@@ -265,7 +274,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|The six rights and the check for each"
+   ],
+   "hl": [
+    "stop. Recheck the label, order, and MAR before you explain anything.",
+    "Compare the label with the order three times."
+   ]
   },
   {
    "id": "m51-ma-009",
@@ -327,7 +343,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "Ask why the client refuses. Explain the purpose and the risks of skipping it.",
+    "Chart the refusal and notify the prescriber."
+   ]
   },
   {
    "id": "m51-ma-011",
@@ -387,7 +410,7 @@
    "alsoTests": [],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -426,7 +449,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "med-safety-admin|Error-prone abbreviations: write it out"
+   ],
+   "hl": [
+    "Read as 0 or 4, so “10U” looks like 100",
+    "Mixed up with each other or with QID",
+    "Morphine and magnesium sulfate confused"
+   ]
   },
   {
    "id": "m51-ma-014",
@@ -590,7 +621,13 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "hold rapid-acting mealtime insulin until the food is there and the client can eat."
+   ]
   },
   {
    "id": "m51-ma-019",
@@ -623,7 +660,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Barcode scanning and look-alike, sound-alike drugs"
+   ],
+   "hl": [
+    "If an armband will not scan, print a new one and scan it on the client.",
+    "At the bedside, you scan the client’s armband and then each drug."
+   ]
   },
   {
    "id": "m51-ma-020",
@@ -660,7 +704,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "med-safety-admin|Barcode scanning and look-alike, sound-alike drugs"
+   ],
+   "hl": [
+    "scanning a spare armband taped to the cart, scanning one vial for several doses, or overriding an alert without checking."
+   ]
   },
   {
    "id": "m51-ma-021",
@@ -1066,7 +1116,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "guide": [
+    "med-safety-admin|Teaching clients to manage their own medicines"
+   ],
+   "hl": [
+    "Never share prescriptions or take someone else’s. Never stop a drug without the prescriber.",
+    "storage in a cool, dry place away from food.",
+    "starting, taking, adding, reviewing, and stopping a medicine."
+   ]
   },
   {
    "id": "m51-ma-033",
@@ -1251,7 +1309,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "med-safety-admin|Teaching clients to manage their own medicines",
+    "med-safety-admin|Lifespan and home safety"
+   ],
+   "hl": [
+    "Mixed pills in one bottle: unsafe.",
+    "Use one pharmacy. Keep a current list."
+   ]
   },
   {
    "id": "m51-ma-038",
@@ -1315,7 +1381,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Diverse clients, settings, cost, and ethics"
+   ],
+   "hl": [
+    "People experiencing homelessness may lack insurance, storage, or routines.",
+    "Ask open questions: “Tell me more about why you stopped the medicine.”"
+   ]
   },
   {
    "id": "m51-ma-040",
@@ -1377,9 +1450,16 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Diverse clients, settings, cost, and ethics"
+   ],
+   "hl": [
+    "it gives some people little relief and others too much effect. Report a personal or family history of either one before surgery.",
+    "Pharmacogenetics studies how genes change drug response."
+   ]
   },
   {
    "id": "m51-ma-042",
@@ -1410,7 +1490,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "less pain, awake and talking, and normal breathing.",
+    "recheck pain within about 30 to 60 minutes."
+   ]
   }
  ]
 }

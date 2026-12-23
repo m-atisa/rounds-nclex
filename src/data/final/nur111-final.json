@@ -54,7 +54,16 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?"
+   ],
+   "hl": [
+    "Sensory perception: can the client feel and respond to discomfort?",
+    "Moisture: how often is the skin wet?",
+    "Nutrition: what is the usual intake?",
+    "Friction and shear: does the client slide or need to be dragged?"
+   ]
   },
   {
    "id": "nur111-final-003",
@@ -83,7 +92,16 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-risk-interventions|Which medications change fluid balance?"
+   ],
+   "hl": [
+    "Cause sodium and water retention",
+    "so they add K⁺.",
+    "Magnesium-, bicarbonate-, or calcium-based. Overuse adds that electrolyte.",
+    "Raise fluid and electrolyte loss in stool."
+   ]
   },
   {
    "id": "nur111-final-004",
@@ -131,7 +149,13 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "promotion-interventions|Which lifestyle changes protect blood flow?"
+   ],
+   "hl": [
+    "still needs the diet and daily activity."
+   ]
   },
   {
    "id": "nur111-final-006",
@@ -179,7 +203,15 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-assessment-diagnostics|How concentrated are the body fluids?"
+   ],
+   "hl": [
+    "When blood is too dilute, the opposite happens.",
+    "Specific gravity · 1.005–1.030 · Concentrated urine · Dilute urine"
+   ],
+   "note": "Dilute urine with low sodium fits drinking too much water. In SIADH, the body holds water, so the urine is usually concentrated (high specific gravity) even though the sodium is low. The keyed answer is still correct."
   },
   {
    "id": "nur111-final-008",
@@ -203,7 +235,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-electrolytes|Calcium and bicarbonate: bones and buffer"
+   ],
+   "hl": [
+    "Low calcium makes nerves jumpy.",
+    "tapping the face in front of the ear makes it twitch"
+   ]
   },
   {
    "id": "nur111-final-009",
@@ -255,7 +294,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "vs-pulse-respirations-spo2|The apical pulse: location, position, and stethoscope"
+   ],
+   "hl": [
+    "Apical 108 minus radial 88 is a deficit of 20.",
+    "The radial rate is never higher than the apical rate."
+   ]
   },
   {
    "id": "nur111-final-011",
@@ -303,7 +349,8 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "note": "By the usual rule, pH 7.34 is still below 7.35, so on the NCLEX call this partially compensated respiratory acidosis. “Nearly compensated” here means the same thing."
   },
   {
    "id": "nur111-final-013",
@@ -327,7 +374,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "A screening test or self-exam is secondary.",
+    "BP and vision screenings"
+   ]
   },
   {
    "id": "nur111-final-014",
@@ -350,8 +404,14 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "difficulty": 3,
-   "fixedOrder": true
+   "difficulty": 2,
+   "fixedOrder": true,
+   "guide": [
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "Do not start anticoagulants or antiplatelets for 24 hours."
+   ]
   },
   {
    "id": "nur111-final-015",
@@ -375,7 +435,13 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cognition-alterations|Three ways to target prevention"
+   ],
+   "hl": [
+    "Long-term nightly diphenhydramine is linked to a higher risk of dementia. Suggest a provider review, not a sudden stop."
+   ]
   },
   {
    "id": "nur111-final-016",
@@ -471,7 +537,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Isotonic fluids and colloids: filling the vessels"
+   ],
+   "hl": [
+    "especially in older adults and clients with heart failure, edema, or kidney disease",
+    "crackles, new shortness of breath, distended neck veins, or a quick weight gain"
+   ]
   },
   {
    "id": "nur111-final-020",
@@ -495,7 +568,8 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "note": "Resting the leg applies until the provider evaluates it. Once anticoagulation has started and the client is stable, current guidelines favor early walking rather than bed rest. Never massage the leg."
   },
   {
    "id": "nur111-final-021",
@@ -663,7 +737,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Thin wall bulges; blood pools and clots. Check neuro status and peripheral pulses for a traveling clot."
+   ]
   },
   {
    "id": "nur111-final-028",
@@ -894,7 +974,15 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "heart-sounds|When is an extra sound expected?",
+    "heart-sounds|What are S3 and S4?"
+   ],
+   "hl": [
+    "a new S3 with crackles, orthopnea, weight gain, or JVD. This means fluid overload.",
+    "S3 in a symptom-free child, young adult, or third-trimester pregnant client."
+   ]
   },
   {
    "id": "nur111-final-037",
@@ -918,7 +1006,13 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "HCTZ can also lower sodium. Report low sodium or potassium before the next dose, and check for dehydration."
+   ]
   },
   {
    "id": "nur111-final-038",
@@ -942,7 +1036,15 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-assessment-diagnostics|What does hematocrit show?",
+    "fe-assessment-diagnostics|What do vital signs tell you?"
+   ],
+   "hl": [
+    "the first hematocrit can look normal, because red cells and plasma are lost together.",
+    "Watch the trend, vital signs, and perfusion."
+   ]
   },
   {
    "id": "nur111-final-039",
@@ -1090,7 +1192,17 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-prevention|How should you care for at-risk skin?"
+   ],
+   "hl": [
+    "a lower score means a higher risk.",
+    "15–18",
+    "Mild risk",
+    "Start with a baseline risk check, such as the Braden scale. It tells you how hard to push prevention."
+   ]
   },
   {
    "id": "nur111-final-045",
@@ -1114,7 +1226,13 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Expected: mild tremor and a regular heart rate around 100–110. Not expected: a new irregular pulse, muscle weakness or cramps, or a low K⁺."
+   ],
+   "guide": [
+    "respiratory-medications|How do albuterol and salmeterol work?"
+   ]
   },
   {
    "id": "nur111-final-046",
@@ -1138,7 +1256,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-intake-output|How does fluid get in?"
+   ],
+   "hl": [
+    "count every source: oral fluids, tube feedings and water flushes, IV fluids, IV medications, and irrigations"
+   ]
   },
   {
    "id": "nur111-final-047",
@@ -1190,7 +1314,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "conflict-management|What are incivility and bullying?",
+    "ipec-teamstepps|How do you speak up when ignored?"
+   ],
+   "hl": [
+    "Address it early when safe, document specifics, and report through the chain of command and policy."
+   ]
   },
   {
    "id": "nur111-final-049",
@@ -1214,7 +1345,15 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "lifespan-considerations|Normal child or child in distress?",
+    "respiratory-assessment|Why does behavior change first?"
+   ],
+   "hl": [
+    "Slow heart rate: an infant whose fast heart rate drops, or who turns quiet or dusky, is running out of oxygen.",
+    "Support breathing with oxygen, and call for emergency help."
+   ]
   },
   {
    "id": "nur111-final-050",
@@ -1344,7 +1483,13 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-risk-interventions|What should clients learn to prevent imbalance?"
+   ],
+   "hl": [
+    "Heavy sweating loses salt too, so water alone may not be enough. An electrolyte drink can help."
+   ]
   },
   {
    "id": "nur111-final-055",
@@ -1368,7 +1513,15 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "promotion-change|What are the stages of change?"
+   ],
+   "hl": [
+    "Preparation: committed, planning next steps",
+    "Help with concrete first steps and resources.",
+    "Preparation means within the next month."
+   ]
   },
   {
    "id": "nur111-final-056",
@@ -1464,7 +1617,15 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-iv-solutions|What if overload or a reaction starts?",
+    "fe-iv-solutions|What makes lactated Ringer's special?"
+   ],
+   "hl": [
+    "New crackles, shortness of breath, fast weight gain, rising BP, more edema",
+    "question it with severe kidney disease or a high potassium"
+   ]
   },
   {
    "id": "nur111-final-060",
@@ -1488,7 +1649,11 @@
    "focus": "Pathophysiology",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Decline often follows a “stair-step” pattern.",
+    "Vascular dementia drops, levels off, then drops again."
+   ]
   },
   {
    "id": "nur111-final-061",
@@ -1547,7 +1712,17 @@
    "focus": "Pathophysiology",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "stress-response|Fight-or-flight: the sympathetic surge"
+   ],
+   "hl": [
+    "The airways open (bronchodilation)",
+    "Digestion slows.",
+    "Dilated pupils",
+    "Lower urine output",
+    "Glucose released from the liver for quick energy"
+   ]
   },
   {
    "id": "nur111-final-063",
@@ -1606,7 +1781,14 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?"
+   ],
+   "hl": [
+    "Massive pulmonary embolism, tension pneumothorax, pericardial tamponade",
+    "Sepsis, anaphylaxis, spinal cord injury"
+   ]
   },
   {
    "id": "nur111-final-065",
@@ -1635,7 +1817,14 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "A partner hormone, BNP, comes from stretched ventricles and does the same job.",
+    "Aldosterone keeps sodium and water, ANF releases them, and ADH keeps water only."
+   ]
   },
   {
    "id": "nur111-final-066",
@@ -1683,7 +1872,16 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "conflict-management|Overt vs. covert conflict",
+    "conflict-management|How do you manage conflict in progress?"
+   ],
+   "hl": [
+    "Reactive or avoidant behaviors: complaining, gossiping, and passive-aggressive comments.",
+    "State the issue objectively, with facts.",
+    "Use active listening."
+   ]
   },
   {
    "id": "nur111-final-068",
@@ -1707,7 +1905,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?",
+    "asthma-copd-pneumonia|Common traps"
+   ],
+   "hl": [
+    "Failing: decreased or absent breath sounds (silent chest), slowing and shallow breathing, drowsiness, cyanosis."
+   ]
   },
   {
    "id": "nur111-final-069",
@@ -1731,7 +1936,13 @@
    "focus": "Prioritization",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "prioritizing-care|The urgency factor: four levels"
+   ],
+   "hl": [
+    "Medium-high urgency; could become life threatening if delayed"
+   ]
   },
   {
    "id": "nur111-final-070",
@@ -1807,7 +2018,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "delivery-models-resources|What are the nursing care delivery models?"
+   ],
+   "hl": [
+    "One primary nurse has 24/7 authority, admission to discharge"
+   ]
   },
   {
    "id": "nur111-final-073",
@@ -1831,7 +2048,11 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Short pops, like hair rubbed near your ear; often on breathing in",
+    "fluid overload"
+   ]
   },
   {
    "id": "nur111-final-074",
@@ -1855,7 +2076,14 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "managing-care|Who does what: RN, LPN, or UAP?"
+   ],
+   "hl": [
+    "UAP (aides, CNAs, nurse technicians, orderlies) do delegated basic care that needs no judgment.",
+    "If a task needs judgment, or the client is new or unstable, it stays with the RN."
+   ]
   },
   {
    "id": "nur111-final-075",
@@ -1951,7 +2179,13 @@
    "focus": "Client Teaching",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?"
+   ],
+   "hl": [
+    "A DNR is not “do not treat.” A client with a DNR still gets full nursing care, pain control, and other treatments they want."
+   ]
   },
   {
    "id": "nur111-final-079",
@@ -2003,7 +2237,16 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "conflict-management|What are incivility and bullying?",
+    "conflict-management|Overt vs. covert conflict"
+   ],
+   "hl": [
+    "Overt bullying is open: name-calling, belittling, cliques, or open gossip.",
+    "Covert bullying is hidden: failing to help on purpose, unfair or divisive assignments, or unspoken hostility."
+   ],
+   "note": "Watch the word “openly.” Whispered gossip is a sign of covert conflict, but this item says the gossip is open, so the course counts it as overt bullying."
   },
   {
    "id": "nur111-final-081",
@@ -2033,7 +2276,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "Opposite face and arm weakness and numbness; loss of the same half of vision in both eyes",
+    "Opposite leg weakness; trouble starting actions or making decisions (abulia); urinary incontinence"
+   ]
   },
   {
    "id": "nur111-final-082",
@@ -2057,7 +2307,13 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "They also respond less to ADH, the hormone that saves water."
+   ]
   },
   {
    "id": "nur111-final-083",
@@ -2081,7 +2337,15 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "vs-blood-pressure-map|Cuff size, position, and the right limb"
+   ],
+   "hl": [
+    "Use a thigh with a thigh-size cuff",
+    "Avoid an arm with an IV line, a dialysis fistula or graft",
+    "Do not use the arm on the side of breast, axillary, or shoulder surgery"
+   ]
   },
   {
    "id": "nur111-final-084",
@@ -2129,7 +2393,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "lifespan-considerations|Normal child or child in distress?",
+    "respiratory-assessment|Why does behavior change first?"
+   ],
+   "hl": [
+    "Slow heart rate: an infant whose fast heart rate drops, or who turns quiet or dusky, is running out of oxygen."
+   ]
   },
   {
    "id": "nur111-final-086",
@@ -2201,7 +2472,14 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Diuretics: lower preload, guard the potassium",
+    "cv-bp-medications|ARBs (-sartan): same rules, no cough"
+   ],
+   "hl": [
+    "Teach clients to avoid potassium salt substitutes unless prescribed."
+   ]
   },
   {
    "id": "nur111-final-089",
@@ -2225,7 +2503,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-electrolytes|Potassium and phosphate: inside the cell"
+   ],
+   "hl": [
+    "IV potassium can stop the heart.",
+    "Palpitations or pain at the site: go to that client first and stop the infusion."
+   ]
   },
   {
    "id": "nur111-final-090",
@@ -2279,7 +2564,15 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "diagnostics-abg|What is compensation?",
+    "diagnostics-abg|How do you read an ABG?"
+   ],
+   "hl": [
+    "Hyperventilation: anxiety, pain",
+    "CO₂ matches = respiratory."
+   ]
   },
   {
    "id": "nur111-final-092",
@@ -2333,7 +2626,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "In bleeding, low blood flow to the kidneys triggers renin, then aldosterone."
+   ]
   },
   {
    "id": "nur111-final-094",
@@ -2357,7 +2656,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Heart muscle rupture, often day 4 to 7 (can be day 1 to 10)",
+    "Sudden low BP, bulging neck veins, short breath. Get help now."
+   ]
   },
   {
    "id": "nur111-final-095",
@@ -2381,7 +2687,14 @@
    "focus": "Prioritization",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "prioritizing-care|High, medium, and low priority",
+    "prioritizing-care|The urgency factor: four levels"
+   ],
+   "hl": [
+    "Life-threatening, an ABC problem, or likely to become life threatening soon"
+   ]
   },
   {
    "id": "nur111-final-096",
@@ -2411,7 +2724,16 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "hemostasis|Step 3: What does the clotting cascade do?",
+    "hemostasis|How does the body dissolve a clot?"
+   ],
+   "hl": [
+    "The extrinsic path starts with tissue factor and factor VII from damaged tissue.",
+    "The intrinsic path starts when blood touches exposed collagen inside the vessel.",
+    "Then thrombin turns fibrinogen into fibrin."
+   ]
   },
   {
    "id": "nur111-final-097",
@@ -2489,7 +2811,18 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed",
+    "pressure-injuries-pathophysiology-risk|More risk factors: heat, age, disease, handling",
+    "pressure-injuries-pathophysiology-risk|What are friction and shear?"
+   ],
+   "hl": [
+    "too little protein, calories, zinc, and vitamin C.",
+    "urine and stool bring moisture, enzymes, and urea to the skin.",
+    "raises the metabolic rate, so cells need more oxygen.",
+    "the sheet scrapes the skin like sandpaper."
+   ]
   },
   {
    "id": "nur111-final-100",
@@ -2589,7 +2922,15 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "teaching-plan|What helps or blocks learning?"
+   ],
+   "hl": [
+    "Emotions: fear, anger, depression, anxiety",
+    "Physiologic status: pain, fatigue",
+    "Cultural factors, such as native language"
+   ]
   },
   {
    "id": "nur111-final-104",
@@ -2641,8 +2982,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "difficulty": 3,
-   "fixedOrder": true
+   "difficulty": 2,
+   "fixedOrder": true,
+   "guide": [
+    "cardiac-anatomy|How does the heart feed itself?"
+   ],
+   "hl": [
+    "It feeds the right ventricle, the bottom (inferior) wall of the left ventricle, and the back of the septum."
+   ]
   },
   {
    "id": "nur111-final-106",
@@ -2769,7 +3116,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?"
+   ],
+   "hl": [
+    "Stay, ask what is driving the request, and tell the provider.",
+    "Another person gives a drug to cause death"
+   ]
   },
   {
    "id": "nur111-final-111",
@@ -2865,7 +3219,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "It focuses on imitation and modeling.",
+    "a trained peer who lives well with the same condition shows the skill"
+   ]
   },
   {
    "id": "nur111-final-115",
@@ -2889,7 +3250,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "case-management|When a client falls off the pathway"
+   ],
+   "hl": [
+    "Chart the variance, what you did, and whom you told. Do not leave it for the next shift.",
+    "Do not ignore it, wait, or rewrite the pathway alone."
+   ]
   },
   {
    "id": "nur111-final-116",
@@ -2943,7 +3311,16 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Digoxin toxicity: spot it early, act fast",
+    "cv-heart-rhythm-medications|Digoxin: a stronger, slower beat"
+   ],
+   "hl": [
+    "When potassium is low, more digoxin binds.",
+    "Low magnesium and high calcium raise the risk too.",
+    "For adults, it is often 60/min."
+   ]
   },
   {
    "id": "nur111-final-118",
@@ -2996,8 +3373,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "difficulty": 3,
-   "fixedOrder": true
+   "difficulty": 2,
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "the heart works too hard for too long (high BP, a narrowed valve, chronic anemia, heart defects from birth)"
+   ]
   },
   {
    "id": "nur111-final-120",
@@ -3021,7 +3404,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-volume-deficit|How the body fights back"
+   ],
+   "hl": [
+    "Low volume also cuts sweating, so the body cannot shed heat and heat illness is more likely."
+   ]
   },
   {
    "id": "nur111-final-121",
@@ -3045,7 +3434,16 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "delirium|What does the nurse do first?",
+    "delirium|Who gets delirium, and why?"
+   ],
+   "hl": [
+    "Check other quick tests your protocol calls for, such as a bedside glucose.",
+    "Then assess airway, breathing, circulation, vital signs, oxygen level, and a focused neuro exam.",
+    "Restraints and sedation are not the first step."
+   ]
   },
   {
    "id": "nur111-final-122",
@@ -3093,7 +3491,13 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "sensory-perception-foundations|Managing deficits: aids, intact senses, and coping"
+   ],
+   "hl": [
+    "orient the client to the room and keep items in the same places. Keep the bed low, paths clear, and the cane within reach."
+   ]
   },
   {
    "id": "nur111-final-124",
@@ -3117,7 +3521,14 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-iv-solutions|What are colloids, and when are they used?",
+    "fe-iv-solutions|How do I monitor IV fluids?"
+   ],
+   "hl": [
+    "Watch for fluid overload, because colloids pull fluid into the vessels."
+   ]
   },
   {
    "id": "nur111-final-125",
@@ -3201,7 +3612,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fitness-exercise|How much activity is recommended?"
+   ],
+   "hl": [
+    "Adults (18–64) aim for 150–300 minutes a week of moderate activity, or 75–150 minutes of vigorous activity.",
+    "Add muscle strengthening on 2 or more days."
+   ]
   },
   {
    "id": "nur111-final-128",
@@ -3349,7 +3767,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "mobility-foundations|Safe patient handling and body mechanics"
+   ],
+   "hl": [
+    "put the chair on the client’s stronger side, so the strong leg leads."
+   ]
   },
   {
    "id": "nur111-final-134",
@@ -3373,7 +3797,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "promotion-change|What are the stages of change?"
+   ],
+   "hl": [
+    "Explore beliefs. Offer information with permission.",
+    "precontemplation means no plan to change in the next 6 months."
+   ]
   },
   {
    "id": "nur111-final-135",
@@ -3484,7 +3915,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Ask the client to breathe slowly and deeply through the mouth.",
+    "Listen on bare skin with the diaphragm of the stethoscope.",
+    "Compare side to side.",
+    "Listen through a full breath in and out at each spot."
+   ]
   },
   {
    "id": "nur111-final-139",
@@ -3532,7 +3969,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-intake-output|Which hormones control urine?"
+   ],
+   "hl": [
+    "Strong stress also raises both, so urine falls and BP rises."
+   ]
   },
   {
    "id": "nur111-final-141",
@@ -3562,7 +4005,18 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "injury-prevention-adults-home|In the hospital: older adults and SPEAK UP",
+    "injury-prevention-adults-home|Home care and a safer home",
+    "injury-prevention-adults-home|Common traps on adult and home safety questions"
+   ],
+   "hl": [
+    "Call light used to get up, walk, or go to the bathroom.",
+    "Bed low and locked with the two upper side rails up.",
+    "Good lighting, including night-lights",
+    "Four can be a restraint and invite climbing."
+   ]
   },
   {
    "id": "nur111-final-142",
@@ -3586,7 +4040,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "hemostasis|Which drugs affect which step?"
+   ],
+   "hl": [
+    "Vessel narrows, platelet plug forms, cascade forms fibrin, tPA released, plasmin dissolves fibrin."
+   ]
   },
   {
    "id": "nur111-final-143",
@@ -3610,7 +4070,15 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system",
+    "mobility-foundations|Gait, balance, and fall-risk screening"
+   ],
+   "hl": [
+    "Orthostatic hypotension: dizziness on standing",
+    "Help the client lie back down and check blood pressure."
+   ]
   },
   {
    "id": "nur111-final-144",
@@ -3736,7 +4204,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Occurs at rest, more often, or lasts longer. Emergency: high risk of a heart attack.",
+    "Comes with effort; eases with rest or nitroglycerin."
+   ]
   },
   {
    "id": "nur111-final-149",
@@ -3839,7 +4314,14 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "Furosemide and HCTZ make the body lose potassium",
+    "Signs of low potassium: muscle cramps, weakness, and an uneven heartbeat."
+   ]
   },
   {
    "id": "nur111-final-153",
@@ -3868,7 +4350,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Add humidity above 4 L/min, or per policy.",
+    "Needs 5 L/min or more to flush exhaled CO₂ out of the mask.",
+    "The bag should stay at least one-third to one-half full when the client breathes in.",
+    "Heated, humidified oxygen through wide prongs. Adds mild positive airway pressure."
+   ]
   },
   {
    "id": "nur111-final-154",
@@ -3896,7 +4384,13 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Shorter, narrower airway. A little swelling or mucus raises airway resistance a lot.",
+    "Lung tissue is not fully developed at birth.",
+    "Children under 6 breathe mainly with the diaphragm.",
+    "The cartilage around a child's airway is soft."
+   ]
   },
   {
    "id": "nur111-final-155",
@@ -3944,7 +4438,13 @@
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "respiratory-medications|How should clients use inhalers?"
+   ],
+   "hl": [
+    "If a bronchodilator and a steroid are both due, give the bronchodilator first."
+   ]
   },
   {
    "id": "nur111-final-157",
@@ -4040,7 +4540,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "lifespan-considerations|Older adults: what changes with age?",
+    "oxygenation-perfusion-judgment|0910: “Something doesn’t feel right”"
+   ],
+   "hl": [
+    "Sudden confusion is a hypoxia clue until oxygen has been checked."
+   ]
   },
   {
    "id": "nur111-final-161",
@@ -4112,7 +4619,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?"
+   ],
+   "hl": [
+    "A do-not-intubate (DNI) order is separate from a DNR.",
+    "check for a DNI order and clarify with the provider"
+   ]
   },
   {
    "id": "nur111-final-164",
@@ -4136,7 +4650,15 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-volume-excess|Third spacing: a wet body with dry vessels",
+    "fe-volume-excess|Too much fluid: hypervolemia vs third spacing"
+   ],
+   "hl": [
+    "Third-spaced fluid is in the body but useless to circulation.",
+    "So the client may show deficit signs: a fast, weak pulse, low BP, and low urine output."
+   ]
   },
   {
    "id": "nur111-final-165",
@@ -4160,7 +4682,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "ebp-steps|How strong is the evidence?"
+   ],
+   "hl": [
+    "not enough evidence to know if it helps or harms. Use caution and involve the provider."
+   ]
   },
   {
    "id": "nur111-final-166",
@@ -4208,7 +4736,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-volume-deficit|From deficit to shock",
+    "fe-volume-deficit|Replacing fluid and judging the response"
+   ],
+   "hl": [
+    "Start or increase prescribed IV fluid. Give oxygen as ordered. Notify the provider."
+   ]
   },
   {
    "id": "nur111-final-168",
@@ -4256,7 +4791,11 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Meets the other person’s concerns while neglecting one’s own (self-sacrifice)",
+    "Sidesteps the issue vs. gives in to the other"
+   ]
   },
   {
    "id": "nur111-final-170",
@@ -4280,7 +4819,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "mobility-related|Canes, walkers, and crutches: fit and teach"
+   ],
+   "hl": [
+    "Pads 2 to 3 finger widths below the armpit. Weight on the hands, not the armpits, to prevent nerve damage."
+   ]
   },
   {
    "id": "nur111-final-171",
@@ -4328,7 +4873,15 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?",
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ],
+   "hl": [
+    "Hypertonic (more concentrated)",
+    "Water moves OUT of cells"
+   ]
   },
   {
    "id": "nur111-final-173",
@@ -4376,7 +4929,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "keep the head of the bed at 30 degrees and the head in a straight line. Limit each suction pass to 10 seconds"
+   ]
   },
   {
    "id": "nur111-final-175",
@@ -4404,7 +4963,15 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "reporting-unprofessional|Why report, and who do you tell first?",
+    "reporting-unprofessional|How do you spot an impaired coworker?"
+   ],
+   "hl": [
+    "Tell your direct supervisor right away, in private, with facts.",
+    "Protect the client now. Stop the unsafe act if you safely can, and assess the client."
+   ]
   },
   {
    "id": "nur111-final-176",
@@ -4479,8 +5046,9 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Psychosocial Integrity",
-   "difficulty": 3,
-   "fixedOrder": true
+   "difficulty": 2,
+   "fixedOrder": true,
+   "note": "Since September 2026, donated red cells, white cells, platelets, and plasma are a personal choice for Jehovah’s Witnesses. Whole blood is still refused. This client refused, so honor it. In practice, ask each client which products they accept."
   },
   {
    "id": "nur111-final-179",
@@ -4562,7 +5130,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?",
+    "respiratory-assessment|Common traps"
+   ],
+   "hl": [
+    "Failing: decreased or absent breath sounds (silent chest), slowing and shallow breathing, drowsiness, cyanosis."
+   ]
   },
   {
    "id": "nur111-final-182",
@@ -4610,7 +5185,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "vs-blood-pressure-map|Very high or very low: when to act now"
+   ],
+   "hl": [
+    "measure after 5 minutes lying down. Help the client sit, then stand, and measure again each time."
+   ]
   },
   {
    "id": "nur111-final-184",
@@ -4662,7 +5243,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?"
+   ],
+   "hl": [
+    "Low BP with a slow pulse and warm, pink skin"
+   ]
   },
   {
    "id": "nur111-final-186",
@@ -4710,7 +5297,10 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Blocked airflow gives a low V/Q (blood passes poorly ventilated alveoli; with no air at all, it is a shunt)."
+   ]
   },
   {
    "id": "nur111-final-188",
@@ -4758,7 +5348,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "care-models-access|Who is uninsured, underinsured, or covered?"
+   ],
+   "hl": [
+    "The hospital must give a medical screening exam regardless of ability to pay.",
+    "it must stabilize her"
+   ]
   },
   {
    "id": "nur111-final-190",
@@ -4782,7 +5379,13 @@
    "focus": "Prioritization",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "help the client back to bed first. Then check lying and standing blood pressure, and report it."
+   ]
   },
   {
    "id": "nur111-final-191",
@@ -4806,7 +5409,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "mobility-alterations|Hazards of immobility, system by system",
+    "mobility-foundations|Physical exam: posture, inspection, and range of motion"
+   ],
+   "hl": [
+    "Range-of-motion exercise; foot support; weight bearing as allowed; calcium intake"
+   ]
   },
   {
    "id": "nur111-final-192",
@@ -4861,7 +5471,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?"
+   ],
+   "hl": [
+    "BP drops, the pulse and breathing climb higher, urine nearly stops, and the client becomes confused."
+   ]
   },
   {
    "id": "nur111-final-194",
@@ -4909,7 +5525,15 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "sensory-perception-foundations|Preventing sensory overload and deprivation"
+   ],
+   "hl": [
+    "clocks, calendars, and day-night cues, such as opening blinds by day.",
+    "books, TV, and music the client enjoys.",
+    "regular social contact with family, friends, community, or faith groups."
+   ]
   },
   {
    "id": "nur111-final-196",
@@ -4980,8 +5604,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "difficulty": 3,
-   "fixedOrder": true
+   "difficulty": 2,
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Occurs at rest, often at night; exercise may be fine. Cause: spasm of a coronary artery."
+   ]
   },
   {
    "id": "nur111-final-199",
@@ -5053,7 +5683,11 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "A recommendation based on the relevant information.",
+    "“I am requesting that you assess the client at the bedside now.”"
+   ]
   },
   {
    "id": "nur111-final-202",
@@ -5266,7 +5900,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "wound-healing-complications|Wound infection: what are the signs?"
+   ],
+   "hl": [
+    "pain that grows, redness that spreads, and drainage that turns to pus.",
+    "Signs of infection are more pain, redness, drainage, odor, fever, and a rising WBC."
+   ]
   },
   {
    "id": "nur111-final-210",
@@ -5320,7 +5961,17 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?",
+    "pressure-injuries-prevention|How do you prevent friction and shear?",
+    "pressure-injuries-prevention|What should never go on the skin?"
+   ],
+   "hl": [
+    "Bed every 2 hours, chair every 1 hour",
+    "Keep the HOB at 30° or lower when possible, keep surfaces smooth, and always lift instead of drag.",
+    "can break fragile vessels and make deep damage worse."
+   ]
   },
   {
    "id": "nur111-final-212",
@@ -5343,7 +5994,7 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "difficulty": 3,
+   "difficulty": 2,
    "fixedOrder": true
   },
   {
@@ -5368,7 +6019,15 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "pressure-injuries-staging|Stage 3: full-thickness loss into fat",
+    "pressure-injuries-staging|How do you stage any wound?"
+   ],
+   "hl": [
+    "goes through the whole skin into fat, but no muscle, tendon, or bone shows.",
+    "patches of yellow slough."
+   ]
   },
   {
    "id": "nur111-final-214",
@@ -5428,7 +6087,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cv-clot-lipid-medications|After thrombolysis: neuro checks, BP, bleeding"
+   ],
+   "hl": [
+    "new nausea and vomiting, worse weakness, a falling level of consciousness, or a sharp rise in BP may mean a brain bleed."
+   ]
   },
   {
    "id": "nur111-final-216",
@@ -5452,7 +6117,11 @@
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "They do not open a tight airway in minutes.",
+    "That is why they are controllers."
+   ]
   },
   {
    "id": "nur111-final-217",
@@ -5500,7 +6169,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|What are the types of shock?",
+    "perfusion-emergencies|What happens in heart failure?"
+   ],
+   "hl": [
+    "Crackles and bulging neck veins mean the pump failed."
+   ]
   },
   {
    "id": "nur111-final-219",
@@ -5552,7 +6228,14 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-volume-excess|Who does what: weighing versus assessing",
+    "fe-intake-output|How do I check urine output?"
+   ],
+   "hl": [
+    "The UAP may weigh, measure intake and output, and take vital signs; the RN assesses, interprets trends, teaches, and evaluates."
+   ]
   },
   {
    "id": "nur111-final-221",
@@ -5600,7 +6283,13 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-body-fluids|How does body water change with age?"
+   ],
+   "hl": [
+    "a large share of their fluid sits outside the cells and they have little fat or muscle"
+   ]
   },
   {
    "id": "nur111-final-223",
@@ -5679,7 +6368,13 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "promotion-interventions|Which screenings find problems early?"
+   ],
+   "hl": [
+    "Silent ischemia is low blood flow without pain. It is common in clients with diabetes"
+   ]
   },
   {
    "id": "nur111-final-226",
@@ -5738,7 +6433,16 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "hearing-impairment|Conductive vs sensorineural: the comparison table"
+   ],
+   "hl": [
+    "Inner ear (cochlea, hair cells), CN VIII, or brain pathways",
+    "high pitches lost first",
+    "Poor, especially with background noise",
+    "Air beats bone, but both are shorter"
+   ]
   },
   {
    "id": "nur111-final-228",
@@ -5762,7 +6466,14 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-fluid-movement|Why does edema form?",
+    "fe-fluid-movement|How does filtration push fluid out?"
+   ],
+   "hl": [
+    "Albumin goes down: a weak “magnet” cannot pull fluid back into vessels."
+   ]
   },
   {
    "id": "nur111-final-229",
@@ -5786,7 +6497,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cognition-assessment|When thinking skills break down"
+   ],
+   "hl": [
+    "Circumstantiality: gives long, extra detail but does reach the answer.",
+    "Tangentiality: wanders off and never returns to the point."
+   ]
   },
   {
    "id": "nur111-final-230",
@@ -5810,7 +6528,11 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Capture the whole order, clarify anything unclear, read it back, and get confirmation before acting.",
+    "Have the HCP confirm the read-back."
+   ]
   },
   {
    "id": "nur111-final-231",
@@ -5867,7 +6589,14 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-risk-interventions|Diuretics and potassium: lost or kept?"
+   ],
+   "hl": [
+    "monitor blood pressure, intake and output, daily weight, potassium, and magnesium",
+    "Fast or high doses can harm hearing"
+   ]
   },
   {
    "id": "nur111-final-233",
@@ -5891,7 +6620,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Angina, heart attack, and complications after"
+   ],
+   "hl": [
+    "Sharp pain, worse with a deep breath; friction rub."
+   ]
   },
   {
    "id": "nur111-final-234",
@@ -5999,7 +6734,14 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "hemostasis|DIC: clotting and bleeding at once"
+   ],
+   "hl": [
+    "Those clots use up platelets and clotting factors.",
+    "oozing from IV sites and gums"
+   ]
   },
   {
    "id": "nur111-final-238",
@@ -6023,7 +6765,13 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "stress-nursing-care|Collaborative therapies and medicine safety"
+   ],
+   "hl": [
+    "Daily for GAD; takes weeks; not for a panic attack or as needed."
+   ]
   },
   {
    "id": "nur111-final-239",
@@ -6053,7 +6801,16 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "lifespan|Why is a child's heart easily stressed?",
+    "lifespan|How do children react to low oxygen?"
+   ],
+   "hl": [
+    "It is more sensitive to volume and pressure overload.",
+    "Stress, exercise, fever, and respiratory distress all add to the heart’s work.",
+    "Congenital heart disease is the leading cause of death in the first year"
+   ]
   },
   {
    "id": "nur111-final-240",
@@ -6077,7 +6834,14 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "Opposite leg weakness; trouble starting actions or making decisions (abulia); urinary incontinence",
+    "use a set toileting schedule and simple, one-step prompts."
+   ]
   },
   {
    "id": "nur111-final-241",
@@ -6237,7 +7001,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "anaphylaxis|What does the nurse do first?"
+   ],
+   "hl": [
+    "If a drug is infusing, stop it now.",
+    "Keep the IV line open with normal saline through new tubing, so no leftover drug or blood goes in."
+   ]
   },
   {
    "id": "nur111-final-247",
@@ -6261,7 +7032,14 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "communication-adaptations|How do I talk with older adults?",
+    "communication-adaptations|Which fix fits which barrier?"
+   ],
+   "hl": [
+    "Use a normal, low-pitched voice and clear consonants. Do not shout or raise your pitch."
+   ]
   },
   {
    "id": "nur111-final-248",
@@ -6385,7 +7163,16 @@
    "focus": "Client Teaching",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "teaching-plan|Compliance, adherence, and the “noncompliant” label"
+   ],
+   "hl": [
+    "First find out why they are not following the plan.",
+    "In mutual agreement, the patient plays an active role in choosing the course of treatment.",
+    "Cost or insurance problems.",
+    "Side effects."
+   ]
   },
   {
    "id": "nur111-final-253",
@@ -6433,7 +7220,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-intake-output|How do I check urine output?"
+   ],
+   "hl": [
+    "true urine equals total drainage minus the irrigant that went in"
+   ]
   },
   {
    "id": "nur111-final-255",
@@ -6505,7 +7298,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-electrolytes|Where does each electrolyte live?"
+   ],
+   "hl": [
+    "Potassium (K⁺), magnesium (Mg²⁺), phosphate (PO₄³⁻), bicarbonate (HCO₃⁻)"
+   ]
   },
   {
    "id": "nur111-final-258",
@@ -6532,7 +7331,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "prevention-settings|What are the three levels of prevention?"
+   ],
+   "hl": [
+    "Vaccines, healthy-habit teaching, quit-smoking help, prenatal care, job safety"
+   ]
   },
   {
    "id": "nur111-final-259",
@@ -6586,7 +7391,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Same caregivers; activities at the same time each day",
+    "Glasses, hearing aids, and other assistive devices available",
+    "Calendars, clocks, and signs; familiar items without clutter; visits from loved ones",
+    "open the blinds and keep the client active by day."
+   ]
   },
   {
    "id": "nur111-final-261",
@@ -6616,7 +7427,16 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "sensory-perception-foundations|Preventing sensory overload and deprivation"
+   ],
+   "hl": [
+    "dark glasses, curtains or shades, and dimmed lights.",
+    "earplugs, soft background music, and a closed door when safe.",
+    "Cluster care so the client can rest.",
+    "explain important sounds, such as an IV pump alarm."
+   ]
   },
   {
    "id": "nur111-final-262",
@@ -6647,7 +7467,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "hemostasis|DIC: clotting and bleeding at once"
+   ],
+   "hl": [
+    "severe infection (sepsis), severe burns or trauma, some cancers such as acute promyelocytic leukemia, and birth problems"
+   ]
   },
   {
    "id": "nur111-final-263",
@@ -6724,7 +7550,13 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cv-heart-rhythm-medications|Nitroglycerin for chest pain: the SL routine"
+   ],
+   "hl": [
+    "If pain is not better, or is worse, 5 minutes after the first dose, call 911 right away."
+   ]
   },
   {
    "id": "nur111-final-266",
@@ -6849,7 +7681,18 @@
    "focus": "Pharmacology",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "respiratory-medications|How do albuterol and salmeterol work?",
+    "respiratory-medications|Why is theophylline risky?",
+    "respiratory-medications|What about ipratropium?"
+   ],
+   "hl": [
+    "Tremor, nervousness, and a \"jittery\" feeling.",
+    "especially with systemic steroids, which also lower K⁺.",
+    "Theophylline has a narrow safe range",
+    "Blurred vision and urinary retention can occur."
+   ]
   },
   {
    "id": "nur111-final-271",
@@ -6873,7 +7716,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "About one third of people who have one go on to have a full stroke",
+    "needs evaluation right away, even when the signs are gone."
+   ]
   },
   {
    "id": "nur111-final-272",
@@ -6897,7 +7747,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "pneumothorax-chest-tubes|How does a chest drainage unit work?",
+    "pneumothorax-chest-tubes|Common traps"
+   ],
+   "hl": [
+    "No tidaling can be good news: the lung has re-expanded. It can also be bad news: a kink, clot, dependent loop, or clamp. Check the client and the tubing before deciding."
+   ]
   },
   {
    "id": "nur111-final-273",
@@ -6979,7 +7836,10 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hl": [
+    "Blocked blood flow, such as a clot, gives a high V/Q (too little blood for the air; with no blood flow at all, it is dead space)."
+   ]
   },
   {
    "id": "nur111-final-276",
@@ -7003,7 +7863,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "cardiac-output|What is afterload?"
+   ],
+   "hl": [
+    "Afterload is the force the ventricles must overcome to push blood out.",
+    "As workload rises, the heart uses more oxygen."
+   ]
   },
   {
    "id": "nur111-final-277",
@@ -7107,7 +7974,8 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "note": "The printed rationale lists anemia as a cause of a falsely low reading. Anemia more often leaves SpO₂ normal while total oxygen is low. The key is still right: check the sensor and the client first."
   },
   {
    "id": "nur111-final-281",
@@ -7183,7 +8051,16 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "documentation|How do I chart facts, not labels?",
+    "documentation|How do I fix errors and late entries?"
+   ],
+   "hl": [
+    "Never document for someone else.",
+    "Never document in advance of an event.",
+    "Describe behavior instead of labels."
+   ]
   },
   {
    "id": "nur111-final-284",
@@ -7231,7 +8108,13 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ],
+   "hl": [
+    "Right directions: say what to do, by when, and what to report right away."
+   ]
   },
   {
    "id": "nur111-final-286",
@@ -7255,7 +8138,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "fe-volume-deficit|Older adults and infants: different cues"
+   ],
+   "hl": [
+    "A sleepy, hard-to-wake infant or no wet diaper in 8 hours is an emergency. Call the provider now.",
+    "Look for fewer wet diapers, no tears, a dry mouth, a sunken soft spot (fontanel)"
+   ]
   },
   {
    "id": "nur111-final-287",
@@ -7308,7 +8198,13 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|Which artery, which stroke signs?"
+   ],
+   "hl": [
+    "cannot understand spoken or written words. Speech is smooth but makes no sense."
+   ]
   },
   {
    "id": "nur111-final-289",
@@ -7332,7 +8228,14 @@
    "focus": "Prioritization",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 3,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "breathing-patterns|Airway patency: mucus, swelling, collapse"
+   ],
+   "hl": [
+    "mean the airway may swell shut fast",
+    "prepare for early intubation"
+   ]
   },
   {
    "id": "nur111-final-290",
@@ -7380,7 +8283,15 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Psychosocial Integrity",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|Common traps"
+   ],
+   "hl": [
+    "ask yes-or-no questions, wait, and do not finish the client’s sentences. Louder speech does not help."
+   ],
+   "note": "Expressive aphasia is a language problem from brain injury. It is not muscle weakness of speech, which is dysarthria. Understanding is mostly spared, so yes-or-no questions and time still fit best."
   },
   {
    "id": "nur111-final-292",
@@ -7463,7 +8374,14 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "perfusion-emergencies|What is a stroke and its signs?"
+   ],
+   "hl": [
+    "Blood pools in the quivering atria and clots.",
+    "goes up the carotid artery, and lodges in the brain."
+   ]
   },
   {
    "id": "nur111-final-295",
@@ -7564,7 +8482,16 @@
    "focus": "Prioritization",
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "guide": [
+    "injury-prevention-adults-home|Medicines, confusion, and falls in older adults",
+    "injury-prevention-adults-home|Older adults: falls, aging, and community supports"
+   ],
+   "hl": [
+    "Sedating drugs: sleep aids, benzodiazepines, opioids, and some antidepressants.",
+    "Others cause dizziness, sleepiness",
+    "Risk is highest with memory loss, weak muscles"
+   ]
   },
   {
    "id": "nur111-final-299",
@@ -7617,7 +8544,8 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "note": "“Same direction” in the rationale means both values point to acid. With ROME, pH is down and PaCO2 is up: opposite directions, so the problem is respiratory."
   }
  ]
 }

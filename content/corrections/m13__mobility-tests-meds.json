@@ -1,0 +1,139 @@
+[
+ {
+  "lesson": "m13/mobility-tests-meds",
+  "find": "Monitor urine output closely, because kidney injury can follow.",
+  "replace": "Start the prescribed IV fluids right away and measure urine output every hour, because kidney injury can follow.",
+  "why": "dx-024 tests giving fluids first; only monitoring was taught."
+ },
+ {
+  "lesson": "m13/mobility-tests-meds",
+  "append": {
+   "section": "Baclofen, diazepam, botulinum toxin, and NSAIDs",
+   "field": "bullets",
+   "value": "Before giving diazepam or an opioid, check breathing rate and sleepiness. A slow rate or dozing mid-sentence means hold both and report."
+  },
+  "why": "dx-038 tests this; only the risk was taught."
+ },
+ {
+  "lesson": "m13/mobility-tests-meds",
+  "append": {
+   "section": "Baclofen, diazepam, botulinum toxin, and NSAIDs",
+   "field": "bullets",
+   "value": "Black, sticky stools on an NSAID or aspirin suggest GI bleeding. Check vital signs and report now."
+  },
+  "why": "dx-041 tests this; not spelled out."
+ },
+ {
+  "lesson": "m13/mobility-tests-meds",
+  "append": {
+   "section": "Imaging: x-ray, CT, MRI, DXA, and contrast",
+   "field": "bullets",
+   "value": "A late period with no pregnancy test? Report it before an x-ray or CT."
+  },
+  "why": "dx-042 tests this; only “ask about pregnancy” was taught."
+ },
+ {
+  "id": "m13-dx-015",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught cutoff."
+ },
+ {
+  "id": "m13-dx-035",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m13-dx-012",
+  "set": {
+   "hl": [
+    "Ask about past metal work such as welding. A metal sliver in the eye can move and cause blindness.",
+    "Many joint replacements are safe, but the MRI team must check each one."
+   ]
+  },
+  "why": "Highlights why the welder comes first."
+ },
+ {
+  "id": "m13-dx-019",
+  "set": {
+   "hl": [
+    "Report fever or rising redness, warmth, or swelling."
+   ]
+  },
+  "why": "Drops an unrelated EMG line."
+ },
+ {
+  "id": "m13-dx-024",
+  "set": {
+   "hl": [
+    "a very high CK with dark, cola-colored urine",
+    "Start the prescribed IV fluids right away and measure urine output every hour"
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m13-dx-029",
+  "set": {
+   "hl": [
+    "Keeps joints mobile and prevents contractures in a client who is unconscious or paralyzed. Does not build strength.",
+    "For weak clients. Builds toward active ROM.",
+    "Keeps strength when a joint is in a cast or traction",
+    "Do not exercise a hot, swollen, or newly injured joint without an order."
+   ]
+  },
+  "why": "Covers every option."
+ },
+ {
+  "id": "m13-dx-036",
+  "set": {
+   "hl": [
+    "If delivery stops, early signs are itching, low blood pressure, tingling, and return of spasms.",
+    "Later come high fever, confusion, and rigid muscles.",
+    "Notify the provider now and arrange urgent pump care."
+   ]
+  },
+  "why": "Highlighted only what the pump is."
+ },
+ {
+  "id": "m13-dx-038",
+  "set": {
+   "hl": [
+    "A slow rate or dozing mid-sentence means hold both and report."
+   ]
+  },
+  "why": "Highlights the action."
+ },
+ {
+  "id": "m13-dx-041",
+  "set": {
+   "hl": [
+    "Black, sticky stools on an NSAID or aspirin suggest GI bleeding."
+   ]
+  },
+  "why": "Highlights the cue and action."
+ },
+ {
+  "id": "m13-dx-042",
+  "set": {
+   "hl": [
+    "A late period with no pregnancy test? Report it before an x-ray or CT.",
+    "Shellfish or iodine allergy is not a specific risk"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m13-dx-006",
+  "set": {
+   "hl": [
+    "Walking, stair climbing, dancing, and lifting weights count. Swimming and cycling build fitness but put little load on bone.",
+    "When blood calcium drops, the parathyroid glands release parathyroid hormone (PTH)"
+   ]
+  },
+  "why": "Covers the swimming and calcium options."
+ }
+]

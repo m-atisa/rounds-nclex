@@ -21,7 +21,7 @@
     "Correct. Two identifiers must be checked against a reliable source every time; replacing the verified band restores that source so the dose can be given safely and on time.",
     "Incorrect. Holding the dose is cautious, but the nurse can fix the problem by restoring the band; the provider does not need to be involved and the dose is delayed."
    ],
-   "rationale": "The Joint Commission National Patient Safety Goal for identification requires two client-specific identifiers, such as full name and birth date, compared with a reliable source like the wristband, before every medication, blood product, or specimen. With no band, the nurse has nothing to verify against, so the safe first step is to restore a verified band per policy. Asking the client to state a name is the most tempting choice, but one identifier without a matching source is incomplete. Knowing the client from a prior shift is exactly the situation in which wrong-client errors occur.",
+   "rationale": "The Joint Commission safety goal for identification requires two client-specific identifiers, such as full name and birth date, compared with a reliable source like the wristband, before every medication, blood product, or specimen. With no band, the nurse has nothing to verify against, so the safe first step is to restore a verified band per policy. Asking the client to state a name is the most tempting choice, but one identifier without a matching source is incomplete. Knowing the client from a prior shift is exactly the situation in which wrong-client errors occur.",
    "takeaway": "No verified band, no medication: two identifiers against a reliable source every time, regardless of familiarity.",
    "hintContent": "Think about what the client’s spoken information would be compared against.",
    "hintStrategy": "When one option relies on memory or familiarity, treat it as unsafe; choose the option that restores the standard safety check.",
@@ -32,7 +32,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "No band? Get a verified band before the dose."
+   ]
   },
   {
    "id": "m50-x1-002",
@@ -52,7 +58,7 @@
     "Incorrect. The assigned nurse should know, but relaying an unverified value risks passing on a misheard number; read-back comes first.",
     "Incorrect. Hemolysis can falsely raise potassium, but the provider decides on a redraw; delaying the report of a critical value risks dysrhythmias."
    ],
-   "rationale": "An NPSG for staff communication requires that critical test results be reported promptly to the responsible licensed caregiver, and the receiver of any verbal or telephone result writes it down and reads it back. Read-back comes first because acting on a misheard value (6.6 versus 5.6, or the wrong client) can cause harm. Paging the provider is the most tempting choice, but it skips the verification step; it is the very next action. Finding the assigned nurse passes on an unverified value, and requesting a redraw delays treatment of a potassium level that can cause dysrhythmias.",
+   "rationale": "Joint Commission safety goals require prompt reporting of critical test results. The receiver of any verbal or telephone result writes it down and reads it back. Read-back comes first because acting on a misheard value (6.6 versus 5.6, or the wrong client) can cause harm. Paging the provider is the most tempting choice, but it skips the verification step; it is the very next action. Finding the assigned nurse passes on an unverified value, and requesting a redraw delays treatment of a potassium level that can cause dysrhythmias.",
    "takeaway": "Critical result by phone: write it down, read it back, then report it promptly to the responsible provider.",
    "hintContent": "Before passing information on, how does the receiver confirm it is correct?",
    "hintStrategy": "When all options involve communication, pick the one that verifies accuracy before the information is acted on.",
@@ -63,7 +69,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Write down and read back every phone order or phoned result before acting on it."
+   ]
   },
   {
    "id": "m50-x1-003",
@@ -83,7 +95,7 @@
     "Incorrect. Reviewing limits may reduce nuisance alarms later, but it is done after the client is assessed, not instead of responding.",
     "Correct. Alarms are never dismissed without first assessing the client, because after a myocardial infarction a low heart rate alarm may be true."
    ],
-   "rationale": "The NPSG on alarm safety exists because alarm fatigue leads staff to ignore or silence alarms that turn out to be real. A client 2 days after a myocardial infarction is at real risk for bradycardia and heart block, so the nurse assesses the client first. Checking the rhythm strip from the station is tempting because it is quick, but it does not show how the client looks or feels. Reviewing alarm limits is a later, provider-guided step after the client has been assessed.",
+   "rationale": "Alarm safety matters because alarm fatigue leads staff to ignore or silence alarms that turn out to be real. A client 2 days after a myocardial infarction is at real risk for bradycardia and heart block, so the nurse assesses the client first. Checking the rhythm strip from the station is tempting because it is quick, but it does not show how the client looks or feels. Reviewing alarm limits is a later, provider-guided step after the client has been assessed.",
    "takeaway": "Respond to every alarm by assessing the client; never silence an alarm you have not checked.",
    "hintContent": "The coworker’s comment is a cue about a unit habit, not about this client’s rhythm.",
    "hintStrategy": "In safety items, choose direct assessment of the client over actions at the station or on the equipment.",
@@ -192,7 +204,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -224,7 +236,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "Use a qualified medical interpreter for teaching and teach-back, never a child or relative."
+   ]
   },
   {
    "id": "m50-x1-008",
@@ -255,7 +273,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "Call for a gain of 2 pounds overnight or new ankle swelling."
+   ]
   },
   {
    "id": "m50-x1-009",
@@ -286,7 +310,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "weigh every morning. Call for a gain of 2 pounds overnight or new ankle swelling. Do not wait or take extra pills."
+   ]
   },
   {
    "id": "m50-x1-010",
@@ -419,7 +449,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "After an MI, aspirin, a statin, and a beta blocker are expected unless a reason not to give them is charted."
+   ]
   },
   {
    "id": "m50-x1-012",
@@ -450,7 +486,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|North Carolina practice note",
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Put a copy in the record and tell the provider so the orders match."
+   ]
   },
   {
    "id": "m50-x1-013",
@@ -481,13 +524,20 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Support the decision, tell the provider, and explore other options.",
+    "An adult with capacity may refuse blood for themselves."
+   ]
   },
   {
    "id": "m50-x1-014",
    "topic": "qi-foundations",
    "type": "sata",
-   "stem": "A nurse working in surgical services performs these actions during one shift. Which actions meet The Joint Commission National Patient Safety Goals? Select all that apply.",
+   "stem": "A nurse working in surgical services performs these actions during one shift. Which actions meet The Joint Commission safety goals? Select all that apply.",
    "options": [
     "Labels a syringe of local anesthetic placed on the sterile field",
     "Reconciles home medications when a client is transferred from PACU",
@@ -509,9 +559,9 @@
     "Incorrect. Alarms must not be silenced before the client is assessed.",
     "Incorrect. Site marking does not replace the time-out; both are part of the Universal Protocol."
    ],
-   "rationale": "National Patient Safety Goals are required behaviors that target common causes of harm: client identification, communication, medication safety, alarm safety, infection prevention, risk screening, and preventing surgical mistakes. Labeling syringes on the sterile field, reconciling medications at transitions, and reading back telephone orders each meet a goal. Omitting the time-out is the tempting error, because site marking feels like enough verification, but the Universal Protocol requires verification, marking, and a time-out. Room numbers and silencing alarms without assessment violate the goals.",
-   "takeaway": "NPSGs are behaviors: two identifiers, read-back, labeling, reconciliation, answering alarms, and a full Universal Protocol.",
-   "hintContent": "Match each behavior to an NPSG theme, and watch for steps that are skipped or replaced.",
+   "rationale": "Joint Commission safety goals are required behaviors that target common causes of harm: client identification, communication, medication safety, alarm safety, infection prevention, risk screening, and preventing surgical mistakes. Labeling syringes on the sterile field, reconciling medications at transitions, and reading back telephone orders each meet a goal. Omitting the time-out is the tempting error, because site marking feels like enough verification, but the Universal Protocol requires verification, marking, and a time-out. Room numbers and silencing alarms without assessment violate the goals.",
+   "takeaway": "Safety goals are behaviors: two identifiers, read-back, labeling, reconciliation, answering alarms, and a full Universal Protocol.",
+   "hintContent": "Match each behavior to a safety goal theme, and watch for steps that are skipped or replaced.",
    "hintStrategy": "In SATA safety items, an option that skips a required check because another check was done is usually incorrect.",
    "ref": "Module 50 · Quality Improvement · Quality foundations · pp. 2851–2854",
    "alsoTests": [],
@@ -538,7 +588,7 @@
     "Incorrect. A no-harm contract feels like an intervention, but it provides no protection and is not an accepted safety measure.",
     "Incorrect. Family presence can be comforting, but a family member is not trained staff and cannot replace observation per policy."
    ],
-   "rationale": "Screening at-risk clients for suicide risk is a National Patient Safety Goal, and a positive screen calls for immediate action. The nurse first makes the environment safe and keeps the client under observation per policy, then notifies the provider for a full risk assessment. A no-harm contract is tempting because it feels like an intervention, but it provides no protection. Provider notification is necessary but comes after the client is safe, and family members cannot replace trained observers.",
+   "rationale": "Screening at-risk clients for suicide risk is a Joint Commission safety goal, and a positive screen calls for immediate action. The nurse first makes the environment safe and keeps the client under observation per policy, then notifies the provider for a full risk assessment. A no-harm contract is tempting because it feels like an intervention, but it provides no protection. Provider notification is necessary but comes after the client is safe, and family members cannot replace trained observers.",
    "takeaway": "A positive suicide screen means safety now: observe the client and remove means of harm, then notify the provider.",
    "hintContent": "Which option protects the client during the next few minutes?",
    "hintStrategy": "When a client is at risk of harm, choose the option that provides immediate physical safety over documentation or future planning.",
@@ -549,7 +599,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "If positive, observe continuously, remove harmful items, then notify the provider."
+   ]
   },
   {
    "id": "m50-x1-016",
@@ -613,7 +669,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do laws and payment push quality?"
+   ],
+   "hl": [
+    "Tell the case manager and provider before the client leaves."
+   ]
   },
   {
    "id": "m50-x1-018",
@@ -621,14 +683,14 @@
    "type": "mcq",
    "stem": "At a staff meeting on a telemetry unit, the nurse manager says, “This quarter, we will review every current telemetry order against accepted criteria so that monitoring is not overused, misused, or underused.” A staff nurse caring for clients on monitors asks what kind of activity this is. Which reply by the manager is most accurate?",
    "options": [
-    "“This meets a National Patient Safety Goal on responding to alarms.”",
+    "“This meets a Joint Commission safety goal on responding to alarms.”",
     "“This is quality management, because we compare our care with accepted standards.”",
     "“This is benchmarking our unit against similar units in a national nursing database.”",
     "“This is a culture survey of how staff feel about monitoring.”"
    ],
    "answer": 1,
    "optionRationales": [
-    "Incorrect. National Patient Safety Goals are required bedside behaviors, not reviews of whether monitoring is indicated.",
+    "Incorrect. Joint Commission safety goals are required bedside behaviors, not reviews of whether monitoring is indicated.",
     "Correct. Quality management compares care processes with standards to prevent harm and overuse, misuse, and underuse.",
     "Incorrect. Comparing rates with other units is benchmarking; this review checks orders against criteria.",
     "Incorrect. A culture survey measures staff attitudes, not whether orders meet criteria."
@@ -680,7 +742,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity"
   },
   {
@@ -743,7 +805,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Do the assessment now. Then correct the entry per policy; never delete it."
+   ]
   },
   {
    "id": "m50-x1-022",
@@ -844,7 +912,14 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Talk with that manager first about how blame stops reporting.",
+    "If staff fear punishment, they hide near misses"
+   ]
   },
   {
    "id": "m50-x1-025",
@@ -912,7 +987,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Label blood tubes at the bedside.",
+    "Use two identifiers, such as name and birth date."
+   ]
   },
   {
    "id": "m50-x1-027",
@@ -932,7 +1014,7 @@
     "Incorrect. An infusion without a current order cannot be continued; it must be clarified.",
     "Incorrect. A client with atrial fibrillation and no anticoagulation is at stroke risk; the gap needs prompt clarification."
    ],
-   "rationale": "Medication reconciliation at every transition of care is a National Patient Safety Goal because omissions and duplications commonly occur during transfers. Anticoagulants are high-alert drugs, and a client with atrial fibrillation who receives none is at risk for stroke. The nurse reconciles all lists and clarifies the discrepancy with the provider. Resuming warfarin from the home list is tempting because it seems to fill the gap, but the nurse cannot start a drug without a current order.",
+   "rationale": "Medication reconciliation at every transition of care is a key safety practice because omissions and duplications commonly occur during transfers. Anticoagulants are high-alert drugs, and a client with atrial fibrillation who receives none is at risk for stroke. The nurse reconciles all lists and clarifies the discrepancy with the provider. Resuming warfarin from the home list is tempting because it seems to fill the gap, but the nurse cannot start a drug without a current order.",
    "takeaway": "Reconcile medications at every transition and clarify any missing high-alert drug with the provider promptly.",
    "hintContent": "What safety process is designed for exactly this moment of transfer?",
    "hintStrategy": "When orders conflict or are missing, the nurse clarifies with the provider rather than choosing a dose.",
@@ -943,7 +1025,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "Reconcile medications at every transition; clarify any gap with the provider."
+   ]
   },
   {
    "id": "m50-x1-028",
@@ -974,7 +1062,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|Who leads and measures nursing quality?"
+   ],
+   "hl": [
+    "If the client, consent, or mark disagree, stop and call the surgeon."
+   ]
   },
   {
    "id": "m50-x1-029",
@@ -1045,7 +1139,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1116,7 +1210,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "Check that client first. Record, report, and coach afterward."
+   ]
   },
   {
    "id": "m50-x1-033",
@@ -1149,7 +1249,14 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|What are interprofessional assessment and utilization review?"
+   ],
+   "hl": [
+    "Call the surgeon to clarify. Do not start the drug without an order.",
+    "missed VTE (clot) prevention"
+   ]
   },
   {
    "id": "m50-x1-034",
@@ -1211,7 +1318,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?",
+    "qi-process-programs|Quality assurance and sorting the programs"
+   ],
+   "hl": [
+    "Look backward before adding steps. Were the steps done?",
+    "If the standard is not met, QI continues."
+   ]
   },
   {
    "id": "m50-x1-036",
@@ -1242,7 +1357,13 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How does a PDSA cycle work?"
+   ],
+   "hl": [
+    "If the new script delays insulin, give the insulin on time and log the delay."
+   ]
   },
   {
    "id": "m50-x1-037",
@@ -1273,7 +1394,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "Check that client first. Record, report, and coach afterward."
+   ]
   },
   {
    "id": "m50-x1-038",
@@ -1376,7 +1503,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "Check that client first. Record, report, and coach afterward."
+   ]
   },
   {
    "id": "m50-x1-040",
@@ -1407,7 +1540,13 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|Quality assurance and sorting the programs"
+   ],
+   "hl": [
+    "If a safety step drops after a redesign, find out why first."
+   ]
   },
   {
    "id": "m50-x1-041",
@@ -1467,7 +1606,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How does a PDSA cycle work?"
+   ],
+   "hl": [
+    "Results got worse: stop and plan a revised test."
+   ]
   },
   {
    "id": "m50-x1-042",
@@ -1498,7 +1643,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|What is intraprofessional assessment?"
+   ],
+   "hl": [
+    "This holds even if the client has gone home: call today."
+   ]
   },
   {
    "id": "m50-x1-043",
@@ -1560,7 +1711,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "Outcome standards",
+    "pediatric IV infiltrations"
+   ]
   },
   {
    "id": "m50-x1-045",
@@ -1591,7 +1749,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "A good one is measurable, objective (two people get the same number), and sensitive"
+   ]
   },
   {
    "id": "m50-x1-046",
@@ -1658,7 +1822,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How does a PDSA cycle work?"
+   ],
+   "hl": [
+    "Mostly working with one clear barrier: adapt and retest."
+   ]
   },
   {
    "id": "m50-x1-047",
@@ -1748,7 +1918,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
    "bestAnswer": true
@@ -1779,7 +1949,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
    "exhibit": {
@@ -1813,7 +1983,14 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "events ÷ device days × 1,000.",
+    "Match the benchmark’s denominator."
+   ]
   },
   {
    "id": "m50-x1-051",
@@ -1982,7 +2159,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "qi-process-programs|Quality assurance and sorting the programs"
+   ],
+   "hl": [
+    "remove workflow waste, such as walking, waiting, and duplication",
+    "Keep barcode scanning, hand hygiene, and medication reconciliation."
+   ]
   },
   {
    "id": "m50-x1-056",
@@ -2019,7 +2203,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "qi-process-programs|Worked case: falls on an orthopedic unit",
+    "qi-process-programs|How do benchmarks and the Donabedian model work?"
+   ],
+   "hl": [
+    "Look backward: assessment is done, but the alarm step is not",
+    "report the skill-mix gap to the manager.",
+    "Pick indicators: percent of high-risk clients with an active alarm at night"
+   ]
   },
   {
    "id": "m50-x1-057",
@@ -2160,7 +2353,7 @@
    "alsoTests": [],
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -2197,7 +2390,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
   },
   {
@@ -2229,7 +2422,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Drug or blood still running? Stop it."
+   ]
   },
   {
    "id": "m50-x1-063",
@@ -2260,7 +2459,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Stop the blood, keep the vein open with normal saline through new tubing, then call the provider and blood bank."
+   ]
   },
   {
    "id": "m50-x1-064",
@@ -2327,7 +2532,14 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "Assign an RN. LPNs and aides fit stable clients with expected outcomes.",
+    "RNs spot early decline and act."
+   ]
   },
   {
    "id": "m50-x1-065",
@@ -2358,7 +2570,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "Tell the charge nurse or instructor about the gap and ask for a suitable task.",
+    "Never perform an act you are uncertain how to perform."
+   ]
   },
   {
    "id": "m50-x1-066",
@@ -2420,7 +2639,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Assign constant observation now. Then report the alarm."
+   ]
   },
   {
    "id": "m50-x1-068",
@@ -2479,7 +2704,7 @@
    "alsoTests": [],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
    "bestAnswer": true
@@ -2513,7 +2738,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "If the client asks you directly, answer honestly and say how you are watching them."
+   ]
   },
   {
    "id": "m50-x1-071",
@@ -2544,7 +2775,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Hold it and check the order and pharmacy record."
+   ]
   },
   {
    "id": "m50-x1-072",
@@ -2575,7 +2812,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Check for injury, including the head, before moving them."
+   ]
   },
   {
    "id": "m50-x1-073",
@@ -2606,7 +2849,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "10 units given; 4 units prescribed.",
+    "Chart the facts, without mentioning the incident report."
+   ]
   },
   {
    "id": "m50-x1-074",
@@ -2720,9 +2970,9 @@
     "Incorrect. Pressure injuries are an important quality indicator, but only stage 3, stage 4, or unstageable injuries acquired after admission are sentinel events.",
     "Incorrect. An error caught before it reaches the client is a near miss.",
     "Incorrect. A fall without serious harm does not meet sentinel event criteria.",
-    "Correct. Suicide within 72 hours of discharge from a 24-hour staffed setting is on the sentinel event list."
+    "Correct. Suicide within 7 days of discharge from inpatient care is on the sentinel event list."
    ],
-   "rationale": "A sentinel event is a safety event, not primarily related to the client’s illness, that reaches the client and causes death, permanent harm, or severe temporary harm, and certain events always count. Suicide in a 24-hour staffed setting or within 72 hours of discharge is on that list. The wrong-site procedure is tempting because wrong-site surgery is a sentinel event, but this one was caught at the time-out and did not reach the client, making it a near miss. A stage 2 pressure injury is a quality concern but does not meet sentinel event criteria.",
+   "rationale": "A sentinel event is a safety event, not primarily related to the client’s illness, that reaches the client and causes death, severe harm, or permanent harm, and certain events always count. Suicide in a health care setting or within 7 days of discharge is on that list. The wrong-site procedure is tempting because wrong-site surgery is a sentinel event, but this one was caught at the time-out and did not reach the client, making it a near miss. A stage 2 pressure injury is a quality concern but does not meet sentinel event criteria.",
    "takeaway": "A sentinel event reaches the client and causes death or serious harm not caused by the illness; events caught in time are near misses.",
    "hintContent": "Ask whether each event reached the client and whether the harm came from care rather than the disease.",
    "hintStrategy": "Use the three-question screen: did it reach the client, was it caused by care, and was the harm serious or on the always-count list?",
@@ -2730,10 +2980,18 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|What is a sentinel event?",
+    "patient-safety-culture|Sentinel events: course wording vs. current rules"
+   ],
+   "hl": [
+    "suicide 2 days after psychiatric discharge",
+    "If not, it is a near miss."
+   ]
   },
   {
    "id": "m50-x1-076",
@@ -2764,7 +3022,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "A late dose with no effect is an error with no harm."
+   ]
   },
   {
    "id": "m50-x1-077",
@@ -2795,7 +3059,13 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "patient-safety-culture|North Carolina practice note"
+   ],
+   "hl": [
+    "Say you care, that you must report it, and that treatment programs exist."
+   ]
   },
   {
    "id": "m50-x1-078",
@@ -3029,7 +3299,17 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "patient-safety-culture|Medication errors: what are they, and what next?",
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Then assess the client first: vital signs and the drug’s effects.",
+    "Notify the provider and charge nurse; follow new orders.",
+    "Chart the facts, without mentioning the incident report.",
+    "Complete the incident report."
+   ]
   },
   {
    "id": "m50-x1-085",
@@ -3067,7 +3347,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "skilled communication",
+    "Effective decision-making",
+    "Appropriate staffing",
+    "Meaningful recognition"
+   ]
   },
   {
    "id": "m50-x1-086",
@@ -3140,7 +3429,16 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "patient-safety-culture|What is a sentinel event?",
+    "patient-safety-culture|What are breach of care and risk management?"
+   ],
+   "hl": [
+    "Save equipment and packaging.",
+    "protect and assess the client, and notify the provider and supervisor.",
+    "Chart the facts and complete the incident report."
+   ]
   },
   {
    "id": "m50-x1-088",
@@ -3174,7 +3472,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -3210,7 +3508,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "patient-safety-culture|Common traps: look-alike terms",
+    "patient-safety-culture|Medication errors: what are they, and what next?"
+   ],
+   "hl": [
+    "Reached client with serious harm → sentinel. Caught in time → near miss."
+   ]
   },
   {
    "id": "m50-x1-090",
@@ -3244,7 +3549,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
   },
   {
@@ -3435,7 +3740,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ],
+   "hl": [
+    "Hold the dose, update the record, and notify the provider."
+   ]
   },
   {
    "id": "m50-x1-097",
@@ -3804,7 +4115,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "patient-safety-culture|How do staffing and personal habits affect safety?"
+   ],
+   "hl": [
+    "skilled communication",
+    "True collaboration",
+    "Appropriate staffing",
+    "Meaningful recognition"
+   ]
   }
  ]
 }

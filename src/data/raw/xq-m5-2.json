@@ -104,7 +104,16 @@
    "takeaway": "With an ileostomy, liquid output is expected, but signs of fluid volume loss such as tachycardia and orthostatic dizziness need priority follow-up.",
    "hintContent": "Sort each finding into expected or unexpected for a stoma from the small intestine, then think about what liquid output does to fluid balance.",
    "hintStrategy": "In a \"priority follow-up\" item, cross off every finding that is expected for the condition; the one left is usually a sign of a physiologic complication.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-assessment-diagnostics|How do you assess a stoma?",
+    "bowel-assessment-diagnostics|Colostomy or ileostomy: what comes out?"
+   ],
+   "hl": [
+    "with an ileostomy, high output plus falling urine output, a fast pulse, or dizziness on standing needs follow-up first.",
+    "High risk of dehydration and electrolyte loss.",
+    "It may bleed a little when cleaned. That is expected."
+   ]
   },
   {
    "id": "m5-x2-003",
@@ -335,7 +344,15 @@
    "takeaway": "High ileostomy output with falling intake and urine output is a fluid volume emergency in the making; it outranks skin and body-image concerns.",
    "hintContent": "Compare day 3 with day 4 for intake, output, heart rate, and membranes, and decide which body system the changes point to.",
    "hintStrategy": "When several problems are possible, choose the one that is actually supported by the data and is physiologic before one that is only a risk or psychosocial.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-assessment-diagnostics|Worked case: a new ileostomy",
+    "bowel-assessment-diagnostics|Colostomy or ileostomy: what comes out?"
+   ],
+   "hl": [
+    "A fast pulse, dizziness on standing, and low, dark urine signal fluid volume loss.",
+    "fluid loss is the priority. Red skin and grief are real but less urgent."
+   ]
   },
   {
    "id": "m5-x2-009",
@@ -641,7 +658,7 @@
     "bowel-physiology-alterations"
    ],
    "ref": "Module 5 · Elimination · Bowel Assessment, Ostomies & Diagnostic Tests",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
@@ -718,7 +735,7 @@
     "bowel-interventions-prevention"
    ],
    "ref": "Module 5 · Elimination · Bowel Assessment, Ostomies & Diagnostic Tests",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
@@ -815,7 +832,14 @@
    "takeaway": "Always check for a fluid restriction before pushing fluids, and increase fiber gradually.",
    "hintContent": "Look for a detail in the stem that changes the usual fluid recommendation.",
    "hintStrategy": "When a standard intervention conflicts with a provider order or a coexisting condition, the order and the client's safety win.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-interventions-prevention|Why start with fluid and fiber?"
+   ],
+   "hl": [
+    "Go slow: raise fiber gradually to limit gas and bloating.",
+    "Check first: a client with heart failure or kidney disease may have a fluid limit. Follow orders."
+   ]
   },
   {
    "id": "m5-x2-023",
@@ -1233,7 +1257,13 @@
    "takeaway": "Watch clients taking antidiarrheals for constipation, and report it when stool stops and bloating begins.",
    "hintContent": "Recall the main side effect to monitor with a drug that slows the bowel.",
    "hintStrategy": "In evaluation items, decide whether the result shows the intended effect or an overshoot into a side effect.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-interventions-prevention|Bowel medications: when to give, when to hold"
+   ],
+   "hl": [
+    "If stool stops and the belly bloats, the drug has done too much: assess and report."
+   ]
   },
   {
    "id": "m5-x2-035",
@@ -1307,7 +1337,7 @@
    "topic": "bowel-interventions-prevention",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Bowel Interventions, Prevention & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
@@ -1460,7 +1490,7 @@
     "bowel-assessment-diagnostics"
    ],
    "ref": "Module 5 · Elimination · Bowel Interventions, Prevention & Risk Factors",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
@@ -1636,7 +1666,14 @@
    "takeaway": "Episodic screaming with knees to chest, vomiting, and currant-jelly stool in a young child suggests intussusception; notify the provider immediately.",
    "hintContent": "Put together the pattern of pain, the vomiting, and the stool appearance in a child under 3.",
    "hintStrategy": "When cues point to an emergency, the first action is to get the provider involved rather than treat a single symptom.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-lifespan|Intussusception: why is it an emergency?"
+   ],
+   "hl": [
+    "Sudden, severe, crampy pain in waves. The child screams and draws the knees to the chest.",
+    "You notify the provider immediately and give nothing by mouth."
+   ]
   },
   {
    "id": "m5-x2-045",
@@ -1736,7 +1773,14 @@
    "takeaway": "In older adults, distension, vomiting, and no flatus outrank chronic or slowly developing bowel changes.",
    "hintContent": "Look for the resident whose bowel may be blocked right now.",
    "hintStrategy": "Rank by acuity: an acute, possibly life-threatening problem comes before an important finding that needs a referral.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "bowel-lifespan|Common traps",
+    "constipation-impaction|Constipation or impaction: how can you tell?"
+   ],
+   "hl": [
+    "Distention, vomiting, and no flatus are urgent. They outrank slow, chronic changes in an older adult."
+   ]
   },
   {
    "id": "m5-x2-047",
@@ -2170,7 +2214,7 @@
    "topic": "bowel-lifespan",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Bowel Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
@@ -2243,7 +2287,7 @@
    "topic": "bowel-lifespan",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Bowel Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
@@ -2315,7 +2359,7 @@
    "topic": "bowel-lifespan",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Bowel Elimination Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
@@ -2408,7 +2452,15 @@
    "takeaway": "New, sudden incontinence with fever, burning, or confusion in an older adult signals an acute cause such as UTI; report it.",
    "hintContent": "Notice how quickly this change happened and what other new findings came with it.",
    "hintStrategy": "Distinguish acute from chronic: a sudden change with new symptoms needs evaluation before long-term management.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-types|Common traps",
+    "urinary-incontinence-types|What is urinary incontinence?"
+   ],
+   "hl": [
+    "New, sudden leaking with burning, fever, or confusion in an older adult points to an acute cause such as UTI. Report it.",
+    "Because UI is a symptom, the treatment depends on the cause."
+   ]
   },
   {
    "id": "m5-x2-067",
@@ -2582,7 +2634,7 @@
    "topic": "urinary-incontinence-types",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Incontinence: Causes, Risks & the Five Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -2604,7 +2656,15 @@
    "takeaway": "Urge incontinence: the client feels the urge but cannot hold it. Reflex incontinence: no urge at all.",
    "hintContent": "Focus on whether the client feels the need to void before the leak.",
    "hintStrategy": "When a diagnosis suggests one answer, check whether the symptoms actually match it; base the choice on the client's description.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-types|Common traps",
+    "urinary-incontinence-types|Stress vs. urge: strain or sudden urge?"
+   ],
+   "hl": [
+    "Urge: the client feels it coming but can't hold it. Reflex: no urge at all, usually with nerve damage.",
+    "It squeezes when it should rest, so the client cannot hold it once the urge hits."
+   ]
   },
   {
    "id": "m5-x2-072",
@@ -2646,7 +2706,7 @@
     "urinary-incontinence-management"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Incontinence: Causes, Risks & the Five Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
@@ -2791,7 +2851,7 @@
     "urinary-retention"
    ],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Incontinence: Causes, Risks & the Five Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -2864,7 +2924,7 @@
    "topic": "urinary-incontinence-types",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Urinary Incontinence: Causes, Risks & the Five Types",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
@@ -3313,7 +3373,15 @@
    "takeaway": "Nighttime wetting is not a problem until after age 7; primary means never dry, secondary means dry for 6+ months, then lost.",
    "hintContent": "Check the child's age against the age at which bed-wetting becomes a concern, and decide whether it is primary or secondary.",
    "hintStrategy": "For pediatric items, compare the child's age with the developmental norm before choosing any treatment.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "urinary-incontinence-management|Children: daytime and nighttime wetting"
+   ],
+   "hl": [
+    "Nocturnal (nighttime) enuresis is not diagnosed until age 7, because night control takes longer.",
+    "Primary enuresis: the child has never been dry at night.",
+    "Most nighttime wetting improves as the child matures."
+   ]
   },
   {
    "id": "m5-x2-091",
@@ -3472,7 +3540,7 @@
    "topic": "urinary-incontinence-management",
    "alsoTests": [],
    "ref": "Module 5 · Elimination · Exemplar: Bladder Incontinence & Retention · Managing Urinary Incontinence: Kegels, Bladder Training, Devices & Meds",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",

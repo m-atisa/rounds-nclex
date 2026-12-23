@@ -1,0 +1,151 @@
+[
+ {
+  "lesson": "m49/advance-directives",
+  "append": {
+   "section": "Is a living will the same as a DNR?",
+   "field": "bullets",
+   "value": "A do-not-intubate (DNI) order is separate from a DNR. DNR covers a stopped heart or breathing. If a client still has a pulse and may need a breathing tube, check for a DNI order and clarify with the provider."
+  },
+  "why": "Course-test item final-163 tests DNI vs DNR; not taught."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "append": {
+   "section": "Is a living will the same as a DNR?",
+   "field": "bullets",
+   "value": "No order in hand? Start or continue CPR, and tell the provider at once what the family or paper says."
+  },
+  "why": "ad-022 tests this; only implied before."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "append": {
+   "section": "What can the health care proxy do?",
+   "field": "bullets",
+   "value": "If the client’s capacity comes back, the client decides again. The proxy steps back."
+  },
+  "why": "ad-004 tests this; not stated."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "append": {
+   "section": "What is an advance directive?",
+   "field": "bullets",
+   "value": "A dementia diagnosis alone does not stop a person from making one. What matters is whether the person understands the choice now."
+  },
+  "why": "ad-020 tests this; not taught here."
+ },
+ {
+  "id": "m49-ad-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule to each statement."
+ },
+ {
+  "id": "m49-ad-017",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught fact about a portable order."
+ },
+ {
+  "id": "m49-ad-020",
+  "set": {
+   "guide": [
+    "advance-directives|What is an advance directive?"
+   ],
+   "hl": [
+    "A dementia diagnosis alone does not stop a person from making one.",
+    "It is written ahead of time, while the person has capacity."
+   ]
+  },
+  "why": "Opened proxy powers; the item is about capacity to sign."
+ },
+ {
+  "id": "nur111-final-163",
+  "set": {
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?"
+   ],
+   "hl": [
+    "A do-not-intubate (DNI) order is separate from a DNR.",
+    "check for a DNI order and clarify with the provider"
+   ]
+  },
+  "why": "Points to the DNI rule."
+ },
+ {
+  "id": "m49-ad-022",
+  "set": {
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?"
+   ],
+   "hl": [
+    "No order in hand? Start or continue CPR, and tell the provider at once what the family or paper says."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-ad-004",
+  "set": {
+   "guide": [
+    "advance-directives|What can the health care proxy do?",
+    "advance-directives|Living will vs. power of attorney for health care"
+   ],
+   "hl": [
+    "If the client’s capacity comes back, the client decides again. The proxy steps back."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-ad-034",
+  "set": {
+   "guide": [
+    "advance-directives|What does the PSDA require?",
+    "consent-laws-lifespan|What makes consent “informed”?"
+   ],
+   "hl": [
+    "Tell each adult client, in writing at admission, their rights to accept or refuse care",
+    "Avoid family as interpreters, to protect privacy and accuracy."
+   ]
+  },
+  "why": "Adds the interpreter rule."
+ },
+ {
+  "id": "m49-ad-006",
+  "set": {
+   "hl": [
+    "Consent to or refuse treatments or procedures.",
+    "Hire or discharge health care providers.",
+    "Approve comfort measures and pain control.",
+    "Access medical records.",
+    "the proxy’s own preferences do not replace the client’s"
+   ]
+  },
+  "why": "Covers every option."
+ },
+ {
+  "id": "nur111-final-078",
+  "set": {
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?"
+   ],
+   "hl": [
+    "A DNR is not “do not treat.” A client with a DNR still gets full nursing care, pain control, and other treatments they want."
+   ]
+  },
+  "why": "Highlights the line that answers the wife."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "append": {
+   "section": "No proxy? Who decides?",
+   "field": "bullets",
+   "value": "North Carolina: after a guardian, a named agent, and a spouse, most of the available parents and adult children decide together. Adult siblings come next."
+  },
+  "why": "G.S. 90-21.13 groups parents and adult children."
+ }
+]

@@ -1,0 +1,264 @@
+[
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "When may PHI be shared?",
+   "field": "bullets",
+   "value": "Being a client is private too. On a psychiatric or substance use unit, or if the client opted out of the directory, do not confirm or deny that the person is there."
+  },
+  "why": "pc-009, pc-036, and pc-004 test this; not taught."
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "When may PHI be shared?",
+   "field": "bullets",
+   "value": "Caller says they are a pharmacist or provider? Call back at the listed number before you share."
+  },
+  "why": "pc-040 tests this; not taught."
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "When may PHI be shared?",
+   "field": "bullets",
+   "value": "Voicemail: leave only your name, the clinic name, and a call-back number. Leave out the test, the result, and the type of clinic."
+  },
+  "why": "pc-012 tests this; not taught."
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "When may PHI be shared?",
+   "field": "bullets",
+   "value": "Serious risk of harm, such as thoughts of suicide: ask about it directly, stay honest, and tell the care team. Never promise to keep it secret."
+  },
+  "why": "pc-037 tests this limit; not taught here."
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "Minimum necessary: how much can I share?",
+   "field": "bullets",
+   "value": "A diagnosis does not change standard precautions. Staff use them with every client, so they do not need to know who has HIV."
+  },
+  "why": "pc-011 and pc-042 test this; not taught."
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "What is a breach? What do I do?",
+   "field": "bullets",
+   "value": "Prevent common slips: check the name and second identifier on every page before you hand over papers, and check the number before you fax."
+  },
+  "why": "pc-033 tests this; not taught."
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "append": {
+   "section": "How the NCLEX tests this",
+   "field": "bullets",
+   "value": "A client in physical danger comes before any privacy task. Treat low oxygen first, then return the calls."
+  },
+  "why": "pc-007 tests this order."
+ },
+ {
+  "id": "m49-pc-007",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A client in physical danger comes before any privacy task."
+   ]
+  },
+  "why": "Highlights were unrelated to the priority."
+ },
+ {
+  "id": "m49-pc-009",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "do not confirm or deny that the person is there"
+   ]
+  },
+  "why": "Opened minimum necessary; highlights did not answer the item."
+ },
+ {
+  "id": "m49-pc-036",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?",
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?"
+   ],
+   "hl": [
+    "do not confirm or deny that the person is there",
+    "A client asks that her ex-husband not be told she is here."
+   ]
+  },
+  "why": "Adds the opted-out rule."
+ },
+ {
+  "id": "m49-pc-004",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "A client asks that her ex-husband not be told she is here.",
+    "Being a client is private too."
+   ]
+  },
+  "why": "Adds the presence rule."
+ },
+ {
+  "id": "m49-pc-012",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "Voicemail: leave only your name, the clinic name, and a call-back number."
+   ]
+  },
+  "why": "Opened the breach section about a fax."
+ },
+ {
+  "id": "m49-pc-017",
+  "set": {
+   "guide": [
+    "consent-laws-lifespan|What makes consent “informed”?",
+    "privacy-confidentiality|Confidentiality in three actions"
+   ],
+   "hl": [
+    "Arrange an official medical interpreter if needed.",
+    "Avoid family as interpreters, to protect privacy and accuracy."
+   ]
+  },
+  "why": "Opened the PHI list; the item is about interpreters."
+ },
+ {
+  "id": "m49-pc-025",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
+    "advance-directives|What can the health care proxy do?"
+   ],
+   "hl": [
+    "Privacy is the client’s right to choose who knows.",
+    "steps in only when the client cannot decide"
+   ]
+  },
+  "why": "Highlights the two deciding rules."
+ },
+ {
+  "id": "m49-pc-026",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|What is a breach? What do I do?"
+   ],
+   "hl": [
+    "Stop the breach if you can. Close the screen, get back the paper, or recall the message."
+   ]
+  },
+  "why": "Highlights the first step."
+ },
+ {
+  "id": "m49-pc-029",
+  "set": {
+   "hl": [
+    "Required by law: suspected abuse, certain diseases to public health, and court orders."
+   ]
+  },
+  "why": "Highlights the legal exception."
+ },
+ {
+  "id": "m49-pc-030",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?"
+   ],
+   "hl": [
+    "Privacy is the client’s right to choose who knows.",
+    "The client decides what to tell you."
+   ]
+  },
+  "why": "Highlights the client’s right."
+ },
+ {
+  "id": "m49-pc-033",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|What is a breach? What do I do?"
+   ],
+   "hl": [
+    "check the name and second identifier on every page before you hand over papers"
+   ]
+  },
+  "why": "Opened the PHI list."
+ },
+ {
+  "id": "m49-pc-037",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?",
+    "consent-laws-lifespan|Reporting abuse and keeping teen confidences"
+   ],
+   "hl": [
+    "Serious risk of harm, such as thoughts of suicide: ask about it directly",
+    "Never promise total secrecy."
+   ]
+  },
+  "why": "Highlights the limit on secrecy."
+ },
+ {
+  "id": "m49-pc-040",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "Call back at the listed number before you share."
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-pc-041",
+  "set": {
+   "hl": [
+    "Health care providers involved in care: for treatment, handoff, consults, and referrals.",
+    "Required by law: suspected abuse, certain diseases to public health, and court orders.",
+    "Needs written authorization: employers, the media"
+   ]
+  },
+  "why": "Covers every option."
+ },
+ {
+  "id": "m49-pc-042",
+  "set": {
+   "hl": [
+    "A diagnosis does not change standard precautions.",
+    "Use, ask for, and share only the least information needed"
+   ]
+  },
+  "why": "Highlights the deciding rule."
+ },
+ {
+  "id": "m49-pc-035",
+  "set": {
+   "guide": [
+    "privacy-confidentiality|Minimum necessary: how much can I share?",
+    "privacy-confidentiality|When may PHI be shared?"
+   ],
+   "hl": [
+    "Then share that, and no more.",
+    "Yes: payment, minimum necessary"
+   ]
+  },
+  "why": "The item turns on minimum necessary."
+ }
+]

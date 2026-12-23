@@ -346,7 +346,9 @@
       "<b>Alcohol-based hand rub</b> is the usual choice. Cover all surfaces and rub until dry, about 20 seconds.",
       "<b>Soap and water</b> for at least 20 seconds when hands are visibly soiled, and after caring for a client with C. diff or norovirus. Alcohol does not kill C. diff spores.",
       "<b>When:</b> before and after client contact, before an aseptic task, after body fluid exposure, after touching the client’s surroundings, and after removing gloves.",
-      "<b>Gloves never replace hand hygiene.</b> Hands get dirty through tiny holes and during removal."
+      "<b>Gloves never replace hand hygiene.</b> Hands get dirty through tiny holes and during removal.",
+      "<b>After a dirty task,</b> take gloves off and clean your hands before you touch anything clean. Dirty gloves carry germs to pillows, tubing, and pumps.",
+      "<b>Teach at home:</b> cover a draining wound and do not share towels or razors. Wash breathing equipment in soapy water, rinse, and air-dry it. For malaria, use repellent, a treated bed net, and preventive medicine."
      ],
      "check": {
       "q": "You empty a wound drainage container when it is half full. Which link did you break?",
@@ -414,7 +416,9 @@
       "Keep the field in sight. Never turn your back or reach across it.",
       "Moisture wicks germs through a drape. A wet field is contaminated.",
       "Do not talk, cough, or sneeze over the field.",
-      "If a break occurs, stop, discard the item, and start again with new supplies."
+      "If a break occurs, stop, discard the item, and start again with new supplies.",
+      "<b>Soiled linen:</b> hold it away from your uniform, roll the dirty side inward, and bag it at the bedside. Never shake it.",
+      "A torn or wet package is not sterile, even if the contents look clean."
      ],
      "check": {
       "q": "While putting on sterile gloves, your gloved thumb brushes your wrist. What do you do?",
@@ -487,7 +491,7 @@
        [
         "Contact",
         "MRSA or VRE wounds, C. diff, RSV, scabies, lice, draining wounds",
-        "Gown and gloves on entry; private room or cohort; dedicated stethoscope and BP cuff; for C. diff, soap and water plus bleach or other sporicidal cleaner"
+        "Gown and gloves on entry; private room or cohort; dedicated stethoscope and BP cuff; before transport, cover wounds and tell the receiving department; for C. diff, soap and water plus bleach or other sporicidal cleaner"
        ],
        [
         "Droplet",
@@ -573,7 +577,8 @@
       "<b>Trap:</b> waiting for a lab result to start isolation. <b>Better:</b> start precautions when the illness is suspected.",
       "<b>Trap:</b> thinking gloves replace hand hygiene. <b>Better:</b> clean hands before gloving and after removal.",
       "<b>Trap:</b> taking off the mask first. <b>Better:</b> gloves first, respirator last, outside the room.",
-      "<b>Trap:</b> sharing a stethoscope between isolation rooms. <b>Better:</b> keep dedicated equipment in the room."
+      "<b>Trap:</b> sharing a stethoscope between isolation rooms. <b>Better:</b> keep dedicated equipment in the room.",
+      "<b>Trap:</b> giving a client with a low white cell count the negative-pressure room. <b>Better:</b> save it for airborne germs. It pulls hallway air in, so it does not protect this client."
      ]
     },
     {

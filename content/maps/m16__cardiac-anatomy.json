@@ -1,0 +1,90 @@
+{
+ "center": "Heart structure and blood flow",
+ "note": "A two-sided pump that sends blood to the lungs, then to the body.",
+ "branches": [
+  {
+   "title": "Place, sac, and wall",
+   "link": "is built from",
+   "kind": "concept",
+   "points": [
+    "Behind the breastbone; tip points down and left",
+    "Snug two-layer sac with a little slippery fluid",
+    "Myocardium pumps; endocardium is the smooth lining",
+    "Apical pulse: fifth rib space, left midclavicular line"
+   ]
+  },
+  {
+   "title": "Path of blood",
+   "link": "moves blood by",
+   "kind": "concept",
+   "points": [
+    "Body, right atrium, tricuspid, right ventricle, pulmonic, lungs",
+    "Lungs, left atrium, mitral, left ventricle, aortic, body",
+    "Arteries carry blood away, even oxygen-poor blood",
+    "Four one-way valves stop backflow"
+   ]
+  },
+  {
+   "title": "Coronary arteries",
+   "link": "feeds its muscle through",
+   "kind": "cause",
+   "points": [
+    "They fill between beats, during diastole",
+    "Fast heart rate means less filling time",
+    "Left main feeds much of the left ventricle",
+    "Right coronary: inferior wall, usually the SA node"
+   ]
+  },
+  {
+   "title": "Left side failing",
+   "link": "can fail as",
+   "kind": "sign",
+   "points": [
+    "Blood backs up into the lungs",
+    "Crackles, short of breath, low oxygen saturation",
+    "Sit the client upright first, then report",
+    "Often follows a heart attack in the front wall"
+   ]
+  },
+  {
+   "title": "Right side failing",
+   "link": "can also fail as",
+   "kind": "sign",
+   "points": [
+    "Blood backs up into the body",
+    "Swollen neck veins, ankle edema, weight gain",
+    "Long-term left failure can cause right failure",
+    "Large lung clot strains the right ventricle"
+   ]
+  },
+  {
+   "title": "Emergencies",
+   "link": "needs fast help for",
+   "kind": "danger",
+   "points": [
+    "Chest pain with activity: stop the activity, then assess",
+    "At home, pain not easing with rest: call 911",
+    "Sac fluid: falling BP, fast pulse, swollen neck veins",
+    "CPR: press the lower half of the breastbone"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "A blocked front artery weakens the left ventricle"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "The loops run in a row, so one strains the other"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "Fluid in the snug sac squeezes the heart"
+  }
+ ],
+ "nclex": "Left backs up to the lungs, right backs up to the body. New crackles with low oxygen come before ankle swelling."
+}

@@ -184,7 +184,7 @@
      "body": "<p><b>Extrinsic aging</b> is skin aging caused by the outside world. Causes include UV, pollution, smoking, and chemicals. It leads to thick skin, wrinkles, and precancer changes.</p><p>One precancer change is the <b>actinic keratosis</b>. It is a rough, scaly, pink patch on the scalp, ears, or hands. It is not “just aging.” It can turn into squamous cell cancer, so it should be checked.</p>",
      "bullets": [
       "<b>Chronic illness</b> (diabetes, HIV/AIDS, obesity, poor circulation) weakens skin defenses. High glucose feeds bacteria, poor circulation starves skin of oxygen, and skin folds trap moisture.",
-      "<b>Medicines</b> such as steroids, antibiotics, chemotherapy, and antifungals may thin the skin. Some cause <b>photosensitivity</b>, so the skin burns much faster in the sun.",
+      "<b>Medicines</b> can harm the skin. Long-term steroids thin it. Some antibiotics (such as doxycycline), antifungals (such as griseofulvin), and chemotherapy drugs cause <b>photosensitivity</b>, so the skin burns much faster in the sun.",
       "<b>Poor nutrition</b> causes dry, fragile skin and slow healing."
      ],
      "example": "A client is prescribed doxycycline twice daily for 10 days. The client says, “I'm going fishing for 3 days this weekend.” The most important teaching is about <b>photosensitivity</b>. Wear long sleeves and a wide-brimmed hat. Stay in the shade when you can. Use broad-spectrum sunscreen, SPF 30 or higher, and reapply often. The nurse does not tell the client to stop the antibiotic.",
@@ -206,7 +206,7 @@
       "<b>Seek shade</b> from about <b>10 a.m. to 4 p.m.</b>",
       "<b>No tanning beds.</b> A “base tan” is not protection. A tan means DNA damage already happened."
      ],
-     "example": "A parent asks how to protect a healthy 4-month-old at an afternoon outdoor party in July. Infant skin is thinner and absorbs more of what is put on it. So teach <b>shade and clothing first</b>: a brimmed hat, light long sleeves, and no midday sun. If that is not enough, a small amount of sunscreen may go on small exposed areas, like the face and backs of the hands."
+     "example": "A parent asks how to protect a healthy 4-month-old at an afternoon outdoor party in July. Infant skin is thinner and absorbs more of what is put on it. Under 6 months, teach <b>shade and clothing first</b>: a brimmed hat, light long sleeves, and no midday sun. If that is not enough, a small amount of sunscreen may go on small exposed areas, like the face and backs of the hands."
     },
     {
      "heading": "What daily skin care prevents problems?",
@@ -522,7 +522,11 @@
      "check": {
       "q": "A client has a 5-cm forearm cut that is bleeding steadily. After hand hygiene and gloves, what does the nurse do first?",
       "a": "Apply firm, direct pressure and elevate the arm. Cleaning with saline and covering come after the bleeding is controlled."
-     }
+     },
+     "bullets": [
+      "<b>Still bleeding heavily from an arm or leg?</b> Get help and use a tourniquet, 5 to 8 cm (2 to 3 inches) above the wound and not over a joint. Write down the time it went on.",
+      "<b>Tetanus:</b> ask about the last shot after bleeding is controlled. A booster is due after 10 years, or after 5 years if the wound is dirty or deep."
+     ]
     },
     {
      "heading": "How do you recognize shock?",
@@ -812,9 +816,10 @@
      "body": "<p>Allergy tests find out what a client reacts to. The slides list three types. The patch test is the one clients most often get wrong at home.</p>",
      "bullets": [
       "<b>Scratch (prick) test:</b> a tiny drop of each allergen goes on the skin, and the skin is lightly scratched. A raised, itchy <b>wheal within about 15–20 minutes</b> shows an allergy.",
-      "<b>Intradermal test:</b> a small amount of allergen is injected just under the skin. It is <b>more sensitive</b>, so the nurse watches for a serious reaction and keeps <b>emergency equipment</b> nearby.",
+      "<b>Intradermal test:</b> a small amount of allergen is injected into the top layers of the skin (the dermis). It is <b>more sensitive</b>, so the nurse watches for a serious reaction and keeps <b>emergency equipment</b> nearby.",
       "<b>Patch test:</b> for <b>contact dermatitis</b>, a delayed allergy to things that touch the skin, such as metals, dyes, fragrances, and chemicals. Allergens are taped onto the upper back.",
-      "<b>Patch test care:</b> keep the patches <b>dry for about 48 hours</b>. No showering the back and no heavy sweating. They are read when removed and <b>read again a few days later</b>, because this reaction takes days to show."
+      "<b>Patch test care:</b> keep the patches <b>dry for about 48 hours</b>. No showering the back and no heavy sweating. They are read when removed and <b>read again a few days later</b>, because this reaction takes days to show.",
+      "<b>Before scratch or intradermal tests:</b> ask about antihistamines. They can hide a reaction, so the provider usually has the client stop them several days before."
      ],
      "example": "Ten minutes after intradermal injections, a client says, “My throat feels tight,” and the nurse hears wheezing. This is a possible severe allergic reaction. The nurse <b>stays with the client, calls for help, and gets the emergency equipment</b>. Never leave this client alone.",
      "check": {
@@ -878,7 +883,10 @@
      "check": {
       "q": "A client with diabetes has a foot wound that is not improving. WBC 7,900, Hgb 14.6, albumin 3.9, fasting glucose 276. Which result is most likely slowing healing?",
       "a": "The glucose of 276 mg/dL. The other results are normal. High glucose slows wound healing."
-     }
+     },
+     "bullets": [
+      "<b>Albumin has limits.</b> It also falls with infection, inflammation, liver disease, and kidney disease. So judge nutrition by weight change and food intake too, not by albumin alone."
+     ]
     },
     {
      "heading": "What if clotting is abnormal?",
@@ -910,7 +918,8 @@
       "<b>Clean and dress the wound</b> as ordered.",
       "<b>Hand hygiene before AND after</b> wound care. Before protects the client. After protects you and the next client.",
       "<b>Discard soiled dressings right away</b> in the correct container, never at the bedside. Then do hand hygiene and put on new gloves before cleaning the wound.",
-      "<b>Teach the signs of infection:</b> redness, swelling, drainage (especially pus), and necrosis (dead tissue). Add warmth, odor, increasing pain, and fever."
+      "<b>Teach the signs of infection:</b> redness, swelling, drainage (especially pus), and necrosis (dead tissue). Add warmth, odor, increasing pain, and fever.",
+      "<b>Infection is clearing when</b> temperature and pulse return to normal, redness shrinks, the WBC falls toward normal, and the bed is beefy red with little clear drainage."
      ],
      "analogy": "Exercise is like opening the roads to a building site. More blood flow means more trucks carrying oxygen and nutrients can reach the wound.",
      "example": "An older adult with a leg wound sits in a recliner most of the day. The nurse plans <b>assisted walks three times a day</b> plus seated ankle pumps."
@@ -1207,7 +1216,10 @@
      "check": {
       "q": "A client with dark brown skin says dark spots stay for months after pimples heal. What plan should the nurse expect?",
       "a": "Combination therapy, such as medicines plus peels or microdermabrasion, chosen carefully by a skin specialist."
-     }
+     },
+     "bullets": [
+      "<b>The dark spots are the main worry.</b> Any swelling or picking can leave one. So treat acne early, be gentle, and use sunscreen every day so spots do not get darker."
+     ]
     },
     {
      "heading": "How do you apply a topical steroid safely?",
@@ -1244,7 +1256,8 @@
       "<b>Burns → daily debridement and sterile dressings.</b> Burns leave dead tissue that germs love. Debridement removes it so healthy tissue can grow. Burned skin has lost its barrier, so dressings are <b>sterile</b>.",
       "<b>Debridement hurts.</b> Give the ordered pain medicine timed to work <b>during</b> the procedure.",
       "<b>Pressure injuries → care depends on the stage and facility protocol.</b> There is no one-size-fits-all treatment.",
-      "<b>Severe wounds → NPWT.</b> It works when the wound gets smaller, drains less, and has healthier red tissue."
+      "<b>Severe wounds → NPWT.</b> It works when the wound gets smaller, drains less, and has healthier red tissue.",
+      "<b>New foul odor, pus, or fever during NPWT</b> points to infection. Report it even if the wound is getting smaller."
      ],
      "example": "A nursing student is about to dress a burn right after debridement. The student wears clean, nonsterile gloves and holds a dressing opened earlier and left on the table. The nurse <b>stops the student</b> and has sterile supplies and technique used."
     },

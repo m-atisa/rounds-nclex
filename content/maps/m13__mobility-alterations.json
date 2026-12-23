@@ -1,0 +1,90 @@
+{
+ "center": "Mobility disorders and immobility",
+ "note": "Two dangers: the injury itself, and lying still.",
+ "branches": [
+  {
+   "title": "What goes wrong",
+   "link": "starts in",
+   "kind": "cause",
+   "points": [
+    "Bone: fracture; hip is short, turned out",
+    "Disk: pain spreads along the nerve",
+    "Nerves: MS, Parkinson disease, cord injury",
+    "Joint: OA wear; gout red, hot toe"
+   ]
+  },
+  {
+   "title": "Injury emergencies",
+   "link": "can become",
+   "kind": "danger",
+   "points": [
+    "Pain out of proportion: compartment syndrome",
+    "Low oxygen, confusion, petechiae: fat embolism",
+    "New bladder loss, groin numbness: cauda equina",
+    "Neck injury: watch breathing first"
+   ]
+  },
+  {
+   "title": "Hazards of lying still",
+   "link": "leads to",
+   "kind": "sign",
+   "points": [
+    "One swollen, warm calf: possible clot",
+    "Crackles, fever: atelectasis or pneumonia",
+    "No bowel sounds, distension: ileus",
+    "Red skin over bone; tight joints"
+   ]
+  },
+  {
+   "title": "Prevent and move",
+   "link": "is prevented by",
+   "kind": "action",
+   "points": [
+    "Turn every 2 hours; cough, breathe, spirometer",
+    "Leg exercises, fluids, early walking",
+    "Support feet; ROM to every joint",
+    "Dangle before the first walk"
+   ]
+  },
+  {
+   "title": "Treat each problem",
+   "link": "is treated by",
+   "kind": "med",
+   "points": [
+    "Sprain: protect, compress, elevate, then load",
+    "OA: weight loss, gentle exercise",
+    "Parkinson disease: levodopa on time",
+    "MS: rest periods, avoid heat"
+   ]
+  },
+  {
+   "title": "After amputation",
+   "link": "also includes",
+   "kind": "teach",
+   "points": [
+    "Bright red bleeding: press and call",
+    "No pillow under thigh or knee",
+    "Prone for short periods, if ordered",
+    "Phantom pain is real; treat it"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "pain and weakness keep clients in bed"
+  },
+  {
+   "from": 3,
+   "to": 2,
+   "label": "movement prevents almost every hazard"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "treat the emergency before routine movement"
+  }
+ ],
+ "nclex": "Autonomic dysreflexia (T6 or above): sit the client up first, then check the bladder."
+}

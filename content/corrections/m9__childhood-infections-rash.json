@@ -1,0 +1,92 @@
+[
+ {
+  "lesson": "m9/childhood-infections-rash",
+  "find": "The child stays home from school for the same time.",
+  "replace": "The child stays home from school for the same time. Count the rash day as day 0, so a rash that starts Saturday means school on Thursday.",
+  "why": "Q037 asks for this count"
+ },
+ {
+  "lesson": "m9/childhood-infections-rash",
+  "append": {
+   "section": "After a measles exposure: 72 hours and 6 days",
+   "field": "bullets",
+   "value": "<b>Routine MMR:</b> first dose at 12 to 15 months, second at 4 to 6 years. Infants 6 to 11 months get one early dose before international travel. Avoid pregnancy for 4 weeks after any dose."
+  },
+  "why": "Q042 tests the schedule; not taught"
+ },
+ {
+  "lesson": "m9/childhood-infections-rash",
+  "find": "heart defects such as patent ductus arteriosus, and brain damage.",
+  "replace": "heart defects such as patent ductus arteriosus (a constant, machine-like murmur), and brain damage.",
+  "why": "Q011 describes the murmur, not the name"
+ },
+ {
+  "lesson": "m9/childhood-infections-rash",
+  "find": "may mean a ruptured spleen: an emergency.",
+  "replace": "may mean a ruptured spleen: an emergency. Call for help, keep the client flat and still, watch for a fast pulse and low BP, and do not press on the belly.",
+  "why": "Q028 tests the action and why not to palpate"
+ },
+ {
+  "id": "m9-ped1-003",
+  "set": {
+   "guide": [
+    "childhood-infections-rash|Measles: the 3 Cs, Koplik spots, then rash",
+    "childhood-infections-rash|After a measles exposure: 72 hours and 6 days"
+   ],
+   "hl": [
+    "Symptoms start about 7 to 14 days after exposure."
+   ]
+  },
+  "why": "incubation is taught in part 1"
+ },
+ {
+  "id": "m9-ped1-028",
+  "set": {
+   "guide": [
+    "childhood-infections-rash|Mononucleosis: sore throat, fatigue, and the spleen"
+   ],
+   "hl": [
+    "Call for help, keep the client flat and still, watch for a fast pulse and low BP, and do not press on the belly."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-ped1-032",
+  "set": {
+   "guide": [
+    "childhood-infections-rash|Common traps: look-alike rashes and timelines",
+    "childhood-infections-rash|Sorting the rash illnesses at a glance"
+   ],
+   "hl": [
+    "Airborne: measles, chickenpox. Droplet: rubella, mumps, strep. Standard: fifth disease, roseola, mono"
+   ]
+  },
+  "why": "GUIDE opened staffing part, not precaution type"
+ },
+ {
+  "id": "m9-ped1-037",
+  "set": {
+   "guide": [
+    "childhood-infections-rash|Measles care: airborne room and immune staff"
+   ],
+   "hl": [
+    "Count the rash day as day 0, so a rash that starts Saturday means school on Thursday."
+   ]
+  },
+  "why": "GUIDE opened rubella for a measles item"
+ },
+ {
+  "id": "m9-ped1-042",
+  "set": {
+   "guide": [
+    "childhood-infections-rash|After a measles exposure: 72 hours and 6 days"
+   ],
+   "hl": [
+    "first dose at 12 to 15 months, second at 4 to 6 years",
+    "MMR is a live vaccine, so it is never given in pregnancy or with a severely weak immune system."
+   ]
+  },
+  "why": "deciding lines"
+ }
+]

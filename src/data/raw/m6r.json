@@ -31,11 +31,11 @@
    ],
    "optionRationales": [
     "Correct. Normal sodium is 135–145 mEq/L. 133 is below 135, which is hyponatremia (\"hypo\" = low, \"natr\" = sodium).",
-    "Normal potassium is 3.5–5.0 mEq/L. 5.3 is above 5.0, so the correct term is hyperkalemia, not hypokalemia.",
+    "Incorrect. Normal potassium is 3.5–5.0 mEq/L. 5.3 is above 5.0, so the correct term is hyperkalemia, not hypokalemia.",
     "Correct. Normal total calcium is 9–11 mg/dL. 8.4 is below 9, which is hypocalcemia.",
-    "Normal magnesium is 1.5–2.5 mEq/L. 2.1 is within normal limits, so no imbalance term applies.",
+    "Incorrect. Normal magnesium is 1.5–2.5 mEq/L. 2.1 is within normal limits, so no imbalance term applies.",
     "Correct. Normal chloride is 95–105 mEq/L. 109 is above 105, which is hyperchloremia.",
-    "Normal phosphate is 2.5–4.5 mg/dL. 2.8 is within normal limits, so it is not hyperphosphatemia."
+    "Incorrect. Normal phosphate is 2.5–4.5 mg/dL. 2.8 is within normal limits, so it is not hyperphosphatemia."
    ],
    "rationale": "Each imbalance term is built the same way: hypo- (below normal) or hyper- (above normal), plus the root for the electrolyte (natremia = sodium, kalemia = potassium, calcemia = calcium, magnesemia = magnesium, chloremia = chloride, phosphatemia = phosphate), plus -emia (in the blood). To label a result, compare it with the normal range first, then attach the prefix. Two of these values are normal, and one has the right electrolyte but the wrong direction.",
    "takeaway": "Compare with the normal range first, then add the prefix: hypo = below, hyper = above.",
@@ -74,7 +74,15 @@
    "takeaway": "No potassium in, steady potassium losses out: the body does not store K⁺, so an NPO client needs it replaced.",
    "hintContent": "Think about whether the body stores potassium, what is in D5 ½ NS, and what NPO status means for intake.",
    "hintStrategy": "Identify why the level is falling, then pick the action that gets that cause addressed. Rule out options the client cannot do or that do not change the cause.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-electrolytes|Potassium and phosphate: inside the cell"
+   ],
+   "hl": [
+    "The body does not store potassium.",
+    "The IV fluid has no added potassium, but the kidneys keep excreting it.",
+    "reports a falling trend or any value below 3.5 mEq/L"
+   ]
   },
   {
    "id": "m6r-003",
@@ -85,7 +93,7 @@
     "fe-body-fluids"
    ],
    "ref": "Module 6 · Fluids & Electrolytes · The Electrolytes: Roles, Sources & Lab Values",
-   "difficulty": 2,
+   "difficulty": 1,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
@@ -104,9 +112,9 @@
    ],
    "optionRationales": [
     "Correct. Potassium is the main electrolyte inside the cells.",
-    "Sodium is the main electrolyte in extracellular fluid, where it controls water balance.",
+    "Incorrect. Sodium is the main electrolyte in extracellular fluid, where it controls water balance.",
     "Correct. Magnesium is found mainly inside the cells, where it helps run enzyme reactions and the sodium/potassium pump.",
-    "Chloride is an extracellular electrolyte that follows sodium.",
+    "Incorrect. Chloride is an extracellular electrolyte that follows sodium.",
     "Correct. Phosphate is found mainly inside the cells, where it is used to make ATP."
    ],
    "rationale": "Intracellular fluid is rich in potassium, magnesium, and phosphate. Extracellular fluid is rich in sodium and chloride. Bicarbonate is found in both. Because a blood sample reflects only extracellular fluid (plasma and interstitial fluid), a serum potassium, magnesium, or phosphate shows only the small amount outside the cells. The large store inside the cells cannot be measured directly.",
@@ -209,9 +217,9 @@
    ],
    "optionRationales": [
     "Correct. Potatoes are a rich source of potassium.",
-    "Canned soups are a major source of sodium, not a potassium choice.",
+    "Incorrect. Canned soups are a major source of sodium, not a potassium choice.",
     "Correct. Beans and avocados are both potassium-rich foods.",
-    "White rice and butter are not significant potassium sources.",
+    "Incorrect. White rice and butter are not significant potassium sources.",
     "Correct. Leafy greens such as spinach are potassium-rich.",
     "Correct. Bananas are a well-known potassium source."
    ],
@@ -282,11 +290,11 @@
    ],
    "optionRationales": [
     "Correct. Blood tests reflect extracellular fluid (plasma and interstitial fluid).",
-    "A serum value shows only the extracellular amount. Intracellular potassium cannot be measured directly, so a normal serum value does not confirm normal cell stores.",
+    "Incorrect. A serum value shows only the extracellular amount. Intracellular potassium cannot be measured directly, so a normal serum value does not confirm normal cell stores.",
     "Correct. mEq/L is the most common unit for electrolytes such as sodium, potassium, and chloride.",
     "Correct. Total calcium (9–11) and phosphate (2.5–4.5) are reported in mg/dL.",
-    "Trauma damages cells, which release intracellular potassium into the blood. The rise reflects cell breakdown, not intake.",
-    "Intracellular levels cannot be measured directly. Labs show only what is happening outside the cells."
+    "Incorrect. Trauma damages cells, which release intracellular potassium into the blood. The rise reflects cell breakdown, not intake.",
+    "Incorrect. Intracellular levels cannot be measured directly. Labs show only what is happening outside the cells."
    ],
    "rationale": "Interpreting electrolytes starts with knowing what the test measures. A blood sample reflects extracellular fluid, so it cannot show intracellular levels directly. Most electrolytes are reported in mEq/L, and calcium and phosphate are reported in mg/dL. When cells are injured (trauma, chemotherapy, severe illness), intracellular electrolytes such as potassium and phosphate spill into the blood and raise serum levels without any change in intake.",
    "takeaway": "Serum labs = extracellular fluid only. Cell injury can raise K⁺ and phosphate without any change in intake.",
@@ -388,14 +396,24 @@
     "Correct. Magnesium is a cofactor for many enzyme reactions, activates the Na⁺/K⁺ pump, and stabilizes neuromuscular activity.",
     "Correct. Bicarbonate is made by the body, not obtained from the diet. The kidneys generate and reabsorb it to keep blood pH stable.",
     "Correct. Phosphate is essential for ATP (energy) production, bone and tooth formation with calcium, and acid–base balance.",
-    "Sodium, not potassium, is the main extracellular electrolyte and controls ECF volume. Potassium is the main intracellular electrolyte.",
+    "Incorrect. Sodium, not potassium, is the main extracellular electrolyte and controls ECF volume. Potassium is the main intracellular electrolyte.",
     "Correct. Chloride is sodium's partner. Where sodium goes, chloride follows, and together they maintain osmotic pressure.",
-    "Sodium is the main extracellular electrolyte. Potassium is the main intracellular electrolyte."
+    "Incorrect. Sodium is the main extracellular electrolyte. Potassium is the main intracellular electrolyte."
    ],
    "rationale": "Each electrolyte has a main job. Sodium controls water balance and ECF volume, and chloride follows it to maintain osmotic pressure. Potassium is the main intracellular electrolyte and is critical for cardiac rhythm. Magnesium is a cofactor that activates the Na⁺/K⁺ pump, which uses ATP to move sodium out of and potassium into cells. Phosphate supplies energy (ATP) and builds bones and teeth. Bicarbonate is produced by the body and controlled by the kidneys to buffer pH.",
    "takeaway": "Na⁺ = water regulator, K⁺ = cardiac, Mg²⁺ = stabilizer, phosphate = energy and bones, HCO₃⁻ = buffer made by the body.",
    "hintContent": "Recall the main role of each electrolyte and which ones belong inside versus outside the cell.",
-   "hintStrategy": "Check each statement for a swapped role or a swapped location. Those are the false ones."
+   "hintStrategy": "Check each statement for a swapped role or a swapped location. Those are the false ones.",
+   "guide": [
+    "fe-electrolytes|Magnesium: why is it replaced first?",
+    "fe-electrolytes|Calcium and bicarbonate: bones and buffer",
+    "fe-electrolytes|Sodium and chloride: the water team"
+   ],
+   "hl": [
+    "switches on the sodium–potassium pump",
+    "The kidneys make it and reabsorb it as needed.",
+    "helps keep osmotic (water-pulling) pressure"
+   ]
   },
   {
    "id": "m6r-012",
@@ -489,10 +507,10 @@
    "optionRationales": [
     "Correct. Nuts and seeds are magnesium-rich.",
     "Correct. Legumes such as lentils are good magnesium sources.",
-    "Refined white rice has had most of its magnesium-containing bran removed.",
+    "Incorrect. Refined white rice has had most of its magnesium-containing bran removed.",
     "Correct. Whole grains are a magnesium source.",
-    "Refined white bread and jam provide little magnesium.",
-    "Diet cola provides no meaningful magnesium."
+    "Incorrect. Refined white bread and jam provide little magnesium.",
+    "Incorrect. Diet cola provides no meaningful magnesium."
    ],
    "rationale": "Magnesium sources include green leafy vegetables, nuts and seeds, whole grains, and legumes. A level of 1.6 mEq/L is at the low end of the normal range (1.5–2.5), so increasing dietary sources is a reasonable step. Refined grains and soft drinks add little magnesium.",
    "takeaway": "Magnesium foods: leafy greens, nuts and seeds, whole grains, legumes.",
@@ -653,12 +671,12 @@
     4
    ],
    "optionRationales": [
-    "Minimum is 0.5 × 50 × 4 = 100 mL. 120 mL meets it (0.6 mL/kg/hr).",
+    "Incorrect. Minimum is 0.5 × 50 × 4 = 100 mL. 120 mL meets it (0.6 mL/kg/hr).",
     "Correct. Minimum is 0.5 × 90 = 45 mL/hr. 40 mL/hr is below it.",
     "Correct. Minimum is 0.5 × 64 × 8 = 256 mL. 250 mL is just below it.",
-    "Minimum is 0.5 × 76 = 38 mL/hr. 45 mL/hr meets it.",
+    "Incorrect. Minimum is 0.5 × 76 = 38 mL/hr. 45 mL/hr meets it.",
     "Correct. Minimum is 0.5 × 100 × 24 = 1,200 mL. 1,100 mL is below it.",
-    "Minimum is 0.5 × 58 × 6 = 174 mL. 200 mL meets it."
+    "Incorrect. Minimum is 0.5 × 58 × 6 = 174 mL. 200 mL meets it."
    ],
    "rationale": "The same formula applies to every client: 0.5 mL × kg × hours. The minimum changes with body weight and time, so a number that looks fine for one client can be low for another. A larger client needs more urine per hour, and a 24-hour total over 1 L can still be inadequate for a 100-kg adult.",
    "takeaway": "Never judge urine output by the raw number alone. Calculate the minimum for that client's weight and time.",
@@ -758,8 +776,8 @@
     "Correct. Different scales can give different readings, which would hide or exaggerate real fluid changes.",
     "Correct. Weighing at the same time each morning, after voiding and before eating, keeps food and urine from affecting the number.",
     "Correct. Clothing and shoes add weight, so they must be consistent from day to day.",
-    "Weighing after a meal adds the weight of food and fluid and makes the comparison inaccurate.",
-    "Changing scales introduces error. Consistency matters more than convenience.",
+    "Incorrect. Weighing after a meal adds the weight of food and fluid and makes the comparison inaccurate.",
+    "Incorrect. Changing scales introduces error. Consistency matters more than convenience.",
     "Correct. The AP can collect the weight, but the nurse interprets the change and decides what to do."
    ],
    "rationale": "Daily weight is one of the best measures of fluid change because 1 kg ≈ 1 L. It is only useful if each weight is taken under the same conditions: same scale, same time (morning, after voiding, before breakfast), and same clothing. Weighing is within the AP's role. Interpreting the trend stays with the nurse.",
@@ -798,7 +816,14 @@
    "takeaway": "I&O misses insensible losses. Fever and fast breathing increase them, and daily weight shows the real fluid change.",
    "hintContent": "Recall the difference between sensible and insensible losses, what increases insensible losses, and what daily weight reflects.",
    "hintStrategy": "Ask what kind of fluid loss would not appear on the I&O record but would show on the scale, and look for cues in the vital signs.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?",
+    "fe-assessment-diagnostics|Common traps"
+   ],
+   "hl": [
+    "Fever, heat, and fast breathing raise them. Daily weight catches them."
+   ]
   },
   {
    "id": "m6r-024",
@@ -830,9 +855,9 @@
    "optionRationales": [
     "Correct. Normal specific gravity is 1.005–1.030. A value above 1.030 means very concentrated urine as the kidneys conserve water.",
     "Correct. Normal urine osmolality is 200–800 mOsm/kg. 920 is above that, reflecting concentrated urine.",
-    "Normal serum osmolality is 280–300 mOsm/kg, so 284 is within normal limits, not concentrated.",
-    "A specific gravity of 1.003 is below 1.005, which means dilute urine, the opposite of conserving water.",
-    "A urine osmolality of 180 is below 200, which means dilute urine.",
+    "Incorrect. Normal serum osmolality is 280–300 mOsm/kg, so 284 is within normal limits, not concentrated.",
+    "Incorrect. A specific gravity of 1.003 is below 1.005, which means dilute urine, the opposite of conserving water.",
+    "Incorrect. A urine osmolality of 180 is below 200, which means dilute urine.",
     "Correct. A serum osmolality above 300 mOsm/kg means the blood is more concentrated than normal, as expected when water is lost and not replaced."
    ],
    "rationale": "Vomiting with poor intake leaves the body short of water. Blood becomes concentrated (serum osmolality above 300), which triggers thirst and ADH. ADH tells the kidneys to conserve water, so the urine becomes small in volume and concentrated (high specific gravity and high urine osmolality). Dilute urine or a normal serum osmolality would not fit this picture.",
@@ -937,15 +962,23 @@
    "optionRationales": [
     "Correct. Fontanels are part of the fluid assessment in infants. A sunken fontanel suggests fluid loss.",
     "Correct. Mucous membranes are a key part of the fluid assessment. Dry membranes suggest fluid loss.",
-    "Infants cannot communicate thirst except by crying, so thirst cues are not a reliable measure.",
+    "Incorrect. Infants cannot communicate thirst except by crying, so thirst cues are not a reliable measure.",
     "Correct. Weighing diapers turns infant output into a measurable number, since 1 g of wet diaper weight is about 1 mL of fluid.",
-    "Intake should be measured, not estimated. Accurate I&O is part of fluid assessment.",
+    "Incorrect. Intake should be measured, not estimated. Accurate I&O is part of fluid assessment.",
     "Correct. Daily weight is the most sensitive measure of fluid change and must be taken under the same conditions each day."
    ],
    "rationale": "Infants are at high risk for fluid loss. They have about 75% body water, a large body surface area, immature kidneys, and cannot say they are thirsty. Fluid assessment in an infant includes the fontanels, mucous membranes, skin, accurate I&O (including weighed diapers), and daily weights under consistent conditions. Relying on thirst or a parent's impression misses changes that can happen quickly.",
    "takeaway": "Infant fluid assessment: fontanel, mucous membranes, weighed diapers, same-scale daily weights. Not thirst.",
    "hintContent": "Recall the physical assessments listed for fluid status, how infants differ in expressing thirst, and how infant output can be measured.",
-   "hintStrategy": "Keep options that give objective, measurable data, and reject options that rely on cues infants cannot give or on estimates."
+   "hintStrategy": "Keep options that give objective, measurable data, and reject options that rely on cues infants cannot give or on estimates.",
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "Infant fontanels: soft and flat is normal. Sunken suggests dehydration.",
+    "Infants: weigh diapers to measure output. Each gram of added weight is about 1 mL."
+   ]
   },
   {
    "id": "m6r-028",
@@ -1145,11 +1178,11 @@
    ],
    "optionRationales": [
     "Correct. Burns are an acute injury that causes large fluid and electrolyte losses through damaged skin.",
-    "A healthy client with no injuries and no chronic conditions has no listed risk factor.",
+    "Incorrect. A healthy client with no injuries and no chronic conditions has no listed risk factor.",
     "Correct. The kidneys control most fluid and electrolyte output, so acute kidney injury disrupts balance directly.",
     "Correct. Alcohol use disorder is a listed chronic risk factor for fluid and electrolyte imbalance.",
     "Correct. Eating disorders disrupt intake and may involve vomiting or laxative use, all of which affect balance.",
-    "A saline nasal spray is a local treatment and does not meaningfully affect body fluid or electrolyte balance."
+    "Incorrect. A saline nasal spray is a local treatment and does not meaningfully affect body fluid or electrolyte balance."
    ],
    "rationale": "Risk factors fall into four groups: fluid loss or intake problems (vomiting, diarrhea, fever, too much or too little intake), medications (diuretics, laxatives, antacids, corticosteroids, IV fluids), acute illness or injury (hemorrhage, burns, trauma, head injury, AKI), and chronic conditions (heart failure, diabetes, kidney or liver disease, cancer, alcohol use disorder, eating disorders). Nurses identify these clients early to prevent imbalance.",
    "takeaway": "Think loss/intake problems, medications, acute illness or injury, and chronic conditions.",
@@ -1217,11 +1250,11 @@
    ],
    "optionRationales": [
     "Correct. Salt substitutes are primarily potassium. Combined with a potassium-sparing diuretic, they can push potassium too high.",
-    "Spironolactone spares potassium rather than draining it, so adding a supplement could raise potassium above normal.",
+    "Incorrect. Spironolactone spares potassium rather than draining it, so adding a supplement could raise potassium above normal.",
     "Correct. Electrolyte supplements can be self-medicated, and with a potassium-sparing drug the provider needs to decide whether any are safe.",
     "Correct. Spironolactone is a potassium-sparing diuretic.",
-    "This advice fits furosemide or hydrochlorothiazide. With spironolactone, the client is not losing potassium and does not need to add extra.",
-    "Salt substitutes contain mainly potassium, which is unsafe to add on top of a potassium-sparing diuretic."
+    "Incorrect. This advice fits furosemide or hydrochlorothiazide. With spironolactone, the client is not losing potassium and does not need to add extra.",
+    "Incorrect. Salt substitutes contain mainly potassium, which is unsafe to add on top of a potassium-sparing diuretic."
    ],
    "rationale": "Spironolactone removes water but keeps potassium, unlike furosemide and hydrochlorothiazide, which cause potassium loss. Clients often assume every \"water pill\" drains potassium and add bananas, supplements, or salt substitutes. Salt substitutes are mainly potassium, and self-medicating with electrolyte supplements is a listed risk factor. With spironolactone, extra potassium can raise the level above 5.0 (hyperkalemia).",
    "takeaway": "Spironolactone spares K⁺: no salt substitutes and no potassium supplements unless the provider approves.",
@@ -1237,7 +1270,7 @@
     "fe-electrolytes"
    ],
    "ref": "Module 6 · Fluids & Electrolytes · Risk Factors, Medications & Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
@@ -1356,11 +1389,11 @@
    ],
    "optionRationales": [
     "Correct. Sweat losses rise with environmental temperature, and thirst lags behind need, so drinking regularly keeps intake matched to output.",
-    "Thirst is triggered only after fluid concentration has started to rise, so it lags behind losses in heat.",
-    "Self-medicating with electrolyte supplements is a risk factor for imbalance. Supplements should be used only with provider guidance.",
-    "Replacing losses all at once lets a deficit build during the workday.",
+    "Incorrect. Thirst is triggered only after fluid concentration has started to rise, so it lags behind losses in heat.",
+    "Incorrect. Self-medicating with electrolyte supplements is a risk factor for imbalance. Supplements should be used only with provider guidance.",
+    "Incorrect. Replacing losses all at once lets a deficit build during the workday.",
     "Correct. Because 1 kg ≈ 1 L, a weight drop over a shift shows how much fluid was lost and needs to be replaced.",
-    "Restricting fluids while sweating heavily increases the risk of dehydration."
+    "Incorrect. Restricting fluids while sweating heavily increases the risk of dehydration."
    ],
    "rationale": "Environmental temperature increases fluid loss through sweating. Thirst is triggered by rising osmolality, so it comes after the body is already behind. Steady intake during work and checking weight before and after work (1 kg ≈ 1 L) help keep intake equal to output. Self-medicating with electrolyte supplements is itself a listed risk.",
    "takeaway": "In heat, drink on a schedule and use weight change (1 kg ≈ 1 L) to guide replacement.",
@@ -1463,10 +1496,10 @@
    ],
    "optionRationales": [
     "Correct. Daily weight is the most sensitive indicator of fluid gain (1 kg ≈ 1 L).",
-    "Isotonic fluids dilute the hematocrit, so it tends to fall, not rise, as volume expands.",
+    "Incorrect. Isotonic fluids dilute the hematocrit, so it tends to fall, not rise, as volume expands.",
     "Correct. Monitoring the respiratory system detects fluid buildup early, a key complication of isotonic fluids.",
-    "Speeding up an infusion to catch up can deliver too much fluid quickly, especially in an older adult with heart failure.",
-    "All IV fluids must be recorded as intake. Leaving them off makes the I&O balance inaccurate.",
+    "Incorrect. Speeding up an infusion to catch up can deliver too much fluid quickly, especially in an older adult with heart failure.",
+    "Incorrect. All IV fluids must be recorded as intake. Leaving them off makes the I&O balance inaccurate.",
     "Correct. Recording all intake and output and comparing them shows whether fluid is accumulating."
    ],
    "rationale": "Normal saline expands vascular and extracellular volume. In an older adult with heart failure, the main complication is fluid overload. Monitoring includes daily weights under consistent conditions, recording all I&O (including IV fluids), comparing totals, and assessing the cardiovascular and respiratory systems. Isotonic fluids are also expected to dilute the hematocrit.",
@@ -1504,7 +1537,14 @@
    "rationale": "Prevention teaching centers on keeping intake equal to output and recognizing situations that increase losses, such as fever, vomiting, and diarrhea. Medications such as laxatives, diuretics, antacids, and corticosteroids can also disrupt balance. Daily laxative use for \"cleansing\" causes ongoing GI losses of fluid and electrolytes.",
    "takeaway": "Intake should equal output. Routine laxative use is a preventable cause of fluid and electrolyte loss.",
    "hintContent": "Recall the risk factors for fluid and electrolyte disturbances, including medications, and the principle of balance.",
-   "hintStrategy": "\"Further teaching\" means find the unsafe or incorrect statement. Check each against the list of risk factors."
+   "hintStrategy": "\"Further teaching\" means find the unsafe or incorrect statement. Check each against the list of risk factors.",
+   "guide": [
+    "fe-risk-interventions|Which medications change fluid balance?",
+    "fe-risk-interventions|What should clients learn to prevent imbalance?"
+   ],
+   "hl": [
+    "Raise fluid and electrolyte loss in stool. Daily use is a preventable risk."
+   ]
   },
   {
    "id": "m6r-043",
@@ -1533,11 +1573,11 @@
    ],
    "optionRationales": [
     "Correct. Decreased thirst means older adults can become dehydrated without feeling thirsty.",
-    "Infants have a higher percentage of body water (newborn about 75%, adult about 60%).",
-    "Older adults have less muscle mass and therefore less total body water (about 45–50%).",
-    "Immature infant kidneys have limited reserve and do not conserve water well.",
+    "Incorrect. Infants have a higher percentage of body water (newborn about 75%, adult about 60%).",
+    "Incorrect. Older adults have less muscle mass and therefore less total body water (about 45–50%).",
+    "Incorrect. Immature infant kidneys have limited reserve and do not conserve water well.",
     "Correct. Reduced renal reserve from fewer functioning nephrons limits the older adult's ability to adjust to fluid changes.",
-    "Infants have a large body and lung surface area relative to their size, which allows rapid fluid exchange and loss."
+    "Incorrect. Infants have a large body and lung surface area relative to their size, which allows rapid fluid exchange and loss."
    ],
    "rationale": "Both ends of the lifespan carry higher fluid risk for different reasons. Infants have more body water, a large surface area, immature kidneys, and cannot communicate thirst, so they lose fluid quickly. Older adults have less body water (less muscle), a decreased thirst sensation, and reduced renal reserve, so they become dehydrated easily, sometimes without feeling thirsty.",
    "takeaway": "Infants: more water, more surface area, immature kidneys. Older adults: less water, less thirst, less renal reserve.",
@@ -1575,7 +1615,13 @@
    "takeaway": "Colloids such as dextran carry a risk of anaphylaxis. Watch closely when the infusion starts.",
    "hintContent": "Recall the type of solution dextran 40 is and its main nursing consideration.",
    "hintStrategy": "Ask which complication could appear within minutes and threaten life. Ongoing trend assessments can come after.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-risk-interventions|How do you give IV fluids safely?"
+   ],
+   "hl": [
+    "Watch for hives, wheezing, or throat tightness in the first minutes."
+   ]
   },
   {
    "id": "m6r-045",
@@ -1608,9 +1654,9 @@
    "optionRationales": [
     "Correct. IV medications add fluid and are recorded as intake.",
     "Correct. Foods that are liquid at room temperature, such as gelatin, count as oral fluid intake.",
-    "Fluid lost through breathing is an insensible loss. It is not measurable, is not included in I&O, and would be output, not intake.",
+    "Incorrect. Fluid lost through breathing is an insensible loss. It is not measurable, is not included in I&O, and would be output, not intake.",
     "Correct. Tube feedings and flushes are fluid intake.",
-    "Water in solid food is part of daily intake, but it is not measured or recorded on the I&O record.",
+    "Incorrect. Water in solid food is part of daily intake, but it is not measured or recorded on the I&O record.",
     "Correct. Irrigation fluids instilled into a tube are recorded as intake."
    ],
    "rationale": "Monitoring fluid balance means recording all measurable intake and output. Intake includes oral fluids (including foods that are liquid at room temperature), tube feedings and flushes, IV fluids and IV medications, and irrigation fluids. Insensible losses through the skin and lungs are not included in I&O totals, and the water in solid foods is not measured.",

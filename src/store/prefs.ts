@@ -25,10 +25,12 @@ export interface LiveOpts {
   answers: boolean;
   /** Show the running percent correct for questions done so far. */
   score: boolean;
+  /** Open the study guide beside each question once its answer is shown. */
+  guide: boolean;
 }
 const LIVE_DEFAULTS: Record<LiveMode, LiveOpts> = {
-  practice: { answers: true, score: true },
-  exam: { answers: false, score: false },
+  practice: { answers: true, score: true, guide: true },
+  exam: { answers: false, score: false, guide: false },
 };
 function readLive(): Record<LiveMode, LiveOpts> {
   try {

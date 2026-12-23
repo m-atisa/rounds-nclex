@@ -1,0 +1,90 @@
+{
+ "center": "Sleep, rest, and safety",
+ "note": "Ask how much, how well, and how alert. Fix the cause before giving a sleeping pill.",
+ "branches": [
+  {
+   "title": "How sleep works",
+   "link": "is built on",
+   "kind": "concept",
+   "points": [
+    "One cycle: about 90–110 minutes",
+    "Three NREM stages, then REM with dreams",
+    "Deep sleep comes early; REM grows toward morning",
+    "Dark raises melatonin; morning raises cortisol"
+   ]
+  },
+  {
+   "title": "Needs by age",
+   "link": "changes with",
+   "kind": "concept",
+   "points": [
+    "Newborn 14–17 hours; school-age 9–11",
+    "Teens 8–10, with a natural later bedtime",
+    "Adults 7–9; older adults 7–8",
+    "Aging: earlier, lighter, more waking"
+   ]
+  },
+  {
+   "title": "Assess",
+   "link": "begins with",
+   "kind": "test",
+   "points": [
+    "Trouble falling asleep or staying asleep?",
+    "Caffeine, alcohol, nicotine, screens, pain, worry",
+    "Usual schedule, including night work",
+    "Sleep diary and daytime alertness"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "watches for",
+   "kind": "danger",
+   "points": [
+    "Hard to wake is never just deep sleep",
+    "Slow breathing after an opioid or sedative",
+    "New confusion: check oxygen and medicines first",
+    "Loud snoring with breathing pauses"
+   ]
+  },
+  {
+   "title": "Help sleep",
+   "link": "is improved by",
+   "kind": "action",
+   "points": [
+    "Treat pain and noise first",
+    "Group nonurgent care; keep required checks",
+    "Bright days, dark nights, same schedule",
+    "Safe path and light for night toileting"
+   ]
+  },
+  {
+   "title": "Teach and evaluate",
+   "link": "is supported by",
+   "kind": "teach",
+   "points": [
+    "No alcohol as a sleep aid",
+    "Screens off for an hour before bed",
+    "Outcome: fewer awakenings and a rested, alert client",
+    "Time in bed does not prove sleep"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 4,
+   "label": "The cause you find picks the action"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Check breathing before any sleep medicine"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Aging does not explain breathing pauses or dozing off"
+  }
+ ],
+ "nclex": "Cannot be awakened, new confusion, or slow breathing: go assess now. Otherwise find the cause before asking for a sleeping pill."
+}

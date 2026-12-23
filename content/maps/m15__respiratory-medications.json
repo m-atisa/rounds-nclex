@@ -1,0 +1,86 @@
+{
+ "center": "Respiratory medications and inhalers",
+ "note": "Drugs that relax, calm, or thin, plus the technique that gets them into the lungs.",
+ "branches": [
+  {
+   "title": "Rescue: albuterol",
+   "link": "opens airways with",
+   "kind": "med",
+   "points": [
+    "Works in minutes; carry it always",
+    "Mild tremor and regular heart rate 100–110 are expected",
+    "Report irregular pulse, weakness, or low potassium",
+    "Needing it more often means poor control"
+   ]
+  },
+  {
+   "title": "Controllers",
+   "link": "prevents attacks with",
+   "kind": "med",
+   "points": [
+    "Inhaled steroid: daily, even when well; rinse and spit",
+    "Salmeterol: about 12 hours, never alone in asthma",
+    "Prednisone: morning with food, check glucose, taper after long use"
+   ]
+  },
+  {
+   "title": "Other airway drugs",
+   "link": "also includes",
+   "kind": "med",
+   "points": [
+    "Ipratropium: dry mouth expected; report urinary or eye problems",
+    "Theophylline: target 10–20 mcg/mL or the lab’s range",
+    "Acetylcysteine thins mucus; rotten-egg smell is expected"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "must be watched for",
+   "kind": "danger",
+   "points": [
+    "Theophylline: vomiting, irregular pulse, seizures; hold and report",
+    "Wheeze with acetylcysteine: stop, give bronchodilator",
+    "Hives and tight throat after allergy shot: IM epinephrine first"
+   ]
+  },
+  {
+   "title": "Inhaler technique",
+   "link": "works only with",
+   "kind": "teach",
+   "points": [
+    "Bronchodilator first, wait, then steroid, then rinse",
+    "Metered-dose inhaler: shake, one slow breath, hold 10 seconds",
+    "Dry powder: do not shake; breathe in fast and deep",
+    "Mist escaping: ask for a spacer"
+   ]
+  },
+  {
+   "title": "Why doses are missed",
+   "link": "fails when",
+   "kind": "cause",
+   "points": [
+    "Cost: ask without judging; find assistance",
+    "Feeling well: controllers still needed daily",
+    "Arthritis or poor timing: change the device"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 4,
+   "label": "opening the airway first helps the steroid reach deeper"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "skipped controllers lead to more rescue use"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "narrow safe range and bronchospasm need close watching"
+  }
+ ],
+ "nclex": "First ask: rescue or controller? In an attack give albuterol first. For anaphylaxis, IM epinephrine comes before everything else."
+}

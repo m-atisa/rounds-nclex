@@ -136,7 +136,9 @@
       "<b>Potassium's jobs:</b> carries nerve signals, keeps a normal heart rhythm, makes muscles contract, and helps control fluid balance inside the cells.",
       "<b>Potassium sources:</b> bananas, potatoes, leafy greens, beans, and avocados.",
       "<b>Phosphate's jobs:</b> makes energy (ATP), builds bones and teeth together with calcium, and helps keep acid–base balance.",
-      "<b>Phosphate sources:</b> dairy products, meat and fish, nuts, and whole grains."
+      "<b>Phosphate sources:</b> dairy products, meat and fish, nuts, and whole grains.",
+      "<b>What lowers potassium:</b> vomiting, diarrhea, stomach suction, and diuretics such as furosemide and hydrochlorothiazide. No intake also lowers it.",
+      "<b>IV potassium can stop the heart.</b> Never give it IV push, and never add it to a hanging bag. Pharmacy dilutes it, and it runs on a pump. Palpitations or pain at the site: go to that client first and stop the infusion."
      ],
      "example": "A client has been NPO (nothing by mouth) for 4 days after bowel surgery. The IV fluid has no added potassium, but the kidneys keep excreting it. The nurse watches the daily potassium and reports a falling trend or any value below 3.5 mEq/L."
     },
@@ -170,7 +172,8 @@
       "<b>Calcium sources (added; not on your slides):</b> dairy products, leafy green vegetables, and fortified foods. Vitamin D helps the gut absorb calcium.",
       "<b>Extra calcium:</b> overuse of calcium-based antacids adds calcium to the body.",
       "<b>Bicarbonate is made by the body,</b> not taken from food. The kidneys make it and reabsorb it as needed.",
-      "<b>Bicarbonate and IV fluid:</b> the lactate in Lactated Ringer's (LR) is turned into bicarbonate. That is why LR helps correct metabolic acidosis (too much acid in the blood)."
+      "<b>Bicarbonate and IV fluid:</b> the lactate in Lactated Ringer's (LR) is turned into bicarbonate. That is why LR helps correct metabolic acidosis (too much acid in the blood).",
+      "<b>Low calcium makes nerves jumpy.</b> In Chvostek's sign, tapping the face in front of the ear makes it twitch. In Trousseau's sign, an inflated blood pressure cuff makes the hand spasm."
      ],
      "analogy": "Bicarbonate is like a sponge for spilled acid. The kidneys keep making new sponges and wringing out used ones. That keeps the floor, your blood pH, dry and level."
     },
@@ -242,7 +245,10 @@
      "check": {
       "q": "Name each result: K⁺ 5.4 mEq/L; Na⁺ 131 mEq/L; Mg²⁺ 2.0 mEq/L; Cl⁻ 108 mEq/L.",
       "a": "Hyperkalemia; hyponatremia; normal magnesium; hyperchloremia."
-     }
+     },
+     "bullets": [
+      "<b>Other books may differ a little:</b> for example, chloride 98–106 mEq/L. Use your course numbers in this course. At work, use the range printed by your lab."
+     ]
     },
     {
      "heading": "Common traps",
@@ -488,7 +494,7 @@
       "<b>Neuro:</b> check alertness, orientation, and motor function (strength, twitching, tremors). A new drop in alertness is reported first.",
       "<b>Slide correction:</b> your slide lists Chvostek and Trousseau signs as “Ca⁺ excess.” These signs of nerve and muscle irritability are linked to <b>low</b> calcium. Imbalance signs are NUR 112 content."
      ],
-     "example": "An 18-month-old has had diarrhea for 2 days. The nurse finds dry, sticky mucous membranes, slightly sunken eyes, and a sunken fontanel. The child has had fewer wet diapers. Each finding alone could be minor. Together they point to a fluid deficit. The nurse reports the findings and starts strict I&O, including weighing diapers."
+     "example": "A 10-month-old has had diarrhea for 2 days. The nurse finds dry, sticky mucous membranes, slightly sunken eyes, and a sunken fontanel. The child has had fewer wet diapers. Each finding alone could be minor. Together they point to a fluid deficit. The nurse reports the findings and starts strict I&O, including weighing diapers."
     },
     {
      "heading": "Why are daily weights so important?",
@@ -518,7 +524,8 @@
       "<b>Heart rate:</b> when blood volume drops, the heart beats faster to keep blood moving.",
       "<b>Blood pressure:</b> may fall, especially when the client stands up.",
       "<b>Temperature:</b> fever raises fluid loss through the skin and lungs.",
-      "<b>Breathing:</b> fast, deep breathing raises water loss through the lungs."
+      "<b>Breathing:</b> fast, deep breathing raises water loss through the lungs.",
+      "<b>Orthostatic drop:</b> within 3 minutes of standing, systolic BP falls 20 mm Hg or more, or diastolic falls 10 or more. This suggests low volume."
      ],
      "example": "Two days after surgery, a client's heart rate is 108, up from 80. Blood pressure drops from 120/74 lying to 98/60 standing. Temperature is 39.1°C, and breathing is fast and deep. All four point to low volume or rising losses."
     },
@@ -587,7 +594,10 @@
      "keyIdea": "Hematocrit rises when blood loses water and falls when fluid is added, even when the red cell count has not changed.",
      "source": "Fluid & Electrolytes slides 36, 52 (hematocrit ranges added)",
      "body": "<p>Your slides say to know the CBC, especially the <b>hematocrit</b>. It is the percent of blood made up of red blood cells. Your slides do not give a range. Typical adult ranges are about 37–47% for women and 42–52% for men. Your lab's range may differ.</p><p>Because it is a percent, it shifts with the fluid in the blood. When blood loses water, the same cells sit in less fluid, so the hematocrit rises (<b>hemoconcentration</b>). When fluid is added, such as isotonic IV fluid (your slides note it “may dilute hematocrit”), the cells spread out and the hematocrit falls (<b>hemodilution</b>).</p><p>So a falling hematocrit after IV fluids does not automatically mean bleeding.</p>",
-     "analogy": "Think of hematocrit as the amount of pulp in orange juice. Add water and the pulp percent drops, though no pulp was removed. Let water evaporate and the percent rises, though no pulp was added."
+     "analogy": "Think of hematocrit as the amount of pulp in orange juice. Add water and the pulp percent drops, though no pulp was removed. Let water evaporate and the percent rises, though no pulp was added.",
+     "bullets": [
+      "<b>Sudden bleeding:</b> the first hematocrit can look normal, because red cells and plasma are lost together. It falls later, as fluid moves in. Watch the trend, vital signs, and perfusion."
+     ]
     },
     {
      "heading": "How concentrated are the body fluids?",
@@ -1019,7 +1029,13 @@
      "check": {
       "q": "A client takes both spironolactone and HCTZ. Why might a provider combine them?",
       "a": "HCTZ causes potassium loss and spironolactone spares potassium. Together they remove fluid while their potassium effects partly balance out."
-     }
+     },
+     "bullets": [
+      "<b>Signs of low potassium:</b> muscle cramps, weakness, and an uneven heartbeat. Check the level before the next dose.",
+      "<b>HCTZ can also lower sodium.</b> Report low sodium or potassium before the next dose, and check for dehydration.",
+      "<b>IV furosemide:</b> monitor blood pressure, intake and output, daily weight, potassium, and magnesium. Give it slowly. Fast or high doses can harm hearing, so report ringing or hearing loss.",
+      "<b>Dizzy when standing on a diuretic:</b> help the client back to bed first. Then check lying and standing blood pressure, and report it."
+     ]
     },
     {
      "heading": "What does the nurse do for imbalance?",
@@ -1112,7 +1128,7 @@
      "body": "<p>Prevention teaching ties the whole module together. Tailor it to the client's risks.</p>",
      "bullets": [
       "<b>Input should equal output.</b> Replace fluids lost to sweat, fever, vomiting, or diarrhea.",
-      "<b>Heat:</b> drink regularly in hot weather and during exercise or heavy work, even before thirst. Each kilogram lost is about 1 L to replace.",
+      "<b>Heat:</b> drink regularly in hot weather and during exercise or heavy work, even before thirst. Each kilogram lost is about 1 L to replace. Heavy sweating loses salt too, so water alone may not be enough. An electrolyte drink can help.",
       "<b>Older adults:</b> drink on a schedule instead of waiting for thirst.",
       "<b>Parents of infants:</b> babies lose fluid fast. Count wet diapers, and call the provider early for vomiting or diarrhea.",
       "<b>On furosemide or HCTZ:</b> eat potassium-rich foods (bananas, potatoes, leafy greens, beans, avocados) unless told otherwise. Keep lab appointments.",

@@ -1,0 +1,90 @@
+{
+ "center": "Three stages from injury to repair",
+ "note": "Know what should happen when, and spot healing off track.",
+ "branches": [
+  {
+   "title": "Stage 1: vessels",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Narrow for seconds: skin looks pale",
+    "Then widen: red and warm",
+    "Then leak: swollen and sore",
+    "Histamine, bradykinin, and prostaglandins drive it"
+   ]
+  },
+  {
+   "title": "Stage 1: white cells",
+   "link": "then brings",
+   "kind": "concept",
+   "points": [
+    "Line up, stick, squeeze out, follow, eat",
+    "Neutrophils arrive first; dead ones form pus",
+    "Macrophages clean up and signal repair",
+    "More bands (left shift): marrow is rushing cells out"
+   ]
+  },
+  {
+   "title": "Stage 2: drainage",
+   "link": "then makes",
+   "kind": "sign",
+   "points": [
+    "Clear or thin pink, and less each day: expected",
+    "Thick, cloudy, or foul: infection, report",
+    "Sudden bright red: bleeding, act now",
+    "Chart type, amount, and odor; compare trends"
+   ]
+  },
+  {
+   "title": "Stage 3: repair",
+   "link": "ends with",
+   "kind": "concept",
+   "points": [
+    "Regrow well: skin, gut lining, bone, marrow",
+    "Heal by scar: nerve, muscle, heart muscle",
+    "Clot, granulation, collagen, contraction, scar",
+    "New scar is weak for months; follow lifting limits"
+   ]
+  },
+  {
+   "title": "On track or not",
+   "link": "is judged by",
+   "kind": "danger",
+   "points": [
+    "Good: beefy red, moist, shrinking, less pain",
+    "Bad: gray, stringy, foul, or rising pain",
+    "Normal temperature does not rule out infection",
+    "Bleeding outranks infection"
+   ]
+  },
+  {
+   "title": "Feed the repair",
+   "link": "is fed by",
+   "kind": "action",
+   "points": [
+    "Protein builds new cells and collagen",
+    "Vitamin C makes collagen strong",
+    "Carbohydrates spare protein; fluids keep blood flowing",
+    "Good snack: Greek yogurt with strawberries"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 4,
+   "label": "The drainage trend shows if healing is on track"
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "label": "Protein and vitamin C build strong collagen"
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Leaky vessels are where drainage comes from"
+  }
+ ],
+ "nclex": "Judge drainage by type and trend. A normal temperature never cancels a bad wound sign, and active bleeding is seen before infection."
+}

@@ -1,0 +1,95 @@
+{
+ "center": "Dressings, drains, and wound VACs",
+ "note": "Tools that keep a wound moist, remove drainage, and warn you when something is wrong.",
+ "branches": [
+  {
+   "title": "Match the dressing",
+   "link": "begins with choosing",
+   "kind": "concept",
+   "points": [
+    "Dry bed: add moisture (hydrogel). Heavy drainage: absorb (alginate, foam)",
+    "Film or hydrocolloid: shallow, light drainage, not infected",
+    "Red protect, yellow cleanse, black debride",
+    "Stable dry heel eschar: leave intact and float the heel"
+   ]
+  },
+  {
+   "title": "Wet-to-moist change",
+   "link": "protects tissue with",
+   "kind": "action",
+   "points": [
+    "Premedicate about 30 minutes before; pull tape toward the wound",
+    "Moist, not dripping; fluffed and loose, never packed tight",
+    "Keep gauze off intact skin; cover with a dry ABD pad",
+    "Stuck gauze: moisten with sterile saline first"
+   ]
+  },
+  {
+   "title": "Read the drainage",
+   "link": "is judged by",
+   "kind": "sign",
+   "points": [
+    "Expected: red, then pink, then straw-colored, and less each day",
+    "Sudden increase or bright red: possible bleeding",
+    "Thick, cloudy, or foul: possible infection",
+    "Sudden stop with swelling: kinked or clotted tube"
+   ]
+  },
+  {
+   "title": "JP, Hemovac, and Penrose",
+   "link": "drains fluid through",
+   "kind": "action",
+   "points": [
+    "JP or Hemovac: empty, compress with port open, then plug",
+    "Pin the bulb below the wound; record each drain separately",
+    "Round bulb with little fluid: look for an air leak",
+    "Penrose has no suction; the dressing collects the fluid"
+   ]
+  },
+  {
+   "title": "Wound VAC (NPWT)",
+   "link": "may use suction from",
+   "kind": "med",
+   "points": [
+    "Check pressure and mode against the order every shift",
+    "Firm, collapsed foam is working; hissing or puffy means a leak",
+    "Off about 2 hours: replace the dressing per policy",
+    "Count foam pieces removed and placed"
+   ]
+  },
+  {
+   "title": "Danger signs",
+   "link": "can harm through",
+   "kind": "danger",
+   "points": [
+    "Bright red blood in VAC: stop it, leave dressing on, press, get help",
+    "Fast pulse with bright red drain output: check client, call now",
+    "Wet-to-dry order on a clean red wound: hold and clarify",
+    "White, soft, wrinkled edges: too much moisture on skin"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Deep, clean, red wounds need moist gauze"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Color and amount tell you whether the drain site is healing"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Suction can worsen bleeding, so stop therapy first"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "A sudden change in drainage is the warning"
+  }
+ ],
+ "nclex": "When a device may be causing bleeding, stop the device first, then apply pressure and get help. Assess, report, and document after the client is safe."
+}

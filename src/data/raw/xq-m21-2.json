@@ -32,7 +32,14 @@
    ],
    "rationale": "Hives or wheals that appear within minutes of latex contact are an immediate allergy, not the delayed allergic contact dermatitis that appears 1 to 3 days later. Throat tightness and hoarseness mean the airway is involved, so this can progress to anaphylaxis. The nurse stays with the client, assesses airway and breathing, and gets emergency help right away. Documenting the latex allergy is the tempting answer because it is a real safety step, but it never comes before a threatened airway.",
    "takeaway": "Hives plus throat tightness or hoarseness after an allergen is an airway emergency: get help before comfort or documentation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammatory-skin-disorders|Allergic or irritant dermatitis?"
+   ],
+   "hl": [
+    "Widespread hives within minutes, as with latex, are different.",
+    "Remove the latex, stay with the client, check the airway, and call for emergency help."
+   ]
   },
   {
    "id": "m21-x2-002",
@@ -101,7 +108,15 @@
    ],
    "rationale": "Scratching breaks the weak eczema barrier, and broken skin can become infected. Warmth, swelling, increasing pain, drainage, and fever are signs of a secondary infection, which is an unexpected and potentially spreading problem. New poison ivy spots are the most tempting distractor, but they are expected in the first days and come from leftover oil, not from spread through blister fluid. Expected effects and routine questions can wait until the client with signs of infection has been called.",
    "takeaway": "Expected findings can wait; signs of infection in scratched skin (warmth, swelling, drainage, fever) get the first call.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammatory-skin-disorders|What is eczema?",
+    "inflammatory-skin-disorders|How does poison ivy spread?"
+   ],
+   "hl": [
+    "Warmth, swelling, more pain, pus, or fever means infection, so report it now.",
+    "New spots come from oil still on skin or items, or from areas that reacted slowly."
+   ]
   },
   {
    "id": "m21-x2-003",
@@ -111,7 +126,7 @@
     "lifespan-skin"
    ],
    "ref": "Module 21 · Tissue Integrity · Inflammatory Disorders & Allergy",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -581,7 +596,13 @@
    ],
    "rationale": "Allergic contact dermatitis is a delayed immune reaction, so the patch test is designed to detect delayed responses: possible allergens are taped to the skin and the sites are checked over several days. A hairstylist is exposed to dyes, perfumes, and chemicals that are common allergens. The skin scraping option is tempting because it is also a skin test, but it looks for fungus rather than allergy. Knowing what each test detects helps clients prepare and return for the readings.",
    "takeaway": "Patch test = possible allergens taped to the skin and read over several days to confirm allergic contact dermatitis.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammatory-skin-disorders|Allergic or irritant dermatitis?"
+   ],
+   "hl": [
+    "small amounts of possible allergens are taped to the skin. The spots are checked over the next few days"
+   ]
   },
   {
    "id": "m21-x2-017",
@@ -806,7 +827,14 @@
    ],
    "rationale": "Visible skin conditions can seriously affect a teen's self-esteem, leading to embarrassment and withdrawal from friends and school. A statement such as \"everyone would be better off if I disappeared\" is a possible warning sign of suicidal thinking, and safety comes before the skin condition. Asking directly about suicide does not plant the idea; it opens the door to help. Teaching about acne treatment is tempting because the visit is about acne, but it ignores the most urgent problem.",
    "takeaway": "A teen's hopeless statement outranks the skin problem: ask directly about suicidal thoughts first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "inflammatory-skin-disorders|How is acne treated?",
+    "lifespan-skin|What changes in the teen years?"
+   ],
+   "hl": [
+    "ask directly about suicide, stay with them, and get help. Safety comes before skin care."
+   ]
   },
   {
    "id": "m21-x2-024",
@@ -1180,7 +1208,15 @@
    ],
    "rationale": "Many childhood rashes are expected and harmless, so the nurse must pick out the one that is not. A rash in a newborn or young child that comes with fever, poor feeding, or lethargy must be reported promptly, and a 3-week-old with all three is the most at risk. Erythema toxicum, fifth disease, and pityriasis rosea are all benign patterns in children who are feeding or playing normally. The 2-day-old is tempting because it is the youngest, but its findings are the classic picture of a normal newborn rash.",
    "takeaway": "A rash is not the problem; a rash with fever, poor feeding, or lethargy in an infant is the red flag.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-skin|What is not normal at any age?",
+    "lifespan-skin|What is normal newborn skin?"
+   ],
+   "hl": [
+    "A rash in a newborn or child with fever, poor feeding, or lethargy.",
+    "38.0 °C (100.4 °F) or higher needs medical care right away"
+   ]
   },
   {
    "id": "m21-x2-033",
@@ -1292,7 +1328,7 @@
     "skin-cancer-sun-protection"
    ],
    "ref": "Module 21 · Tissue Integrity · Tissue Integrity Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "clientNeed": "Health Promotion and Maintenance",
@@ -1394,7 +1430,16 @@
     "Incorrect. A sore that does not heal needs evaluation and is not a pregnancy change."
    ],
    "rationale": "Pregnancy hormones cause expected skin changes: hyperpigmentation (a dark abdominal line, darker nipples, facial patches), stretch marks, and itching from stretching and dry skin. These can be reassured and managed with moisturizers and sun protection. A mole that is changing or bleeding and a sore that does not heal are red flags at every age, so pregnancy should never be used to explain them away. The darkened mole is tempting because pigment darkens in pregnancy, but bleeding and change point to possible melanoma.",
-   "takeaway": "Pregnancy causes hyperpigmentation, stretch marks, and itching; a changing mole or non-healing sore is never \"just pregnancy.\""
+   "takeaway": "Pregnancy causes hyperpigmentation, stretch marks, and itching; a changing mole or non-healing sore is never \"just pregnancy.\"",
+   "guide": [
+    "lifespan-skin|What changes during pregnancy?",
+    "lifespan-skin|What is not normal at any age?"
+   ],
+   "hl": [
+    "Darker skin areas, stretch marks, and itch are expected in pregnancy",
+    "A mole that is new, changing, bleeding, or itching.",
+    "A sore that does not heal."
+   ]
   },
   {
    "id": "m21-x2-039",
@@ -1632,7 +1677,16 @@
     "Incorrect. Unchanged age spots are usually harmless; only changing spots need evaluation."
    ],
    "rationale": "In older adults, thin skin, senile purpura on the forearms and hands, stable age spots, and dry skin are expected changes. The nurse's job is to pick out what is not normal: bruises in a pattern or in protected areas (possible abuse), a sore that does not heal (possible skin cancer), and signs of infection in a skin tear. Senile purpura is the most tempting wrong choice because it looks like bruising, but its location on the forearms and backs of the hands and its flat appearance are typical of fragile aging vessels. Patterned bruises on the inner arms are different and must be reported.",
-   "takeaway": "In older adults, senile purpura and stable age spots are expected; patterned bruises, non-healing sores, and infected tears are not."
+   "takeaway": "In older adults, senile purpura and stable age spots are expected; patterned bruises, non-healing sores, and infected tears are not.",
+   "guide": [
+    "lifespan-skin|What is not normal at any age?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ],
+   "hl": [
+    "Bruises in different stages, in protected areas (inner arms, trunk, buttocks), in patterns",
+    "A sore that does not heal.",
+    "Signs of infection in a skin tear or wound: spreading redness, warmth, swelling, pus."
+   ]
   },
   {
    "id": "m21-x2-045",
@@ -1730,7 +1784,7 @@
     "infectious-skin-disorders"
    ],
    "ref": "Module 21 · Tissue Integrity · Tissue Integrity Across the Lifespan",
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
@@ -1889,7 +1943,15 @@
    ],
    "rationale": "Older adults have many expected skin changes, including senile purpura, dry skin, and age spots. Signs of infection in a skin tear, such as spreading redness, warmth, swelling, and pus, are not expected and need prompt assessment, especially because older adults heal slowly and may show subtle signs of infection. The new purple patches are tempting because \"new\" sounds urgent, but flat purple patches on the hands are typical senile purpura. The nurse sees the resident with the possible infection first.",
    "takeaway": "Among older adults, expected changes can wait; a skin tear with redness, warmth, and drainage is seen first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan-skin|What is not normal at any age?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ],
+   "hl": [
+    "Signs of infection in a skin tear or wound: spreading redness, warmth, swelling, pus.",
+    "Flat purple patches on forearms and hands; expected"
+   ]
   },
   {
    "id": "m21-x2-051",
@@ -1965,7 +2027,16 @@
     "Incorrect. Hot water and harsh soap dry fragile skin; bathe every other day with lukewarm water and a mild cleanser."
    ],
    "rationale": "Aging skin is thin, dry, and slow to heal, and reduced sensation means the client may not feel heat, pressure, or injury. Teaching for an older adult living alone emphasizes checking water temperature, inspecting the skin daily, padding and protecting the arms and legs, bathing every other day with lukewarm water and a mild cleanser, patting dry, and avoiding tape. A daily hot bath is tempting because it sounds hygienic and comforting, but it strips oils and risks burns. Each correct point compensates for a specific age-related change.",
-   "takeaway": "For older adults with reduced sensation: test water temperature, inspect skin daily, pad and protect, and avoid hot water, rubbing, and tape."
+   "takeaway": "For older adults with reduced sensation: test water temperature, inspect skin daily, pad and protect, and avoid hot water, rubbing, and tape.",
+   "guide": [
+    "lifespan-skin|How do you protect fragile older skin?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ],
+   "hl": [
+    "Check bath water with a thermometer or an elbow first",
+    "Inspect the skin daily, since the client may not feel an injury.",
+    "Pad bed rails, wheelchair arms, and leg rests. Long sleeves protect the forearms."
+   ]
   },
   {
    "id": "m21-x2-053",
@@ -2355,7 +2426,14 @@
    ],
    "rationale": "Lighter skin has less melanin, so it is more easily damaged by UV light. Tanning-bed use and blistering sunburns in childhood add to that risk because UV damage to skin cells builds up over time. Every client is at risk regardless of skin tone, but when time is limited, the nurse focuses teaching on the client with the most risk factors. The olive-skinned student is tempting because of the moles, but that student has fewer and milder risk factors.",
    "takeaway": "Light skin, tanning beds, and blistering sunburns stack up; the client with the most risk factors gets priority teaching.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can't be changed?"
+   ],
+   "hl": [
+    "Lighter skin has less melanin, so it has a higher risk of UV damage.",
+    "reports blistering sunburns as a teen, weekly tanning beds in college, more than 50 moles, and a parent with melanoma."
+   ]
   },
   {
    "id": "m21-x2-064",
@@ -2694,7 +2772,14 @@
     "Incorrect. Acetaminophen is not one of the medication groups linked to skin thinning or photosensitivity."
    ],
    "rationale": "Steroids, antibiotics, chemotherapy, and antifungals may thin the skin or cause photosensitivity, meaning the skin burns much faster in the sun. A client taking prednisone, doxycycline, and griseofulvin who plans to garden all summer needs teaching on long sleeves, a wide-brimmed hat, shade, and broad-spectrum SPF 30 or higher reapplied often. The nurse does not tell the client to stop the medicines. Acetaminophen may seem to belong because it is taken regularly, but it is not in these drug groups.",
-   "takeaway": "Steroids, antibiotics, chemotherapy, and antifungals can thin skin or cause photosensitivity; pair them with sun-protection teaching."
+   "takeaway": "Steroids, antibiotics, chemotherapy, and antifungals can thin skin or cause photosensitivity; pair them with sun-protection teaching.",
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can the client change?"
+   ],
+   "hl": [
+    "Long-term steroids thin it. Some antibiotics (such as doxycycline), antifungals (such as griseofulvin)",
+    "The nurse does not tell the client to stop the antibiotic."
+   ]
   },
   {
    "id": "m21-x2-073",
@@ -2888,7 +2973,15 @@
     "Correct. Tanning-bed use is a modifiable source of UV exposure."
    ],
    "rationale": "Some risk factors cannot be changed (genetics, family history, skin tone, age), and they identify clients who need extra teaching and screening. Other risk factors can be changed: UV exposure from the sun or tanning beds, and smoking, which contributes to extrinsic aging and precancerous changes. Teaching focuses on the modifiable factors while increasing screening for the fixed ones. Fair skin is tempting because it is a strong risk factor, but it cannot be changed, only protected.",
-   "takeaway": "Modifiable skin risks: UV exposure (sun, tanning beds) and smoking; genetics, skin tone, and age are fixed."
+   "takeaway": "Modifiable skin risks: UV exposure (sun, tanning beds) and smoking; genetics, skin tone, and age are fixed.",
+   "guide": [
+    "skin-cancer-sun-protection|Which risk factors can the client change?",
+    "skin-cancer-sun-protection|Which risk factors can't be changed?"
+   ],
+   "hl": [
+    "Causes include UV, pollution, smoking, and chemicals.",
+    "Genetics, age, sex, and skin tone can't change, but they tell you who needs extra teaching."
+   ]
   },
   {
    "id": "m21-x2-077",

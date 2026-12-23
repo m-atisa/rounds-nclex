@@ -207,7 +207,8 @@
       "<b>Antipyretics:</b> acetaminophen or ibuprofen as prescribed, mainly for comfort. No aspirin for children or teens (Reye syndrome).",
       "<b>Fluids, rest, mouth care:</b> offer fluids often and measure intake and output. Rest lowers heat production. Oral care keeps mucous membranes moist.",
       "<b>Tepid sponging:</b> not routine for fever; it can cause shivering. Use only if prescribed, after an antipyretic. Never use cold water or alcohol.",
-      "<b>Warning:</b> a temperature that falls after an antipyretic does not rule out serious infection."
+      "<b>Warning:</b> a temperature that falls after an antipyretic does not rule out serious infection.",
+      "<b>Dizzy after the fever breaks:</b> help the client lie down first to prevent a fall. Then check blood pressure, give fluids, and change damp linens."
      ],
      "check": {
       "q": "A client with pneumonia is shivering under three blankets, and her temperature is climbing. What do you do?",
@@ -266,7 +267,12 @@
      "bullets": [
       "<b>Other cooling methods:</b> cooling blanket, ice water on a porous stretcher, cold lavage, and cooled oxygen.",
       "<b>Cooling blanket care:</b> put a sheet between skin and blanket. Check core temperature often and skin for cold injury. Ease off as the client nears the target.",
-      "<b>Watch:</b> potassium, kidney and liver tests, CK, clotting tests, ABGs, and the ECG. Dark, tea-colored urine with low output suggests muscle breakdown and kidney injury."
+      "<b>Watch:</b> potassium, kidney and liver tests, CK, clotting tests, ABGs, and the ECG. Dark, tea-colored urine with low output suggests muscle breakdown and kidney injury.",
+      [
+       "<b>After cooling:</b> the temperature can rise again. New agitation or confusion means reassess now and restart cooling.",
+       "<b>Recovery looks like:</b> alert and oriented, core temperature near normal, and plenty of light yellow urine.",
+       "<b>If the client shivers:</b> report it and treat it. Shivering works against cooling."
+      ]
      ],
      "check": {
       "q": "In an ice bath, your heat stroke client's rectal temperature reaches 38.9°C (102°F). What now?",
@@ -283,7 +289,7 @@
       "Hyperventilate with 100% oxygen at high flow.",
       "Give dantrolene 2.5 mg/kg IV as prescribed, repeated until signs ease. Mixing it takes extra hands.",
       "Cool if the temperature is high: cold IV saline and ice packs. Stop cooling as it nears 38°C (100.4°F).",
-      "Treat high potassium and dysrhythmias. Keep urine output near 2 mL/kg per hour to protect the kidneys. Monitor CK, ABGs, and clotting tests.",
+      "Treat high potassium and dysrhythmias. Keep urine output above 1 mL/kg per hour to protect the kidneys. Monitor CK, ABGs, and clotting tests.",
       "Transfer to the ICU and watch for a return of signs for at least 24 hours."
      ],
      "check": {
@@ -365,7 +371,7 @@
        ],
        [
         "Active internal (core)",
-        "Severe",
+        "Severe; warmed IV fluids are often added in moderate too",
         "Warmed IV fluids (40–42°C), warmed oxygen, peritoneal or chest lavage, endovascular catheter"
        ],
        [
@@ -447,7 +453,13 @@
      "check": {
       "q": "An aide reports a post-op client's temperature as 35.4°C (95.7°F). Who acts, and how?",
       "a": "The RN. Confirm a core reading, assess vital signs and mental status, start forced warm air, and recheck often."
-     }
+     },
+     "bullets": [
+      [
+       "<b>Highest risk of getting cold in surgery:</b> older age, low body weight, long operations, open belly or chest, and cold fluids.",
+       "<b>A Nurse Aide I may also</b> measure intake and output and offer fluids. Assessing, teaching, and deciding on PRN medicine stay with the nurse."
+      ]
+     ]
     },
     {
      "heading": "Teaching at home and across care settings",
@@ -584,7 +596,7 @@
       "Your course materials put heatstroke at 41.1°C (106°F) or higher with hot, dry skin. Current standard: core temperature usually above 40°C (104°F) with brain dysfunction; exertional heat stroke often sweats.",
       "Your course materials give heat exhaustion as 38.3–38.9°C. Current standard: normal to below 40°C (104°F); clear thinking is the key difference.",
       "Your course materials list antipyretics for hyperthermia. Current standard: they treat fever only and have no role in heat stroke.",
-      "Your course materials say to give cool fluids to a person with heatstroke who is responsive and can swallow. Current standard (CDC): give nothing to drink in heat stroke; sips of fluid are for alert clients with heat exhaustion.",
+      "Your course materials say to give cool fluids to a person with heatstroke who is responsive and can swallow. Safer rule: give nothing by mouth to a confused or drowsy client, who may choke. Cooling comes first. Sips of fluid are for alert clients.",
       "Your course materials say tepid sponging works by convection. Current standard: it cools mainly by evaporation and is not a routine fever treatment (NICE NG143).",
       "Your course materials say “afterdrop” hypotension. Current standard: afterdrop is a further core temperature fall; the low blood pressure is rewarming shock.",
       "Your course materials list warm IV fluids as active external rewarming. Current standard: they are active internal (core) rewarming. Heating pads and hot water bottles can burn cold skin; forced warm air is preferred.",

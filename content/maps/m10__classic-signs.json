@@ -1,0 +1,90 @@
+{
+ "center": "Five classic signs of inflammation",
+ "note": "Know the cause of each sign, then you know the care.",
+ "branches": [
+  {
+   "title": "Red and warm",
+   "link": "comes from",
+   "kind": "cause",
+   "points": [
+    "Small vessels widen, so more warm blood flows in",
+    "Check with the back of the hand; compare sides",
+    "Mark the edge and write the time",
+    "Darker skin: look for darker, purple, or shiny areas"
+   ]
+  },
+  {
+   "title": "Swelling",
+   "link": "comes from",
+   "kind": "cause",
+   "points": [
+    "Leaky capillaries let fluid and protein out",
+    "Raising the part lowers pressure and drains fluid",
+    "Cold narrows vessels and slows the leak",
+    "Best proof of success: smaller circumference, same spot"
+   ]
+  },
+  {
+   "title": "Pain and less use",
+   "link": "comes from",
+   "kind": "cause",
+   "points": [
+    "Bradykinin and prostaglandins irritate nerves",
+    "Swelling presses on nerve endings",
+    "Guarding is protective, not stubbornness",
+    "Give ordered pain medicine before therapy"
+   ]
+  },
+  {
+   "title": "Care for a fresh injury",
+   "link": "is treated by",
+   "kind": "action",
+   "points": [
+    "Check skin, feeling, and circulation first",
+    "Cloth-wrapped cold for 15 to 20 minutes",
+    "Raise above the heart and rest",
+    "No early heat, firm rubbing, or tight night wraps"
+   ]
+  },
+  {
+   "title": "Check below the injury",
+   "link": "needs checks for",
+   "kind": "test",
+   "points": [
+    "Color, warmth, pulse, refill, movement, feeling",
+    "Refill should be under 3 seconds",
+    "Pale, cool, or numb: loosen wrap first",
+    "Keep at heart level, recheck, then notify"
+   ]
+  },
+  {
+   "title": "Not expected",
+   "link": "turns unsafe as",
+   "kind": "danger",
+   "points": [
+    "Muffled voice, drooling, tongue swelling: airway emergency",
+    "Burning or numbness under cold: remove the pack",
+    "Red, sore vein at an IV: stop, remove catheter",
+    "Vaccine site worse on day 4 with pus"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Swelling under a wrap can squeeze vessels and nerves"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Cold and raising the part both slow the leak"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Less swelling also means less pain"
+  }
+ ],
+ "nclex": "Signs at the injury are expected. Changes below it, airway swelling, or signs that get worse need action now."
+}

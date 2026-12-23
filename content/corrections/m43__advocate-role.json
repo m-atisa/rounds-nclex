@@ -1,0 +1,290 @@
+[
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "What is advocacy?",
+   "field": "bullets",
+   "value": "<b>Your morals block you from helping?</b> Ask the charge nurse for reassignment as early as you can. Keep giving care until another nurse takes over."
+  },
+  "why": "pro-013; only in tips"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "What are the three jobs of an advocate?",
+   "field": "bullets",
+   "value": "<b>Did your advocacy work?</b> One client: the client states a goal and takes part in the decision. A group: the gap gets smaller, such as fewer missed visits. A full schedule or a signed form does not prove it."
+  },
+  "why": "x1-008 and x1-017 not taught"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "How do you protect a capable client’s choice?",
+   "field": "bullets",
+   "value": "<b>A diagnosis does not remove capacity.</b> A client with schizophrenia or mild memory loss may still decide. Look for three things: explains it in own words, weighs options against own goals, and gives the same choice each time."
+  },
+  "why": "x1-024, x1-029, pro-010"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "How do you protect a capable client’s choice?",
+   "field": "bullets",
+   "value": "<b>Ask before you teach.</b> When a client refuses, first ask what they understand could happen. Then teach, tell the provider, and document."
+  },
+  "why": "x1-001, x1-014, x1-005"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "Speaking for a client who cannot decide",
+   "field": "bullets",
+   "value": "<b>Drunk, confused, or delirious and wants to leave:</b> stay with the client and keep them safe. Call the provider to check capacity now. If there is a health care agent, involve that person."
+  },
+  "why": "x1-002, x1-022 not taught"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "Speaking for a client who cannot decide",
+   "field": "bullets",
+   "value": "<b>Sedated client says “stop”:</b> tell the provider right away. Sedation does not cancel the right to refuse. The same goes for an exam the client never agreed to."
+  },
+  "why": "x1-011, x1-023 not taught"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "Speaking for a client who cannot decide",
+   "field": "bullets",
+   "value": "<b>Written refusal in an emergency:</b> implied consent works only when wishes are unknown. Show the provider the card or order first."
+  },
+  "why": "pro-003, x1-004"
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "Speaking for a client who cannot decide",
+   "field": "bullets",
+   "value": "<b>Child in pain, parent says no medicine:</b> check pain with a faces scale first. Then treat and teach the parent."
+  },
+  "why": "x1-019 not taught"
+ },
+ {
+  "id": "m43-pro-013",
+  "set": {
+   "guide": [
+    "advocate-role|What is advocacy?"
+   ],
+   "hl": [
+    "Ask the charge nurse for reassignment as early as you can. Keep giving care until another nurse takes over."
+   ]
+  },
+  "why": "GUIDE opened surrogate decisions"
+ },
+ {
+  "id": "m43-x1-008",
+  "set": {
+   "guide": [
+    "advocate-role|What are the three jobs of an advocate?"
+   ],
+   "hl": [
+    "A group: the gap gets smaller, such as fewer missed visits."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-017",
+  "set": {
+   "guide": [
+    "advocate-role|What are the three jobs of an advocate?",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "the client states a goal and takes part in the decision."
+   ]
+  },
+  "why": "HL was the beneficence row"
+ },
+ {
+  "id": "m43-x1-024",
+  "set": {
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "A diagnosis does not remove capacity.",
+    "Can the client understand, weigh the options, and state a choice?"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-029",
+  "set": {
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "explains it in own words, weighs options against own goals, and gives the same choice each time."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-pro-010",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "Examples are anesthesia, sedation, being unconscious, advanced dementia, legal incompetence, or being a minor.",
+    "A diagnosis does not remove capacity."
+   ]
+  },
+  "why": "covers the main distractor"
+ },
+ {
+  "id": "m43-x1-001",
+  "set": {
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "first ask what they understand could happen. Then teach, tell the provider, and document."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-014",
+  "set": {
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Worked case: leaving against medical advice"
+   ],
+   "hl": [
+    "first ask what they understand could happen. Then teach, tell the provider, and document."
+   ]
+  },
+  "why": "HL showed story lines"
+ },
+ {
+  "id": "m43-x1-002",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "Call the provider to check capacity now. If there is a health care agent, involve that person."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-022",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|How do you protect a capable client’s choice?"
+   ],
+   "hl": [
+    "stay with the client and keep them safe. Call the provider to check capacity now."
+   ]
+  },
+  "why": "HL included unrelated principle rows"
+ },
+ {
+  "id": "m43-x1-023",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "tell the provider right away. Sedation does not cancel the right to refuse."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-011",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "tell the provider right away. Sedation does not cancel the right to refuse. The same goes for an exam the client never agreed to."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-pro-003",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "implied consent works only when wishes are unknown. Show the provider the card or order first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-004",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "Show the provider the card or order first.",
+    "Find written wishes: advance directive, health care power of attorney, portable medical orders."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m43-x1-019",
+  "set": {
+   "guide": [
+    "advocate-role|Speaking for a client who cannot decide"
+   ],
+   "hl": [
+    "check pain with a faces scale first. Then treat and teach the parent."
+   ]
+  },
+  "why": "GUIDE opened the test-taking part"
+ },
+ {
+  "id": "m43-x1-028",
+  "set": {
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Who makes the decision in other cultures?"
+   ],
+   "hl": [
+    "Objectivity keeps you from paternalism (deciding for the client) or coercion (pressuring the client until they agree).",
+    "Never assume the family speaks for the client."
+   ]
+  },
+  "why": "adds the family line"
+ },
+ {
+  "id": "m43-x1-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies one rule"
+ },
+ {
+  "id": "m43-x1-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "applies the three-part test"
+ }
+]

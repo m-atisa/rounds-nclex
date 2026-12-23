@@ -1,0 +1,151 @@
+[
+ {
+  "lesson": "m27/loss-and-grief",
+  "append": {
+   "section": "Nursing responsibilities: presence, screening, and referral",
+   "field": "bullets",
+   "value": [
+    "<b>Suicide warning signs:</b> saving up pills, giving away belongings, goodbye letters, or “I’ll be with him soon.” See this client first and ask directly.",
+    "<b>Asked for a sleep aid?</b> First ask about sleep, mood, and alcohol. Sedatives can mask grief."
+   ]
+  },
+  "why": "Several items (lg-012, 015, 034) test these cues; the lesson lacked them in one place."
+ },
+ {
+  "lesson": "m27/loss-and-grief",
+  "append": {
+   "section": "Anticipatory and disenfranchised grief",
+   "field": "bullets",
+   "value": "<b>Help families stay close before the death.</b> Invite them to share feelings, tell stories, and help with simple comfort care."
+  },
+  "why": "m27-lg-022 tests these actions."
+ },
+ {
+  "id": "m27-lg-012",
+  "set": {
+   "guide": [
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "saving up pills, giving away belongings, goodbye letters, or “I’ll be with him soon.” See this client first and ask directly."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-015",
+  "set": {
+   "guide": [
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "Suicide warning signs:",
+    "“I’ll be with him soon.” See this client first and ask directly.",
+    "If a client may be suicidal, stay with them"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-022",
+  "set": {
+   "guide": [
+    "loss-and-grief|Anticipatory and disenfranchised grief"
+   ],
+   "hl": [
+    "Invite them to share feelings, tell stories, and help with simple comfort care.",
+    "Anticipatory grief does not always lessen grief after the death."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-034",
+  "set": {
+   "guide": [
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "First ask about sleep, mood, and alcohol. Sedatives can mask grief."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-037",
+  "set": {
+   "guide": [
+    "loss-and-grief|Loss: more than death",
+    "loss-and-grief|How the NCLEX tests this"
+   ],
+   "hl": [
+    "A runner after a below-knee amputation loses a body part, a body image, and a way of life.",
+    "choose the response that accepts the feeling and invites the client to talk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-039",
+  "set": {
+   "guide": [
+    "loss-and-grief|Other models: dual process and Worden’s tasks",
+    "loss-and-grief|Using the stages wisely: Kessler’s sixth stage"
+   ],
+   "hl": [
+    "Find an enduring connection while starting a new life.",
+    "Creating memorials, such as a garden, a scholarship, or a memory walk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-023",
+  "set": {
+   "guide": [
+    "grief-lifespan|Worked case: Mr. Ellis, four months a widower",
+    "loss-and-grief|Nursing responsibilities: presence, screening, and referral"
+   ],
+   "hl": [
+    "Self-neglect and hopelessness suggest depression.",
+    "Ask directly, “Are you having thoughts of ending your life?”"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m27-lg-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught feature."
+ },
+ {
+  "id": "m27-lg-017",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught feature."
+ },
+ {
+  "id": "m27-lg-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught feature."
+ },
+ {
+  "id": "m27-lg-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught feature."
+ },
+ {
+  "id": "m27-lg-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to one taught feature."
+ }
+]

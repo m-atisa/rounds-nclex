@@ -203,14 +203,14 @@
      "heading": "How does fluid reach the cells?",
      "keyIdea": "Compartments are linked by thin membranes, and cells depend on fluid moving between them.",
      "source": "Fluid & Electrolytes slides 8, 12, 14, 40",
-     "body": "<p>The compartments are not sealed boxes. Thin walls separate them: the cell membrane around each cell and the capillary wall around the tiniest blood vessels. <b>Cells depend on fluid moving between these spaces.</b></p><p>Oxygen and nutrients travel from the blood, through the interstitial fluid, into the cell. Wastes travel the other way. This movement is called <b>distribution</b>. It is one of three processes that keep balance: intake and absorption, distribution, and output.</p><p>Two practical points follow. When a client bleeds, the blood vessels empty first. The interstitial space is the nearest reserve to refill them. Also, every blood lab you draw describes the fluid outside cells, not inside.</p>",
+     "body": "<p>The compartments are not sealed boxes. Thin walls separate them: the cell membrane around each cell and the capillary wall around the tiniest blood vessels. <b>Cells depend on fluid moving between these spaces.</b></p><p>Oxygen and nutrients travel from the blood, through the interstitial fluid, into the cell. Wastes travel the other way. This movement is called <b>distribution</b>. It is one of three processes that keep balance: intake and absorption, distribution, and output.</p><p>Two practical points follow. When a client bleeds, the blood vessels empty first. The interstitial space is the nearest reserve to refill them. Speed matters: losing 1 L of blood in 30 minutes, about 20% of blood volume, is far more dangerous than losing 1 L of urine over 8 hours. Also, every blood lab you draw describes the fluid outside cells, not inside.</p>",
      "example": "<b>At the bedside:</b> Ms. R, 45, gets IV fluid into a vein in her arm. Where does it go first? Into the blood vessels, because it went straight into a vein. From there, some stays in the vessels, some moves to the interstitial space, and some may enter cells. Where it ends up depends on the type of fluid. You will learn the types in the IV solutions lesson."
     },
     {
      "heading": "How does body water change with age?",
      "keyIdea": "Body water falls from about 90% in a premature infant to 45–50% in an older adult.",
      "source": "Fluid & Electrolytes slides 27, 34",
-     "body": "<p>The share of the body that is water changes a lot with age, as the table shows.</p><p>Why do older adults have less water? <b>Muscle holds a lot of water. Fat holds very little.</b> People usually lose muscle as they age. Less muscle means less total body water and a smaller reserve. So the same loss hurts an older adult more.</p>",
+     "body": "<p>The share of the body that is water changes a lot with age, as the table shows. Premature infants have the most because a large share of their fluid sits outside the cells and they have little fat or muscle.</p><p>Why do older adults have less water? <b>Muscle holds a lot of water. Fat holds very little.</b> People usually lose muscle as they age. Less muscle means less total body water and a smaller reserve. So the same loss hurts an older adult more.</p>",
      "table": {
       "caption": "Total body water by age",
       "headers": [
@@ -250,13 +250,15 @@
      "heading": "Why are infants and older adults at risk?",
      "keyIdea": "Infants lose fluid within hours; older adults dehydrate without feeling thirsty, so the nurse plans fluids instead of waiting.",
      "source": "Fluid & Electrolytes slide 34 (nursing actions added for the NCLEX)",
-     "body": "<p><b>Infants are at higher risk for fluid loss.</b> They can only show thirst by crying, and they depend on caregivers for every drink. Their skin and lung surface is large for their size, so they lose fluid fast through skin and breath. Their kidneys are immature, with limited reserve. Their fluid balance can change quickly.</p><p><b>Older adults are at higher risk for dehydration.</b> Their thirst sense is weaker. They have less muscle, so less water. Their kidneys have less reserve, because they have fewer working nephrons. Dehydration can happen with no thirst at all.</p><p>Skin turgor (how fast pinched skin flattens) is not reliable in older adults. Trust intake, urine amount and color, weight, and mental status instead.</p>",
+     "body": "<p><b>Infants are at higher risk for fluid loss.</b> They can only show thirst by crying, and they depend on caregivers for every drink. Their skin and lung surface is large for their size, so they lose fluid fast through skin and breath. Their kidneys are immature, with limited reserve. Their fluid balance can change quickly.</p><p><b>Older adults are at higher risk for dehydration.</b> Their thirst sense is weaker. They have less muscle, so less water. Their kidneys have less reserve, because they have fewer working nephrons. They also respond less to ADH, the hormone that saves water. Dehydration can happen with no thirst at all.</p><p>Skin turgor (how fast pinched skin flattens) is not reliable in older adults. Trust intake, urine amount and color, weight, and mental status instead.</p>",
      "bullets": [
       "Offer fluids on a schedule. Do not wait for the client to ask.",
       "Keep fluids within reach. After a stroke, place them on the client's strong side.",
       "Offer drinks the client likes, and respect cultural choices within a safe plan.",
-      "Teach infant caregivers to offer fluids often, count wet diapers, and call early.",
-      "Speak up early if an older adult's NPO time (nothing by mouth) runs long."
+      "Teach infant caregivers to offer fluids often, count wet diapers, and call early. Few wet diapers with sleepiness, poor feeding, or ongoing vomiting or diarrhea means the infant is seen today.",
+      "Speak up early if an older adult's NPO time (nothing by mouth) runs long. Call the surgeon to clarify the order and ask for IV fluids. Do not give sips against an NPO order.",
+      "<b>Infant first step:</b> weigh the infant and check the soft spot, mouth, and wet diapers before you teach or test.",
+      "<b>Clients who fast:</b> plan steady drinking between sunset and dawn. Break the fast for dizziness or confusion."
      ],
      "example": "<b>At the bedside:</b> Mr. T, 86, lives in long-term care. He says, “I'm not thirsty,” and has barely touched his water. Should you wait until he asks? <b>No.</b> His weak thirst sense means “not thirsty” does not mean “enough fluid.” You offer his favorite drinks on a schedule and track his I&amp;O and urine."
     },
@@ -552,7 +554,8 @@
      "bullets": [
       "<b>Pressure goes up:</b> more push forces more fluid into the tissues.",
       "<b>Albumin goes down:</b> a weak “magnet” cannot pull fluid back into vessels.",
-      "<b>Lymph drainage is lost:</b> leftover fluid is not carried away, such as after lymph nodes are removed. Protect that arm from pressure and injury."
+      "<b>Lymph drainage is lost:</b> leftover fluid is not carried away, such as after lymph nodes are removed. Protect that arm: no BP cuffs or needle sticks.",
+      "<b>Ankle swelling from standing or pregnancy:</b> raise the legs, move the ankles often, and rest on the left side in pregnancy. Do not cross the legs or wear tight bands."
      ],
      "example": "<b>At the bedside:</b> Mrs. G, 58, has a very low albumin after weeks of poor eating. Her legs and feet are swollen. Pressure still pushes fluid out at the arterial end. But with little albumin, there is not enough pull to bring it back. More protein in her diet treats the cause. When her albumin rises and the swelling shrinks, the pull is working again."
     },
@@ -632,7 +635,7 @@
      "heading": "What do isotonic, hypotonic, and hypertonic mean?",
      "keyIdea": "Compare a fluid with blood: dilute fluid swells cells, concentrated fluid shrinks them, matching fluid leaves them alone.",
      "source": "Fluid & Electrolytes slides 20, 33, 36, 52 (hypotonic and hypertonic added for the NCLEX)",
-     "body": "<p>Osmolality is how concentrated a fluid is. <b>Normal serum osmolality is 280–300 mOsm/kg.</b> Sodium adds the most to it. When osmolality rises, water leaves cells. The body triggers thirst and releases antidiuretic hormone (ADH) so the kidneys save water.</p><p>Tonicity compares a fluid, such as an IV bag, with blood and cells. It tells you which way water will move. See the table.</p><p>Only 0.9% sodium chloride is hung with a blood transfusion. A dilute fluid would make the red cells swell and burst. In the same way, saline protects exposed tissue, while plain water makes cells swell.</p>",
+     "body": "<p>Osmolality is how concentrated a fluid is. <b>Normal serum osmolality is 280–300 mOsm/kg.</b> Sodium adds the most to it. A hypertonic fluid can be ordered on purpose to pull water out of swollen brain cells. When osmolality rises, water leaves cells. The body triggers thirst and releases antidiuretic hormone (ADH) so the kidneys save water.</p><p>Tonicity compares a fluid, such as an IV bag, with blood and cells. It tells you which way water will move. See the table.</p><p>Only 0.9% sodium chloride is hung with a blood transfusion. A dilute fluid would make the red cells swell and burst. If the tubing was primed with anything else, replace it first. In the same way, saline protects exposed tissue, while plain water makes cells swell.</p>",
      "table": {
       "caption": "Tonicity: which way does water move?",
       "headers": [
@@ -659,7 +662,7 @@
       ]
      },
      "analogy": "Picture red blood cells as grapes. In a matching fluid, they stay plump. In a dilute fluid, water rushes in and they swell. In a salty fluid, water is pulled out and they shrivel like raisins.",
-     "example": "<b>At the bedside:</b> Too much plain water dilutes the ECF and swells cells. This can happen with infant formula mixed with extra water. It can happen when heavy sweat is replaced with plain water alone. New confusion during a free-water IV infusion is a warning sign. Slow it and report."
+     "example": "<b>At the bedside:</b> Too much plain water dilutes the ECF and swells cells. This can happen with infant formula mixed with extra water, so mix it exactly as the label says. It can happen when heavy sweat is replaced with plain water alone. New confusion during a free-water IV infusion is a warning sign. Slow it and report."
     },
     {
      "heading": "How do I predict where fluid goes?",
@@ -891,7 +894,7 @@
      "heading": "How does fluid get in?",
      "keyIdea": "Drinking and eating are the main route, but every source of fluid goes on the I&amp;O record.",
      "source": "Fluid & Electrolytes slides 13, 19, 21, 51",
-     "body": "<p>Intake is all the fluid entering the body. The most common route is by mouth, through drinks and food. Food counts, because fruit, soup, and vegetables are mostly water. When a client cannot take enough by mouth, other routes help. See the table.</p><p>If the gut is not absorbing well, choose a route that skips the GI tract. That means IV, subcutaneous, or intraosseous. On the I&amp;O record, count every source: oral fluids, tube feedings and water flushes, IV fluids, IV medications, and irrigations. Measure; do not estimate.</p>",
+     "body": "<p>Intake is all the fluid entering the body. The most common route is by mouth, through drinks and food. Food counts, because fruit, soup, and vegetables are mostly water. When a client cannot take enough by mouth, other routes help. See the table.</p><p>If the gut is not absorbing well, choose a route that skips the GI tract. That means IV, subcutaneous, or intraosseous. On the I&amp;O record, count every source: oral fluids, tube feedings and water flushes, IV fluids, IV medications, and irrigations. Measure; do not estimate. Read the container at eye level, and record the IV volume that actually went in.</p>",
      "table": {
       "caption": "Routes of intake",
       "headers": [
@@ -917,7 +920,7 @@
        ],
        [
         "Subcutaneous (hypodermoclysis)",
-        "Fluid infused slowly under the skin."
+        "Fluid infused slowly under the skin. Soft swelling and coolness at the site are expected. Crackles or trouble breathing are not."
        ],
        [
         "Intraosseous",
@@ -938,7 +941,8 @@
      "bullets": [
       "Rising fluid concentration (osmolality).",
       "Dry mouth.",
-      "Other dehydration signals in the body, such as low blood volume."
+      "Other dehydration signals in the body, such as low blood volume.",
+      "<b>Dizzy after working in the heat but alert:</b> move to a cool place and drink fluids first. Skip salt tablets; they make the blood more concentrated."
      ],
      "steps": [
       "The body loses water, for example by sweating on a hot day.",
@@ -1004,7 +1008,7 @@
      "heading": "How do I check urine output?",
      "keyIdea": "Minimum urine output is 0.5 mL per kg per hour; always convert pounds to kilograms first.",
      "source": "Fluid & Electrolytes slides 29, 52",
-     "body": "<p>Two numbers matter most. First, the body must make <b>400–600 mL of urine a day</b> to clear wastes. This obligatory loss goes on even with no intake. Urine below it means wastes are not being cleared.</p><p>Second, your instructor says <b>KNOW THIS: minimum urine output is 0.5 mL/kg/hr</b>. Judge each client by their own weight. Balanced totals can still hide low urine.</p><p>If output is low, check the catheter for kinks and the bladder for fullness. Then report. AP can measure and record urine. Give them a clear number that means “tell me right away.”</p>",
+     "body": "<p>Two numbers matter most. First, the body must make <b>400–600 mL of urine a day</b> to clear wastes. This obligatory loss goes on even with no intake. Urine below it means wastes are not being cleared.</p><p>Second, your instructor says <b>KNOW THIS: minimum urine output is 0.5 mL/kg/hr</b>. Judge each client by their own weight. Balanced totals can still hide low urine.</p><p>If output is low, check the catheter for kinks and the bladder for fullness. Then report. AP can measure and record urine. Give them a clear number that means “tell me right away.” With continuous bladder irrigation, true urine equals total drainage minus the irrigant that went in.</p>",
      "steps": [
       "Get the weight in kilograms. If it is in pounds, divide by 2.2.",
       "Multiply kg by 0.5. That is the minimum mL per hour.",
@@ -1058,7 +1062,7 @@
      "heading": "Which hormones control urine?",
      "keyIdea": "Aldosterone keeps sodium and water, ANF releases them, and ADH keeps water only.",
      "source": "Fluid & Electrolytes slides 32–33",
-     "body": "<p>The kidneys control most fluid output. Three hormones tell them what to keep or release.</p><p><b>Aldosterone</b> comes from the adrenal glands when blood volume is low. It tells the kidneys to keep sodium and water. Since water follows sodium, blood volume rises. Potassium is let go in the urine.</p><p><b>ANF</b> comes from the heart's atria when they are stretched by too much volume. It opposes aldosterone, so sodium and water leave and urine increases. <em>Natri</em> means sodium; <em>uretic</em> means urine.</p><p><b>ADH</b> comes from the pituitary gland when body fluids are concentrated. It keeps water only, so urine becomes less, darker, and higher in specific gravity. Large amounts of very dilute urine suggest ADH is missing.</p>",
+     "body": "<p>The kidneys control most fluid output. Three hormones tell them what to keep or release.</p><p><b>Aldosterone</b> comes from the adrenal glands when blood volume is low. It tells the kidneys to keep sodium and water. Since water follows sodium, blood volume rises. Potassium is let go in the urine. In bleeding, low blood flow to the kidneys triggers renin, then aldosterone. ADH rises too. Strong stress also raises both, so urine falls and BP rises.</p><p><b>ANF</b> comes from the heart's atria when they are stretched by too much volume. It is also called ANP. A partner hormone, BNP, comes from stretched ventricles and does the same job. It opposes aldosterone, so sodium and water leave and urine increases. <em>Natri</em> means sodium; <em>uretic</em> means urine.</p><p><b>ADH</b> comes from the pituitary gland when body fluids are concentrated. It keeps water only, so urine becomes less, darker, and higher in specific gravity. Large amounts of very dilute urine suggest ADH is missing. Report it promptly, and do not cut the client's fluids.</p>",
      "table": {
       "caption": "Hormones that change urine output",
       "headers": [
@@ -1379,7 +1383,10 @@
      "check": {
       "q": "Which part of LR helps correct metabolic acidosis, and how?",
       "a": "Lactate. The liver turns it into bicarbonate, a base that neutralizes extra acid."
-     }
+     },
+     "bullets": [
+      "<b>Use LR with care:</b> it contains potassium, so question it with severe kidney disease or a high potassium. It contains calcium, so do not run it in the same line as blood."
+     ]
     },
     {
      "heading": "What do dextrose fluids do?",
@@ -1422,7 +1429,7 @@
      "heading": "What are colloids, and when are they used?",
      "keyIdea": "Albumin and dextran 40 stay in the vessels and pull fluid in; the first minutes are for watching for anaphylaxis.",
      "source": "Fluid & Electrolytes slide 38 (burn timing added for the NCLEX)",
-     "body": "<p>Colloids have large molecules that stay in the vessels. They pull fluid from the tissues back into the blood. The main one is <b>albumin, 5% or 25%</b>. It is made from human plasma. Tell clients this honestly, and respect their right to decide. <b>Dextran 40</b> is a man-made colloid that works the same way.</p><p>Albumin is used in shock and burns and reduces third spacing. Shock means blood flow to organs is too low. Third spacing is fluid trapped in tissues, where it cannot help circulation.</p><p>Timing for burns: in the first 24 hours, capillaries leak so much that even albumin escapes. So isotonic crystalloid, usually LR, comes first. Albumin is usually added after 24 hours.</p>",
+     "body": "<p>Colloids have large molecules that stay in the vessels. They pull fluid from the tissues back into the blood. The main one is <b>albumin, 5% or 25%</b>. It is made from human plasma. Tell clients this honestly, and respect their right to decide. <b>Dextran 40</b> is a man-made colloid that works the same way. U.S. supply has been short at times, but your slides list it.</p><p>Albumin is used in shock and burns and reduces third spacing. Shock means blood flow to organs is too low. Third spacing is fluid trapped in tissues, where it cannot help circulation.</p><p>Timing for burns: in the first 24 hours, capillaries leak so much that even albumin escapes. So isotonic crystalloid, usually LR, comes first. Albumin is usually added after 24 hours.</p>",
      "bullets": [
       "Get baseline vital signs, lung sounds, and weight before you start.",
       "Watch closely in the first minutes for anaphylaxis.",
@@ -1445,7 +1452,8 @@
       "<b>Third spacing:</b> fluid trapped where circulation cannot use it.",
       "<b>Ascites:</b> fluid in the abdomen.",
       "<b>Low blood pressure:</b> less fluid stays in the vessels.",
-      "<b>Slow wound healing:</b> swollen tissue and low protein slow repair."
+      "<b>Slow wound healing:</b> swollen tissue and low protein slow repair.",
+      "<b>Read these labs with care:</b> infection, inflammation, and liver disease also lower albumin and prealbumin. Current guidance does not use either one alone to judge nutrition. Look at intake, weight, and muscle too."
      ],
      "table": {
       "caption": "Normal lab values",

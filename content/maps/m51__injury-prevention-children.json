@@ -1,0 +1,90 @@
+{
+ "center": "Child safety from birth to teens",
+ "note": "Injury takes more children’s lives than illness. Remove the danger; do not rely on warnings.",
+ "branches": [
+  {
+   "title": "Risks change with age",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Infant: suffocation, falls",
+    "Toddler: drowning, poison, burns",
+    "School age: cars, bikes",
+    "Teen: crashes, guns, suicide, drugs"
+   ]
+  },
+  {
+   "title": "Safe start",
+   "link": "is built by",
+   "kind": "action",
+   "points": [
+    "Before pregnancy: folic acid, medicine review",
+    "Baby sleeps on back, alone, in a bare crib",
+    "Stop swaddling when rolling starts",
+    "Heel stick at 24 to 48 hours old"
+   ]
+  },
+  {
+   "title": "Car seats",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Rear-facing until the seat’s limit",
+    "Then harness, then booster to 4 ft 9 in",
+    "Back seat until 13",
+    "No puffy coat under the straps"
+   ]
+  },
+  {
+   "title": "Block home dangers",
+   "link": "is protected at home by",
+   "kind": "action",
+   "points": [
+    "Fence pool on four sides; stay within reach",
+    "Lock medicines; Poison Help 1-800-222-1222",
+    "Water heater 120°F or lower",
+    "Guns unloaded, locked, ammunition apart"
+   ]
+  },
+  {
+   "title": "Teach teens",
+   "link": "is guided by",
+   "kind": "teach",
+   "points": [
+    "Talk with the teen alone",
+    "Ask directly about suicide",
+    "Seat belt, no phone, no alcohol",
+    "Concussion signs: out of play that day"
+   ]
+  },
+  {
+   "title": "Get help now",
+   "link": "needs urgent care for",
+   "kind": "danger",
+   "points": [
+    "Young infant: rectal 100.4°F or higher",
+    "Swallowed button battery, even if well",
+    "Child alone in a hot car: call 911",
+    "Head injury: harder to wake"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Match the barrier to the age"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Hidden suicide risk needs direct questions"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Fever may be a baby’s only sign"
+  }
+ ],
+ "nclex": "Choose the step that removes the hazard now: a fence, lock, bare crib, or car seat beats “be careful.”"
+}

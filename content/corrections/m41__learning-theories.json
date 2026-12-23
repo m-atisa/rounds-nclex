@@ -1,0 +1,346 @@
+[
+ {
+  "lesson": "m41/learning-theories",
+  "find": "Your course says adult learners differ from child learners. Adults:",
+  "replace": "Your course says adult learners differ from child learners. The bullets below list how.",
+  "why": "lead-in was cut off from its bullets"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "find": "Linguistic. Musical/rhythmic. Spatial. Body/kinesthetic/movement. Personal. Symbols as intellectual strengths. Naturalist.",
+  "replace": "Linguistic. Logical-mathematical (working with symbols). Musical/rhythmic. Spatial. Body/kinesthetic/movement. Personal: understanding others, and understanding yourself. Naturalist.",
+  "why": "row said eight dimensions but listed seven unclear ones"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "Nurses as teachers and learners",
+   "field": "bullets",
+   "value": "<b>A client asks something you are not sure of:</b> say you want to be accurate, check with the pharmacist or provider, and come back with the answer."
+  },
+  "why": "x1-005 not taught"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "Nurses as teachers and learners",
+   "field": "bullets",
+   "value": "<b>Teaching and checking learning are RN work.</b> A UAP can play a video, but the nurse must watch the client do the skill."
+  },
+  "why": "x1-011 not taught"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "How do adults learn best?",
+   "field": "bullets",
+   "value": "<b>Past experience may not fit new equipment.</b> Respect it, then explain why the new step matters. Example: priming a pen removes air, so the full dose is given."
+  },
+  "why": "x1-016 not taught"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "What do the other learning theories say?",
+   "field": "bullets",
+   "value": "<b>Social learning example:</b> a trained peer who lives well with the same condition shows the skill and shows that normal life is possible."
+  },
+  "why": "x1-002, final-114"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "What do the other learning theories say?",
+   "field": "bullets",
+   "value": "<b>Constructivist example:</b> give a real problem, such as chest tightness at work, and ask how the client would use the plan."
+  },
+  "why": "x1-009"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "What do the other learning theories say?",
+   "field": "bullets",
+   "value": "<b>After a return demonstration:</b> name what was done right, coach the one missed step now, and watch again. Do not embarrass a learner in front of a group."
+  },
+  "why": "x1-019, x1-023"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "What are the three learning domains?",
+   "field": "bullets",
+   "value": "<b>Using it beats reciting it.</b> “If I get shaky at work, I’ll check my sugar and drink juice” is stronger cognitive evidence than a list of signs."
+  },
+  "why": "x1-015 not taught"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "What are the three learning domains?",
+   "field": "bullets",
+   "value": "<b>An affective goal is met</b> when the client does the behavior for a personal reason, such as daily weights to keep gardening."
+  },
+  "why": "x1-007 not taught"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "How do I build a teaching sequence?",
+   "field": "bullets",
+   "value": "<b>Short on time or overwhelmed client:</b> teach the life-saving action first. After anaphylaxis, that is when and how to use the autoinjector, then call 911."
+  },
+  "why": "x1-018 not taught"
+ },
+ {
+  "lesson": "m41/learning-theories",
+  "append": {
+   "section": "How do I build a teaching sequence?",
+   "field": "bullets",
+   "value": "<b>Physical safety comes before teaching.</b> If a client coughs with each bite, stop the meal and assess breathing. Reteach later."
+  },
+  "why": "x1-014 not taught"
+ },
+ {
+  "id": "m41-u6-021",
+  "set": {
+   "guide": [
+    "learning-theories|Common traps",
+    "learning-theories|What are teaching and learning?"
+   ],
+   "hl": [
+    "“Brochure given” is teaching. “Client demonstrated correctly” is learning.",
+    "A signed education form does not prove learning either."
+   ]
+  },
+  "why": "HL was an unrelated example"
+ },
+ {
+  "id": "m41-x1-005",
+  "set": {
+   "guide": [
+    "learning-theories|Nurses as teachers and learners"
+   ],
+   "hl": [
+    "say you want to be accurate, check with the pharmacist or provider, and come back with the answer.",
+    "Do not improvise."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-011",
+  "set": {
+   "guide": [
+    "learning-theories|Nurses as teachers and learners"
+   ],
+   "hl": [
+    "A UAP can play a video, but the nurse must watch the client do the skill."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-016",
+  "set": {
+   "guide": [
+    "learning-theories|How do adults learn best?"
+   ],
+   "hl": [
+    "Past experience may not fit new equipment.",
+    "Respect it, then explain why the new step matters."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-002",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "a trained peer who lives well with the same condition shows the skill and shows that normal life is possible."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-114",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "It focuses on imitation and modeling.",
+    "a trained peer who lives well with the same condition shows the skill"
+   ]
+  },
+  "why": "HL had general lines"
+ },
+ {
+  "id": "m41-x1-009",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "give a real problem, such as chest tightness at work, and ask how the client would use the plan."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-019",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "name what was done right, coach the one missed step now, and watch again."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-023",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
+    "Do not embarrass a learner in front of a group."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-006",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
+    "General praise like “Great job!” gives nothing specific to repeat.",
+    "coach the one missed step now"
+   ]
+  },
+  "why": "HL had general lines"
+ },
+ {
+  "id": "m41-x1-010",
+  "set": {
+   "guide": [
+    "learning-theories|What do the other learning theories say?",
+    "learning-theories|How do I build a teaching sequence?"
+   ],
+   "hl": [
+    "Give praise or encouragement with each attempt or at each phase.",
+    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
+    "Acknowledge the learner’s prior learning experiences and build on them.",
+    "Present information from simple to complex."
+   ]
+  },
+  "why": "HL had general lines"
+ },
+ {
+  "id": "m41-x1-015",
+  "set": {
+   "guide": [
+    "learning-theories|What are the three learning domains?"
+   ],
+   "hl": [
+    "Using it beats reciting it.",
+    "“If I get shaky at work, I’ll check my sugar and drink juice”"
+   ]
+  },
+  "why": "GUIDE opened the teaching sequence"
+ },
+ {
+  "id": "m41-x1-007",
+  "set": {
+   "guide": [
+    "learning-theories|What are the three learning domains?"
+   ],
+   "hl": [
+    "when the client does the behavior for a personal reason, such as daily weights to keep gardening."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-018",
+  "set": {
+   "guide": [
+    "learning-theories|How do I build a teaching sequence?"
+   ],
+   "hl": [
+    "teach the life-saving action first.",
+    "when and how to use the autoinjector, then call 911."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m41-x1-014",
+  "set": {
+   "guide": [
+    "learning-theories|How do I build a teaching sequence?"
+   ],
+   "hl": [
+    "If a client coughs with each bite, stop the meal and assess breathing. Reteach later."
+   ]
+  },
+  "why": "GUIDE pointed to reteaching, which is the wrong first action"
+ },
+ {
+  "id": "m41-x1-013",
+  "set": {
+   "guide": [
+    "learning-theories|Do intelligence types and learning styles matter?"
+   ],
+   "hl": [
+    "But do not assume everyone learns the way you do.",
+    "Match methods to the task, too, and check the results."
+   ]
+  },
+  "why": "deciding line missing from HL"
+ },
+ {
+  "id": "m41-x1-008",
+  "set": {
+   "guide": [
+    "learning-theories|Common traps",
+    "learning-theories|What do the other learning theories say?"
+   ],
+   "hl": [
+    "Seeing a demonstration or video is not the same as doing it.",
+    "Watching alone is not enough when the client must do a skill alone."
+   ]
+  },
+  "why": "trim"
+ },
+ {
+  "id": "m41-x1-002",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "match one theory to one action"
+ },
+ {
+  "id": "m41-x1-009",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "match one theory to one action"
+ },
+ {
+  "id": "m41-u6-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "sorting six objectives is application, like u6-003 and x1-003"
+ }
+]

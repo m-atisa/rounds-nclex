@@ -1,0 +1,196 @@
+[
+  {
+    "lesson": "m51/safety-systems",
+    "append": {
+      "section": "Latex and chemical safety",
+      "field": "bullets",
+      "value": "<b>Surgery with a latex allergy:</b> ask for the first case of the day, when the least latex is in the air."
+    },
+    "why": "m51-ss-005 tests this."
+  },
+  {
+    "lesson": "m51/safety-systems",
+    "append": {
+      "section": "SBAR, handoffs, and read-back",
+      "field": "bullets",
+      "value": "<b>Getting worse after your first steps?</b> Stay with the client and call the rapid response team. Do not wait for a callback."
+    },
+    "why": "m51-ss-036 tests this; the lesson did not teach it."
+  },
+  {
+    "lesson": "m51/safety-systems",
+    "append": {
+      "section": "Joint Commission goals: NPSGs become NPGs",
+      "field": "bullets",
+      "value": "<b>An alarm sounds:</b> check the client first, every time. Then fix the cause, such as a loose probe. Do not silence it or change limits on your own."
+    },
+    "why": "m51-ss-030 tests this."
+  },
+  {
+    "id": "m51-ss-006",
+    "set": {
+      "guide": [
+        "nurse-safety|Hazardous drugs, chemicals, and latex",
+        "safety-systems|Latex and chemical safety"
+      ],
+      "hl": [
+        "flush eyes for at least 15 minutes. Then report.",
+        "Each hazardous chemical has a Safety Data Sheet (SDS) with hazards, PPE, and first aid."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-005",
+    "set": {
+      "guide": [
+        "safety-systems|Latex and chemical safety"
+      ],
+      "hl": [
+        "Flag the allergy on the chart and ID band, per policy.",
+        "Use latex-free, powder-free gloves and supplies.",
+        "Tell the surgical, lab, and imaging teams before any procedure.",
+        "Keep anaphylaxis drugs and airway equipment ready.",
+        "ask for the first case of the day"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-010",
+    "set": {
+      "guide": [
+        "safety-systems|Preventing falls, and responding to one",
+        "safety-systems|Worked case: Mrs. Hale wants to walk alone"
+      ],
+      "hl": [
+        "Teach: “Call, don’t fall,” and explain the specific risk.",
+        "no falls, she calls for help"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-012",
+    "set": {
+      "guide": [
+        "safety-systems|Restraints: the last resort"
+      ],
+      "hl": [
+        "tie a quick-release knot to the bed frame, not the rail.",
+        "Monitor circulation, skin, and breathing often per policy.",
+        "Release at least every 2 hours for movement, toileting, and fluids.",
+        "Document the reason, alternatives tried, checks, and response."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-011",
+    "set": {
+      "guide": [
+        "safety-systems|Restraints: the last resort"
+      ],
+      "hl": [
+        "Treat the cause, such as pain, a full bladder, hypoxia, or delirium.",
+        "hide IV lines, or involve family."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-024",
+    "set": {
+      "guide": [
+        "safety-systems|Speaking up and reporting errors"
+      ],
+      "hl": [
+        "assess the client and notify the provider.",
+        "Be honest, follow the disclosure policy, and file an incident report."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-030",
+    "set": {
+      "guide": [
+        "safety-systems|Joint Commission goals: NPSGs become NPGs"
+      ],
+      "hl": [
+        "check the client first, every time. Then fix the cause, such as a loose probe."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-031",
+    "set": {
+      "guide": [
+        "safety-foundations|Assessment step 1: interview and observation",
+        "safety-systems|Joint Commission goals: NPSGs become NPGs"
+      ],
+      "hl": [
+        "Take any yes seriously right away. Stay with the client",
+        "remove risky objects; 1:1 watch if high risk"
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-036",
+    "set": {
+      "guide": [
+        "safety-systems|SBAR, handoffs, and read-back"
+      ],
+      "hl": [
+        "Stay with the client and call the rapid response team. Do not wait for a callback."
+      ]
+    },
+    "why": "Guide opened a different case and never taught the answer."
+  },
+  {
+    "id": "m51-ss-018",
+    "set": {
+      "guide": [
+        "safety-systems|Fire and oxygen safety: RACE and PASS"
+      ],
+      "hl": [
+        "Use water-based, not petroleum, lip and skin products.",
+        "no smoking, candles, or flames.",
+        "Teach the client not to change the flow without an order",
+        "keep smoke alarms working."
+      ]
+    },
+    "why": "Highlight missed the deciding line."
+  },
+  {
+    "id": "m51-ss-040",
+    "set": {
+      "difficulty": 2,
+      "stem": "A client has full-thickness (third-degree) burns over more than half of the body. Which nursing actions promote the client’s safety and comfort during care? Select all that apply."
+    },
+    "why": "Current burn term added; one taught list."
+  },
+  {
+    "id": "m51-ss-004",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught rule."
+  },
+  {
+    "id": "m51-ss-013",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught rule."
+  },
+  {
+    "id": "m51-ss-029",
+    "set": {
+      "difficulty": 2
+    },
+    "why": "Applies one taught rule."
+  }
+]

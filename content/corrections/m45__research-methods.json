@@ -1,0 +1,375 @@
+[
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Client before protocol:</b> a participant with a bad reaction gets normal emergency care first. Airway, low glucose, or bleeding comes before any study sample or form.",
+   "section": "Belmont principles and privacy"
+  },
+  "why": "m45-pro-021, m45-x1-032 and -038 key this; it sat only in the tips."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Then</b> hold the study drug, call the provider and research team, and document.",
+   "section": "Belmont principles and privacy"
+  },
+  "why": "m45-pro-021 tests these steps."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Upset during an interview?</b> Pause it and support the person. Data can wait.",
+   "section": "Belmont principles and privacy"
+  },
+  "why": "m45-x1-041 keys this."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Privacy breach?</b> Stop it first: secure the papers or end the hallway talk. Then report it per policy.",
+   "section": "Belmont principles and privacy"
+  },
+  "why": "m45-pro-026 and m45-x1-036 key this; only in a self-check."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Not ready to sign:</b> drowsy from opioids, confused, or sure the drug will cure them. Consent waits, and a spouse does not sign for a client who will soon be alert.",
+   "section": "Research consent: what does the nurse do?"
+  },
+  "why": "m45-x1-035 and -039 key this."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Study dose or sample before consent and IRB approval?</b> Decline or hold it, then notify the investigator.",
+   "section": "Research consent: what does the nurse do?"
+  },
+  "why": "m45-x1-042 and -043 key this."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>A participant says no or pulls away?</b> Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
+   "section": "Who can be in a study?"
+  },
+  "why": "m45-x1-034, m45-pro-029 key this."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Pressure on a prisoner to join?</b> Report it to the IRB. Prisoners who understand a study still consent for themselves.",
+   "section": "Who can be in a study?"
+  },
+  "why": "m45-x1-033 and -061 key this."
+ },
+ {
+  "id": "m45-pro-021",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "a participant with a bad reaction gets normal emergency care first.",
+    "hold the study drug, call the provider and research team, and document."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-032",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "a participant with a bad reaction gets normal emergency care first."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-038",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Airway, low glucose, or bleeding comes before any study sample or form."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-041",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Pause it and support the person. Data can wait."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-026",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Stop it first: secure the papers or end the hallway talk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-036",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Stop it first: secure the papers or end the hallway talk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-046",
+  "set": {
+   "guide": [
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "Continuing a study drug after a serious adverse effect",
+    "Protection from physical injury"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-035",
+  "set": {
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "drowsy from opioids",
+    "Consent waits, and a spouse does not sign for a client who will soon be alert."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-039",
+  "set": {
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "sure the drug will cure them.",
+    "If understanding is weak, hold study procedures and ask the investigator to re-explain."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-042",
+  "set": {
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "Consent is usually written and comes before the study starts.",
+    "Study dose or sample before consent and IRB approval?"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-043",
+  "set": {
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "No study with human participants should start without IRB approval.",
+    "Decline or hold it, then notify the investigator."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-053",
+  "set": {
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "A participant may ask questions or withdraw at any time.",
+    "The principal investigator or trained research staff explain the study"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-034",
+  "set": {
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Stop the research-only step, even if a parent or daughter signed."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-029",
+  "set": {
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
+    "Children (need parent permission"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-033",
+  "set": {
+   "guide": [
+    "research-methods|Who can be in a study?",
+    "research-methods|Research consent: what does the nurse do?"
+   ],
+   "hl": [
+    "Report it to the IRB.",
+    "Prisoners (restricted liberty makes pressure easy)"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-061",
+  "set": {
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Cognitively impaired people (need a legal representative’s permission",
+    "Prisoners who understand a study still consent for themselves."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-019",
+  "set": {
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Children (need parent permission",
+    "Prisoners (restricted liberty",
+    "Educationally disadvantaged people",
+    "Cognitively impaired people"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-037",
+  "set": {
+   "guide": [
+    "research-methods|Worked case: a child says no",
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Assess her mouth and pain first.",
+    "Hold the research swab."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-040",
+  "set": {
+   "guide": [
+    "research-methods|Research consent: what does the nurse do?",
+    "research-methods|Belmont principles and privacy"
+   ],
+   "hl": [
+    "There is no penalty, and usual care continues.",
+    "Telling a client their care will suffer if they leave the study"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-x1-047",
+  "set": {
+   "guide": [
+    "research-methods|Who can be in a study?"
+   ],
+   "hl": [
+    "Exclusion criteria rule people out",
+    "they fit the inclusion criteria"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m45-pro-025",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Rule and example taught directly."
+ },
+ {
+  "id": "m45-pro-029",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ },
+ {
+  "id": "m45-x1-042",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught rule: consent before the study."
+ },
+ {
+  "id": "m45-x1-046",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches the taught violation example."
+ },
+ {
+  "id": "m45-x1-058",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches the taught violation examples."
+ },
+ {
+  "id": "m45-x1-061",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one taught rule."
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "lesson": "m6/fe-fluid-movement",
+  "find": "Protect that arm from pressure and injury.",
+  "replace": "Protect that arm: no BP cuffs or needle sticks.",
+  "why": "x1-038 key"
+ },
+ {
+  "lesson": "m6/fe-fluid-movement",
+  "append": {
+   "section": "Why does edema form?",
+   "field": "bullets",
+   "value": "<b>Ankle swelling from standing or pregnancy:</b> raise the legs, move the ankles often, and rest on the left side in pregnancy. Do not cross the legs or wear tight bands."
+  },
+  "why": "x1-058 tests this; only leg raising was taught"
+ },
+ {
+  "lesson": "m6/fe-fluid-movement",
+  "find": "A dilute fluid would make the red cells swell and burst.",
+  "replace": "A dilute fluid would make the red cells swell and burst. If the tubing was primed with anything else, replace it first.",
+  "why": "x1-033 action"
+ },
+ {
+  "lesson": "m6/fe-fluid-movement",
+  "find": "Sodium adds the most to it.",
+  "replace": "Sodium adds the most to it. A hypertonic fluid can be ordered on purpose to pull water out of swollen brain cells.",
+  "why": "x1-045 use of hypertonic fluid"
+ },
+ {
+  "lesson": "m6/fe-fluid-movement",
+  "find": "This can happen with infant formula mixed with extra water.",
+  "replace": "This can happen with infant formula mixed with extra water, so mix it exactly as the label says.",
+  "why": "x1-040 teaching"
+ },
+ {
+  "id": "m6q-014",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|Why does edema form?",
+    "fe-fluid-movement|How does filtration push fluid out?"
+   ],
+   "hl": [
+    "Pressure goes up: more push forces more fluid into the tissues."
+   ]
+  },
+  "why": "edema cause is in part 2"
+ },
+ {
+  "id": "m6q-016",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ],
+   "hl": [
+    "Cutting sodium is how you cut retained fluid.",
+    "water follows sodium"
+   ]
+  },
+  "why": "this lesson teaches the link directly"
+ },
+ {
+  "id": "m6q-019",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?",
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ],
+   "hl": [
+    "Too much plain water dilutes the ECF and swells cells.",
+    "Water moves INTO cells"
+   ]
+  },
+  "why": "deciding lines"
+ },
+ {
+  "id": "m6-x1-032",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|Why does edema form?",
+    "fe-fluid-movement|How does filtration push fluid out?"
+   ],
+   "hl": [
+    "If fluid builds up in the lungs, breathing becomes the priority."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-033",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?"
+   ],
+   "hl": [
+    "Only 0.9% sodium chloride is hung with a blood transfusion.",
+    "If the tubing was primed with anything else, replace it first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m6-x1-045",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?"
+   ],
+   "hl": [
+    "A hypertonic fluid can be ordered on purpose to pull water out of swollen brain cells.",
+    "Water moves OUT of cells"
+   ]
+  },
+  "why": "GUIDE opened the traps table"
+ },
+ {
+  "id": "m6-x1-058",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|Why does edema form?"
+   ],
+   "hl": [
+    "raise the legs, move the ankles often, and rest on the left side in pregnancy. Do not cross the legs or wear tight bands."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "nur111-final-172",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?",
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ],
+   "hl": [
+    "Hypertonic (more concentrated)",
+    "Water moves OUT of cells"
+   ]
+  },
+  "why": "tonicity table answers it"
+ },
+ {
+  "id": "nur111-final-228",
+  "set": {
+   "guide": [
+    "fe-fluid-movement|Why does edema form?",
+    "fe-fluid-movement|How does filtration push fluid out?"
+   ],
+   "hl": [
+    "Albumin goes down: a weak “magnet” cannot pull fluid back into vessels."
+   ]
+  },
+  "why": "deciding line"
+ }
+]

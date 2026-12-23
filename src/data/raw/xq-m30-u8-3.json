@@ -69,7 +69,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "spiritual-care|Assessment: screen first, then HOPE, FICA, SPIRIT",
+    "spiritual-care|Hospital resources: chaplains and spiritual care"
+   ],
+   "hl": [
+    "If a client cannot leave the room, bring the practice to them.",
+    "Teach visiting clergy to wear the gown and gloves the room requires.",
+    "Arranging private time for prayer and meditation."
+   ]
   },
   {
    "id": "m30-sc-003",
@@ -102,7 +111,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-care|Diagnosis and planning: client-centered spiritual outcomes",
+    "spiritual-care|Spirituality links to six other concepts"
+   ],
+   "hl": [
+    "Receive meals that follow religious dietary rules and the prescribed diet.",
+    "Work with the dietitian on restrictions and safe fasting"
+   ]
   },
   {
    "id": "m30-sc-004",
@@ -164,9 +181,18 @@
    ],
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-care|Legal issues: rights, refusals, and advocacy",
+    "religious-practices|Christian Science and Jehovah’s Witnesses: refusing treatment"
+   ],
+   "hl": [
+    "If a relative asks what a client has decided, say that question is for the client.",
+    "Share nothing without the client’s permission.",
+    "Ask the client in private which products and procedures they accept."
+   ]
   },
   {
    "id": "m30-sc-006",
@@ -202,7 +228,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -439,7 +465,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-care|Critical incident stress management for staff"
+   ],
+   "hl": [
+    "If a coworker is too shaken to focus, have another nurse cover the clients first.",
+    "Then connect the coworker with peer support, practical help, and check-ins over the next weeks."
+   ]
   },
   {
    "id": "m30-sc-014",
@@ -479,8 +512,18 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "spiritual-care|Critical incident stress management for staff"
+   ],
+   "hl": [
+    "The World Health Organization advises against psychological debriefing to prevent PTSD.",
+    "Taking part should be voluntary.",
+    "Then connect the coworker with peer support, practical help, and check-ins over the next weeks.",
+    "Ongoing distress after a few weeks needs a referral to a mental health professional.",
+    "Expect strong reactions."
+   ]
   },
   {
    "id": "m30-sc-015",
@@ -850,7 +893,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-care|Assessment in practice: preferences and spiritual decline",
+    "spiritual-care|Legal issues: rights, refusals, and advocacy"
+   ],
+   "hl": [
+    "tell the provider early.",
+    "plan blood-free options the client accepts, such as fluids and volume expanders."
+   ]
   },
   {
    "id": "m30-sc-026",
@@ -985,9 +1036,15 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-care|Diagnosis and planning: client-centered spiritual outcomes"
+   ],
+   "hl": [
+    "Impaired religiosity means illness or the setting blocks a religious practice, even when faith is still strong."
+   ]
   },
   {
    "id": "m30-sc-030",
@@ -1053,7 +1110,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "spiritual-care|Implementation: presence, listening, and religious support"
+   ],
+   "hl": [
+    "Be present, listen, respect privacy, offer choices, and help the client keep their own practices without imposing your beliefs.",
+    "Listen attentively."
+   ]
   },
   {
    "id": "m30-sc-032",
@@ -1383,7 +1447,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },

@@ -1,0 +1,138 @@
+[
+ {
+  "lesson": "m44/patient-rights",
+  "find": "names an agent to decide.",
+  "replace": "names an agent to decide. The agent acts only when the client cannot decide.",
+  "why": "m44-pr-009 and 010 turn on this."
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "Emancipated minors may consent.",
+  "replace": "Emancipated minors may consent, such as those who are married, in the military, or freed by a court.",
+  "why": "m44-pr-027 needs the meaning."
+ },
+ {
+  "id": "m44-pr-006",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pr-011",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pr-019",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pr-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pr-030",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One- or two-step application, not analysis or prioritizing among close options."
+ },
+ {
+  "id": "m44-pr-009",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "patient-rights|Advance directives and the PSDA",
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "The agent acts only when the client cannot decide."
+   ]
+  },
+  "why": "One-rule item; highlight now gives the rule."
+ },
+ {
+  "id": "m44-pr-010",
+  "set": {
+   "guide": [
+    "patient-rights|Advance directives and the PSDA"
+   ],
+   "hl": [
+    "names an agent to decide. The agent acts only when the client cannot decide."
+   ]
+  },
+  "why": "Adds when the agent acts."
+ },
+ {
+  "id": "m44-pr-007",
+  "set": {
+   "guide": [
+    "patient-rights|Advance directives and the PSDA"
+   ],
+   "hl": [
+    "Never refuse care or treat a client differently based on whether they have one."
+   ]
+  },
+  "why": "Points to the rule."
+ },
+ {
+  "id": "m44-pr-015",
+  "set": {
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "If a caller asks about a person, do not confirm or deny."
+   ]
+  },
+  "why": "Opened the consent section."
+ },
+ {
+  "id": "m44-pr-025",
+  "set": {
+   "guide": [
+    "patient-rights|Children and teens: family and privacy",
+    "ethical-dilemmas|Teens and pregnant clients: whose rights?"
+   ],
+   "hl": [
+    "Promise only the privacy you can keep.",
+    "Abuse, or a risk of suicide or of harming others, must be shared."
+   ]
+  },
+  "why": "Points to the safety limit."
+ },
+ {
+  "id": "m44-pr-037",
+  "set": {
+   "guide": [
+    "patient-rights|Informed consent: the right to decide"
+   ],
+   "hl": [
+    "First check that the client understands and is not sedated or pressured. If not, stop and call the provider."
+   ]
+  },
+  "why": "Points to sedation."
+ },
+ {
+  "id": "m44-pr-041",
+  "set": {
+   "guide": [
+    "patient-rights|Informed consent: the right to decide"
+   ],
+   "hl": [
+    "The client can explain it back in their own words",
+    "Purpose, risks, benefits, alternatives, and who will do it"
+   ]
+  },
+  "why": "Points to understanding."
+ }
+]

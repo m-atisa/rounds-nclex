@@ -875,7 +875,14 @@
    "takeaway": "Cardinal signs AT the injury are expected; pale, cool, numb toes BELOW it mean remove the wrap/ice and reassess now.",
    "hintContent": "Link what swelling does inside a tight space to the safety rules for cold packs and compression wraps.",
    "hintStrategy": "Decide which findings are expected and which are not, then pick the action that removes the cause of the unexpected finding right away.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "classic-signs|What do I check below the injury?"
+   ],
+   "hl": [
+    "Loosen the wrap. Keep the limb at about heart level, not raised above it.",
+    "Recheck and notify the provider at once."
+   ]
   },
   {
    "id": "m10-003",
@@ -918,7 +925,7 @@
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "alsoTests": [
@@ -942,7 +949,15 @@
    "takeaway": "Thick, colored, foul drainage = purulent = report, even when the temperature and WBC are normal.",
    "hintContent": "Combine the exudate types from Stage 2 with what the assessment lesson says about temperature and local wound signs.",
    "hintStrategy": "Name the drainage type from its color and consistency first, then decide whether normal systemic values change what the nurse should do.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "stages|How do I read drainage trends?",
+    "stages|Stage 2: What is exudate?"
+   ],
+   "hl": [
+    "An infected wound can have a normal temperature and WBC. Local signs matter on their own.",
+    "thick, yellow-green, foul drainage (likely infection)."
+   ]
   },
   {
    "id": "m10-005",
@@ -1073,7 +1088,15 @@
    "takeaway": "Anaphylaxis during an infusion: stop the drug first, then call for help and give epinephrine.",
    "hintContent": "Connect the findings to body-wide mediator release and recall the order of emergency actions for anaphylaxis.",
    "hintStrategy": "Ask what is still feeding the reaction right now and which action ends it immediately.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|What does the nurse do first?",
+    "anaphylaxis|How do you recognize anaphylaxis?"
+   ],
+   "hl": [
+    "Remove the trigger. If a drug is infusing, stop it now.",
+    "Call for help (rapid response team). Stay with the client."
+   ]
   },
   {
    "id": "m10-009",
@@ -1082,7 +1105,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -1140,7 +1163,15 @@
    "takeaway": "Hypotension after epinephrine: flat with legs up first, then fluids, and repeat epinephrine at 5–15 minutes if needed.",
    "hintContent": "Relate the persistent low BP to what vasodilation and capillary leak do to blood volume, and recall when a repeat epinephrine dose is due.",
    "hintStrategy": "Decide which problem is still active (airway or circulation), then compare how quickly each option can help that problem right now.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|How do you know epinephrine is working?",
+    "anaphylaxis|What does the nurse do first?"
+   ],
+   "hl": [
+    "The airway improved, but circulation is still poor. Keep the client flat with legs raised.",
+    "expect a repeat dose in 5–15 minutes."
+   ]
   },
   {
    "id": "m10-011",
@@ -1149,7 +1180,7 @@
    "clientNeed": "Health Promotion and Maintenance",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "alsoTests": [
@@ -1173,7 +1204,15 @@
    "takeaway": "After anaphylaxis: avoid the trigger, carry two auto-injectors at room temperature, use epinephrine first, and call 911 after every use.",
    "hintContent": "Combine what sensitization means for the next exposure with trigger avoidance and the rules for carrying and using epinephrine.",
    "hintStrategy": "Test each statement against storage, first-line drug, and follow-up rules; a statement that sounds sensible can still contain one unsafe detail.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "anaphylaxis|What should the client learn before discharge?"
+   ],
+   "hl": [
+    "After a sting reaction, wear closed shoes outdoors and keep drinks covered at picnics.",
+    "Keep them on your body at room temperature, not in a hot car.",
+    "call 911, even if you feel better, because symptoms can return."
+   ]
   },
   {
    "id": "m10-012",
@@ -1215,7 +1254,7 @@
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "alsoTests": [
@@ -1340,7 +1379,15 @@
    "takeaway": "Systemic beats local; unstable beats stable and chronic.",
    "hintContent": "Apply the systemic cutoffs (T, HR, RR, WBC) and sort each client as local, chronic-stable, or systemic.",
    "hintStrategy": "Compare every client's numbers with the cutoffs, then pick the one whose inflammation is spreading.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|How the NCLEX tests this",
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Systemic beats local. Unstable beats stable and chronic.",
+    "Systemic signs mean the whole body is reacting: T above 38.5 °C or below 36 °C, HR above 90, RR above 20, WBC above 12,000."
+   ]
   },
   {
    "id": "m10-016",
@@ -1349,7 +1396,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "alsoTests": [
@@ -1382,7 +1429,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "alsoTests": [],
@@ -1404,7 +1451,15 @@
    "takeaway": "Black stools + fatigue on an NSAID → hold the drug and notify the provider.",
    "hintContent": "Link the protective role of prostaglandins in the stomach to the adverse effect this client describes.",
    "hintStrategy": "Decide whether the finding is expected or dangerous, then choose the action that stops the harm.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "pharmacology|Common traps: look-alikes to tell apart",
+    "pharmacology|What are the risks of NSAIDs?"
+   ],
+   "hl": [
+    "Black, sticky stools on an NSAID mean a GI bleed. Hold and report.",
+    "Irritation, ulcers, bleeding: black tarry stools, coffee-ground vomit, fatigue, dizziness"
+   ]
   },
   {
    "id": "m10-018",
@@ -1572,7 +1627,7 @@
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "type": "mcq",
    "priority": false,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "alsoTests": [],
@@ -1594,7 +1649,14 @@
    "takeaway": "UAP can elevate; the RN assesses, marks the redness border, teaches, and evaluates.",
    "hintContent": "Relate the assessment techniques used for local inflammation to the tasks that require RN judgment.",
    "hintStrategy": "Delegate only the task that is routine and needs no assessment, teaching, or evaluation.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "nursing-interventions|What do you teach and delegate?"
+   ],
+   "hl": [
+    "apply a prescribed ice pack, elevate and reposition a limb, measure vital signs, and report findings.",
+    "RN only: assessment, teaching, and evaluation."
+   ]
   },
   {
    "id": "m10-024",
@@ -1637,7 +1699,7 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "alsoTests": [
@@ -1661,7 +1723,14 @@
    "takeaway": "Child + allergen + hoarse cry or stridor = airway emergency; give epinephrine now.",
    "hintContent": "Combine the airway signs of anaphylaxis with how a young child's airway anatomy changes the risk.",
    "hintStrategy": "Use the ABCs: identify which problem will kill the child first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "lifespan|Why are children's airways at higher risk?"
+   ],
+   "hl": [
+    "A little swelling can close a child’s small airway, so a hoarse cry or stridor is an emergency.",
+    "large tongue and a narrow trachea"
+   ]
   },
   {
    "id": "m10-026",
@@ -1694,9 +1763,9 @@
     "Correct. Mediator-driven vasodilation brings more blood to the site, producing redness (rubor).",
     "Correct. Leaky capillaries and higher hydrostatic pressure push fluid and protein into the tissue, producing swelling (tumor).",
     "Correct. Bradykinin stimulates pain nerves and prostaglandins sensitize them; pressure from swelling adds to pain (dolor).",
-    "Cyanosis is not a cardinal sign. Blue toes below an inflamed joint suggest impaired circulation, an emergency, and vasodilation would not cause it.",
+    "Incorrect. Cyanosis is not a cardinal sign. Blue toes below an inflamed joint suggest impaired circulation, an emergency, and vasodilation would not cause it.",
     "Correct. Loss of function (functio laesa) results from pain and swelling limiting movement.",
-    "Warmth (calor) is a cardinal sign, but it comes from increased warm blood flow (vasodilation), not heat produced by neutrophils."
+    "Incorrect. Warmth (calor) is a cardinal sign, but it comes from increased warm blood flow (vasodilation), not heat produced by neutrophils."
    ],
    "rationale": "The five cardinal signs each have a mechanism: redness and heat from vasodilation, swelling from increased permeability, pain from bradykinin and prostaglandins plus pressure, and loss of function from pain and swelling. Cyanosis is not a sign of inflammation, and warmth is caused by blood flow rather than WBC activity.",
    "takeaway": "Redness/heat = vasodilation; swelling = permeability; pain = bradykinin/prostaglandins; loss of function = pain + swelling.",
@@ -1734,9 +1803,9 @@
     "Correct. Capillary leak swells the larynx, causing hoarseness and throat tightness, an airway emergency.",
     "Correct. Histamine released from mast cells causes hives, itching, and flushing.",
     "Correct. Widespread vasodilation and fluid leak drop the BP, and the heart speeds up to compensate.",
-    "High BP with a slow heart rate is the opposite of what widespread vasodilation produces.",
+    "Incorrect. High BP with a slow heart rate is the opposite of what widespread vasodilation produces.",
     "Correct. Mediators such as histamine and leukotrienes tighten airway smooth muscle, causing wheezing and hypoxemia.",
-    "Fluid leaking out of vessels and low BP reduce kidney perfusion; urine output would fall, not rise."
+    "Incorrect. Fluid leaking out of vessels and low BP reduce kidney perfusion; urine output would fall, not rise."
    ],
    "rationale": "Anaphylaxis is the same set of inflammatory mediators released everywhere at once. Vasodilation and capillary leak cause hypotension, tachycardia, and airway swelling; bronchoconstriction causes wheezing; histamine causes hives and flushing. Two or more systems involved right after a new drug is enough to act.",
    "takeaway": "Anaphylaxis signs = mediator effects everywhere: airway swelling, wheeze, low BP with fast HR, hives.",
@@ -1772,10 +1841,10 @@
    "optionRationales": [
     "Correct. A temperature above 38.5 °C is a systemic sign.",
     "Correct. A heart rate above 90 is a systemic sign.",
-    "Crackles over the affected lobe are a local finding at the site of lung inflammation.",
+    "Incorrect. Crackles over the affected lobe are a local finding at the site of lung inflammation.",
     "Correct. The total WBC is just under 12,000/mm³, but increased bands (normal about 0–5%) also meet the systemic criterion; always check the differential.",
-    "A respiratory rate of exactly 20 does not exceed the cutoff of more than 20 breaths/min.",
-    "Pain over the inflamed lung is local pain (dolor) at the site, not a whole-body effect."
+    "Incorrect. A respiratory rate of exactly 20 does not exceed the cutoff of more than 20 breaths/min.",
+    "Incorrect. Pain over the inflamed lung is local pain (dolor) at the site, not a whole-body effect."
    ],
    "rationale": "Local findings occur at the inflamed organ (crackles and pain over the affected lobe). Systemic findings show mediators have reached the whole body: T above 38.5 °C or below 36 °C, HR above 90, RR above 20, and WBC above 12,000/mm³ or increased bands. A total WBC just under the cutoff still counts when the bands are high, and a value sitting exactly at a 'more than' cutoff does not.",
    "takeaway": "Systemic = T >38.5 °C or <36 °C, HR >90, RR >20, WBC >12,000 OR ↑ bands; a value exactly at the cutoff does not count.",
@@ -1812,15 +1881,23 @@
    "optionRationales": [
     "Correct. Food or milk reduces direct irritation of a stomach lining that has lost some prostaglandin protection.",
     "Correct. These are signs of GI bleeding, a serious result of blocking protective stomach prostaglandins.",
-    "An empty stomach increases GI irritation and bleeding risk.",
-    "Naproxen is another NSAID. Taking two doubles the prostaglandin blockade and the risk without added benefit.",
+    "Incorrect. An empty stomach increases GI irritation and bleeding risk.",
+    "Incorrect. Naproxen is another NSAID. Taking two doubles the prostaglandin blockade and the risk without added benefit.",
     "Correct. Reduced kidney blood flow and fluid retention can show up as less urine and new edema.",
     "Correct. Alcohol adds to stomach irritation and bleeding risk."
    ],
    "rationale": "Ibuprofen relieves inflammation by lowering prostaglandins, but prostaglandins also protect the stomach lining and maintain kidney blood flow. That single idea explains the teaching: take with food, avoid alcohol, never double up on NSAIDs, and report GI bleeding or signs of kidney problems.",
    "takeaway": "NSAID teaching follows from blocked protective prostaglandins: food, no alcohol, no second NSAID, report dark stools or less urine.",
    "hintContent": "Connect the protective jobs of prostaglandins with the adverse effects of blocking them.",
-   "hintStrategy": "For each instruction ask whether it protects the stomach or kidneys or instead adds to the risk."
+   "hintStrategy": "For each instruction ask whether it protects the stomach or kidneys or instead adds to the risk.",
+   "guide": [
+    "pharmacology|What are the risks of NSAIDs?"
+   ],
+   "hl": [
+    "Take with food or milk. Avoid alcohol. Report dark stools right away.",
+    "Stay hydrated. Report less urine or new swelling.",
+    "Never take two NSAIDs together"
+   ]
   },
   {
    "id": "m10-030",
@@ -1852,14 +1929,21 @@
     "Correct. Corticosteroids raise blood glucose.",
     "Correct. Steroids suppress the inflammatory response, so the usual assessment cues of infection (fever, redness, swelling) may be blunted; subtle changes must be reported.",
     "Correct. Long-term steroids cause bone loss (osteoporosis).",
-    "Steroids lower potassium (hypokalemia); a potassium of 5.6 mEq/L is high, which is the opposite of the expected effect.",
-    "Steroids cause fluid retention, weight gain, and a round ('moon') face, not weight loss.",
-    "Steroids cause hyperglycemia, not hypoglycemia."
+    "Incorrect. Steroids lower potassium (hypokalemia); a potassium of 5.6 mEq/L is high, which is the opposite of the expected effect.",
+    "Incorrect. Steroids cause fluid retention, weight gain, and a round ('moon') face, not weight loss.",
+    "Incorrect. Steroids cause hyperglycemia, not hypoglycemia."
    ],
    "rationale": "Long-term corticosteroids produce 'too much cortisol' effects: sugar up, potassium down, bones thin, and infection hidden. Because they blunt the classic and systemic signs the nurse normally assesses, a client on steroids may have a serious infection with only subtle findings.",
    "takeaway": "Steroids: glucose up, potassium down, bones thin, infection signs hidden.",
    "hintContent": "Recall the metabolic, bone, and immune effects of corticosteroids and how they change infection assessment.",
-   "hintStrategy": "Ask whether each finding matches 'too much cortisol'; eliminate the opposites."
+   "hintStrategy": "Ask whether each finding matches 'too much cortisol'; eliminate the opposites.",
+   "guide": [
+    "pharmacology|What do corticosteroids do to the body?"
+   ],
+   "hl": [
+    "Steroids are the strongest anti-inflammatories: sugar goes up, potassium goes down, bones thin, and infection hides.",
+    "Fever and redness may be blunted."
+   ]
   },
   {
    "id": "m10-031",
@@ -1891,9 +1975,9 @@
     "Correct. Protein supplies the building blocks for new cells and collagen.",
     "Correct. Vitamin C is needed to make strong collagen, which gives new tissue and scar their strength.",
     "Correct. Fluids support blood flow that carries oxygen and nutrients to the healing tissue.",
-    "Restricting protein removes the raw material needed for repair and slows healing.",
-    "Regular position changes support circulation to healing tissue; immobility impairs it.",
-    "Granulation tissue is fragile and full of new capillaries; it bleeds easily and must be handled gently."
+    "Incorrect. Restricting protein removes the raw material needed for repair and slows healing.",
+    "Incorrect. Regular position changes support circulation to healing tissue; immobility impairs it.",
+    "Incorrect. Granulation tissue is fragile and full of new capillaries; it bleeds easily and must be handled gently."
    ],
    "rationale": "In Stage 3, granulation tissue grows in and fibroblasts deposit collagen. The nurse supports this with protein (building blocks), vitamin C (collagen formation), carbohydrates and fluids, position changes for circulation, and gentle handling of fragile granulation tissue.",
    "takeaway": "Repair needs protein, vitamin C, fluids, and gentle protection of fragile granulation tissue.",
@@ -1927,16 +2011,24 @@
    ],
    "optionRationales": [
     "Correct. Not smoking is a modifiable factor; smoke is a persistent irritant that sustains chronic inflammation such as COPD.",
-    "Family history is a nonmodifiable risk factor, along with genetics and age.",
-    "Age is nonmodifiable; chronic inflammation is linked to aging.",
+    "Incorrect. Family history is a nonmodifiable risk factor, along with genetics and age.",
+    "Incorrect. Age is nonmodifiable; chronic inflammation is linked to aging.",
     "Correct. Control of hypertension and diabetes is listed as a modifiable risk factor; the diagnosis stays, but its control can change.",
-    "A sibling with an autoimmune disease is family history, which cannot be changed.",
-    "Genetics is nonmodifiable. About 450 genetic loci and the IL-23/IL-17 pathway are linked to inflammation, but the client cannot change them."
+    "Incorrect. A sibling with an autoimmune disease is family history, which cannot be changed.",
+    "Incorrect. Genetics is nonmodifiable. About 450 genetic loci and the IL-23/IL-17 pathway are linked to inflammation, but the client cannot change them."
    ],
    "rationale": "Chronic inflammatory disease has nonmodifiable risks (genetics, age, family history) and modifiable ones (smoking, weight, exercise, diet, and control of hypertension and diabetes). A parent with RA, a sister with SLE, the client's age, and an inherited cytokine-pathway variant cannot be changed, so teaching focuses on smoking cessation and better diabetes control.",
    "takeaway": "Modifiable = habits and the control of conditions like diabetes; nonmodifiable = genes, age, family history.",
    "hintContent": "Recall the nonmodifiable risk factors for chronic inflammation and the health-promotion list of modifiable ones.",
-   "hintStrategy": "For each option ask, 'Could this client change it with effort or treatment?'"
+   "hintStrategy": "For each option ask, 'Could this client change it with effort or treatment?'",
+   "guide": [
+    "nursing-interventions|How do you help prevent inflammation?"
+   ],
+   "hl": [
+    "No smoking",
+    "Control of high BP and diabetes",
+    "Family history, such as a parent with RA"
+   ]
   },
   {
    "id": "m10-033",
@@ -1968,14 +2060,22 @@
     "Correct. SpO₂ of 91% shows impaired oxygenation from airway narrowing and poor perfusion.",
     "Correct. Fluid has leaked out of the vessels and they are dilated; isotonic fluid restores circulating volume.",
     "Correct. Continuous monitoring tracks the response and detects recurrence.",
-    "Standing or walking while hypotensive can cause sudden collapse; the client stays flat with legs raised.",
-    "Epinephrine may be repeated every 5–15 minutes if symptoms persist; waiting an hour is unsafe.",
-    "An antihistamine is an adjunct only and never replaces epinephrine while the reaction is active."
+    "Incorrect. Standing or walking while hypotensive can cause sudden collapse; the client stays flat with legs raised.",
+    "Incorrect. Epinephrine may be repeated every 5–15 minutes if symptoms persist; waiting an hour is unsafe.",
+    "Incorrect. An antihistamine is an adjunct only and never replaces epinephrine while the reaction is active."
    ],
    "rationale": "After the first epinephrine dose, persistent hypotension and low SpO₂ show that mediator-driven vasodilation, capillary leak, and airway narrowing continue. The nurse anticipates oxygen, large-bore IV access with isotonic fluid, continuous monitoring, and a repeat epinephrine dose in 5–15 minutes if needed, keeping the client flat.",
    "takeaway": "After epinephrine: oxygen, IV fluid bolus, continuous monitoring, repeat epinephrine in 5–15 min if needed.",
    "hintContent": "Link the ongoing effects of mediator release (low volume, poor oxygenation) to the supportive actions that treat them.",
-   "hintStrategy": "Select actions that support airway, breathing, and circulation; reject anything that delays treatment or stresses a hypotensive client."
+   "hintStrategy": "Select actions that support airway, breathing, and circulation; reject anything that delays treatment or stresses a hypotensive client.",
+   "guide": [
+    "anaphylaxis|What does the nurse do first?"
+   ],
+   "hl": [
+    "High-flow oxygen. Large-bore IV access and isotonic fluid (such as normal saline) for low BP, as prescribed. Continuous cardiac and SpO₂ monitoring.",
+    "Repeat every 5–15 minutes if symptoms continue.",
+    "Never let the client stand or walk."
+   ]
   },
   {
    "id": "m10-034",
@@ -2006,14 +2106,26 @@
     "Correct. A large tongue, narrow trachea, and prominent lymph tissue raise the risk of airway obstruction from swelling.",
     "Correct. The immature renal system controls fluid balance poorly.",
     "Correct. Because total fluid volume is smaller, fluid losses from fever, vomiting, or diarrhea are more significant.",
-    "Children have fewer, smaller alveoli with less elastic recoil, which increases the risk of collapse.",
-    "Children have less ability to dampen inflammation, not more.",
+    "Incorrect. Children have fewer, smaller alveoli with less elastic recoil, which increases the risk of collapse.",
+    "Incorrect. Children have less ability to dampen inflammation, not more.",
     "Correct. More pro-inflammatory mediators and weaker anti-inflammatory control let inflammation build quickly."
    ],
    "rationale": "Children's airways obstruct easily, their lungs collapse more easily, their kidneys and small fluid volume make losses more dangerous, and their immune systems produce more pro-inflammatory mediators with less ability to turn inflammation down.",
    "takeaway": "Children: small airway, small fluid tank, immature kidneys, strong pro-inflammatory response.",
    "hintContent": "Recall the airway, respiratory, renal, fluid, and immune differences in children listed on the slides.",
-   "hintStrategy": "Check each option for direction; distractors reverse the true difference."
+   "hintStrategy": "Check each option for direction; distractors reverse the true difference.",
+   "guide": [
+    "lifespan|Why are children's airways at higher risk?",
+    "lifespan|Why do children dry out faster?",
+    "lifespan|How do children's gut and immunity differ?"
+   ],
+   "hl": [
+    "large tongue and a narrow trachea",
+    "fewer and smaller alveoli and less elastic recoil",
+    "A child’s total fluid volume is smaller",
+    "The kidneys are immature",
+    "more pro-inflammatory mediators and less ability to dampen"
+   ]
   },
   {
    "id": "m10-035",
@@ -2079,14 +2191,22 @@
     "Correct. Injury triggers mast cells to release histamine and other mediators within seconds.",
     "Correct. The vascular response begins with seconds of arteriolar constriction.",
     "Correct. Mediator-driven vasodilation produces redness and heat, and increased permeability produces swelling, the early cardinal signs.",
-    "A mature scar (cicatrix) forms over months in Stage 3.",
-    "Collagen deposition by fibroblasts is part of Stage 3 repair, days later.",
-    "Vasoconstriction lasts only seconds; it is followed quickly by vasodilation."
+    "Incorrect. A mature scar (cicatrix) forms over months in Stage 3.",
+    "Incorrect. Collagen deposition by fibroblasts is part of Stage 3 repair, days later.",
+    "Incorrect. Vasoconstriction lasts only seconds; it is followed quickly by vasodilation."
    ],
    "rationale": "In the first minutes to hours (Stage 1), mast cells release mediators, arterioles constrict briefly, and then vasodilation and increased permeability produce the classic redness, heat, and swelling. Collagen deposition and scar formation belong to Stage 3.",
    "takeaway": "First minutes–hours: mediator release → brief constriction → dilation and leak (red, hot, swollen).",
    "hintContent": "Place each event in its stage and connect the early vascular events to the mediators and cardinal signs they cause.",
-   "hintStrategy": "Select only events that belong to Stage 1 and that happen on the stated time scale."
+   "hintStrategy": "Select only events that belong to Stage 1 and that happen on the stated time scale.",
+   "guide": [
+    "stages|What are the three stages?",
+    "stages|Stage 1: What do the vessels do?"
+   ],
+   "hl": [
+    "mast cells and macrophages release chemical mediators.",
+    "vessels constrict briefly, then dilate and leak. This causes redness, heat, swelling, and pain."
+   ]
   },
   {
    "id": "m10-037",
@@ -2120,8 +2240,8 @@
     "Correct. WBCs stick to the endothelium.",
     "Correct. WBCs squeeze out through gaps in the vessel wall into the tissue.",
     "Correct. Leukotrienes (with complement) attract neutrophils and macrophages toward the injury.",
-    "Collagen deposition is part of Stage 3 repair, not WBC movement.",
-    "Heparin prevents clotting to keep blood flowing; it does not guide WBCs to the site."
+    "Incorrect. Collagen deposition is part of Stage 3 repair, not WBC movement.",
+    "Incorrect. Heparin prevents clotting to keep blood flowing; it does not guide WBCs to the site."
    ],
    "rationale": "Neutrophils reach an injury by margination, adhesion, emigration, and chemotaxis before they phagocytize bacteria. Leukotrienes lay the chemical trail that WBCs follow during chemotaxis; heparin's role is to prevent clotting.",
    "takeaway": "Line up, stick, squeeze out, follow the leukotriene trail, eat.",
@@ -2156,9 +2276,9 @@
    "optionRationales": [
     "Correct. A fibrin clot is the first scaffold.",
     "Correct. Fragile, beefy red granulation tissue fills the wound.",
-    "Replacement with identical functional cells is regeneration, which is not possible here.",
+    "Incorrect. Replacement with identical functional cells is regeneration, which is not possible here.",
     "Correct. Fibroblasts lay down collagen for strength.",
-    "A maturing scar becomes paler, flatter, and less vascular.",
+    "Incorrect. A maturing scar becomes paler, flatter, and less vascular.",
     "Correct. Wound contraction draws the edges together."
    ],
    "rationale": "Scar formation proceeds from fibrin clot to granulation tissue, collagen deposition by fibroblasts, wound contraction, and finally a mature cicatrix that is firm, pale, and less functional than the original tissue.",
@@ -2195,11 +2315,11 @@
    ],
    "optionRationales": [
     "Correct. Rapid onset (hours) with the classic signs fits acute inflammation.",
-    "Autoimmune inflammation (such as RA) is misdirected at the body's own tissue and is chronic; it fits Client B.",
+    "Incorrect. Autoimmune inflammation (such as RA) is misdirected at the body's own tissue and is chronic; it fits Client B.",
     "Correct. Acute bacterial inflammation is neutrophil-driven, and increased bands show a left shift.",
-    "Years of symptoms with deformity describe chronic inflammation (Client B).",
+    "Incorrect. Years of symptoms with deformity describe chronic inflammation (Client B).",
     "Correct. Acute inflammation resolves once the cause, here bacteria, is neutralized.",
-    "Lymphocytes and macrophages dominate chronic inflammation and cause ongoing damage (Client B)."
+    "Incorrect. Lymphocytes and macrophages dominate chronic inflammation and cause ongoing damage (Client B)."
    ],
    "rationale": "Acute inflammation has a rapid onset, obvious classic signs, a neutrophil response with a left shift on the differential, and resolution once the cause is removed. Chronic inflammation (RA) lasts years, is often autoimmune, is driven by lymphocytes and macrophages, and damages tissue.",
    "takeaway": "Acute: hours, classic signs, neutrophils/bands, resolves. Chronic: years, autoimmune, lymphocytes/macrophages, damage.",
@@ -2213,7 +2333,7 @@
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "alsoTests": [
@@ -2270,15 +2390,24 @@
    "optionRationales": [
     "Correct. Morning dosing matches the natural cortisol rhythm and reduces sleep problems; food reduces stomach irritation.",
     "Correct. Steroids raise blood glucose.",
-    "Symptom improvement in a chronic disease does not mean the drug can stop; stopping suddenly risks adrenal insufficiency.",
+    "Incorrect. Symptom improvement in a chronic disease does not mean the drug can stop; stopping suddenly risks adrenal insufficiency.",
     "Correct. Steroids blunt fever and other systemic signs of infection, so early subtle symptoms must be reported.",
-    "Doubling doses is not safe teaching; the client should follow the provider's directions for missed doses.",
+    "Incorrect. Doubling doses is not safe teaching; the client should follow the provider's directions for missed doses.",
     "Correct. Tapering allows the suppressed adrenal glands to resume making cortisol."
    ],
    "rationale": "Ulcerative colitis is chronic, so improvement reflects control, not cure. Steroid teaching covers timing with food, glucose checks, reporting subtle infection signs (because steroids mask fever and redness), and following the taper exactly.",
    "takeaway": "Steroid teaching: morning with food, watch glucose, report subtle infection, never stop suddenly.",
    "hintContent": "Connect corticosteroid adverse effects with how they change infection assessment and with the chronic nature of the disease.",
-   "hintStrategy": "Select instructions that prevent a known steroid complication; reject any that stop or change the dose on the client's own."
+   "hintStrategy": "Select instructions that prevent a known steroid complication; reject any that stop or change the dose on the client's own.",
+   "guide": [
+    "pharmacology|What should clients on steroids learn?"
+   ],
+   "hl": [
+    "Take in the morning with food",
+    "Always taper as prescribed.",
+    "Check glucose as directed, protect bones, and report small signs of infection.",
+    "Never double up."
+   ]
   },
   {
    "id": "m10-042",
@@ -2309,15 +2438,25 @@
    "optionRationales": [
     "Correct. For a man the ESR range is 0–15 mm/hr, so 18 mm/hr is elevated; the same value would fall within the 0–20 mm/hr range for a woman.",
     "Correct. CRP above about 1.0 mg/dL shows inflammation.",
-    "A total WBC of 7,800/mm³ is within normal limits, but it does not rule out infection.",
+    "Incorrect. A total WBC of 7,800/mm³ is within normal limits, but it does not rule out infection.",
     "Correct. Bands above 5% are a left shift: the marrow is releasing immature neutrophils during the cellular response.",
-    "Hemoglobin 14.6 g/dL is normal for an adult man.",
-    "Neutrophils of 62% fall within the normal range of about 55–70%; the abnormal part of this differential is the bands."
+    "Incorrect. Hemoglobin 14.6 g/dL is normal for an adult man.",
+    "Incorrect. Neutrophils of 62% fall within the normal range of about 55–70%; the abnormal part of this differential is the bands."
    ],
    "rationale": "ESR (male 0–15 mm/hr, female 0–20 mm/hr) and CRP show inflammation but not its cause, so the ESR must be read against this client's sex. The differential adds more: increased bands mean the bone marrow is rushing young neutrophils out in the cellular response, a sign of acute bacterial infection even when the total WBC and the neutrophil percentage are normal.",
    "takeaway": "Read the ESR against the client's sex, and always check the bands; a normal total WBC does not rule out infection.",
    "hintContent": "Apply the sex-specific ESR range, the CRP cutoff, and what bands show about the cellular response.",
-   "hintStrategy": "Compare each value with its range for this client, and remember the differential can be abnormal when the total is not."
+   "hintStrategy": "Compare each value with its range for this client, and remember the differential can be abnormal when the total is not.",
+   "guide": [
+    "assessment-diagnostics|What does the WBC with differential tell you?",
+    "assessment-diagnostics|What do ESR and CRP measure?"
+   ],
+   "hl": [
+    "Bands are young neutrophils (normal about 0–5%).",
+    "A normal total WBC does not rule out infection",
+    "Men 0–15 mm/hr; women 0–20 mm/hr (slides)",
+    "Usually below about 1.0 mg/dL (check your lab)"
+   ]
   },
   {
    "id": "m10-043",
@@ -2326,7 +2465,7 @@
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "type": "mcq",
    "priority": true,
-   "difficulty": 3,
+   "difficulty": 2,
    "cjmm": "Take Action",
    "focus": "Prioritization",
    "alsoTests": [
@@ -2418,7 +2557,13 @@
    "takeaway": "All systemic cutoffs met → notify the provider promptly; support with fluids, not ice or restriction.",
    "hintContent": "Apply the systemic cutoffs and recall appropriate fever comfort care.",
    "hintStrategy": "Decide whether the findings are systemic, then choose the action that gets the client treatment fastest; eliminate harmful comfort measures.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "assessment-diagnostics|Has it spread? The systemic signs"
+   ],
+   "hl": [
+    "Systemic findings mean the problem is no longer only local. Report them promptly, especially when new or worsening."
+   ]
   }
  ]
 }

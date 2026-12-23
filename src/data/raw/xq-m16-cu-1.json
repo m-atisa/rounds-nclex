@@ -197,7 +197,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-bp-medications|Hold or give? Bedside decisions before each dose",
+    "cv-bp-medications|ARBs (-sartan): same rules, no cough"
+   ],
+   "hl": [
+    "Potassium 5.9 mEq/L",
+    "Check potassium and creatinine."
+   ]
   },
   {
    "id": "m16-bpm-007",
@@ -431,7 +439,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "cv-bp-medications|Beta blockers (-lol): slow the heart safely"
+   ],
+   "hl": [
+    "Avoid in asthma: can trigger bronchospasm",
+    "Do not start a beta blocker in sudden (acute) heart failure with wet lungs, or with a slow pulse and symptoms."
+   ]
   },
   {
    "id": "m16-bpm-014",
@@ -1094,7 +1109,15 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cv-bp-medications|ACE inhibitors (-pril): cough, potassium, airway",
+    "cv-bp-medications|Orthostatic safety and adherence teaching"
+   ],
+   "hl": [
+    "The first dose can drop BP sharply. The risk is highest in clients who are dry or on diuretics.",
+    "If BP is very low, lay the client flat, raise the legs, and stay."
+   ]
   },
   {
    "id": "m16-bpm-034",
@@ -1125,7 +1148,7 @@
    ],
    "cjmm": "Generate Solutions",
    "focus": "Pathophysiology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },

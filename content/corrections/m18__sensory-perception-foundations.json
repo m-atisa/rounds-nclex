@@ -1,0 +1,256 @@
+[
+ {
+  "lesson": "m18/sensory-perception-foundations",
+  "find": "A heavily sedated client may not perceive a needle stick.",
+  "replace": "A heavily sedated client may not perceive a needle stick or a burn. So check the skin under any heat or cold pack often, and limit the time.",
+  "why": "m18-sp-002 needs the nursing action."
+ },
+ {
+  "lesson": "m18/sensory-perception-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Uvula (X):</b> when the client says “ah,” a uvula that pulls to one side points <b>away</b> from the weak side. Treat it as an aspiration risk.",
+   "section": "Cranial nerve clusters the NCLEX loves"
+  },
+  "why": "m18-sp-010 and -039 use a deviated uvula; it was not explained."
+ },
+ {
+  "lesson": "m18/sensory-perception-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>Sudden hallucinations or confusion:</b> turn on the light and stay. Check vital signs and oxygen, because low oxygen, infection, or pain may be the cause. Then notify the provider.",
+   "section": "What changes how a client perceives"
+  },
+  "why": "m18-sp-018 needs this order of actions."
+ },
+ {
+  "lesson": "m18/sensory-perception-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "<b>New vision loss in the hospital:</b> orient the client to the room and keep items in the same places. Keep the bed low, paths clear, and the cane within reach.",
+   "section": "Managing deficits: aids, intact senses, and coping"
+  },
+  "why": "Course-test item final-123 had no matching teaching in its guide."
+ },
+ {
+  "lesson": "m18/sensory-perception-foundations",
+  "append": {
+   "field": "bullets",
+   "value": "These are the textbook counts. Newer CDC estimates are higher for most eye diseases. Learn who is at risk, not the exact numbers.",
+   "section": "Who is at risk: prevalence, genes, and disparities"
+  },
+  "why": "Textbook prevalence figures are older than current CDC estimates."
+ },
+ {
+  "id": "m18-sp-001",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|External and internal senses",
+    "sensory-perception-foundations|The sensory process: reception, then perception"
+   ],
+   "hl": [
+    "Names an object by touch alone (size, shape, texture)",
+    "Perception is the brain organizing that input into meaning."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-002",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|The sensory process: reception, then perception"
+   ],
+   "hl": [
+    "it depends on level of consciousness",
+    "So check the skin under any heat or cold pack often, and limit the time."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-006",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|What changes how a client perceives",
+    "sensory-perception-foundations|Common traps: look-alikes to tell apart"
+   ],
+   "hl": [
+    "Check that glasses are clean and hearing aids are in and working.",
+    "Fix aids, noise, and light first, then judge cognition"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-036",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Common traps: look-alikes to tell apart",
+    "sensory-perception-foundations|What changes how a client perceives"
+   ],
+   "hl": [
+    "Fix aids, noise, and light first, then judge cognition",
+    "Missing, broken, or dead-battery aids recreate the deficit."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-010",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Cranial nerve clusters the NCLEX loves"
+   ],
+   "hl": [
+    "a weak gag, hoarse or wet voice, or coughing with sips means aspiration risk. Keep the client NPO until a swallow screen is done.",
+    "Treat it as an aspiration risk."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-013",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|The 12 cranial nerves and their bedside tests"
+   ],
+   "hl": [
+    "Most eye movement; lifts the upper lid; constricts the pupil",
+    "Moves the eye outward (lateral rectus)",
+    "Face, scalp, and cornea feeling; chewing"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-014",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Cranial nerve clusters the NCLEX loves",
+    "sensory-perception-foundations|The 12 cranial nerves and their bedside tests"
+   ],
+   "hl": [
+    "A deviated tongue points toward the weak side of CN XII.",
+    "Tongue movement for speech and swallowing"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-018",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|What changes how a client perceives"
+   ],
+   "hl": [
+    "turn on the light and stay. Check vital signs and oxygen, because low oxygen, infection, or pain may be the cause."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-027",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Who is at risk: prevalence, genes, and disparities",
+    "sensory-perception-foundations|Systemic illness and related concepts"
+   ],
+   "hl": [
+    "Prematurity, low birth weight, prenatal rubella or toxoplasmosis, Treacher Collins syndrome, Down syndrome",
+    "Maternal diabetes can cause infant hearing loss."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-030",
+  "set": {
+   "guide": [
+    "eye-disorders-injuries|Diabetic retinopathy and who carries the burden",
+    "sensory-perception-foundations|Systemic illness and related concepts"
+   ],
+   "hl": [
+    "Teach every client with diabetes to get a dilated eye exam every year",
+    "Uncontrolled diabetes causes diabetic retinopathy"
+   ]
+  },
+  "why": "Highlight included an unrelated screening line."
+ },
+ {
+  "id": "nur111-final-123",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Managing deficits: aids, intact senses, and coping"
+   ],
+   "hl": [
+    "orient the client to the room and keep items in the same places. Keep the bed low, paths clear, and the cane within reach."
+   ]
+  },
+  "why": "Guide did not teach the keyed action."
+ },
+ {
+  "id": "nur111-final-195",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Preventing sensory overload and deprivation"
+   ],
+   "hl": [
+    "clocks, calendars, and day-night cues, such as opening blinds by day.",
+    "books, TV, and music the client enjoys.",
+    "regular social contact with family, friends, community, or faith groups."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-261",
+  "set": {
+   "guide": [
+    "sensory-perception-foundations|Preventing sensory overload and deprivation"
+   ],
+   "hl": [
+    "dark glasses, curtains or shades, and dimmed lights.",
+    "earplugs, soft background music, and a closed door when safe.",
+    "Cluster care so the client can rest.",
+    "explain important sounds, such as an IV pump alarm."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m18-sp-001",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches one taught sense."
+ },
+ {
+  "id": "m18-sp-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught aspiration rule."
+ },
+ {
+  "id": "m18-sp-013",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Recalls one nerve and its look-alikes."
+ },
+ {
+  "id": "m18-sp-026",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "One taught fact about smell loss."
+ },
+ {
+  "id": "m18-sp-041",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Sorts internal from external senses."
+ }
+]

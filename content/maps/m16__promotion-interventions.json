@@ -1,0 +1,90 @@
+{
+ "center": "Protect blood flow every day",
+ "note": "Prevent disease early, keep blood moving, and act fast.",
+ "branches": [
+  {
+   "title": "Know the risks",
+   "link": "begins with",
+   "kind": "cause",
+   "points": [
+    "Cannot change: age, gender, race, family history",
+    "Can change: smoking, diet, weight, activity",
+    "Can control: BP, cholesterol, stress, alcohol",
+    "Very high LDL plus early family heart disease: genetics referral"
+   ]
+  },
+  {
+   "title": "Teach healthy habits",
+   "link": "is supported by",
+   "kind": "teach",
+   "points": [
+    "Quit smoking fully; cutting down is not the goal",
+    "BMI below 25 and activity most days",
+    "Limit alcohol; it is not stress relief",
+    "Statins and BP pills do not replace habits"
+   ]
+  },
+  {
+   "title": "Screen early",
+   "link": "is checked by",
+   "kind": "test",
+   "points": [
+    "High BP often has no symptoms",
+    "Read each lipid value, not just the total",
+    "Cannot walk well: chemical stress test",
+    "Diabetes can hide heart pain; report new tiredness"
+   ]
+  },
+  {
+   "title": "Keep blood moving",
+   "link": "needs",
+   "kind": "action",
+   "points": [
+    "Ankle pumps every hour and early walking",
+    "No knee pillows, crossed legs, or calf rubbing",
+    "Stockings: right size, smooth, never rolled",
+    "Cool, pale toes: remove the stocking first"
+   ]
+  },
+  {
+   "title": "Watch and delegate",
+   "link": "needs close",
+   "kind": "action",
+   "points": [
+    "Weigh daily: same scale, time, and clothing",
+    "Report 2 to 3 lb in a day, 5 in a week",
+    "Report urine under 30 mL per hour",
+    "UAP: stable routine tasks. Nurse: new symptoms, teaching, evaluation"
+   ]
+  },
+  {
+   "title": "When the heart stops",
+   "link": "is restored by",
+   "kind": "danger",
+   "points": [
+    "No response: shout for help and send for AED",
+    "Check pulse and breathing 10 seconds or less",
+    "100 to 120 per minute, 2 to 2.4 inches deep",
+    "Full recoil, 30 to 2, short pauses"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Spend teaching time on risks the client can change"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "Check skin, pulses, and fluid balance while devices are on"
+  },
+  {
+   "from": 2,
+   "to": 0,
+   "label": "Screening finds silent risks before symptoms start"
+  }
+ ],
+ "nclex": "Wrong answers often sound kind: rub the calf, skip a pill, just a few cigarettes. A goal is met only when data match the goal."
+}

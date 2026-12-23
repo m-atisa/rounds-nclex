@@ -1,0 +1,116 @@
+[
+ {
+  "lesson": "m9/urinary-tract-infection",
+  "append": {
+   "section": "Infants, children, and adolescents",
+   "field": "bullets",
+   "value": "<b>Urine output to expect:</b> about 1 mL/kg/hour in a young child. Well below that means dehydration, kidney injury, or sepsis: assess and call now."
+  },
+  "why": "Q037 needs the number; not taught"
+ },
+ {
+  "lesson": "m9/urinary-tract-infection",
+  "find": "Bacteriuria is treated even without symptoms, and a repeat culture confirms cure.",
+  "replace": "Bacteriuria is treated even without symptoms, and a repeat culture confirms cure. Regular uterine tightening during a UTI may be preterm labor, so report it first.",
+  "why": "Q039 depends on this"
+ },
+ {
+  "lesson": "m9/urinary-tract-infection",
+  "find": "Do not treat it, and do not order routine urinalysis without symptoms.",
+  "replace": "Do not treat it, and do not order routine urinalysis without symptoms. The same goes for clients with catheters or diabetes. Only two groups are treated without symptoms: pregnant clients and clients about to have a urologic procedure that may cause bleeding.",
+  "why": "Q041 keys the second group; the rule was only in key points"
+ },
+ {
+  "lesson": "m9/urinary-tract-infection",
+  "find": "Clots, stones, or sediment can block the stent and cause hydronephrosis.",
+  "replace": "Clots, stones, or sediment can block the stent and cause hydronephrosis. If output drops, first check the tubing for kinks, then call the surgeon. Never irrigate without an order.",
+  "why": "Q025 asks the first action"
+ },
+ {
+  "id": "m9-uti-004",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|CAUTI: how catheters let germs in"
+   ],
+   "hl": [
+    "Incontinence alone, convenience, and getting a sample from a client who can void are not reasons.",
+    "review need daily; use nurse-driven removal protocols"
+   ]
+  },
+  "why": "HL missed the indication line"
+ },
+ {
+  "id": "m9-uti-025",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|Surgery and ureteral stent care"
+   ],
+   "hl": [
+    "If output drops, first check the tubing for kinks, then call the surgeon."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-uti-032",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|Common traps: look-alikes and wrong moves",
+    "urinary-tract-infection|Cystitis vs pyelonephritis: reading the signs"
+   ],
+   "hl": [
+    "CAUTI has fever, rigors, new confusion, or flank pain; bacteriuria alone is not treated"
+   ]
+  },
+  "why": "part 11 states the exact distinction"
+ },
+ {
+  "id": "m9-uti-037",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|Infants, children, and adolescents"
+   ],
+   "hl": [
+    "about 1 mL/kg/hour in a young child"
+   ]
+  },
+  "why": "deciding number"
+ },
+ {
+  "id": "m9-uti-039",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|Pregnancy, postpartum, and older adults"
+   ],
+   "hl": [
+    "Regular uterine tightening during a UTI may be preterm labor, so report it first."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-uti-041",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|Pregnancy, postpartum, and older adults"
+   ],
+   "hl": [
+    "Only two groups are treated without symptoms: pregnant clients and clients about to have a urologic procedure that may cause bleeding."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m9-uti-042",
+  "set": {
+   "guide": [
+    "urinary-tract-infection|Worked case: Mrs. Brock, stroke, catheter, and fever",
+    "urinary-tract-infection|CAUTI: how catheters let germs in"
+   ],
+   "hl": [
+    "UAP may give perineal care, empty and measure the bag, and keep it low. The RN assesses."
+   ]
+  },
+  "why": "HL missed the delegation line"
+ }
+]

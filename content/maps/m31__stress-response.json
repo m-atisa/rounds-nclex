@@ -1,0 +1,90 @@
+{
+ "center": "Stress response: helpful, then harmful",
+ "note": "Built for minutes; it harms when it never shuts off.",
+ "branches": [
+  {
+   "title": "Words to know",
+   "link": "begins with",
+   "kind": "concept",
+   "points": [
+    "Stressor is the trigger; stress is the response",
+    "Eustress helps growth; distress harms",
+    "Homeostasis: steady; allostasis: change to stay stable",
+    "Allostatic load: wear and tear of adapting"
+   ]
+  },
+  {
+   "title": "Fight-or-flight",
+   "link": "fires as",
+   "kind": "sign",
+   "points": [
+    "HR, BP, breathing, and glucose rise",
+    "Airways and pupils open wide",
+    "Digestion and urine output slow",
+    "Skin cool, pale, sweaty"
+   ]
+  },
+  {
+   "title": "Hormones",
+   "link": "is carried by",
+   "kind": "cause",
+   "points": [
+    "Epinephrine and norepinephrine act in seconds",
+    "CRH, then ACTH, then cortisol",
+    "Cortisol raises glucose and lowers immunity",
+    "Chronic stress overworks this path"
+   ]
+  },
+  {
+   "title": "Selye's stages",
+   "link": "unfolds in",
+   "kind": "concept",
+   "points": [
+    "Shock: BP, temperature, tone sink",
+    "Countershock: HR, BP, glucose climb",
+    "Resistance: copes, but new illnesses appear",
+    "Exhaustion: reserves gone; rest and treat"
+   ]
+  },
+  {
+   "title": "Rule out danger first",
+   "link": "can hide",
+   "kind": "danger",
+   "points": [
+    "HR up, BP down after surgery: bleeding",
+    "Low SpO₂: oxygen first",
+    "Heart disease with chest tightness: ECG",
+    "House fire and headache: 100% oxygen"
+   ]
+  },
+  {
+   "title": "Care and evaluate",
+   "link": "is eased by",
+   "kind": "action",
+   "points": [
+    "Stay, name the fear, coach slow breathing",
+    "Exercise, sleep, and support lower the load",
+    "Smoking and alcohol raise it",
+    "Best proof: vital signs back to baseline"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 4,
+   "label": "Physical emergencies can look like anxiety"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Long cortisol exposure brings resistance-stage illness"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "Calm the client once danger is ruled out"
+  }
+ ],
+ "nclex": "Minutes to hours means alarm. Months but still coping means resistance. Collapse means exhaustion. Never call falling BP or low SpO₂ just stress."
+}

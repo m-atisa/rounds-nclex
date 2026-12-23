@@ -104,7 +104,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential"
   },
   {
@@ -241,7 +241,14 @@
    "cjmm": "Take Action",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "guide": [
+    "enemas-bladder-irrigation|When an enema is unsafe",
+    "enemas-bladder-irrigation|Giving a cleansing enema step by step"
+   ],
+   "hl": [
+    "stretching the rectum can slow the heart. Stop if the client becomes dizzy, pale, or sweaty, or if the pulse drops. Check vital signs."
+   ]
   },
   {
    "id": "m5-ec-008",
@@ -409,7 +416,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "enemas-bladder-irrigation|Course source & clinical clarification",
+    "enemas-bladder-irrigation|True urine output: the CBI math"
+   ],
+   "hl": [
+    "You may delegate a routine cleansing enema to a competent Nurse Aide I for a stable client.",
+    "Medicated enemas such as Kayexalate are medicines and stay with the nurse.",
+    "CBI titration, true-output math, and hand irrigation are RN assessments."
+   ]
   },
   {
    "id": "m5-ec-013",
@@ -471,7 +487,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "enemas-bladder-irrigation|Giving a cleansing enema step by step"
+   ],
+   "hl": [
+    "Document type, volume, time retained, stool results, tolerance, and teaching."
+   ]
   },
   {
    "id": "m5-ec-015",
@@ -637,7 +659,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "guide": [
+    "enemas-bladder-irrigation|Giving a cleansing enema step by step"
+   ],
+   "hl": [
+    "If a client has weak sphincter control and cannot hold the fluid, give the enema with the client on a bedpan."
+   ]
   },
   {
    "id": "m5-ec-020",
@@ -670,7 +698,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "enemas-bladder-irrigation|Medicated, carminative, and return-flow enemas"
+   ],
+   "hl": [
+    "Use it at bedtime, lying on the left side, and hold it as long as possible, ideally all night.",
+    "Medicated enemas deliver a drug and must be retained"
+   ]
   },
   {
    "id": "m5-ec-021",
@@ -903,7 +938,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "enemas-bladder-irrigation|CBI: what it is and when it is used"
+   ],
+   "hl": [
+    "Use only isotonic normal saline for CBI. Never use sterile water.",
+    "Absorbed water can cause low sodium and break down red blood cells."
+   ]
   },
   {
    "id": "m5-ec-028",
@@ -1044,7 +1086,7 @@
    "id": "m5-ec-032",
    "topic": "enemas-bladder-irrigation",
    "type": "sata",
-   "stem": "A 68-year-old client with BPH is starting doxazosin, an alpha-blocker. Which instructions should the nurse include? Select all that apply.",
+   "stem": "A 68-year-old client with BPH is starting terazosin, an alpha-blocker. Which instructions should the nurse include? Select all that apply.",
    "options": [
     "Take the first dose at bedtime, as prescribed",
     "Sit on the edge of the bed for a moment before standing up",
@@ -1143,7 +1185,15 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "enemas-bladder-irrigation|Worked case: Mr. Okafor after TURP",
+    "enemas-bladder-irrigation|Bladder spasms and BPH medicines"
+   ],
+   "hl": [
+    "two likely causes. The alpha-blocker relaxes blood vessels, and fresh surgery can bleed.",
+    "Check his urine color, vital signs, and dressing or catheter site."
+   ]
   },
   {
    "id": "m5-ec-035",
@@ -1211,7 +1261,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "guide": [
+    "enemas-bladder-irrigation|CBI: what it is and when it is used"
+   ],
+   "hl": [
+    "fluid used during the surgery can be absorbed and dilute sodium. Look for new confusion, restlessness, vomiting, high BP, and a slow pulse. Notify the provider at once and expect a stat sodium level."
+   ]
   },
   {
    "id": "m5-ec-037",
@@ -1310,7 +1366,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "guide": [
+    "enemas-bladder-irrigation|Clot blockage: spot it and act first"
+   ],
+   "hl": [
+    "A clot can plug the catheter at any time. Saline keeps running in, but nothing comes out.",
+    "Low outflow, a distended bladder, and pain mean the catheter is blocked; stop the inflow first"
+   ]
   },
   {
    "id": "m5-ec-040",
@@ -1343,7 +1406,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "guide": [
+    "enemas-bladder-irrigation|Bladder spasms and BPH medicines"
+   ],
+   "hl": [
+    "Oxybutynin is anticholinergic.",
+    "For new confusion, hold the next dose and notify the provider."
+   ]
   },
   {
    "id": "m5-ec-041",

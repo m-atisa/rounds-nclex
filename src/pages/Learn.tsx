@@ -1,6 +1,6 @@
 import { motion, useScroll, useSpring } from 'motion/react';
-import { Link, Navigate, useParams } from 'react-router-dom';
-import { MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_ALIASES, UNIT_BY_SLUG, isNewModule, readingMinutes, topicKey, unitModules, unitOf, modTag } from '../data';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
+import { CONCEPT_MAPS, MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_ALIASES, UNIT_BY_SLUG, isNewModule, readingMinutes, topicKey, unitModules, unitOf, modTag } from '../data';
 import type { Module, Topic } from '../data/types';
 import { Icon } from '../components/Icon';
 import { TopicArticle, sectionId } from '../components/TopicArticle';
@@ -197,10 +197,65 @@ export function ModulePage() {
   );
 }
 
+/** Breadcrumbs, lesson switcher and the study-mode tabs shared by a lesson and its concept map. */
+export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'guide' | 'map' }) {
+  const read = useProgress((s) => s.read);
+  const i = m.topics.indexOf(topic);
+  const key = topicKey(m.id, topic.id);
+  const n = m.questions.filter((q) => q.topic === topic.id).length;
+  const base = `/learn/${m.id}/${topic.id}`;
+  const suffix = tab === 'map' ? '/map' : '';
+  return (
+    <div className="lesson-head">
+      <nav className="crumbs">
+        <Link to="/learn">Learn</Link> <Icon name="chevronRight" width={14} />
+        <UnitCrumb moduleId={m.id} />
+        <Link to={`/learn/${m.id}`}>
+          {modTag(m)} · {m.title}
+        </Link>
+      </nav>
+      <details className="lesson-switch" key={topic.id}>
+        <summary>
+          Lesson {i + 1} of {m.topics.length}
+          {tab === 'map' ? `: ${topic.title}` : ` in ${modTag(m)}`}
+        </summary>
+        <ol>
+          {m.topics.map((t, k) => (
+            <li key={t.id}>
+              <Link to={`/learn/${m.id}/${t.id}${CONCEPT_MAPS[`${m.id}:${t.id}`] ? suffix : ''}`} className={cx(t.id === topic.id && 'current')}>
+                <span className="ls-n">{read[topicKey(m.id, t.id)] ? <Icon name="check" width={13} /> : k + 1}</span>
+                {t.title}
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </details>
+      <nav className="lesson-tabs" aria-label="Ways to study this lesson">
+        <Link to={base} className={cx(tab === 'guide' && 'on')} aria-current={tab === 'guide' ? 'page' : undefined}>
+          Study guide
+        </Link>
+        {CONCEPT_MAPS[key] && (
+          <Link to={`${base}/map`} className={cx(tab === 'map' && 'on')} aria-current={tab === 'map' ? 'page' : undefined}>
+            Concept map
+          </Link>
+        )}
+        {n > 0 && (
+          <Link to={`/practice?modules=${m.id}&topics=${key}`}>
+            Practice <span className="hide-sm">({n})</span>
+          </Link>
+        )}
+        <Link to={`/flashcards?modules=${m.id}&topics=${topic.id}`}>Flashcards</Link>
+      </nav>
+    </div>
+  );
+}
+
 export function TopicPage() {
   const { moduleId = '', topicId = '' } = useParams();
+  const [params] = useSearchParams();
+  const part = Number(params.get('part')) || 0;
   const m = MODULE_BY_ID[moduleId];
-  const { read, markRead, setLastTopic } = useProgress();
+  const { markRead, setLastTopic } = useProgress();
   const { scrollYProgress } = useScroll();
   const progress = useSpring(scrollYProgress, { stiffness: 200, damping: 30 });
   const topic = m?.topics.find((t) => t.id === topicId);
@@ -223,6 +278,12 @@ export function TopicPage() {
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, [topic]);
+  // Links from the study-guide panel open the lesson at the part they showed (?part=6).
+  useEffect(() => {
+    if (!topic || !part) return;
+    const t = setTimeout(() => document.getElementById(sectionId(part - 1))?.scrollIntoView({ block: 'start' }), 250);
+    return () => clearTimeout(t);
+  }, [topic, part]);
   if (!m || !topic) return <NotFound />;
   const i = m.topics.indexOf(topic);
   const prev = m.topics[i - 1];
@@ -237,35 +298,14 @@ export function TopicPage() {
   return (
     <div className="container lesson-page">
       <motion.div className="read-progress" style={{ scaleX: progress }} />
-      <nav className="crumbs">
-        <Link to="/learn">Learn</Link> <Icon name="chevronRight" width={14} />
-        <UnitCrumb moduleId={m.id} />
-        <Link to={`/learn/${m.id}`}>
-          {modTag(m)} · {m.title}
-        </Link>
-      </nav>
+      <LessonHead m={m} topic={topic} tab="guide" />
       <div className="lesson-layout">
         <div className="lesson-main">
-          <details className="lesson-switch">
-            <summary>
-              Lesson {i + 1} of {m.topics.length} in {modTag(m)}
-            </summary>
-            <ol>
-              {m.topics.map((t, k) => (
-                <li key={t.id}>
-                  <Link to={`/learn/${m.id}/${t.id}`} className={cx(t.id === topic.id && 'current')}>
-                    <span className="ls-n">{read[topicKey(m.id, t.id)] ? <Icon name="check" width={13} /> : k + 1}</span>
-                    {t.title}
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </details>
           <TopicArticle moduleId={m.id} topic={topic} />
-          <motion.div onViewportEnter={() => markRead(key)} viewport={{ once: true }} />
+          <motion.div key={key} onViewportEnter={() => markRead(key)} viewport={{ once: true }} />
           <div className="lesson-end">
             <h2>You finished this lesson</h2>
-            <p>Now answer a few questions on it — that is where it sticks.</p>
+            <p>Now answer a few questions on it. That is where it sticks.</p>
             <div className="head-actions">
               {n > 0 && (
                 <Link className="btn btn-primary" to={`/practice?modules=${m.id}&topics=${key}`}>
@@ -279,6 +319,11 @@ export function TopicPage() {
               ) : (
                 <Link className="btn" to={`/learn/${m.id}`}>
                   Back to {modTag(m)}
+                </Link>
+              )}
+              {CONCEPT_MAPS[key] && (
+                <Link className="text-link" to={`/learn/${m.id}/${topic.id}/map`}>
+                  Concept map
                 </Link>
               )}
               <Link className="text-link" to={`/flashcards?modules=${m.id}&topics=${topic.id}`}>

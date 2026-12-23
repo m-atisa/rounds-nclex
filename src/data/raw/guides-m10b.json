@@ -166,7 +166,7 @@
      "source": "Inflammation slide 13 (steps after epinephrine added for the NCLEX)",
      "body": "<p>The slides give the treatment: <b>immediate epinephrine</b>, plus <b>EMS activation</b> if outside the hospital. In the hospital, call the rapid response team instead.</p><p>Why epinephrine? It tightens vessels, which raises BP and reduces swelling. It also opens the airways. Antihistamines only ease itching and hives. They work slowly and do <b>not</b> open an airway or raise BP.</p><p>Why the thigh? The large outer thigh muscle absorbs the drug faster than a shot under the skin or into the arm.</p>",
      "steps": [
-      "<b>Remove the trigger.</b> If a drug is infusing, stop it now. Keep the IV line open with normal saline. You will need it.",
+      "<b>Remove the trigger.</b> If a drug is infusing, stop it now. Keep the IV line open with normal saline through new tubing, so no leftover drug or blood goes in. You will need it.",
       "<b>Call for help</b> (rapid response team). Stay with the client.",
       "<b>Give epinephrine IM</b> into the mid-anterolateral thigh (middle of the outer thigh). Usual adult dose: 0.3–0.5 mg of the 1 mg/mL strength, as prescribed or by protocol. Repeat every 5–15 minutes if symptoms continue.",
       "<b>Position the client.</b> Low BP: lay flat with legs raised. Breathing is the main problem and BP is stable: let the client sit up. Never let the client stand or walk.",
@@ -199,7 +199,10 @@
       "<b>Note the time.</b> If symptoms continue after 5–15 minutes, give a second auto-injector if one is available.",
       "<b>Tell EMS</b> the time and dose of epinephrine."
      ],
-     "example": "<b>In the community:</b> A school nurse is called to the cafeteria. A 14-year-old with a peanut allergy ate a peanut cookie 15 minutes ago. The student has hives, a hoarse voice, and has vomited. Three systems are involved after a known allergen. The nurse gives epinephrine now and calls 911, without waiting for a low BP."
+     "example": "<b>In the community:</b> A school nurse is called to the cafeteria. A 14-year-old with a peanut allergy ate a peanut cookie 15 minutes ago. The student has hives, a hoarse voice, and has vomited. Three systems are involved after a known allergen. The nurse gives epinephrine now and calls 911, without waiting for a low BP.",
+     "bullets": [
+      "<b>Nasal epinephrine:</b> a prescribed spray is another approved form for some clients. The rule is the same: use it first, then call 911."
+     ]
     },
     {
      "heading": "What should the client learn before discharge?",
@@ -460,7 +463,8 @@
       "<b>Measure</b> the red or swollen area. For cellulitis, <b>outline the red border with a skin marker</b> and write the date and time.",
       "<b>Compare with the other side</b>, such as both ankles or both knees.",
       "<b>Check circulation beyond the site</b>: pulses, color, warmth, capillary refill, movement, and feeling. Swelling can squeeze vessels and nerves.",
-      "Note the <b>type of drainage</b> from any wound."
+      "Note the <b>type of drainage</b> from any wound.",
+      "<b>New numbness, tingling, coolness, or a weak pulse</b> is not expected. Check circulation and feeling on both sides, then report it."
      ],
      "table": {
       "caption": "Surgical incision: expected healing vs. possible infection",
@@ -522,7 +526,8 @@
      },
      "bullets": [
       "Other references may use a slightly different fever cutoff, such as 38 °C. For this course, learn the slide numbers.",
-      "A stress-related rise in blood glucose can also appear during acute inflammation. Note it and follow up."
+      "A stress-related rise in blood glucose can also appear during acute inflammation. Note it and follow up.",
+      "In older adults, <b>new confusion</b> can be the first sign of a spreading infection, even without a fever."
      ],
      "example": "<b>At the bedside:</b> You get report on four clients. One had a knee scope and has mild warmth, T 37.3 °C. One has psoriasis and wants a steroid cream. One is 1 day after bowel surgery with T 38.9 °C, HR 118, RR 26, and WBC 15,500/mm³. One has a sprained wrist and is due for ibuprofen. The bowel-surgery client meets <b>every</b> systemic cutoff. See that client first and notify the provider.",
      "check": {
@@ -846,7 +851,7 @@
      "source": "Inflammation slide 22 (aspirin details added for the NCLEX)",
      "body": "<p>Aspirin reduces <b>inflammation, pain, and fever</b>. It also makes platelets less sticky, an <b>antiplatelet</b> effect. Because it blocks protective prostaglandins, it can irritate the stomach and cause <b>GI bleeding</b>.</p><p>Teach clients to take it with food. Hold it and check with the provider for clients on anticoagulants or with active ulcers. You judge that aspirin works for arthritis by <b>less pain and swelling</b>.</p>",
      "bullets": [
-      "<b>Reye syndrome:</b> never give aspirin to children or teens with a viral illness such as influenza or chickenpox, even a teen who is adult-sized. It starts with vomiting, lethargy, and confusion, and can injure the brain and liver.",
+      "<b>Reye syndrome:</b> never give aspirin to children or teens with a viral illness such as influenza or chickenpox, even a teen who is adult-sized. It starts with vomiting, lethargy, and confusion, and can injure the brain and liver. Send the child for emergency care now.",
       "<b>Salicylate toxicity:</b> early signs are <b>tinnitus</b> and hearing loss. Others are nausea, vomiting, <b>rapid, deep breathing</b>, and confusion.",
       "Toxicity often happens when a client takes high-dose aspirin plus another OTC product that also contains aspirin. Teach clients to read labels."
      ],
@@ -1011,7 +1016,9 @@
       "Take <b>in the morning with food</b>. This matches the body's natural cortisol rhythm and reduces sleep problems.",
       "<b>Never skip doses or stop suddenly.</b> Always <b>taper</b> as prescribed.",
       "Tell every provider, including dentists and surgeons, about steroid use.",
-      "Check glucose as directed, protect bones, and report small signs of infection."
+      "Check glucose as directed, protect bones, and report small signs of infection.",
+      "<b>Missed dose:</b> take it when you remember that day. If it is almost time for the next dose, skip the missed one. Never double up.",
+      "<b>Vomiting or NPO?</b> The body still needs the steroid. Call the provider, who can order it by another route, such as IV."
      ],
      "analogy": "Long-term steroids are like a substitute teacher who has run the class for months. The regular teacher (the adrenal glands) went home. If the substitute leaves without warning, no one is in charge. A taper brings the regular teacher back slowly.",
      "example": "<b>At the bedside:</b> A 15-year-old with Crohn's disease says, \"My face is round and I have acne. I'm going to stop taking it.\" With teens, <b>first explore the body-image concern</b>: \"Tell me how this is affecting you at school.\" Teens keep taking a drug more often when they feel heard. Then explain why it cannot stop suddenly.",
@@ -1238,14 +1245,16 @@
      "bullets": [
       "<b>Elevate</b> the part above the heart. Gravity helps fluid drain back, so swelling goes down.",
       "<b>Ice</b> causes vasoconstriction. Less blood flows in and less fluid leaks out. It also numbs the nerves.",
-      "<b>Position and rest</b> the part. Moving an inflamed joint adds pain and swelling. Support it with pillows or a splint."
+      "<b>Position and rest</b> the part. Moving an inflamed joint adds pain and swelling. Support it with pillows or a splint.",
+      "<b>Compress</b> with a snug, not tight, elastic wrap. It limits swelling in a fresh sprain. Check the fingers or toes often."
      ],
      "steps": [
       "Apply ice in the <b>first 24–48 hours</b> after an acute injury.",
       "Always put a <b>cloth barrier</b> between the ice and the skin to prevent cold injury.",
       "Leave it on <b>15–20 minutes at a time</b>, then remove it so the skin can recover.",
       "Check <b>circulation, movement, and sensation</b> beyond the ice or wrap: color, warmth, capillary refill, numbness, or tingling.",
-      "If the client has <b>reduced feeling or fragile skin</b>, check the skin under the ice yourself, often. Do not rely on the client to tell you."
+      "If the client has <b>reduced feeling or fragile skin</b>, check the skin under the ice yourself, often. Do not rely on the client to tell you.",
+      "If the area beyond the ice or wrap turns <b>pale, cool, numb, or tingly</b>, loosen the wrap and remove the ice first. Then reassess, and notify the provider if it does not improve."
      ],
      "analogy": "Ice is like closing the tap on a flooded sink: less water comes in. Heat opens the tap wider. That is good for loosening stiff joints, but bad when the sink is already overflowing."
     },
@@ -1396,7 +1405,8 @@
       "Give <b>IV fluids, pain medicine, and antiemetics</b> as prescribed. Holding pain medicine \"so it won't mask symptoms\" is outdated.",
       "In clients with diabetes who are NPO, check glucose and hold oral diabetes drugs as prescribed.",
       "<b>Watch for worsening systemic signs:</b> rising T, HR, and RR. Notify the provider promptly.",
-      "Suspected <b>appendicitis: no heat, no laxatives, no enemas.</b> These raise blood flow or pressure and can make the appendix burst."
+      "Suspected <b>appendicitis: no heat, no laxatives, no enemas.</b> These raise blood flow or pressure and can make the appendix burst.",
+      "<b>Sudden pain relief, then belly-wide pain and a rigid abdomen</b> suggests the appendix has burst. Notify the surgeon at once."
      ],
      "example": "<b>At the bedside:</b> A client with appendicitis says, \"The pain suddenly got better 30 minutes ago, but now my whole belly hurts.\" The abdomen is rigid, T 39.1 °C, HR 124, RR 26, BP 96/58. Sudden relief, then pain everywhere and a rigid belly, suggests <b>perforation</b>. The nurse notifies the surgeon immediately using SBAR.",
      "check": {
@@ -1655,7 +1665,8 @@
      "bullets": [
       "Plot height and weight on a <b>growth chart</b> at each visit.",
       "Refer to a <b>dietitian</b> for high-calorie, nutrient-dense meals. Never encourage skipping meals.",
-      "Ask teens <b>privately</b> about body image, school, and friends. Teens may stop drugs like steroids if their concerns are ignored."
+      "Ask teens <b>privately</b> about body image, school, and friends. Teens may stop drugs like steroids if their concerns are ignored.",
+      "Avoid <b>aspirin and NSAIDs such as ibuprofen</b> for joint pain in Crohn’s disease or ulcerative colitis. They can trigger a flare or bleeding."
      ],
      "example": "<b>At the bedside:</b> A 15-year-old with Crohn's disease is below the expected height for age. Helpful actions: plot growth, refer to a dietitian, and ask privately how the illness affects school and body image. Not helpful: skipping meals to cut diarrhea, or aspirin for joint pain."
     },
@@ -1665,7 +1676,7 @@
      "source": "Inflammation slide 24 (dosing and aspirin points added)",
      "body": "<p>The slides list care approaches for children: <b>child life support</b>, <b>play therapy</b>, and <b>noninvasive imaging</b> when it will answer the question. An ultrasound is one example.</p><p>For a feverish child with a viral illness, use weight-based acetaminophen, small frequent fluids, and output tracking. Never aspirin.</p>",
      "bullets": [
-      "Calculate every drug dose by <b>weight in kilograms</b>. Clarify any dose that does not match.",
+      "Calculate every drug dose by <b>weight in kilograms</b>. Clarify any dose that does not match. Acetaminophen is usually 10–15 mg/kg per dose, so a 20 kg child gets 200–300 mg.",
       "Use a child life specialist and <b>play</b> to prepare a young child, close to the time of the procedure.",
       "<b>No aspirin</b> for fever or pain in a child with a viral illness (Reye syndrome).",
       "The UAP can measure and record output. The RN assesses perfusion and teaches."
@@ -1683,7 +1694,8 @@
      "bullets": [
       "<b>Hypersensitivity to nonpathogenic stimuli:</b> overreacting to harmless things, such as new allergy-type symptoms.",
       "Pregnancy <b>can contribute to chronic inflammatory diseases</b>.",
-      "<b>Preeclampsia</b> is an <b>inflammation-mediated hypertensive disorder</b>. Inflammation damages the blood vessel lining, causing high BP and organ stress, usually after 20 weeks."
+      "<b>Preeclampsia</b> is an <b>inflammation-mediated hypertensive disorder</b>. Inflammation damages the blood vessel lining, causing high BP and organ stress, usually after 20 weeks.",
+      "<b>Severe-range BP</b> is 160/110 mm Hg or higher. Pain in the upper right belly is another warning sign."
      ],
      "analogy": "Pregnancy turns the immune thermostat down a few degrees to keep the baby comfortable. But the house can still overheat in unexpected rooms, like the vessel lining in preeclampsia.",
      "example": "<b>At the bedside:</b> A client at 32 weeks has BP 152/98 and 2+ protein in the urine. Which finding needs reporting now: mild ankle swelling, a severe headache with blurred vision, frequent urination, or mild backache? <b>The severe headache with vision changes.</b> The nurse notifies the provider right away."

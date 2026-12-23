@@ -1,0 +1,95 @@
+{
+ "center": "Sterile technique and wound culture",
+ "note": "Keeping germs out of the wound, then finding the germ that is truly causing infection.",
+ "branches": [
+  {
+   "title": "Sterile field rules",
+   "link": "stays safe by",
+   "kind": "concept",
+   "points": [
+    "Sterile touches only sterile; when in doubt, it is contaminated",
+    "Outer 2.5 cm (1 inch) border is contaminated",
+    "Out of sight or below the waist is contaminated",
+    "Wet field on a non-sterile surface: set up a new one"
+   ]
+  },
+  {
+   "title": "Open gloving",
+   "link": "needs hands gloved by",
+   "kind": "action",
+   "points": [
+    "Bare fingers touch only the inside of the first cuff",
+    "Gloved fingers touch only the outside of the second glove",
+    "Touched skin or a clean item? Start over with new gloves",
+    "Closed method only with a sterile gown; gown cuffs are not sterile"
+   ]
+  },
+  {
+   "title": "Assess and measure",
+   "link": "starts with",
+   "kind": "test",
+   "points": [
+    "Centimeters: length head to toe × width side to side × depth",
+    "12 o’clock always points to the client’s head",
+    "Undermining is a shelf; tunneling is a narrow channel",
+    "Infection: spreading redness, more pain, warmth, thick or foul drainage, fever"
+   ]
+  },
+  {
+   "title": "Collect the culture",
+   "link": "is completed by",
+   "kind": "action",
+   "points": [
+    "Culture before the first antibiotic dose",
+    "Cleanse with saline first, then swab living tissue at the wound base",
+    "Rotate over 1 cm² for 5 seconds; never pus, eschar, or edges",
+    "Crush the ampule, label at the bedside, send promptly"
+   ]
+  },
+  {
+   "title": "Cleanse the wound",
+   "link": "depends on",
+   "kind": "action",
+   "points": [
+    "Normal saline, least to most contaminated, new swab each stroke",
+    "Open wound: center outward",
+    "Incision: along the line first, then each side",
+    "No hydrogen peroxide on healing tissue"
+   ]
+  },
+  {
+   "title": "Stop and report",
+   "link": "can reveal",
+   "kind": "danger",
+   "points": [
+    "Sepsis: fever, fast pulse, low blood pressure, confusion: rapid response",
+    "Probe touches bone: possible osteomyelitis",
+    "Report says “resistant”: call for a new antibiotic order",
+    "Do not delegate sterile field care or cultures to UAP"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 1,
+   "label": "Sterile gloves are needed to touch items on the field"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "Cleansing removes surface germs that would spoil the culture"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Signs of infection are the reason to culture"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "Results show whether the antibiotic will work"
+  }
+ ],
+ "nclex": "If sterility is in doubt, replace it. For infection, culture first, then give the first antibiotic dose without delay. If sepsis signs appear, call rapid response first."
+}

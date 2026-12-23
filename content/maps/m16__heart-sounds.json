@@ -1,0 +1,90 @@
+{
+ "center": "Heart sounds",
+ "note": "What each heart sound means, and when an extra sound is a warning.",
+ "branches": [
+  {
+   "title": "Normal lub-dub",
+   "link": "starts with",
+   "kind": "concept",
+   "points": [
+    "Sounds come from valves closing, not opening",
+    "S1: mitral and tricuspid close; comes with carotid pulse",
+    "S2: aortic and pulmonic close; loudest at the top",
+    "S2 split that comes and goes with breathing is normal"
+   ]
+  },
+  {
+   "title": "Exam and technique",
+   "link": "is heard using",
+   "kind": "test",
+   "points": [
+    "Inspect, palpate, percuss, then listen",
+    "Feel the carotids one at a time",
+    "Diaphragm, firm: S1, S2. Bell, light: S3, S4",
+    "Listen on bare skin"
+   ]
+  },
+  {
+   "title": "Where to listen",
+   "link": "is checked at",
+   "kind": "test",
+   "points": [
+    "Aortic: right second space. Pulmonic: left second space",
+    "Erb’s point: left third space",
+    "Tricuspid: left lower breastbone edge",
+    "Mitral and apical pulse: fifth space, midclavicular line"
+   ]
+  },
+  {
+   "title": "S3 and S4 gallops",
+   "link": "may include",
+   "kind": "sign",
+   "points": [
+    "S3 comes after S2: a very full ventricle",
+    "S4 comes before S1: a stiff ventricle",
+    "S3 can be normal in children, young adults, late pregnancy",
+    "S4 can be normal in adult athletes and older adults"
+   ]
+  },
+  {
+   "title": "Murmurs",
+   "link": "may also include",
+   "kind": "sign",
+   "points": [
+    "Swishing sound from rough, turbulent blood flow",
+    "Often innocent in a pink newborn who feeds well",
+    "Infant: poor feeding, blue color, or low oxygen needs follow-up",
+    "Healthy adults should have none"
+   ]
+  },
+  {
+   "title": "When to report",
+   "link": "becomes urgent with",
+   "kind": "danger",
+   "points": [
+    "New S3 with crackles and weight gain: fluid overload",
+    "New murmur with fainting, dizziness, or chest pain",
+    "Any S4 in a child",
+    "Heartbeat tap shifted down and left: enlarged left ventricle"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Pressing the bell hard hides low S3 and S4 sounds"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "The same S3 is normal or a warning; check the client"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "New murmur plus symptoms means blocked or leaking flow"
+  }
+ ],
+ "nclex": "Judge the sound with the client. A new sound plus new symptoms needs a report; an expected sound in a well client gets charted."
+}

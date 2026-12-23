@@ -511,7 +511,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "values-codes|Self-check: are you ready for ethical dilemmas?",
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "Report to the charge nurse or supervisor right away to protect clients."
+   ]
   },
   {
    "id": "m44-pro-004",
@@ -682,7 +689,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "Its standards cannot be bargained away, even on a short-staffed shift."
+   ]
   },
   {
    "id": "m44-pro-009",
@@ -718,7 +731,7 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -750,7 +763,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -854,7 +867,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|What if a capable client refuses?"
+   ],
+   "hl": [
+    "Ask what the client understands and why they are refusing."
+   ]
   },
   {
    "id": "m44-pro-014",
@@ -875,7 +894,7 @@
     "Incorrect. Employer policies do guide practice, but the ANA Code is the ethical standard for all U.S. nurses, not only members of the association."
    ],
    "priority": false,
-   "rationale": "The Nightingale Pledge (1893) was written by Lystra Gretter at the Farrand Training School in Detroit and modeled on the Hippocratic Oath. It is considered the first U.S. nursing code of ethics and is still recited at ceremonies, but it is not the working standard. The ANA Code (nine provisions) is the nonnegotiable ethical standard and social contract for U.S. nurses, and the ICN Code (four elements) guides nurses internationally, including in the United States. The Florence Nightingale option is tempting because of the name, but she did not write the pledge, and boards enforce the practice act.",
+   "rationale": "The Nightingale Pledge (1893) was written by Lystra Gretter at the Farrand Training School in Detroit and modeled on the Hippocratic Oath. It is considered the first U.S. nursing code of ethics and is still recited at ceremonies, but it is not the working standard. The ANA Code (nine provisions in 2015, ten in 2025) is the nonnegotiable ethical standard and social contract for U.S. nurses, and the ICN Code (four elements) guides nurses internationally, including in the United States. The Florence Nightingale option is tempting because of the name, but she did not write the pledge, and boards enforce the practice act.",
    "takeaway": "The Nightingale Pledge is historic and ceremonial; the ANA Code is the current, nonnegotiable U.S. ethical standard; the ICN Code guides nurses worldwide.",
    "hintContent": "Separate the three documents by their role today: ceremonial, international guide, or the U.S. nonnegotiable standard.",
    "hintStrategy": "In “indicates understanding” items, eliminate statements that make a code optional, misattribute it, or limit who it applies to.",
@@ -947,7 +966,15 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|What are the five core principles?",
+    "ethical-principles|Doing good with the least harm"
+   ],
+   "hl": [
+    "Holding an opioid when respirations are 8/min",
+    "If it is to prevent harm, think nonmaleficence."
+   ]
   },
   {
    "id": "m44-pro-017",
@@ -1083,7 +1110,7 @@
    "alsoTests": [],
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -1318,7 +1345,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true
   },
@@ -1382,7 +1409,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -1756,7 +1783,7 @@
    ],
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true
   },
@@ -1824,7 +1851,7 @@
    ],
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   }
  ]

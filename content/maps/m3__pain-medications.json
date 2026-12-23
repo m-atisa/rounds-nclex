@@ -1,0 +1,87 @@
+{
+ "center": "Pain medications",
+ "note": "Check sedation before every opioid dose. A sleepy client gets no more opioid.",
+ "branches": [
+  {
+   "title": "Steps and timing",
+   "link": "are chosen by",
+   "kind": "concept",
+   "points": [
+    "Match the step to severity; skip steps if severe",
+    "Constant pain: scheduled; changing pain: as needed",
+    "Recheck: IV 15–30 minutes, oral 30–60 minutes"
+   ]
+  },
+  {
+   "title": "Nonopioids",
+   "link": "start with",
+   "kind": "med",
+   "points": [
+    "Acetaminophen: liver; adult limit 4 g a day",
+    "Count hidden APAP in cold medicines",
+    "NSAIDs: bleeding, kidneys, heart, fluid"
+   ]
+  },
+  {
+   "title": "Opioids",
+   "link": "add for severe pain",
+   "kind": "med",
+   "points": [
+    "Full agonists have no ceiling",
+    "Nalbuphine, butorphanol: withdrawal in dependent clients",
+    "Fentanyl patch: opioid-tolerant only, no heat",
+    "No codeine under age 12"
+   ]
+  },
+  {
+   "title": "Sedation and breathing",
+   "link": "can cause",
+   "kind": "danger",
+   "points": [
+    "Sleepiness comes before slow breathing",
+    "POSS 3: hold, monitor, notify",
+    "POSS 4: stop, call, naloxone, support breaths",
+    "Naloxone wears off first: watch again"
+   ]
+  },
+  {
+   "title": "Helpers for other pain",
+   "link": "are boosted by",
+   "kind": "med",
+   "points": [
+    "Nerve pain: gabapentin, duloxetine, lidocaine patch",
+    "Bone pain: dexamethasone, zoledronic acid",
+    "Spasm: muscle relaxants; watch for falls"
+   ]
+  },
+  {
+   "title": "Teach and protect",
+   "link": "need this teaching:",
+   "kind": "teach",
+   "points": [
+    "Senna daily: constipation does not fade",
+    "Only the client presses the PCA button",
+    "Older adults: start low, no meperidine",
+    "Tolerance is not addiction; taper, do not stop"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "every dose needs a sedation check first"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "label": "nonopioids lower the opioid dose needed"
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "label": "gabapentin plus an opioid adds breathing risk"
+  }
+ ],
+ "nclex": "Before an opioid, ask: is the client easy to wake and stay awake? If not, hold it, stay, and act on breathing."
+}

@@ -65,7 +65,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "values-codes|What are the five AACN professional values?",
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "If staff mock a client, step in right away, then speak with them in private."
+   ]
   },
   {
    "id": "m44-x1-003",
@@ -193,7 +200,16 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "values-codes|Values, beliefs, and attitudes",
+    "ethical-principles|What if a capable client refuses?"
+   ],
+   "hl": [
+    "Belief: “Prayer alone will heal my infection.”",
+    "Find the value behind a choice. Then solve the problem with the client",
+    "Ask what the client understands and why they are refusing."
+   ]
   },
   {
    "id": "m44-x1-007",
@@ -446,7 +462,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "values-codes|What are the five AACN professional values?"
+   ],
+   "hl": [
+    "Staying to calm a scared client; helping a swamped co-worker or another provider"
+   ]
   },
   {
    "id": "m44-x1-013",
@@ -508,7 +530,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "values-codes|What do the nursing codes of ethics say?"
+   ],
+   "hl": [
+    "Owes the same duties to self as to others: own health and safety, integrity of character, competence, and growth"
+   ]
   },
   {
    "id": "m44-x1-015",
@@ -632,7 +660,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -655,7 +683,7 @@
     "Correct. Generating and sharing research to improve practice advances the profession."
    ],
    "priority": false,
-   "rationale": "The ANA Code’s nine provisions group into the client (1–3), the nurse (4–6), and the profession and society (7–9). Conducting research and disseminating findings to build nursing knowledge is the core of Provision 7. Provision 9 is the tempting distractor because presenting at a conference feels like acting through the profession, but Provision 9 refers to nursing organizations advocating for social justice and health policy. Learn each provision by a bedside example rather than by number alone.",
+   "rationale": "The nine provisions in the 2015 ANA Code group into the client (1–3), the nurse (4–6), and the profession and society (7–9). Conducting research and disseminating findings to build nursing knowledge is the core of Provision 7. Provision 9 is the tempting distractor because presenting at a conference feels like acting through the profession, but Provision 9 refers to nursing organizations advocating for social justice and health policy. Learn each provision by a bedside example rather than by number alone.",
    "takeaway": "Nursing research and evidence-based standards reflect ANA Code Provision 7.",
    "hintContent": "Decide whether the nurse’s work is aimed at one client, at herself, at the knowledge base of nursing, or at public policy.",
    "hintStrategy": "Group the provisions by theme (client, nurse, profession and society), then pick the one whose theme matches the action.",
@@ -892,7 +920,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "values-codes|What is values clarification?",
+    "values-codes|What if your values clash with an assignment?"
+   ],
+   "hl": [
+    "Before caring for a client whose choices bother you, ask, “What do I value here? How might it show in my care?”",
+    "It does not let you refuse a whole group of clients"
+   ]
   },
   {
    "id": "m44-x1-026",
@@ -1097,7 +1133,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|What if a capable client refuses?"
+   ],
+   "hl": [
+    "The reason is often fixable, such as fear, cost, pain, or wrong information.",
+    "Ask what the client understands and why they are refusing."
+   ]
   },
   {
    "id": "m44-x1-032",
@@ -1192,7 +1235,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "the client may take time to decide and may withdraw at any time without penalty."
+   ]
   },
   {
    "id": "m44-x1-035",
@@ -1351,7 +1400,14 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent",
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "Use a qualified medical interpreter, not family, when the client speaks another language."
+   ]
   },
   {
    "id": "m44-x1-040",
@@ -1443,7 +1499,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "mandatory abuse and disease reports, a court order, or a serious threat to a specific person.",
+    "If unsure, ask the privacy officer."
+   ]
   },
   {
    "id": "m44-x1-043",
@@ -1473,7 +1536,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ethical-principles|North Carolina practice note",
+    "ethical-principles|Advance directives, ethics committees, and decisions"
+   ],
+   "hl": [
+    "names an agent, who decides only when the client cannot. The client can change or cancel it."
+   ]
   },
   {
    "id": "m44-x1-044",
@@ -1535,7 +1605,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "A court-appointed guardian gives consent, but still explain care to the client."
+   ]
   },
   {
    "id": "m44-x1-046",
@@ -1568,7 +1644,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "Do not lie or agree to deceive.",
+    "so arrange that talk promptly."
+   ]
   },
   {
    "id": "m44-x1-047",
@@ -1822,7 +1905,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ethical-principles|Who decides? Capacity and informed consent"
+   ],
+   "hl": [
+    "Capacity means the client can understand, reason, and choose.",
+    "Assess capacity for the specific decision."
+   ]
   },
   {
    "id": "m44-x1-053",
@@ -1859,7 +1949,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "guide": [
+    "ethical-principles|Culture, pain, and teaching as ethical duties"
+   ],
+   "hl": [
+    "Assess individual beliefs: not everyone follows every rule of their faith. Ask; do not stereotype."
+   ]
   },
   {
    "id": "m44-x1-054",
@@ -1896,7 +1992,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "mandatory abuse and disease reports, a court order, or a serious threat to a specific person.",
+    "Handoff to the oncoming nurse"
+   ]
   },
   {
    "id": "m44-x1-055",
@@ -2094,9 +2197,15 @@
    ],
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "morality|Where morals come from, and spotting moral issues"
+   ],
+   "hl": [
+    "ask the client what he understands and tell the surgeon he may lack full information before signing."
+   ]
   },
   {
    "id": "m44-x1-060",
@@ -2193,7 +2302,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?",
+    "morality|Moral distress and strategies for ethical practice"
+   ],
+   "hl": [
+    "intentionally causing death is not",
+    "they must not abandon the client."
+   ]
   },
   {
    "id": "m44-x1-063",
@@ -2321,7 +2438,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-dilemmas|HIV and genetic testing: whose information?",
+    "ethical-principles|Truth to the client, privacy from others"
+   ],
+   "hl": [
+    "Results are private",
+    "Standard precautions protect you."
+   ]
   },
   {
    "id": "m44-x1-067",
@@ -2385,7 +2510,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "morality|North Carolina practice note"
+   ],
+   "hl": [
+    "Suspected abuse or neglect of a disabled adult needing protective services is reported to county DSS"
+   ]
   },
   {
    "id": "m44-x1-069",
@@ -2476,8 +2607,15 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
-   "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "difficulty": 2,
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "guide": [
+    "morality|Common traps: look-alikes to tell apart",
+    "morality|Outcome thinking vs duty thinking"
+   ],
+   "hl": [
+    "Triage score = utility; same criteria for all = justice"
+   ]
   },
   {
    "id": "m44-x1-072",
@@ -2599,7 +2737,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true
   },
@@ -2637,7 +2775,7 @@
    "alsoTests": [],
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
-   "difficulty": 3,
+   "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care"
   },
   {
@@ -2678,7 +2816,15 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "morality|Fidelity, accountability, and responsibility"
+   ],
+   "hl": [
+    "Notify the provider and follow new orders.",
+    "Document the facts in the record.",
+    "Do not mention the event report in the chart."
+   ]
   },
   {
    "id": "m44-x1-078",
@@ -3073,7 +3219,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "ethical-principles|Applying Provision 2: whose needs come first?"
+   ],
+   "hl": [
+    "First consider the client and what best meets the client’s needs.",
+    "The nurse tells the provider about the unmet teaching need."
+   ]
   },
   {
    "id": "m44-x1-088",

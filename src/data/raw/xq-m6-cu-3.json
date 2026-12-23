@@ -138,7 +138,14 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "If sodium climbs too fast, pause the infusion and call the provider, even if the client looks better.",
+    "providers usually cap the rise at about 8 to 10 mEq/L in 24 hours"
+   ]
   },
   {
    "id": "m6-ivt-005",
@@ -241,7 +248,7 @@
    "alsoTests": [],
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "bestAnswer": true
   },
@@ -585,7 +592,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Matching the fluid to the sodium",
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "Often fluid restriction, not more saline"
+   ]
   },
   {
    "id": "m6-ivt-018",
@@ -821,7 +835,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Hypotonic fluids: never for brain or third-space risk",
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "a change in level of consciousness (often first), motor or sensory deficits, and pupils that change size or react slowly to light"
+   ]
   },
   {
    "id": "m6-ivt-025",
@@ -920,7 +941,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Hypertonic fluids: uses, risks, and 3% saline"
+   ],
+   "hl": [
+    "For new crackles or dyspnea, stop the infusion, sit the client up, give oxygen, and call."
+   ]
   },
   {
    "id": "m6-ivt-028",
@@ -1060,7 +1087,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 1,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "guide": [
+    "fe-iv-tonicity-safety|Sterile technique, labels, and tubing changes"
+   ],
+   "hl": [
+    "Include any additives, the date and time hung, and your initials.",
+    "Chart the fluid, the rate, and how the site looks now."
+   ]
   },
   {
    "id": "m6-ivt-032",
@@ -1264,7 +1298,7 @@
    ],
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
    "bestAnswer": true
   },
@@ -1299,7 +1333,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Macrodrip, microdrip, and setting the pump"
+   ],
+   "hl": [
+    "If the rate is wrong, fix the rate first."
+   ]
   },
   {
    "id": "m6-ivt-039",
@@ -1401,7 +1441,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Infiltration vs. phlebitis"
+   ],
+   "hl": [
+    "Strong fluids such as 3% saline and D10 or higher fall in this group.",
+    "Cool, pale, swollen, painful; may be taut"
+   ]
   },
   {
    "id": "m6-ivt-042",
@@ -1432,7 +1479,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 1,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "fe-iv-tonicity-safety|Sterile technique, labels, and tubing changes"
+   ],
+   "hl": [
+    "Keep the spike and tubing ends sterile. If one touches anything, replace it."
+   ]
   }
  ]
 }

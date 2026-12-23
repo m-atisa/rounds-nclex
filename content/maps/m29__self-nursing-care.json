@@ -1,0 +1,89 @@
+{
+ "center": "Nursing care for self-concept",
+ "note": "Safety first, then trust, fair limits, and small wins.",
+ "branches": [
+  {
+   "title": "Safety first",
+   "link": "always starts with",
+   "kind": "danger",
+   "points": [
+    "Ask directly about suicide or aggression",
+    "Harmful item in hand: stay, call help",
+    "Chest pain needs assessment, even when shouting"
+   ]
+  },
+  {
+   "title": "Build trust",
+   "link": "is built on",
+   "kind": "action",
+   "points": [
+    "Explain care and keep promises",
+    "Missed one? Own it and act",
+    "No false reassurance or secret promises"
+   ]
+  },
+  {
+   "title": "Set limits",
+   "link": "is protected by",
+   "kind": "action",
+   "points": [
+    "Name behavior, expectation, and choices",
+    "All staff keep the same plan",
+    "Never withhold needed care"
+   ]
+  },
+  {
+   "title": "Small wins",
+   "link": "grows with",
+   "kind": "teach",
+   "points": [
+    "Small goals the client chooses",
+    "Praise the exact skill",
+    "Missed goal: ask what got in the way"
+   ]
+  },
+  {
+   "title": "Therapy and medicines",
+   "link": "is treated with",
+   "kind": "med",
+   "points": [
+    "CBT tests thoughts; DBT calms emotions",
+    "Nurse coaches skills already taught",
+    "Early antidepressant use: watch suicide risk"
+   ]
+  },
+  {
+   "title": "Team and family",
+   "link": "is shared with",
+   "kind": "concept",
+   "points": [
+    "AP: hygiene and reporting",
+    "RN: assess, teach, evaluate",
+    "Family needs the client’s permission for information"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 2,
+   "label": "Limits never delay needed care"
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "label": "Trust helps clients try new steps"
+  },
+  {
+   "from": 4,
+   "to": 0,
+   "label": "More energy can raise early risk"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "One plan prevents mixed messages"
+  }
+ ],
+ "nclex": "Safety, then acknowledge, then a calm limit with choices. Best proof of progress is what the client does."
+}

@@ -138,7 +138,14 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cellulitis|Red flags: when cellulitis is spreading",
+    "cellulitis|Recognize it: assessment and marking the border"
+   ],
+   "hl": [
+    "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher"
+   ]
   },
   {
    "id": "m9-cel-005",
@@ -747,7 +754,7 @@
    ],
    "cjmm": "Take Action",
    "focus": "Prioritization",
-   "difficulty": 1,
+   "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "bestAnswer": true
   },
@@ -780,7 +787,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cellulitis|Recognize it: assessment and marking the border",
+    "cellulitis|Treatment: antibiotics, drainage, elevation, and comfort"
+   ],
+   "hl": [
+    "by about 48 hours, the red area is shrinking inside the first line and the fever is gone"
+   ]
   },
   {
    "id": "m9-cel-024",
@@ -889,7 +903,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "guide": [
+    "cellulitis|Which germ? Strep, staph, and MRSA"
+   ],
+   "hl": [
+    "cover the wound, wash hands after touching the bandage, never squeeze it, do not share towels, razors, or gear"
+   ]
   },
   {
    "id": "m9-cel-027",
@@ -990,7 +1010,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "guide": [
+    "cellulitis|Red flags: when cellulitis is spreading",
+    "cellulitis|Recognize it: assessment and marking the border"
+   ],
+   "hl": [
+    "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher"
+   ]
   },
   {
    "id": "m9-cel-030",
@@ -1268,7 +1295,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cellulitis|Nursing priorities and self-care teaching",
+    "cellulitis|Worked case: Ms. Gonzalez with leg cellulitis"
+   ],
+   "hl": [
+    "have the client repeat the plan in their own words, through a trained interpreter if needed"
+   ]
   },
   {
    "id": "m9-cel-038",
@@ -1332,7 +1366,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cellulitis|Recognize it: assessment and marking the border"
+   ],
+   "hl": [
+    "A cut made in a lake, river, or sea can carry germs that the usual strep and staph drugs do not cover"
+   ]
   },
   {
    "id": "m9-cel-040",
@@ -1431,7 +1471,15 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "guide": [
+    "cellulitis|What cellulitis is and how it starts",
+    "cellulitis|Treatment: antibiotics, drainage, elevation, and comfort"
+   ],
+   "hl": [
+    "Usually the immune system keeps the infection in one place.",
+    "Germs can then spread through the lymph channels and into the blood."
+   ]
   }
  ]
 }

@@ -223,7 +223,10 @@
      "check": {
       "q": "A night-shift nurse sleeps poorly on days off. Which cause group is this?",
       "a": "Sociocultural: shift work changes the body clock. Teach a steady schedule, blackout curtains, and limited caffeine late in the shift."
-     }
+     },
+     "bullets": [
+      "Drowsy driving comes first. A client who dozes at stoplights or nearly crashes should not drive while sleepy. Arrange a ride and report it the same day."
+     ]
     },
     {
      "heading": "Insomnia: types, risks, and CBT-I first",
@@ -295,7 +298,10 @@
      "check": {
       "q": "A client says, “I take the CPAP mask off after an hour because my nose is so dry.” Best response?",
       "a": "Ask about the humidifier setting and mask fit, and report it to the provider or supplier. A heated humidifier often fixes it. Do not just tell him to keep trying."
-     }
+     },
+     "bullets": [
+      "Oxygen does not hold the airway open. If oxygen is ordered, add it to the CPAP. Do not take the CPAP off."
+     ]
     },
     {
      "heading": "Narcolepsy and hypersomnia: sleep that intrudes",
@@ -314,7 +320,8 @@
      "body": "<p><b>Restless legs syndrome</b> is a neurologic disorder. The client feels an urge to move the legs, often with crawling or aching feelings. It starts or worsens at rest and in the evening. Walking or stretching relieves it for a while. It delays sleep.</p><p><b>Periodic limb movement disorder</b> is different. The legs jerk every 20 to 40 seconds during sleep. The client often does not know; the partner reports the kicks, or a sleep study finds them.</p><p>Course risk factors are pregnancy, iron deficiency, end-stage kidney disease, neuropathy, and onset before age 40. Early-onset RLS often runs in families.</p><p><b>Check ferritin and iron first.</b> The 2024 AASM guideline advises iron if ferritin is 75 ng/mL or less or transferrin saturation is under 20%. Gabapentin, gabapentin enacarbil, and pregabalin are first-line drugs. Dopamine agonists such as pramipexole can cause <b>augmentation</b>: symptoms start earlier, grow stronger, or spread to the arms.</p>",
      "bullets": [
       "<b>Comfort measures:</b> walking, stretching, leg massage, a warm bath, and mentally engaging tasks in the evening.",
-      "<b>Avoid triggers:</b> caffeine, alcohol, nicotine, and sedating antihistamines such as diphenhydramine. Some antidepressants and antinausea drugs worsen RLS; report them."
+      "<b>Avoid triggers:</b> caffeine, alcohol, nicotine, and sedating antihistamines such as diphenhydramine. Some antidepressants and antinausea drugs worsen RLS; report them.",
+      "Iron tablets: take with vitamin C, not with tea, coffee, milk, or antacids."
      ],
      "check": {
       "q": "A client on pramipexole for 2 years says his leg symptoms now start at noon and reach his arms. What do you suspect?",
@@ -449,7 +456,10 @@
      "check": {
       "q": "After 4 weeks of CPAP, which finding best shows the goal is met?",
       "a": "The spouse reports no breathing pauses, and the client wakes rested with no morning headache. Machine data showing nightly use support it."
-     }
+     },
+     "bullets": [
+      "Delegation: assistive personnel can watch for and report snoring with pauses or an oxygen alarm. The RN assesses sedation, teaches CPAP care, and decides about medicines."
+     ]
     },
     {
      "heading": "Common traps: sleep look-alikes and wrong moves",

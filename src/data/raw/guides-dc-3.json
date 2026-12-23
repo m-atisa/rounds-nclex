@@ -163,13 +163,14 @@
      "heading": "Potassium chloride riders: check mEq per hour",
      "keyIdea": "Before running KCl, check both the mL/hr and the mEq/hr; peripheral potassium usually must not exceed 10 mEq/hr.",
      "source": "ISMP safe-practice guidance (leading/trailing zeros, high-alert drugs); standard IV potassium administration policy",
-     "body": "<p>IV <b>potassium chloride (KCl)</b> is a high-alert drug. Too much too fast can stop the heart. So there are firm rules.</p><p>For a KCl rider, do two calculations. First, the pump rate: mL ÷ hours. Second, the dose rate: <b>mEq ÷ hours = mEq/hr</b>. Compare the dose rate with policy. Through a peripheral IV, the usual limit is <b>10 mEq/hr</b>. Faster rates usually need a central line and a cardiac monitor, per policy.</p><p>Before you hang it, check the latest potassium level and the client's urine output. Potassium leaves the body through the kidneys.</p>",
+     "body": "<p>IV <b>potassium chloride (KCl)</b> is a high-alert drug. Too much too fast can stop the heart. So there are firm rules.</p><p>For a KCl rider, do two calculations. First, the pump rate: mL ÷ hours. Second, the dose rate: <b>mEq ÷ hours = mEq/hr</b>. Compare the dose rate with policy. For the shortest safe time, divide the mEq by the limit: 20 mEq ÷ 10 mEq/hr = 2 hours. Through a peripheral IV, the usual limit is <b>10 mEq/hr</b>. Faster rates usually need a central line and a cardiac monitor, per policy.</p><p>Before you hang it, check the latest potassium level and the client's urine output. Potassium leaves the body through the kidneys.</p>",
      "bullets": [
       "Never give KCl by IV push or as an undiluted bolus.",
       "Always use a pump. Never run KCl by gravity.",
       "Get an independent double check of the drug, dose, and pump rate.",
       "Watch the IV site. KCl can burn and cause phlebitis.",
-      "Hold and call if urine output is low or the order is faster than policy allows."
+      "Hold and call if urine output is low or the order is faster than policy allows.",
+      "Drug labels prefer a central line for concentrated KCl bags. With a peripheral IV, check the site often for burning or swelling."
      ],
      "example": "<p><b>Order:</b> KCl 10 mEq in 100 mL IV over 1 hour, peripheral IV.</p><p><b>Pump rate:</b> 100 mL ÷ 1 h = 100 mL/hr.</p><p><b>Dose rate:</b> 10 mEq ÷ 1 h = 10 mEq/hr. This is within the usual 10 mEq/hr limit.</p><p><b>Unsafe version:</b> The same bag over 30 minutes is 100 ÷ 30 × 60 = 200 mL/hr. That is 10 mEq ÷ 0.5 h = 20 mEq/hr. Do not start it. Clarify with the prescriber.</p>"
     },
@@ -177,7 +178,7 @@
      "heading": "Recalculating an IV that is behind",
      "keyIdea": "New rate equals remaining volume divided by remaining hours, but only after you assess the client and check the policy limit.",
      "source": "Standard dosage-calculation method (desired-over-have / dimensional analysis); facility IV policy",
-     "body": "<p>An IV can fall behind when the line kinks, the client bends an arm, or the pump is paused. If the order is a total volume over a total time, you may need a new rate. The formula is the same idea as before: <b>new mL/hr = volume left ÷ hours left</b>.</p><p>Then find the percent change: (new rate − old rate) ÷ old rate × 100. Many policies and textbooks allow up to about 25%. Bigger changes need a call to the prescriber. Your facility's rule wins.</p><p>Assess the client before you speed up any IV. Listen to the lungs and look for edema. Older adults and clients with heart or kidney failure overload easily.</p>",
+     "body": "<p>An IV can fall behind when the line kinks, the client bends an arm, or the pump is paused. If the order is a total volume over a total time, you may need a new rate. The formula is the same idea as before: <b>new mL/hr = volume left ÷ hours left</b>.</p><p>The same math works for an IV that is ahead: spread the volume left over the hours left. Then find the percent change: (new rate − old rate) ÷ old rate × 100. Many policies and textbooks allow up to about 25%. Bigger changes need a call to the prescriber. Your facility's rule wins.</p><p>Assess the client before you speed up any IV. Listen to the lungs and look for edema. Older adults and clients with heart or kidney failure overload easily.</p>",
      "steps": [
       "Find the volume left in the bag and the hours left in the order.",
       "Divide: volume left ÷ hours left = new mL/hr.",
@@ -362,7 +363,7 @@
      "heading": "The drop-rate formula",
      "keyIdea": "Multiply the volume by the drop factor, then divide by the total minutes, and round to a whole drop.",
      "source": "Course handout: Practice Dosage Calc IV (formulas; problems 1–6)",
-     "body": "<p>Your handout gives the gravity formula: <b>gtt/min = total volume (mL) × drop factor (gtt/mL) ÷ total time (minutes)</b>.</p><p>Here is why it works. Volume × drop factor tells you the total number of drops in the bag. Dividing by the minutes spreads those drops over the time.</p><p>Two rules come with it. First, the time must be in minutes. If an order says hours, multiply by 60. Second, round to the nearest whole number. Nobody can count 16.67 drops.</p>",
+     "body": "<p>Your handout gives the gravity formula: <b>gtt/min = total volume (mL) × drop factor (gtt/mL) ÷ total time (minutes)</b>.</p><p>Here is why it works. Volume × drop factor tells you the total number of drops in the bag. Dividing by the minutes spreads those drops over the time.</p><p>Two rules come with it. First, the time must be in minutes. If an order says hours, multiply by 60. Second, round to the nearest whole number. A half or more rounds up, so 37.5 becomes 38. Nobody can count 16.67 drops.</p>",
      "example": "<p><b>Handout problem 1:</b> Ampicillin 500 mg in 100 mL NS IV over 1 hour. Drop factor 10 gtt/mL.</p><p><b>Step 1.</b> Time in minutes: 1 h × 60 = 60 min.</p><p><b>Step 2.</b> Total drops: 100 mL × 10 gtt/mL = 1,000 gtt.</p><p><b>Step 3.</b> Divide: 1,000 ÷ 60 = 16.67 gtt/min.</p><p><b>Step 4.</b> Round: <b>17 gtt/min</b>.</p><p><b>Dimensional analysis:</b> (100 mL ÷ 60 min) × (10 gtt ÷ 1 mL) = 16.67, so 17 gtt/min.</p>"
     },
     {
@@ -565,7 +566,7 @@
      "heading": "Counting drops and checking a running IV",
      "keyIdea": "Count drops for 15 seconds and multiply by 4, then convert gtt/min back to mL/hr to see if the IV is on track.",
      "source": "Standard IV administration practice (bedside drop counting)",
-     "body": "<p>To set a gravity IV, open the roller clamp and watch the drip chamber with a watch that shows seconds. Count the drops for 15 seconds. Multiply by 4 to get gtt/min. Adjust the clamp and count again until it matches.</p><p>To check a running IV, turn it around: <b>mL/hr = gtt/min × 60 ÷ drop factor</b>. Gravity rates drift when the client moves, the arm bends, or the bag gets low. Recheck often.</p>",
+     "body": "<p>To set a gravity IV, open the roller clamp and watch the drip chamber with a watch that shows seconds. Count the drops for 15 seconds. Multiply by 4 to get gtt/min. For slow rates, a full minute is more accurate. Adjust the clamp and count again until it matches.</p><p>To check a running IV, turn it around: <b>mL/hr = gtt/min × 60 ÷ drop factor</b>. Gravity rates drift when the client moves, the arm bends, or the bag gets low. Recheck often.</p>",
      "steps": [
       "Find the target gtt/min. Divide it by 4 for the 15-second target.",
       "Count drops for 15 seconds while you adjust the roller clamp.",
@@ -799,7 +800,7 @@
      "heading": "Total volume over a shift or a day",
      "keyIdea": "Multiply the hourly rate by the number of hours to find how much fluid the client gets over a shift or 24 hours.",
      "source": "Course handout: Practice Dosage Calc IV (formulas; problems 8)",
-     "body": "<p>You often need total volume, not time. You record it on the intake and output sheet. You also use it to check the order. A large daily volume can overload an older adult or a client with heart failure.</p><p>The formula: <b>total volume = mL/hr × hours</b>. A 12-hour shift is 12 hours. A day is 24 hours.</p><p>On a pump, the volume-infused screen gives the true amount. Use it for I&O. Clear it at the start of each shift, per policy.</p>",
+     "body": "<p>You often need total volume, not time. You record it on the intake and output sheet. You also use it to check the order. A large daily volume can overload an older adult or a client with heart failure.</p><p>The formula: <b>total volume = mL/hr × hours</b>. A 12-hour shift is 12 hours. A day is 24 hours. If the client also gets piggybacks, add them: bag volume × doses per day.</p><p>On a pump, the volume-infused screen gives the true amount. Use it for I&O. Clear it at the start of each shift, per policy.</p>",
      "table": {
       "caption": "Total volume examples",
       "headers": [

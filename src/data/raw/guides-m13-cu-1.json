@@ -273,7 +273,8 @@
       "<b>Shellfish or iodine allergy</b> is not a specific risk, no more than any other allergy.",
       "<b>Kidney function:</b> check creatinine and eGFR. Contrast can injure weak kidneys.",
       "<b>Metformin (iodinated CT contrast):</b> with acute kidney injury or an eGFR below 30, it is held at the time of contrast and for 48 hours after. It restarts once kidney function is rechecked.",
-      "<b>After contrast:</b> encourage fluids unless restricted. Watch for a late rash and less urine."
+      "<b>After contrast:</b> encourage fluids unless restricted. Watch for a late rash and less urine.",
+      "A late period with no pregnancy test? Report it before an x-ray or CT."
      ]
     },
     {
@@ -345,7 +346,7 @@
      },
      "bullets": [
       "<b>Gout clue:</b> uric acid can be normal during a flare. Crystals in joint fluid confirm gout.",
-      "<b>Rhabdomyolysis clue:</b> a very high CK with dark, cola-colored urine. Monitor urine output closely, because kidney injury can follow."
+      "<b>Rhabdomyolysis clue:</b> a very high CK with dark, cola-colored urine. Start the prescribed IV fluids right away and measure urine output every hour, because kidney injury can follow."
      ]
     },
     {
@@ -436,7 +437,9 @@
       "<b>Diazepam (Valium):</b> a benzodiazepine. It sedates and can slow breathing, especially with opioids or alcohol. It is on the Beers list.",
       "<b>Botulinum toxins (Botox, Dysport, Xeomin):</b> injected into spastic muscles. Effects start within days and last about 3 months. Brands are not interchangeable.",
       "<b>Botulinum boxed warning:</b> the toxin can spread. Trouble swallowing, speaking, or breathing can appear hours to weeks later. That needs emergency care.",
-      "<b>NSAIDs (aspirin, ibuprofen, naproxen):</b> give with food; watch for GI bleeding and kidney injury. See Module 10 Inflammation."
+      "<b>NSAIDs (aspirin, ibuprofen, naproxen):</b> give with food; watch for GI bleeding and kidney injury. See Module 10 Inflammation.",
+      "Before giving diazepam or an opioid, check breathing rate and sleepiness. A slow rate or dozing mid-sentence means hold both and report.",
+      "Black, sticky stools on an NSAID or aspirin suggest GI bleeding. Check vital signs and report now."
      ],
      "check": {
       "q": "A client with an intrathecal baclofen pump missed a refill visit. She now has itching and worse spasms. What do you do?",

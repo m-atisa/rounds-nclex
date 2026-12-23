@@ -1,0 +1,115 @@
+[
+ {
+  "lesson": "m49/law-torts-privacy",
+  "append": {
+   "section": "HIPAA: who may know what?",
+   "field": "bullets",
+   "value": "Clients may see and get copies of their own record. Help them start the agency's request process."
+  },
+  "why": "Question x1-014 tests the right of access; the lesson never stated it."
+ },
+ {
+  "lesson": "m49/law-torts-privacy",
+  "append": {
+   "section": "What is false imprisonment?",
+   "field": "bullets",
+   "value": "New restlessness or confusion is a symptom. Check oxygen level, pain, and need to toilet before anyone reaches for a restraint."
+  },
+  "why": "Question x1-002 tests hypoxia as the cause; the lesson only hinted at it."
+ },
+ {
+  "id": "m49-pro-012",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies permission rules to a scenario; not simple recall."
+ },
+ {
+  "id": "m49-x1-097",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies privacy rules to a scenario."
+ },
+ {
+  "id": "m49-x1-028",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Matches findings to taught restraint rules."
+ },
+ {
+  "id": "m49-x1-014",
+  "set": {
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?",
+    "privacy-confidentiality|The Privacy Rule and Security Rule"
+   ],
+   "hl": [
+    "Clients may see and get copies of their own record."
+   ]
+  },
+  "why": "Opened defamation; the item is about access to the record."
+ },
+ {
+  "id": "m49-x1-002",
+  "set": {
+   "hl": [
+    "New restlessness or confusion is a symptom. Check oxygen level, pain, and need to toilet before anyone reaches for a restraint."
+   ]
+  },
+  "why": "Highlights the deciding line."
+ },
+ {
+  "id": "m49-x1-006",
+  "set": {
+   "hl": [
+    "Lock screens, never share passwords, and never discuss clients in public or online."
+   ]
+  },
+  "why": "\"Do not reply publicly\" was about social media."
+ },
+ {
+  "id": "m49-x1-008",
+  "set": {
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?",
+    "privacy-confidentiality|Confidentiality in three actions"
+   ],
+   "hl": [
+    "never discuss clients in public or online",
+    "See or share health information only when your job needs it"
+   ]
+  },
+  "why": "Opened the defamation part."
+ },
+ {
+  "id": "m49-x1-022",
+  "set": {
+   "hl": [
+    "It is the federal minimum. A stricter state law or policy wins.",
+    "A job description or policy can narrow it, never widen it."
+   ]
+  },
+  "why": "Highlights the floor rule."
+ },
+ {
+  "id": "m49-x1-007",
+  "set": {
+   "hl": [
+    "Check capacity. Confusion, intoxication, or psychosis changes things; follow policy."
+   ]
+  },
+  "why": "Only the capacity line decides the item."
+ },
+ {
+  "id": "m49-pro-014",
+  "set": {
+   "hl": [
+    "going on after consent is withdrawn",
+    "Any procedure done without consent is battery."
+   ]
+  },
+  "why": "Adds withdrawn consent."
+ }
+]

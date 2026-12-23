@@ -1,0 +1,271 @@
+[
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "When is sleepiness a danger sign?",
+   "field": "bullets",
+   "value": "<b>Waking up gasping</b>, needing more pillows, and swollen ankles point to worsening heart failure. Check lung sounds, oxygen level, and weight before you think about a sleeping pill."
+  },
+  "why": "x2-028 not taught"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "When is sleepiness a danger sign?",
+   "field": "bullets",
+   "value": "<b>Confused and climbing out of bed after a sedative:</b> stay with the client. Check orientation, vital signs, and oxygen level. Then call the provider."
+  },
+  "why": "x2-029 order of actions"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "When is sleepiness a danger sign?",
+   "field": "bullets",
+   "value": "<b>New confusion after surgery:</b> check vital signs, oxygen level, pain, and recent medicines first. Do not blame poor sleep."
+  },
+  "why": "u6-057"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "What helps clients sleep?",
+   "field": "bullets",
+   "value": "<b>Nocturia plan:</b> drink most fluids earlier in the day, use the toilet right before bed, keep a dim night-light on, and keep the walker within reach. Time pain medicine so it works at bedtime."
+  },
+  "why": "x2-045 not taught"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "What helps clients sleep?",
+   "field": "bullets",
+   "value": "<b>Toddlers:</b> use the same short routine and bedtime each night. Keep the nap, but not late in the day. No bottle in bed."
+  },
+  "why": "x2-043 not taught"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "What helps clients sleep?",
+   "field": "bullets",
+   "value": "<b>Night-shift workers:</b> skip coffee near the end of the shift, limit bright light on the way home, and keep the same sleep time on days off if possible."
+  },
+  "why": "x2-038 not taught"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "How do I assess a sleep problem?",
+   "field": "bullets",
+   "value": "<b>What goes in a sleep diary:</b> bedtime, wake time, naps, awakenings and why, caffeine and alcohol with times, and how alert the client felt that day."
+  },
+  "why": "x2-042 not taught in the part"
+ },
+ {
+  "lesson": "m7/sleep-rest",
+  "append": {
+   "section": "Why does sleep matter so much?",
+   "field": "bullets",
+   "value": "<b>Signs that sleep loss is now unsafe:</b> dozing while driving, missed medicines, irritability, and trouble focusing. Ask family caregivers about these."
+  },
+  "why": "x2-046 not taught"
+ },
+ {
+  "id": "m7-u6-021",
+  "set": {
+   "guide": [
+    "sleep-rest|How do I assess a sleep problem?",
+    "sleep-rest|Common traps"
+   ],
+   "hl": [
+    "Sleep quantity is the total hours slept. Sleep quality is how rested you feel.",
+    "Eight hours in bed can include many awakenings."
+   ]
+  },
+  "why": "HL included the exercise line"
+ },
+ {
+  "id": "m7-u6-024",
+  "set": {
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "A client who cannot be awakened is not just in deep sleep. Assess right away",
+    "slowed breathing are emergencies, not sleep problems."
+   ]
+  },
+  "why": "adds deciding line"
+ },
+ {
+  "id": "m7-u6-057",
+  "set": {
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "check vital signs, oxygen level, pain, and recent medicines first. Do not blame poor sleep."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-u6-058",
+  "set": {
+   "guide": [
+    "sleep-rest|How does sleep change with age?"
+   ],
+   "hl": [
+    "Natural delay in sleep onset causes sleep loss.",
+    "8–10 hours"
+   ]
+  },
+  "why": "GUIDE opened assessment; the teen row is here"
+ },
+ {
+  "id": "m7-u6-059",
+  "set": {
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "Fewer awakenings and better alertness are outcomes.",
+    "“Room darkened” is an intervention."
+   ]
+  },
+  "why": "GUIDE opened assessment"
+ },
+ {
+  "id": "m7-x2-040",
+  "set": {
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "Fewer awakenings and better alertness are outcomes.",
+    "“Room darkened” is an intervention."
+   ]
+  },
+  "why": "GUIDE opened age norms"
+ },
+ {
+  "id": "m7-x2-028",
+  "set": {
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "point to worsening heart failure. Check lung sounds, oxygen level, and weight"
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-029",
+  "set": {
+   "guide": [
+    "sleep-rest|When is sleepiness a danger sign?"
+   ],
+   "hl": [
+    "stay with the client. Check orientation, vital signs, and oxygen level. Then call the provider."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-031",
+  "set": {
+   "guide": [
+    "sleep-rest|How do I assess a sleep problem?"
+   ],
+   "hl": [
+    "First, sort the problem. Is it trouble falling asleep or staying asleep?"
+   ]
+  },
+  "why": "trim unrelated lines"
+ },
+ {
+  "id": "m7-x2-038",
+  "set": {
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "For shift workers, teach a dark room, a regular sleep period, and no caffeine or alcohol before sleep.",
+    "skip coffee near the end of the shift, limit bright light on the way home"
+   ]
+  },
+  "why": "covers each option"
+ },
+ {
+  "id": "m7-x2-042",
+  "set": {
+   "guide": [
+    "sleep-rest|How do I assess a sleep problem?"
+   ],
+   "hl": [
+    "bedtime, wake time, naps, awakenings and why, caffeine and alcohol with times, and how alert the client felt that day."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-043",
+  "set": {
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "use the same short routine and bedtime each night. Keep the nap, but not late in the day. No bottle in bed."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-045",
+  "set": {
+   "guide": [
+    "sleep-rest|What helps clients sleep?"
+   ],
+   "hl": [
+    "drink most fluids earlier in the day, use the toilet right before bed",
+    "Time pain medicine so it works at bedtime."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-046",
+  "set": {
+   "guide": [
+    "sleep-rest|Why does sleep matter so much?"
+   ],
+   "hl": [
+    "dozing while driving, missed medicines, irritability, and trouble focusing."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m7-x2-048",
+  "set": {
+   "guide": [
+    "sleep-rest|What are NREM and REM sleep?"
+   ],
+   "hl": [
+    "Deep sleep is most common early in the night.",
+    "REM periods grow longer toward morning.",
+    "Today these are combined into one stage, N3. So there are three NREM stages."
+   ]
+  },
+  "why": "adds deciding lines"
+ },
+ {
+  "id": "m7-x2-044",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "sorts normal aging from warning signs; one rule"
+ }
+]

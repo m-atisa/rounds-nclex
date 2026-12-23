@@ -1,0 +1,85 @@
+{
+ "center": "Gravity IV drip rates",
+ "note": "Without a pump, you count drops per minute (gtt/min).",
+ "branches": [
+  {
+   "title": "The drop formula",
+   "link": "calculate with",
+   "kind": "concept",
+   "points": [
+    "mL × drop factor ÷ minutes = drops per minute",
+    "Change hours to minutes first",
+    "Round to a whole drop"
+   ]
+  },
+  {
+   "title": "Drop factors",
+   "link": "read the tubing",
+   "kind": "concept",
+   "points": [
+    "Macrodrip: 10, 15, or 20 drops per mL",
+    "Microdrip: 60 drops per mL",
+    "Blood tubing: usually 10 drops per mL"
+   ]
+  },
+  {
+   "title": "Rate already ordered",
+   "link": "use 60 minutes",
+   "kind": "action",
+   "points": [
+    "Use the hourly mL and 60 minutes",
+    "Ignore the bag size",
+    "Microdrip: drops per minute equals mL/hr"
+   ]
+  },
+  {
+   "title": "Shortcut constants",
+   "link": "divide mL/hr by",
+   "kind": "concept",
+   "points": [
+    "60 ÷ drop factor = constant",
+    "10 gives 6; 15 gives 4",
+    "20 gives 3; 60 gives 1",
+    "Not for 20- or 30-minute piggybacks"
+   ]
+  },
+  {
+   "title": "Count at the bedside",
+   "link": "check by",
+   "kind": "test",
+   "points": [
+    "Count 15 seconds, then multiply by 4",
+    "Drops per minute × 60 ÷ drop factor = mL/hr",
+    "Recheck when the client moves"
+   ]
+  },
+  {
+   "title": "When it is unsafe",
+   "link": "watch for",
+   "kind": "danger",
+   "points": [
+    "Too fast: slow it, assess for fluid overload",
+    "Stopped: check kinks, clamp, and site",
+    "High-alert drugs belong on a pump"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 0,
+   "label": "The tubing sets a number in the formula"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "The shortcut needs an hourly rate"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "A fast count means slow it and assess"
+  }
+ ],
+ "nclex": "Find volume, minutes, and drop factor. Answer in whole drops. If the question says pump, answer in mL/hr instead."
+}

@@ -1,0 +1,90 @@
+{
+ "center": "Perfusion changes with age and stage",
+ "note": "Ask: is this normal for this client, at this stage?",
+ "branches": [
+  {
+   "title": "Children: what differs",
+   "link": "starts small in",
+   "kind": "concept",
+   "points": [
+    "Too much fluid or pressure strains the heart quickly",
+    "Long-term low oxygen makes thick, clot-prone blood",
+    "Heart defects lead first-year deaths, excluding prematurity",
+    "Fever and breathing trouble add work"
+   ]
+  },
+  {
+   "title": "Checking a child",
+   "link": "needs order in",
+   "kind": "test",
+   "points": [
+    "Watch breathing and count apical pulse first, while calm",
+    "Shots and other painful things last",
+    "Under 1 year: arm and thigh BP are equal",
+    "Over 1 year: thigh about 10 higher"
+   ]
+  },
+  {
+   "title": "Pregnancy: expected changes",
+   "link": "shifts in",
+   "kind": "concept",
+   "points": [
+    "Pulse up 10 to 15; BP lowest mid-pregnancy",
+    "Blood volume up 40 to 50 percent; hematocrit slightly lower",
+    "White cells and clotting factors rise",
+    "Eat iron-rich foods to build red cells"
+   ]
+  },
+  {
+   "title": "Child in danger",
+   "link": "turns critical as",
+   "kind": "danger",
+   "points": [
+    "Falling oxygen with slowing pulse means arrest is near",
+    "Ventilate with 100 percent oxygen; call for help",
+    "Too much IV fluid: stop pump, sit up, notify",
+    "Dehydration with thick blood raises stroke risk"
+   ]
+  },
+  {
+   "title": "Pregnancy: act now",
+   "link": "needs action in",
+   "kind": "action",
+   "points": [
+    "Dizzy lying flat: turn to left side first",
+    "On a spine board: tilt the whole board",
+    "BP 140/90 or higher: report",
+    "Swollen, sore calf: possible clot; short breath is urgent"
+   ]
+  },
+  {
+   "title": "Older adults",
+   "link": "looks different in",
+   "kind": "sign",
+   "points": [
+    "New confusion, falls, or tiredness may be the heart",
+    "Slightly low oxygen can be aging; high PaCO₂ is disease",
+    "Kidneys filter 30 to 50 percent less by 80",
+    "Dizzy on standing: ask about medicines, rise slowly"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 0,
+   "to": 3,
+   "label": "Children fail from breathing trouble first, then the heart slows"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "More clotting factors and slow leg flow raise clot risk"
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "label": "Tremors, like small size, make the apical pulse best"
+  }
+ ],
+ "nclex": "Learn the normal changes for each group. A finding that is outside the list, one-sided, or new for the client is the answer."
+}

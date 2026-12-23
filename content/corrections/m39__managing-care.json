@@ -1,0 +1,196 @@
+[
+ {
+  "lesson": "m39/managing-care",
+  "append": {
+   "section": "How the NCLEX tests this",
+   "field": "bullets",
+   "value": "<b>Who do I see first?</b> The client with a new change in breathing, oxygen level, circulation, or alertness. New restlessness with a low SpO2, or a slow breathing rate after an opioid, comes before pain, scheduled medicines, or teaching."
+  },
+  "why": "several priority items; rule was not taught in this lesson"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "append": {
+   "section": "What if the unit is short-staffed?",
+   "field": "bullets",
+   "value": "<b>Float nurse:</b> assign stable clients whose care uses skills the nurse already has, such as a day-2 post-op client on oral medications. Do not assign drips, new tubes, or new admissions that need unit-specific training."
+  },
+  "why": "x1-015 not taught"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "append": {
+   "section": "Two safety alerts: client choices and handoffs",
+   "field": "bullets",
+   "value": "<b>Impaired coworker:</b> slurred speech, unsteady walk, or alcohol smell is a danger to clients now. Tell the charge nurse or supervisor right away so the person is removed from care. Do not wait, cover, or handle it alone."
+  },
+  "why": "x1-025; only a Board note was given"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "append": {
+   "section": "Delegation vs. assignment: what's the difference?",
+   "field": "bullets",
+   "value": "<b>Unsafe task in progress:</b> step in and make the client safe first. Give the UAP feedback in private afterward."
+  },
+  "why": "x1-012 not taught"
+ },
+ {
+  "id": "m39-pro-002",
+  "set": {
+   "guide": [
+    "managing-care|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The client with a new change in breathing, oxygen level, circulation, or alertness.",
+    "New restlessness with a low SpO2"
+   ]
+  },
+  "why": "GUIDE opened handoffs"
+ },
+ {
+  "id": "m39-x1-001",
+  "set": {
+   "guide": [
+    "managing-care|How the NCLEX tests this"
+   ],
+   "hl": [
+    "The client with a new change in breathing, oxygen level, circulation, or alertness."
+   ]
+  },
+  "why": "GUIDE opened the worked case"
+ },
+ {
+  "id": "m39-x1-020",
+  "set": {
+   "guide": [
+    "managing-care|How the NCLEX tests this"
+   ],
+   "hl": [
+    "or a slow breathing rate after an opioid, comes before pain, scheduled medicines, or teaching."
+   ]
+  },
+  "why": "GUIDE opened nurse functions"
+ },
+ {
+  "id": "m39-x1-012",
+  "set": {
+   "guide": [
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ],
+   "hl": [
+    "step in and make the client safe first. Give the UAP feedback in private afterward."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-015",
+  "set": {
+   "guide": [
+    "managing-care|What if the unit is short-staffed?"
+   ],
+   "hl": [
+    "assign stable clients whose care uses skills the nurse already has"
+   ]
+  },
+  "why": "HL showed an LPN line"
+ },
+ {
+  "id": "m39-x1-025",
+  "set": {
+   "guide": [
+    "managing-care|Two safety alerts: client choices and handoffs",
+    "managing-care|North Carolina practice note"
+   ],
+   "hl": [
+    "Tell the charge nurse or supervisor right away so the person is removed from care."
+   ]
+  },
+  "why": "deciding line"
+ },
+ {
+  "id": "m39-x1-019",
+  "set": {
+   "guide": [
+    "managing-care|Seven ways to organize nursing care",
+    "managing-care|Two safety alerts: client choices and handoffs"
+   ],
+   "hl": [
+    "Client and family at the center of planning and decisions; respects culture and religion"
+   ]
+  },
+  "why": "HL only covered unsafe requests"
+ },
+ {
+  "id": "m39-x1-018",
+  "set": {
+   "guide": [
+    "managing-care|Who does what: RN, LPN, or UAP?"
+   ],
+   "hl": [
+    "Initial assessment, care plan, first teaching, unstable clients",
+    "The LPN collects data and reinforces teaching the RN already did."
+   ]
+  },
+  "why": "adds the deciding cell"
+ },
+ {
+  "id": "m39-x1-026",
+  "set": {
+   "guide": [
+    "managing-care|Who does what: RN, LPN, or UAP?",
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ],
+   "hl": [
+    "Assessment, teaching, medications, interpreting findings, unstable clients",
+    "If a task needs judgment, or the client is new or unstable, it stays with the RN."
+   ]
+  },
+  "why": "HL showed the LPN line"
+ },
+ {
+  "id": "nur111-final-074",
+  "set": {
+   "guide": [
+    "managing-care|Who does what: RN, LPN, or UAP?"
+   ],
+   "hl": [
+    "UAP (aides, CNAs, nurse technicians, orderlies) do delegated basic care that needs no judgment.",
+    "If a task needs judgment, or the client is new or unstable, it stays with the RN."
+   ]
+  },
+  "why": "GUIDE opened the state practice note"
+ },
+ {
+  "id": "nur111-final-285",
+  "set": {
+   "guide": [
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ],
+   "hl": [
+    "Right directions: say what to do, by when, and what to report right away."
+   ]
+  },
+  "why": "HL also marked right person"
+ },
+ {
+  "id": "m39-x1-014",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "checks a list of conditions; no trend"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "phased in from 2024, and Massachusetts sets ICU ratios.",
+  "replace": "phased in from 2024. Massachusetts and New York set ICU ratios.",
+  "why": "New York ICU rule, 10 NYCRR 405.22"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "(phased in from 2024), and Massachusetts mandates ICU ratios.",
+  "replace": "(phased in from 2024). Massachusetts and New York mandate ICU ratios.",
+  "why": "New York ICU rule, 10 NYCRR 405.22"
+ }
+]

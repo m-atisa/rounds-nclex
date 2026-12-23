@@ -1,0 +1,88 @@
+{
+ "center": "Law, torts, and client privacy",
+ "note": "Law sets the minimum. Get consent, use the least restraint, and share only what is needed.",
+ "branches": [
+  {
+   "title": "Four sources of law",
+   "link": "comes from",
+   "kind": "concept",
+   "points": [
+    "Constitution: due process and equal protection",
+    "Statutes: lawmakers pass the Nurse Practice Act",
+    "Administrative: Board of Nursing rules",
+    "Common law: court decisions"
+   ]
+  },
+  {
+   "title": "Criminal or civil?",
+   "link": "is divided into",
+   "kind": "concept",
+   "points": [
+    "Criminal: the state prosecutes; fine or prison",
+    "Civil: a person sues for money",
+    "One act can bring both, plus Board discipline"
+   ]
+  },
+  {
+   "title": "Intentional torts",
+   "link": "names wrongs such as",
+   "kind": "danger",
+   "points": [
+    "Assault: a threat; no touch needed",
+    "Battery: touching without consent, even if helpful",
+    "Defamation: libel is written, slander is spoken",
+    "Intent to act counts, not intent to harm"
+   ]
+  },
+  {
+   "title": "Refusals and leaving",
+   "link": "respects choice by",
+   "kind": "action",
+   "points": [
+    "First ask why; then check capacity",
+    "Explain risks, notify the provider, document exact words",
+    "Leaving against advice: remove the IV, never block"
+   ]
+  },
+  {
+   "title": "Restraints",
+   "link": "limits force with",
+   "kind": "action",
+   "points": [
+    "Look for a cause first, such as low oxygen",
+    "Try less restrictive measures before asking for an order",
+    "Time-limited order, close checks, never for convenience",
+    "Without legal right it is false imprisonment"
+   ]
+  },
+  {
+   "title": "Privacy and HIPAA",
+   "link": "protects information through",
+   "kind": "teach",
+   "points": [
+    "Need to know, minimum necessary",
+    "No photos, posts, or elevator talk",
+    "Client decides who hears; verify callers",
+    "Abuse and reportable disease must be reported"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": 2,
+   "to": 3,
+   "label": "forcing care after a \"no\" is battery"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "label": "holding without legal right is a tort"
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "label": "federal privacy law is the floor"
+  }
+ ],
+ "nclex": "Pick the answer that explores the reason and respects a competent client. Any option that threatens, forces, or tricks is wrong."
+}

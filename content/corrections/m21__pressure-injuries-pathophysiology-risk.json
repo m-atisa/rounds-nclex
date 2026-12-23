@@ -1,0 +1,213 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-pathophysiology-risk",
+  "find": "possible Stage I)",
+  "replace": "possible Stage 1)",
+  "why": "NPIAP uses Arabic numerals."
+ },
+ {
+  "lesson": "m21/pressure-injuries-pathophysiology-risk",
+  "append": {
+   "section": "Where do pressure injuries form?",
+   "field": "bullets",
+   "value": "<b>Devices press too.</b> Check the skin under oxygen tubing, masks, casts, splints, and tubes. Common spots are the ears, the nose, and any place the device touches."
+  },
+  "why": "NPIAP counts device-related injuries; the site list left them out."
+ },
+ {
+  "lesson": "m21/pressure-injuries-pathophysiology-risk",
+  "append": {
+   "section": "How does the Braden scale work?",
+   "field": "bullets",
+   "value": "<b>A sudden drop in the score</b> after surgery, sedation, new incontinence, or fever means risk is higher now. Step up turning, skin checks, and moisture care this shift. Do not wait for a repeat score."
+  },
+  "why": "m21-x4-009 needs this and it was only in the red flags."
+ },
+ {
+  "id": "m21b-002",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed",
+    "pressure-injuries-pathophysiology-risk|More risk factors: heat, age, disease, handling"
+   ],
+   "hl": [
+    "Wet skin softens (maceration). Stool enzymes digest the skin.",
+    "Weight loss and muscle atrophy remove padding.",
+    "The client cannot feel the discomfort that normally says “shift your weight.”",
+    "raises the metabolic rate, so cells need more oxygen."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21b-005",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-pathophysiology-risk|Common traps"
+   ],
+   "hl": [
+    "if moisture scores 1 from constant incontinence, that area needs action now. Cleanse promptly and apply a barrier cream.",
+    "A 1 in any area is the worst score for that area."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21e-001",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Worked case: a frail client with pneumonia",
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed"
+   ],
+   "hl": [
+    "Risk: higher oxygen demand, so tissue starves sooner.",
+    "Risk: poor nutrition, less padding, poor repair.",
+    "Risk: low mental status and reluctance to move.",
+    "Risk: shear over the sacrum."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21e-003",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-staging|Stage 2: shallow, partial skin loss",
+    "pressure-injuries-nursing-process|Which nursing diagnosis fits?"
+   ],
+   "hl": [
+    "Very high risk",
+    "Stage 2 is a clear-fluid blister or a shallow, pink, moist wound with no fat showing.",
+    "The first question is whether the skin is still intact: at risk is “potential for,” and any injury is “impaired.”"
+   ]
+  },
+  "why": "Item needs score, stage, and diagnosis; staging part was missing."
+ },
+ {
+  "id": "m21e-015",
+  "set": {
+   "difficulty": 2,
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed",
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?"
+   ],
+   "hl": [
+    "Weight loss and muscle atrophy remove padding.",
+    "urine and stool bring moisture, enzymes, and urea to the skin.",
+    "A client who cannot move cannot relieve pressure."
+   ]
+  },
+  "why": "Interpreting six client findings is application, not recall."
+ },
+ {
+  "id": "m21-x4-006",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-pathophysiology-risk|Common traps"
+   ],
+   "hl": [
+    "Use the subscales to target care.",
+    "A 1 in any area is the worst score for that area.",
+    "A subscale of 1 still needs a targeted action now."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-008",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?"
+   ],
+   "hl": [
+    "The Braden scale scores six risk areas from 6 to 23, and a lower score means a higher risk.",
+    "High risk"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-009",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?",
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed"
+   ],
+   "hl": [
+    "means risk is higher now. Step up turning, skin checks, and moisture care this shift. Do not wait for a repeat score."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-002",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|How does the Braden scale work?"
+   ],
+   "hl": [
+    "Sensory perception: can the client feel and respond to discomfort?",
+    "Moisture: how often is the skin wet?",
+    "Nutrition: what is the usual intake?",
+    "Friction and shear: does the client slide or need to be dragged?"
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "nur111-final-099",
+  "set": {
+   "guide": [
+    "pressure-injuries-pathophysiology-risk|Who is at risk? Feel, move, feed",
+    "pressure-injuries-pathophysiology-risk|More risk factors: heat, age, disease, handling",
+    "pressure-injuries-pathophysiology-risk|What are friction and shear?"
+   ],
+   "hl": [
+    "too little protein, calories, zinc, and vitamin C.",
+    "urine and stool bring moisture, enzymes, and urea to the skin.",
+    "raises the metabolic rate, so cells need more oxygen.",
+    "the sheet scrapes the skin like sandpaper."
+   ]
+  },
+  "why": "Highlight missed the deciding line."
+ },
+ {
+  "id": "m21-x4-003",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule or mechanism; no competing priorities."
+ },
+ {
+  "id": "m21-x4-010",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule or mechanism; no competing priorities."
+ },
+ {
+  "id": "m21-x4-018",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule or mechanism; no competing priorities."
+ },
+ {
+  "id": "m21-x4-020",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule or mechanism; no competing priorities."
+ },
+ {
+  "id": "m21-x4-024",
+  "set": {
+   "difficulty": 2
+  },
+  "why": "Applies one rule or mechanism; no competing priorities."
+ }
+]
