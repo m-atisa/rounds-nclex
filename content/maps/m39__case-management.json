@@ -1,90 +1,80 @@
 {
- "center": "Case management and pathways",
- "note": "One plan, one coordinator, many services. Change the plan when the client changes.",
- "branches": [
+ "layout": "flow",
+ "center": "Case management, step by step",
+ "note": "One coordinator guides a client with long-term, complex needs across every service.",
+ "steps": [
   {
-   "title": "Who needs it",
-   "link": "is meant for",
+   "title": "Choose the right client",
    "kind": "concept",
    "points": [
     "Chronic, complex, or keeps coming back",
-    "Needs several services or home equipment",
-    "Function drops during the stay",
-    "Not a short illness that will resolve"
-   ]
+    "Not a short illness that will clear up"
+   ],
+   "next": "at admission"
   },
   {
-   "title": "Four jobs in order",
-   "link": "is done by",
-   "kind": "action",
+   "title": "Assess the whole person",
+   "kind": "test",
    "points": [
-    "Assess the whole person and home first",
-    "Plan with the client and their culture",
-    "Coordinate the team and referrals",
-    "Monitor and revise"
-   ]
+    "Home, helpers, money, safety, all medicines",
+    "Abuse or neglect: safety and reporting come first"
+   ],
+   "next": "with the client"
   },
   {
-   "title": "Critical pathway",
-   "link": "is guided by",
-   "kind": "concept",
-   "points": [
-    "Standard team plan for a predictable condition",
-    "Diagnosis, interventions, time frames, expected outcomes",
-    "Adjust it for problems such as dementia",
-    "No expected outcome means no way to compare"
-   ]
-  },
-  {
-   "title": "When progress is off track",
-   "link": "must handle",
-   "kind": "action",
-   "points": [
-    "Bedside nurse: assess, keep safe, notify, chart",
-    "Treat a fixable cause first, such as pain",
-    "Case manager: adjust the plan, study trends",
-    "Same problem in many clients: fix the system"
-   ]
-  },
-  {
-   "title": "Vulnerable groups",
-   "link": "protects",
+   "title": "Plan together",
    "kind": "teach",
    "points": [
-    "Pregnancy: early prenatal care and support",
-    "Children: surgery stages or lifelong school help",
-    "Older adults: one medicine list, end-of-life wishes",
-    "Disability: realistic goals set with the client"
-   ]
+    "Fit the plan to culture and real life",
+    "Pathway: diagnosis, interventions, time frames, outcomes"
+   ],
+   "next": "share plan"
   },
   {
-   "title": "Act right away",
-   "link": "is alerted by",
+   "title": "Coordinate the team",
+   "kind": "action",
+   "points": [
+    "Therapy, equipment, home nurse, rides, social work",
+    "Merge medicine lists; remove duplicates"
+   ],
+   "next": "watch progress"
+  },
+  {
+   "title": "Spot what is off track",
    "kind": "danger",
    "points": [
-    "Caregiver backs out: revise the plan today",
-    "Abuse or neglect: report suspicion, not proof",
-    "Warm swollen calf: stop walking and notify",
-    "No home health referral on discharge day"
+    "Bedside nurse: assess, keep safe, notify, chart",
+    "Treat a fixable cause first, such as pain"
+   ],
+   "next": "then adjust"
+  },
+  {
+   "title": "Revise and learn",
+   "kind": "cause",
+   "points": [
+    "Case manager changes the plan",
+    "Same problem in many clients: fix the system"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "Expected outcomes show when a client is off track"
+   "see": "Not walking on day 1 after knee surgery",
+   "do": "Assess why: pain, dizziness, low BP"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "Meet the client at admission, not discharge day"
+   "see": "Daughter says she can no longer help",
+   "do": "Revise the discharge plan today"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Ask about safety in private"
+   "see": "Client now needs two people to transfer",
+   "do": "Tell the case manager; the plan must change"
+  },
+  {
+   "see": "Pregnant client, bruises, controlling partner",
+   "do": "See the client alone; ask about safety"
   }
  ],
- "nclex": "Ask first: can I assess or fix this at the bedside now? Then notify. Assess before any referral."
+ "nclex": "Ask first: can I assess or fix this at the bedside now? Then notify. Assess before any referral.",
+ "hook": "“A Plan Comes Monitored”: Assess, Plan, Coordinate, Monitor and revise."
 }

@@ -1,90 +1,61 @@
 {
- "center": "Is it local, spreading, or improving?",
- "note": "Find the site, check for spread, then follow the trend.",
- "branches": [
+ "layout": "ladder",
+ "center": "How far has the inflammation spread?",
+ "note": "Find the site, check for spread, then follow the trend, not one number.",
+ "nclex": "See the client with whole-body signs first. Values exactly at the cutoff do not count. A falling CRP with a high ESR is good news.",
+ "hook": "CRP climbs and falls quickly. ESR is Extra Slow to Recover.",
+ "cues": [
   {
-   "title": "Local signs",
-   "link": "starts with",
-   "kind": "sign",
-   "points": [
-    "Edema, tenderness, redness, heat, decreased function",
-    "Outline the red border; write date and time",
-    "Compare sides; check pulses and feeling beyond the site",
-    "Expected incision: narrow pink edges, scant pink drainage"
-   ]
+   "see": "White count normal, but bands 14%",
+   "do": "Left shift: suspect acute bacterial infection, report"
   },
   {
-   "title": "Systemic signs",
-   "link": "may spread to",
-   "kind": "danger",
-   "points": [
-    "T above 38.5 °C or below 36 °C",
-    "HR above 90; RR above 20",
-    "WBC above 12,000 or increased bands",
-    "Older adult: new confusion, low temperature"
-   ]
+   "see": "CRP falling, ESR still high",
+   "do": "Treatment is working; ESR lags behind"
   },
   {
-   "title": "WBC and differential",
-   "link": "is explained by",
-   "kind": "test",
-   "points": [
-    "Normal WBC: 5,000 to 10,000/mm³",
-    "Normal bands: 0 to 5%",
-    "High bands = left shift = acute bacterial infection",
-    "A normal total WBC does not rule out infection"
-   ]
+   "see": "On steroids, no fever, pain getting worse",
+   "do": "Report: steroids hide fever and redness"
   },
   {
-   "title": "ESR and CRP",
-   "link": "is trended by",
-   "kind": "test",
-   "points": [
-    "Show inflammation, not where or why",
-    "ESR: men 0 to 15, women 0 to 20 mm/hr",
-    "CRP falls fast when treatment works; ESR lags",
-    "Steady low-grade CRP is linked to heart disease"
-   ]
-  },
-  {
-   "title": "Hidden inflammation",
-   "link": "can be masked by",
-   "kind": "danger",
-   "points": [
-    "Steroids and NSAIDs hide fever and redness",
-    "Older age blunts fever",
-    "Worsening pain may be the only clue",
-    "Report small changes early"
-   ]
-  },
-  {
-   "title": "Other tests",
-   "link": "is supported by",
-   "kind": "test",
-   "points": [
-    "SLE: high gamma globulin, low albumin",
-    "Chemistry panel: kidney, liver, muscle harm",
-    "Skin test: stop antihistamines; epinephrine ready",
-    "TSH screens for Hashimoto thyroiditis"
-   ]
+   "see": "Skin allergy test today",
+   "do": "Antihistamines stopped earlier; epinephrine ready"
   }
  ],
- "links": [
+ "axis": "From local and expected to body-wide",
+ "levels": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "Mediators reach the blood, so the whole body reacts"
+   "title": "Expected local",
+   "signs": [
+    "Narrow pink edges on incision",
+    "Scant thin pink drainage"
+   ],
+   "do": "Chart it, compare sides, check pulse and feeling beyond the site."
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Read vital signs and bands together"
+   "title": "Local infection",
+   "signs": [
+    "Thick, cloudy, foul drainage",
+    "More pain, heat, swelling"
+   ],
+   "do": "Outline the red border, write date and time, report."
   },
   {
-   "from": 4,
-   "to": 1,
-   "label": "Masked fever makes spread easy to miss"
+   "title": "Spreading",
+   "signs": [
+    "Redness past the line",
+    "Red streaks moving away"
+   ],
+   "do": "Take full vital signs and notify the provider."
+  },
+  {
+   "title": "Whole body",
+   "signs": [
+    "Above 38.5 °C or below 36 °C",
+    "Pulse over 90, breathing over 20",
+    "White cells over 12,000 or more bands"
+   ],
+   "do": "See first. Report promptly. Older adult: new confusion counts."
   }
- ],
- "nclex": "See the systemic, unstable client first. Values exactly at the cutoff do not count. A falling CRP with a high ESR is good news."
+ ]
 }

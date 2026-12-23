@@ -1,89 +1,69 @@
 {
- "center": "Nursing care for self-concept",
- "note": "Safety first, then trust, fair limits, and small wins.",
- "branches": [
+ "layout": "cycle",
+ "center": "Small wins rebuild the self",
+ "note": "Each safe, honest contact and small success makes the next one easier.",
+ "steps": [
   {
-   "title": "Safety first",
-   "link": "always starts with",
+   "title": "Check safety",
    "kind": "danger",
    "points": [
-    "Ask directly about suicide or aggression",
-    "Harmful item in hand: stay, call help",
-    "Chest pain needs assessment, even when shouting"
-   ]
+    "Ask directly about suicide or self-harm.",
+    "Holding something harmful? Stay, call for help."
+   ],
+   "next": "safe enough to talk"
   },
   {
-   "title": "Build trust",
-   "link": "is built on",
-   "kind": "action",
+   "title": "Earn trust",
+   "kind": "sign",
    "points": [
-    "Explain care and keep promises",
-    "Missed one? Own it and act",
-    "No false reassurance or secret promises"
-   ]
+    "Say when you will return, then do it.",
+    "Missed it? Own it and meet the need.",
+    "Never promise to keep a safety secret."
+   ],
+   "next": "trust allows honesty"
   },
   {
-   "title": "Set limits",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "Name behavior, expectation, and choices",
-    "All staff keep the same plan",
-    "Never withhold needed care"
-   ]
-  },
-  {
-   "title": "Small wins",
-   "link": "grows with",
-   "kind": "teach",
-   "points": [
-    "Small goals the client chooses",
-    "Praise the exact skill",
-    "Missed goal: ask what got in the way"
-   ]
-  },
-  {
-   "title": "Therapy and medicines",
-   "link": "is treated with",
-   "kind": "med",
-   "points": [
-    "CBT tests thoughts; DBT calms emotions",
-    "Nurse coaches skills already taught",
-    "Early antidepressant use: watch suicide risk"
-   ]
-  },
-  {
-   "title": "Team and family",
-   "link": "is shared with",
+   "title": "Set fair limits",
    "kind": "concept",
    "points": [
-    "AP: hygiene and reporting",
-    "RN: assess, teach, evaluate",
-    "Family needs the client’s permission for information"
-   ]
+    "Name the behavior, the expectation, and real choices.",
+    "Keep giving care; a limit is not punishment."
+   ],
+   "next": "calm makes room"
+  },
+  {
+   "title": "Pick one small goal",
+   "kind": "action",
+   "points": [
+    "Client chooses; make it doable today.",
+    "Coach skills therapy already taught."
+   ],
+   "next": "client succeeds"
+  },
+  {
+   "title": "Praise the action",
+   "kind": "teach",
+   "points": [
+    "“You used the safe transfer technique.”",
+    "Judge progress by what the client does."
+   ],
+   "next": "confidence grows; check again"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "Limits never delay needed care"
+   "see": "Yelling client reports chest pain",
+   "do": "Assess the pain now; set limits later"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "Trust helps clients try new steps"
+   "see": "Sudden calm after deep depression",
+   "do": "Assess for suicide right away"
   },
   {
-   "from": 4,
-   "to": 0,
-   "label": "More energy can raise early risk"
-  },
-  {
-   "from": 2,
-   "to": 5,
-   "label": "One plan prevents mixed messages"
+   "see": "Client asks you to keep a secret",
+   "do": "Say safety concerns go to the team"
   }
  ],
- "nclex": "Safety, then acknowledge, then a calm limit with choices. Best proof of progress is what the client does."
+ "nclex": "Safety questions are never delayed to protect the relationship. Never withhold needed care to control behavior.",
+ "hook": "“Safe, seen, steady, small step, say it.”"
 }

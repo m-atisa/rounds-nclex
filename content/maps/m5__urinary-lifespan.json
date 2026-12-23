@@ -1,87 +1,91 @@
 {
- "center": "Urinary changes across life",
- "note": "What is normal for voiding at each age, and what is a warning sign.",
- "branches": [
+ "layout": "compare",
+ "center": "Urination at every age",
+ "note": "The same finding can be normal at one age and a warning at another.",
+ "columns": [
   {
    "title": "Newborn",
-   "link": "begins at birth with",
-   "kind": "concept",
-   "points": [
-    "Immature kidneys: small fluid errors cause dehydration or overload.",
-    "Void expected by 24 hours. None by 48 hours: report.",
-    "Not voided yet: check intake, bladder distention, restlessness, and pain."
-   ]
+   "kind": "concept"
   },
   {
    "title": "Child",
-   "link": "develops control in",
-   "kind": "concept",
-   "points": [
-    "Control comes between 2 and 5 years, daytime first.",
-    "Bedwetting is not a concern until after age 7.",
-    "New daytime wetting needs evaluation.",
-    "Teach girls to wipe front to back."
+   "kind": "teach"
+  },
+  {
+   "title": "Pregnant or postpartum",
+   "kind": "sign"
+  },
+  {
+   "title": "Older adult",
+   "kind": "action"
+  }
+ ],
+ "rows": [
+  {
+   "label": "What changes",
+   "cells": [
+    "Kidneys cannot concentrate or dilute urine well",
+    "Day control comes first, usually by age 2 to 5",
+    "Filtering rises up to 50 percent; uterus presses bladder",
+    "Smaller bladder; slower drug clearance; dilute urine"
    ]
   },
   {
-   "title": "Pregnancy",
-   "link": "is stressed by",
-   "kind": "cause",
-   "points": [
-    "Frequency early, eases mid-pregnancy, returns late.",
-    "Kidney filtration rises up to 50%.",
-    "Glucose in urine may be normal: report and check blood glucose.",
-    "Burning is never expected: think infection."
+   "label": "Normal",
+   "cells": [
+    "First void within 24 hours; may look cloudy",
+    "Bed-wetting until after age 7",
+    "Frequency early, eases mid-pregnancy, returns late",
+    "Some waking at night to void"
    ]
   },
   {
-   "title": "After birth",
-   "link": "needs checks after",
-   "kind": "sign",
-   "points": [
-    "Large voids with a firm, midline fundus: expected.",
-    "Fundus high and to one side: full bladder. Help her void first.",
-    "A full bladder can increase bleeding."
+   "label": "Not normal",
+   "cells": [
+    "No void by 48 hours",
+    "Wet again after 6 dry months",
+    "Small voids with uterus high and to one side",
+    "Leaking, retention, or sudden confusion"
    ]
   },
   {
-   "title": "Older adult changes",
-   "link": "slows with",
-   "kind": "concept",
-   "points": [
-    "Less kidney blood flow: lower filtration, slower drug clearance.",
-    "Stiffer bladder holds less and leaves more urine behind.",
-    "More urine at night is normal. Leaking and retention are not."
+   "label": "Biggest risk",
+   "cells": [
+    "Dehydration or fluid overload",
+    "Missed constipation, stress, diabetes, or abuse",
+    "Infection; heavy bleeding from a full bladder",
+    "Drug toxicity, dehydration, low sodium, night falls"
    ]
   },
   {
-   "title": "Protect the older adult",
-   "link": "is kept safe by",
-   "kind": "action",
-   "points": [
-    "Fluids by day, taper in the evening. Do not restrict.",
-    "Morning diuretics, night-light, bedside commode, call light.",
-    "New confusion: suspect dehydration, infection, or low sodium. Report.",
-    "Question standard doses of kidney-cleared drugs."
+   "label": "Nurse does",
+   "cells": [
+    "Count wet diapers; report no void",
+    "Look for a cause; never punish",
+    "Help void often; check the fundus",
+    "Fluids by day; toilet every 2 to 3 hours"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Leaking and retention are never “just age.”",
+  "Compare every client with what is normal for that age."
+ ],
+ "tell": "Check the age first, then the finding. Bed-wetting at 5 is normal. New wetting at 9 or new leaking at 80 is not.",
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "Kidneys are weakest at both ends of life"
+   "see": "Fundus high and off to one side",
+   "do": "Help client void, then recheck"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Extra pregnancy fluid leaves as large voids"
+   "see": "Glucose in urine during pregnancy",
+   "do": "Report; blood glucose needs checking"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Each aging change explains a safety step"
+   "see": "Older adult suddenly confused",
+   "do": "Assess for UTI or dehydration"
   }
  ],
- "nclex": "Ask first: is this normal for this age? No newborn void by 48 hours, new daytime wetting, and new confusion are not normal."
+ "nclex": "After birth, empty the bladder first when the fundus is off to one side. A full bladder keeps the uterus from clamping.",
+ "hook": "“24 to expect, 48 to report” for a newborn’s first void."
 }

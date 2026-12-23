@@ -1,90 +1,87 @@
 {
- "center": "How people learn and what proves it",
- "note": "Teaching is what you do. Learning is the change you can see.",
- "branches": [
+ "layout": "compare",
+ "center": "Three kinds of learning",
+ "note": "Learning is a change you can see. Each kind needs its own proof.",
+ "columns": [
   {
-   "title": "Teaching versus learning",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Teaching: planned steps to change behavior",
-    "Learning: a change you can observe",
-    "A leaflet or signed form proves nothing",
-    "Learning happens inside the learner"
+   "title": "Head: cognitive",
+   "kind": "concept"
+  },
+  {
+   "title": "Heart: affective",
+   "kind": "med"
+  },
+  {
+   "title": "Hands: psychomotor",
+   "kind": "action"
+  }
+ ],
+ "rows": [
+  {
+   "label": "What it is",
+   "cells": [
+    "Knowing: facts and reasoning",
+    "Feelings, values, and willingness",
+    "Doing a physical skill"
    ]
   },
   {
-   "title": "Three domains",
-   "link": "is sorted into",
-   "kind": "concept",
-   "points": [
-    "Head: thinking, facts, and reasoning",
-    "Heart: feelings, values, willingness",
-    "Hands: physical skills",
-    "One need can involve all three"
+   "label": "Clue words",
+   "cells": [
+    "Explain, list, describe, choose",
+    "Accept, value, share feelings, commit",
+    "Show, inject, walk, change a dressing"
    ]
   },
   {
-   "title": "Proof for each domain",
-   "link": "is checked by",
-   "kind": "test",
-   "points": [
-    "Head: client applies it to a real situation",
-    "Heart: client gives a personal reason and does it",
-    "Hands: client performs while you watch",
-    "Success in one does not prove another"
+   "label": "Best teaching",
+   "cells": [
+    "Small chunks, simple to complex, real examples",
+    "Discussion, role-play, peer support",
+    "Demonstrate, then let the client practice"
    ]
   },
   {
-   "title": "Teaching adults",
-   "link": "is made useful by",
-   "kind": "teach",
-   "points": [
-    "Say why it matters to them",
-    "Ask what they already do",
-    "Let them help plan",
-    "Correct old habits with respect and a reason"
+   "label": "Proof of learning",
+   "cells": [
+    "Teach-back using a real situation",
+    "Gives a personal reason and follows through",
+    "Correct return demonstration while you watch"
    ]
   },
   {
-   "title": "Theories in action",
-   "link": "is guided by",
-   "kind": "action",
-   "points": [
-    "Behaviorist: praise the exact correct step",
-    "Cognitive: simple to complex, small chunks",
-    "Social: show it, then they copy it",
-    "Constructivist: solve a real problem from experience"
-   ]
-  },
-  {
-   "title": "Safety traps",
-   "link": "is unsafe with",
-   "kind": "danger",
-   "points": [
-    "Unsafe skill: stop, correct, and watch again",
-    "New device: get trained before you teach it",
-    "Coughing while eating: assess breathing first",
-    "Do not leave learning checks to a UAP"
+   "label": "Does not prove it",
+   "cells": [
+    "Nodding, or taking the leaflet",
+    "Reciting the facts correctly",
+    "Watching a video or describing the steps"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "One need can involve all three; check each one",
+  "Adults: say why it matters; build on what they know",
+  "Praise the exact correct step right after it happens"
+ ],
+ "tell": "Name the domain in the stem. Then pick the option where the client shows that domain, not where the nurse gave something.",
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Match the proof to the domain"
+   "see": "Client explains insulin well but fumbles the syringe",
+   "do": "Hands need: more practice while you watch"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "A video watched is not a skill shown"
+   "see": "Client does it right but says “I won’t”",
+   "do": "Heart need: explore feelings and values"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Relevance and experience open the door"
+   "see": "Unsafe step in a return demonstration",
+   "do": "Stop, correct, and watch again"
+  },
+  {
+   "see": "You have never used this pump model",
+   "do": "Get trained before you teach it"
   }
  ],
- "nclex": "Name the domain in the stem first. Then pick the option where the client shows that domain, not where the nurse gave something."
+ "nclex": "“Brochure given” is teaching. “Client demonstrated correctly” is learning. Choose the learning.",
+ "hook": "Head knows, Heart cares, Hands do."
 }

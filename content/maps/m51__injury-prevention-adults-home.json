@@ -1,89 +1,67 @@
 {
- "center": "Safety for adults and older adults",
- "note": "The top risks change with age. Keep clients safe and as independent as possible.",
- "branches": [
+ "layout": "pathway",
+ "center": "How an older adult gets hurt falling",
+ "note": "Falls are the leading cause of injury death in older adults. Most have causes you can fix.",
+ "causes": [
+  "Weak muscles, slow reflexes, poor vision",
+  "Sleep aids, opioids, blood pressure drugs",
+  "“PM” products with diphenhydramine",
+  "Rugs, clutter, dim light, no grab bars",
+  "Rushing to the toilet"
+ ],
+ "chain": [
+  "Client stands up or trips",
+  "BP drops or balance is lost",
+  "Slow reflexes cannot stop the fall",
+  "Fragile bones break",
+  "Fear and bed rest cause more weakness"
+ ],
+ "early": [
+  "Dizzy on standing",
+  "Unsteady, holds furniture",
+  "Trouble rising from a chair"
+ ],
+ "late": [
+  "Hip pain; short, turned leg",
+  "New confusion after a fall",
+  "Needs help with daily tasks"
+ ],
+ "actions": [
   {
-   "title": "Top risks by age",
-   "link": "starts with",
-   "kind": "cause",
-   "points": [
-    "Young adults: overdose and crashes",
-    "Middle adults: overdose, falls, strain",
-    "Older adults: falls cause most injury deaths"
-   ]
+   "do": "Review every drug, herb, and supplement",
+   "why": "A new drug is a common hidden cause."
   },
   {
-   "title": "Why older adults fall",
-   "link": "explains",
-   "kind": "cause",
-   "points": [
-    "Weak muscles, poor vision, thin bones",
-    "Pressure drops on standing",
-    "Sedating drugs and “PM” sleep aids",
-    "Weak thirst: dries out in heat"
-   ]
+   "do": "Check BP lying and standing",
+   "why": "Finds the drop that causes dizziness."
   },
   {
-   "title": "Sudden changes",
-   "link": "is checked for",
-   "kind": "sign",
-   "points": [
-    "New confusion is never normal aging",
-    "Check oxygen, vital signs, glucose, medicines",
-    "Loss of function can start in two days",
-    "Back injury plus numb leg: emergency"
-   ]
+   "do": "Fix the home: rugs, light, grab bars",
+   "why": "Removes the trip before it happens."
   },
   {
-   "title": "Safer home and hospital",
-   "link": "is improved by",
-   "kind": "action",
-   "points": [
-    "Grab bars, night-lights, no loose rugs",
-    "Walker and phone within reach",
-    "Bed low, two upper rails, call light",
-    "Do with the client, not for the client"
-   ]
+   "do": "Keep the client walking and doing self-care",
+   "why": "Strength can fade within a couple of days."
   },
   {
-   "title": "Elder abuse",
-   "link": "includes",
-   "kind": "danger",
-   "points": [
-    "Injuries do not fit the story; unpaid bills",
-    "Talk with the client alone",
-    "Reasonable cause is enough to report",
-    "NC: county social services"
-   ]
-  },
-  {
-   "title": "Teach families",
-   "link": "is supported by",
-   "kind": "teach",
-   "points": [
-    "Bring every bottle, herb, and supplement",
-    "No opioids with alcohol or sleep aids",
-    "Wandering: ID, door alarms, neighbors",
-    "Use respite care without guilt"
-   ]
+   "do": "Good shoes, glasses, and walker in use",
+   "why": "Supports weak balance and vision."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Medicines can cause confusion and falls"
+   "see": "New confusion after starting a sleep aid",
+   "do": "Suspect the drug; assess and report"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Caregiver strain raises abuse risk"
+   "see": "Bruises on both upper arms; caregiver answers everything",
+   "do": "Interview the client alone; report suspected abuse"
   },
   {
-   "from": 3,
-   "to": 2,
-   "label": "Staying active prevents loss of function"
+   "see": "Deaf client lives alone",
+   "do": "Flashing smoke alarm and an evacuation plan"
   }
  ],
- "nclex": "New confusion: assess for a physical cause first. Do not sedate, restrain, or call it aging."
+ "nclex": "New confusion or a fall in an older adult is not “just aging.” Look for a drug, an infection, or a drop in BP.",
+ "hook": "Pills, pressure, path, and power: check all four after a fall."
 }

@@ -1,90 +1,62 @@
 {
- "center": "Vital signs and temperature",
- "note": "A change from the client’s own baseline is often the first warning. The number is only step one.",
- "branches": [
+ "layout": "flow",
+ "center": "From temperature reading to action",
+ "note": "A number means nothing until you convert it, compare it, and look at the client.",
+ "steps": [
   {
-   "title": "Four vital signs",
-   "link": "begins with",
+   "title": "Measure well",
+   "kind": "test",
+   "points": [
+    "Wait 15 to 30 minutes after drinks or smoking",
+    "Rectal reads about 0.5 °C higher than oral",
+    "Armpit reads about 0.5 °C lower"
+   ],
+   "next": "then convert"
+  },
+  {
+   "title": "Convert",
    "kind": "concept",
    "points": [
-    "Temperature, pulse, respirations, blood pressure",
-    "Many units add oxygen level (SpO2)",
-    "First set is the baseline",
-    "Trend says more than one reading"
-   ]
+    "To F: times 1.8, then add 32",
+    "To C: subtract 32, then divide by 1.8",
+    "38.5 × 1.8 = 69.3; plus 32 = 101.3 °F"
+   ],
+   "next": "then compare"
   },
   {
-   "title": "When to check",
-   "link": "is scheduled by",
-   "kind": "action",
-   "points": [
-    "Order and protocol set the minimum",
-    "Check more often, never less",
-    "Before and after surgery and risky drugs",
-    "Any new symptom: check now"
-   ]
-  },
-  {
-   "title": "Who does what",
-   "link": "is shared by",
-   "kind": "action",
-   "points": [
-    "Aide measures stable clients and reports limits",
-    "RN interprets, assesses, decides, calls",
-    "Student reports every change",
-    "Abnormal value: go see the client"
-   ]
-  },
-  {
-   "title": "Normal and danger numbers",
-   "link": "is judged by",
+   "title": "Compare",
    "kind": "sign",
    "points": [
     "Normal oral: 36.4 to 37.5 °C",
     "Fever: 38.0 °C (100.4 °F) or higher",
-    "Below 35 °C: hypothermia; warm and report",
-    "Record the site; trend one site"
-   ]
+    "Hypothermia: below 35 °C (95 °F)"
+   ],
+   "next": "then act"
   },
   {
-   "title": "Watch closely",
-   "link": "is risky in",
-   "kind": "danger",
+   "title": "Act and recheck",
+   "kind": "action",
    "points": [
-    "Under 3 months with fever: seen now",
-    "Older adult: new confusion may be infection",
-    "Call-if limit is a floor, not ceiling",
-    "Hot and confused: cool fast, get help"
-   ]
-  },
-  {
-   "title": "Convert the number",
-   "link": "is converted by",
-   "kind": "teach",
-   "points": [
-    "To °F: times 1.8, then add 32",
-    "To °C: subtract 32, then divide 1.8",
-    "37 °C is 98.6 °F",
-    "38 °C is 100.4 °F"
+    "Sick or odd value: recheck, take full vital signs",
+    "Report values outside limits and bad trends",
+    "Recheck after fever medicine"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Small rises matter more in these clients"
+   "see": "Older adult: 37.8 °C and new confusion",
+   "do": "Suspect infection; assess and report"
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "The RN may add checks at any time"
+   "see": "Hot, confused roofer in July",
+   "do": "Rapid cooling and emergency help first"
   },
   {
-   "from": 5,
-   "to": 3,
-   "label": "Convert first, then judge the value"
+   "see": "Client ate ice chips a minute ago",
+   "do": "Wait 15 to 30 minutes or change site"
   }
  ],
- "nclex": "A changed value means assess the client, compare with baseline, then report. Do not wait for the next scheduled check."
+ "nclex": "“Call if” limits are the minimum. Report a worrying trend or new confusion even when each number is within limits.",
+ "hook": "37 is 98.6, and 38 is 100.4. Each 1 °C adds 1.8 °F."
 }

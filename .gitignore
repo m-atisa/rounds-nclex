@@ -25,4 +25,7 @@ dist-ssr
 
 # Course source files (not ours to publish)
 *.pptx
+*.pdf
+*.rounds
+/course-pack/
 .vitest

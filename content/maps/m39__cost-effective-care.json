@@ -1,90 +1,118 @@
 {
- "center": "Cost-effective care and coverage",
- "note": "Best result for the resources used. Saving money never excuses unsafe care.",
- "branches": [
+ "layout": "tree",
+ "center": "Who pays for care?",
+ "note": "Know who covers what, what the client owes, and how safe care saves money.",
+ "groups": [
   {
-   "title": "U.S. cost picture",
-   "link": "is shaped by",
+   "title": "Public insurance",
    "kind": "concept",
-   "points": [
-    "Spends the most of wealthy countries",
-    "Yet shorter lives and more chronic disease",
-    "Drivers: paperwork waste and high drug prices",
-    "Telehealth can cut cost and improve access"
+   "link": "government pays",
+   "children": [
+    {
+     "title": "Medicare",
+     "points": [
+      "Age 65 and up, some disabilities, kidney failure",
+      "Not based on income; no long-term custodial care"
+     ]
+    },
+    {
+     "title": "Medicaid",
+     "points": [
+      "Low income; run by states",
+      "Pays for long-term nursing home care"
+     ]
+    },
+    {
+     "title": "CHIP",
+     "points": [
+      "Children just above the Medicaid limit"
+     ]
+    }
    ]
   },
   {
-   "title": "Who pays",
-   "link": "is paid by",
-   "kind": "concept",
-   "points": [
-    "Medicare: age 65 or disability, not income",
-    "Medicaid: low income; long-term nursing home care",
-    "CHIP: children above the Medicaid limit",
-    "Private plan, even through an employer"
-   ]
-  },
-  {
-   "title": "Cost words",
-   "link": "is explained with",
-   "kind": "teach",
-   "points": [
-    "Premium: monthly payment to stay covered",
-    "Deductible: you pay this first",
-    "Co-pay: fixed dollars per visit",
-    "Coinsurance: a percent after the deductible"
-   ]
-  },
-  {
-   "title": "Fixed hospital payment",
-   "link": "is pushed by",
+   "title": "What clients owe",
    "kind": "cause",
-   "points": [
-    "Amount is set ahead by diagnosis group",
-    "Extra days cost the hospital",
-    "No extra pay for preventable infections or falls",
-    "Too many 30-day readmissions bring penalties"
+   "link": "out of pocket",
+   "children": [
+    {
+     "title": "Premium",
+     "points": [
+      "Monthly payment to stay covered"
+     ]
+    },
+    {
+     "title": "Deductible",
+     "points": [
+      "Client pays this before the plan pays"
+     ]
+    },
+    {
+     "title": "Co-pay or coinsurance",
+     "points": [
+      "Co-pay: fixed dollars. Coinsurance: a percent"
+     ]
+    }
    ]
   },
   {
-   "title": "Nurse actions",
-   "link": "is improved by",
+   "title": "How hospitals are paid",
+   "kind": "test",
+   "link": "set ahead",
+   "children": [
+    {
+     "title": "Diagnosis group (DRG)",
+     "points": [
+      "One set amount for the diagnosis",
+      "Extra days and complications cost the hospital"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What nurses do",
    "kind": "action",
-   "points": [
-    "Prevent falls, infections, clots, and skin injury",
-    "Check for tests already done",
-    "Teach-back and follow-up within 7 days",
-    "Cost problem: assess, tell provider, refer"
-   ]
-  },
-  {
-   "title": "Never do this",
-   "link": "is ruined by",
-   "kind": "danger",
-   "points": [
-    "Tell a client to skip or split doses",
-    "Reuse single-use items",
-    "Give RN work to aides to save money",
-    "Delay emergency care because of a bill"
+   "link": "safe savings",
+   "children": [
+    {
+     "title": "Prevent",
+     "points": [
+      "Stop falls, infections, clots, and readmissions"
+     ]
+    },
+    {
+     "title": "Cost problem",
+     "points": [
+      "Assess, tell the prescriber, refer"
+     ]
+    },
+    {
+     "title": "Never",
+     "points": [
+      "Skip doses, reuse single-use items, cut RN assessment"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Preventing harm protects clients and the budget"
+   "see": "Client splits pills to save money",
+   "do": "Assess; tell the prescriber; refer to social work"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Clear teaching keeps clients from skipping care"
+   "see": "Client, 70, needs long-term custodial care",
+   "do": "Medicare will not pay; ask about Medicaid"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Every plan type has costs the client pays"
+   "see": "Bill says “20% after the deductible”",
+   "do": "That is coinsurance"
+  },
+  {
+   "see": "Chest pain, but client fears the bill",
+   "do": "Emergency care first; money later"
   }
  ],
- "nclex": "Cost barrier: assess, tell the prescriber, refer to social work. Emergency signs come first. Reject any unsafe shortcut."
+ "nclex": "The most cost-effective action is the one that prevents harm. Reject any shortcut that is cheaper but unsafe.",
+ "hook": "MediCARE cares for older adults. MedicAID aids those in need. Co-pay is Constant; coinsurance is a perCent."
 }

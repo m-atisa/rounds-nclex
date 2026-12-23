@@ -1,90 +1,73 @@
 {
- "center": "Intake, output, and fluid hormones",
- "note": "What goes in should about equal what comes out. Urine shows whether the kidneys are perfused.",
- "branches": [
+ "layout": "cycle",
+ "center": "How the body balances fluid",
+ "note": "Losses trigger thirst and hormones that save water. Illness or age can break the loop.",
+ "steps": [
   {
-   "title": "Fluid in",
-   "link": "comes from",
-   "kind": "concept",
-   "points": [
-    "Drinks, food, tube feedings, flushes, IV fluids and medicines",
-    "Must be absorbed to count; diarrhea wastes it",
-    "IV skips the gut and works at once",
-    "Under the skin or into bone when needed"
-   ]
-  },
-  {
-   "title": "Fluid out",
-   "link": "leaves by",
-   "kind": "concept",
-   "points": [
-    "Urine is the biggest: 1,400 to 1,500 mL a day",
-    "Measured: stool, vomit, drains, blood",
-    "Not measured: skin and lungs, 700 to 800 mL",
-    "Fever and fast breathing raise hidden losses"
-   ]
-  },
-  {
-   "title": "Check the urine",
-   "link": "is judged by",
-   "kind": "test",
-   "points": [
-    "Minimum: 0.5 mL/kg/hr; pounds divided by 2.2 first",
-    "At least 400 to 600 mL a day clears wastes",
-    "Bladder irrigation: subtract what went in",
-    "1 kg of weight change is about 1 L"
-   ]
-  },
-  {
-   "title": "When output is low",
-   "link": "needs",
+   "title": "Fluid comes in",
    "kind": "action",
    "points": [
-    "Check tubing for kinks and the bladder",
-    "Then report the number and the trend",
-    "Never just write down a low number",
-    "Unstable vital signs with big losses: call now"
-   ]
+    "Count drinks, tube feeds, flushes, IV fluid, IV medicines",
+    "It must be absorbed; diarrhea wastes it"
+   ],
+   "next": "fills the blood, then"
   },
   {
-   "title": "Kidney hormones",
-   "link": "is controlled by",
+   "title": "Fluid goes out",
+   "kind": "cause",
+   "points": [
+    "Measured: urine, stool, vomit, drains, blood",
+    "Not measured: skin and lungs, 700 to 800 mL a day",
+    "Fever and fast breathing raise hidden loss"
+   ],
+   "next": "losses win, so"
+  },
+  {
+   "title": "Blood runs low",
+   "kind": "danger",
+   "points": [
+    "Blood gets concentrated; thirst turns on",
+    "Older adults may feel no thirst"
+   ],
+   "next": "which releases"
+  },
+  {
+   "title": "Hormones save water",
+   "kind": "med",
+   "points": [
+    "ADH keeps water only: dark, scant urine",
+    "Aldosterone keeps sodium and water; potassium leaves"
+   ],
+   "next": "so volume rises until"
+  },
+  {
+   "title": "Heart says enough",
    "kind": "concept",
    "points": [
-    "Aldosterone keeps sodium and water; potassium leaves",
-    "ADH keeps water only; urine is dark and scant",
-    "Heart hormones release sodium and water",
-    "Huge pale urine after brain surgery: report"
-   ]
-  },
-  {
-   "title": "Thirst and teamwork",
-   "link": "is protected by",
-   "kind": "teach",
-   "points": [
-    "Older adults: offer drinks on a schedule",
-    "Night urination: drink earlier, do not cut total",
-    "Aides measure, record, and weigh",
-    "The nurse interprets and decides"
-   ]
+    "Stretched atria release ANF, a heart hormone",
+    "ANF lets sodium and water go: more urine"
+   ],
+   "next": "and balance returns to"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "A balanced sheet can still hide low urine"
+   "see": "Client weighs 154 lb, urine 25 mL/hr",
+   "do": "70 kg needs 35 mL/hr; assess, then report"
   },
   {
-   "from": 4,
-   "to": 2,
-   "label": "Hormones decide how much urine is made and how dark"
+   "see": "Urine suddenly drops with a catheter in",
+   "do": "Check for kinks and a full bladder first"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Compare actual urine with the weight-based minimum"
+   "see": "Even intake and output, but weight is down",
+   "do": "Think hidden loss from fever or breathing"
+  },
+  {
+   "see": "Assistant reports low urine output",
+   "do": "Nurse assesses the client and decides"
   }
  ],
- "nclex": "Change pounds to kilograms, multiply by 0.5 and by the hours, then compare. Low means assess, then report."
+ "nclex": "Minimum urine is 0.5 mL/kg/hr. Change pounds to kilograms, multiply by 0.5 and the hours, then compare.",
+ "hook": "Aldosterone saves salt, ADH saves water, ANF lets go."
 }

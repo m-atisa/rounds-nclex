@@ -1,90 +1,54 @@
 {
- "center": "Eye disorders: slow or sudden?",
- "note": "Painless and slow can wait for a visit. Painful and sudden cannot.",
- "branches": [
+ "layout": "decide",
+ "center": "Eye problem: now or next visit?",
+ "note": "Painful and sudden threatens sight today. Painless and slow steals it over years.",
+ "nclex": "Sudden plus painful plus vision change goes first. Flush chemicals before any exam. An eye drop can slow the heart.",
+ "hook": "Glaucoma: lose the sides. Macular: lose the middle. Cataract: cloudy all over.",
+ "cues": [
   {
-   "title": "Cataract",
-   "link": "may slowly be",
-   "kind": "concept",
-   "points": [
-    "Cloudy lens: painless blur, glare, faded colors",
-    "After surgery: shield at night, no rubbing",
-    "No bending at the waist, lifting, or straining",
-    "Report pain, nausea, vision loss, or a curtain"
-   ]
+   "see": "Pulse 48 or wheezing on timolol drops",
+   "do": "Hold drops, check BP and lungs, notify"
   },
   {
-   "title": "Open-angle glaucoma",
-   "link": "may silently be",
-   "kind": "concept",
-   "points": [
-    "No early symptoms; side vision goes first",
-    "Lost vision never returns; drops for life",
-    "Risks: over 60, family history, Black or Hispanic heritage",
-    "Press inner corner after each drop"
-   ]
+   "see": "Glaucoma client wants to stop painless drops",
+   "do": "Teach: lifelong; lost sight never returns"
   },
   {
-   "title": "Macula and retina",
-   "link": "may involve",
-   "kind": "concept",
-   "points": [
-    "AMD takes central vision; Amsler grid daily",
-    "Wavy lines: seen the same day",
-    "Wet AMD: anti-VEGF injections",
-    "Diabetes: silent damage, yearly dilated exam"
-   ]
+   "see": "Bending to tie shoes after cataract surgery",
+   "do": "Bend knees; no straining or lifting"
   },
   {
-   "title": "Angle-closure emergency",
-   "link": "becomes urgent with",
-   "kind": "danger",
-   "points": [
-    "Severe eye pain, halos, vomiting, fixed mid-dilated pupil",
-    "Emergency care now; lower the eye pressure",
-    "No atropine, scopolamine, or diphenhydramine",
-    "Keep the room lit; iridotomy follows"
-   ]
-  },
-  {
-   "title": "Eye injuries",
-   "link": "becomes urgent with",
-   "kind": "action",
-   "points": [
-    "Chemical: flush first, 15 minutes, neutral pH",
-    "Impaled object: leave it, shield, cover both eyes",
-    "Blood in front of eye: head up, shield, no NSAIDs",
-    "Orbital fracture: do not blow the nose"
-   ]
-  },
-  {
-   "title": "Drops and low vision",
-   "link": "is managed with",
-   "kind": "med",
-   "points": [
-    "Timolol: slow pulse, wheezing; avoid in asthma",
-    "Latanoprost: bedtime, darkens iris",
-    "Pilocarpine: small pupil, poor night vision",
-    "Low vision: say your name, offer your arm"
-   ]
+   "see": "Drops keep running into the nose",
+   "do": "Press inner corner 1 to 2 minutes"
   }
  ],
- "links": [
+ "start": "A client has an eye complaint. How fast must you act?",
+ "checks": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Same disease family, very different speed"
+   "ask": "Did a chemical get in the eye?",
+   "yes": "Flush now, at least 15 minutes, until pH is normal",
+   "why": "Every second burns; exam comes after"
   },
   {
-   "from": 5,
-   "to": 1,
-   "label": "Drops prevent more loss but never restore sight"
+   "ask": "Is something stuck in the eye?",
+   "yes": "Leave it, shield, cover both eyes",
+   "why": "Pulling it out can empty the eye"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "Both threaten sight within minutes to hours"
+   "ask": "Severe eye pain, halos, vomiting, fixed mid-size pupil?",
+   "yes": "Emergency: lower eye pressure; no atropine or diphenhydramine",
+   "why": "Angle-closure glaucoma: sight lost within hours"
+  },
+  {
+   "ask": "Curtain, flashes, or new floaters?",
+   "yes": "Emergency eye care now",
+   "why": "Retina may be tearing away"
+  },
+  {
+   "ask": "Lines suddenly look wavy or the center is dark?",
+   "yes": "Seen the same day",
+   "why": "Wet macular degeneration; eye injections can save sight"
   }
  ],
- "nclex": "Sudden plus painful plus vision change goes first. Flush chemicals before any exam. An eye drop can slow the heart."
+ "otherwise": "Slow and painless: cataract, open-angle glaucoma, dry macular degeneration, or diabetic eye damage. Book an exam; protect from falls."
 }

@@ -1,87 +1,66 @@
 {
- "center": "How oxygen reaches the cells",
- "note": "Air moves in, oxygen crosses into blood, and blood carries it to every cell.",
- "branches": [
+ "layout": "flow",
+ "center": "Oxygen’s trip to the cells",
+ "note": "When SpO₂ drops, find the step that broke. Normal findings help you rule steps out.",
+ "steps": [
   {
-   "title": "Air in: the airways",
-   "link": "starts with",
+   "title": "Signal: the brain says breathe",
    "kind": "concept",
    "points": [
-    "Nose warms, moistens, and filters; cilia sweep mucus out",
-    "Cartilage holds the trachea open; bronchioles have muscle that can spasm",
-    "Right bronchus is shorter, wider, straighter: aspiration goes right",
-    "Negative pleural pressure keeps the lung open"
-   ]
+    "High carbon dioxide speeds breathing; low slows it",
+    "Breaks with: opioids, sedation",
+    "Act: check rate and alertness, not just SpO₂"
+   ],
+   "next": "then air moves"
   },
   {
-   "title": "Across: gas exchange",
-   "link": "continues with",
-   "kind": "concept",
-   "points": [
-    "Oxygen moves from alveoli into blood; carbon dioxide moves out",
-    "Alveoli must be open and air-filled",
-    "Capillaries around them must have good blood flow"
-   ]
-  },
-  {
-   "title": "Mismatch of air and blood",
-   "link": "fails because of",
-   "kind": "cause",
-   "points": [
-    "Low V/Q: airflow blocked by mucus, fluid, or collapsed alveoli",
-    "High V/Q: blood flow blocked by a clot",
-    "Sudden low SpO₂ with clear lungs: think clot"
-   ]
-  },
-  {
-   "title": "Drive to breathe",
-   "link": "is controlled by",
-   "kind": "concept",
-   "points": [
-    "Carbon dioxide is the main signal to breathe",
-    "High carbon dioxide: faster, deeper; low: slower",
-    "Adults 12–20; infants 30–60, count a full minute",
-    "Oxygen can hide slow breathing after opioids"
-   ]
-  },
-  {
-   "title": "Low oxygen: blood or tissue",
-   "link": "when low, shows as",
-   "kind": "sign",
-   "points": [
-    "Hypoxemia: low oxygen in blood (PaO₂, SaO₂)",
-    "Hypoxia: low oxygen in tissues; tired, irritable, confused",
-    "Low hemoglobin: SpO₂ 98% but tissues still starve"
-   ]
-  },
-  {
-   "title": "First nursing actions",
-   "link": "is protected by",
+   "title": "IN: air reaches the alveoli",
    "kind": "action",
    "points": [
-    "Snoring and no chest rise: open the airway first",
-    "Choking on tube feeding: stop feeding, sit up",
-    "Suspected clot: stay, sit up, oxygen, call provider",
-    "Shallow breathing from pain: treat pain, then deep breathe"
+    "Breaks with: mucus, spasm, collapse, blocked throat",
+    "Clue: snoring, crackles, or quiet bases",
+    "Act: open the airway, sit up, treat pain"
+   ],
+   "next": "then gas crosses"
+  },
+  {
+   "title": "ACROSS: oxygen enters blood",
+   "kind": "test",
+   "points": [
+    "Needs open alveoli and blood flowing past them",
+    "Low V/Q: air is blocked. High V/Q: blood is blocked",
+    "Clot clue: sudden low SpO₂ with clear lungs"
+   ],
+   "next": "then blood carries it"
+  },
+  {
+   "title": "AWAY: hemoglobin delivers it",
+   "kind": "danger",
+   "points": [
+    "Breaks with: low hemoglobin or weak heart",
+    "SpO₂ can read 98% while tissues starve",
+    "Clue: tired, fast pulse, irritable, confused"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "mucus or collapse blocks air from reaching blood"
+   "see": "Coughing or choking during a tube feeding",
+   "do": "Stop the feeding; sit the client up"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "any mismatch sends blood out low on oxygen"
+   "see": "New crackles while IV fluids run fast",
+   "do": "Sit up, slow the infusion, call the provider"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "slow breathing needs action even when SpO₂ looks normal"
+   "see": "Snoring, retractions, falling SpO₂ after anesthesia",
+   "do": "Reposition head and jaw to open the airway"
+  },
+  {
+   "see": "Sudden breathlessness, clear lungs after bed rest",
+   "do": "Stay, give oxygen per protocol, call now"
   }
  ],
- "nclex": "When SpO₂ drops, ask: can air get in, can gas cross, can blood reach it? The normal findings point to the broken step."
+ "nclex": "Open the airway before adding oxygen. Oxygen cannot get past a blocked throat.",
+ "hook": "IN, ACROSS, AWAY. Aspiration goes Right: that bronchus is shorter, wider, straighter."
 }

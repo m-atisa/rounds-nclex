@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'motion/react';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { SelfCheck, TableData, TopicSection } from '../data/types';
 import { paragraphs, splitSentences } from '../lib/guideMatch';
 import { cx } from '../lib/util';
@@ -99,7 +99,7 @@ export function CheckCard({ c, label = 'Quick check' }: { c: SelfCheck; label?: 
 }
 
 /** One part of a lesson, exactly as the study guide shows it. `marks` highlights lines (study-guide panel). */
-export function SectionContent({ s, marks, hideCheck }: { s: TopicSection; marks?: Set<string>; hideCheck?: boolean }) {
+export function SectionContent({ s, marks, hideCheck, courseButton }: { s: TopicSection; marks?: Set<string>; hideCheck?: boolean; courseButton?: ReactNode }) {
   const line = (key: string, html: string) => (marks?.has(key) ? mark(html) : html);
   return (
     <>
@@ -148,6 +148,7 @@ export function SectionContent({ s, marks, hideCheck }: { s: TopicSection; marks
           <span>Source:</span> {s.source}
         </p>
       )}
+      {courseButton}
     </>
   );
 }

@@ -1,90 +1,105 @@
 {
+ "layout": "hub",
  "center": "Protect blood flow every day",
- "note": "Prevent disease early, keep blood moving, and act fast.",
+ "note": "Prevent disease, keep blood moving, and act fast when it stops.",
+ "nclex": "Kind-sounding answers can harm: rub the calf, skip a pill, just a few cigarettes. A goal is met only when data match it.",
+ "hook": "Weight rule for heart failure: 2 to 3 in a day, 5 in a week, call without a peek.",
+ "cues": [
+  {
+   "see": "“I cut down to five cigarettes a day”",
+   "do": "Praise effort; goal is still quitting fully"
+  },
+  {
+   "see": "Toes pale and cool under new stockings",
+   "do": "Remove stockings, then reassess"
+  },
+  {
+   "see": "Client asks you to rub a sore calf",
+   "do": "Do not rub; check for a clot"
+  },
+  {
+   "see": "Client with diabetes reports sudden new tiredness",
+   "do": "Assess heart: pain may be absent"
+  }
+ ],
  "branches": [
   {
    "title": "Know the risks",
-   "link": "begins with",
    "kind": "cause",
    "points": [
-    "Cannot change: age, gender, race, family history",
+    "Cannot change: age, sex, family history",
     "Can change: smoking, diet, weight, activity",
-    "Can control: BP, cholesterol, stress, alcohol",
-    "Very high LDL plus early family heart disease: genetics referral"
-   ]
+    "Can control: BP, cholesterol, glucose, stress"
+   ],
+   "link": "who is at risk"
   },
   {
-   "title": "Teach healthy habits",
-   "link": "is supported by",
+   "title": "Set real goals",
    "kind": "teach",
    "points": [
-    "Quit smoking fully; cutting down is not the goal",
-    "BMI below 25 and activity most days",
-    "Limit alcohol; it is not stress relief",
-    "Statins and BP pills do not replace habits"
-   ]
+    "Quit smoking fully; no safe number",
+    "BMI below 25; active most days",
+    "Pills do not replace healthy habits"
+   ],
+   "link": "what to teach"
   },
   {
    "title": "Screen early",
-   "link": "is checked by",
    "kind": "test",
    "points": [
     "High BP often has no symptoms",
-    "Read each lipid value, not just the total",
-    "Cannot walk well: chemical stress test",
-    "Diabetes can hide heart pain; report new tiredness"
-   ]
+    "Read LDL and HDL, not just total",
+    "Very high LDL plus early family disease: genetics referral"
+   ],
+   "link": "find it silent"
   },
   {
    "title": "Keep blood moving",
-   "link": "needs",
    "kind": "action",
    "points": [
-    "Ankle pumps every hour and early walking",
+    "Ankle pumps every hour; walk early",
     "No knee pillows, crossed legs, or calf rubbing",
-    "Stockings: right size, smooth, never rolled",
-    "Cool, pale toes: remove the stocking first"
-   ]
+    "Stockings: right size, smooth, never rolled"
+   ],
+   "link": "stop leg clots"
   },
   {
-   "title": "Watch and delegate",
-   "link": "needs close",
-   "kind": "action",
+   "title": "Watch the numbers",
+   "kind": "sign",
    "points": [
-    "Weigh daily: same scale, time, and clothing",
-    "Report 2 to 3 lb in a day, 5 in a week",
-    "Report urine under 30 mL per hour",
-    "UAP: stable routine tasks. Nurse: new symptoms, teaching, evaluation"
-   ]
+    "Weigh daily: same scale, time, clothes",
+    "Report gain: 2 to 3 pounds daily, 5 weekly",
+    "Report urine under 30 mL an hour"
+   ],
+   "link": "catch fluid early"
   },
   {
-   "title": "When the heart stops",
-   "link": "is restored by",
+   "title": "No response? CPR",
    "kind": "danger",
    "points": [
-    "No response: shout for help and send for AED",
-    "Check pulse and breathing 10 seconds or less",
-    "100 to 120 per minute, 2 to 2.4 inches deep",
-    "Full recoil, 30 to 2, short pauses"
-   ]
+    "Shout for help; send for the AED",
+    "Pulse and breathing check: 10 seconds at most",
+    "100 to 120 a minute, 2 to 2.4 inches deep",
+    "30 to 2; full recoil"
+   ],
+   "link": "when it stops"
   }
  ],
  "links": [
   {
    "from": 0,
-   "to": 1,
-   "label": "Spend teaching time on risks the client can change"
+   "to": 2,
+   "label": "more risks mean earlier screening"
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "label": "daily weight shows if the plan works"
   },
   {
    "from": 3,
-   "to": 4,
-   "label": "Check skin, pulses, and fluid balance while devices are on"
-  },
-  {
-   "from": 2,
-   "to": 0,
-   "label": "Screening finds silent risks before symptoms start"
+   "to": 5,
+   "label": "a loose leg clot can stop the heart"
   }
- ],
- "nclex": "Wrong answers often sound kind: rub the calf, skip a pill, just a few cigarettes. A goal is met only when data match the goal."
+ ]
 }

@@ -1,88 +1,50 @@
 {
- "center": "Skin assessment and lesions",
- "note": "Look, feel, compare sides, and describe what you find in exact, measurable words.",
- "branches": [
+ "layout": "decide",
+ "center": "Which skin lesion is it?",
+ "note": "Describe what you see and feel in measurable words. The provider names the disease.",
+ "start": "You find a new spot. Look, touch, and measure it. Ask:",
+ "checks": [
   {
-   "title": "How to assess",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "Ask about onset, itch, new products, drugs, and contacts first",
-    "Good light; feel temperature with the back of the hand",
-    "Compare both sides; one-sided change stands out",
-    "Describe size, color, shape, place, drainage; do not diagnose"
-   ]
+   "ask": "Is it flat, with only a color change?",
+   "yes": "Under 1 cm: macule. 1 cm or more: patch.",
+   "why": "Freckle is a macule. Vitiligo is a patch."
   },
   {
-   "title": "Darker skin tones",
-   "link": "must be adjusted for",
-   "kind": "concept",
-   "points": [
-    "Cyanosis looks gray: check lips, inner cheeks, nail beds",
-    "Pallor looks ashen: check inner eyelids, lips, nail beds",
-    "Jaundice: hard palate, palms, soles, not sclera edges alone",
-    "Early pressure damage: feel for warmth, swelling, firmness"
-   ]
+   "ask": "Is it raised and solid?",
+   "yes": "Small: papule. Deeper: nodule. Wide, flat top: plaque.",
+   "why": "Wart is a papule. Psoriasis makes plaques."
   },
   {
-   "title": "Primary lesions",
-   "link": "names first-appearing",
-   "kind": "sign",
-   "points": [
-    "Macule is flat; papule is raised and under 1 cm",
-    "Vesicle: clear fluid under 1 cm; bulla: over 1 cm",
-    "Pustule holds pus; wheal is raised, itchy, comes and goes"
-   ]
+   "ask": "Is it filled with fluid?",
+   "yes": "Clear: vesicle; over 1 cm: bulla. Pus: pustule.",
+   "why": "Chickenpox makes vesicles. Acne makes pustules."
   },
   {
-   "title": "Secondary lesions",
-   "link": "names later-changing",
-   "kind": "sign",
-   "points": [
-    "Crust is dried fluid; scale is flaking skin",
-    "Fissure is a crack in a line",
-    "Erosion: epidermis only, no bleeding, no scar",
-    "Ulcer: deeper, may bleed, may scar"
-   ]
+   "ask": "Is it raised, itchy, and does it come and go?",
+   "yes": "Wheal (hive). Check breathing too.",
+   "why": "Hives can be the first sign of a severe allergy."
   },
   {
-   "title": "Tests",
-   "link": "can be confirmed by",
-   "kind": "test",
-   "points": [
-    "KOH prep finds fungus; Tzanck checks herpes viruses",
-    "Patch test finds allergy; biopsy finds cancer",
-    "Wood lamp: dark room, painless, no lotion or makeup"
-   ]
-  },
-  {
-   "title": "Skin signs of an emergency",
-   "link": "can uncover",
-   "kind": "danger",
-   "points": [
-    "Hives with hoarse voice, wheeze, or tight throat: airway",
-    "Ashen, clammy skin with fast pulse, low pressure: shock",
-    "Cool, pale foot after a groin catheter: lost blood flow",
-    "Mole that changes or bleeds: prompt visit"
-   ]
+   "ask": "Did an older lesion break, dry, or scar?",
+   "yes": "Crust, scale, fissure, erosion, ulcer, scar, or keloid.",
+   "why": "These secondary lesions follow scratching, breaking, or healing."
   }
  ],
- "links": [
+ "otherwise": "Chart size, color, shape, place, and drainage. Never squeeze it. Report any spot that is new or changing.",
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "Scratching or healing turns a primary lesion into a secondary one"
+   "see": "Dark skin over a bone, no redness",
+   "do": "Feel for warmth, swelling, and firmness"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Gray lips are easy to miss, so check mucous membranes"
+   "see": "Checking for low oxygen in dark skin",
+   "do": "Look for gray lips, gums, nail beds"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "Your description guides which test is ordered"
+   "see": "Pale skin with a fast pulse",
+   "do": "Suspect bleeding or shock; act now"
   }
  ],
- "nclex": "Match the skin finding to the vital signs. Airway signs or shock come before any rash, and in dark skin you feel as well as look."
+ "nclex": "In darker skin, redness may not show. Use good light, check the lips, gums, and palms, and trust your hands.",
+ "hook": "Flat, bump, or fluid? Then size it: 1 cm is the line."
 }

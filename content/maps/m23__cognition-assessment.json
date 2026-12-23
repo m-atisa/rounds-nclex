@@ -1,90 +1,54 @@
 {
- "center": "Normal cognition and how to assess it",
- "note": "Compare with baseline. Knowing the date does not prove safe thinking.",
- "branches": [
+ "layout": "decide",
+ "center": "Thinking seems off: what first?",
+ "note": "Rule out danger, then rule out barriers, and only then test thinking.",
+ "start": "A client is confused or answers wrong. Ask in this order:",
+ "checks": [
   {
-   "title": "What cognition is",
-   "link": "is made of",
-   "kind": "concept",
-   "points": [
-    "Perception, attention, memory, language",
-    "Executive function: plan, order, stop unsafe acts",
-    "Memory: sensory, short-term, long-term",
-    "Cerebellum: coordination and balance"
-   ]
+   "ask": "Is it new or sudden: hours to days, drowsy, or cannot focus?",
+   "yes": "Check airway, oxygen, vital signs, glucose, neuro signs; report.",
+   "why": "Body problems cause sudden change, even in a client with dementia."
   },
   {
-   "title": "When a skill fails",
-   "link": "shows trouble as",
-   "kind": "sign",
-   "points": [
-    "Anomia: cannot name an object",
-    "Aphasia: cannot use or understand language",
-    "Apraxia: normal strength, cannot do the act",
-    "Ataxia: poor balance or coordination"
-   ]
+   "ask": "Trouble finding words plus weakness on one side?",
+   "yes": "Call a stroke alert now.",
+   "why": "Slow recall can be normal aging. New word loss with weakness is not."
   },
   {
-   "title": "Baseline and screening",
-   "link": "is checked with",
-   "kind": "test",
-   "points": [
-    "Ask: usual, what changed, how fast",
-    "MMSE and MoCA flag; they do not diagnose",
-    "Follow the exact tool; chart the limits",
-    "Normal score does not prove safe at home"
-   ]
+   "ask": "Are hearing aids, glasses, or an interpreter missing?",
+   "yes": "Fix access, then ask again.",
+   "why": "Not hearing the question looks just like not remembering."
   },
   {
-   "title": "Fix access first",
-   "link": "can look worse with",
-   "kind": "cause",
-   "points": [
-    "Hearing aids and glasses on",
-    "Qualified interpreter, never a child",
-    "Treat pain, fatigue, distress",
-    "Quiet room, then retest"
-   ]
+   "ask": "Is the client in pain, tired, or upset?",
+   "yes": "Treat that first; screen later.",
+   "why": "Pain, fatigue, and stress all block attention and memory."
   },
   {
-   "title": "Sudden change",
-   "link": "is an emergency if",
-   "kind": "danger",
-   "points": [
-    "ABCs, vital signs, oxygen, neuro exam",
-    "On insulin, sweaty, confused: check glucose",
-    "Word trouble plus weakness: stroke alert",
-    "Never finish the screen first"
-   ]
-  },
-  {
-   "title": "Support strengths",
-   "link": "is protected by",
-   "kind": "teach",
-   "points": [
-    "Least help that keeps the client safe",
-    "One step at a time; watch the real task",
-    "AP: sensory aids, vital signs, report changes",
-    "RN: assess, interpret, teach, evaluate"
-   ]
+   "ask": "Stable, but is one skill failing?",
+   "yes": "Name the skill and adapt the care.",
+   "why": "Few steps for poor attention; cues for apraxia; pictures for anomia."
   }
  ],
- "links": [
+ "otherwise": "Screen with MMSE or MoCA in a quiet room. Compare with baseline. Watch the real task, such as using an insulin pen.",
+ "cues": [
   {
-   "from": 3,
-   "to": 2,
-   "label": "poor access makes a score wrong"
+   "see": "On insulin, sweaty, shaky, newly confused",
+   "do": "Check blood glucose right away"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "a new change from baseline is urgent"
+   "see": "Holds a comb but cannot use it; strong arm",
+   "do": "Apraxia: show it, cue it, do not take over"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "name the skill, then fit the help"
+   "see": "Oriented but cannot sort own pills",
+   "do": "Not safe alone; arrange medicine help"
+  },
+  {
+   "see": "Aide reports new confusion",
+   "do": "Go assess the client yourself"
   }
  ],
- "nclex": "Sudden change: assess the body first. Stable client: fix hearing, vision, pain, and language, then retest."
+ "nclex": "Never stop to finish a memory screen when the change is sudden. Assess the body first.",
+ "hook": "A-names: Anomia, naming. Aphasia, language. Apraxia, doing. Ataxia, balance."
 }

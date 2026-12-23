@@ -1,90 +1,94 @@
 {
- "center": "Electrolytes: jobs, places, and numbers",
- "note": "Charged particles in body water run nerves, muscles, the heart, and water movement.",
- "branches": [
+ "layout": "tree",
+ "center": "Major electrolytes",
+ "note": "Know the normal number, where it lives, and the one danger for each.",
+ "groups": [
   {
-   "title": "Where they live",
-   "link": "are found",
-   "kind": "concept",
-   "points": [
-    "Outside cells: sodium and chloride",
-    "Inside cells: potassium, magnesium, phosphate",
-    "Both sides: bicarbonate",
-    "Blood tests show only fluid outside the cells"
-   ]
-  },
-  {
-   "title": "Normal numbers",
-   "link": "are checked with",
-   "kind": "test",
-   "points": [
-    "Sodium 135 to 145; potassium 3.5 to 5.0 mEq/L",
-    "Chloride 95 to 105; magnesium 1.5 to 2.5 mEq/L",
-    "Calcium 9 to 11; phosphate 2.5 to 4.5 mg/dL",
-    "Hypo- means low; hyper- means high"
-   ]
-  },
-  {
-   "title": "What moves the numbers",
-   "link": "change because of",
-   "kind": "cause",
-   "points": [
-    "Extra water lowers sodium; water loss raises it",
-    "Vomiting, diuretics, or no intake lower potassium",
-    "Dying cells raise potassium and phosphate",
-    "Kidney failure raises phosphate; antacids raise calcium"
-   ]
-  },
-  {
-   "title": "Act on potassium first",
-   "link": "call for",
+   "title": "Mostly outside cells",
    "kind": "action",
-   "points": [
-    "It controls the heart: check rate and rhythm",
-    "Report any level outside 3.5 to 5.0",
-    "Broken cells in the sample: redraw it",
-    "Never give potassium IV push"
+   "link": "with water",
+   "children": [
+    {
+     "title": "Sodium 135 to 145 mEq/L",
+     "points": [
+      "Water follows it; protects brain and volume",
+      "Extra water lowers it; water loss raises it"
+     ]
+    },
+    {
+     "title": "Chloride 95 to 105 mEq/L",
+     "points": [
+      "Follows sodium"
+     ]
+    }
    ]
   },
   {
-   "title": "Magnesium comes first",
-   "link": "are corrected by",
-   "kind": "med",
-   "points": [
-    "Low magnesium keeps potassium and calcium low",
-    "Replace magnesium before the other two",
-    "Check the newest level before each dose",
-    "Now too high: hold it and call"
+   "title": "Mostly inside cells",
+   "kind": "danger",
+   "link": "spill if injured",
+   "children": [
+    {
+     "title": "Potassium 3.5 to 5.0 mEq/L",
+     "points": [
+      "Runs the heart; needed every day",
+      "Never give IV push"
+     ]
+    },
+    {
+     "title": "Magnesium 1.5 to 2.5 mEq/L",
+     "points": [
+      "If potassium and calcium are low too, replace first"
+     ]
+    },
+    {
+     "title": "Phosphate 2.5 to 4.5 mg/dL",
+     "points": [
+      "Rises with kidney failure or dying cells"
+     ]
+    }
    ]
   },
   {
-   "title": "Food teaching",
-   "link": "come from",
-   "kind": "teach",
-   "points": [
-    "Potassium: bananas, potatoes, greens, beans, avocados",
-    "Sodium: canned soup, processed food, table salt",
-    "Magnesium: nuts, seeds, whole grains, beans",
-    "Phosphate and calcium: dairy; the body makes bicarbonate"
+   "title": "Bone and buffer",
+   "kind": "test",
+   "link": "two more",
+   "children": [
+    {
+     "title": "Calcium 9 to 11 mg/dL",
+     "points": [
+      "Bones, muscles, nerves, clotting",
+      "Many review books use 9.0 to 10.5"
+     ]
+    },
+    {
+     "title": "Bicarbonate",
+     "points": [
+      "Made by the body; buffers acid",
+      "Found inside and outside cells"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "A dangerous potassium level can upset the heart rhythm"
+   "see": "Potassium 6.1 mEq/L",
+   "do": "Check heart rhythm now; report"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "Potassium will not rise until magnesium does"
+   "see": "Potassium dose due, newest level 5.4",
+   "do": "Hold the dose; notify the provider"
   },
   {
-   "from": 0,
-   "to": 2,
-   "label": "Injured cells spill what they hold into the blood"
+   "see": "Potassium and phosphate rise after chemotherapy",
+   "do": "Suspect cell breakdown; report"
+  },
+  {
+   "see": "Magnesium, potassium, and calcium all low",
+   "do": "Expect magnesium first"
   }
  ],
- "nclex": "Name the value, find the cause, then rank. Potassium usually comes first because of the heart."
+ "nclex": "Name the value, find the cause, then rank. Potassium usually comes first because of the heart.",
+ "hook": "Natrium is sodium (Na). Kalium is potassium (K). Hypo is low, hyper is high, and -emia is in the blood."
 }

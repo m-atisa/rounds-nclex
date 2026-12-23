@@ -1,86 +1,81 @@
 {
- "center": "Urinary retention",
- "note": "The bladder cannot empty. Sudden and painful is an emergency; slow and painless hides.",
- "branches": [
+ "layout": "compare",
+ "center": "Urinary retention: sudden or slow?",
+ "note": "The kidneys make urine, but the bladder does not empty.",
+ "columns": [
   {
-   "title": "Acute or chronic",
-   "link": "comes in two forms",
-   "kind": "concept",
-   "points": [
-    "Acute: sudden, painful, cannot void. An emergency.",
-    "Chronic: painless, weak stream, frequent small voids, never feels empty.",
-    "Constant dribbling with a full bladder is overflow."
+   "title": "Acute",
+   "kind": "danger"
+  },
+  {
+   "title": "Chronic",
+   "kind": "concept"
+  }
+ ],
+ "rows": [
+  {
+   "label": "How it feels",
+   "cells": [
+    "Sudden and painful; cannot void at all.",
+    "Painless; still feels full after voiding."
    ]
   },
   {
-   "title": "What causes it",
-   "link": "is caused by",
-   "kind": "cause",
-   "points": [
-    "Anesthesia, brain or spinal cord injury, weak bladder muscle.",
-    "Oxybutynin-type drugs and antihistamines such as diphenhydramine.",
-    "Enlarged prostate, stones, or hard stool blocking the outlet.",
-    "Birth swelling pushes the uterus up and to one side."
+   "label": "What you find",
+   "cells": [
+    "Firm bladder above the pubic bone, dull when tapped.",
+    "Weak stream, slow start, small frequent voids, or dribbling."
    ]
   },
   {
-   "title": "Check the bladder",
-   "link": "is found by",
-   "kind": "test",
-   "points": [
-    "Feel for a firm bladder, tap for a dull sound.",
-    "Bladder scan after voiding: under about 50 mL is normal.",
-    "Expect 0.5 mL/kg/hr of urine. Compare intake with output."
+   "label": "Common causes",
+   "cells": [
+    "Anesthesia, opioids, antihistamines, stones, sudden blockage.",
+    "Enlarged prostate, nerve damage, weak bladder muscle."
    ]
   },
   {
-   "title": "Help the client void",
-   "link": "is eased first by",
-   "kind": "action",
-   "points": [
-    "Usual position, privacy, time, and prompt help.",
-    "Running water, warm water over the perineum, warm bedpan.",
-    "Upright in bed with hips and knees flexed."
+   "label": "How to confirm",
+   "cells": [
+    "Bladder scan now.",
+    "Scan right after voiding. Under about 50 mL left is healthy."
    ]
   },
   {
-   "title": "Drain and treat",
-   "link": "is treated by",
-   "kind": "med",
-   "points": [
-    "Acute: drain the bladder by catheter, then treat the cause.",
-    "Bethanechol squeezes a weak bladder; never with a blockage.",
-    "Press on the bladder (Credé) only if ordered, outlet open."
+   "label": "What to do first",
+   "cells": [
+    "Emergency: drain the bladder with a catheter, as ordered.",
+    "Report the residual; find and treat the cause."
    ]
   },
   {
-   "title": "Protect and report",
-   "link": "can lead to",
-   "kind": "danger",
-   "points": [
-    "No drainage: check for kinks and bag position first.",
-    "Fever, flank pain, or cloudy urine: report possible infection.",
-    "Restless after surgery: check the bladder before sedating.",
-    "Remove catheters as soon as possible."
+   "label": "What can go wrong",
+   "cells": [
+    "Severe pain, overstretched bladder, kidney backup.",
+    "Repeat infections, stones, and overflow leaking."
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Not an emergency? Try privacy, usual position, running water, warm bedpan.",
+  "Constipation can press on the bladder. Check the bowels.",
+  "Bethanechol only if nothing blocks the way out."
+ ],
+ "tell": "Low output with a full bladder is retention. Low output with an empty bladder is a fluid or kidney problem.",
+ "cues": [
   {
-   "from": 1,
-   "to": 0,
-   "label": "A new antihistamine plus an enlarged prostate can cause acute retention"
+   "see": "Restless after surgery, little urine",
+   "do": "Check the bladder before giving sedation"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "A large scan volume with pain means drain now"
+   "see": "Prostate enlarged, wants diphenhydramine",
+   "do": "Teach to avoid it; it worsens retention"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Natural methods come first unless the client is in acute pain"
+   "see": "Catheter stops draining",
+   "do": "Check kinks and bag height first"
   }
  ],
- "nclex": "Low output with a full bladder is retention, not kidney failure. Sudden, painful, and cannot void beats slow and painless."
+ "nclex": "Sudden, painful inability to void comes first. Drain the bladder, then look for the cause.",
+ "hook": "“Feel it firm, tap it dull, scan it full.”"
 }

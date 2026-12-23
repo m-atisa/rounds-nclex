@@ -1,87 +1,87 @@
 {
- "center": "Oxygen therapy",
- "note": "Oxygen is a drug: it needs an order, a device, a flow, and a target.",
- "branches": [
+ "layout": "compare",
+ "center": "Which oxygen device?",
+ "note": "Match the device to how much oxygen is needed and how exact it must be.",
+ "columns": [
   {
-   "title": "When it is needed",
-   "link": "is started for",
-   "kind": "sign",
-   "points": [
-    "Low SpO₂ with restlessness, fast heart rate, or hard breathing",
-    "Open the airway first; snoring means blocked",
-    "Emergency: start by protocol, then get the order"
+   "title": "Nasal cannula",
+   "kind": "action"
+  },
+  {
+   "title": "Simple mask",
+   "kind": "concept"
+  },
+  {
+   "title": "Venturi mask",
+   "kind": "med"
+  },
+  {
+   "title": "Nonrebreather",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Flow (L/min)",
+   "cells": [
+    "1–6",
+    "5–10; never under 5",
+    "Set by the colored adapter",
+    "10–15"
    ]
   },
   {
-   "title": "Low-flow devices",
-   "link": "is given by",
-   "kind": "concept",
-   "points": [
-    "Nasal cannula 1–6 L/min; works with mouth breathing",
-    "Simple mask 5–10 L/min; never under 5",
-    "Clarify any order outside the device range"
+   "label": "Oxygen given",
+   "cells": [
+    "About 24–44%",
+    "About 40–60%",
+    "24–50%, most exact",
+    "About 60–90%, highest standard mask"
    ]
   },
   {
-   "title": "Precise and high oxygen",
-   "link": "is also given by",
-   "kind": "concept",
-   "points": [
-    "Venturi: exact percent, best for clients who keep CO₂",
-    "Nonrebreather 10–15 L/min: highest standard mask",
-    "Bag must stay inflated; if it collapses, raise the flow"
+   "label": "Best for",
+   "cells": [
+    "Mild need; can eat and talk",
+    "Short-term, moderate need",
+    "COPD clients who retain carbon dioxide",
+    "Sudden, severe low oxygen"
    ]
   },
   {
-   "title": "Check every round",
-   "link": "is checked by",
-   "kind": "action",
-   "points": [
-    "Verify order, set flow, feel it, apply, reassess",
-    "SpO₂ falls: trace wall, tubing, prongs, then client",
-    "Pad ears and nose; add humidity above 4 L/min",
-    "AP measures SpO₂; the RN changes the flow"
-   ]
-  },
-  {
-   "title": "COPD with high CO₂",
-   "link": "needs care in",
-   "kind": "danger",
-   "points": [
-    "Target SpO₂ is usually 88–92%",
-    "New drowsiness after more oxygen: CO₂ is rising",
-    "Lower to target; do not turn oxygen off",
-    "Never hold oxygen from a client with low oxygen"
-   ]
-  },
-  {
-   "title": "Fire safety at home",
-   "link": "is kept safe by",
-   "kind": "teach",
-   "points": [
-    "No smoking, e-cigarettes, candles, or gas flames nearby",
-    "Water-based lubricant only, never petroleum",
-    "Cylinders upright and secured",
-    "Do not raise the flow; call the provider"
+   "label": "Watch",
+   "cells": [
+    "Dry nose; pad the ears; humidify above 4",
+    "Low flow traps exhaled carbon dioxide",
+    "Keep the side ports open",
+    "Bag must stay full; raise flow if it collapses"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Open the airway first; no device works through a blocked one",
+  "Verify order, set flow, feel it, apply, reassess",
+  "No smoking, flames, or petroleum products near oxygen"
+ ],
+ "tell": "An exact percent, such as 28%, means Venturi. The most oxygen by mask means nonrebreather.",
+ "cues": [
   {
-   "from": 2,
-   "to": 4,
-   "label": "exact oxygen lowers the risk of CO₂ buildup"
+   "see": "SpO₂ falls on a cannula",
+   "do": "Trace wall, tubing, and prongs to client"
   },
   {
-   "from": 0,
-   "to": 3,
-   "label": "the same signs show if oxygen is working"
+   "see": "COPD client drowsy after more oxygen",
+   "do": "Lower to 88–92%; never turn off; call"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "low at 6 L/min means a stronger device is needed"
+   "see": "Order: simple mask at 3 L/min",
+   "do": "Clarify it; the minimum is 5"
+  },
+  {
+   "see": "Still falling on a nonrebreather",
+   "do": "Stay; call rapid response; prepare for intubation"
   }
  ],
- "nclex": "Open the airway, check the system, then adjust oxygen to the ordered target. If the client still worsens, stay and escalate."
+ "nclex": "Never withhold oxygen from a client whose oxygen is low, even with COPD. Titrate to the target.",
+ "hook": "Venturi is Very exact. Nonrebreather: No collapsed bag."
 }

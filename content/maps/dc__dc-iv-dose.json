@@ -1,84 +1,60 @@
 {
- "center": "Dose-based IV drips",
- "note": "The order is a dose. The pump needs mL/hr. Concentration links them.",
- "branches": [
+ "layout": "flow",
+ "center": "From ordered dose to pump rate",
+ "note": "Worked example: nitroglycerin 10 mcg/min; bag is 50 mg in 250 mL.",
+ "steps": [
   {
-   "title": "Find concentration",
-   "link": "start with",
+   "title": "Find what 1 mL holds",
    "kind": "concept",
    "points": [
-    "Drug in bag ÷ mL in bag",
-    "Match the unit in the order",
-    "25,000 units in 250 mL = 100 units/mL"
-   ]
+    "Match the order’s unit: 50 mg = 50,000 mcg.",
+    "50,000 ÷ 250 = 200 mcg in each mL."
+   ],
+   "next": "Then make hourly"
   },
   {
    "title": "Make the dose hourly",
-   "link": "then",
-   "kind": "action",
+   "kind": "sign",
    "points": [
-    "Per-minute orders: multiply by 60",
-    "Bag in mg, order in mcg: multiply by 1,000",
-    "1 unit = 1,000 milliunits"
-   ]
+    "Per minute? Multiply by 60.",
+    "10 × 60 = 600 mcg/hr.",
+    "Already per hour (heparin, insulin)? Skip this."
+   ],
+   "next": "Then divide"
   },
   {
-   "title": "Set the pump",
-   "link": "divide to",
-   "kind": "action",
-   "points": [
-    "Hourly dose ÷ concentration = mL/hr",
-    "Heparin: a weaker bag runs faster",
-    "Insulin 1 unit/mL: units/hr = mL/hr"
-   ]
-  },
-  {
-   "title": "Reverse check",
-   "link": "confirm with",
+   "title": "Divide",
    "kind": "test",
    "points": [
-    "mL/hr × concentration = dose per hour",
-    "Divide by 60 for a per-minute dose",
-    "Do this at every handoff"
-   ]
+    "Hourly dose ÷ amount in 1 mL.",
+    "600 ÷ 200 = 3 mL/hr."
+   ],
+   "next": "Then prove it"
   },
   {
-   "title": "High-alert drips",
-   "link": "double-check",
-   "kind": "med",
-   "points": [
-    "Heparin, insulin, opioids, magnesium, oxytocin, vasoactive drugs",
-    "Second nurse does the math alone",
-    "Recheck after each rate change or new bag"
-   ]
-  },
-  {
-   "title": "Warning signs",
-   "link": "stop and call",
+   "title": "Check backward",
    "kind": "danger",
    "points": [
-    "Heparin: bleeding or black stools",
-    "Insulin: glucose below 70 mg/dL",
-    "Magnesium: lost reflexes, slow breathing, low urine"
+    "3 × 200 ÷ 60 = 10 mcg/min. Matches.",
+    "High-alert drug: second nurse checks alone.",
+    "Recheck after every new bag or rate change."
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "The rate depends on the bag strength"
+   "see": "Heparin bag 25,000 units in 500 mL",
+   "do": "Use 50 units/mL, not 100"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "The pump works per hour"
+   "see": "Order in mcg, bag in mg",
+   "do": "Multiply the bag by 1,000 first"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Backward math catches a wrong pump setting"
+   "see": "Taking over a running drip",
+   "do": "Work backward to confirm the dose"
   }
  ],
- "nclex": "Expect a bag in mg and an order in mcg per minute. Convert both, divide, then work backward to check."
+ "nclex": "Read the bag strength every time. The same heparin dose runs twice as fast from a half-strength bag.",
+ "hook": "“One mL holds what? One hour needs what? Divide.”"
 }

@@ -1,90 +1,86 @@
 {
- "center": "Perfusion changes with age and stage",
- "note": "Ask: is this normal for this client, at this stage?",
- "branches": [
+ "layout": "compare",
+ "center": "Normal for this age, or danger?",
+ "note": "The same finding can be healthy in one group and an emergency in another.",
+ "nclex": "Learn the normal changes for each group. A finding outside the list, one-sided, or new for the client is the answer.",
+ "hook": "Kids: slow pulse is a red light. Pregnancy: tilt left. Older adults: new confusion is a clue.",
+ "cues": [
   {
-   "title": "Children: what differs",
-   "link": "starts small in",
-   "kind": "concept",
-   "points": [
-    "Too much fluid or pressure strains the heart quickly",
-    "Long-term low oxygen makes thick, clot-prone blood",
-    "Heart defects lead first-year deaths, excluding prematurity",
-    "Fever and breathing trouble add work"
+   "see": "Infant pulse and oxygen both dropping",
+   "do": "Ventilate with 100% oxygen, call for help"
+  },
+  {
+   "see": "Late pregnancy, dizzy while lying flat",
+   "do": "Turn to left side first"
+  },
+  {
+   "see": "Older adult newly confused, more tired",
+   "do": "Check heart, oxygen, and vital signs"
+  },
+  {
+   "see": "Toddler with heart defect, vomiting, thick blood",
+   "do": "Hydrate as ordered; stroke risk"
+  }
+ ],
+ "columns": [
+  {
+   "title": "Child",
+   "kind": "action"
+  },
+  {
+   "title": "Pregnancy",
+   "kind": "concept"
+  },
+  {
+   "title": "Older adult",
+   "kind": "sign"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Normal here",
+   "cells": [
+    "Under 1: arm and thigh BP equal; later, thigh higher",
+    "Pulse up 10 to 15; blood volume up 40 to 50%",
+    "Slightly low PaO₂; stiffer arteries; slower kidneys"
    ]
   },
   {
-   "title": "Checking a child",
-   "link": "needs order in",
-   "kind": "test",
-   "points": [
-    "Watch breathing and count apical pulse first, while calm",
-    "Shots and other painful things last",
-    "Under 1 year: arm and thigh BP are equal",
-    "Over 1 year: thigh about 10 higher"
+   "label": "Looks bad, is fine",
+   "cells": [
+    "S3 sound; faster resting pulse than adults",
+    "Slightly low hematocrit; higher white cell count",
+    "S4 sound with no symptoms"
    ]
   },
   {
-   "title": "Pregnancy: expected changes",
-   "link": "shifts in",
-   "kind": "concept",
-   "points": [
-    "Pulse up 10 to 15; BP lowest mid-pregnancy",
-    "Blood volume up 40 to 50 percent; hematocrit slightly lower",
-    "White cells and clotting factors rise",
-    "Eat iron-rich foods to build red cells"
+   "label": "Never normal",
+   "cells": [
+    "Slow pulse with falling oxygen; any S4",
+    "BP 140/90 or higher; one swollen calf",
+    "High PaCO₂; new confusion or falls"
    ]
   },
   {
-   "title": "Child in danger",
-   "link": "turns critical as",
-   "kind": "danger",
-   "points": [
-    "Falling oxygen with slowing pulse means arrest is near",
-    "Ventilate with 100 percent oxygen; call for help",
-    "Too much IV fluid: stop pump, sit up, notify",
-    "Dehydration with thick blood raises stroke risk"
+   "label": "First action",
+   "cells": [
+    "Ventilate, call for help",
+    "Lying flat and dizzy: left side",
+    "Dizzy standing: sit, then review medicines"
    ]
   },
   {
-   "title": "Pregnancy: act now",
-   "link": "needs action in",
-   "kind": "action",
-   "points": [
-    "Dizzy lying flat: turn to left side first",
-    "On a spine board: tilt the whole board",
-    "BP 140/90 or higher: report",
-    "Swollen, sore calf: possible clot; short breath is urgent"
-   ]
-  },
-  {
-   "title": "Older adults",
-   "link": "looks different in",
-   "kind": "sign",
-   "points": [
-    "New confusion, falls, or tiredness may be the heart",
-    "Slightly low oxygen can be aging; high PaCO₂ is disease",
-    "Kidneys filter 30 to 50 percent less by 80",
-    "Dizzy on standing: ask about medicines, rise slowly"
+   "label": "Check this way",
+   "cells": [
+    "Watch breathing, count apical, painful things last",
+    "On a spine board, tilt the whole board",
+    "Compare with usual self; lying and standing BP"
    ]
   }
  ],
- "links": [
-  {
-   "from": 0,
-   "to": 3,
-   "label": "Children fail from breathing trouble first, then the heart slows"
-  },
-  {
-   "from": 2,
-   "to": 4,
-   "label": "More clotting factors and slow leg flow raise clot risk"
-  },
-  {
-   "from": 1,
-   "to": 5,
-   "label": "Tremors, like small size, make the apical pulse best"
-  }
+ "shared": [
+  "Compare with normal for that age, then with the client’s own baseline",
+  "Too much IV fluid: stop the pump, sit up, notify the provider"
  ],
- "nclex": "Learn the normal changes for each group. A finding that is outside the list, one-sided, or new for the client is the answer."
+ "tell": "A slowing pulse in a sick child means arrest is near, not recovery. In an older adult, never blame new fatigue or confusion on age."
 }

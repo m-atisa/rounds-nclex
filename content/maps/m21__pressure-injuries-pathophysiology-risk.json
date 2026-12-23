@@ -1,90 +1,66 @@
 {
- "center": "Pressure injuries: causes and risk",
- "note": "Steady pressure over bone stops blood flow. Spot the risk and most injuries never happen.",
- "branches": [
+ "layout": "pathway",
+ "center": "How a pressure injury forms",
+ "note": "Skin dies when pressure shuts off its blood flow. Relieving pressure in time prevents it.",
+ "causes": [
+  "Cannot move: paralysis, sedation, pain, weakness",
+  "Cannot feel: stroke, nerve damage, confusion",
+  "Wet skin from urine, stool, or sweat",
+  "Poor food intake, low protein, weight loss",
+  "Sliding down in bed (shear)"
+ ],
+ "chain": [
+  "Bone squeezes tissue against the bed or chair",
+  "Capillaries close at about 32 mm Hg",
+  "Tissue gets no oxygen or food",
+  "Cells die and the skin breaks open"
+ ],
+ "early": [
+  "Red area that does not blanch",
+  "Dark skin: purple, warm, or firm",
+  "Pain, or boggy tissue"
+ ],
+ "late": [
+  "Open sore or blister",
+  "Fat, muscle, or bone showing",
+  "Black or yellow dead tissue"
+ ],
+ "actions": [
   {
-   "title": "How tissue dies",
-   "link": "starts when",
-   "kind": "cause",
-   "points": [
-    "Steady pressure squeezes tissue between bone and bed",
-    "Above about 32 mm Hg, tiny vessels close",
-    "No oxygen, then cell death, then an open sore",
-    "Damage often starts deep, near the bone"
-   ]
+   "do": "Take the pressure off the spot now",
+   "why": "Blood flow returns before more cells die."
   },
   {
-   "title": "Where it forms",
-   "link": "appears over",
-   "kind": "sign",
-   "points": [
-    "On the back: head, shoulder blades, sacrum, heels",
-    "On the side: ear, shoulder, hip, knees, ankles",
-    "Sitting: sit bones and tailbone",
-    "Under tubes, masks, casts, and splints"
-   ]
+   "do": "Score risk with the Braden scale",
+   "why": "18 or less means at risk."
   },
   {
-   "title": "Friction and shear",
-   "link": "gets worse with",
-   "kind": "cause",
-   "points": [
-    "Friction: rubbing scrapes the top layer",
-    "Shear: body slides, skin sticks, deep vessels tear",
-    "Head of bed 30° or lower when allowed",
-    "Lift with a draw sheet; never drag"
-   ]
+   "do": "Turn every 2 hours; chair every 1 hour",
+   "why": "Moves the load to new areas."
   },
   {
-   "title": "Who is at risk",
-   "link": "is more likely with",
-   "kind": "cause",
-   "points": [
-    "Cannot feel or cannot move",
-    "Wet skin from urine, stool, or sweat",
-    "Poor nutrition, fever, older age, diabetes",
-    "More risks together means much higher risk"
-   ]
+   "do": "Clean and dry wet skin; use barrier cream",
+   "why": "Wet skin softens and tears."
   },
   {
-   "title": "Braden scale",
-   "link": "is predicted by",
-   "kind": "test",
-   "points": [
-    "Six areas, total 6 to 23",
-    "Lower score means higher risk; 18 or less is at risk",
-    "A 1 in any area needs its own action",
-    "Sudden drop: step up prevention this shift"
-   ]
-  },
-  {
-   "title": "Match risk to action",
-   "link": "is prevented by",
-   "kind": "action",
-   "points": [
-    "Bedbound: turn at least every 2 hours",
-    "Wet: clean promptly, pat dry, barrier cream",
-    "Poor intake: dietitian, protein, calories",
-    "Pain: give medicine, then turn"
-   ]
+   "do": "Lift with a sheet; never drag",
+   "why": "Dragging and sliding damage deep vessels."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Each risk factor lowers the Braden score"
+   "see": "Braden score falls from 19 to 13",
+   "do": "Step up turning and skin checks this shift"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "The lowest area tells you what to fix"
+   "see": "Client sits in a wheelchair all day",
+   "do": "Check sit bones, tailbone, and heels"
   },
   {
-   "from": 2,
-   "to": 0,
-   "label": "Shear tears vessels that pressure already squeezes"
+   "see": "Oxygen tubing over the ears",
+   "do": "Look under the device; pad the skin"
   }
  ],
- "nclex": "For “greatest risk,” count the stacked factors. Give the most weight to a client who cannot feel and cannot move."
+ "nclex": "On the Braden scale, a lower score means a higher risk. Choose the client who cannot feel, cannot move, is wet, and eats poorly.",
+ "hook": "Can they feel it, move off it, stay dry, and feed it?"
 }

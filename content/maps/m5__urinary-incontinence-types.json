@@ -1,85 +1,50 @@
 {
- "center": "Urinary incontinence: five types",
- "note": "Leaking is a symptom. Find the trigger, name the type, then treat the cause.",
- "branches": [
+ "layout": "decide",
+ "center": "Which kind of leaking is it?",
+ "note": "Two clues sort them: what sets off the leak, and does the client feel it coming?",
+ "start": "Urine is leaking. Ask in this order:",
+ "checks": [
   {
-   "title": "Why urine leaks",
-   "link": "happens because",
-   "kind": "cause",
-   "points": [
-    "Bladder pressure rises above the squeeze of the urethra.",
-    "Water pills, pregnancy, and low estrogen are common causes.",
-    "It is common in older adults but never normal."
-   ]
+   "ask": "Constant dribbling with a firm, full bladder?",
+   "yes": "Overflow: scan and empty the bladder.",
+   "why": "A blocked or weak bladder spills over."
   },
   {
-   "title": "Stress and urge",
-   "link": "can be",
-   "kind": "concept",
-   "points": [
-    "Stress: leaks with a cough, sneeze, or lift.",
-    "Urge: sudden strong need, cannot hold it, up at night.",
-    "Mixed: both triggers in one client."
-   ]
+   "ask": "No urge at all, with nerve damage?",
+   "yes": "Reflex: treat the condition; may need catheter.",
+   "why": "Spinal injury or MS cuts off the warning."
   },
   {
-   "title": "Reflex, overflow, functional",
-   "link": "can also be",
-   "kind": "concept",
-   "points": [
-    "Reflex: nerve damage, wet with no urge at all.",
-    "Overflow: full bladder dribbles, often an enlarged prostate.",
-    "Functional: bladder works, but the client cannot get there."
-   ]
+   "ask": "Leaks with a cough, sneeze, laugh, or lift?",
+   "yes": "Stress: Kegels, weight loss, pessary, sling.",
+   "why": "A weak urethra cannot hold against pressure."
   },
   {
-   "title": "Ask and check",
-   "link": "is sorted out by",
-   "kind": "test",
-   "points": [
-    "What triggers the leak? Do you feel it coming?",
-    "Dribbling with a full lower belly: scan the bladder first.",
-    "Review drugs, timing, and barriers to the toilet."
-   ]
+   "ask": "Strong sudden urge, cannot hold it?",
+   "yes": "Urge: bladder training, Kegels, oxybutynin.",
+   "why": "The bladder muscle squeezes too soon."
   },
   {
-   "title": "Prevent leaking",
-   "link": "is reduced by",
-   "kind": "teach",
-   "points": [
-    "Over 2,000 mL a day, spaced out, less in the evening.",
-    "Avoid caffeine, alcohol, sweeteners, acidic and spicy foods.",
-    "Healthy weight, high fiber, exercise, no smoking.",
-    "Water pill in the morning with a bathroom nearby."
-   ]
-  },
-  {
-   "title": "Report these",
-   "link": "is urgent with",
-   "kind": "danger",
-   "points": [
-    "Prostate disease, no urine, and belly pain: acute retention.",
-    "New leaking with burning, fever, or confusion: possible infection.",
-    "Never just add pads before finding the cause."
-   ]
+   "ask": "Bladder works, but client cannot get there?",
+   "yes": "Functional: scheduled toileting, clear path, easy clothes.",
+   "why": "Dementia or poor mobility is the barrier."
   }
  ],
- "links": [
+ "otherwise": "New and sudden? Look for a cause you can fix: infection, impaction, medicines, or high glucose.",
+ "cues": [
   {
-   "from": 2,
-   "to": 5,
-   "label": "Overflow is really retention in disguise"
+   "see": "New leaking with fever or confusion",
+   "do": "Suspect UTI; report"
   },
   {
-   "from": 3,
-   "to": 1,
-   "label": "The trigger names the type"
+   "see": "Client drinks less to stay dry",
+   "do": "Teach spaced fluids, less at night"
   },
   {
-   "from": 4,
-   "to": 0,
-   "label": "Concentrated urine irritates the bladder and worsens leaking"
+   "see": "Pads wet all day, belly firm",
+   "do": "Scan the bladder before changing pads"
   }
  ],
- "nclex": "A wet client with a full bladder needs a bladder scan first. Pads, Kegels, and fluid limits do not fix a blocked bladder."
+ "nclex": "Rule out a full bladder first. Leaking is a symptom at any age, never normal aging.",
+ "hook": "Stress: “I sneezed.” Urge: “I couldn’t wait.” Reflex: “I felt nothing.” Overflow: “It drips.” Functional: “I couldn’t get there.”"
 }

@@ -1,87 +1,86 @@
 {
- "center": "Pain medications",
- "note": "Check sedation before every opioid dose. A sleepy client gets no more opioid.",
- "branches": [
-  {
-   "title": "Steps and timing",
-   "link": "are chosen by",
-   "kind": "concept",
-   "points": [
-    "Match the step to severity; skip steps if severe",
-    "Constant pain: scheduled; changing pain: as needed",
-    "Recheck: IV 15–30 minutes, oral 30–60 minutes"
-   ]
-  },
+ "layout": "tree",
+ "center": "Pain medicines",
+ "note": "Match the drug to the kind and strength of pain, then watch for its main danger.",
+ "groups": [
   {
    "title": "Nonopioids",
-   "link": "start with",
-   "kind": "med",
-   "points": [
-    "Acetaminophen: liver; adult limit 4 g a day",
-    "Count hidden APAP in cold medicines",
-    "NSAIDs: bleeding, kidneys, heart, fluid"
+   "kind": "action",
+   "link": "mild pain",
+   "children": [
+    {
+     "title": "Acetaminophen",
+     "points": [
+      "Danger: liver damage",
+      "Count every source; stay under the daily limit"
+     ]
+    },
+    {
+     "title": "NSAIDs",
+     "points": [
+      "Danger: stomach bleeding, kidney injury",
+      "Take with food; report black stools"
+     ]
+    }
    ]
   },
   {
    "title": "Opioids",
-   "link": "add for severe pain",
-   "kind": "med",
-   "points": [
-    "Full agonists have no ceiling",
-    "Nalbuphine, butorphanol: withdrawal in dependent clients",
-    "Fentanyl patch: opioid-tolerant only, no heat",
-    "No codeine under age 12"
-   ]
-  },
-  {
-   "title": "Sedation and breathing",
-   "link": "can cause",
    "kind": "danger",
-   "points": [
-    "Sleepiness comes before slow breathing",
-    "POSS 3: hold, monitor, notify",
-    "POSS 4: stop, call, naloxone, support breaths",
-    "Naloxone wears off first: watch again"
+   "link": "severe pain",
+   "children": [
+    {
+     "title": "Morphine, hydromorphone, oxycodone",
+     "points": [
+      "Danger: slow breathing; sedation comes first",
+      "Constipation never goes away: start a laxative"
+     ]
+    },
+    {
+     "title": "Fentanyl patch",
+     "points": [
+      "For steady pain in opioid-tolerant clients only",
+      "No heat over it; fold and flush when used"
+     ]
+    }
    ]
   },
   {
-   "title": "Helpers for other pain",
-   "link": "are boosted by",
-   "kind": "med",
-   "points": [
-    "Nerve pain: gabapentin, duloxetine, lidocaine patch",
-    "Bone pain: dexamethasone, zoledronic acid",
-    "Spasm: muscle relaxants; watch for falls"
-   ]
-  },
-  {
-   "title": "Teach and protect",
-   "link": "need this teaching:",
-   "kind": "teach",
-   "points": [
-    "Senna daily: constipation does not fade",
-    "Only the client presses the PCA button",
-    "Older adults: start low, no meperidine",
-    "Tolerance is not addiction; taper, do not stop"
+   "title": "Helper drugs",
+   "kind": "cause",
+   "link": "nerve pain",
+   "children": [
+    {
+     "title": "Gabapentin, duloxetine",
+     "points": [
+      "For burning, shooting pain",
+      "Do not stop suddenly"
+     ]
+    },
+    {
+     "title": "Local anesthetics, steroids",
+     "points": [
+      "For a small area or swelling",
+      "Lidocaine patch: 12 hours on, 12 off"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "every dose needs a sedation check first"
+   "see": "Hard to wake, breathing slow or shallow",
+   "do": "Stop the opioid, stimulate, call for help, naloxone"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "nonopioids lower the opioid dose needed"
+   "see": "Family presses the PCA button",
+   "do": "Stop them; only the client presses"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "gabapentin plus an opioid adds breathing risk"
+   "see": "Pain still 8 an hour after a dose",
+   "do": "Reassess and call for a new order"
   }
  ],
- "nclex": "Before an opioid, ask: is the client easy to wake and stay awake? If not, hold it, stay, and act on breathing."
+ "nclex": "Check sedation and breathing before every opioid dose. Sedation shows up before breathing slows.",
+ "hook": "Nonopioid: count it. Opioid: count breaths. Helper: give it time."
 }

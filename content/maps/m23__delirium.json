@@ -1,90 +1,71 @@
 {
- "center": "Delirium: sudden, fluctuating, often reversible",
- "note": "An alarm that something is wrong in the body. Quiet does not mean better.",
- "branches": [
+ "layout": "pathway",
+ "center": "Delirium",
+ "note": "Delirium is sudden brain failure from a body problem. Find the causes, because there is often more than one.",
+ "causes": [
+  "Low oxygen, infection, dehydration, or low glucose",
+  "New drugs: opioids, diphenhydramine, benzodiazepines",
+  "Alcohol or drug withdrawal",
+  "Full bladder, pain, or poor sleep",
+  "Older age, dementia, surgery, no glasses or hearing aids"
+ ],
+ "chain": [
+  "A stressed brain has little reserve",
+  "One or more triggers tip it over",
+  "Attention fails and swings through the day",
+  "Thinking, alertness, and sleep break down"
+ ],
+ "early": [
+  "Loses track of a short question",
+  "Worse in the evening",
+  "Restless, pulling at lines",
+  "Or quiet, drowsy, withdrawn"
+ ],
+ "late": [
+  "Harder to wake",
+  "Falls or pulls out tubes",
+  "Cannot eat, drink, or follow directions"
+ ],
+ "actions": [
   {
-   "title": "Why it happens",
-   "link": "is triggered by",
-   "kind": "cause",
-   "points": [
-    "Low oxygen, infection, dehydration, low glucose",
-    "New drugs, withdrawal, untreated pain",
-    "Full bladder, missing glasses or hearing aids",
-    "Higher risk: older age, dementia, surgery"
-   ]
+   "do": "Stay; check airway, oxygen, vital signs, glucose",
+   "why": "Low oxygen or glucose can kill quickly."
   },
   {
-   "title": "What it looks like",
-   "link": "shows up as",
-   "kind": "sign",
-   "points": [
-    "Hyperactive: restless, pulling at lines",
-    "Hypoactive: quiet, drowsy, drifts off",
-    "Mixed: switches between both",
-    "Sundowning is timing, not a cause"
-   ]
+   "do": "Check pain, bladder, infection, and new medicines",
+   "why": "These are common causes you can fix."
   },
   {
-   "title": "CAM screen",
-   "link": "is screened with",
-   "kind": "test",
-   "points": [
-    "Sudden or fluctuating, plus inattention",
-    "Plus disorganized thinking or altered alertness",
-    "Positive: needs prompt evaluation",
-    "Negative does not erase a decline"
-   ]
+   "do": "Report; screen with the CAM",
+   "why": "Sudden change plus poor attention is the key pattern."
   },
   {
-   "title": "First actions",
-   "link": "needs right away",
-   "kind": "action",
-   "points": [
-    "Stay with an unsafe client",
-    "Airway, oxygen, vital signs, glucose, neuro",
-    "Check pain, bladder, new medicines",
-    "Escalate; restraints are not first"
-   ]
+   "do": "Glasses, hearing aids, clock, familiar faces, dark nights",
+   "why": "Clear signals help the brain reorient."
   },
   {
-   "title": "Support the brain",
-   "link": "improves with",
-   "kind": "teach",
-   "points": [
-    "Glasses, hearing aids, clock, calendar",
-    "Same staff, short sentences",
-    "Bright days, dark quiet nights",
-    "Recovery: attention and function return"
-   ]
-  },
-  {
-   "title": "Drug dangers",
-   "link": "can worsen with",
-   "kind": "danger",
-   "points": [
-    "Question diphenhydramine",
-    "Benzodiazepines: mainly for withdrawal",
-    "Haloperidol: question the order in Parkinson disease or Lewy body dementia",
-    "Harder to wake: check breathing, report"
-   ]
+   "do": "Use a sitter and low bed, not restraints",
+   "why": "Restraints increase fear and injury."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "look for several causes at once"
+   "see": "No urine since the catheter came out",
+   "do": "Do a bladder scan"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "quiet signs are found by screening"
+   "see": "Haloperidol ordered; client has Parkinson disease",
+   "do": "Hold it; call the prescriber"
   },
   {
-   "from": 5,
-   "to": 1,
-   "label": "drugs can turn restless into too sleepy"
+   "see": "New confusion and headache after childbirth",
+   "do": "Emergency: check BP; get the provider now"
+  },
+  {
+   "see": "Calm now, but hard to wake",
+   "do": "Not better: check breathing and report"
   }
  ],
- "nclex": "New confusion: stay, check oxygen and vital signs, find the cause. Calm but hard to wake is worse, not better."
+ "nclex": "Quiet does not mean stable. Hypoactive delirium is the kind nurses miss.",
+ "hook": "CAM: sudden AND inattentive, plus disorganized OR altered alertness."
 }

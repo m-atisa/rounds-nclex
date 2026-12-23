@@ -1,90 +1,59 @@
 {
- "center": "How drugs move, help, and harm",
- "note": "The same dose can help one client and harm another. Link new signs to the drug.",
- "branches": [
+ "layout": "flow",
+ "center": "What the body does to a drug",
+ "note": "A problem at any step can leave too little drug or too much.",
+ "steps": [
   {
-   "title": "The drug’s trip",
-   "link": "begins with",
-   "kind": "concept",
+   "title": "Absorb: into the blood",
+   "kind": "action",
    "points": [
-    "Absorbed into blood; IV skips this step",
-    "Liver breaks down part of a swallowed dose",
-    "Carried on albumin; only free drug acts",
-    "Kidneys remove most drugs"
-   ]
+    "Shock slows uptake from muscle; use IV",
+    "Levothyroxine: empty stomach, water only"
+   ],
+   "next": "then carried"
   },
   {
-   "title": "Why drugs build up",
-   "link": "explains",
+   "title": "Distribute: to the tissues",
    "kind": "cause",
    "points": [
-    "Older age, weak liver, weak kidneys",
-    "Newborns clear drugs slowly",
-    "Low albumin leaves more free drug",
-    "Another drug or food can raise the level"
-   ]
+    "Low albumin means more free drug",
+    "Watch warfarin and phenytoin for toxicity"
+   ],
+   "next": "then changed"
   },
   {
-   "title": "Check before giving",
-   "link": "is made safer by",
-   "kind": "test",
+   "title": "Metabolize: mostly the liver",
+   "kind": "med",
    "points": [
-    "Creatinine clearance, not creatinine alone",
-    "Child: weight in kilograms, dose checked",
-    "Trough: blood drawn just before the next dose",
-    "Read the level with the client’s signs"
-   ]
+    "Liver disease: drug builds up",
+    "Grapefruit raises verapamil: low BP, slow pulse"
+   ],
+   "next": "then removed"
   },
   {
-   "title": "Signs of too much",
-   "link": "can cause",
-   "kind": "sign",
-   "points": [
-    "Digoxin: nausea, yellow vision, slow pulse",
-    "Opioid: very sleepy, slow breathing",
-    "Lithium: coarse shaking, confusion",
-    "Hold the dose, assess, call"
-   ]
-  },
-  {
-   "title": "Severe allergy",
-   "link": "can trigger",
+   "title": "Excrete: mostly the kidneys",
    "kind": "danger",
    "points": [
-    "Hives, throat tightness, wheeze, low pressure",
-    "Stop the drug; keep the IV",
-    "Epinephrine in the outer thigh first",
-    "Watch for a second reaction"
-   ]
-  },
-  {
-   "title": "Teach the client",
-   "link": "is improved by",
-   "kind": "teach",
-   "points": [
-    "Read active ingredients; avoid double acetaminophen",
-    "One pharmacy; list herbs and OTC drugs",
-    "Tolerance is not addiction",
-    "Never stop a needed drug alone"
+    "Rising creatinine: drug builds up",
+    "Digoxin, lithium, gentamicin, vancomycin: check levels",
+    "Older adults: start low, go slow"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Drug that cannot leave becomes toxic"
+   "see": "Hives and trouble breathing on an IV antibiotic",
+   "do": "Stop it, call help, epinephrine IM in the thigh"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Labs and levels can warn early"
+   "see": "Nausea, yellow-green vision on digoxin",
+   "do": "Hold dose; check apical pulse, level, potassium"
   },
   {
-   "from": 5,
-   "to": 1,
-   "label": "Full drug lists catch interactions"
+   "see": "On warfarin, starts ciprofloxacin",
+   "do": "Expect closer INR checks; watch for bleeding"
   }
  ],
- "nclex": "New confusion, a fall, or poor appetite in an older adult: ask first if a drug caused it."
+ "nclex": "If the liver or kidneys fail, think toxicity. Side effects are expected; adverse effects are harmful and need action.",
+ "hook": "ADME: Absorb, Distribute, Metabolize, Excrete. In, around, changed, out."
 }

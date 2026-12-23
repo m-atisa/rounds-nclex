@@ -1,88 +1,70 @@
 {
- "center": "Airway clearance",
- "note": "Keeping mucus thin and moving so air can reach open alveoli.",
- "branches": [
+ "layout": "pathway",
+ "center": "Trapped mucus",
+ "note": "Mucus that stays put blocks air, so the alveoli behind it collapse.",
+ "causes": [
+  "Pain after surgery: shallow breaths, no cough",
+  "Opioids: slow breathing, weak cough",
+  "Bed rest lets mucus pool",
+  "Too little fluid makes mucus sticky",
+  "Smoking slows the cilia"
+ ],
+ "chain": [
+  "Mucus plugs an airway",
+  "Air behind the plug is absorbed",
+  "Alveoli collapse (atelectasis)",
+  "Blood passes without picking up oxygen"
+ ],
+ "early": [
+  "Low spirometer volumes",
+  "Crackles or rhonchi that stay after coughing",
+  "Low fever and fast breathing"
+ ],
+ "late": [
+  "Gurgling with a weak cough",
+  "Restless or confused",
+  "SpO₂ falling"
+ ],
+ "actions": [
   {
-   "title": "Why mucus gets trapped",
-   "link": "fails because of",
-   "kind": "cause",
-   "points": [
-    "Pain and opioids: shallow breaths, weak cough",
-    "Lying still and dehydration thicken and pool mucus",
-    "Smoking slows the cilia that sweep mucus",
-    "Plug → collapsed alveoli → low oxygen"
-   ]
+   "do": "Sit upright; treat pain first",
+   "why": "Pain blocks deep breaths and coughing."
   },
   {
-   "title": "Signs of poor clearance",
-   "link": "shows failure as",
-   "kind": "sign",
-   "points": [
-    "Rhonchi or crackles that stay after a cough",
-    "Gurgling, weak cough, falling SpO₂, restlessness",
-    "Post-op: low spirometer volume, low fever, fast breathing"
-   ]
+   "do": "Spirometer: breathe in, hold 3–5 seconds, 10 per hour",
+   "why": "Slow deep breaths reopen alveoli."
   },
   {
-   "title": "Position and breathing",
-   "link": "improves with",
-   "kind": "action",
-   "points": [
-    "Sit up first; tripod is good, flat is wrong",
-    "Treat pain, then coach coughing with a pillow splint",
-    "Spirometer: breathe in slowly, hold 3–5 seconds, 10 per hour",
-    "Pursed lips: in 2 counts, out 4 or more"
-   ]
+   "do": "Fluids, walking, and splinted coughing",
+   "why": "Thins the mucus and moves it out."
   },
   {
-   "title": "Thin and drain mucus",
-   "link": "improves with",
-   "kind": "med",
-   "points": [
-    "Fluids 2–3 L a day unless limited; humidity; walking",
-    "Order: albuterol, acetylcysteine, drain and clap, cough",
-    "Clap over ribs, not spine; do it before meals",
-    "Avoid cough suppressants and antihistamines"
-   ]
+   "do": "Before meals: albuterol, acetylcysteine, drain and clap, cough",
+   "why": "Open, thin, drain; an empty stomach prevents vomiting."
   },
   {
-   "title": "Suctioning",
-   "link": "may require",
-   "kind": "action",
-   "points": [
-    "Only when signs show need, never by schedule",
-    "Oxygenate, insert without suction, pull out within 10–15 seconds",
-    "Tracheal is sterile; mouth suction is clean",
-    "Heart rate or SpO₂ falls: stop and give oxygen"
-   ]
-  },
-  {
-   "title": "Who does what",
-   "link": "is shared by",
-   "kind": "teach",
-   "points": [
-    "RN assesses, teaches, adjusts oxygen, and suctions the trachea",
-    "UAP repositions, walks, measures SpO₂, and reminds",
-    "Success: volumes rise and lungs sound clear"
-   ]
+   "do": "Suction only when signs show need",
+   "why": "Each pass takes oxygen away."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "pain control lets the client breathe deeply"
+   "see": "Pulse or SpO₂ falls during suctioning",
+   "do": "Stop, remove the catheter, give oxygen"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "gurgling and falling SpO₂ mean suction is needed"
+   "see": "Wheezing during acetylcysteine",
+   "do": "Stop it; give the bronchodilator"
   },
   {
-   "from": 3,
-   "to": 2,
-   "label": "thin mucus still needs a strong cough"
+   "see": "Client asks for cough syrup for thick mucus",
+   "do": "Teach fluids; suppressants trap mucus"
+  },
+  {
+   "see": "Drowsy client who may vomit",
+   "do": "Turn to the side"
   }
  ],
- "nclex": "Sit the client up and remove the barrier first. If a procedure makes the client worse, stop it and give oxygen."
+ "nclex": "Suction: oxygenate, go in without suction, come out within 10–15 seconds, reoxygenate.",
+ "hook": "Open, Thin, Drain, Cough. And the spirometer is a straw, not a whistle."
 }

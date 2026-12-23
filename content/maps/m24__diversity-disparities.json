@@ -1,90 +1,73 @@
 {
- "center": "Diversity and health disparities",
- "note": "The same illness can get unequal care. Find the barrier, close the gap, and speak up.",
- "branches": [
+ "layout": "pathway",
+ "center": "How a health gap harms clients",
+ "note": "A disparity is a preventable gap tied to disadvantage. Nurses can break the path at each step.",
+ "causes": [
+  "Poverty or no insurance",
+  "No ride, phone, or safe housing",
+  "Bias in people and in policies",
+  "Language or disability barriers",
+  "Fear or past poor treatment"
+ ],
+ "chain": [
+  "Barriers pile up",
+  "The client gets care late, or not at all",
+  "Symptoms are missed or brushed off",
+  "Preventable harm occurs",
+  "Trust falls, and the next visit comes later"
+ ],
+ "early": [
+  "Missed visits or stretched doses",
+  "Pain rated high but undertreated",
+  "“I don’t feel right” after a birth",
+  "Labels such as “drug seeker”"
+ ],
+ "late": [
+  "Heart attack called “just anxiety”",
+  "Severe BP or bleeding after birth",
+  "Confusion dismissed as “just age”",
+  "Thoughts of suicide"
+ ],
+ "actions": [
   {
-   "title": "Why gaps happen",
-   "link": "grow from",
-   "kind": "cause",
-   "points": [
-    "Poverty is a major factor",
-    "Bias in people and in policies",
-    "No insurance, transport, or shared language",
-    "Risks add up like weights in a backpack"
-   ]
+   "do": "Treat danger signs first; escalate fast",
+   "why": "Emergency care does not depend on money or papers."
   },
   {
-   "title": "Who is vulnerable",
-   "link": "is highest in",
-   "kind": "concept",
-   "points": [
-    "Children and older adults",
-    "Unhoused, undocumented, or low-income clients",
-    "People with disabilities or mental illness",
-    "People living with abuse"
-   ]
+   "do": "Believe the client; assess the symptom fully",
+   "why": "Calm behavior does not mean no pain."
   },
   {
-   "title": "Assess fairly",
-   "link": "starts with",
-   "kind": "test",
-   "points": [
-    "Ask about food, housing, rides, and safety",
-    "Rate pain with the same scale for everyone",
-    "Ask the name, pronouns, and support people",
-    "New behavior or confusion: look for a physical cause"
-   ]
+   "do": "Ask about food, housing, rides, and safety",
+   "why": "You cannot fix a barrier you never found."
   },
   {
-   "title": "Close the gap",
-   "link": "is reduced by",
-   "kind": "action",
-   "points": [
-    "Equity: give each client what they need",
-    "Fit the plan to real life; call social work",
-    "Emergencies and labor: treat whatever the legal status",
-    "Unfair pattern: use the quality reporting process"
-   ]
+   "do": "Fit the plan; call social work",
+   "why": "A plan must work in real life."
   },
   {
-   "title": "Safer births",
-   "link": "is protected by",
-   "kind": "danger",
-   "points": [
-    "Danger signs matter for a full year after birth",
-    "Call 911: chest pain, trouble breathing, seizure, self-harm thoughts",
-    "Headache with vision changes: urgent check now",
-    "Believe her when something feels wrong"
-   ]
-  },
-  {
-   "title": "Do not miss",
-   "link": "can hide",
-   "kind": "sign",
-   "points": [
-    "Women: fatigue, nausea, jaw or back pain",
-    "Get a heart tracing per protocol",
-    "Calm behavior does not mean no pain",
-    "Family rejection: ask directly about suicide"
-   ]
+   "do": "Report unfair patterns through quality channels",
+   "why": "Policies can harm whole groups."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Fix the cause, not only the symptom"
+   "see": "Headache, vision changes 2 weeks after birth",
+   "do": "Check BP now; suspect preeclampsia"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "The same full assessment catches what bias misses"
+   "see": "Woman with fatigue, nausea, jaw pain",
+   "do": "Heart tracing per protocol; think heart attack"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Black mothers die about three times as often"
+   "see": "Unhoused client needs insulin",
+   "do": "Plan storage, meals, and a clinic first"
+  },
+  {
+   "see": "Client calm but rates pain 8",
+   "do": "Treat it as 8"
   }
  ],
- "nclex": "Safety first. Then assess the client's own barriers, fit the plan, and connect resources. Never blame."
+ "nclex": "Safety first. Then assess this client’s own barriers, fit the plan, and connect resources. Never blame.",
+ "hook": "Equality gives everyone the same shoes. Equity gives everyone shoes that fit."
 }

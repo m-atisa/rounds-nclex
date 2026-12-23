@@ -1,90 +1,128 @@
 {
- "center": "Fitness and safe exercise",
- "note": "Start where the client is today. Symptoms matter more than minutes.",
- "branches": [
+ "layout": "tree",
+ "center": "Exercise: type, effort, amount",
+ "note": "Match the type and effort to the client’s baseline. Targets are goals, not starting doses.",
+ "groups": [
   {
-   "title": "Why move",
-   "link": "is good for",
+   "title": "What the joint does",
    "kind": "concept",
-   "points": [
-    "Stronger heart, lungs, muscles, and bones",
-    "Lower blood pressure and better glucose control",
-    "Better mood, sleep, and memory",
-    "Lowers risk; does not promise a cure"
+   "link": "type",
+   "children": [
+    {
+     "title": "Isometric",
+     "points": [
+      "Muscle tightens, joint still: plank, wall sit"
+     ]
+    },
+    {
+     "title": "Isotonic",
+     "points": [
+      "Joint moves: curls, squats, walking"
+     ]
+    },
+    {
+     "title": "Isokinetic",
+     "points": [
+      "Machine keeps the speed the same: rehab"
+     ]
+    }
    ]
   },
   {
-   "title": "Types of exercise",
-   "link": "is sorted into",
-   "kind": "concept",
-   "points": [
-    "Aerobic: uses oxygen, builds stamina",
-    "Anaerobic: short, hard effort, builds strength",
-    "Isometric: joint still. Isotonic: joint moves",
-    "Isokinetic: machine keeps the speed constant"
-   ]
-  },
-  {
-   "title": "Assess first",
-   "link": "begins with",
+   "title": "How hard",
    "kind": "test",
-   "points": [
-    "Usual activity, falls, pain, devices, medicines",
-    "Fear of falling and safe places to go",
-    "Talk but not sing: moderate",
-    "Only a few words: vigorous"
-   ]
-  },
-  {
-   "title": "Stop signs",
-   "link": "stops for",
-   "kind": "danger",
-   "points": [
-    "New chest pressure or severe breathlessness",
-    "Dizzy or faint: sit the client down first",
-    "Sharp new pain",
-    "Bleeding or leaking fluid in pregnancy"
+   "link": "talk test",
+   "children": [
+    {
+     "title": "Moderate",
+     "points": [
+      "Can talk but not sing"
+     ]
+    },
+    {
+     "title": "Vigorous",
+     "points": [
+      "Only a few words between breaths"
+     ]
+    },
+    {
+     "title": "On a beta blocker",
+     "points": [
+      "Use the talk test, not the pulse"
+     ]
+    }
    ]
   },
   {
    "title": "How much",
-   "link": "aims for",
    "kind": "action",
-   "points": [
-    "Adults: 150–300 moderate minutes a week",
-    "Or 75–150 vigorous; add strength 2 days",
-    "Ages 6–17: 60 minutes every day",
-    "65 and older: add balance training"
+   "link": "weekly target",
+   "children": [
+    {
+     "title": "Adults",
+     "points": [
+      "150 to 300 moderate minutes, or 75 to 150 vigorous",
+      "Plus strength on 2 or more days"
+     ]
+    },
+    {
+     "title": "Ages 6 to 17",
+     "points": [
+      "60 minutes every day"
+     ]
+    },
+    {
+     "title": "Age 65 and older",
+     "points": [
+      "Add balance training"
+     ]
+    }
    ]
   },
   {
-   "title": "Teach and delegate",
-   "link": "is supported by",
-   "kind": "teach",
-   "points": [
-    "Warm up, build slowly, keep breathing",
-    "Beta blocker: use the talk test, not pulse",
-    "UAP may walk a stable client",
-    "RN assesses, teaches, and decides to progress"
+   "title": "When to stop",
+   "kind": "danger",
+   "link": "right now",
+   "children": [
+    {
+     "title": "Heart and lungs",
+     "points": [
+      "Chest pressure, severe breathlessness"
+     ]
+    },
+    {
+     "title": "Dizzy or near fainting",
+     "points": [
+      "Sit the client down first, then assess"
+     ]
+    },
+    {
+     "title": "Pregnancy",
+     "points": [
+      "Bleeding or leaking fluid: get care now"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "Holding the breath in isometric work raises blood pressure"
+   "see": "Client says “I can push through” chest pressure",
+   "do": "Stop now; assess; do not walk back"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Today’s ability sets the starting amount"
+   "see": "Inactive client wants 150 minutes this week",
+   "do": "Start short; build up slowly"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "UAP reports symptoms; the RN goes to assess"
+   "see": "Stable client needs a routine walk",
+   "do": "Assistive personnel may do it"
+  },
+  {
+   "see": "First walk after surgery",
+   "do": "RN assesses and stays"
   }
  ],
- "nclex": "New symptom with activity: stop, make safe, assess. Slowing down or walking back is a wrong answer."
+ "nclex": "New symptom with activity: stop, make safe, assess. Slowing down or walking back is a wrong answer.",
+ "hook": "IsoMETRIC: like a parking METER, it stays put. IsoTONIC: toning with curls. IsoKINETIC: kept at one speed."
 }

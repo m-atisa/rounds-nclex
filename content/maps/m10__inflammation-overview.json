@@ -1,90 +1,45 @@
 {
- "center": "Inflammation: the body answers harm",
- "note": "Fast, built-in, and the same whatever caused the harm.",
- "branches": [
+ "layout": "decide",
+ "center": "Inflamed client: how worried am I?",
+ "note": "Red and swollen only says harm happened. Look for airway trouble, then spread.",
+ "nclex": "Red and swollen is not proof of infection. Rank clients: airway, whole-body signs, stable chronic disease, then comfort.",
+ "hook": "“-itis” means inflamed, not infected. Think: sunburn is red and hot with no germs.",
+ "cues": [
   {
-   "title": "What it does",
-   "link": "works by",
-   "kind": "concept",
-   "points": [
-    "Same basic response to any harm: nonspecific",
-    "Neutralizes the invader",
-    "Clears damaged tissue",
-    "Starts repair with new tissue or scar"
-   ]
+   "see": "Temperature 35.6 °C, pulse 112, breathing 24",
+   "do": "Low temperature is a warning: report promptly"
   },
   {
-   "title": "What sets it off",
-   "link": "is started by",
-   "kind": "cause",
-   "points": [
-    "Germs: bacteria, viruses, fungi, parasites",
-    "Chemicals: stomach acid, bleach, plant oils",
-    "Physical: injury, surgery, heat, cold, radiation",
-    "Inflamed does not always mean infected"
-   ]
+   "see": "Sprained ankle, client asks for antibiotics",
+   "do": "Teach: injury inflames without germs"
   },
   {
-   "title": "Local signs",
-   "link": "stays local as",
-   "kind": "sign",
-   "points": [
-    "Redness, heat, swelling, pain, less use",
-    "Inside organ: tenderness, guarding, pain",
-    "A name ending in -itis tells which organ",
-    "Mild pink edges on a new incision are expected"
-   ]
-  },
-  {
-   "title": "Whole-body signs",
-   "link": "can spread as",
-   "kind": "danger",
-   "points": [
-    "Above 38.5 °C or below 36 °C",
-    "Heart rate over 90; breathing over 20",
-    "White cells over 12,000 or more bands",
-    "Older adult: low temperature can be the warning"
-   ]
-  },
-  {
-   "title": "Who to see first",
-   "link": "is ranked by",
-   "kind": "action",
-   "points": [
-    "1. Airway: hoarse voice, lip swelling, throat tightness",
-    "2. Spreading redness or whole-body signs",
-    "3. Stable chronic symptoms",
-    "4. Local comfort needs"
-   ]
-  },
-  {
-   "title": "When it causes harm",
-   "link": "can go wrong as",
-   "kind": "danger",
-   "points": [
-    "Aimed at self: RA, lupus, psoriasis, Guillain-Barré",
-    "Never shuts off: chronic disease such as COPD",
-    "Too strong: anaphylaxis",
-    "Psoriasis cannot spread to other people"
-   ]
+   "see": "Family afraid to touch psoriasis patches",
+   "do": "Teach: it cannot spread to others"
   }
  ],
- "links": [
+ "start": "A client has redness, swelling, heat, or pain. What comes first?",
+ "checks": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "Red streaks, fever, or fast heart rate mean it is spreading"
+   "ask": "Hoarse voice, noisy breathing, or lip or throat swelling?",
+   "yes": "Call for help; prepare epinephrine",
+   "why": "The airway can close in minutes"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Any cause gives the same local signs"
+   "ask": "Above 38.5 °C or below 36 °C, pulse over 90, breathing over 20?",
+   "yes": "Report now; check white cells and bands",
+   "why": "The response has gone body-wide"
   },
   {
-   "from": 5,
-   "to": 4,
-   "label": "An overactive response can close the airway"
+   "ask": "Redness spreading past its edge, or red streaks?",
+   "yes": "Check vital signs, mark edge, notify provider",
+   "why": "Local trouble is on the move"
+  },
+  {
+   "ask": "New or worse signs on top of a chronic disease?",
+   "yes": "Compare with baseline and report",
+   "why": "Body attacking itself, as in lupus, can flare and harm organs"
   }
  ],
- "nclex": "Red and swollen is not proof of infection. Check for spread and whole-body signs, then rank clients: airway, systemic, chronic, comfort."
+ "otherwise": "Mild, local, and expected, like narrow pink edges on a new incision: comfort care, teach, and recheck."
 }

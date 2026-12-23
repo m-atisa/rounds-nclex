@@ -1,90 +1,96 @@
 {
- "center": "Dizzy, spinning, or numb: name it first",
- "note": "Find the cause, and prevent the fall or burn first.",
- "branches": [
+ "layout": "compare",
+ "center": "What kind of dizzy is this?",
+ "note": "How long it lasts and what the ears do name the cause.",
+ "nclex": "Ask what “dizzy” means before you treat it. During an attack choose safety over teaching. Any brain sign means stroke team.",
+ "hook": "Seconds: loose crystals (BPPV). Hours: too much ear fluid (Ménière). Days: after a virus (neuritis).",
+ "cues": [
   {
-   "title": "Name the feeling",
-   "link": "starts by asking",
-   "kind": "test",
-   "points": [
-    "Spinning: vertigo. Near fainting: low blood pressure",
-    "Unsteady on feet: neuropathy, weakness, vision",
-    "Check lying and standing BP and the drug list",
-    "Slurred speech, double vision, cannot walk: stroke team"
-   ]
+   "see": "“I almost black out when I stand”",
+   "do": "Not vertigo: lying and standing BP, drug list"
   },
   {
-   "title": "BPPV and neuritis",
-   "link": "may be",
-   "kind": "cause",
-   "points": [
-    "BPPV: seconds, with head turns, hearing normal",
-    "Epley maneuver moves loose crystals back",
-    "Neuritis: days of vertigo after a cold",
-    "Lasting imbalance: vestibular rehab"
-   ]
+   "see": "Numb feet, wants a hot foot bath",
+   "do": "Test water with thermometer; check feet daily"
+  },
+  {
+   "see": "Lip smacking while taking metoclopramide",
+   "do": "Report: may be tardive dyskinesia"
+  },
+  {
+   "see": "Older adult falls, meclizine ordered",
+   "do": "Question it: sedates, holds urine"
+  }
+ ],
+ "columns": [
+  {
+   "title": "BPPV",
+   "kind": "concept"
+  },
+  {
+   "title": "Neuritis",
+   "kind": "cause"
   },
   {
    "title": "Ménière disease",
-   "link": "may be",
-   "kind": "cause",
-   "points": [
+   "kind": "sign"
+  },
+  {
+   "title": "Stroke",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Lasts",
+   "cells": [
+    "Seconds",
+    "Days",
+    "20 minutes to 12 hours",
+    "Sudden and does not let go"
+   ]
+  },
+  {
+   "label": "Set off by",
+   "cells": [
+    "Rolling over or turning the head",
+    "Often follows a cold",
     "Too much inner-ear fluid",
-    "Attacks last 20 minutes to 12 hours",
-    "Roaring, fullness, changing low-pitch hearing",
-    "Prevent: less salt, caffeine, alcohol; no smoking"
+    "Blocked or bleeding brain vessel"
    ]
   },
   {
-   "title": "During an attack",
-   "link": "is handled by",
-   "kind": "action",
-   "points": [
-    "Lie still; quiet, dark room; move head slowly",
-    "Give antiemetic; bed low; help to bathroom",
-    "Watch for fluid loss from vomiting",
-    "Teach after the attack passes"
+   "label": "Hearing",
+   "cells": [
+    "Normal",
+    "Normal",
+    "Roaring, fullness, hearing comes and goes",
+    "Usually normal; look for brain signs"
    ]
   },
   {
-   "title": "Neuropathy care",
-   "link": "needs",
-   "kind": "teach",
-   "points": [
-    "Causes: diabetes, alcohol, chemotherapy, low B12",
-    "Monofilament test with eyes closed",
-    "Mirror check daily; never barefoot",
-    "Water by thermometer; heater 120°F or lower"
+   "label": "Other clue",
+   "cells": [
+    "Loose crystals in the ear",
+    "Unsteady for weeks after",
+    "Vomiting during attacks",
+    "Slurred speech, double vision, cannot walk"
    ]
   },
   {
-   "title": "Drug dangers",
-   "link": "is worsened by",
-   "kind": "danger",
-   "points": [
-    "Meclizine: sedation, falls, urine retention; Beers list",
-    "Metoclopramide: lip smacking, tongue movements",
-    "Gabapentin plus opioid: slow breathing",
-    "Duloxetine, gabapentin: never stop suddenly"
+   "label": "What helps",
+   "cells": [
+    "Epley maneuver",
+    "Balance therapy (vestibular rehab)",
+    "Less salt, caffeine, and alcohol; no smoking",
+    "Stroke alert; note last known well"
    ]
   }
  ],
- "links": [
-  {
-   "from": 1,
-   "to": 2,
-   "label": "Seconds versus hours tells them apart"
-  },
-  {
-   "from": 5,
-   "to": 0,
-   "label": "New drugs often explain new dizziness"
-  },
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Safety now, prevention teaching later"
-  }
+ "shared": [
+  "In an attack: lie still, dark quiet room, bed low, help to bathroom",
+  "Antiemetic as ordered; watch for fluid loss",
+  "Teach after the attack passes"
  ],
- "nclex": "Ask what dizzy means before you treat it. During an attack choose safety over teaching. Numb feet need eyes and a thermometer."
+ "tell": "Ask two things: how long does it last, and is hearing changed? Then check speech, vision, strength, and walking to rule out stroke."
 }

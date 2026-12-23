@@ -1,90 +1,82 @@
 {
- "center": "Fever and cold at each age",
- "note": "The same reading means different things at different ages. Treat the client, not the number.",
- "branches": [
+ "layout": "compare",
+ "center": "Temperature care by age",
+ "note": "The very young and the very old show fever and cold differently from other clients.",
+ "columns": [
   {
-   "title": "Newborns chill fast",
-   "link": "begin with",
-   "kind": "cause",
-   "points": [
-    "Thin skin, little fat, barely shiver",
-    "Burn brown fat; use oxygen and glucose",
-    "Cold leads to low glucose and acid",
-    "Preterm and small babies: highest risk"
+   "title": "Newborn",
+   "kind": "med"
+  },
+  {
+   "title": "Child",
+   "kind": "teach"
+  },
+  {
+   "title": "Older adult",
+   "kind": "cause"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Why at risk",
+   "cells": [
+    "Thin skin, little fat, barely shivers",
+    "Loses fluid fast; may have febrile seizures",
+    "Lower baseline; weak shiver and sweat"
    ]
   },
   {
-   "title": "Who needs care now",
-   "link": "is assessed for",
-   "kind": "sign",
-   "points": [
-    "Under 3 months: 38°C or higher",
-    "Stiff neck, purple rash, hard to wake",
-    "No urine for 8 hours, no tears",
-    "Older adult: new confusion or low temperature"
+   "label": "Best route",
+   "cells": [
+    "Armpit for routine; rectal if fever suspected",
+    "Oral from about 4 years",
+    "Same site each time; compare with baseline"
    ]
   },
   {
-   "title": "Treat comfort",
-   "link": "is eased by",
-   "kind": "action",
-   "points": [
-    "Acetaminophen by weight; ibuprofen from 6 months",
-    "Light clothes and plenty of fluids",
-    "No aspirin: risk of Reye syndrome",
-    "No cold baths or alcohol rubs"
+   "label": "Act when",
+   "cells": [
+    "100.4°F (38°C) or higher under 3 months",
+    "Hard to wake, stiff neck, no urine 8 hours",
+    "Over 100°F, or 2°F above baseline"
    ]
   },
   {
-   "title": "Febrile seizure",
-   "link": "can trigger",
-   "kind": "danger",
-   "points": [
-    "Turn on side; clear the area; time it",
-    "Nothing in the mouth; do not restrain",
-    "Call 911 at 5 minutes",
-    "Fever medicine does not prevent another"
+   "label": "May look like",
+   "cells": [
+    "Cold stress: fast breathing, jittery, low glucose",
+    "Playful with fever: often no medicine needed",
+    "New confusion or a fall, little fever"
    ]
   },
   {
-   "title": "Pregnancy",
-   "link": "needs care in",
-   "kind": "teach",
-   "points": [
-    "Early fever is linked to spine defects",
-    "Folic acid 400 mcg daily before conceiving",
-    "Call the provider for any fever",
-    "Avoid long, extreme heat"
-   ]
-  },
-  {
-   "title": "Cold rescue",
-   "link": "is reversed by",
-   "kind": "action",
-   "points": [
-    "Remove wet clothes; warm the trunk first",
-    "Handle gently: the heart is irritable",
-    "Not dead until warm: keep up CPR",
-    "After cardiac arrest: 32 to 37.5°C, then no fever"
+   "label": "Nurse does",
+   "cells": [
+    "Dry, skin to skin, hat; check glucose",
+    "Fluids, light clothes, weight-based doses",
+    "Look for infection; warm or cool gently"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "No cold baths, alcohol rubs, or bundling",
+  "No aspirin for children or teens: Reye syndrome"
+ ],
+ "tell": "The younger the baby, the smaller the fever that matters. In the older adult, watch the mind more than the number.",
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Check for warning signs before treating at home"
+   "see": "Child is having a febrile seizure",
+   "do": "Side-lying, time it, nothing in the mouth"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Both need warmth, glucose, and rhythm checks"
+   "see": "Seizure lasts 5 minutes",
+   "do": "Call 911"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Medicine gives comfort, not seizure prevention"
+   "see": "Parent gives acetaminophen every 2 hours",
+   "do": "Teach: every 4 hours, 5 doses a day at most"
   }
  ],
- "nclex": "Match the answer to the client’s age. Very young, pregnant, and older clients need earlier reporting, even with a small change."
+ "nclex": "Fever medicine is for comfort. It does not prevent febrile seizures, and a lower temperature does not rule out serious infection.",
+ "hook": "Baby: any fever. Child: how they act. Older adult: how they think."
 }

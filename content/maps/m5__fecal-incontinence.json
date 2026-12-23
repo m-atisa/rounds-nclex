@@ -1,87 +1,50 @@
 {
- "center": "Fecal incontinence",
- "note": "Loss of control of stool or gas. A sign of another problem, never normal aging.",
- "branches": [
+ "layout": "decide",
+ "center": "Why is stool leaking?",
+ "note": "Leaking stool is a sign. The cause decides the care.",
+ "start": "The client cannot control stool. Clean and protect the skin, then ask:",
+ "checks": [
   {
-   "title": "Types and causes",
-   "link": "comes from",
-   "kind": "concept",
-   "points": [
-    "Partial: gas or minor soiling. Major: normal stool.",
-    "Nerve damage, torn sphincter, infection, or inflamed bowel.",
-    "Dementia or depression: the urge is missed.",
-    "Risks: older age, female, smoking, high body weight."
-   ]
+   "ask": "No formed stool for days, then liquid seepage?",
+   "yes": "Check for impaction first.",
+   "why": "Liquid slips around a hard mass."
   },
   {
-   "title": "Look and ask",
-   "link": "is found by",
-   "kind": "test",
-   "points": [
-    "Clues: odor, stained clothes, many bathroom trips, worry.",
-    "Ask kindly and directly: gas or stool, how often, since when.",
-    "Listen to bowel sounds before touching the belly.",
-    "No formed stool for days? Check for impaction."
-   ]
+   "ask": "Sudden watery stool, fever, or urgency?",
+   "yes": "Track fluid loss; look for infection.",
+   "why": "Too much liquid can overwhelm a healthy muscle."
   },
   {
-   "title": "Protect the skin",
-   "link": "damages skin, so",
-   "kind": "action",
-   "points": [
-    "Clean gently after every episode, pat dry, apply barrier.",
-    "Never wait for the next scheduled check.",
-    "Inspect the skin every shift."
-   ]
+   "ask": "Confused or depressed, with normal muscle tone?",
+   "yes": "Toilet on a schedule, after meals.",
+   "why": "The client misses the urge; the muscle works."
   },
   {
-   "title": "Regain control",
-   "link": "improves with",
-   "kind": "action",
-   "points": [
-    "Toilet 20–30 minutes after meals, same time daily.",
-    "Fiber, fluid, activity, and Kegels. Avoid straining.",
-    "Easy clothing, commode close, call light in reach.",
-    "Outings: toilet first, find restrooms, pack supplies."
-   ]
+   "ask": "Spinal cord injury, stroke, MS, or diabetes?",
+   "yes": "Start a daily bowel program.",
+   "why": "The “full” message does not get through."
   },
   {
-   "title": "Goals and procedures",
-   "link": "is managed through",
-   "kind": "teach",
-   "points": [
-    "Goals name the client, a result, and a number or time.",
-    "Goal not met: find out why before changing the plan.",
-    "Sphincteroplasty repairs the muscle; a colostomy diverts stool."
-   ]
-  },
-  {
-   "title": "Report right away",
-   "link": "is an emergency with",
-   "kind": "danger",
-   "points": [
-    "New leg weakness and back pain: possible spinal cord compression.",
-    "Dark or very painful prolapse: blood supply may be lost.",
-    "Many liquid stools, low BP, fast pulse: fluid loss first."
-   ]
+   "ask": "Birth injury, anal surgery, or weak muscle?",
+   "yes": "Teach Kegels; surgery may repair it.",
+   "why": "A torn or weak ring cannot close tightly."
   }
  ],
- "links": [
+ "otherwise": "Keep asking: how often, how much, gas or stool, since when. Aim for soft, formed stool.",
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "The cause decides the plan: schedule for dementia, Kegels for weak muscles"
+   "see": "Client is anxious, with odor and soiled clothes",
+   "do": "Ask privately and kindly about leaking"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Order: fluid loss, then open skin, then feelings"
+   "see": "Skin red after loose stools",
+   "do": "Clean, pat dry, apply barrier"
   },
   {
-   "from": 4,
-   "to": 1,
-   "label": "Evaluate by comparing data with every part of the goal"
+   "see": "Goal not met after a week",
+   "do": "Find out why before changing plan"
   }
  ],
- "nclex": "Rank fluid loss first, open skin second, and shame third. All matter, but physical danger comes first."
+ "nclex": "Fluid loss comes first, then open skin, then feelings. Ask when the last formed stool was.",
+ "hook": "“Seepage, sickness, senses, spine, sphincter.” Five places to look."
 }

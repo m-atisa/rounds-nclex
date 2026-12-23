@@ -1,90 +1,85 @@
 {
- "center": "Urinary tract infection (UTI)",
- "note": "Germs, usually from the bowel, climb the urethra and multiply in the bladder or kidney.",
- "branches": [
+ "layout": "compare",
+ "center": "Bladder or kidney infection?",
+ "note": "Most UTIs are E. coli climbing up. The higher it climbs, the sicker the client.",
+ "columns": [
   {
-   "title": "Why germs win",
-   "link": "is caused by",
-   "kind": "cause",
-   "points": [
-    "E. coli causes most; it climbs from the perineum",
-    "Stasis: holding urine, enlarged prostate, stones, pregnancy",
-    "Short female urethra, diabetes, spermicide, diaphragm",
-    "Every catheter day raises the risk"
+   "title": "Bladder (cystitis)",
+   "kind": "sign"
+  },
+  {
+   "title": "Kidney (pyelonephritis)",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Pain",
+   "cells": [
+    "Burning with urination; ache above the pubic bone",
+    "Flank pain; tender when the back over the kidney is tapped"
    ]
   },
   {
-   "title": "Bladder or kidney?",
-   "link": "is located by",
-   "kind": "sign",
-   "points": [
-    "Bladder: burning, urgency, frequency, pain over the pubic bone",
-    "Kidney: fever, chills, flank pain, vomiting",
-    "Infant: fever, poor feeding, irritable",
-    "Older adult: new confusion, falls, new incontinence"
+   "label": "Whole body",
+   "cells": [
+    "Usually no fever",
+    "High fever, chills, nausea, vomiting"
    ]
   },
   {
-   "title": "Get a good specimen",
-   "link": "is confirmed by",
-   "kind": "test",
-   "points": [
-    "Collect before the first antibiotic",
-    "Midstream clean catch; catheter port, never the bag",
-    "To the lab within 1 hour or refrigerate",
-    "Negative nitrite does not rule out a UTI"
+   "label": "Urine",
+   "cells": [
+    "Frequent, urgent, cloudy, foul, or bloody",
+    "May look the same, so check for fever and flank pain"
    ]
   },
   {
-   "title": "Drugs and comfort",
-   "link": "is treated with",
-   "kind": "med",
-   "points": [
-    "Bladder: one dose to 5 days; kidney: 7 to 14 days",
-    "Phenazopyridine: orange-red urine, 2 days, not an antibiotic",
+   "label": "Antibiotic length",
+   "cells": [
+    "One dose to 5 days",
+    "7 to 14 days; IV if very ill or vomiting"
+   ]
+  },
+  {
+   "label": "Drug points",
+   "cells": [
     "Nitrofurantoin: brown urine is fine; report cough",
-    "No symptoms: treat only in pregnancy or before urologic procedures"
+    "Ciprofloxacin: report tendon pain. Nitrofurantoin does not treat the kidney"
    ]
   },
   {
-   "title": "Prevent and teach",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Remove the catheter early; ask every day if needed",
-    "Bag below the bladder, off the floor, system closed",
-    "Void every 3 to 4 hours, wipe front to back",
-    "Drink 2 to 2.5 liters a day unless restricted"
-   ]
-  },
-  {
-   "title": "Call now",
-   "link": "turns dangerous with",
-   "kind": "danger",
-   "points": [
-    "New confusion, low BP, fast pulse: possible sepsis",
-    "Pregnant with regular tightening: possible preterm labor",
-    "Sudden drop in stent or catheter output with flank pain",
-    "Child under 2 with fever and no clear source"
+   "label": "What can go wrong",
+   "cells": [
+    "Climbs to the kidney if untreated",
+    "Kidney scars, sepsis, preterm labor in pregnancy"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Urine before the first antibiotic; lab within 1 hour or refrigerate",
+  "Void every 3 to 4 hours; wipe front to back; drink fluids",
+  "Bacteria without symptoms: treat only in pregnancy or before urologic procedures"
+ ],
+ "tell": "Fever, chills, vomiting, or flank pain means think kidney. Infants may only feed poorly. Older adults may only be confused.",
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "Fewer catheter days and regular voiding remove the cause"
+   "see": "Catheter in, new confusion and low BP",
+   "do": "Suspect sepsis; call; sample from the port"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "Kidney infection needs longer or IV treatment"
+   "see": "Client’s urine turns orange-red on phenazopyridine",
+   "do": "Expected; 2 days only; it is not an antibiotic"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "The culture shows which drug will work"
+   "see": "Catheter used only for incontinence",
+   "do": "Ask for an order to remove it"
+  },
+  {
+   "see": "Cloudy urine in the bag, no symptoms",
+   "do": "Do not expect antibiotics; keep watching"
   }
  ],
- "nclex": "Ask if the catheter is still needed, and treat new confusion or low blood pressure with a UTI as sepsis until ruled out."
+ "nclex": "The best way to prevent a catheter UTI is to not have the catheter. Ask every day if it is needed.",
+ "hook": "Bladder = Burning. Kidney = Knocked down: fever, chills, vomiting, flank pain."
 }

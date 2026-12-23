@@ -1,90 +1,49 @@
 {
- "center": "Inflammation at every age",
- "note": "The same infection looks different in a child, pregnancy, or older adult.",
- "branches": [
+ "layout": "decide",
+ "center": "Sicker than the numbers look?",
+ "note": "Children, older adults, and pregnant clients can hide serious inflammation behind near-normal vital signs.",
+ "nclex": "Normal vital signs can fool you. In a child, trust behavior, refill, and diapers. In an older adult, trust new confusion.",
+ "hook": "Child: count the diapers. Older adult: check the thinking. Pregnant: ask about headache and vision.",
+ "cues": [
   {
-   "title": "Child: airway",
-   "link": "puts at risk",
-   "kind": "danger",
-   "points": [
-    "Large tongue, narrow trachea, big lymph tissue",
-    "Small alveoli collapse easily",
-    "Hoarse cry, stridor, drooling: airway emergency",
-    "Keep calm and upright; never look in the throat"
-   ]
+   "see": "Feverish toddler, normal BP, sleepy, dry diaper",
+   "do": "Report now: low BP comes late"
   },
   {
-   "title": "Child: fluids",
-   "link": "puts at risk",
-   "kind": "danger",
-   "points": [
-    "Small fluid tank, immature kidneys",
-    "Check alertness, capillary refill, wet diapers",
-    "Fast HR is early; low BP is late",
-    "Mild: small, frequent oral rehydration solution"
-   ]
+   "see": "Resident up 1 °C from baseline, new fall",
+   "do": "Look for infection source"
   },
   {
-   "title": "Older adult: infection",
-   "link": "is hidden in",
-   "kind": "sign",
-   "points": [
-    "New confusion, falls, weakness, poor appetite",
-    "Little fever, or a low temperature",
-    "Compare with the client’s own baseline",
-    "Look for the source before blaming dementia"
-   ]
+   "see": "Mild vomiting and diarrhea, alert child",
+   "do": "Small, frequent oral rehydration solution"
   },
   {
-   "title": "Care for a child",
-   "link": "is adapted by",
-   "kind": "action",
-   "points": [
-    "Dose by weight in kilograms",
-    "Child life, play, noninvasive imaging",
-    "No aspirin with a viral illness",
-    "Gut inflammation: plot growth, refer to dietitian"
-   ]
-  },
-  {
-   "title": "Pregnancy",
-   "link": "is changed by",
-   "kind": "concept",
-   "points": [
-    "Immune system turned down to protect the fetus",
-    "May overreact to harmless triggers",
-    "Preeclampsia: inflamed vessel lining, high BP",
-    "Report severe headache, vision changes, BP 160/110"
-   ]
-  },
-  {
-   "title": "Frailty and inflammaging",
-   "link": "is raised by",
-   "kind": "concept",
-   "points": [
-    "Higher CRP, IL-6, TNF-α, most in frail adults",
-    "Linked to illness and hospital stays",
-    "Improves with diet and resistance training",
-    "Refer: dietitian and physical therapy"
-   ]
+   "see": "Child with virus needs fever medicine",
+   "do": "Weight-based acetaminophen, never aspirin"
   }
  ],
- "links": [
+ "start": "Vital signs look almost normal, but something is off. Ask in this order.",
+ "checks": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Prepare with play, but act fast on airway signs"
+   "ask": "Child with hoarse cry, noisy breathing, or drooling?",
+   "yes": "Keep calm and upright; call for help",
+   "why": "Narrow airway; never look in the throat"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "Track output and give weight-based doses"
+   "ask": "Child sleepy, refill over 3 seconds, or few wet diapers?",
+   "yes": "Report now; expect fluids",
+   "why": "Fast pulse is early; low BP is late"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Frail adults have less reserve when infection starts"
+   "ask": "Pregnant with severe headache, vision changes, or BP 160/110?",
+   "yes": "Notify provider immediately",
+   "why": "Severe preeclampsia: inflamed vessel lining, seizure risk"
+  },
+  {
+   "ask": "Older adult with new confusion, a fall, or poor appetite?",
+   "yes": "Look for infection; do not blame dementia",
+   "why": "Fever may be small or absent; low temperature counts"
   }
  ],
- "nclex": "Normal vital signs can fool you. In a child, trust behavior, refill, and diapers. In an older adult, trust new confusion."
+ "otherwise": "Compare with baseline and recheck. Frail adult with long-term inflammation: refer to dietitian and strength training."
 }

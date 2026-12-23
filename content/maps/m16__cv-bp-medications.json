@@ -1,95 +1,103 @@
 {
- "center": "Blood pressure drugs",
- "note": "Drugs that lower BP by easing heart pumping, vessel tightness, or blood volume.",
- "branches": [
+ "layout": "tree",
+ "center": "Blood pressure drugs by ending",
+ "note": "The last letters of the name tell you the class, the check, and the danger.",
+ "nclex": "Airway first: lip, tongue, or throat swelling on an ACE inhibitor or ARB is an emergency, even after years of use.",
+ "hook": "-pril: cough. -sartan: no cough. -lol: slow pulse. -zosin: lie down. -pine: puffy ankles.",
+ "cues": [
   {
-   "title": "BP levers",
-   "link": "works by changing",
-   "kind": "concept",
-   "points": [
-    "BP = cardiac output × vascular resistance",
-    "Beta blockers, verapamil, and diltiazem slow the heart",
-    "-pril, -sartan, -zosin, and -pine drugs relax vessels",
-    "Diuretics lower blood volume"
+   "see": "Ankle swelling on amlodipine, lungs clear, weight steady",
+   "do": "Expected effect: raise legs, report, not heart failure"
+  },
+  {
+   "see": "BP soars after missed clonidine doses",
+   "do": "Rebound: call provider now"
+  },
+  {
+   "see": "Crisis BP 220/130 with new confusion",
+   "do": "Lower no more than 25% in first hour"
+  }
+ ],
+ "groups": [
+  {
+   "title": "Kidney hormone blockers",
+   "kind": "med",
+   "link": "relax vessels",
+   "children": [
+    {
+     "title": "-pril: ACE inhibitor",
+     "points": [
+      "Dry cough: report; may switch drug",
+      "Check potassium and creatinine; never in pregnancy"
+     ]
+    },
+    {
+     "title": "-sartan: ARB",
+     "points": [
+      "No cough, but same potassium and pregnancy risks"
+     ]
+    }
    ]
   },
   {
-   "title": "Check before every dose",
-   "link": "must be checked with",
+   "title": "Heart slowers",
    "kind": "test",
-   "points": [
-    "BP plus a full-minute apical pulse for heart-slowing drugs",
-    "Hold for a pulse or BP below the ordered limit",
-    "Potassium and creatinine for ACE inhibitors and ARBs",
-    "Lying and standing BP: down 20 systolic or 10 diastolic is positive"
+   "link": "slow the pump",
+   "children": [
+    {
+     "title": "-lol: beta blocker",
+     "points": [
+      "Hold for pulse below the ordered limit",
+      "Hides fast pulse of low glucose; sweating stays",
+      "Asthma: avoid propranolol and carvedilol"
+     ]
+    },
+    {
+     "title": "Verapamil, diltiazem",
+     "points": [
+      "Slow pulse, heart block, constipation"
+     ]
+    }
    ]
   },
   {
-   "title": "ACE inhibitors and ARBs",
-   "link": "can be lowered by",
-   "kind": "med",
-   "points": [
-    "ACE inhibitors: dry cough; ARBs do not cause it",
-    "Both raise potassium and are never used in pregnancy",
-    "Lip or tongue swelling: stop the drug, protect the airway",
-    "Wait 36 hours between an ACE inhibitor and sacubitril-valsartan"
+   "title": "Vessel wideners",
+   "kind": "action",
+   "link": "open arteries",
+   "children": [
+    {
+     "title": "-pine: amlodipine, nifedipine",
+     "points": [
+      "Flushing, ankle swelling, faster pulse",
+      "Many interact with grapefruit"
+     ]
+    },
+    {
+     "title": "Nitroprusside IV drip",
+     "points": [
+      "Pump and light cover; confusion can mean cyanide"
+     ]
+    }
    ]
   },
   {
-   "title": "Drugs that act on nerves",
-   "link": "can also be lowered by",
-   "kind": "med",
-   "points": [
-    "-lol: masks fast pulse of low glucose; sweating remains",
-    "Propranolol and carvedilol: avoid in asthma",
-    "-zosin: first dose at bedtime to prevent fainting",
-    "Clonidine: sleepiness, dry mouth, severe rebound if stopped"
-   ]
-  },
-  {
-   "title": "Artery relaxers",
-   "link": "can be relaxed by",
-   "kind": "med",
-   "points": [
-    "-pine: flushing, ankle edema, reflex fast pulse",
-    "Verapamil and diltiazem: slow pulse, heart block",
-    "No grapefruit with many calcium channel blockers",
-    "Nitroprusside: pump, light cover, watch for cyanide toxicity"
-   ]
-  },
-  {
-   "title": "Crisis and home safety",
-   "link": "is kept safe by",
-   "kind": "danger",
-   "points": [
-    "Emergency: above about 180/120 with organ damage",
-    "Lower BP no more than about 25% in the first hour",
-    "Rise in stages; lie flat if faint",
-    "Take daily; never stop -lol drugs or clonidine suddenly"
+   "title": "Nerve signal blockers",
+   "kind": "sign",
+   "link": "calm nerves",
+   "children": [
+    {
+     "title": "-zosin: doxazosin, prazosin",
+     "points": [
+      "First dose at bedtime; can faint"
+     ]
+    },
+    {
+     "title": "Clonidine",
+     "points": [
+      "Sleepy, dry mouth; never stop suddenly"
+     ]
+    }
    ]
   }
- ],
- "links": [
-  {
-   "from": 0,
-   "to": 1,
-   "label": "The lever a drug pulls tells you what to check"
-  },
-  {
-   "from": 2,
-   "to": 1,
-   "label": "Less aldosterone keeps potassium, so check labs"
-  },
-  {
-   "from": 3,
-   "to": 5,
-   "label": "Sudden stopping causes a rebound surge in BP"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "label": "Fast vessel relaxing can starve the brain"
-  }
- ],
- "nclex": "Airway first: lip, tongue, or throat swelling on an ACE inhibitor or ARB is an emergency, even after years of safe use."
+ ]
 }

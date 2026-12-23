@@ -1,90 +1,54 @@
 {
- "center": "Who does what, and who comes first",
- "note": "Hand off tasks. Keep judgment and accountability.",
- "branches": [
+ "layout": "decide",
+ "center": "Delegate it, or keep it?",
+ "note": "Hand off tasks. Keep judgment. You stay accountable for both.",
+ "nclex": "Assess, teach, evaluate, and unstable mean RN. For one bed or one visit, choose the client in the most danger now.",
+ "hook": "Never delegate what you can EAT: Evaluate, Assess, Teach.",
+ "cues": [
   {
-   "title": "Delivery models",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Functional: split by task; fast, fragmented",
-    "Team: RN leads a mixed group",
-    "Primary: one RN, admission to discharge",
-    "Total care: one RN, one shift"
-   ]
+   "see": "Aide reports new confusion, oxygen 86%",
+   "do": "Go assess now, before calling provider"
   },
   {
-   "title": "RN keeps",
-   "link": "is judged by",
-   "kind": "test",
-   "points": [
-    "First assessment, plan, first teaching, evaluation",
-    "Unstable, new, or unpredictable clients",
-    "Accountability for every delegated task",
-    "Abnormal report: go assess first"
-   ]
+   "see": "Aide has never used this lift",
+   "do": "Do it yourself, or train and watch"
   },
   {
-   "title": "Who can help",
-   "link": "needs",
-   "kind": "concept",
-   "points": [
-    "LPN: stable client, routine medicines, reinforce teaching",
-    "Aide: bathe, feed, walk, routine vital signs",
-    "Task on the approved list",
-    "Skill proven on that device"
-   ]
+   "see": "Too few nurses for sick clients tonight",
+   "do": "Accept, prioritize, tell supervisor, document"
   },
   {
-   "title": "Delegate safely",
-   "link": "is handled by",
-   "kind": "action",
-   "points": [
-    "Right task, circumstance, person, direction, supervision",
-    "Say what, when, and what to report",
-    "Check back at a set time",
-    "One right fails: do not delegate"
-   ]
-  },
-  {
-   "title": "Share scarce resources",
-   "link": "is judged by",
-   "kind": "action",
-   "points": [
-    "Clinical need and risk of harm first",
-    "Never status, money, or manners",
-    "Airborne room: suspected tuberculosis",
-    "Disaster: most good for most people"
-   ]
-  },
-  {
-   "title": "Speak up",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Unsafe staffing: accept, prioritize, escalate now",
-    "Walking off is abandonment",
-    "Cut waste, never needed care",
-    "Take data to leaders and lawmakers"
-   ]
+   "see": "One nurse gives all medicines on unit",
+   "do": "Functional nursing: fast but split up"
   }
  ],
- "links": [
+ "start": "You have a task and a helper. Can someone else do it?",
+ "checks": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Judgment stays with the RN even when tasks move"
+   "ask": "Does it need first assessment, planning, new teaching, or evaluation?",
+   "yes": "RN keeps it",
+   "why": "These need nursing judgment"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "Every model still needs an accountable RN"
+   "ask": "Is the client unstable, new, or hard to predict?",
+   "yes": "RN keeps the client",
+   "why": "Things can change mid-task"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Escalate when status tries to win"
+   "ask": "Is it outside the helper’s scope, task list, or proven skill?",
+   "yes": "Do not delegate; reassign",
+   "why": "One failed right stops the handoff"
+  },
+  {
+   "ask": "Stable client: routine medicine or repeat teaching?",
+   "yes": "Give to the LPN",
+   "why": "LPN reinforces; RN teaches first"
+  },
+  {
+   "ask": "Stable client: bath, feeding, walking, routine vital signs?",
+   "yes": "Give to the aide",
+   "why": "Routine, same steps every time"
   }
  ],
- "nclex": "Assess, teach, evaluate, and unstable mean RN. For one bed or one visit, choose the client in the most danger now."
+ "otherwise": "Say what, when, and what to report: “BP at 1000; tell me if systolic is under 100.” Then check back."
 }

@@ -1,88 +1,80 @@
 {
- "center": "Negligence, malpractice, and standard of care",
- "note": "Would a reasonably prudent nurse have done this? Client first, then notify, chart, and report.",
- "branches": [
+ "layout": "flow",
+ "center": "Six links that prove malpractice",
+ "note": "The client must prove every link. Break one link, and there is no malpractice.",
+ "steps": [
   {
-   "title": "Whose standard?",
-   "link": "is judged by",
+   "title": "Duty",
    "kind": "concept",
    "points": [
-    "Negligence: reasonable person; malpractice: reasonable nurse",
-    "Students are held to the licensed nurse standard",
-    "Nurse Practice Act first; policy never widens it"
-   ]
+    "The client was assigned to this nurse",
+    "Ends only at handoff to a qualified nurse"
+   ],
+   "next": "then"
   },
   {
-   "title": "Six elements",
-   "link": "must prove all",
-   "kind": "test",
-   "points": [
-    "Duty, breach, foreseeability",
-    "Causation, injury or harm, damages",
-    "Error without harm is not malpractice; still report it"
-   ]
-  },
-  {
-   "title": "Four failures",
-   "link": "usually comes from",
+   "title": "Breach",
    "kind": "cause",
    "points": [
-    "Not following standards",
-    "Not communicating or documenting",
-    "Not advocating: unclear or unsafe orders",
-    "Not supervising delegated care"
-   ]
+    "Did wrong, or left something undone",
+    "Example: gave metoprolol with a pulse of 46"
+   ],
+   "next": "then"
   },
   {
-   "title": "After an error",
-   "link": "is handled by",
-   "kind": "action",
+   "title": "Foreseeability",
+   "kind": "test",
    "points": [
-    "Stop the harm and assess the client",
-    "Notify the provider",
-    "Chart facts; file a separate incident report",
-    "Never mention the report in the chart"
-   ]
+    "A careful nurse would expect harm",
+    "Low pulse plus metoprolol can drop it further"
+   ],
+   "next": "then"
   },
   {
-   "title": "Prevent the claim",
-   "link": "is prevented by",
-   "kind": "action",
+   "title": "Causation",
+   "kind": "sign",
    "points": [
-    "Hold, clarify, notify for unsafe orders",
-    "No answer: go up the chain of command",
-    "Read back telephone orders; use two identifiers",
-    "Fall risk: low bed, alarm, call light"
-   ]
+    "The breach directly caused the injury",
+    "Not the illness or another event"
+   ],
+   "next": "then"
   },
   {
-   "title": "Law and insurance",
-   "link": "adds legal terms:",
-   "kind": "teach",
+   "title": "Injury or harm",
+   "kind": "danger",
    "points": [
-    "Employer also liable: respondeat superior",
-    "Harm speaks for itself: res ipsa loquitur",
-    "Occurrence covers later claims; claims-made does not",
-    "Just Culture: console, coach, or discipline"
+    "Physical, emotional, or financial",
+    "Wrong drug with no harm: not malpractice"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Damages",
+   "kind": "med",
+   "points": [
+    "Money to make up for losses",
+    "Medical bills, lost wages, pain and suffering"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 1,
-   "label": "a failure is the breach; harm completes the case"
+   "see": "You just gave the wrong drug",
+   "do": "Assess the client; then notify, chart facts, report"
   },
   {
-   "from": 4,
-   "to": 2,
-   "label": "speaking up fixes the failure to advocate"
+   "see": "Potassium 6.2 is charted but nobody was called",
+   "do": "Call the provider now; use SBAR"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "honest reports let leaders fix the system"
+   "see": "Order is ten times the usual dose",
+   "do": "Hold and clarify; never change it yourself"
+  },
+  {
+   "see": "“I am only a student”",
+   "do": "Same standard as the RN; ask first"
   }
  ],
- "nclex": "After any error, see the client first. When an order does not fit the client, hold it, call, and never change the dose yourself."
+ "nclex": "After any error, see the client first. File an incident report, but never mention it in the chart.",
+ "hook": "Doctors Bring Four Coffees In Dallas: Duty, Breach, Foreseeability, Causation, Injury, Damages."
 }

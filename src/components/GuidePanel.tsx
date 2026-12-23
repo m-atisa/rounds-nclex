@@ -4,8 +4,11 @@ import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
 import { CONCEPT_MAPS, MODULE_BY_ID, modTag } from '../data';
 import type { Question } from '../data/types';
-import { guideFor, useGuidePanel } from '../lib/guide';
+import { questionPages } from '../lib/course';
+import { guideFor, useGuidePanel, type PartRef } from '../lib/guide';
 import { sectionLines, type GuideHit } from '../lib/guideMatch';
+import { useCoursePack } from '../store/coursePack';
+import { CoursePanel } from './CourseFiles';
 import { Icon } from './Icon';
 import { SectionContent } from './LessonSection';
 import { Html } from './ui';
@@ -15,8 +18,8 @@ import { Html } from './ui';
  * Wide screens dock it on the right and the page makes room; small screens get a bottom sheet.
  */
 export function GuidePanel() {
-  const { q, close } = useGuidePanel();
-  const shown = !!q && !!guideFor(q);
+  const { q, part, view, close } = useGuidePanel();
+  const shown = !!part || (!!q && (view === 'course' || !!guideFor(q)));
 
   useEffect(() => {
     document.body.classList.toggle('guide-open', shown);
@@ -27,7 +30,7 @@ export function GuidePanel() {
     if (!shown) return;
     // Capture phase, so Esc closes the panel before a dialog underneath it.
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Escape') return;
+      if (e.key !== 'Escape' || document.querySelector('.cmdk')) return;
       e.stopImmediatePropagation();
       close();
     };
@@ -40,13 +43,72 @@ export function GuidePanel() {
       {shown && (
         <motion.div key="wrap" className="guide-wrap" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }}>
           <div className="guide-scrim" onClick={close} />
-          <aside className="guide-panel" aria-label="Study guide for this question">
-            <PanelBody key={q!.id} q={q!} onClose={close} />
+          <aside className="guide-panel" aria-label={q ? 'Help for this question' : 'Course files for this part'}>
+            {q && view === 'guide' ? <PanelBody key={q.id} q={q} onClose={close} /> : <CourseBody key={q?.id ?? `${part?.topicId}:${part?.sec}`} q={q} part={part} onClose={close} />}
           </aside>
         </motion.div>
       )}
     </AnimatePresence>,
     document.body,
+  );
+}
+
+/** Study guide | Course files, for a question that has both. */
+function Tabs({ q }: { q: Question }) {
+  const { view, open } = useGuidePanel();
+  const pack = useCoursePack((s) => s.pack);
+  if (!guideFor(q) || !questionPages(q, pack).length) return null;
+  return (
+    <div className="guide-tabs" role="group" aria-label="Where to look">
+      <button type="button" aria-pressed={view === 'guide'} onClick={() => open(q, 'guide')}>
+        Study guide
+      </button>
+      <button type="button" aria-pressed={view === 'course'} onClick={() => open(q, 'course')}>
+        Course files
+      </button>
+    </div>
+  );
+}
+
+/** The correct choice, so the highlighted lines have something to be compared with. */
+function answersOf(q: Question): string[] {
+  if (q.type === 'mcq') return [q.options[q.answer]];
+  if (q.type === 'sata') return q.answer.map((i) => q.options[i]);
+  return [];
+}
+
+function CourseBody({ q, part, onClose }: { q: Question | null; part: PartRef | null; onClose: () => void }) {
+  const heading = part && MODULE_BY_ID[part.moduleId].topics.find((t) => t.id === part.topicId)?.sections?.[part.sec]?.heading;
+  const answers = q ? answersOf(q) : [];
+  return (
+    <>
+      <header className="guide-head">
+        <div>
+          <span className="guide-kicker">
+            <Icon name="slides" /> Course files
+          </span>
+          <b>{q ? 'Where your course teaches this' : heading}</b>
+        </div>
+        <button type="button" className="icon-btn ghost" onClick={onClose} aria-label="Close course files">
+          <Icon name="x" />
+        </button>
+      </header>
+      {q && <Tabs q={q} />}
+      <div className="guide-scroll">
+        {answers.length > 0 && (
+          <div className="cf-answer">
+            <Icon name="check" />
+            <div>
+              <b>Correct answer{answers.length > 1 ? 's' : ''}</b>
+              {answers.map((a) => (
+                <Html as="p" key={a} html={a} />
+              ))}
+            </div>
+          </div>
+        )}
+        <CoursePanel q={q ?? undefined} part={part ?? undefined} />
+      </div>
+    </>
   );
 }
 
@@ -87,6 +149,7 @@ function PanelBody({ q, onClose }: { q: Question; onClose: () => void }) {
           <Icon name="x" />
         </button>
       </header>
+      <Tabs q={q} />
       <div className="guide-scroll" ref={scroller} onScroll={() => below && setBelow(false)}>
         {marks.size > 0 && (
           <p className="guide-note">

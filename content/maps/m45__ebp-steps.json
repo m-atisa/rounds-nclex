@@ -1,90 +1,67 @@
 {
- "center": "Ask, retrieve, evaluate, apply",
- "note": "Pick the very next step. Never skip one.",
- "branches": [
+ "layout": "flow",
+ "center": "Four steps of evidence-based practice",
+ "note": "Ask, find, judge, use. The test asks for the very next step.",
+ "nclex": "Find where the nurse is on the four steps and choose the next one. An unsafe client always comes before the protocol.",
+ "hook": "Ask it, find it, judge it, use it.",
+ "cues": [
+  {
+   "see": "Walking protocol due, client dizzy, BP dropping",
+   "do": "Sit client down, reassess; protocol waits"
+  },
+  {
+   "see": "One great article found online",
+   "do": "Do not change practice; appraise it first"
+  },
+  {
+   "see": "New protocol, no improvement",
+   "do": "Check whether staff do each step"
+  },
+  {
+   "see": "Difference is significant, but only one minute",
+   "do": "Statistical, not clinical: may not change care"
+  }
+ ],
+ "steps": [
   {
    "title": "Ask",
-   "link": "begins with",
    "kind": "concept",
    "points": [
-    "“What is…?” question: use a drug guide",
-    "“Does X beat Y?” question: use research",
-    "PICOT: population, intervention, comparison, outcome, time",
-    "The outcome must be measurable"
-   ]
+    "PICOT: Population, Intervention, Comparison, Outcome, Time",
+    "Outcome must be something you can measure",
+    "“What is…?” belongs in a drug guide"
+   ],
+   "next": "search"
   },
   {
-   "title": "Retrieve",
-   "link": "needs",
-   "kind": "action",
-   "points": [
-    "Primary source: the researchers' own article",
-    "Search CINAHL, PubMed, Cochrane",
-    "Abstract shows relevance; methods show trust",
-    "Not brochures, news, or social media"
-   ]
-  },
-  {
-   "title": "Evaluate",
-   "link": "is judged by",
+   "title": "Find the evidence",
    "kind": "test",
    "points": [
-    "Validity: measures the right thing",
-    "Reliability: same result each time",
-    "Statistical: unlikely to be chance",
-    "Clinical: big enough to change care"
-   ]
+    "CINAHL, PubMed, Cochrane",
+    "Primary source: written by the researchers",
+    "Not news, brochures, or social media"
+   ],
+   "next": "judge it"
   },
   {
-   "title": "Rank the strength",
-   "link": "is judged by",
-   "kind": "test",
+   "title": "Judge the evidence",
+   "kind": "sign",
    "points": [
-    "Top: many randomized trials pooled",
-    "Bottom: personal, then expert opinion",
-    "Cohort goes forward; case-control looks back",
-    "Green use; yellow unsure; red avoid"
-   ]
+    "Top: pooled large randomized trials. Bottom: opinion",
+    "Valid: measures the right thing",
+    "Reliable: same result each time",
+    "Green use, yellow caution, red avoid"
+   ],
+   "next": "use it"
   },
   {
-   "title": "Apply and share",
-   "link": "is handled by",
+   "title": "Use it and share",
    "kind": "action",
    "points": [
-    "Your own routine: change it now",
-    "Protocol, product, or form: practice council",
-    "Champions and training, pilot, then audit",
-    "Accept, reject, or modify; share results"
-   ]
-  },
-  {
-   "title": "Stay safe",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Client unsafe: stop the protocol step",
-    "Watch for unexpected harm",
-    "Step missed: find out why first",
-    "Aide does tasks; RN keeps judgment"
+    "Your own routine, within policy: change now",
+    "Unit protocol or product: practice council first",
+    "Train, pilot, audit; accept, modify, or reject"
    ]
   }
- ],
- "links": [
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Good methods and high rank both matter"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "label": "Every rollout needs outcome checks"
-  },
-  {
-   "from": 0,
-   "to": 1,
-   "label": "PICOT words become search words"
-  }
- ],
- "nclex": "Find where the nurse is on the four steps and choose the next one. An unsafe client always comes before the protocol."
+ ]
 }

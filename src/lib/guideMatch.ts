@@ -151,14 +151,15 @@ function indexOf(m: GuideModule): Index {
   return ix;
 }
 
-function correctText(q: Question): string {
+export function correctText(q: Question): string {
   if (q.type === 'mcq') return q.options[q.answer] ?? '';
   if (q.type === 'sata') return q.answer.map((i) => q.options[i]).join(' ');
   if (q.type === 'calc') return q.steps.join(' ');
   return '';
 }
 
-function queryOf(q: Question): Map<string, number> {
+/** What decides a question, as weighted search terms. */
+export function queryOf(q: Question): Map<string, number> {
   const w = new Map<string, number>();
   // Repeats inside one field count once, so a long rationale can't drown out the answer.
   const add = (txt: unknown, k: number) => new Set(terms(txt)).forEach((x) => w.set(x, (w.get(x) ?? 0) + k));

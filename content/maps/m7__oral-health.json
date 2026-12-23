@@ -1,90 +1,72 @@
 {
- "center": "Oral health and safe care",
- "note": "Mouth care affects eating, comfort, and breathing safety. Every client needs it.",
- "branches": [
+ "layout": "pathway",
+ "center": "Mouth problems and safe care",
+ "note": "Soft plaque can turn into gum disease and infection. Daily care stops it, even for clients who cannot swallow.",
+ "causes": [
+  "Poor brushing; bottle in bed",
+  "Dry mouth from medicines or illness",
+  "Diabetes, radiation, mouth surgery",
+  "Clients who depend on others for care"
+ ],
+ "chain": [
+  "Soft plaque sticks to teeth",
+  "Plaque hardens to tartar; acid causes decay",
+  "Gums swell and bleed",
+  "Pus forms, gums recede, teeth loosen",
+  "Germs reach the face, blood, or lungs"
+ ],
+ "early": [
+  "Soft film or white spots",
+  "Red gums that bleed",
+  "Dry, sore mouth",
+  "Eating less because it hurts"
+ ],
+ "late": [
+  "Visible hole, pus, or loose teeth",
+  "Sore that does not heal",
+  "Swollen face with fever",
+  "Drooling, muffled voice"
+ ],
+ "actions": [
   {
-   "title": "Why it matters",
-   "link": "supports",
-   "kind": "concept",
-   "points": [
-    "Eating, speaking, comfort, and dignity",
-    "Saliva rinses teeth and starts starch breakdown",
-    "Linked with heart disease, pneumonia, and diabetes",
-    "Mouth pain can be why a client stops eating"
-   ]
+   "do": "Check swallowing and alertness before mouth care",
+   "why": "Fluid can slide into the lungs."
   },
   {
-   "title": "Common problems",
-   "link": "can develop",
-   "kind": "cause",
-   "points": [
-    "Plaque is soft; tartar needs a dental cleaning",
-    "Early decay can recover; a cavity cannot",
-    "Gingivitis: red, swollen, bleeding gums",
-    "Advanced gum disease: pus and loose teeth"
-   ]
+   "do": "At risk: side-lying, little fluid, suction ready",
+   "why": "Protects the airway while you clean."
   },
   {
-   "title": "Assess",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "Pain, sores, bleeding, dryness, denture fit",
-    "Can the client grip a brush and swallow safely?",
-    "New medicine before the dry mouth?",
-    "Higher risk: diabetes, radiation, mouth surgery"
-   ]
+   "do": "Keep brushing gently when gums bleed",
+   "why": "Stopping makes gum disease worse."
   },
   {
-   "title": "Danger signs",
-   "link": "watches for",
-   "kind": "danger",
-   "points": [
-    "Face swelling with fever, drooling, muffled voice",
-    "Gurgling and low oxygen: suction first",
-    "Drowsy or trouble swallowing: choking risk",
-    "Pus, loose teeth, or a sore that lasts"
-   ]
+   "do": "Do mouth care even when NPO",
+   "why": "No eating still leaves germs and dryness."
   },
   {
-   "title": "Give safe care",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "Side-lying, head turned, little fluid, suction ready",
-    "No food by mouth still means mouth care",
-    "Bleeding gums: keep brushing gently and assess",
-    "RN keeps unknown swallowing risk"
-   ]
-  },
-  {
-   "title": "Teach by age",
-   "link": "is taught by",
-   "kind": "teach",
-   "points": [
-    "First tooth: rice-sized smear of fluoride toothpaste",
-    "Dental visit by the first birthday; no bedtime bottle",
-    "Pregnancy: dental care is safe",
-    "Dentures: clean daily, labeled cup, check gums"
-   ]
+   "do": "Teach fluoride from the first tooth",
+   "why": "Rice-sized smear; pea-sized from age 3."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 4,
-   "label": "Swallowing safety decides how you position the client"
+   "see": "Swollen face, fever, trouble swallowing",
+   "do": "Airway emergency: sit up; call now"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "A tooth infection can spread and block the airway"
+   "see": "Gurgling and low oxygen during mouth care",
+   "do": "Stop; suction first"
   },
   {
-   "from": 0,
-   "to": 2,
-   "label": "Poor eating? Look in the mouth first"
+   "see": "Client just vomited and wants to brush",
+   "do": "Rinse; wait at least 30 minutes"
+  },
+  {
+   "see": "Parent asks when to see a dentist",
+   "do": "By the first birthday"
   }
  ],
- "nclex": "Airway first, then comfort, then teaching. Swallowing trouble changes how you do mouth care, not whether you do it."
+ "nclex": "Airway first, then comfort, then teaching. Swallowing trouble changes how you do mouth care, not whether you do it.",
+ "hook": "Plaque is Pliable: brush it off. Tartar is Tough: the dentist takes it off."
 }

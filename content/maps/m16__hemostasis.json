@@ -1,90 +1,66 @@
 {
- "center": "Hemostasis: clotting in balance",
- "note": "How the body stops bleeding, then clears the clot when healed.",
- "branches": [
+ "layout": "pathway",
+ "center": "From good clot to deadly clot",
+ "note": "Clotting saves you at a cut. In a still leg vein, it can kill.",
+ "nclex": "Assess before you compress. A newly swollen, warm, painful calf means no rubbing, no sleeve on that leg, and call the provider.",
+ "hook": "Platelets plug, fibrin fixes, plasmin picks it apart.",
+ "cues": [
   {
-   "title": "Steps to stop bleeding",
-   "link": "happens through",
-   "kind": "concept",
-   "points": [
-    "1. Vessel narrows within seconds",
-    "2. Platelets form a quick, temporary plug",
-    "3. Clotting factors make fibrin, a strong patch",
-    "The liver makes many clotting factors"
-   ]
+   "see": "Sudden short breath and chest pain after surgery",
+   "do": "Raise head, oxygen, call for help: lung clot"
   },
   {
-   "title": "Clearing the clot",
-   "link": "is reversed by",
-   "kind": "concept",
-   "points": [
-    "Healing tissue releases tPA",
-    "tPA switches on plasmin",
-    "Plasmin digests the fibrin strands",
-    "Alteplase is manufactured tPA; its main danger is bleeding"
-   ]
+   "see": "Toes numb and cool under compression sleeve",
+   "do": "Remove sleeve, check circulation"
   },
   {
-   "title": "Which drug, which step",
-   "link": "can be changed by",
-   "kind": "med",
-   "points": [
-    "Aspirin weakens the platelet plug",
-    "Anticoagulants stop growth; they do not dissolve clots",
-    "Only clot busters dissolve a clot",
-    "New headache on a clot buster: stop infusion, report"
-   ]
+   "see": "New headache while alteplase is running",
+   "do": "Stop infusion, report now"
   },
   {
-   "title": "Too much clotting",
-   "link": "can go wrong as",
-   "kind": "danger",
-   "points": [
-    "Still legs, surgery, and pregnancy let blood pool",
-    "One calf swollen, warm, red, and tender",
-    "Moves to lungs: sudden short breath, chest pain, low oxygen",
-    "DIC: tiny clots use up platelets, then bleeding everywhere"
-   ]
-  },
-  {
-   "title": "Prevent leg clots",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Early walking, ankle pumps, and fluids as allowed",
-    "Measure legs; two fingers fit under the sleeve",
-    "No knee pillows, crossed legs, or rolled stocking tops",
-    "Numb or cool toes: remove the sleeve, check circulation"
-   ]
-  },
-  {
-   "title": "Suspected leg clot",
-   "link": "needs safe care by",
-   "kind": "action",
-   "points": [
-    "Never massage the leg",
-    "Hold the compression device on that leg",
-    "Rest the leg and notify the provider",
-    "Trouble breathing: raise head, oxygen, call for help"
-   ]
+   "see": "Bleeding from everywhere, platelets very low",
+   "do": "Suspect DIC: clotting factors used up; report"
   }
  ],
- "links": [
-  {
-   "from": 1,
-   "to": 2,
-   "label": "Clot busters copy the body’s own clean-up step"
-  },
-  {
-   "from": 3,
-   "to": 5,
-   "label": "A clot can break loose, so do not rub or squeeze"
-  },
-  {
-   "from": 4,
-   "to": 3,
-   "label": "Moving legs keeps blood from pooling and clotting"
-  }
+ "causes": [
+  "Lying still: surgery, bed rest, long trips",
+  "Pregnancy and the weeks after birth",
+  "Injured vessel wall",
+  "Knee pillows, crossed legs, rolled stocking tops"
  ],
- "nclex": "Assess before you compress. A newly swollen, warm, painful calf means no rubbing, no sleeve on that leg, and call the provider."
+ "chain": [
+  "Vessel narrows; platelets make a quick, weak plug (aspirin acts here)",
+  "Clotting factors build strong fibrin (heparin and warfarin act here)",
+  "Plasmin should dissolve it once healed (tPA switches plasmin on)",
+  "In a still vein, clot grows faster than it clears",
+  "A piece breaks off and travels to the lungs"
+ ],
+ "early": [
+  "One calf bigger than the other",
+  "Warm, red, tender calf",
+  "“It feels like a cramp”"
+ ],
+ "late": [
+  "Sudden short breath",
+  "Sharp chest pain",
+  "Low oxygen, fast pulse"
+ ],
+ "actions": [
+  {
+   "do": "Walk early; ankle pumps every hour",
+   "why": "Muscles push blood back to the heart"
+  },
+  {
+   "do": "Measure legs; fit two fingers under sleeves",
+   "why": "Tight sleeves cut off blood flow"
+  },
+  {
+   "do": "Clot suspected: rest leg, no massage, sleeve off",
+   "why": "Rubbing can break the clot loose"
+  },
+  {
+   "do": "Notify provider; expect a blood thinner",
+   "why": "Stops growth; only clot busters dissolve"
+  }
+ ]
 }

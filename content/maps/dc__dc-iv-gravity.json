@@ -1,85 +1,83 @@
 {
- "center": "Gravity IV drip rates",
- "note": "Without a pump, you count drops per minute (gtt/min).",
- "branches": [
+ "layout": "compare",
+ "center": "Drip rates by tubing",
+ "note": "Same order, different tubing, different answer. Read the package.",
+ "columns": [
   {
-   "title": "The drop formula",
-   "link": "calculate with",
-   "kind": "concept",
-   "points": [
-    "mL × drop factor ÷ minutes = drops per minute",
-    "Change hours to minutes first",
-    "Round to a whole drop"
+   "title": "10 gtt/mL",
+   "kind": "action"
+  },
+  {
+   "title": "15 gtt/mL",
+   "kind": "test"
+  },
+  {
+   "title": "20 gtt/mL",
+   "kind": "concept"
+  },
+  {
+   "title": "60 gtt/mL",
+   "kind": "teach"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Name",
+   "cells": [
+    "Macrodrip; usual for blood",
+    "Macrodrip",
+    "Macrodrip",
+    "Microdrip"
    ]
   },
   {
-   "title": "Drop factors",
-   "link": "read the tubing",
-   "kind": "concept",
-   "points": [
-    "Macrodrip: 10, 15, or 20 drops per mL",
-    "Microdrip: 60 drops per mL",
-    "Blood tubing: usually 10 drops per mL"
+   "label": "Best for",
+   "cells": [
+    "Fast adult fluids, blood",
+    "Routine adult fluids",
+    "Routine fluids, piggybacks",
+    "Slow rates, children, small volumes"
    ]
   },
   {
-   "title": "Rate already ordered",
-   "link": "use 60 minutes",
-   "kind": "action",
-   "points": [
-    "Use the hourly mL and 60 minutes",
-    "Ignore the bag size",
-    "Microdrip: drops per minute equals mL/hr"
+   "label": "Shortcut from mL/hr",
+   "cells": [
+    "Divide by 6",
+    "Divide by 4",
+    "Divide by 3",
+    "Same number"
    ]
   },
   {
-   "title": "Shortcut constants",
-   "link": "divide mL/hr by",
-   "kind": "concept",
-   "points": [
-    "60 ÷ drop factor = constant",
-    "10 gives 6; 15 gives 4",
-    "20 gives 3; 60 gives 1",
-    "Not for 20- or 30-minute piggybacks"
-   ]
-  },
-  {
-   "title": "Count at the bedside",
-   "link": "check by",
-   "kind": "test",
-   "points": [
-    "Count 15 seconds, then multiply by 4",
-    "Drops per minute × 60 ÷ drop factor = mL/hr",
-    "Recheck when the client moves"
-   ]
-  },
-  {
-   "title": "When it is unsafe",
-   "link": "watch for",
-   "kind": "danger",
-   "points": [
-    "Too fast: slow it, assess for fluid overload",
-    "Stopped: check kinks, clamp, and site",
-    "High-alert drugs belong on a pump"
+   "label": "At 125 mL/hr",
+   "cells": [
+    "21 gtt/min",
+    "31 gtt/min",
+    "42 gtt/min",
+    "125 gtt/min, hard to count"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Full formula: mL × drop factor ÷ minutes.",
+  "Turn hours into minutes first: 8 hours is 480.",
+  "Round to a whole drop."
+ ],
+ "tell": "Given a volume and time, use the full formula. Given mL/hr, use the shortcut and ignore the bag size. Piggybacks use their own minutes.",
+ "cues": [
   {
-   "from": 1,
-   "to": 0,
-   "label": "The tubing sets a number in the formula"
+   "see": "100 mL over 30 min, 20 gtt/mL",
+   "do": "100 × 20 ÷ 30 = 67 gtt/min"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "The shortcut needs an hourly rate"
+   "see": "Need to check a running drip",
+   "do": "Count 15 seconds, times 4"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "A fast count means slow it and assess"
+   "see": "Client just moved or changed position",
+   "do": "Recount the drops"
   }
  ],
- "nclex": "Find volume, minutes, and drop factor. Answer in whole drops. If the question says pump, answer in mL/hr instead."
+ "nclex": "Gravity answers are whole drops per minute; pump answers are mL/hr. High-risk drugs belong on a pump.",
+ "hook": "“60 ÷ drop factor”: 10 gives 6, 15 gives 4, 20 gives 3, 60 gives 1."
 }

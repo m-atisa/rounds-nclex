@@ -1,87 +1,82 @@
 {
- "center": "Changes in breathing patterns",
- "note": "Rate, depth, and rhythm are clues that point to the cause of a breathing problem.",
- "branches": [
+ "layout": "compare",
+ "center": "Name that breathing pattern",
+ "note": "Decide whether the breathing is helping the client or harming the client, then treat the cause.",
+ "columns": [
   {
-   "title": "Three questions to ask",
-   "link": "is sorted by",
-   "kind": "concept",
-   "points": [
-    "Gas exchange: can oxygen cross? COPD keeps carbon dioxide in",
-    "Airway: is it open? Mucus, swelling, or an object blocks it",
-    "Pattern: are rate, depth, and rhythm normal?"
+   "title": "Kussmaul",
+   "kind": "med"
+  },
+  {
+   "title": "Cheyne-Stokes",
+   "kind": "concept"
+  },
+  {
+   "title": "Biot",
+   "kind": "danger"
+  },
+  {
+   "title": "Hypoventilation",
+   "kind": "cause"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Looks like",
+   "cells": [
+    "Deep, fast, and regular",
+    "Grows deeper, fades, pauses, repeats",
+    "Shallow breaths with random pauses",
+    "Slow or shallow; under 10 is bradypnea"
    ]
   },
   {
-   "title": "Fast or slow breathing",
-   "link": "includes",
-   "kind": "sign",
-   "points": [
-    "Fast is over 20; slow is under 10 (course number)",
-    "Fast and deep blows off CO₂: tingling, alkalosis",
-    "Slow or shallow keeps CO₂: drowsy, headache, acidosis",
-    "Fast breathing is low oxygen until ruled out"
+   "label": "Think of",
+   "cells": [
+    "Metabolic acidosis, such as diabetic ketoacidosis",
+    "Heart failure, brain pressure, overdose",
+    "Brain injury or other brain disorder",
+    "Opioids, sedatives, fatigue"
    ]
   },
   {
-   "title": "Named patterns",
-   "link": "includes",
-   "kind": "sign",
-   "points": [
-    "Kussmaul: deep, fast, regular; metabolic acidosis; do not slow it",
-    "Cheyne-Stokes: rise, fall, pause; heart failure, brain pressure, overdose",
-    "Biot: shallow with random pauses; brain disorder"
+   "label": "Carbon dioxide",
+   "cells": [
+    "Blown off on purpose",
+    "Swings with the cycle",
+    "May rise during pauses",
+    "Builds up: drowsy, headache, acidosis"
    ]
   },
   {
-   "title": "Independent nursing actions",
-   "link": "is helped by",
-   "kind": "action",
-   "points": [
-    "Sit upright or lean forward over a table",
-    "Purse lips: in for 2, out slowly for 4",
-    "Treat pain first, then deep breathe and splint",
-    "Changing oxygen flow needs an order or protocol"
-   ]
-  },
-  {
-   "title": "Lying flat",
-   "link": "gets worse when",
-   "kind": "teach",
-   "points": [
-    "Orthopnea: hard to breathe flat, eases sitting up",
-    "Count pillows; more pillows means worse, report it",
-    "Sit the client up before calling or listening"
-   ]
-  },
-  {
-   "title": "Act now",
-   "link": "is an emergency with",
-   "kind": "danger",
-   "points": [
-    "Opioid, rate under 10, hard to wake: rouse, support airway",
-    "New pattern plus falling alertness after brain injury: call now",
-    "Sooty sputum and singed nose hair: airway may swell shut",
-    "Never bind broken ribs or use a paper bag"
+   "label": "Nurse does",
+   "cells": [
+    "Do not slow it; treat the acidosis",
+    "Document it; check alertness",
+    "Call the provider now",
+    "Rouse, support airway, oxygen, naloxone per order"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Count rate, depth, and rhythm; check alertness every time",
+  "A new pattern with falling alertness is urgent"
+ ],
+ "tell": "Kussmaul and panic are both fast and deep. Fruity breath and high glucose mean Kussmaul; tingling lips and fear suggest panic.",
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "pain and mucus collapse alveoli; deep breaths reopen them"
+   "see": "Needs more pillows to breathe at night",
+   "do": "Orthopnea is worse; sit up, assess, report"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "slow breathing after opioids can become no breathing"
+   "see": "COPD, breathless, SpO₂ 90% on target",
+   "do": "Sit up, pace care, pursed lips; leave oxygen alone"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "a new Biot or Cheyne-Stokes pattern warns of brain pressure"
+   "see": "Broken ribs and shallow breaths",
+   "do": "Treat pain, then deep breathe; never bind"
   }
  ],
- "nclex": "Ask whether the breathing helps or harms the client. Treat the cause of helpful breathing; rouse and support the airway when breathing is too slow."
+ "nclex": "Sleep apnea plus an opioid: check breathing rate and sedation before every dose.",
+ "hook": "Kussmaul: Klears acid. Cheyne-Stokes: a wave, then calm. Biot: broken rhythm."
 }

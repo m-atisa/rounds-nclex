@@ -1,90 +1,73 @@
 {
- "center": "Mobility disorders and immobility",
- "note": "Two dangers: the injury itself, and lying still.",
- "branches": [
+ "layout": "pathway",
+ "center": "What lying still does",
+ "note": "Immobility harms every system. Movement is the treatment, and it starts early.",
+ "causes": [
+  "Fracture, cast, or surgery",
+  "Stroke, spinal cord injury",
+  "Multiple sclerosis or Parkinson disease",
+  "Severe pain or arthritis",
+  "Long bed rest order"
+ ],
+ "chain": [
+  "Muscles stop pumping; blood pools in the legs",
+  "Lungs do not fully expand; mucus sits",
+  "Bowel and bladder slow down",
+  "Pressure cuts off blood to skin",
+  "Muscles shrink, joints tighten, bones lose calcium"
+ ],
+ "early": [
+  "Dizzy on first standing",
+  "Red skin over a bone",
+  "Crackles, weak cough",
+  "No stool, hard belly"
+ ],
+ "late": [
+  "One calf swollen, warm, painful",
+  "Sudden breathlessness or chest pain",
+  "No bowel sounds",
+  "Joints that will not straighten"
+ ],
+ "actions": [
   {
-   "title": "What goes wrong",
-   "link": "starts in",
-   "kind": "cause",
-   "points": [
-    "Bone: fracture; hip is short, turned out",
-    "Disk: pain spreads along the nerve",
-    "Nerves: MS, Parkinson disease, cord injury",
-    "Joint: OA wear; gout red, hot toe"
-   ]
+   "do": "Turn at least every 2 hours; float heels",
+   "why": "Relieves pressure and moves mucus."
   },
   {
-   "title": "Injury emergencies",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Pain out of proportion: compartment syndrome",
-    "Low oxygen, confusion, petechiae: fat embolism",
-    "New bladder loss, groin numbness: cauda equina",
-    "Neck injury: watch breathing first"
-   ]
+   "do": "Cough, deep breathe, use the spirometer",
+   "why": "Keeps the alveoli open."
   },
   {
-   "title": "Hazards of lying still",
-   "link": "leads to",
-   "kind": "sign",
-   "points": [
-    "One swollen, warm calf: possible clot",
-    "Crackles, fever: atelectasis or pneumonia",
-    "No bowel sounds, distension: ileus",
-    "Red skin over bone; tight joints"
-   ]
+   "do": "Leg exercises, fluids, compression devices as ordered",
+   "why": "Keeps blood moving and prevents clots."
   },
   {
-   "title": "Prevent and move",
-   "link": "is prevented by",
-   "kind": "action",
-   "points": [
-    "Turn every 2 hours; cough, breathe, spirometer",
-    "Leg exercises, fluids, early walking",
-    "Support feet; ROM to every joint",
-    "Dangle before the first walk"
-   ]
+   "do": "Range of motion; support the feet",
+   "why": "Prevents tight joints and footdrop."
   },
   {
-   "title": "Treat each problem",
-   "link": "is treated by",
-   "kind": "med",
-   "points": [
-    "Sprain: protect, compress, elevate, then load",
-    "OA: weight loss, gentle exercise",
-    "Parkinson disease: levodopa on time",
-    "MS: rest periods, avoid heat"
-   ]
-  },
-  {
-   "title": "After amputation",
-   "link": "also includes",
-   "kind": "teach",
-   "points": [
-    "Bright red bleeding: press and call",
-    "No pillow under thigh or knee",
-    "Prone for short periods, if ordered",
-    "Phantom pain is real; treat it"
-   ]
+   "do": "Sit at bedside, then walk early",
+   "why": "BP adjusts, so the client does not faint."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "pain and weakness keep clients in bed"
+   "see": "Swollen, warm calf",
+   "do": "Keep in bed; never massage; report"
   },
   {
-   "from": 3,
-   "to": 2,
-   "label": "movement prevents almost every hazard"
+   "see": "Cast pain not relieved by opioids",
+   "do": "Keep limb at heart level; call now"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "treat the emergency before routine movement"
+   "see": "Long-bone fracture: confused, low oxygen, tiny spots",
+   "do": "Fat embolism: head up, oxygen, rapid response"
+  },
+  {
+   "see": "Spinal injury T6 or above: pounding headache",
+   "do": "Sit up first, then check the bladder"
   }
  ],
- "nclex": "Autonomic dysreflexia (T6 or above): sit the client up first, then check the bladder."
+ "nclex": "New breathing trouble after a neck injury, or new bladder loss with back pain, is an emergency.",
+ "hook": "Move it or lose it: muscle, bone, skin, lungs, bowel, and blood flow."
 }

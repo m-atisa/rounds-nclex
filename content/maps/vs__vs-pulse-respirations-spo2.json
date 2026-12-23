@@ -1,90 +1,89 @@
 {
-  "center": "Pulse, breathing, and oxygen level",
-  "note": "Judge every number against age, baseline, and how the client looks.",
-  "branches": [
+ "layout": "tree",
+ "center": "Pulse, breathing, and oxygen readings",
+ "note": "Count it right, compare it with age and baseline, and trust the client over the machine.",
+ "groups": [
+  {
+   "title": "Pulse",
+   "kind": "action",
+   "link": "60 to 100",
+   "children": [
     {
-      "title": "Count it right",
-      "link": "starts with",
-      "kind": "action",
-      "points": [
-        "Regular radial pulse: 30 seconds, then double",
-        "Irregular, infant, or heart drug: apical, 60 seconds",
-        "Apical: 5th rib space, left mid-collarbone line",
-        "Count breaths while still holding the wrist"
-      ]
+     "title": "Regular radial",
+     "points": [
+      "30 seconds, times 2"
+     ]
     },
     {
-      "title": "Normal ranges",
-      "link": "is compared with",
-      "kind": "concept",
-      "points": [
-        "Adult pulse: 60 to 100, at any age",
-        "Infant pulse: 100 to 170",
-        "Adult breaths: 12 to 20 per minute",
-        "Common normal SpO₂: 95 to 100%"
-      ]
+     "title": "Apical, full 60 seconds",
+     "points": [
+      "Irregular pulse, infants, before digoxin",
+      "5th rib space, left midclavicular line"
+     ]
     },
     {
-      "title": "More than the rate",
-      "link": "is judged by",
-      "kind": "sign",
-      "points": [
-        "Rhythm: even or uneven beats",
-        "Bounding: fluid overload, fever, exercise",
-        "Weak and thready: blood loss or shock",
-        "Weak on one side: local blood flow problem"
-      ]
-    },
-    {
-      "title": "What changes the rate",
-      "link": "changes with",
-      "kind": "cause",
-      "points": [
-        "Fever, pain, fear, and bleeding: faster",
-        "Opioids and alcohol: slower breathing",
-        "Digoxin and beta blockers: slower pulse",
-        "Low hemoglobin: faster breathing and pulse"
-      ]
-    },
-    {
-      "title": "Trust the SpO₂?",
-      "link": "is checked with",
-      "kind": "test",
-      "points": [
-        "Its pulse rate must match the client’s",
-        "Cold fingers, polish, movement: bad signal",
-        "Darker skin or carbon monoxide: falsely high",
-        "Assess the client before the probe"
-      ]
-    },
-    {
-      "title": "Act now",
-      "link": "is an emergency with",
-      "kind": "danger",
-      "points": [
-        "New absent pulse; pale, cold, painful limb",
-        "Slow breathing and hard to wake",
-        "Rising, weak pulse after surgery",
-        "Never put heat on a poorly perfused limb"
-      ]
+     "title": "Quality",
+     "points": [
+      "Fast and thready: think blood loss"
+     ]
     }
-  ],
-  "links": [
+   ]
+  },
+  {
+   "title": "Breathing",
+   "kind": "med",
+   "link": "12 to 20",
+   "children": [
     {
-      "from": 3,
-      "to": 2,
-      "label": "Bleeding makes the pulse fast and weak"
+     "title": "How to count",
+     "points": [
+      "Keep holding the wrist; do not announce it",
+      "Irregular or infant: full 60 seconds"
+     ]
     },
     {
-      "from": 4,
-      "to": 5,
-      "label": "Low SpO₂ plus confusion needs oxygen and help"
-    },
-    {
-      "from": 0,
-      "to": 4,
-      "label": "Your own count checks the machine"
+     "title": "Too slow",
+     "points": [
+      "Opioid danger: check how easily they wake"
+     ]
     }
-  ],
-  "nclex": "Check an odd number yourself with the best method. If the client looks sick, act first and do not wait for a better reading."
+   ]
+  },
+  {
+   "title": "Oxygen reading",
+   "kind": "test",
+   "link": "95 to 100%",
+   "children": [
+    {
+     "title": "False or weak reading",
+     "points": [
+      "Cold hand, polish, shivering, cuff on same arm",
+      "Pulse on the screen must match the client"
+     ]
+    },
+    {
+     "title": "Normal but misleading",
+     "points": [
+      "Anemia or carbon monoxide"
+     ]
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "see": "Apical 108, radial 88",
+   "do": "Pulse deficit of 20; chart and notify"
+  },
+  {
+   "see": "Hard to wake after an opioid",
+   "do": "Support breathing, naloxone, call for help"
+  },
+  {
+   "see": "Fast, weak pulse and a bleeding wound",
+   "do": "Press on the wound first"
+  }
+ ],
+ "nclex": "If the number does not fit the client, assess the client first, then check the equipment. Never treat only the screen.",
+ "hook": "Regular? Half a minute. Not regular? The whole minute."
 }

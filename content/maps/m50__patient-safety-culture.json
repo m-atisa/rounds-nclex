@@ -1,90 +1,81 @@
 {
- "center": "Safety culture: protect, report, fix the system",
- "note": "Client first, facts second, blame never.",
- "branches": [
+ "layout": "flow",
+ "center": "After an error: what comes next",
+ "note": "Client first, facts second, blame never. Then fix the system.",
+ "nclex": "After an error, stop the harm and assess before any call or form. Classify the behavior by choice, not by outcome.",
+ "hook": "Slip: console. Shortcut: coach. Reckless: discipline.",
+ "cues": [
   {
-   "title": "Name the event",
-   "link": "is judged by",
-   "kind": "test",
-   "points": [
-    "Near miss: caught before the client; report it",
-    "Sentinel: death, permanent or severe harm",
-    "Medication error: preventable, maybe no harm",
-    "Adverse drug event: harm, maybe no error"
-   ]
+   "see": "Chills and back pain during a transfusion",
+   "do": "Stop blood; normal saline through new tubing"
   },
   {
-   "title": "Why it happened",
-   "link": "comes from",
-   "kind": "cause",
-   "points": [
-    "Root cause review asks why the system failed",
-    "Special cause: sudden change; common: steady noise",
-    "FMEA: how could this fail, before use",
-    "Breach: nurse departs from standard"
-   ]
+   "see": "Wrong dose caught before the client got it",
+   "do": "Near miss: still report it"
   },
   {
-   "title": "Just Culture",
-   "link": "is judged by",
-   "kind": "concept",
-   "points": [
-    "Slip: console and fix the system",
-    "Shortcut: coach and remove the reason",
-    "Reckless: discipline, remove from care",
-    "Judge the choice, not the harm"
-   ]
+   "see": "Coworker slurring words, smells of alcohol",
+   "do": "Remove from care, call supervisor now"
   },
   {
-   "title": "After an error",
-   "link": "is handled by",
-   "kind": "action",
-   "points": [
-    "Still running? Stop it",
-    "Assess the client, then notify provider",
-    "Chart facts only",
-    "Incident report: never in the chart"
-   ]
-  },
+   "see": "Client says, “That pill looks different”",
+   "do": "Hold it, check order and pharmacy record"
+  }
+ ],
+ "steps": [
   {
-   "title": "Stronger systems",
-   "link": "protects by",
-   "kind": "teach",
-   "points": [
-    "Strong: hard limits, one strength, automation",
-    "Weak: reminders, memos, training alone",
-    "Scan every time; read tall-man names",
-    "More RN hours, fewer missed declines"
-   ]
-  },
-  {
-   "title": "Act now",
-   "link": "can become",
+   "title": "Stop the harm",
    "kind": "danger",
    "points": [
-    "Impaired nurse: relieve, call supervisor",
-    "Question sedatives in older adults who fall",
-    "Exit-seeking and broken alarm: stay with them",
-    "Beyond your skill: speak up, ask for help"
+    "Drug or blood still running: stop it",
+    "Client on floor: check injury before moving"
+   ],
+   "next": "then look"
+  },
+  {
+   "title": "Assess the client",
+   "kind": "test",
+   "points": [
+    "Vital signs and the drug’s effects",
+    "Unstable: call rapid response"
+   ],
+   "next": "then tell"
+  },
+  {
+   "title": "Notify",
+   "kind": "action",
+   "points": [
+    "Provider and charge nurse; follow new orders",
+    "Tell the client honestly, per policy"
+   ],
+   "next": "then write"
+  },
+  {
+   "title": "Chart and report",
+   "kind": "concept",
+   "points": [
+    "Chart facts, care given, who you told",
+    "Incident report is separate; never mention in chart"
+   ],
+   "next": "then name it"
+  },
+  {
+   "title": "Name the event",
+   "kind": "sign",
+   "points": [
+    "Near miss: caught before the client",
+    "Sentinel: death, permanent harm, or severe harm"
+   ],
+   "next": "then ask why"
+  },
+  {
+   "title": "Fix the system",
+   "kind": "teach",
+   "points": [
+    "Root cause review: why did the system fail?",
+    "Strong fix: hard limits. Weak: reminders",
+    "Before new equipment: FMEA finds weak spots"
    ]
   }
- ],
- "links": [
-  {
-   "from": 0,
-   "to": 3,
-   "label": "Every event starts with the client"
-  },
-  {
-   "from": 1,
-   "to": 4,
-   "label": "Real causes need strong system fixes"
-  },
-  {
-   "from": 2,
-   "to": 5,
-   "label": "Reckless acts mean remove the risk now"
-  }
- ],
- "nclex": "After an error, stop the harm and assess before any call or form. Classify the behavior by choice, not by outcome."
+ ]
 }

@@ -1,89 +1,87 @@
 {
- "center": "IV fluid tonicity and site safety",
- "note": "Each IV fluid moves water in one direction. Check that the direction is safe for this client.",
- "branches": [
+ "layout": "compare",
+ "center": "Which way will water move?",
+ "note": "Water moves toward the side with more particles. That decides who the fluid helps and harms.",
+ "columns": [
   {
-   "title": "Isotonic fluid",
-   "link": "stays in vessels as",
-   "kind": "concept",
-   "points": [
-    "0.9% saline and lactated Ringer’s",
-    "For vomiting, diarrhea, bleeding, or shock",
-    "Watch for overload: crackles, swollen neck veins",
-    "Working: BP and urine output rise"
+   "title": "Isotonic",
+   "kind": "action"
+  },
+  {
+   "title": "Hypotonic",
+   "kind": "concept"
+  },
+  {
+   "title": "Hypertonic",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Cells",
+   "cells": [
+    "Stay the same; fluid stays outside cells",
+    "Swell; water moves in",
+    "Shrink; water moves out"
    ]
   },
   {
-   "title": "Hypotonic fluid",
-   "link": "swells cells as",
-   "kind": "concept",
-   "points": [
+   "label": "Examples",
+   "cells": [
+    "0.9% saline, lactated Ringer’s",
     "0.45% saline; D5W once the sugar is used",
-    "For high sodium in a stable client",
-    "Lower sodium slowly, about 10 mEq/L a day",
-    "Headache or confusion: stop and report"
+    "3% saline"
    ]
   },
   {
-   "title": "Hypertonic saline",
-   "link": "shrinks cells as",
-   "kind": "med",
-   "points": [
-    "3% saline for seizures or coma from low sodium",
-    "Always on a pump, with frequent sodium checks",
-    "Raise sodium only 8 to 10 mEq/L a day",
-    "Crackles or dyspnea: stop, sit up, call"
+   "label": "Use for",
+   "cells": [
+    "Vomiting, bleeding, shock, low volume",
+    "High sodium in a stable client",
+    "Severe low sodium with seizure or coma; brain swelling"
    ]
   },
   {
-   "title": "Never give hypotonic to",
-   "link": "warns",
-   "kind": "danger",
-   "points": [
-    "Head injury, stroke, or brain surgery",
-    "Burns, liver disease with swollen belly, major trauma",
-    "Hold the bag and clarify the order"
+   "label": "Never or careful",
+   "cells": [
+    "Careful: heart or kidney failure",
+    "Never: brain injury, stroke, burns, liver disease with ascites",
+    "High alert: pump, monitored unit, frequent sodium checks"
    ]
   },
   {
-   "title": "Check the IV site",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "Cool, pale, puffy: fluid leaked into tissue",
-    "Red, warm, cord: inflamed vein",
-    "Both: stop, remove, restart in the other arm",
-    "Spike touched something: get a new set"
-   ]
-  },
-  {
-   "title": "Drip sets and pumps",
-   "link": "is delivered by",
-   "kind": "action",
-   "points": [
-    "Small drops, 60 per mL: children, heart, kidney clients",
-    "Drops/min = mL/hr × drops per mL ÷ 60",
-    "Wrong rate: fix it first, then assess",
-    "Continuous tubing: change every 4 to 7 days"
+   "label": "Stop and report",
+   "cells": [
+    "Crackles, swollen neck veins",
+    "New headache, confusion, or falling BP",
+    "Crackles, confusion, or sodium rising too fast"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Correct sodium slowly in either direction; the brain is at risk",
+  "Cool, pale, puffy site: infiltration. Red, warm, cord: phlebitis",
+  "Stop the infusion for both; restart in the other arm"
+ ],
+ "tell": "For a dextrose bag, cross out the sugar. D5W acts like plain water, and D5 0.45% saline acts like 0.45% saline.",
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Swollen brain cells raise pressure inside the skull"
+   "see": "0.45% saline ordered after brain surgery",
+   "do": "Hold the bag; clarify the order"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Strong fluid that leaks can damage tissue"
+   "see": "Sodium 152 and BP 78/40",
+   "do": "Isotonic first; fix the pressure"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Older adults and weak hearts need exact rates"
+   "see": "Sodium 116 with a seizure",
+   "do": "Protect the airway; expect 3% saline"
+  },
+  {
+   "see": "Microdrip set, 50 mL/hr ordered",
+   "do": "Run 50 drops a minute"
   }
  ],
- "nclex": "Before hanging any bag ask: which way will water move, and can this client’s brain, heart, and vessels handle it?"
+ "nclex": "Before you hang any bag, ask: which way will water move, and can this client’s brain, heart, and vessels handle it?",
+ "hook": "HypO makes cells swell like an O. HypeR makes cells shRink."
 }

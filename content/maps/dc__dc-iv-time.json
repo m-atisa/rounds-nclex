@@ -1,84 +1,95 @@
 {
- "center": "Infusion time and volume",
- "note": "Volume ÷ rate gives hours. Then turn hours into a clock time.",
- "branches": [
+ "layout": "tree",
+ "center": "What is the time question asking?",
+ "note": "Four questions, one relationship: volume = rate × time.",
+ "groups": [
   {
-   "title": "How long it runs",
-   "link": "divide for",
+   "title": "How long will it run?",
    "kind": "concept",
-   "points": [
-    "mL ÷ mL/hr = hours",
-    "Do not use the drop factor on a pump",
-    "1,000 mL at 125 mL/hr = 8 hours"
+   "link": "mL ÷ rate",
+   "children": [
+    {
+     "title": "Example",
+     "points": [
+      "1,000 mL ÷ 80 = 12.5 hours",
+      "0.5 × 60 = 30 minutes",
+      "Answer: 12 hours 30 minutes"
+     ]
+    }
    ]
   },
   {
-   "title": "Decimals to minutes",
-   "link": "convert",
-   "kind": "action",
-   "points": [
-    "Multiply only the decimal part by 60",
-    "0.25 hour = 15 minutes, not 25",
-    "Do not round until the end"
-   ]
-  },
-  {
-   "title": "Clock time it ends",
-   "link": "add to start",
-   "kind": "action",
-   "points": [
-    "Add hours to hours, minutes to minutes",
-    "60 minutes carry into 1 hour",
-    "Past 2400: subtract 2400, next day"
-   ]
-  },
-  {
-   "title": "Volume over time",
-   "link": "multiply for",
-   "kind": "concept",
-   "points": [
-    "mL/hr × hours = total mL",
-    "125 mL/hr for 24 hours = 3,000 mL",
-    "Add piggybacks to the intake total"
-   ]
-  },
-  {
-   "title": "What is left",
-   "link": "check at handoff",
+   "title": "When will it end?",
    "kind": "test",
-   "points": [
-    "Infused = rate × elapsed hours",
-    "Remaining = bag total − infused",
-    "Compare the math with the bag and pump"
+   "link": "start + time",
+   "children": [
+    {
+     "title": "Example",
+     "points": [
+      "Start 2200, run 8 hours: 3000",
+      "3000 minus 2400 = 0600",
+      "It ends the next day"
+     ]
+    }
    ]
   },
   {
-   "title": "Bag does not match",
-   "link": "act on",
-   "kind": "danger",
-   "points": [
-    "More left than expected: IV is behind",
-    "Less left than expected: fluid overload risk",
-    "Assess the client before changing the rate"
+   "title": "How much went in?",
+   "kind": "action",
+   "link": "rate × hours",
+   "children": [
+    {
+     "title": "Example",
+     "points": [
+      "125 mL/hr × 3 hours = 375 mL",
+      "Chart 375, not the full bag"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How much is left?",
+   "kind": "sign",
+   "link": "total minus infused",
+   "children": [
+    {
+     "title": "Example",
+     "points": [
+      "1,000 minus 375 = 625 mL",
+      "625 ÷ 125 = 5 hours left"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Only given drops?",
+   "kind": "teach",
+   "link": "change to mL/hr",
+   "children": [
+    {
+     "title": "Example",
+     "points": [
+      "25 gtt/min × 60 ÷ 15 = 100 mL/hr",
+      "Now use mL ÷ rate"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "A clock needs minutes, not decimals"
+   "see": "Answer reads 8.25 hours",
+   "do": "Write 8 hours 15 minutes"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Add real hours and minutes to the start"
+   "see": "1850 plus 2 hours 30 minutes",
+   "do": "Carry 60 minutes: 2120"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "The math shows the IV is off schedule"
+   "see": "Pump question gives a drop factor",
+   "do": "Ignore it; use mL/hr"
   }
  ],
- "nclex": "Find the hours, convert the decimal to minutes, add to the start time, and watch for midnight. Type four digits."
+ "nclex": "Turn decimal hours into minutes only at the very end. Then ask if the end time crosses midnight.",
+ "hook": "“Point two-five is a quarter hour: 15, not 25.”"
 }

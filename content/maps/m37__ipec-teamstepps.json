@@ -1,90 +1,69 @@
 {
- "center": "IPEC skills and TeamSTEPPS tools",
- "note": "Match the tool to the message, then make sure it was heard.",
- "branches": [
+ "layout": "ladder",
+ "center": "Speak up until the client is safe",
+ "note": "Start with a clear message. If nobody acts, get stronger and go one level higher.",
+ "axis": "Concern ignored, voice gets stronger",
+ "levels": [
   {
-   "title": "Four IPEC competencies",
-   "link": "rests on",
-   "kind": "concept",
-   "points": [
-    "Values and ethics: respect everyone equally",
-    "Roles: ask the right expert",
-    "Communication: clear, two-way",
-    "Teamwork: team goals first, client included"
-   ]
+   "title": "SBAR: ask clearly",
+   "signs": [
+    "Situation: who, what is happening now",
+    "Background: key history",
+    "Assessment, Recommendation: what I think, what I need"
+   ],
+   "do": "Assess first; end with an exact request and read back orders"
   },
   {
-   "title": "Team-centered talk",
-   "link": "sounds like",
-   "kind": "concept",
-   "points": [
-    "Use “we” and “What do you think?”",
-    "Share data, invite input",
-    "Status-based orders silence people",
-    "Pause so the family can speak"
-   ]
+   "title": "Challenge once, with data",
+   "signs": [
+    "“The potassium is 6.2, and this order adds potassium.”",
+    "Calm, specific, about the client"
+   ],
+   "do": "Hold the action while you wait for an answer"
   },
   {
-   "title": "SBAR call",
-   "link": "organizes a call with",
-   "kind": "test",
-   "points": [
-    "Assess the client before you call",
-    "Situation, Background, Assessment, Recommendation",
-    "“I think…” belongs in Assessment",
-    "Always end with a clear request"
-   ]
+   "title": "Challenge again with CUS",
+   "signs": [
+    "“I am Concerned. I am Uncomfortable.”",
+    "“This is a Safety issue.”"
+   ],
+   "do": "Require a reply; keep holding the unsafe action"
   },
   {
-   "title": "Say it so it is heard",
-   "link": "is confirmed by",
-   "kind": "action",
-   "points": [
-    "Call-out: whole team hears one value",
-    "Checkback: repeat, then sender confirms",
-    "Use for verbal orders and critical results",
-    "Name one person for each task"
-   ]
+   "title": "Go up the chain",
+   "signs": [
+    "Still dismissed or no answer",
+    "Go one level up, not straight to regulators"
+   ],
+   "do": "Call charge nurse or supervisor; monitor; document facts"
   },
   {
-   "title": "Safe handoff",
-   "link": "passes safely with",
-   "kind": "teach",
-   "points": [
-    "I PASS THE BATON keeps the order",
-    "Safety: labs, allergies, falls, isolation",
-    "Ownership: who does each pending task",
-    "Check drips together at the bedside"
-   ]
-  },
-  {
-   "title": "Concern ignored",
-   "link": "breaks down when",
-   "kind": "danger",
-   "points": [
-    "CUS: concerned, uncomfortable, safety issue",
-    "Say it twice, then charge nurse",
-    "Hold the unsafe action",
-    "Getting worse: call rapid response now"
-   ]
+   "title": "Client getting worse now",
+   "signs": [
+    "Meets team criteria, or you are worried",
+    "Skip the lower steps"
+   ],
+   "do": "Call rapid response at once; no permission needed"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "respect makes people willing to speak up"
+   "see": "Leader shouts “BP 70/40” to the room",
+   "do": "Call-out: whole team hears it at once"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "if the call is dismissed, use CUS"
+   "see": "You repeat the order back",
+   "do": "Checkback: wait for “That is correct”"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "repeat key items during handoff too"
+   "see": "Critical lab, no owner at handoff",
+   "do": "Act on it first; call the provider"
+  },
+  {
+   "see": "Client says, “That pill looks different”",
+   "do": "Stop; recheck order, drug, and identifiers"
   }
  ],
- "nclex": "Never proceed, stay silent, or only document when a client is unsafe. Go up one level."
+ "nclex": "Never proceed, stay silent, or only chart when a client is unsafe. “Provider notified” does not end your duty.",
+ "hook": "CUS: I am Concerned, I am Uncomfortable, this is a Safety issue."
 }

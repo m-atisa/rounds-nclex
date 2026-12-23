@@ -1,90 +1,80 @@
 {
- "center": "Hearing loss: find where it breaks",
- "note": "Fix hearing first, then judge what the client understands.",
- "branches": [
+ "layout": "compare",
+ "center": "Two kinds of hearing loss",
+ "note": "Either sound cannot get through, or the nerve cannot carry it.",
+ "columns": [
   {
-   "title": "Conductive loss",
-   "link": "can be",
-   "kind": "concept",
-   "points": [
-    "Outer or middle ear: wax, fluid, torn eardrum",
-    "Softer sound, clear once loud enough",
-    "Weber to bad ear; bone beats air",
-    "Often fixable"
+   "title": "Conductive",
+   "kind": "med"
+  },
+  {
+   "title": "Sensorineural",
+   "kind": "cause"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Where it fails",
+   "cells": [
+    "Outer or middle ear: sound is blocked",
+    "Inner ear or cranial nerve VIII: signal is lost"
    ]
   },
   {
-   "title": "Sensorineural loss",
-   "link": "can be",
-   "kind": "concept",
-   "points": [
-    "Inner ear, CN VIII, or brain",
-    "High pitches go first; speech mumbled",
-    "Weber to good ear; air beats bone",
-    "Causes: aging, noise, ototoxic drugs"
+   "label": "Common causes",
+   "cells": [
+    "Earwax, fluid, infection, torn eardrum",
+    "Aging, loud noise, ear-toxic drugs"
    ]
   },
   {
-   "title": "Ototoxic drugs",
-   "link": "can come from",
-   "kind": "med",
-   "points": [
-    "Aminoglycosides, loop diuretics, salicylates, platinum chemotherapy",
-    "Report ringing, fullness, hearing change, vertigo",
-    "Hold the next dose and notify the prescriber",
-    "Acetaminophen is not ototoxic"
+   "label": "What the client says",
+   "cells": [
+    "“Everything sounds muffled.”",
+    "“I hear you, but I can’t make out the words.”"
    ]
   },
   {
-   "title": "Communicate",
-   "link": "is helped by",
-   "kind": "action",
-   "points": [
-    "Aids in, TV off, door closed",
-    "Face the client; lower pitch; never shout",
-    "Use teach-back, not a nod",
-    "ASL: qualified interpreter, not family"
+   "label": "Weber test",
+   "cells": [
+    "Louder in the bad ear",
+    "Louder in the good ear"
    ]
   },
   {
-   "title": "Hearing aids and surgery",
-   "link": "is treated with",
-   "kind": "teach",
-   "points": [
-    "Keep aids dry; brush wax; open battery door",
-    "Swallowed battery: emergency department now",
-    "After stapedectomy: no nose blowing or straining",
-    "Facial droop or severe vertigo: report"
+   "label": "Rinne test",
+   "cells": [
+    "Bone lasts as long as or longer than air",
+    "Air lasts longer than bone, both shortened"
    ]
   },
   {
-   "title": "Do not miss",
-   "link": "may signal",
-   "kind": "danger",
-   "points": [
-    "Sudden loss in one ear: seen today",
-    "Still confused with aids in: screen for delirium",
-    "Torn eardrum or tubes: never irrigate",
-    "Newborn: screen 1, diagnose 3, treat 6 months"
+   "label": "Can it be fixed?",
+   "cells": [
+    "Often: remove wax, treat infection, surgery",
+    "Usually permanent: hearing aids or cochlear implant"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Withdrawal, turning up the TV, wrong answers",
+  "Face the client, speak clearly in a normal tone, cut noise"
+ ],
+ "tell": "Weber goes to the bad ear in conductive loss, and to the good ear in sensorineural loss.",
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "Weber and Rinne tell the two apart"
+   "see": "New tinnitus on gentamicin or furosemide",
+   "do": "Hold the dose; notify the provider"
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "Drug damage to hair cells is often permanent"
+   "see": "Client nods but answers wrong",
+   "do": "Check hearing; use teach-back"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Fix hearing first, then look for delirium"
+   "see": "Sudden hearing loss in one ear",
+   "do": "Report today; it is urgent"
   }
  ],
- "nclex": "Aids in and noise down come before any orientation test. New ringing on gentamicin means hold the dose and call."
+ "nclex": "Do not shout. Get the client’s attention, face them, and confirm understanding.",
+ "hook": "Conductive = Can’t get in. Sensorineural = Signal is lost."
 }

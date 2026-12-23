@@ -1,90 +1,70 @@
 {
- "center": "Anaphylaxis: epinephrine first, fast",
- "note": "A whole-body allergic reaction that can kill within minutes.",
- "branches": [
+ "layout": "pathway",
+ "center": "Anaphylaxis: epinephrine first",
+ "note": "A whole-body allergic reaction can close the airway and empty the pressure in minutes.",
+ "nclex": "Remove the cause, then give epinephrine. Any answer that waits, stands the client up, or gives an antihistamine first is a trap.",
+ "hook": "Stop the trigger, stick the thigh. Hives are for looks; BP and breathing tell the truth.",
+ "cues": [
   {
-   "title": "What happens",
-   "link": "is caused by",
-   "kind": "cause",
-   "points": [
-    "First exposure: body makes IgE; no symptoms",
-    "Next exposure: mast cells release everything",
-    "Vessels widen and leak: BP falls, throat swells",
-    "Airways tighten: wheezing"
-   ]
+   "see": "BP low, client asks to walk to bathroom",
+   "do": "Keep flat with legs up; use bedpan"
   },
   {
-   "title": "Triggers",
-   "link": "is set off by",
-   "kind": "cause",
-   "points": [
-    "Foods: peanuts, shellfish, milk, eggs",
-    "Stings: bees, wasps, yellow jackets",
-    "Drugs: penicillins, NSAIDs, anesthetics",
-    "Latex; also check the same drug class"
-   ]
+   "see": "Still wheezing 5 minutes after first dose",
+   "do": "Repeat epinephrine; every 5 to 15 minutes"
   },
   {
-   "title": "Recognize it",
-   "link": "is spotted by",
-   "kind": "sign",
-   "points": [
-    "Two or more body systems, suddenly, after a trigger",
-    "Airway trouble or low BP alone is enough",
-    "Hoarse voice, tight throat, noisy breathing, wheezing",
-    "Hives may be absent"
-   ]
+   "see": "Used auto-injector at home, feels fine",
+   "do": "Call 911 anyway; signs can return hours later"
   },
   {
-   "title": "Act in order",
-   "link": "is treated by",
-   "kind": "action",
-   "points": [
-    "1. Stop the trigger; 2. call for help",
-    "3. Epinephrine IM, outer middle thigh",
-    "4. Low BP: flat, legs up. Breathing trouble: sit up",
-    "5. Oxygen, IV fluids, monitor; other drugs later"
-   ]
-  },
-  {
-   "title": "Is it working?",
-   "link": "is checked by",
-   "kind": "test",
-   "points": [
-    "Judge by BP and breathing, not hives",
-    "Still sick: repeat every 5 to 15 minutes",
-    "Can return hours later: observe 4 to 6 hours or more",
-    "Low BP: bedpan, never walk"
-   ]
-  },
-  {
-   "title": "Teach for home",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Avoid the trigger and read labels",
-    "Carry two auto-injectors on your body, not in a car",
-    "Use epinephrine first, then always call 911",
-    "Wear medical ID; see an allergist"
-   ]
+   "see": "Auto-injectors kept in the hot car",
+   "do": "Teach: carry both with you"
   }
  ],
- "links": [
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Do not wait for low BP or hives to act"
-  },
-  {
-   "from": 0,
-   "to": 4,
-   "label": "Leaky, wide vessels keep BP low until reversed"
-  },
-  {
-   "from": 1,
-   "to": 5,
-   "label": "Knowing the trigger is how the next one is prevented"
-  }
+ "causes": [
+  "Foods: peanuts, shellfish, milk, eggs",
+  "Stings: bees, wasps, yellow jackets",
+  "Drugs: penicillins, NSAIDs, anesthetics",
+  "Latex"
  ],
- "nclex": "Remove the cause, then give epinephrine. Any answer that waits, watches, stands the client up, or gives an antihistamine first is a trap."
+ "chain": [
+  "First contact: body makes IgE; no symptoms yet",
+  "Next contact: mast cells release everything at once",
+  "Vessels widen and leak: BP falls, throat swells",
+  "Airways tighten: wheezing and low oxygen"
+ ],
+ "early": [
+  "Sudden itching, hives, flushing",
+  "Tight throat, hoarse voice",
+  "Vomiting or cramps after a trigger",
+  "Skin may look normal"
+ ],
+ "late": [
+  "Noisy breathing on breathing in, drooling",
+  "Low BP, dizzy, confused",
+  "Falling oxygen"
+ ],
+ "actions": [
+  {
+   "do": "Stop the drug, food, or latex; call for help",
+   "why": "No trigger, less release"
+  },
+  {
+   "do": "Epinephrine IM, middle of outer thigh",
+   "why": "Raises BP and opens the airway"
+  },
+  {
+   "do": "Low BP: flat, legs up. Breathing trouble: sit",
+   "why": "Standing can stop the heart"
+  },
+  {
+   "do": "Oxygen, IV fluids, monitor; antihistamine later",
+   "why": "Refills leaky vessels; antihistamine only eases itch"
+  },
+  {
+   "do": "Watch 4 to 6 hours or longer",
+   "why": "A second wave can come without new contact"
+  }
+ ]
 }

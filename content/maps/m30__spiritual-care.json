@@ -1,89 +1,69 @@
 {
- "center": "Spiritual care and the nursing process",
- "note": "Explore first, then support, then refer. The client chooses.",
- "branches": [
+ "layout": "flow",
+ "center": "Giving spiritual care",
+ "note": "Same steps as all nursing care, starting with one good question.",
+ "steps": [
   {
-   "title": "Assess",
-   "link": "starts with",
+   "title": "Screen everyone",
    "kind": "sign",
    "points": [
-    "Screen every client on admission",
-    "HOPE, FICA, SPIRIT: spiritual history tools",
-    "Ask about diet, prayer, objects, refused care"
-   ]
+    "“What gives you strength when things are hard?”",
+    "Ask about diet, prayer times, objects, refused treatments."
+   ],
+   "next": "If distress appears"
   },
   {
-   "title": "Outcomes",
-   "link": "is planned with",
+   "title": "Explore",
+   "kind": "test",
+   "points": [
+    "“God is punishing me” is a distress cue.",
+    "Ask more before you offer a referral.",
+    "HOPE, FICA, SPIRIT guide a fuller history."
+   ],
+   "next": "Then set goals"
+  },
+  {
+   "title": "Set client goals",
    "kind": "concept",
    "points": [
-    "Write what the client will do or say",
-    "Prays, states hope, eats allowed foods",
-    "Staff tasks are not outcomes"
-   ]
+    "Client will state a sense of hope.",
+    "Client will pray at set times without interruption."
+   ],
+   "next": "Then support"
   },
   {
-   "title": "Presence and support",
-   "link": "is given through",
+   "title": "Support",
    "kind": "action",
    "points": [
-    "Sit, listen, and offer choices",
-    "Protect prayer time and religious items",
-    "No false reassurance or pushing beliefs"
-   ]
+    "Be present; allow silence; protect privacy.",
+    "Ask before calling the chaplain or their own leader.",
+    "Share your beliefs only if asked."
+   ],
+   "next": "Then recheck"
   },
   {
-   "title": "Resources",
-   "link": "is shared with",
+   "title": "Evaluate",
    "kind": "teach",
    "points": [
-    "Chaplain serves any faith or none",
-    "Faith community nurse helps after discharge",
-    "Get consent before contacting a faith group"
-   ]
-  },
-  {
-   "title": "Across the lifespan",
-   "link": "changes",
-   "kind": "concept",
-   "points": [
-    "Preschooler may think illness is punishment",
-    "Teen may question family faith",
-    "Older adult values lifelong routines"
-   ]
-  },
-  {
-   "title": "Safety and rights",
-   "link": "must protect",
-   "kind": "danger",
-   "points": [
-    "Hopeless words: screen for suicide",
-    "A capable client’s refusal still stands",
-    "Keep choices private from relatives"
+    "Compare their words and actions with the goal.",
+    "Still distressed? Change the plan."
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "Findings shape client goals"
+   "see": "Child thinks illness is punishment",
+   "do": "Say “You did not cause this”"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Listening shows who should be called"
+   "see": "Staff shaken after a child’s death",
+   "do": "Offer peer support or crisis team"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Listen for hopeless words and refused treatments"
-  },
-  {
-   "from": 4,
-   "to": 2,
-   "label": "Fit support to age"
+   "see": "Client asks for the chaplain",
+   "do": "Call right away"
   }
  ],
- "nclex": "Best response: explore the client’s meaning first. If hopeless, ask about suicide. If the client asks for clergy, call."
+ "nclex": "Explore feelings before you refer. If the client directly asks for a spiritual leader, make the call.",
+ "hook": "“Listen first, link second, preach never.”"
 }

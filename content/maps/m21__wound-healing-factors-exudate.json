@@ -1,89 +1,106 @@
 {
- "center": "What helps healing and what drainage means",
- "note": "Healing needs oxygen, food, and a clean wound. Drainage shows if it is on track.",
- "branches": [
+ "layout": "tree",
+ "center": "What helps, what slows, what drains",
+ "note": "Healing needs food, oxygen, and blood flow. Drainage shows if it is working.",
+ "groups": [
   {
-   "title": "Food that builds tissue",
-   "link": "is built from",
-   "kind": "concept",
-   "points": [
-    "Protein, plus enough calories to spare it",
-    "Vitamin C for collagen; vitamin A for new skin",
-    "Iron carries oxygen; zinc and copper help build",
-    "Fluids, unless a limit is ordered"
+   "title": "Helps healing",
+   "kind": "action",
+   "link": "feed it",
+   "children": [
+    {
+     "title": "Food",
+     "points": [
+      "More protein and calories; do not diet",
+      "Vitamins A and C, zinc, iron, fluids"
+     ]
+    },
+    {
+     "title": "Movement",
+     "points": [
+      "Brings blood to the wound"
+     ]
+    }
    ]
   },
   {
-   "title": "Habits and body size",
-   "link": "is changed by",
+   "title": "Slows healing",
    "kind": "cause",
-   "points": [
-    "Walking brings blood to the wound",
-    "Smoking and vaping narrow vessels",
-    "Low intake or weight loss: no building blocks",
-    "Obesity: poor blood supply, pull on the stitches"
+   "link": "starve it",
+   "children": [
+    {
+     "title": "Body",
+     "points": [
+      "High glucose, obesity, or poor nutrition"
+     ]
+    },
+    {
+     "title": "Nicotine",
+     "points": [
+      "Smoking and vaping both cut oxygen"
+     ]
+    },
+    {
+     "title": "Drugs",
+     "points": [
+      "Steroids, aspirin, chemotherapy"
+     ]
+    }
    ]
   },
   {
-   "title": "Medicines",
-   "link": "is slowed by",
-   "kind": "med",
-   "points": [
-    "Steroids block needed inflammation",
-    "Aspirin affects clotting and inflammation",
-    "Chemotherapy kills new cells",
-    "Long-term antibiotics: resistant infections"
+   "title": "Expected drainage",
+   "kind": "teach",
+   "link": "fades daily",
+   "children": [
+    {
+     "title": "Serosanguineous",
+     "points": [
+      "Pale pink, watery; new incisions"
+     ]
+    },
+    {
+     "title": "Serous",
+     "points": [
+      "Clear, straw-colored"
+     ]
+    }
    ]
   },
   {
-   "title": "High blood glucose",
-   "link": "is also slowed by",
-   "kind": "cause",
-   "points": [
-    "Weakens white cells",
-    "Harms blood vessels over time",
-    "Check, treat as ordered, report lasting highs"
-   ]
-  },
-  {
-   "title": "Read the drainage",
-   "link": "is tracked by",
-   "kind": "sign",
-   "points": [
-    "Clear and watery: serous",
-    "Red: bloody; pale pink: serosanguineous",
-    "Thick, cloudy, colored: pus",
-    "Normal course: red, pink, clear, and less"
-   ]
-  },
-  {
-   "title": "Report now",
-   "link": "needs help for",
+   "title": "Report drainage",
    "kind": "danger",
-   "points": [
-    "Bright red returns with a fast pulse: press, call",
-    "Pus, odor, or fever: infection",
-    "Weight loss with low albumin: nutrition consult",
-    "Ask about aspirin before surgery; do not just stop it"
+   "link": "call now",
+   "children": [
+    {
+     "title": "Sanguineous",
+     "points": [
+      "Bright red again: suspect bleeding"
+     ]
+    },
+    {
+     "title": "Purulent",
+     "points": [
+      "Thick, yellow-green, foul: infection"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 4,
-   "to": 5,
-   "label": "Drainage going backward is the warning"
+   "see": "Drainage turns bright red with a fast pulse",
+   "do": "Press, add gauze, call the surgeon"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "High glucose raises infection risk"
+   "see": "Client plans to vape instead of smoke",
+   "do": "Teach: nicotine still starves the wound"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "Poor intake leaves nothing to build with"
+   "see": "Glucose over 240 and a slow wound",
+   "do": "Report; glucose control is wound care"
   }
  ],
- "nclex": "For “greatest risk,” count stacked factors. High glucose, smoking, and poor intake together outrank one mild factor."
+ "nclex": "For “greatest risk,” pick the client with the most risk factors stacked together. Both very thin and obese clients heal slowly.",
+ "hook": "Red to pink to clear is progress. Backward or cloudy is trouble."
 }

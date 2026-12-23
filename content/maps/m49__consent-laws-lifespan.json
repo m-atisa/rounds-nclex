@@ -1,87 +1,54 @@
 {
- "center": "Consent and laws across the lifespan",
- "note": "Did the client understand, choose freely, and hear it from the right person?",
- "branches": [
+ "layout": "decide",
+ "center": "Can this consent go forward?",
+ "note": "Consent needs a person who can decide, clear information, and a free choice.",
+ "start": "A consent form needs a signature. Ask in this order:",
+ "checks": [
   {
-   "title": "Informed consent",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Reason, procedure, benefits, risks, alternatives",
-    "The provider explains and gets consent",
-    "Needs capacity and a free choice"
-   ]
+   "ask": "Is this a life-threatening emergency, and nobody can consent?",
+   "yes": "Treat now, unless the client already refused this treatment.",
+   "why": "Consent is presumed in an emergency. A known refusal still stands."
   },
   {
-   "title": "The nurse’s part",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Check sight, hearing, reading, and understanding",
-    "Use a medical interpreter, never family",
-    "Sign before sedatives; if unsure, call the provider",
-    "Client changes their mind: stop and notify"
-   ]
+   "ask": "Is the client sedated, confused, or unable to repeat it back?",
+   "yes": "Do not witness; tell the provider.",
+   "why": "The client needs capacity now. If lost, find the guardian or agent."
   },
   {
-   "title": "Who decides?",
-   "link": "asks who decides:",
-   "kind": "concept",
-   "points": [
-    "Adults are presumed able to decide",
-    "Court guardian: see the order in the chart",
-    "Agent steps in only when capacity is lost",
-    "Emergency care never overrides a known refusal"
-   ]
+   "ask": "Is the client under 18?",
+   "yes": "Get a parent, unless an exception applies.",
+   "why": "Exceptions: emergency, emancipated, court order, certain services, own child."
   },
   {
-   "title": "Minors",
-   "link": "has special rules for",
-   "kind": "teach",
-   "points": [
-    "A parent usually signs for anyone under 18",
-    "Exceptions: emergency, emancipated, court order, certain services",
-    "Teen parent consents for own child",
-    "Privacy has limits; never promise total secrecy"
-   ]
+   "ask": "Any unanswered question about risks, benefits, or other choices?",
+   "yes": "Call the provider back to explain.",
+   "why": "The provider informs and gets consent. The nurse only witnesses."
   },
   {
-   "title": "Abuse reports",
-   "link": "requires reports of",
-   "kind": "danger",
-   "points": [
-    "Suspicion is enough; do not wait for proof",
-    "Safety and treatment first, then report yourself",
-    "Bruise on a baby who cannot roll: red flag"
-   ]
-  },
-  {
-   "title": "Other nursing laws",
-   "link": "also covers",
-   "kind": "teach",
-   "points": [
-    "Controlled drugs: count, watch the waste, report gaps",
-    "Good Samaritan: unpaid, trained, stay until help arrives",
-    "Whistleblower: report inside first, in writing"
-   ]
+   "ask": "Is there a language barrier or family pressure?",
+   "yes": "Use a medical interpreter; talk with the client alone.",
+   "why": "Family may leave things out, and the choice must be free."
   }
  ],
- "links": [
+ "otherwise": "Witness the signature: right client, able to decide, understands, signs freely. Do it before any sedative.",
+ "cues": [
   {
-   "from": 1,
-   "to": 0,
-   "label": "a gap in understanding means consent is not valid yet"
+   "see": "Signed client says, “I changed my mind”",
+   "do": "Stop; notify the provider; document exact words"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "the law sets who may sign"
+   "see": "Bruise on a baby who cannot roll",
+   "do": "Make safe; report suspicion without waiting for proof"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "abuse is a limit on teen privacy"
+   "see": "Narcotic count is short",
+   "do": "Report the gap now"
+  },
+  {
+   "see": "Teen asks, “Will you keep this secret?”",
+   "do": "Be honest: privacy has limits"
   }
  ],
- "nclex": "If understanding, capacity, or free choice is missing, do not witness. Fix that gap first, usually by calling the provider or an interpreter."
+ "nclex": "Provider explains, nurse witnesses. If capacity, understanding, or free choice is missing, stop and fix that first.",
+ "hook": "Real Patients Bravely Review Alternatives: Reason, Procedure, Benefits, Risks, Alternatives."
 }

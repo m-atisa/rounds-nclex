@@ -1,88 +1,93 @@
 {
- "center": "Law, torts, and client privacy",
- "note": "Law sets the minimum. Get consent, use the least restraint, and share only what is needed.",
- "branches": [
+ "layout": "tree",
+ "center": "Which legal wrong is it?",
+ "note": "Look at the verb in the stem: threatened, touched, held, wrote, said, peeked, or slipped.",
+ "groups": [
   {
-   "title": "Four sources of law",
-   "link": "comes from",
-   "kind": "concept",
-   "points": [
-    "Constitution: due process and equal protection",
-    "Statutes: lawmakers pass the Nurse Practice Act",
-    "Administrative: Board of Nursing rules",
-    "Common law: court decisions"
-   ]
-  },
-  {
-   "title": "Criminal or civil?",
-   "link": "is divided into",
-   "kind": "concept",
-   "points": [
-    "Criminal: the state prosecutes; fine or prison",
-    "Civil: a person sues for money",
-    "One act can bring both, plus Board discipline"
-   ]
-  },
-  {
-   "title": "Intentional torts",
-   "link": "names wrongs such as",
+   "title": "Against body or freedom",
    "kind": "danger",
-   "points": [
-    "Assault: a threat; no touch needed",
-    "Battery: touching without consent, even if helpful",
-    "Defamation: libel is written, slander is spoken",
-    "Intent to act counts, not intent to harm"
+   "link": "on purpose",
+   "children": [
+    {
+     "title": "Assault",
+     "points": [
+      "A threat; no touch needed",
+      "“Take this pill or I will inject you”"
+     ]
+    },
+    {
+     "title": "Battery",
+     "points": [
+      "Touching without consent, even if it helps"
+     ]
+    },
+    {
+     "title": "False imprisonment",
+     "points": [
+      "Holding without legal right",
+      "Blocking the door; restraints for convenience"
+     ]
+    }
    ]
   },
   {
-   "title": "Refusals and leaving",
-   "link": "respects choice by",
-   "kind": "action",
-   "points": [
-    "First ask why; then check capacity",
-    "Explain risks, notify the provider, document exact words",
-    "Leaving against advice: remove the IV, never block"
+   "title": "Against name or privacy",
+   "kind": "cause",
+   "link": "words and secrets",
+   "children": [
+    {
+     "title": "Defamation",
+     "points": [
+      "Libel is written; slander is spoken"
+     ]
+    },
+    {
+     "title": "Privacy breach",
+     "points": [
+      "Opening a chart with no work reason",
+      "Client photos or posts, even without names"
+     ]
+    }
    ]
   },
   {
-   "title": "Restraints",
-   "link": "limits force with",
-   "kind": "action",
-   "points": [
-    "Look for a cause first, such as low oxygen",
-    "Try less restrictive measures before asking for an order",
-    "Time-limited order, close checks, never for convenience",
-    "Without legal right it is false imprisonment"
-   ]
-  },
-  {
-   "title": "Privacy and HIPAA",
-   "link": "protects information through",
-   "kind": "teach",
-   "points": [
-    "Need to know, minimum necessary",
-    "No photos, posts, or elevator talk",
-    "Client decides who hears; verify callers",
-    "Abuse and reportable disease must be reported"
+   "title": "By mistake",
+   "kind": "sign",
+   "link": "not on purpose",
+   "children": [
+    {
+     "title": "Negligence",
+     "points": [
+      "Less careful than a reasonable person"
+     ]
+    },
+    {
+     "title": "Malpractice",
+     "points": [
+      "Less careful than a reasonable nurse, with harm"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "forcing care after a \"no\" is battery"
+   "see": "Capable client wants to leave against advice",
+   "do": "Ask why; explain risks; notify; never block"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "holding without legal right is a tort"
+   "see": "Client refuses an injection",
+   "do": "Stop; ask why; teach; notify; document"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "federal privacy law is the floor"
+   "see": "New restlessness; staff asks for a restraint",
+   "do": "Check oxygen, pain, and toilet needs first"
+  },
+  {
+   "see": "Caller says he is the client’s brother",
+   "do": "Verify; share only with client’s permission"
   }
  ],
- "nclex": "Pick the answer that explores the reason and respects a competent client. Any option that threatens, forces, or tricks is wrong."
+ "nclex": "A good motive never cures battery. Pick the answer that explores why and respects a competent client.",
+ "hook": "Assault: they are Afraid. Battery: Body contact. LiBel is in a Book; Slander is Spoken."
 }

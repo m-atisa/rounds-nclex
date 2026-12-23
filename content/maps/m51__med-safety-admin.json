@@ -1,90 +1,50 @@
 {
- "center": "Giving medicines safely",
- "note": "The nurse is the last check before the drug reaches the client. Verify, never guess.",
- "branches": [
+ "layout": "decide",
+ "center": "Should I give this dose now?",
+ "note": "If any check raises doubt, stop and find out. Never guess.",
+ "start": "The medicine is due. Before it leaves your hand, ask:",
+ "checks": [
   {
-   "title": "Read the order",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Standing, single, as needed, or now (STAT)",
-    "Needs drug, dose, route, frequency, signature",
-    "Unclear or unsafe: hold and call",
-    "Phone order: write it, read it back"
-   ]
+   "ask": "Is the order unclear, incomplete, or unusual?",
+   "yes": "Stop. Call the prescriber.",
+   "why": "Needing many tablets or vials for one dose is a warning."
   },
   {
-   "title": "Six rights",
-   "link": "is checked by",
-   "kind": "action",
-   "points": [
-    "Patient: two identifiers, never room number",
-    "Drug, dose, time, and route",
-    "Document right after, never before",
-    "Client questions a pill: stop and recheck"
-   ]
+   "ask": "Is there an allergy or an unsafe finding?",
+   "yes": "Hold it, assess, and notify.",
+   "why": "Check sedation before opioids and glucose before insulin."
   },
   {
-   "title": "Avoid mix-ups",
-   "link": "is made safer by",
-   "kind": "action",
-   "points": [
-    "Write “unit,” “daily,” and “mcg”",
-    "0.5 mg, not .5; 5 mg, not 5.0",
-    "Scan armband and drug at the bedside",
-    "Every alert means stop"
-   ]
+   "ask": "Does any right fail: client, drug, dose, time, route?",
+   "yes": "Do not give; fix the mismatch first.",
+   "why": "Two identifiers. Room number never counts."
   },
   {
-   "title": "High-alert drugs",
-   "link": "takes extra care with",
-   "kind": "danger",
-   "points": [
-    "Insulin, blood thinners, opioids, potassium",
-    "Second nurse checks alone, then compares",
-    "Never push IV potassium",
-    "Late meal: hold mealtime insulin"
-   ]
+   "ask": "Does the client question it, or the scanner alert?",
+   "yes": "Stop; recheck label, order, and record.",
+   "why": "The client may be the last safety check."
   },
   {
-   "title": "After an error",
-   "link": "responds with",
-   "kind": "danger",
-   "points": [
-    "Assess the client first",
-    "Tell prescriber and charge nurse; monitor",
-    "Be honest with the client",
-    "Chart facts; report stays out of chart"
-   ]
-  },
-  {
-   "title": "Teach for home",
-   "link": "continues with",
-   "kind": "teach",
-   "points": [
-    "Name, purpose, time, side effects, storage",
-    "Never share, stop alone, or mix bottles",
-    "Compare the full drug list at every move",
-    "Child: marked syringe, not a kitchen spoon"
-   ]
+   "ask": "Is it a high-alert drug?",
+   "yes": "Get an independent double check, per policy.",
+   "why": "Insulin, heparin, opioids, and potassium can kill quickly."
   }
  ],
- "links": [
+ "otherwise": "Give it, chart right after, and recheck the effect. If the client refuses, respect it, explore why, and report.",
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "One misread dose can be deadly here"
+   "see": "Order reads “10U insulin”",
+   "do": "Clarify; write out “units”"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "A missed check is a common cause"
+   "see": "Client cannot swallow an enteric-coated tablet",
+   "do": "Do not crush; ask for another form"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "The order is what each right is checked against"
+   "see": "Wrong drug was already given",
+   "do": "Assess the client first, then notify"
   }
  ],
- "nclex": "If you must guess, call the prescriber. If the wrong drug was given, assess the client before anything else."
+ "nclex": "After an error: client first, prescriber next, then chart the facts and file the incident report.",
+ "hook": "Zero in front (0.5), never behind (5, not 5.0)."
 }

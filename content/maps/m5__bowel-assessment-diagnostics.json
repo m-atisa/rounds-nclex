@@ -1,88 +1,79 @@
 {
- "center": "Bowel assessment and tests",
- "note": "Finding what is normal for this client, what changed, and what each test needs.",
- "branches": [
+ "layout": "flow",
+ "center": "Bowel assessment in order",
+ "note": "Touch comes late on the belly, because pressing can change bowel sounds.",
+ "steps": [
   {
-   "title": "Bowel history",
-   "link": "starts with",
-   "kind": "concept",
+   "title": "Ask",
+   "kind": "teach",
    "points": [
-    "Learn the client’s own usual pattern first.",
-    "Ask about laxatives, diet, fluids, activity, medicines, and stress.",
-    "Nightly laxative use is a cue. Ask how long."
-   ]
+    "What is normal for you, and what changed?",
+    "Ask about medicines, diet, bleeding, leaking, ostomy."
+   ],
+   "next": "Then look"
   },
   {
-   "title": "Abdominal exam",
-   "link": "continues with",
+   "title": "Inspect",
+   "kind": "sign",
+   "points": [
+    "Shape, scars, swelling.",
+    "Healthy stoma: moist, pink to beefy red.",
+    "Dusky, purple, or black stoma: report immediately."
+   ],
+   "next": "Then listen"
+  },
+  {
+   "title": "Auscultate",
    "kind": "test",
    "points": [
-    "Order: inspect, auscultate, percuss, palpate.",
-    "Pressing first can change bowel sounds.",
-    "Listen several minutes before saying sounds are absent.",
-    "Touch the painful area last."
-   ]
+    "Listen in all four quadrants.",
+    "Do this before any tapping or pressing."
+   ],
+   "next": "Then tap"
   },
   {
-   "title": "Stool clues",
-   "link": "is explained by",
-   "kind": "sign",
-   "points": [
-    "Black and tarry: upper bleeding. Do not just blame iron.",
-    "Clay colored: bile not reaching the bowel.",
-    "Pencil-thin: something may be narrowing the bowel.",
-    "White after barium is expected for a day or two."
-   ]
-  },
-  {
-   "title": "Ostomy check",
-   "link": "may include",
-   "kind": "sign",
-   "points": [
-    "Healthy stoma: moist, pink to beefy red.",
-    "Pale, dusky, purple, or black: call the surgeon now.",
-    "Ileostomy: liquid output, high risk of dehydration.",
-    "Sigmoid colostomy: formed output."
-   ]
-  },
-  {
-   "title": "Test care",
-   "link": "is studied with",
+   "title": "Percuss, then palpate",
    "kind": "action",
    "points": [
-    "Colonoscopy: prep is done when output is clear liquid.",
-    "EGD: nothing by mouth until the gag reflex returns.",
-    "Barium: fluids and the ordered laxative afterward.",
-    "Transit study: no laxatives."
-   ]
+    "Hollow sound is gas; dull is stool, fluid, mass.",
+    "Press lightly first. Painful area goes last."
+   ],
+   "next": "Then check stool"
   },
   {
-   "title": "Report now",
-   "link": "warns of danger by",
+   "title": "Read the stool",
    "kind": "danger",
    "points": [
-    "Rigid belly, severe pain, or fever after colonoscopy: perforation.",
-    "Tarry stool with fast pulse and low BP: bleeding.",
-    "Slow pulse during a rectal exam: stop the stimulation first."
+    "Black, sticky, tarry: upper GI bleeding.",
+    "Red: lower bleeding or beets.",
+    "Clay-colored: bile is not getting through."
+   ],
+   "next": "Then test"
+  },
+  {
+   "title": "Prepare and watch",
+   "kind": "concept",
+   "points": [
+    "Colonoscopy prep is done when output runs clear.",
+    "EGD: nothing by mouth until gag returns.",
+    "Barium: fluids and laxative; white stool is expected."
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 5,
-   "label": "Fast pulse and low urine with an ileostomy mean fluid loss"
+   "see": "Black, tarry stool in client on iron",
+   "do": "Check vital signs; report, do not assume"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Know the expected effect to spot the danger sign"
+   "see": "Severe pain, rigid belly after colonoscopy",
+   "do": "Suspect perforation; report now"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Barium explains white stool; missing bile explains clay stool"
+   "see": "Ileostomy output high, pulse fast, dizzy",
+   "do": "Assess for dehydration first"
   }
  ],
- "nclex": "After any bowel test, sort findings into expected and not expected. Report the rigid belly, fever, heavy bleeding, or dusky stoma."
+ "nclex": "Inspect, auscultate, percuss, palpate. After an EGD, check the gag reflex before even ice chips.",
+ "hook": "“I Always Palpate Post”: Inspect, Auscultate, Percuss, Palpate."
 }

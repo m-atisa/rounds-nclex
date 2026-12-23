@@ -1,88 +1,67 @@
 {
- "center": "Mandatory reporting",
- "note": "Report suspicion, not proof. Keep the client safe first.",
- "branches": [
+ "layout": "flow",
+ "center": "From suspicion to report",
+ "note": "You need reasonable suspicion, not proof. The report must reach the right agency.",
+ "steps": [
   {
-   "title": "What it is",
-   "link": "is defined as",
-   "kind": "concept",
-   "points": [
-    "Legal duty to tell a set agency",
-    "Overrides a client’s request for secrecy",
-    "Not a HIPAA violation; share only what is needed"
-   ]
-  },
-  {
-   "title": "What to report",
-   "link": "covers",
-   "kind": "concept",
-   "points": [
-    "Abuse or neglect: children, older or disabled adults",
-    "Gunshot, stab, and violence injuries, per state law",
-    "Listed infections such as TB, measles, syphilis",
-    "Impaired, unsafe, or unethical nurses"
-   ]
-  },
-  {
-   "title": "Warning signs",
-   "link": "starts with noticing",
+   "title": "Notice",
    "kind": "sign",
    "points": [
-    "Injury does not match the story",
-    "Bruise on a baby who is not yet mobile",
-    "Caregiver answers for client or will not leave",
-    "Coworker: alcohol smell, unwitnessed wastes"
-   ]
+    "Injury does not fit the story or age",
+    "Bruise on a baby who is not mobile",
+    "Caregiver answers for the client or will not leave"
+   ],
+   "next": "first"
   },
   {
-   "title": "Nurse’s steps",
-   "link": "is carried out by",
-   "kind": "action",
-   "points": [
-    "Make safe, treat, separate from suspected abuser",
-    "Interview alone; chart facts and exact quotes",
-    "Report promptly; make sure the agency gets it",
-    "Chart the time, agency, and who took it"
-   ]
-  },
-  {
-   "title": "Where it goes",
-   "link": "sends reports to",
-   "kind": "action",
-   "points": [
-    "Child: child protective services",
-    "Vulnerable adult: adult protective services",
-    "Infection: health department; gunshot: police",
-    "Nurse: supervisor and Board of Nursing"
-   ]
-  },
-  {
-   "title": "Traps and protection",
-   "link": "has these limits:",
+   "title": "Make safe",
    "kind": "danger",
    "points": [
-    "Do not wait, investigate, confront, or promise secrecy",
-    "Good faith reports are protected, even if unconfirmed",
-    "Competent adult partner abuse: support and safety plan"
+    "Treat injuries first",
+    "Separate from the suspected abuser",
+    "Call security if someone tries to leave with a child"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Talk and chart",
+   "kind": "test",
+   "points": [
+    "Interview alone: “Tell me what happened”",
+    "Chart size, color, place, and exact quotes",
+    "Do not confront, investigate, or promise secrecy"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Report and record",
+   "kind": "action",
+   "points": [
+    "Child: child protective services. Vulnerable adult: adult services",
+    "Listed infection: health department. Gunshot: police",
+    "Unsafe nurse: supervisor and Board of Nursing",
+    "Chart time, agency, and who took it"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "reasonable suspicion is enough to start"
+   "see": "Supervisor says, “Do not report it”",
+   "do": "Report it yourself to the agency"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "the type of event decides the agency"
+   "see": "Competent adult hurt by a partner",
+   "do": "Support, safety plan; report only if law requires"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "telling a supervisor may not finish the duty"
+   "see": "Clothing with a bullet hole",
+   "do": "Cut around it; paper bag, not plastic"
+  },
+  {
+   "see": "Coworker asks you to sign an unseen waste",
+   "do": "Refuse; report to the charge nurse"
   }
  ],
- "nclex": "Care and safety first, then report without waiting for proof. If the supervisor will not report, the nurse still must."
+ "nclex": "Safety and treatment first, then report promptly. Honest reports are protected even if abuse is not confirmed.",
+ "hook": "Suspect, don’t inspect. Report: Kids, Elders, Wounds, Germs, Nurses."
 }

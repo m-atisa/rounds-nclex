@@ -1,84 +1,50 @@
 {
- "center": "Bedside accountability",
- "note": "Assess, clarify, speak up, and follow up. The RN keeps the outcome.",
- "branches": [
+ "layout": "decide",
+ "center": "Do it, hold it, or delegate it?",
+ "note": "You answer for the decision, whoever does the task.",
+ "start": "You have an order, a task, or a worry. Ask in this order:",
+ "checks": [
   {
-   "title": "Core duties",
-   "link": "covers",
-   "kind": "concept",
-   "points": [
-    "Wellness, physical comfort, and safety",
-    "Abuse and suicide screening",
-    "Teaching and infection prevention"
-   ]
+   "ask": "Could this order harm the client right now?",
+   "yes": "Hold it, call prescriber, then go up the chain.",
+   "why": "Following an unsafe order is still your error."
   },
   {
-   "title": "Words and cues differ",
-   "link": "do not accept",
-   "kind": "sign",
-   "points": [
-    "“I’m fine” with shaking or guarding",
-    "Finish the assessment before leaving",
-    "Refusal: explore fears and offer other options"
-   ]
+   "ask": "Do the client’s words and body not match?",
+   "yes": "Finish the assessment before you leave.",
+   "why": "“I’m fine” with a grimace is missing data."
   },
   {
-   "title": "Unsafe order",
-   "link": "question an",
-   "kind": "danger",
-   "points": [
-    "Hold it and call the prescriber",
-    "Never change a dose or rate yourself",
-    "Unresolved: charge nurse, supervisor, medical director"
-   ]
+   "ask": "Is abuse, neglect, or suicide risk suspected?",
+   "yes": "Keep safe, then report. Do not wait for proof.",
+   "why": "Suspicion is enough; ask about suicide directly."
   },
   {
-   "title": "Delegate or assign",
-   "link": "decide what to",
-   "kind": "action",
-   "points": [
-    "Stable, routine tasks can go",
-    "Keep assessment, first teaching, and evaluation",
-    "Give clear directions, then check results"
-   ]
+   "ask": "Does it need assessing, first teaching, or judgment?",
+   "yes": "Keep it; the RN does this.",
+   "why": "Aides collect data; they do not interpret it."
   },
   {
-   "title": "Medicines and errors",
-   "link": "answer for",
-   "kind": "med",
-   "points": [
-    "Dose within the order; reassess at peak",
-    "Error: client first, then provider and event report",
-    "Never mention the report in the chart"
-   ]
-  },
-  {
-   "title": "Must report",
-   "link": "has a duty to",
-   "kind": "action",
-   "points": [
-    "Suspected child or vulnerable adult abuse",
-    "Suspicion is enough; do not investigate",
-    "Gunshot wounds, per state law"
-   ]
+   "ask": "Is the client new, unstable, or changing?",
+   "yes": "Keep this client yourself.",
+   "why": "You cannot predict what will happen next."
   }
  ],
- "links": [
+ "otherwise": "Stable and routine? Delegate: right person, clear directions, what to report. Then check the result.",
+ "cues": [
   {
-   "from": 2,
-   "to": 4,
-   "label": "Questioning an order prevents an error"
+   "see": "Prescriber will not change an unsafe order",
+   "do": "Hold it; call charge nurse, then supervisor"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "The RN still follows up on results"
+   "see": "Aide will strain urine",
+   "do": "Say to save stones and report blood"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Private screening finds what to report"
+   "see": "Wrote an incident report",
+   "do": "Never mention the report in the chart"
   }
  ],
- "nclex": "Client first. Keep assessment, teaching, evaluation, and unstable clients with the RN. Hold unsafe orders and escalate."
+ "nclex": "Never change an order yourself. Assess, clarify with the prescriber, hold if unsafe, escalate, and document the facts.",
+ "hook": "“Slip: console. Drift: coach. Reckless: discipline.”"
 }

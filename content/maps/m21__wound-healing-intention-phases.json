@@ -1,89 +1,61 @@
 {
- "center": "How wounds close and heal",
- "note": "Place every wound on the timeline, then ask: is this what I should see today?",
- "branches": [
+ "layout": "flow",
+ "center": "How a wound heals",
+ "note": "Healing runs in order. Anything that stalls one phase delays the rest.",
+ "steps": [
   {
-   "title": "Three ways to close",
-   "link": "can close by",
-   "kind": "concept",
-   "points": [
-    "Primary: edges closed, small scar",
-    "Secondary: left open, fills from the bottom, more infection risk",
-    "Tertiary: open 3 to 5 days, then closed"
-   ]
-  },
-  {
-   "title": "Phase 1: clean",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Injury to about day 3 to 6",
-    "Vessels narrow, clot forms, then white cells clean",
-    "Neutrophils first, then macrophages",
-    "Mild redness, swelling, clear drainage are normal"
-   ]
-  },
-  {
-   "title": "Phase 2: rebuild",
-   "link": "continues with",
-   "kind": "concept",
-   "points": [
-    "About day 3 to 21; collagen adds strength",
-    "Beefy red, moist, bumpy tissue fills in",
-    "Firm ridge under a closed cut by end of week 1",
-    "Needs protein and vitamin C"
-   ]
-  },
-  {
-   "title": "Phase 3: strengthen",
-   "link": "ends with",
-   "kind": "concept",
-   "points": [
-    "About day 21 to 1 to 2 years",
-    "Scar flattens and fades; about 70 to 80% strength",
-    "Raised inside the edges: hypertrophic scar",
-    "Grows past the edges: keloid; tell the surgeon"
-   ]
-  },
-  {
-   "title": "Older adults",
-   "link": "is slower in",
-   "kind": "sign",
-   "points": [
-    "Milder redness and slower closing are expected",
-    "Infection may show as new confusion or poor appetite",
-    "Compare temperature with their own baseline",
-    "Lift fragile skin; do not drag"
-   ]
-  },
-  {
-   "title": "Needs follow-up",
-   "link": "goes wrong with",
+   "title": "Stop the bleeding",
    "kind": "danger",
    "points": [
-    "Redness spreading after day 3, pus, more pain",
-    "No firm ridge by about day 9",
-    "Pale, dry, or dusky wound bed",
-    "Wound larger, deeper, or edges pulling apart"
+    "Minutes: vessels narrow, clot forms",
+    "Nurse: pressure, watch the dressing"
+   ],
+   "next": "clot seals"
+  },
+  {
+   "title": "Inflammation",
+   "kind": "med",
+   "points": [
+    "About days 1 to 4",
+    "Red, warm, swollen is expected",
+    "Nurse: do not suppress it; watch for infection"
+   ],
+   "next": "debris cleared"
+  },
+  {
+   "title": "Proliferation",
+   "kind": "action",
+   "points": [
+    "About day 4 to day 21",
+    "Beefy red, bumpy tissue fills the wound",
+    "Nurse: moist dressing, protein, vitamin C"
+   ],
+   "next": "wound filled"
+  },
+  {
+   "title": "Maturation",
+   "kind": "concept",
+   "points": [
+    "Week 3 to a year or more",
+    "Scar fades but reaches about 80% strength",
+    "Nurse: protect the scar; limit lifting"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 5,
-   "label": "No ridge means weak collagen and risk of reopening"
+   "see": "Sudden pink fluid from an incision, days 4 to 10",
+   "do": "Suspect dehiscence; low Fowler’s, knees bent; call"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Normal redness fades; infection gets worse"
+   "see": "Bowel showing through the wound",
+   "do": "Cover with moist sterile saline gauze; call surgeon"
   },
   {
-   "from": 0,
-   "to": 2,
-   "label": "Open wounds rely on red filling tissue"
+   "see": "Redness spreading after day 4",
+   "do": "Suspect infection; measure, mark, and report"
   }
  ],
- "nclex": "Match the finding to the day. Redness on day 1 is expected; spreading redness on day 5 is not."
+ "nclex": "Early redness and warmth are normal. Redness that spreads, pus, or fever is not.",
+ "hook": "Clot, Clean, Build, Strengthen."
 }

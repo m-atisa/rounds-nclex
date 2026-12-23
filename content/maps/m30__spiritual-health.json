@@ -1,89 +1,65 @@
 {
- "center": "Spiritual health",
- "note": "A search for meaning, peace, and connection. Everyone has it, with or without religion.",
- "branches": [
+ "layout": "pathway",
+ "center": "Spiritual distress: from loss to care",
+ "note": "Everyone has a spiritual side. Not everyone has a religion.",
+ "causes": [
+  "Death of someone close",
+  "Serious or life-changing illness",
+  "Losing memory, movement, or independence",
+  "Separated from faith community"
+ ],
+ "chain": [
+  "A loss shakes what gives life meaning",
+  "Questions, guilt, or anger grow",
+  "Client pulls away from people and faith",
+  "Hope and peace are lost"
+ ],
+ "early": [
+  "“Why did this happen to me?”",
+  "Anger at God, guilt, or shame",
+  "Poor sleep or appetite"
+ ],
+ "late": [
+  "Withdraws; feels alone",
+  "Cannot make decisions",
+  "“What’s the point?”"
+ ],
+ "actions": [
   {
-   "title": "Wellness",
-   "link": "at its best is",
-   "kind": "concept",
-   "points": [
-    "Peace, hope, and optimism",
-    "Comfort from faith, nature, or people",
-    "Can feel afraid and still be well"
-   ]
+   "do": "Hopeless words? Ask directly about suicide",
+   "why": "Safety comes before spiritual care."
   },
   {
-   "title": "Triggers of distress",
-   "link": "is challenged by",
-   "kind": "cause",
-   "points": [
-    "Loss of a loved one",
-    "Serious illness or physical decline",
-    "Memory decline or separation from faith community"
-   ]
+   "do": "Sit at eye level and give time",
+   "why": "Being present comes before fixing."
   },
   {
-   "title": "Cues of distress",
-   "link": "in trouble shows",
-   "kind": "sign",
-   "points": [
-    "Hopelessness, guilt, anger at God",
-    "Withdrawal, fear of dying",
-    "Changes in sleep, eating, or decisions"
-   ]
+   "do": "Ask an open question; name the feeling",
+   "why": "The client needs to be heard."
   },
   {
-   "title": "Nurse actions",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Sit, listen, and ask open questions",
-    "Suggest journaling",
-    "Offer a chaplain or their own leader"
-   ]
+   "do": "Offer a chaplain or their own leader",
+   "why": "The client chooses who, or no one."
   },
   {
-   "title": "Safety first",
-   "link": "always check",
-   "kind": "danger",
-   "points": [
-    "Hopeless: ask directly about suicide",
-    "Chest pain or bleeding comes first",
-    "Known refusal of blood still stands when unconscious"
-   ]
-  },
-  {
-   "title": "Nurse self-care",
-   "link": "also matters for",
-   "kind": "teach",
-   "points": [
-    "Mindfulness: notice the present moment",
-    "Resilience: adapt and grow with change",
-    "Watch for burnout and compassion fatigue"
-   ]
+   "do": "Reassess and document words and response",
+   "why": "Shows whether hope is returning."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Loss or illness can lead to distress"
+   "see": "“I’m scared, but my faith carries me”",
+   "do": "Spiritual wellness; support the practice"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Hopeless words need a direct safety check"
+   "see": "“I’m not religious”",
+   "do": "Still ask what gives strength"
   },
   {
-   "from": 3,
-   "to": 0,
-   "label": "Presence helps restore hope"
-  },
-  {
-   "from": 5,
-   "to": 3,
-   "label": "A rested nurse can be present"
+   "see": "Chest pain during a chaplain visit",
+   "do": "Treat the physical emergency first"
   }
  ],
- "nclex": "Rule out danger first. Then choose presence and open questions before referral. Reject false reassurance and debate."
+ "nclex": "Hopelessness means a suicide screen first. Otherwise listen before you refer, and never say “Everything happens for a reason.”",
+ "hook": "“Sit, ask, listen, then link.”"
 }

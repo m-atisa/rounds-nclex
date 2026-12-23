@@ -1,86 +1,49 @@
 {
- "center": "HIPAA, privacy, and confidentiality",
- "note": "Privacy is the client’s right. Confidentiality is your duty.",
- "branches": [
+ "layout": "decide",
+ "center": "May I share this information?",
+ "note": "Privacy is the client’s right to choose who knows. Confidentiality is your duty to guard it.",
+ "start": "Someone asks about a client, or you want to look. Ask in order:",
+ "checks": [
   {
-   "title": "Protected information",
-   "link": "protects",
-   "kind": "concept",
-   "points": [
-    "Any health, care, or payment detail that identifies someone",
-    "Age, place, and date can identify without a name",
-    "Even being a client on the unit is private"
-   ]
+   "ask": "Is it the client asking, or someone the client agreed to?",
+   "yes": "Share it; verify callers first, often with a passcode.",
+   "why": "Being family is not enough. The client chooses."
   },
   {
-   "title": "Two key words",
-   "link": "uses two ideas:",
-   "kind": "concept",
-   "points": [
-    "Privacy: client chooses who knows",
-    "Confidentiality: nurse guards what was shared",
-    "Look, talk, speak up: three daily actions"
-   ]
+   "ask": "Is this person treating this client right now?",
+   "yes": "Share what is needed for safe care.",
+   "why": "Handoff for treatment is not limited by minimum necessary."
   },
   {
-   "title": "Sharing allowed",
-   "link": "permits sharing with",
-   "kind": "action",
-   "points": [
-    "The client, treating team, and payers",
-    "Family if the client agrees",
-    "Law: abuse, certain infections, court orders",
-    "Verify callers; call back at a listed number"
-   ]
+   "ask": "Is it for billing or approval by the payer?",
+   "yes": "Share only the minimum necessary.",
+   "why": "Payment is allowed, but the whole chart is not."
   },
   {
-   "title": "Minimum necessary",
-   "link": "limits sharing to",
-   "kind": "action",
-   "points": [
-    "Share only what the task needs",
-    "Handoff for treatment is not limited",
-    "Curiosity in a chart is already a breach"
-   ]
-  },
-  {
-   "title": "After a breach",
-   "link": "if broken, requires",
-   "kind": "danger",
-   "points": [
-    "Stop it: close, retrieve, or recall",
-    "Report to supervisor or privacy officer now",
-    "Never hide it or delete evidence"
-   ]
-  },
-  {
-   "title": "Phones and posts",
-   "link": "needs safe habits:",
-   "kind": "teach",
-   "points": [
-    "No client posts, even without names",
-    "No personal phones for photos or texts",
-    "Own login only; lock the screen",
-    "Voicemail: name, clinic, call-back number"
-   ]
+   "ask": "Does the law require it: abuse, listed infection, court order?",
+   "yes": "Report to the proper agency; share only what it needs.",
+   "why": "A required report is not a privacy breach."
   }
  ],
- "links": [
+ "otherwise": "Share nothing. Do not confirm the person is a client if they opted out. Employers and media need written authorization.",
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "before opening it, ask what the job needs"
+   "see": "Coworker opens a neighbor’s chart",
+   "do": "Already a breach; report to supervisor or privacy officer"
   },
   {
-   "from": 5,
-   "to": 4,
-   "label": "small shortcuts cause most breaches"
+   "see": "You faxed results to the wrong number",
+   "do": "Retrieve it, report now, never hide it"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "the client’s choice decides what family may hear"
+   "see": "Voicemail for a test result",
+   "do": "Leave your name, clinic name, call-back number only"
+  },
+  {
+   "see": "Post about a client, no name used",
+   "do": "Still a breach; report it, do not share"
   }
  ],
- "nclex": "Ask: does this person have a work reason or the client’s permission? If not, share nothing and offer another way to help."
+ "nclex": "No work reason and no permission means no information. Looking is a breach even if you tell nobody.",
+ "hook": "Privacy belongs to the Patient. Confidentiality is the Caregiver’s job."
 }

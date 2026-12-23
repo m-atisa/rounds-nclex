@@ -1,90 +1,104 @@
 {
- "center": "Quality care: fix systems, protect every client",
- "note": "Most harm comes from weak systems, not careless people.",
+ "layout": "hub",
+ "center": "Quality care: the six aims (STEEEP)",
+ "note": "Each aim blocks one kind of failure. Most failures come from weak systems, not careless people.",
+ "nclex": "Ask what problem the action prevents to name the aim. When care and paperwork compete, protect the client first, then chart and report.",
+ "hook": "STEEEP: Safe, Timely, Effective, Efficient, Equitable, Patient-centered.",
+ "cues": [
+  {
+   "see": "No ID band before a dose",
+   "do": "Get a verified band first; never room number"
+  },
+  {
+   "see": "Heart failure client gains 2 pounds overnight",
+   "do": "Call: early report prevents a return stay"
+  },
+  {
+   "see": "Coworker charted care never given",
+   "do": "Do the assessment now, correct entry per policy"
+  },
+  {
+   "see": "Limited English at discharge",
+   "do": "Qualified interpreter and teach-back, never family"
+  }
+ ],
  "branches": [
   {
-   "title": "What quality means",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Better chance of good outcomes, current evidence",
-    "Most errors come from faulty systems",
-    "Improvement: measurable gains",
-    "Quality management: compare care with standards"
-   ]
-  },
-  {
-   "title": "Six Aims (STEEEP)",
-   "link": "is judged by",
-   "kind": "test",
-   "points": [
-    "Safe: no injury; timely: no harmful delay",
-    "Effective: evidence; efficient: no waste",
-    "Equitable: same quality across groups",
-    "Patient-centered: this person’s values"
-   ]
-  },
-  {
-   "title": "Who measures",
-   "link": "is tracked by",
-   "kind": "test",
-   "points": [
-    "NDNQI: compare our rates with similar units",
-    "Core measures: discharge drugs after stroke, MI",
-    "Culture survey: do staff feel safe reporting?",
-    "Three national aims, six priorities"
-   ]
-  },
-  {
-   "title": "Required safety habits",
-   "link": "needs",
+   "title": "Safe",
    "kind": "action",
    "points": [
-    "Two identifiers; never the room number",
-    "Read back phoned orders and results",
-    "Reconcile medicines at every move",
-    "Mark the site, take a time-out"
-   ]
+    "Stops injury from the care itself",
+    "Two identifiers; mark the site; time-out",
+    "Read back phoned orders and results"
+   ],
+   "link": "prevents harm"
   },
   {
-   "title": "Payment and going home",
-   "link": "is improved by",
+   "title": "Timely",
+   "kind": "sign",
+   "points": [
+    "Stops harmful waiting",
+    "Fast stroke triage, shorter emergency waits",
+    "Clue words: wait, delay"
+   ],
+   "link": "prevents delay"
+  },
+  {
+   "title": "Effective",
+   "kind": "med",
+   "points": [
+    "Uses proven care for those who benefit",
+    "Clot prevention yes; antibiotics for colds no",
+    "Clue words: evidence, overuse, underuse"
+   ],
+   "link": "prevents guesswork"
+  },
+  {
+   "title": "Efficient",
+   "kind": "test",
+   "points": [
+    "Stops waste of supplies, time, energy",
+    "No repeat tests or double charting",
+    "Clue words: waste, cost"
+   ],
+   "link": "prevents waste"
+  },
+  {
+   "title": "Equitable",
+   "kind": "cause",
+   "points": [
+    "Same quality for every group",
+    "Interpreters; equal pain care",
+    "Clue: compares groups of people"
+   ],
+   "link": "prevents unfair care"
+  },
+  {
+   "title": "Patient-centered",
    "kind": "teach",
    "points": [
-    "Too many 30-day returns cost Medicare money",
-    "Teach-back, follow-up within 7 days",
-    "Heart failure: call for 2 pounds overnight",
-    "Bundle: one payment for whole episode"
-   ]
-  },
-  {
-   "title": "Ethics, records, law",
-   "link": "protects by",
-   "kind": "danger",
-   "points": [
-    "Same care whatever the ability to pay",
-    "Chart in real time; never copy forward",
-    "Report suspected abuse without waiting for proof",
-    "Honest mistake: debrief and teach, not blame"
-   ]
+    "This person’s values guide the plan",
+    "Care planned around prayer times",
+    "Capable adult refuses blood: support, tell provider"
+   ],
+   "link": "prevents ignored wishes"
   }
  ],
  "links": [
   {
-   "from": 0,
-   "to": 5,
-   "label": "Blame hides errors; safe reporting reveals weak systems"
-  },
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Safety habits deliver the safe aim"
-  },
-  {
    "from": 2,
-   "to": 4,
-   "label": "Measured readmissions drive discharge teaching"
+   "to": 3,
+   "label": "evidence is effective; less waste is efficient"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "groups are equitable; one person is patient-centered"
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "label": "care that injures versus care that waits"
   }
- ],
- "nclex": "Ask what problem the action prevents to name the aim. When care and paperwork compete, protect the client first, then chart and report."
+ ]
 }

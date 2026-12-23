@@ -1,4 +1,5 @@
 {
+ "layout": "hub",
  "center": "Respiratory medications and inhalers",
  "note": "Drugs that relax, calm, or thin, plus the technique that gets them into the lungs.",
  "branches": [
@@ -82,5 +83,20 @@
    "label": "narrow safe range and bronchospasm need close watching"
   }
  ],
- "nclex": "First ask: rescue or controller? In an attack give albuterol first. For anaphylaxis, IM epinephrine comes before everything else."
+ "nclex": "First ask: rescue or controller? In an attack give albuterol first. For anaphylaxis, IM epinephrine comes before everything else.",
+ "hook": "Rescue is a fire extinguisher. A controller is safe wiring.",
+ "cues": [
+  {
+   "see": "Wheezing now",
+   "do": "Albuterol first; steroid inhaler later"
+  },
+  {
+   "see": "Vomiting and fast pulse on theophylline",
+   "do": "Hold the dose; get a level"
+  },
+  {
+   "see": "White patches in the mouth",
+   "do": "Report; rinse and spit after steroid inhaler"
+  }
+ ]
 }

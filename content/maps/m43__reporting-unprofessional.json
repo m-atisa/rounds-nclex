@@ -1,90 +1,82 @@
 {
- "center": "Reporting unsafe and unprofessional conduct",
- "note": "Stop the harm, tell the supervisor, write the facts. Suspicion is enough.",
- "branches": [
+ "layout": "flow",
+ "center": "Reporting unsafe conduct",
+ "note": "Suspicion is enough to report. Protect the client first, then follow the chain.",
+ "steps": [
   {
-   "title": "Why you must report",
-   "link": "is required by",
-   "kind": "concept",
-   "points": [
-    "Nurse practice acts and ethics codes require it",
-    "Covers anyone on the team, not only nurses",
-    "First loyalty is to client safety",
-    "Silence can lead to discipline for you"
-   ]
-  },
-  {
-   "title": "Impaired coworker",
-   "link": "is noticed by",
+   "title": "Notice the cue",
    "kind": "sign",
    "points": [
     "Slurred speech, alcohol smell, tiny pupils, drowsiness",
-    "Drug wastes with no witness",
-    "Clients still in pain after charted doses",
-    "Deep grief can impair practice too"
-   ]
+    "Unwitnessed drug wastes; pain not eased after charted doses",
+    "Secrets, gifts, dating, or posts about clients"
+   ],
+   "next": "then at once"
   },
   {
-   "title": "Boundaries and privacy",
-   "link": "is broken by",
-   "kind": "sign",
-   "points": [
-    "Whose need is being met?",
-    "Dating, gifts, secrets, private contact: violation",
-    "A post can identify a client without a name",
-    "Restraint to punish or for staff ease: abuse"
-   ]
-  },
-  {
-   "title": "What to do, in order",
-   "link": "is handled by",
-   "kind": "action",
-   "points": [
-    "Stop the harm and check the client",
-    "Tell the direct supervisor in private",
-    "Supervisor involved or ignores it: next level up",
-    "Write facts, not labels"
-   ]
-  },
-  {
-   "title": "Fair response to errors",
-   "link": "is judged by",
-   "kind": "teach",
-   "points": [
-    "Accidental slip: console and fix the system",
-    "Shortcut: coach",
-    "Knowing big risk: discipline",
-    "Drug theft, impairment, privacy breach: the board"
-   ]
-  },
-  {
-   "title": "Never do this",
-   "link": "is made worse by",
+   "title": "Stop the harm",
    "kind": "danger",
    "points": [
-    "Cosign a waste you did not see",
-    "Wait to collect proof",
-    "Promise secrecy or cover for someone",
-    "Let a supervisor replace your child abuse report"
+    "Keep the coworker away from clients and medicines",
+    "Check the client’s condition"
+   ],
+   "next": "then tell"
+  },
+  {
+   "title": "Tell the supervisor",
+   "kind": "action",
+   "points": [
+    "Direct supervisor, in private, now",
+    "Do not collect proof or confront first"
+   ],
+   "next": "no action?"
+  },
+  {
+   "title": "Go one level up",
+   "kind": "concept",
+   "points": [
+    "If the supervisor is involved or does nothing",
+    "Theft, impairment, or privacy breach: also the board"
+   ],
+   "next": "then write"
+  },
+  {
+   "title": "Write facts",
+   "kind": "test",
+   "points": [
+    "What you saw and heard; no labels",
+    "Never mention the incident report in the chart"
+   ],
+   "next": "respond fairly"
+  },
+  {
+   "title": "Fair response",
+   "kind": "teach",
+   "points": [
+    "Honest slip: console and fix the system",
+    "Risky shortcut: coach",
+    "Knew the big risk and ignored it: discipline"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Take the syringe away, then call the charge nurse"
+   "see": "Coworker smells of alcohol before giving medicines",
+   "do": "Stop them; get the supervisor now"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "These are conduct issues for the board"
+   "see": "Asked to cosign a waste you did not see",
+   "do": "Refuse; report it"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Loyalty to a coworker is not an excuse"
+   "see": "Photo post, no name, wristband showing",
+   "do": "Privacy breach; tell the supervisor"
+  },
+  {
+   "see": "Child has bruises that do not fit the story",
+   "do": "Report it yourself to child protective services"
   }
  ],
- "nclex": "Harm happening now: stop it first. Otherwise the supervisor comes first. Suspected child abuse: report it yourself to protective services."
+ "nclex": "Harm happening now: stop it first. Otherwise the supervisor comes first. Telling a supervisor never replaces a child abuse report.",
+ "hook": "STOP, TELL, WRITE. For boundaries ask, “Whose need is being met?” If it is the nurse’s, it is a violation."
 }

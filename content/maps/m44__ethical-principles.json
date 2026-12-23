@@ -1,85 +1,100 @@
 {
- "center": "Ethical principles in care",
- "note": "Find who has the right to decide, then protect that person's informed choice.",
+ "layout": "hub",
+ "center": "Which principle is it?",
+ "note": "Match the action in the question to one principle.",
  "branches": [
   {
-   "title": "Five core principles",
-   "link": "rest on",
+   "title": "Autonomy",
    "kind": "concept",
    "points": [
-    "Autonomy: respect choice. Beneficence: do good.",
-    "Nonmaleficence: prevent harm. Justice: be fair.",
-    "Veracity: tell the whole truth."
-   ]
+    "The capable client decides.",
+    "Support a refusal, even of life-saving care.",
+    "Wrong answers: “convince” or “insist.”"
+   ],
+   "link": "whose choice?"
   },
   {
-   "title": "Consent and capacity",
-   "link": "require",
-   "kind": "test",
-   "points": [
-    "Capacity: understands, reasons, and chooses for this decision.",
-    "Provider explains. Nurse witnesses and speaks up.",
-    "Unsure, sedated, or pressured: hold and call the provider.",
-    "Emergency with no known refusal: consent is implied."
-   ]
-  },
-  {
-   "title": "A client refuses",
-   "link": "respond when",
+   "title": "Beneficence",
    "kind": "action",
    "points": [
-    "Ask why. Fear, cost, or pain may be fixable.",
-    "Make sure risks were explained, then respect it.",
-    "Tell the provider, document, and keep caring."
-   ]
+    "Do good: relieve, teach, arrange.",
+    "Turning a client to protect skin.",
+    "Forcing “good” on a client is paternalism."
+   ],
+   "link": "what helps?"
   },
   {
-   "title": "Privacy and truth",
-   "link": "protect",
-   "kind": "teach",
-   "points": [
-    "Unknown caller: do not confirm or deny.",
-    "Share for care, with permission, or by law.",
-    "Family asks you to hide it: do not deceive."
-   ]
-  },
-  {
-   "title": "Fair, bias-free care",
-   "link": "call for",
-   "kind": "teach",
-   "points": [
-    "Ask about faith and culture. Never assume.",
-    "Treat reported pain without labels.",
-    "Check for barriers before you teach."
-   ]
-  },
-  {
-   "title": "Do not cross",
-   "link": "are broken by",
+   "title": "Nonmaleficence",
    "kind": "danger",
    "points": [
-    "Pressuring a capable client \"for their own good.\"",
-    "Restraining or sedating to give refused care.",
-    "Opening a chart you do not need for care."
-   ]
+    "Prevent harm: check, hold, stop.",
+    "Hold an opioid when respirations are 8.",
+    "Check allergies before every medicine."
+   ],
+   "link": "what harms?"
+  },
+  {
+   "title": "Justice",
+   "kind": "test",
+   "points": [
+    "Same care for every client.",
+    "Share scarce beds by fair, clear rules.",
+    "Never by insurance or how pleasant someone is."
+   ],
+   "link": "is it fair?"
+  },
+  {
+   "title": "Veracity",
+   "kind": "teach",
+   "points": [
+    "Tell the client the truth.",
+    "No false reassurance.",
+    "Do not help family hide a diagnosis."
+   ],
+   "link": "is it true?"
+  },
+  {
+   "title": "Confidentiality",
+   "kind": "sign",
+   "points": [
+    "Keep client information from others.",
+    "Even being a patient is private.",
+    "Share only for care or with permission."
+   ],
+   "link": "who may know?"
   }
  ],
  "links": [
   {
+   "from": 0,
+   "to": 1,
+   "label": "Conflict: client refuses what would help"
+  },
+  {
    "from": 1,
    "to": 2,
-   "label": "A capable client may say no"
+   "label": "Every treatment weighs good against harm"
   },
   {
-   "from": 0,
+   "from": 4,
    "to": 5,
-   "label": "Forced good is paternalism, not beneficence"
-  },
-  {
-   "from": 3,
-   "to": 1,
-   "label": "True consent needs honest information"
+   "label": "Truth to the client, privacy from others"
   }
  ],
- "nclex": "A capable adult decides. If consent is in doubt, stop and call the provider. If conflict will not settle, call the ethics committee."
+ "cues": [
+  {
+   "see": "Client is confused when signing consent",
+   "do": "Stop; notify the provider"
+  },
+  {
+   "see": "Caller asks if someone is admitted",
+   "do": "Do not confirm or deny"
+  },
+  {
+   "see": "Family and client cannot agree",
+   "do": "Support client; call ethics committee"
+  }
+ ],
+ "nclex": "A capable adult’s choice wins over family, staff, and “their own good.” Make sure they understand the risks first.",
+ "hook": "“Bene” is benefit; “non-mal” is no malice. Do good, do no harm."
 }

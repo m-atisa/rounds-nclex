@@ -1,90 +1,59 @@
 {
- "center": "How health policy is made",
- "note": "Laws, rules, and decisions set what nurses may do and what care clients can get.",
- "branches": [
+ "layout": "cycle",
+ "center": "How a health policy is made",
+ "note": "Policy repeats four stages. Results from the last stage put the problem back on the agenda.",
+ "steps": [
   {
-   "title": "Who made the rule?",
-   "link": "starts with",
+   "title": "Agenda setting",
+   "kind": "cause",
+   "points": [
+    "A problem gets attention",
+    "Nurse: share data and a client story, no names"
+   ],
+   "next": "leads lawmakers to a"
+  },
+  {
+   "title": "Government response",
    "kind": "concept",
    "points": [
-    "Law: lawmakers write it, broad",
-    "Regulation: an agency writes it, detailed",
-    "Both have legal force",
-    "Facility policy and position statements are not law"
-   ]
+    "Bill, hearing, vote, signature or veto",
+    "Nurse: testify; contact legislators"
+   ],
+   "next": "which agencies turn into"
   },
   {
-   "title": "Which rule wins?",
-   "link": "is sorted by",
-   "kind": "concept",
-   "points": [
-    "Law, regulation, facility policy, unit procedure",
-    "Lower rules may be stricter, never looser",
-    "Follow the strictest rule that fits",
-    "Compact license: follow the client’s state"
-   ]
-  },
-  {
-   "title": "Four stages",
-   "link": "moves through",
+   "title": "Implementation",
    "kind": "action",
    "points": [
-    "Agenda setting: raise awareness",
-    "Government response: introduce, hear, sign",
-    "Implementation: write rules, fund, train",
-    "Evaluation: compare results"
-   ]
+    "Write rules, fund, train, roll out",
+    "Nurse: comment on rules; teach staff"
+   ],
+   "next": "which must be checked by"
   },
   {
-   "title": "A strong proposal",
-   "link": "is built on",
-   "kind": "action",
+   "title": "Evaluation",
+   "kind": "test",
    "points": [
-    "Who does it help?",
-    "Do benefits outweigh costs?",
-    "Who supports or opposes it?",
-    "What evidence shows it works?"
-   ]
-  },
-  {
-   "title": "Change it the right way",
-   "link": "is changed by",
-   "kind": "teach",
-   "points": [
-    "Follow current policy while you seek change",
-    "Take evidence to the practice council",
-    "Testify, comment, join an association",
-    "Never share details that identify a client"
-   ]
-  },
-  {
-   "title": "Protect your license",
-   "link": "sets limits on",
-   "kind": "danger",
-   "points": [
-    "A manager’s order does not expand scope",
-    "Expired license: give no care",
-    "RN keeps assessment, planning, and evaluation",
-    "Unsafe order: clarify, then go up"
-   ]
+    "Compare results before and after",
+    "Nurse: collect data; suggest changes"
+   ],
+   "next": "which brings new problems to"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "Policy can never permit what law forbids"
+   "see": "Facility policy allows more than the practice act",
+   "do": "Follow the law; tell the manager"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Evidence opens the right door"
+   "see": "Facility policy is stricter than the law",
+   "do": "Follow the policy"
   },
   {
-   "from": 0,
-   "to": 2,
-   "label": "Laws and rules come from these stages"
+   "see": "Order conflicts with policy",
+   "do": "Clarify; use the chain of command"
   }
  ],
- "nclex": "Ask who wrote the rule and how much force it has. Then choose the answer that stays legal and protects the client."
+ "nclex": "Law sets the outer limit. A policy can be stricter but can never expand a nurse’s legal scope.",
+ "hook": "Notice it, pass it, do it, check it."
 }

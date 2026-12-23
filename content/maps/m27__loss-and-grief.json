@@ -1,90 +1,82 @@
 {
- "center": "Loss and grief",
- "note": "Grief is the normal response to any loss. Listen first, and always check safety.",
- "branches": [
-  {
-   "title": "What counts as loss",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "The client decides what is a loss",
-    "Actual: others can see it",
-    "Anticipatory: it is coming",
-    "Perceived: felt inside, hidden from others"
-   ]
-  },
+ "layout": "compare",
+ "center": "Grief, depression, or stuck grief?",
+ "note": "Normal grief comes in waves and slowly eases. The other two need treatment.",
+ "columns": [
   {
    "title": "Normal grief",
-   "link": "often brings",
-   "kind": "sign",
-   "points": [
-    "Poor sleep, low appetite, sadness, anger, guilt",
-    "Comes in waves; strong on special dates",
-    "Usually eases over 3 to 6 months",
-    "Adjusting can take 1 to 2 years"
+   "kind": "teach"
+  },
+  {
+   "title": "Major depression",
+   "kind": "med"
+  },
+  {
+   "title": "Prolonged grief disorder",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Mood",
+   "cells": [
+    "Waves tied to reminders",
+    "Low most of the day, nearly every day",
+    "Strong yearning that does not ease"
    ]
   },
   {
-   "title": "Grief models",
-   "link": "is explained by",
-   "kind": "concept",
-   "points": [
-    "Stages: denial, anger, bargaining, depression, acceptance",
-    "Any order; can repeat or be skipped",
-    "Healthy: swing between pain and rebuilding",
-    "Later step: finding meaning"
+   "label": "Self-worth",
+   "cells": [
+    "Usually intact",
+    "Worthless; blames self for everything",
+    "“Part of me died too”"
    ]
   },
   {
-   "title": "What to say and do",
-   "link": "is helped by",
-   "kind": "action",
-   "points": [
-    "Name the loss and invite the story",
-    "Denial: do not force, do not agree",
-    "Anger: stay calm, do not take it personally",
-    "Silence and presence are care"
+   "label": "Joy",
+   "cells": [
+    "Comes back in moments",
+    "Little or none",
+    "Life feels empty without the person"
    ]
   },
   {
-   "title": "Grief that gets stuck",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Hidden loss: overdose, pet, ex-spouse, miscarriage",
-    "No change and cannot function for many months",
-    "Adults: diagnosis needs 6 to 12 months",
-    "Refer for grief-focused therapy"
+   "label": "Daily life",
+   "cells": [
+    "Slowly returns",
+    "Hard to function",
+    "Blocked long after the loss"
    ]
   },
   {
-   "title": "Check safety",
-   "link": "always needs",
-   "kind": "danger",
-   "points": [
-    "Ask directly about suicide",
-    "Ask about alcohol, drugs, sleep pills",
-    "Giving away belongings: see first",
-    "Skipping insulin or meals: act now"
+   "label": "Nurse does",
+   "cells": [
+    "Be present, listen, teach what is normal",
+    "Ask about suicide; refer for evaluation",
+    "Refer for grief therapy; ask about suicide"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Ask every grieving client about suicide, alcohol, and drugs",
+  "Poor sleep, low appetite, and crying can occur in all three"
+ ],
+ "tell": "Ask how the client sees themself and how life is going. Waves with self-worth intact is grief. Constant worthlessness is depression.",
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "A loss no one sees gets no support"
+   "see": "“The lab made a mistake” after bad news",
+   "do": "Denial: do not argue or agree; stay present"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Worry when waves never ease"
+   "see": "Client shouts at staff after a diagnosis",
+   "do": "Anger: stay calm; do not take it personally"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Trust makes honest answers more likely"
+   "see": "Giving away belongings, saving pills",
+   "do": "See first; ask directly about suicide"
   }
  ],
- "nclex": "Best answer: accept the feeling and invite talk. Reject arguing, false hope, clichés, and quick advice."
+ "nclex": "Presence and open questions beat advice and clichés. Asking about suicide does not plant the idea.",
+ "hook": "Grief comes in waves. Depression is a flood. Stuck grief is a tide that never goes out."
 }

@@ -1,95 +1,80 @@
 {
- "center": "Sterile technique and wound culture",
- "note": "Keeping germs out of the wound, then finding the germ that is truly causing infection.",
- "branches": [
+ "layout": "flow",
+ "center": "Sterile field to wound culture",
+ "note": "Keep the field sterile, clean the wound, then swab living tissue so the result is true.",
+ "steps": [
   {
-   "title": "Sterile field rules",
-   "link": "stays safe by",
-   "kind": "concept",
-   "points": [
-    "Sterile touches only sterile; when in doubt, it is contaminated",
-    "Outer 2.5 cm (1 inch) border is contaminated",
-    "Out of sight or below the waist is contaminated",
-    "Wet field on a non-sterile surface: set up a new one"
-   ]
-  },
-  {
-   "title": "Open gloving",
-   "link": "needs hands gloved by",
-   "kind": "action",
-   "points": [
-    "Bare fingers touch only the inside of the first cuff",
-    "Gloved fingers touch only the outside of the second glove",
-    "Touched skin or a clean item? Start over with new gloves",
-    "Closed method only with a sterile gown; gown cuffs are not sterile"
-   ]
-  },
-  {
-   "title": "Assess and measure",
-   "link": "starts with",
+   "title": "Get ready",
    "kind": "test",
    "points": [
-    "Centimeters: length head to toe × width side to side × depth",
-    "12 o’clock always points to the client’s head",
-    "Undermining is a shelf; tunneling is a narrow channel",
-    "Infection: spreading redness, more pain, warmth, thick or foul drainage, fever"
-   ]
+    "Check order, allergies, package seal and date",
+    "Pain medicine 30 to 45 minutes before",
+    "Do this before the first antibiotic dose"
+   ],
+   "next": "then open"
   },
   {
-   "title": "Collect the culture",
-   "link": "is completed by",
+   "title": "Open the field",
    "kind": "action",
    "points": [
-    "Culture before the first antibiotic dose",
-    "Cleanse with saline first, then swab living tissue at the wound base",
-    "Rotate over 1 cm² for 5 seconds; never pus, eschar, or edges",
-    "Crush the ampule, label at the bedside, send promptly"
-   ]
+    "Dry surface at or above waist level",
+    "Far flap first, near flap last",
+    "Outer 1 inch (2.5 cm) is not sterile"
+   ],
+   "next": "then remove"
   },
   {
-   "title": "Cleanse the wound",
-   "link": "depends on",
+   "title": "Take off old dressing",
+   "kind": "sign",
+   "points": [
+    "Clean gloves; note amount, color, odor",
+    "Discard, clean hands, put on new gloves"
+   ],
+   "next": "then clean"
+  },
+  {
+   "title": "Clean and measure",
    "kind": "action",
    "points": [
-    "Normal saline, least to most contaminated, new swab each stroke",
-    "Open wound: center outward",
-    "Incision: along the line first, then each side",
-    "No hydrogen peroxide on healing tissue"
-   ]
+    "Normal saline, center outward; one stroke per swab",
+    "Length by width by depth in cm",
+    "12 o’clock points to the head"
+   ],
+   "next": "then swab"
   },
   {
-   "title": "Stop and report",
-   "link": "can reveal",
+   "title": "Swab the living base",
    "kind": "danger",
    "points": [
-    "Sepsis: fever, fast pulse, low blood pressure, confusion: rapid response",
-    "Probe touches bone: possible osteomyelitis",
-    "Report says “resistant”: call for a new antibiotic order",
-    "Do not delegate sterile field care or cultures to UAP"
+    "Rotate over 1 square cm for 5 seconds",
+    "Press hard enough to bring up fluid",
+    "Never swab pus, black tissue, or edges"
+   ],
+   "next": "then send"
+  },
+  {
+   "title": "Label and send",
+   "kind": "teach",
+   "points": [
+    "Label at the bedside: two identifiers, site, time",
+    "Send right away; then start the antibiotic"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "Sterile gloves are needed to touch items on the field"
+   "see": "Saline splashes on a field over a table",
+   "do": "Contaminated: set up a new field"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "Cleansing removes surface germs that would spoil the culture"
+   "see": "Catheter tip brushes a gown cuff",
+   "do": "Replace the catheter; cuffs are not sterile"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Signs of infection are the reason to culture"
-  },
-  {
-   "from": 3,
-   "to": 5,
-   "label": "Results show whether the antibiotic will work"
+   "see": "Wound infection with low BP and confusion",
+   "do": "Rapid response first; the culture waits"
   }
  ],
- "nclex": "If sterility is in doubt, replace it. For infection, culture first, then give the first antibiotic dose without delay. If sepsis signs appear, call rapid response first."
+ "nclex": "Culture first, antibiotic second, unless the client is septic and crashing. If you doubt that something is sterile, replace it.",
+ "hook": "If in doubt, throw it out. Below the waist or behind your back: out."
 }

@@ -1,87 +1,82 @@
 {
- "center": "Wound color guide and debridement",
- "note": "Color sets the goal: protect red, cleanse yellow, debride black. Dead tissue must go so new tissue can grow.",
- "branches": [
+ "layout": "compare",
+ "center": "Red, yellow, black wounds",
+ "note": "The color of the wound bed tells you the goal of care.",
+ "columns": [
   {
-   "title": "Why dead tissue must go",
-   "link": "heals only after",
-   "kind": "concept",
-   "points": [
-    "It feeds germs",
-    "It blocks new tissue from growing",
-    "It hides how deep the wound is",
-    "Wounds fill from the bottom and edges"
+   "title": "Red",
+   "kind": "action"
+  },
+  {
+   "title": "Yellow",
+   "kind": "med"
+  },
+  {
+   "title": "Black",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Looks like",
+   "cells": [
+    "Beefy, moist, bumpy; bleeds easily",
+    "Soft, moist, stringy",
+    "Thick, dry, hard, leathery"
    ]
   },
   {
-   "title": "Red: protect",
-   "link": "reads color as",
-   "kind": "sign",
-   "points": [
-    "Beefy red, moist, bumpy healing tissue",
-    "May bleed a little when touched",
-    "Keep moist, clean gently, never scrub"
+   "label": "What it is",
+   "cells": [
+    "Healthy new tissue",
+    "Slough: dead tissue",
+    "Eschar: dead tissue"
    ]
   },
   {
-   "title": "Yellow: cleanse",
-   "link": "also reads color as",
-   "kind": "sign",
-   "points": [
-    "Soft, stringy, wet dead tissue",
-    "Rinse with saline; absorb drainage",
-    "Lumpy yellow in the wall is living fat: protect"
+   "label": "Goal",
+   "cells": [
+    "Protect",
+    "Cleanse",
+    "Debride"
    ]
   },
   {
-   "title": "Black: debride",
-   "link": "also reads color as",
-   "kind": "sign",
-   "points": [
-    "Thick, dry, leathery dead tissue",
-    "Mixed wound: black first, then yellow, then red",
-    "Dry, firm, intact heel crust: leave it, float the heel"
+   "label": "How",
+   "cells": [
+    "Saline, moist nonstick dressing",
+    "Irrigate; use foam or alginate for drainage",
+    "Ordered enzymes, body’s own enzymes, or surgeon’s scalpel"
    ]
   },
   {
-   "title": "Ways to remove it",
-   "link": "is cleaned by",
-   "kind": "action",
-   "points": [
-    "Scalpel: surgeon only",
-    "Wet-to-dry gauze: painful, pulls off healthy tissue too",
-    "Enzyme ointment or special moist dressings: slower, gentler",
-    "Sterile maggots: eat dead tissue, spare healthy"
-   ]
-  },
-  {
-   "title": "Watch and report",
-   "link": "needs the nurse to",
-   "kind": "danger",
-   "points": [
-    "Question wet-to-dry on a clean red wound",
-    "Pus, odor, fever, spreading redness: infection",
-    "New black or yellow tissue: wound is worse",
-    "Heel crust turns soft or wet: report"
+   "label": "Do not",
+   "cells": [
+    "Use wet-to-dry; it tears new tissue",
+    "Mistake it for shiny living fat",
+    "Remove dry, stable eschar on a heel"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Mixed colors: treat black first, then yellow, then red",
+  "All debridement needs an order; the surgeon does the cutting"
+ ],
+ "tell": "Ask if the tissue is alive. Living red tissue is protected. Dead yellow or black tissue is usually removed.",
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Black tissue needs a prescribed method"
+   "see": "Wet-to-dry order for an all-red wound",
+   "do": "Hold it and call to clarify"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Red tissue is harmed by wet-to-dry"
+   "see": "Red, soft, draining heel eschar",
+   "do": "No longer stable; report it"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Dead tissue raises infection risk"
+   "see": "Client is scared of maggot therapy",
+   "do": "Explain: sterile, eat dead tissue, then removed"
   }
  ],
- "nclex": "Name the color, then the goal, then who may do it. Pressure relief and nutrition continue with every method."
+ "nclex": "Match the order to the color. Question any treatment that would pull off healthy red tissue.",
+ "hook": "Red: protect. Yellow: cleanse. Black: debride."
 }

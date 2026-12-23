@@ -6,6 +6,7 @@ import { statusOf } from '../lib/analytics';
 import { questionsByPart } from '../lib/guide';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
+import { PartCourseButton } from './CourseFiles';
 import { Icon } from './Icon';
 import { CheckCard, LessonTable, SectionContent, tidyHtml } from './LessonSection';
 import { SingleQuestion } from './question/SingleQuestion';
@@ -142,7 +143,7 @@ export function TopicArticle({ moduleId, topic }: { moduleId: string; topic: Top
               <h2>{s.heading}</h2>
             </>
           )}
-          <SectionContent s={s} />
+          <SectionContent s={s} courseButton={<PartCourseButton part={{ moduleId, topicId: topic.id, sec: i }} />} />
           {byPart?.get(i)?.length ? <PartPractice key={`${topic.id}:${i}`} qs={byPart.get(i)!} heading={s.heading ?? topic.title} /> : null}
         </section>
       ))}

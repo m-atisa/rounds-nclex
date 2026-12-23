@@ -230,14 +230,34 @@ export interface Topic {
 }
 
 /** One nursing concept map per lesson (content/maps/<module>__<topic>.json). */
-export interface ConceptMapData {
+export interface MapBox {
+  title: string;
+  /** Colour group: concept, cause, sign, test, action, med, teach, danger. */
+  kind: string;
+  points: string[];
+}
+interface MapBase {
   center: string;
   note: string;
-  /** Six branches, clockwise reading order: 0–2 top row, 3–5 bottom row. */
-  branches: { title: string; link: string; kind: string; points: string[] }[];
-  links: { from: number; to: number; label: string }[];
+  /** The one priority rule to remember. */
   nclex: string;
+  /** Memory hook: mnemonic, picture, or rule of thumb. */
+  hook: string;
+  /** "If you see … → do …" pairs. */
+  cues: { see: string; do: string }[];
 }
+/** Each lesson uses the shape that matches how its idea works. */
+export type ConceptMapData = MapBase &
+  (
+    | { layout: 'hub'; branches: (MapBox & { link: string })[]; links: { from: number; to: number; label: string }[] }
+    | { layout: 'flow'; steps: (MapBox & { next?: string })[] }
+    | { layout: 'cycle'; steps: (MapBox & { next: string })[] }
+    | { layout: 'compare'; columns: { title: string; kind: string }[]; rows: { label: string; cells: string[] }[]; shared: string[]; tell: string }
+    | { layout: 'tree'; groups: { title: string; kind: string; link: string; children: { title: string; points: string[] }[] }[] }
+    | { layout: 'pathway'; causes: string[]; chain: string[]; early: string[]; late: string[]; actions: { do: string; why: string }[] }
+    | { layout: 'ladder'; axis: string; levels: { title: string; signs: string[]; do: string }[] }
+    | { layout: 'decide'; start: string; checks: { ask: string; yes: string; why: string }[]; otherwise: string }
+  );
 
 export interface Flashcard {
   front: string;

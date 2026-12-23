@@ -1,27 +1,36 @@
 {
- "center": "Finding and confirming infection",
- "note": "Who is at risk, what signs to look for at each age, and which tests prove it.",
+ "layout": "hub",
+ "center": "Finding infection at every age",
+ "note": "The usual signs can be missing, so match the clue to the client’s age and defenses.",
  "branches": [
   {
-   "title": "Weakened defenses",
-   "link": "is more likely with",
+   "title": "Who is at risk",
+   "link": "starts with",
    "kind": "cause",
    "points": [
-    "Chemotherapy, leukemia: too few working white cells",
+    "Chemotherapy or leukemia: too few working white cells",
     "Steroids block inflammation and hide its signs",
-    "Diabetes, COPD, burns, poor blood flow weaken barriers",
-    "Lines, catheters, and procedures open a way in"
+    "Diabetes, burns, COPD, and poor blood flow weaken barriers"
    ]
   },
   {
-   "title": "Signs change with age",
-   "link": "looks different because",
+   "title": "Infants and children",
+   "link": "looks different in",
    "kind": "sign",
    "points": [
-    "Young infant: poor feeding, sleepy, low temperature, maybe no fever",
-    "Under 3 months: 38°C (100.4°F) needs prompt evaluation",
-    "Older adult: new confusion, falls, incontinence, little fever",
-    "Neutropenia: fever may be the only sign"
+    "Young infant: poor feeding, sleepy, low temperature, or no fever",
+    "Under 3 months: 38°C (100.4°F) needs care now",
+    "Danger: bulging fontanel, stiff neck, or petechiae"
+   ]
+  },
+  {
+   "title": "Older or low-immunity clients",
+   "link": "can hide in",
+   "kind": "danger",
+   "points": [
+    "Older adult: new confusion, falls, new incontinence, little fever",
+    "Neutropenia: no pus or redness; fever may be the only sign",
+    "Fever during chemotherapy is an emergency"
    ]
   },
   {
@@ -29,62 +38,65 @@
    "link": "is read from",
    "kind": "test",
    "points": [
-    "Total WBC normal is about 4,500 to 11,000/mm³",
+    "Normal total: about 4,500 to 11,000/mm³",
     "Neutrophils and bands up: acute bacterial infection",
-    "Lymphocytes up: often viral; eosinophils up: parasites or allergy",
-    "Low WBC in a sick client is a danger sign"
+    "Lymphocytes up: often viral. Eosinophils up: parasites or allergy",
+    "Low count in a sick client is a danger sign"
    ]
   },
   {
    "title": "Specimens and drug levels",
    "link": "is confirmed by",
-   "kind": "test",
+   "kind": "concept",
    "points": [
-    "Stable client: cultures first, then antibiotic right away",
-    "Septic shock: antibiotic within 1 hour, never delayed",
-    "Trough: just before the next dose; high trough, hold and call",
-    "Antigen tests find the germ; serology finds antibodies"
+    "Stable client: culture first, then antibiotic right away",
+    "Septic shock: antibiotic within 1 hour, culture or not",
+    "Trough: draw just before the next dose",
+    "High trough: hold the dose and call"
    ]
   },
   {
-   "title": "Nursing care",
-   "link": "is managed with",
-   "kind": "action",
-   "points": [
-    "Observe first, then ask about exposures, medicines, and procedures",
-    "Fluids, protein, rest, and comfort measures",
-    "Seizure: turn on side, check airway first",
-    "Isolated client: assess stimulation and visit often"
-   ]
-  },
-  {
-   "title": "Prevent and teach",
-   "link": "is lowered by",
+   "title": "Lower the risk",
+   "link": "is prevented by",
    "kind": "teach",
    "points": [
-    "Flu vaccine yearly; pneumococcal vaccine from age 50",
-    "Pregnancy: no live MMR, no unpasteurized dairy, wash after diapers",
-    "Sinus rinse: distilled, sterile, or boiled and cooled water",
-    "Finish antibiotics; report fever during chemotherapy at once"
+    "Protein, fluids, sleep, hygiene, and current vaccines",
+    "Pregnant: no live vaccines such as MMR",
+    "Treat a child’s fever for comfort, not the number"
    ]
   }
  ],
  "links": [
   {
    "from": 0,
-   "to": 1,
-   "label": "Weak immune response means muted or missing signs"
+   "to": 2,
+   "label": "weak defenses hide redness, pus, and fever"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "label": "if you suspect bacteria, culture before the first dose"
   },
   {
    "from": 1,
-   "to": 3,
-   "label": "Subtle signs still need cultures and fast treatment"
-  },
-  {
-   "from": 2,
-   "to": 4,
-   "label": "A low neutrophil count makes any fever an emergency"
+   "to": 5,
+   "label": "fever medicine does not stop febrile seizures"
   }
  ],
- "nclex": "Draw cultures before antibiotics in a stable client. In septic shock, never let a culture delay the antibiotic."
+ "cues": [
+  {
+   "see": "Temperature 38.3°C during chemotherapy",
+   "do": "Cultures now, then the antibiotic within an hour"
+  },
+  {
+   "see": "Older adult suddenly confused",
+   "do": "Check oxygen and vital signs; look for infection"
+  },
+  {
+   "see": "Child starts a febrile seizure",
+   "do": "Turn on the side; protect the airway; time it"
+  }
+ ],
+ "nclex": "Culture before antibiotic in a stable client. In septic shock, never let a culture delay the antibiotic.",
+ "hook": "“Never Let Monkeys Eat Bananas”: Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils, from most to fewest."
 }

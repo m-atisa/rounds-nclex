@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { create } from 'zustand';
 import { MODULES, QUESTIONS, modTag } from '../data';
 import { FORMAT_SHORT, formatOf } from '../data/types';
+import { DOCS } from '../lib/course';
 import { cx } from '../lib/util';
 import { Icon, type IconName } from './Icon';
 
@@ -13,7 +14,7 @@ export const useCommand = create<{ open: boolean; setOpen: (o: boolean) => void 
 }));
 
 interface Entry {
-  group: 'Go to' | 'Modules' | 'Topics' | 'Questions';
+  group: 'Go to' | 'Modules' | 'Topics' | 'Course files' | 'Questions';
   title: string;
   sub?: string;
   to: string;
@@ -29,6 +30,7 @@ const ENTRIES: Entry[] = [
     [
       ['Dashboard', '/', 'home'],
       ['Study guides', '/learn', 'book'],
+      ['Course files', '/files', 'slides'],
       ['Flashcards', '/flashcards', 'cards'],
       ['Practice', '/practice', 'pulse'],
       ['Practice missed questions', '/practice?pool=missed', 'target'],
@@ -57,6 +59,14 @@ const ENTRIES: Entry[] = [
       hay: `${t.title} ${m.title} ${t.exemplar ?? ''} ${strip(t.summary ?? '')}`.toLowerCase(),
     })),
   ),
+  ...DOCS.map((d) => ({
+    group: 'Course files' as const,
+    title: d.title,
+    sub: `${d.unit} · ${d.pages} ${d.kind === 'slides' ? 'slides' : 'pages'}`,
+    to: `/files/${d.id}`,
+    icon: 'slides' as IconName,
+    hay: `${d.title} ${d.unit} course file slides`.toLowerCase(),
+  })),
   ...QUESTIONS.map((q) => ({
     group: 'Questions' as const,
     title: strip(q.stem),
@@ -68,7 +78,7 @@ const ENTRIES: Entry[] = [
   })),
 ];
 
-const LIMITS: Record<Entry['group'], number> = { 'Go to': 4, Modules: 4, Topics: 6, Questions: 8 };
+const LIMITS: Record<Entry['group'], number> = { 'Go to': 4, Modules: 4, Topics: 6, 'Course files': 4, Questions: 8 };
 
 export function CommandPalette() {
   const { open, setOpen } = useCommand();
@@ -141,7 +151,7 @@ export function CommandPalette() {
               <Icon name="search" />
               <input
                 autoFocus
-                placeholder="Search topics, modules, and questions…"
+                placeholder="Search topics, course files, and questions…"
                 value={query}
                 onChange={(e) => {
                   setQuery(e.target.value);

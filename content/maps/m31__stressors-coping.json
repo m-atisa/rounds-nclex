@@ -1,90 +1,74 @@
 {
- "center": "Stress depends on how clients see it",
- "note": "Ask what it means to the client, then match the coping.",
- "branches": [
+ "layout": "cycle",
+ "center": "Stress is how the client sees it",
+ "note": "The same event can crush one person and excite another. Ask, then match the coping.",
+ "nclex": "Assess the client’s view before you teach. Good events are stressors too. Physical needs and safety come before coping skills.",
+ "hook": "Can change it: fix the problem. Cannot change it: ease the feeling.",
+ "cues": [
   {
-   "title": "Kinds of stressors",
-   "link": "come from",
+   "see": "“Everyone would be better off without me”",
+   "do": "Ask directly about suicide"
+  },
+  {
+   "see": "“I’m sick of diabetes,” A1C is climbing",
+   "do": "Screen for diabetes distress before teaching"
+  },
+  {
+   "see": "Parent says, “I might hurt my child”",
+   "do": "Ask about past harm and plan now"
+  },
+  {
+   "see": "Racing, uneven pulse after energy drinks",
+   "do": "Heart monitor and BP first; then teach"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Stressor hits",
    "kind": "cause",
    "points": [
-    "Biogenic: caffeine, amphetamines, heat, cold",
-    "Psychosocial: works through how you see it",
-    "Duration: acute, sequential, intermittent, permanent",
-    "Daily hassles predict symptoms best"
-   ]
+    "Body type: caffeine, heat, cold; no thinking needed",
+    "Mind type: works through how you see it",
+    "Weddings and promotions count too"
+   ],
+   "next": "client sizes it up"
   },
   {
-   "title": "Appraisal",
-   "link": "is judged by",
+   "title": "Primary: is it a threat?",
    "kind": "concept",
    "points": [
-    "Primary: is this a threat?",
-    "Secondary: what can I do about it?",
-    "Reappraisal: did that work?",
-    "Ask, “What does this mean to you?”"
-   ]
+    "No effect, good for me, or stressful",
+    "Ask: “What does this mean to you?”"
+   ],
+   "next": "if it is a threat"
   },
   {
-   "title": "What shapes stress",
-   "link": "depends on",
+   "title": "Secondary: what can I do?",
    "kind": "test",
    "points": [
-    "Individual: genetics, health, culture, past coping",
-    "Environment: family, money, access to care",
-    "Diabetes distress: burnout with rising A1C",
-    "Ask about customs; never assume"
-   ]
+    "Ask who can help and what worked before",
+    "Money, family, health, culture shape the answer"
+   ],
+   "next": "client picks a response"
   },
   {
-   "title": "Match the coping",
-   "link": "is handled by",
+   "title": "Coping",
    "kind": "action",
    "points": [
-    "Can change it: problem-focused",
-    "Cannot change it: emotion-focused",
-    "Finding good in it: meaning-focused",
-    "Facing it: approach; escaping it: avoidance"
-   ]
+    "Can change it: gather facts, follow the plan",
+    "Cannot change it: ease feelings, find meaning",
+    "Avoiding is harmful when it blocks care"
+   ],
+   "next": "client checks results"
   },
   {
-   "title": "Models and roles",
-   "link": "is explained by",
+   "title": "Reappraisal: did it work?",
    "kind": "teach",
    "points": [
-    "Holmes and Rahe: life events score points",
-    "Lazarus and Folkman: appraisal decides stress",
-    "Peplau: stranger, teacher, resource, counselor",
-    "Coping is learned, so teach it"
-   ]
-  },
-  {
-   "title": "Safety comes first",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Hopeless words: ask directly about suicide",
-    "Parent fears harming child: ask about harm, plan",
-    "Suspected child abuse in NC: report to DSS",
-    "Chest symptoms, fast breathing: assess now"
-   ]
+    "Yes: sleeping, joining therapy, seeking support",
+    "No: nightly alcohol, missed care; try another way"
+   ],
+   "next": "not yet: go around again"
   }
- ],
- "links": [
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Judging what can change picks the coping type"
-  },
-  {
-   "from": 0,
-   "to": 5,
-   "label": "Piled-up losses raise suicide risk"
-  },
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Past coping successes guide the plan"
-  }
- ],
- "nclex": "Assess the client’s view before you teach. Good events are stressors too. Physical needs and safety come before coping skills."
+ ]
 }

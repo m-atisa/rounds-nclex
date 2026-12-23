@@ -1,90 +1,106 @@
 {
- "center": "Chemical messengers of inflammation",
- "note": "Each messenger has a main job and a clue you can see.",
- "branches": [
+ "layout": "tree",
+ "center": "Which messenger caused this?",
+ "note": "Match the sign to the chemical, then the chemical to the drug.",
+ "nclex": "Itch means histamine, fever and pain mean prostaglandins, airway signs mean epinephrine now.",
+ "hook": "Histamine: hives. Bradykinin: throbbing pain. Leukotrienes: lungs. Prostaglandins: pain and pyrexia (fever).",
+ "cues": [
   {
-   "title": "Histamine and heparin",
-   "link": "are released as",
-   "kind": "concept",
-   "points": [
-    "From mast cells, within seconds",
-    "Histamine: itch, hives, leaky vessels",
-    "Heparin keeps blood flowing at the site",
-    "Antihistamines ease itch and hives only"
+   "see": "Hives fading after antihistamine, still wheezing",
+   "do": "Give epinephrine: skin is not the airway"
+  },
+  {
+   "see": "Black stools while taking ibuprofen",
+   "do": "Hold the drug and report bleeding"
+  },
+  {
+   "see": "No fever on ibuprofen, wound worse",
+   "do": "Report: the drug can hide fever"
+  },
+  {
+   "see": "Creatinine rising on an NSAID",
+   "do": "Hold dose and notify provider"
+  }
+ ],
+ "groups": [
+  {
+   "title": "From mast cells",
+   "kind": "cause",
+   "link": "in seconds",
+   "children": [
+    {
+     "title": "Histamine",
+     "points": [
+      "Itch, hives, leaky vessels",
+      "Antihistamine helps itch and hives only"
+     ]
+    },
+    {
+     "title": "Heparin",
+     "points": [
+      "Keeps blood flowing at the site"
+     ]
+    }
    ]
   },
   {
-   "title": "Bradykinin and complement",
-   "link": "also include",
-   "kind": "concept",
-   "points": [
-    "Bradykinin causes throbbing pain",
-    "It also widens and leaks vessels",
-    "Complement: more than 20 blood proteins",
-    "It tags germs so white cells can eat them"
-   ]
-  },
-  {
-   "title": "Leukotrienes and prostaglandins",
-   "link": "are made as",
-   "kind": "concept",
-   "points": [
-    "Leukotrienes call white cells to the site",
-    "They also tighten airway muscle: wheezing",
-    "Prostaglandins cause pain, fever, and vessel widening",
-    "They also protect the stomach and kidneys"
-   ]
-  },
-  {
-   "title": "Drugs that block them",
-   "link": "can be blocked by",
+   "title": "Made from cell membranes",
    "kind": "med",
-   "points": [
-    "Aspirin, NSAIDs, and steroids lower prostaglandins",
-    "NSAIDs do not kill germs or stop itch",
-    "Take with food; food does not protect kidneys",
-    "Screen kidneys, past bleeding, and past reactions"
+   "link": "in minutes",
+   "children": [
+    {
+     "title": "Prostaglandins",
+     "points": [
+      "Pain, fever, wide vessels",
+      "Also protect stomach and kidneys",
+      "Blocked by aspirin, NSAIDs, steroids"
+     ]
+    },
+    {
+     "title": "Leukotrienes",
+     "points": [
+      "Call white cells in; tighten airways: wheeze"
+     ]
+    }
    ]
   },
   {
-   "title": "When it goes body-wide",
-   "link": "can flood as",
-   "kind": "danger",
-   "points": [
-    "Vessels widen: blood pressure drops",
-    "Vessels leak: lips, tongue, and throat swell",
-    "Airway tightens: wheezing",
-    "Give epinephrine first; less itch is not control"
+   "title": "Floating in blood",
+   "kind": "concept",
+   "link": "switched on",
+   "children": [
+    {
+     "title": "Bradykinin",
+     "points": [
+      "Throbbing pain; vessels widen and leak"
+     ]
+    },
+    {
+     "title": "Complement",
+     "points": [
+      "Over 20 proteins tag germs for eating"
+     ]
+    }
    ]
   },
   {
-   "title": "Hidden trouble",
-   "link": "may be masked by",
+   "title": "All at once, body-wide",
    "kind": "danger",
-   "points": [
-    "Ibuprofen can hide fever while infection worsens",
-    "Trust breathing, oxygen, and wound signs",
-    "Black stools: hold the drug and report",
-    "Low urine or rising creatinine: hold and report"
+   "link": "anaphylaxis",
+   "children": [
+    {
+     "title": "What you see",
+     "points": [
+      "BP drops, throat swells, wheezing"
+     ]
+    },
+    {
+     "title": "What you do",
+     "points": [
+      "Stop trigger; epinephrine first; call for help"
+     ]
+    }
    ]
   }
- ],
- "links": [
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Blocking prostaglandins eases pain, fever, and swelling"
-  },
-  {
-   "from": 0,
-   "to": 4,
-   "label": "Body-wide histamine release is part of anaphylaxis"
-  },
-  {
-   "from": 3,
-   "to": 5,
-   "label": "NSAIDs can mask fever and harm stomach and kidneys"
-  }
- ],
- "nclex": "Match the finding to the messenger, then the drug: itch means histamine, fever and pain mean prostaglandins, airway signs mean epinephrine now."
+ ]
 }

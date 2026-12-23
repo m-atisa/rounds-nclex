@@ -1,88 +1,45 @@
 {
- "center": "Safety: finding and preventing harm",
- "note": "Most harm starts small: a skipped step, a missed cue, or a guess.",
- "branches": [
+ "layout": "decide",
+ "center": "Is my client safe right now?",
+ "note": "Scan the client first, then the room, then the system, each time you enter.",
+ "start": "You walk into the room. Ask in this order:",
+ "checks": [
   {
-   "title": "Safety and quality",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Safety prevents harm to clients, visitors, staff",
-    "Quality raises the chance of good outcomes",
-    "Three pillars: organization, employees, clients"
-   ]
+   "ask": "Is there a sudden change in thinking, body, function, or behavior?",
+   "yes": "Stay, assess fully, and get help early.",
+   "why": "New confusion or slurred speech can mean low oxygen or stroke."
   },
   {
-   "title": "How harm happens",
-   "link": "explains",
-   "kind": "cause",
-   "points": [
-    "Incomplete assessment or skipped step",
-    "Honest mistakes in weak systems",
-    "Reused syringe spreads infection",
-    "Never event: serious and preventable"
-   ]
+   "ask": "Could this client fall?",
+   "yes": "Screen with a tool; match precautions to the score.",
+   "why": "A recent fall, IV line, weak gait, or walker adds risk."
   },
   {
-   "title": "Report and learn",
-   "link": "improves through",
-   "kind": "action",
-   "points": [
-    "Report errors and near misses",
-    "Honest error: support and fix the system",
-    "Risky shortcut: coach; reckless act: discipline"
-   ]
+   "ask": "Is there a hazard in the room?",
+   "yes": "Fix it now: low bed, call light, dry floor.",
+   "why": "Broken equipment: remove, tag, report. Never tape a cord."
   },
   {
-   "title": "Assess the client",
-   "link": "depends on",
-   "kind": "test",
-   "points": [
-    "Fall screen on admission, after change, after fall",
-    "Dizziness on standing: check pressure lying, standing",
-    "Ask directly about self-harm",
-    "Scan the room every time"
-   ]
-  },
-  {
-   "title": "Act on sudden change",
-   "link": "is protected by",
-   "kind": "danger",
-   "points": [
-    "New confusion: check oxygen, glucose, vital signs",
-    "Slurred speech or face droop: call stroke team",
-    "Breathing trouble: stay, sit up, treat, call",
-    "Stable now is not safe later"
-   ]
-  },
-  {
-   "title": "Partner with clients",
-   "link": "is shared by",
-   "kind": "teach",
-   "points": [
-    "Ask what and why about each medicine",
-    "Bring a support person",
-    "Use a trained interpreter, not family",
-    "Clean hands; report signs of infection"
-   ]
+   "ask": "Did an error or near miss happen?",
+   "yes": "Client first, then report it honestly.",
+   "why": "Reports help fix the system before someone is harmed."
   }
  ],
- "links": [
+ "otherwise": "Keep watching. Recheck when the client moves, gets a new drug, or changes. Feeling better does not prove the cause is gone.",
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Each report shows a weak spot"
+   "see": "Child with wheezing looks better; cause unknown",
+   "do": "Keep checking; weigh every trigger"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Baseline data make change visible"
+   "see": "Client does not speak English",
+   "do": "Qualified medical interpreter, not family"
   },
   {
-   "from": 5,
-   "to": 1,
-   "label": "A client who asks can stop an error"
+   "see": "Same syringe, new needle, next client",
+   "do": "Stop it; never reuse a syringe"
   }
  ],
- "nclex": "The nurse keeps the duty to assess and call the provider. Never hand it to family or an assistant."
+ "nclex": "Do not stop at the first answer that fits. Reassess often, and never hand your watching over to the family.",
+ "hook": "Client, fall, room, report: look in that order."
 }

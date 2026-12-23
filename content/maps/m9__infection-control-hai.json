@@ -1,89 +1,87 @@
 {
- "center": "Healthcare-associated infections (HAIs)",
- "note": "Infections linked to care, usually starting after 48 hours in a facility or after discharge.",
- "branches": [
+ "layout": "compare",
+ "center": "Which isolation precaution?",
+ "note": "Find how the germ travels. The route tells you the room, the gear, and the timing.",
+ "columns": [
   {
-   "title": "Where HAIs come from",
-   "link": "starts with",
-   "kind": "cause",
-   "points": [
-    "Most are endogenous: the client’s own flora",
-    "Exogenous germs come from hands, equipment, or the environment",
-    "Devices, surgery, steroids, and antibiotics raise the risk",
-    "Germs or signs present on admission usually are not HAIs"
+   "title": "Contact",
+   "kind": "action"
+  },
+  {
+   "title": "Droplet",
+   "kind": "concept"
+  },
+  {
+   "title": "Airborne",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Germs",
+   "cells": [
+    "MRSA, VRE, CRE, ESBL, C. difficile",
+    "Influenza, pertussis, mumps, meningococcal disease",
+    "Tuberculosis, measles, chickenpox (chickenpox adds contact)"
    ]
   },
   {
-   "title": "Four device and procedure infections",
-   "link": "often appears as",
-   "kind": "concept",
-   "points": [
-    "CAUTI: no catheter just for incontinence; closed system, bag low",
-    "CLABSI: scrub the hub; ask daily if the line is needed",
-    "SSI: clip hair, never shave",
-    "VAP: head of bed 30 to 45 degrees, oral care"
+   "label": "Room",
+   "cells": [
+    "Private, or share with the same germ",
+    "Private if possible; the door may stay open",
+    "Negative pressure; keep the door closed"
    ]
   },
   {
-   "title": "Clues to notice and report",
-   "link": "is suspected with",
-   "kind": "sign",
-   "points": [
-    "New fever, cloudy urine, or confusion with a catheter or central line",
-    "Several same infections on one unit: tell infection control",
-    "Isolated client hallucinating: check for delirium first"
+   "label": "Staff wear",
+   "cells": [
+    "Gown and gloves on entry",
+    "Surgical mask on entry",
+    "Fit-tested N95; seal check every time"
    ]
   },
   {
-   "title": "Match precaution to route",
-   "link": "is contained by",
-   "kind": "action",
-   "points": [
-    "Contact: MRSA, VRE, CRE, C. diff; gown and gloves",
-    "Droplet: influenza, pertussis; mask on room entry",
-    "Airborne: TB, measles, chickenpox; negative pressure room, fit-tested N95",
-    "Transport: surgical mask on an airborne or droplet client"
+   "label": "Moving the client",
+   "cells": [
+    "Cover the wound; clean gown; wash the client’s hands",
+    "Surgical mask on the client",
+    "Surgical mask on the client; warn the next area"
    ]
   },
   {
-   "title": "Clean, disinfect, or sterilize",
-   "link": "is prevented by",
-   "kind": "action",
-   "points": [
-    "C. diff: soap and water for hands, bleach for surfaces",
-    "Remove visible blood first, then disinfect",
-    "Boiling disinfects; it does not kill spores",
-    "Doubt about sterility means it is not sterile"
-   ]
-  },
-  {
-   "title": "Protect client and staff",
-   "link": "also requires",
-   "kind": "teach",
-   "points": [
-    "Isolation can cause boredom, sadness, and low self-esteem; visit often",
-    "Needlestick: wash first, then report at once",
-    "Never recap needles; hypoallergenic latex still has latex",
-    "Use no more PPE than the route needs"
+   "label": "Common trap",
+   "cells": [
+    "C. difficile: soap and water, then bleach surfaces",
+    "Mask goes on at the door, not at the bedside",
+    "Only immune staff for measles and chickenpox"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Hand hygiene before and after, gloves or not",
+  "Start on suspicion; do not wait for the culture",
+  "Visit often; isolation can cause loneliness and confusion"
+ ],
+ "tell": "Touch means contact. A cough within a few feet means droplet. Germs that float in the air mean airborne.",
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "Each device gives the client’s own germs a way in"
+   "see": "No negative-pressure room is free",
+   "do": "Mask the client; private room, door closed"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Start precautions on suspicion; do not wait for the culture"
+   "see": "Client on a ventilator is lying flat",
+   "do": "Raise the head 30 to 45 degrees; oral care"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Extra precautions add loneliness, not safety"
+   "see": "Dried blood on a bed rail",
+   "do": "Clean it off first, then disinfect"
+  },
+  {
+   "see": "Central line about to be used",
+   "do": "Scrub the hub; ask if it is still needed"
   }
  ],
- "nclex": "Find how the germ spreads, then choose the action that blocks that route for the most people first."
+ "nclex": "Pick the action that blocks the route for the most people first. Extra gear the route does not need is a wrong answer.",
+ "hook": "Airborne “My Chicken Has TB”: Measles, Chickenpox, Herpes zoster that is widespread, TB."
 }

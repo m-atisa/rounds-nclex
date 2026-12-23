@@ -1,90 +1,64 @@
 {
- "center": "Sleep, rest, and safety",
- "note": "Ask how much, how well, and how alert. Fix the cause before giving a sleeping pill.",
- "branches": [
+ "layout": "cycle",
+ "center": "The sleep cycle",
+ "note": "One cycle takes about 90 to 110 minutes and repeats all night. Every waking interrupts it.",
+ "steps": [
   {
-   "title": "How sleep works",
-   "link": "is built on",
+   "title": "Falling asleep: N1",
    "kind": "concept",
    "points": [
-    "One cycle: about 90–110 minutes",
-    "Three NREM stages, then REM with dreams",
-    "Deep sleep comes early; REM grows toward morning",
-    "Dark raises melatonin; morning raises cortisol"
-   ]
+    "Darkness raises melatonin",
+    "Pain, noise, caffeine, and screens block this step",
+    "Nurse: treat pain and noise first"
+   ],
+   "next": "drifts into"
   },
   {
-   "title": "Needs by age",
-   "link": "changes with",
-   "kind": "concept",
-   "points": [
-    "Newborn 14–17 hours; school-age 9–11",
-    "Teens 8–10, with a natural later bedtime",
-    "Adults 7–9; older adults 7–8",
-    "Aging: earlier, lighter, more waking"
-   ]
-  },
-  {
-   "title": "Assess",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "Trouble falling asleep or staying asleep?",
-    "Caffeine, alcohol, nicotine, screens, pain, worry",
-    "Usual schedule, including night work",
-    "Sleep diary and daytime alertness"
-   ]
-  },
-  {
-   "title": "Danger signs",
-   "link": "watches for",
-   "kind": "danger",
-   "points": [
-    "Hard to wake is never just deep sleep",
-    "Slow breathing after an opioid or sedative",
-    "New confusion: check oxygen and medicines first",
-    "Loud snoring with breathing pauses"
-   ]
-  },
-  {
-   "title": "Help sleep",
-   "link": "is improved by",
+   "title": "Light sleep: N2",
    "kind": "action",
    "points": [
-    "Treat pain and noise first",
-    "Group nonurgent care; keep required checks",
-    "Bright days, dark nights, same schedule",
-    "Safe path and light for night toileting"
-   ]
+    "Easily awakened; older adults have more light sleep",
+    "Nurse: group care, but keep required checks"
+   ],
+   "next": "sinks into"
   },
   {
-   "title": "Teach and evaluate",
-   "link": "is supported by",
-   "kind": "teach",
+   "title": "Deep sleep: N3",
+   "kind": "med",
    "points": [
-    "No alcohol as a sleep aid",
-    "Screens off for an hour before bed",
-    "Outcome: fewer awakenings and a rested, alert client",
-    "Time in bed does not prove sleep"
-   ]
-  }
- ],
- "links": [
-  {
-   "from": 2,
-   "to": 4,
-   "label": "The cause you find picks the action"
+    "Growth and repair; mostly early in the night",
+    "Hard to rouse, but the client does wake"
+   ],
+   "next": "rises into"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Check breathing before any sleep medicine"
-  },
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Aging does not explain breathing pauses or dozing off"
+   "title": "REM: dreaming",
+   "kind": "test",
+   "points": [
+    "Relaxed muscles, active brain, faster heart rate",
+    "Longer toward morning; alcohol cuts it short"
+   ],
+   "next": "then repeats from"
   }
  ],
- "nclex": "Cannot be awakened, new confusion, or slow breathing: go assess now. Otherwise find the cause before asking for a sleeping pill."
+ "cues": [
+  {
+   "see": "Client cannot be awakened",
+   "do": "Emergency: check breathing now; call for help"
+  },
+  {
+   "see": "Slow breathing after an opioid",
+   "do": "Stimulate; oxygen; prepare naloxone per protocol"
+  },
+  {
+   "see": "Loud snoring, breathing pauses, sleepy all day",
+   "do": "Report: possible sleep apnea"
+  },
+  {
+   "see": "Client asks for a sleeping pill",
+   "do": "Find the cause first: pain, worry, or noise"
+  }
+ ],
+ "nclex": "Cannot be awakened, new confusion, or slow breathing: assess now. Otherwise find the cause before asking for a sleeping pill.",
+ "hook": "Hours in bed are not hours asleep. Ask, “Do you wake up rested?” Adults need 7 to 9 hours; teens 8 to 10."
 }

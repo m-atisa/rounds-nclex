@@ -1,84 +1,108 @@
 {
- "center": "Conversions, rounding, safe notation",
- "note": "Get the units and the zeros right before you do any dose math.",
- "branches": [
+ "layout": "tree",
+ "center": "Units, rounding, safe writing",
+ "note": "Learn these cold. Almost every dose problem uses one.",
+ "groups": [
   {
-   "title": "Metric steps",
-   "link": "move three places",
+   "title": "Metric",
    "kind": "concept",
-   "points": [
-    "1 g = 1,000 mg",
-    "1 mg = 1,000 mcg",
-    "Going to a smaller unit: multiply by 1,000"
+   "link": "move 3 places",
+   "children": [
+    {
+     "title": "Weight",
+     "points": [
+      "1 g = 1,000 mg",
+      "1 mg = 1,000 mcg",
+      "0.25 mg = 250 mcg"
+     ]
+    },
+    {
+     "title": "Volume",
+     "points": [
+      "1 L = 1,000 mL"
+     ]
+    }
    ]
   },
   {
-   "title": "Pounds to kilograms",
+   "title": "Home measures",
+   "kind": "teach",
+   "link": "turn into mL",
+   "children": [
+    {
+     "title": "Spoons and ounces",
+     "points": [
+      "1 tsp = 5 mL",
+      "1 tbsp = 15 mL",
+      "1 oz = 30 mL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Body weight",
+   "kind": "test",
    "link": "divide by 2.2",
-   "kind": "action",
-   "points": [
-    "1 kg = 2.2 lb",
-    "Kilograms are a little less than half the pounds",
-    "Newborns: 16 oz of weight = 1 lb"
-   ]
-  },
-  {
-   "title": "Household and fluid volumes",
-   "link": "convert to mL",
-   "kind": "concept",
-   "points": [
-    "1 tsp = 5 mL and 1 tbsp = 15 mL",
-    "1 fluid oz = 30 mL",
-    "Urine: at least about 0.5 mL/kg/hr"
-   ]
-  },
-  {
-   "title": "24-hour clock",
-   "link": "write times in",
-   "kind": "action",
-   "points": [
-    "Afternoon and evening: add 12",
-    "12:30 AM is 0030; noon is 1200",
-    "Always use four digits"
+   "children": [
+    {
+     "title": "Pounds to kg",
+     "points": [
+      "44 lb ÷ 2.2 = 20 kg",
+      "Do not round early"
+     ]
+    }
    ]
   },
   {
    "title": "Rounding",
-   "link": "finish with",
-   "kind": "test",
-   "points": [
-    "Follow the question’s rounding rule first",
-    "Round only at the end",
-    "Under 1 mL: hundredths; over 1 mL: tenths"
+   "kind": "action",
+   "link": "once, at end",
+   "children": [
+    {
+     "title": "No rule given?",
+     "points": [
+      "Over 1 mL: nearest tenth",
+      "Under 1 mL: nearest hundredth"
+     ]
+    }
    ]
   },
   {
-   "title": "Dangerous notation",
-   "link": "avoid",
+   "title": "Writing it",
    "kind": "danger",
-   "points": [
-    "Write 0.5 mg, never .5 mg",
-    "Write 5 mg, never 5.0 mg",
-    "Write “units,” never U"
+   "link": "prevent misreads",
+   "children": [
+    {
+     "title": "Zeros",
+     "points": [
+      "0.5 mg, never .5 mg",
+      "5 mg, never 5.0 mg"
+     ]
+    },
+    {
+     "title": "Words",
+     "points": [
+      "Write units, daily, mcg",
+      "Never write U or QD"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 5,
-   "label": "A lost decimal point means a tenfold error"
+   "see": "Order in mg, label in mcg",
+   "do": "Convert first so both match"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Do not round the weight early"
+   "see": "Client ate 240 mL of ice chips",
+   "do": "Record about half: 120 mL"
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "Urine output is judged by weight"
+   "see": "Dose due at 7:45 PM",
+   "do": "Add 12: write 1945"
   }
  ],
- "nclex": "Convert first, keep full numbers, round last, and use a leading zero but never a trailing zero."
+ "nclex": "Convert first, do the full math, then round once at the end the way the question says.",
+ "hook": "“Smaller unit, bigger number.” Lead with a zero, never trail with one."
 }

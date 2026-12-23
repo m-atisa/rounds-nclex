@@ -1,90 +1,105 @@
 {
- "center": "How we sense, and what breaks",
- "note": "A stimulus must reach the brain and gain meaning.",
- "branches": [
+ "layout": "tree",
+ "center": "Cranial nerves the nurse uses",
+ "note": "Test one nerve at a time and link each to a safety action.",
+ "nclex": "Before calling a client confused, fix glasses, hearing aids, light, and noise. If a nerve finding threatens the airway, stop oral intake first.",
+ "hook": "LR6 SO4, rest 3: VI looks out to the side, IV looks down and in, III does the rest.",
+ "cues": [
   {
-   "title": "Sensory process",
-   "link": "works through",
+   "see": "Wet voice and cough with sips",
+   "do": "Keep NPO until swallow screen"
+  },
+  {
+   "see": "After head injury: one big pupil, droopy lid",
+   "do": "Report now: pressure on nerve III"
+  },
+  {
+   "see": "Weeks in a quiet isolation room, hallucinating",
+   "do": "Check vital signs, oxygen; add meaningful contact"
+  },
+  {
+   "see": "ICU client restless, alarms constant",
+   "do": "Overload: dim, quiet, cluster care"
+  }
+ ],
+ "groups": [
+  {
+   "title": "Eyes",
+   "kind": "sign",
+   "link": "see and move",
+   "children": [
+    {
+     "title": "II: sight",
+     "points": [
+      "Eye chart, one eye at a time"
+     ]
+    },
+    {
+     "title": "III, IV, VI: eye movement",
+     "points": [
+      "III also lifts the lid, shrinks the pupil",
+      "VI: cannot look toward the ear"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nose and ears",
    "kind": "concept",
-   "points": [
-    "Stimulus, receptor, impulse, perception",
-    "Reception receives; perception gives meaning",
-    "Perception needs an alert brain",
-    "Adaptation: the brain tunes out constant input"
+   "link": "smell, hear",
+   "children": [
+    {
+     "title": "I: smell",
+     "points": [
+      "Coffee, one nostril; never ammonia",
+      "Loss: smoke and gas detectors, date food"
+     ]
+    },
+    {
+     "title": "VIII: hearing, balance",
+     "points": [
+      "Loss or spinning: fall safety"
+     ]
+    }
    ]
   },
   {
-   "title": "Cranial nerves",
-   "link": "is tested by",
-   "kind": "test",
-   "points": [
-    "I smell, II sight, VIII hearing and balance",
-    "III, IV, VI move eyes; III also lid and pupil",
-    "V feels the face; VII moves it",
-    "IX, X swallow and gag; XI shrug; XII tongue"
-   ]
-  },
-  {
-   "title": "Deficit, deprivation, overload",
-   "link": "goes wrong as",
-   "kind": "concept",
-   "points": [
-    "Deficit: a damaged sense or nerve",
-    "Deprivation: too little or dull input",
-    "Overload: more input than the brain can handle",
-    "Quiet isolation room versus noisy ICU"
-   ]
-  },
-  {
-   "title": "Balance the input",
-   "link": "is helped by",
+   "title": "Face",
    "kind": "action",
-   "points": [
-    "Overload: dim, quiet, cluster care, explain alarms",
-    "Deprivation: clock, daylight, music, visits",
-    "Meaningful input beats a TV left on",
-    "Glasses and hearing aids in and working"
+   "link": "feel and move",
+   "children": [
+    {
+     "title": "V: feels and chews",
+     "points": [
+      "Cotton on cheek; clench the jaw"
+     ]
+    },
+    {
+     "title": "VII: moves face",
+     "points": [
+      "Smile, raise brows; also taste in front"
+     ]
+    }
    ]
   },
   {
-   "title": "Do not miss",
-   "link": "can signal",
+   "title": "Throat and neck",
    "kind": "danger",
-   "points": [
-    "Wet voice, weak gag, cough: keep NPO",
-    "New dilated pupil with droopy lid: report now",
-    "Sudden hallucinations: light, vital signs, oxygen",
-    "Marked taste or smell loss needs a workup"
-   ]
-  },
-  {
-   "title": "Teach for safety",
-   "link": "needs",
-   "kind": "teach",
-   "points": [
-    "Smell loss: smoke and gas detectors, dated food",
-    "Color blind: read labels, not colors",
-    "Numb feet: thermometer, daily look, shoes",
-    "Diabetes: dilated eye exam every year"
+   "link": "protect the airway",
+   "children": [
+    {
+     "title": "IX, X: swallow and gag",
+     "points": [
+      "Weak: NPO, then swallow screen"
+     ]
+    },
+    {
+     "title": "XI and XII",
+     "points": [
+      "XI shrugs shoulders; XII moves tongue"
+     ]
+    }
    ]
   }
- ],
- "links": [
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Too little: add meaning. Too much: subtract."
-  },
-  {
-   "from": 1,
-   "to": 4,
-   "label": "Failed nerve tests reveal airway and brain danger"
-  },
-  {
-   "from": 0,
-   "to": 2,
-   "label": "A break anywhere on the path changes perception"
-  }
- ],
- "nclex": "Before you call a client confused, fix the glasses, hearing aids, light, and noise. If a nerve finding threatens the airway, stop oral intake first."
+ ]
 }

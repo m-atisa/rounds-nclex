@@ -1,90 +1,64 @@
 {
- "center": "Grief in children and older adults",
- "note": "Age changes how grief looks and what helps. Tell the truth kindly and check safety.",
- "branches": [
+ "layout": "ladder",
+ "center": "How understanding of death grows",
+ "note": "Match your words to the age. At every age use honest words such as “died.”",
+ "axis": "Understanding of death grows",
+ "levels": [
   {
-   "title": "Child: ages 2 to 7",
-   "link": "is seen in",
-   "kind": "concept",
-   "points": [
-    "Ages 2 to 4: thinks death is temporary",
-    "Ages 5 to 7: “My thought caused it”",
-    "Play, nightmares, or bed-wetting can be normal",
-    "Keep routine; say “not your fault”"
-   ]
+   "title": "Ages 2 to 4",
+   "signs": [
+    "Thinks death is temporary",
+    "Clings, wets again, sleeps poorly"
+   ],
+   "do": "Keep routines, hold the child, give short honest answers"
   },
   {
-   "title": "Child: ages 8 to 18",
-   "link": "is seen in",
-   "kind": "sign",
-   "points": [
-    "Ages 8 to 11: acting out or withdrawing",
-    "May see death as punishment",
-    "Teens: anger at parents, lean on friends",
-    "Alcohol or danger-seeking: refer"
-   ]
+   "title": "Ages 5 to 7",
+   "signs": [
+    "“I made it happen”: magical thinking",
+    "Guilt, nightmares, or acts as if nothing happened"
+   ],
+   "do": "Say clearly: “It is not your fault”"
   },
   {
-   "title": "Talk with children",
-   "link": "is explained with",
-   "kind": "teach",
-   "points": [
-    "Say “died,” never “went to sleep”",
-    "Parents lead on beliefs and burial details",
-    "Invite talk, art, play; never force",
-    "Say who will take care of them"
-   ]
+   "title": "Ages 8 to 11",
+   "signs": [
+    "Knows death is final",
+    "Asks about the body; acts out or withdraws"
+   ],
+   "do": "Answer facts honestly; correct ideas of punishment"
   },
   {
-   "title": "A dying child or baby",
-   "link": "is eased by",
-   "kind": "action",
-   "points": [
-    "Treat pain on time; keep parents close",
-    "Ask what the child is thinking first",
-    "Stillbirth: privacy, name, offer holding, keepsakes",
-    "Oozing blood, low pressure: report now"
-   ]
+   "title": "Ages 12 to 18",
+   "signs": [
+    "Understands like an adult",
+    "Anger at parents; talks to friends; may use drugs"
+   ],
+   "do": "Invite talk, never force; ask about drugs and suicide"
   },
   {
-   "title": "Older adults",
-   "link": "piles up in",
-   "kind": "sign",
-   "points": [
-    "Many losses: spouse, driving, home, pets",
-    "Watch weight, hygiene, and missed medicines",
-    "Depression is never normal aging",
-    "Dementia: respond to the feeling"
-   ]
-  },
-  {
-   "title": "Danger and treatment",
-   "link": "needs help for",
-   "kind": "danger",
-   "points": [
-    "Hopeless words or a gun: ask about suicide",
-    "Terror and avoidance after violent death: refer",
-    "Antidepressants under 25: watch for suicidal thoughts",
-    "Avoid sleep aids; falls and confusion"
-   ]
+   "title": "Older adult",
+   "signs": [
+    "Many losses close together",
+    "Sleep, appetite, and independence may fade"
+   ],
+   "do": "Screen for depression and suicide; ask about guns"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "False beliefs need simple, true words"
+   "see": "Family tells a child “Grandpa is sleeping”",
+   "do": "Teach: say “died”; sleep may become scary"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Self-neglect can hide suicide risk"
+   "see": "Client with dementia asks for a dead spouse",
+   "do": "Respond to the feeling: “You miss her”"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Teen drinking is a warning, not a phase"
+   "see": "Parents after a stillbirth",
+   "do": "Offer time with the baby; never force"
   }
  ],
- "nclex": "Match the answer to the age, use the word “died,” and choose safety before teaching."
+ "nclex": "Regression and body complaints can be a child’s grief. Total silence, risky acts, or talk of joining the person needs help now.",
+ "hook": "Temporary, my fault, final, like an adult."
 }

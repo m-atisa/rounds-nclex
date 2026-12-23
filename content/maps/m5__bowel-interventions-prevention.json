@@ -1,88 +1,50 @@
 {
- "center": "Bowel care and prevention",
- "note": "What nurses do first to keep the bowel healthy, and when a drug is or is not safe.",
- "branches": [
+ "layout": "decide",
+ "center": "Which bowel care is safe?",
+ "note": "Rule out danger before you give anything that moves or slows the bowel.",
+ "start": "A client asks for help with their bowels. Ask in this order:",
+ "checks": [
   {
-   "title": "Fluid and fiber first",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Fiber holds water, so it needs fluid to work.",
-    "Raise fiber slowly. Goal: 25 g women, 38 g men.",
-    "Check for a fluid limit first (heart failure, kidney disease)."
-   ]
+   "ask": "Swollen belly, vomiting, no gas, or unexplained belly pain?",
+   "yes": "Hold laxatives; call the provider.",
+   "why": "Pushing against a blockage can burst the bowel."
   },
   {
-   "title": "Bowel training",
-   "link": "builds a habit through",
-   "kind": "action",
-   "points": [
-    "Same time daily, after a meal, often breakfast.",
-    "Upright, feet supported, leaning forward, private, unhurried.",
-    "Assistive personnel can help with toileting; the nurse evaluates.",
-    "A pattern may take weeks."
-   ]
+   "ask": "Diarrhea with fever or blood?",
+   "yes": "Check with provider before loperamide.",
+   "why": "Slowing the bowel can trap the germ or toxin."
   },
   {
-   "title": "Protect skin and stoma",
-   "link": "protects skin with",
-   "kind": "action",
-   "points": [
-    "Clean gently after every stool, pat dry, apply a barrier.",
-    "Empty the pouch at one-third to one-half full.",
-    "Cut the opening only slightly larger than the stoma.",
-    "Upset client: listen first, teach after."
-   ]
+   "ask": "Heart failure, kidney disease, or a fluid limit?",
+   "yes": "Follow the limit before pushing fluids.",
+   "why": "2,000 mL a day is not safe for everyone."
   },
   {
-   "title": "Bowel medicines",
-   "link": "sometimes needs",
-   "kind": "med",
-   "points": [
-    "Bulk-formers (psyllium): take with a full glass of water.",
-    "Docusate prevents straining; it is not for fast relief.",
-    "Opioid constipation usually needs a stimulant added.",
-    "Loperamide: check first if fever or bloody stool."
-   ]
+   "ask": "Taking opioids every day?",
+   "yes": "Ask for a stimulant, such as senna.",
+   "why": "A stool softener alone rarely fixes opioid constipation."
   },
   {
-   "title": "Prevent and screen",
-   "link": "is improved by",
-   "kind": "teach",
-   "points": [
-    "Do not ignore the urge. Stay active. Do not smoke.",
-    "No standard screening test: ask directly and kindly.",
-    "Travel: treated water, well-cooked food, clean hands.",
-    "Leaking is never normal aging."
-   ]
-  },
-  {
-   "title": "Hold and report",
-   "link": "is unsafe when",
-   "kind": "danger",
-   "points": [
-    "Distention, vomiting, no gas: hold laxatives and notify.",
-    "Diarrhea with fever or blood: call before an antidiarrheal.",
-    "New agitation in dementia: check the bowel before a sedative."
-   ]
+   "ask": "Is there an ostomy?",
+   "yes": "Empty at one-third to one-half full.",
+   "why": "A heavy pouch pulls loose and burns skin."
   }
  ],
- "links": [
+ "otherwise": "Start with habits: fiber added slowly, fluid, walking, and toilet time after breakfast. Drugs come later.",
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Lifestyle steps come before drugs"
+   "see": "Client raised fiber but not fluid",
+   "do": "Add fluid, or stool gets harder"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "A laxative against a blockage can perforate the bowel"
+   "see": "Dementia client newly restless",
+   "do": "Check for constipation"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Answering the urge prevents hard stool"
+   "see": "Client grieving over a new ostomy",
+   "do": "Listen first; teach later"
   }
  ],
- "nclex": "Before any bowel drug, ask two things: is there a sign of obstruction or infection, and does this drug match the cause?"
+ "nclex": "Never give a laxative when obstruction is possible. Hold it, assess the belly, and notify the provider.",
+ "hook": "“No gas? No go.” Hold the laxative and call."
 }

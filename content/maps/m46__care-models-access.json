@@ -1,90 +1,117 @@
 {
- "center": "Getting the right care, paid for",
- "note": "Keep the client safe first. Then fix what blocks care.",
- "branches": [
+ "layout": "tree",
+ "center": "Who pays, and who guides care?",
+ "note": "Match the client to coverage and a helper, but treat emergencies before asking about money.",
+ "nclex": "Assess and treat first. Then choose the respectful answer that fixes the barrier. Reject blame, delay, and short-term workarounds.",
+ "hook": "MediCARE: we care for elders. MedicAID: aid for low income.",
+ "cues": [
   {
-   "title": "Three care frameworks",
-   "link": "begins with",
+   "see": "Half doses of insulin, nausea, deep breathing",
+   "do": "Assess now: ketoacidosis; cost help comes after"
+  },
+  {
+   "see": "Uninsured, in labor, clerk wants payment first",
+   "do": "Screen and stabilize now: emergency law"
+  },
+  {
+   "see": "“We earn too much for Medicaid,” sick child",
+   "do": "Refer to CHIP"
+  },
+  {
+   "see": "Chest pressure, fears the bill",
+   "do": "Call 911; money talk later"
+  }
+ ],
+ "groups": [
+  {
+   "title": "Public coverage",
    "kind": "concept",
-   "points": [
-    "Managed care: cost and quality for groups",
-    "Case management: connects one complex client",
-    "Patient-focused: client’s wishes lead",
-    "Unsafe wish: ask why, explain, offer options"
+   "link": "pays",
+   "children": [
+    {
+     "title": "Medicare",
+     "points": [
+      "65 or older, disability, or kidney failure",
+      "No long-term custodial care"
+     ]
+    },
+    {
+     "title": "Medicaid",
+     "points": [
+      "Low income; long nursing home stays"
+     ]
+    },
+    {
+     "title": "CHIP",
+     "points": [
+      "Children just above the Medicaid limit"
+     ]
+    }
    ]
   },
   {
-   "title": "Blocked access",
-   "link": "comes from",
-   "kind": "cause",
-   "points": [
-    "Step 1: get in, usually with coverage",
-    "Step 2: reach a site with the service",
-    "Step 3: find a provider they trust",
-    "Rural distance; no interpreter; cost"
-   ]
-  },
-  {
-   "title": "Who pays",
-   "link": "is judged by",
+   "title": "Private plans",
    "kind": "test",
-   "points": [
-    "Medicare: 65+, disability, or kidney failure",
-    "Medicaid: low income; long nursing home stays",
-    "CHIP: child above the Medicaid limit",
-    "Underinsured: has a plan, needs not covered"
+   "link": "trade-offs",
+   "children": [
+    {
+     "title": "HMO",
+     "points": [
+      "Costs less; needs referral; stay in network"
+     ]
+    },
+    {
+     "title": "PPO",
+     "points": [
+      "Costs more; see specialists without referral"
+     ]
+    }
    ]
   },
   {
-   "title": "Nurse actions",
-   "link": "needs",
-   "kind": "action",
-   "points": [
-    "Case manager referral on admission",
-    "HMO: arrange referral before discharge",
-    "No regular provider: book a medical home",
-    "No coverage: sliding-fee clinic, social work"
-   ]
-  },
-  {
-   "title": "Emergency law",
-   "link": "protects by",
+   "title": "No or weak coverage",
    "kind": "danger",
-   "points": [
-    "Screen everyone, whatever they can pay",
-    "Stabilize, or arrange a proper transfer",
-    "Payment questions never delay screening",
-    "Not insurance; no free follow-up"
+   "link": "safety net",
+   "children": [
+    {
+     "title": "Emergency law (EMTALA)",
+     "points": [
+      "Screen and stabilize everyone",
+      "Not insurance; no free follow-up"
+     ]
+    },
+    {
+     "title": "Community health center",
+     "points": [
+      "Sliding fee; low-cost vaccines"
+     ]
+    }
    ]
   },
   {
-   "title": "Teach when to go",
-   "link": "needs",
-   "kind": "teach",
-   "points": [
-    "911: chest pressure, one-sided weakness, heavy bleeding",
-    "Pregnant with headache and spots: 911",
-    "Colds and refills: clinic",
-    "Rationing pills: assess, then find help"
+   "title": "Who guides care",
+   "kind": "action",
+   "link": "frameworks",
+   "children": [
+    {
+     "title": "Case management",
+     "points": [
+      "One complex client; starts at admission"
+     ]
+    },
+    {
+     "title": "Managed care",
+     "points": [
+      "Cost and quality for groups"
+     ]
+    },
+    {
+     "title": "Patient-focused care",
+     "points": [
+      "The client’s wishes lead"
+     ]
+    }
    ]
   }
- ],
- "links": [
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Name the blocked step, then fix it"
-  },
-  {
-   "from": 2,
-   "to": 4,
-   "label": "Emergency screening does not depend on coverage"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "label": "Cost fear delays emergency care"
-  }
- ],
- "nclex": "Assess and treat first. Then choose the respectful answer that fixes the barrier. Reject blame, delay, and short-term workarounds."
+ ]
 }

@@ -73,21 +73,50 @@ export function applyLesson(t, c) {
 
 const KINDS = ['concept', 'cause', 'sign', 'test', 'action', 'med', 'teach', 'danger'];
 const wc = (s) => plain(s).split(' ').filter(Boolean).length;
+/** Word and item limits keep every map on one printed page with room to write. */
 export function checkMap(key, m) {
   const e = [];
-  const E = (x) => e.push(`map ${key}: ${x}`);
-  if (!m.center || wc(m.center) > 7) E('center must be 1–7 words');
-  if (!m.note || wc(m.note) > 20) E('note must be 1–20 words');
-  if (m.branches?.length !== 6) E('needs exactly 6 branches');
-  m.branches?.forEach((b, i) => {
-    if (!b.title || wc(b.title) > 6) E(`branch ${i} title must be 1–6 words`);
-    if (!b.link || wc(b.link) > 5) E(`branch ${i} link must be 1–5 words`);
-    if (!KINDS.includes(b.kind)) E(`branch ${i} kind "${b.kind}" not one of ${KINDS.join('|')}`);
-    if (!(b.points?.length >= 3 && b.points.length <= 4)) E(`branch ${i} needs 3–4 points`);
-    b.points?.forEach((p) => wc(p) > 14 && E(`branch ${i} point over 14 words: ${p}`));
-  });
-  if (!(m.links?.length >= 2 && m.links.length <= 4)) E('needs 2–4 links');
-  m.links?.forEach((l) => { if (!(l.from >= 0 && l.from < 6 && l.to >= 0 && l.to < 6 && l.from !== l.to && l.label && wc(l.label) <= 12)) E('bad link ' + JSON.stringify(l)); });
-  if (!m.nclex || wc(m.nclex) > 30) E('nclex must be 1–30 words');
+  const E = (x) => e.push(`map ${key} (${m.layout}): ${x}`);
+  const text = (v, max, name) => { if (typeof v !== 'string' || !v.trim() || wc(v) > max) E(`${name} must be 1–${max} words: ${JSON.stringify(v)?.slice(0, 90)}`); else if (/[<>]|—/.test(v)) E(`${name}: no HTML, "<", ">" or em dash: ${v.slice(0, 60)}`); };
+  const list = (v, lo, hi, max, name) => { if (!Array.isArray(v) || v.length < lo || v.length > hi) return E(`${name} needs ${lo}–${hi} items`); v.forEach((x, i) => text(x, max, `${name}[${i}]`)); };
+  const arr = (v, lo, hi, name, fn) => { if (!Array.isArray(v) || v.length < lo || v.length > hi) return E(`${name} needs ${lo}–${hi} items`); v.forEach((x, i) => fn(x, `${name}[${i}]`)); };
+  const kind = (b, n) => { if (!KINDS.includes(b.kind)) E(`${n}.kind "${b.kind}" not one of ${KINDS.join('|')}`); };
+  text(m.center, 7, 'center'); text(m.note, 20, 'note'); text(m.nclex, 26, 'nclex'); text(m.hook, 24, 'hook');
+  arr(m.cues, 3, 4, 'cues', (c, n) => { text(c.see, 11, n + '.see'); text(c.do, 11, n + '.do'); });
+  const box = (b, n, lo, hi, w = 13) => { text(b.title, 6, n + '.title'); kind(b, n); list(b.points, lo, hi, w, n + '.points'); };
+  switch (m.layout) {
+    case 'hub':
+      arr(m.branches, 6, 6, 'branches', (b, n) => { box(b, n, 3, 4); text(b.link, 5, n + '.link'); });
+      arr(m.links, 2, 3, 'links', (l, n) => { text(l.label, 11, n + '.label'); if (!(l.from >= 0 && l.from < 6 && l.to >= 0 && l.to < 6 && l.from !== l.to)) E(n + ' from/to must be two different boxes 0–5'); });
+      break;
+    case 'flow':
+      arr(m.steps, 4, 6, 'steps', (s, n) => { box(s, n, 2, 4, 12); if (s.next !== undefined) text(s.next, 4, n + '.next'); });
+      break;
+    case 'cycle':
+      arr(m.steps, 4, 6, 'steps', (s, n) => { box(s, n, 2, 3, 12); text(s.next, 6, n + '.next'); });
+      break;
+    case 'compare':
+      arr(m.columns, 2, 4, 'columns', (c, n) => { text(c.title, 5, n + '.title'); kind(c, n); });
+      arr(m.rows, 4, 6, 'rows', (r, n) => { text(r.label, 4, n + '.label'); list(r.cells, m.columns?.length, m.columns?.length, m.columns?.length > 2 ? 12 : 16, n + '.cells'); });
+      list(m.shared, 2, 3, 13, 'shared'); text(m.tell, 30, 'tell');
+      break;
+    case 'tree':
+      arr(m.groups, 2, 5, 'groups', (g, n) => { text(g.title, 5, n + '.title'); kind(g, n); text(g.link, 3, n + '.link'); arr(g.children, 1, 3, n + '.children', (c, k) => { text(c.title, 6, k + '.title'); list(c.points, 1, 3, 11, k + '.points'); }); });
+      break;
+    case 'pathway':
+      list(m.causes, 3, 5, 10, 'causes'); list(m.chain, 3, 5, 12, 'chain'); list(m.early, 2, 4, 9, 'early'); list(m.late, 2, 4, 9, 'late');
+      arr(m.actions, 3, 5, 'actions', (a, n) => { text(a.do, 9, n + '.do'); text(a.why, 10, n + '.why'); });
+      break;
+    case 'ladder':
+      text(m.axis, 7, 'axis');
+      arr(m.levels, 3, 5, 'levels', (l, n) => { text(l.title, 6, n + '.title'); list(l.signs, 2, 3, 11, n + '.signs'); text(l.do, 14, n + '.do'); });
+      break;
+    case 'decide':
+      text(m.start, 14, 'start'); text(m.otherwise, 22, 'otherwise');
+      arr(m.checks, 3, 5, 'checks', (c, n) => { text(c.ask, 14, n + '.ask'); text(c.yes, 11, n + '.yes'); text(c.why, 13, n + '.why'); });
+      break;
+    default:
+      E('layout must be hub|flow|cycle|compare|tree|pathway|ladder|decide');
+  }
   return e;
 }

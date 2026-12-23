@@ -1,88 +1,73 @@
 {
- "center": "Skin changes from birth to old age",
- "note": "Know what is normal at each age so the abnormal finding stands out.",
- "branches": [
+ "layout": "compare",
+ "center": "Skin by age: expected or report?",
+ "note": "Know what is normal at each age, so the abnormal finding stands out.",
+ "columns": [
   {
-   "title": "How skin ages",
-   "link": "happens by",
-   "kind": "concept",
-   "points": [
-    "Inside aging: genes and time, starting near age 20",
-    "Outside aging: sun, smoking, pollution, chemicals",
-    "Outside damage is largely preventable"
+   "title": "Expected",
+   "kind": "action"
+  },
+  {
+   "title": "Report or act",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Newborn",
+   "cells": [
+    "White coating, tiny white bumps, blotchy rash that comes and goes",
+    "Fever of 100.4°F (38°C) or higher under 3 months, even without a rash"
    ]
   },
   {
-   "title": "Newborn skin",
-   "link": "begins with",
-   "kind": "sign",
-   "points": [
-    "Normal: vernix, milia, blotches with pale centers, birthmarks",
-    "Thin skin loses heat and absorbs products easily",
-    "Record blue-gray patches so they are not called bruises",
-    "Blisters, crusts, or poor feeding: report"
+   "label": "Blue-gray patches",
+   "cells": [
+    "Flat birthmark on lower back or buttocks: chart size and place at birth",
+    "New bruises that form a pattern or do not match the story"
    ]
   },
   {
-   "title": "Childhood rashes",
-   "link": "is known for",
-   "kind": "sign",
-   "points": [
-    "Slapped cheeks, then lacy rash: fifth disease",
-    "High fever, then rash as fever breaks: roseola",
-    "Diaper rash sparing folds: irritant; in folds with spots: yeast",
-    "Children lose fluid and heat faster"
+   "label": "Child",
+   "cells": [
+    "Slapped-cheek rash; roseola rash as the fever ends",
+    "Rash with fever, sleepiness, or poor feeding"
    ]
   },
   {
-   "title": "Teens and pregnancy",
-   "link": "shifts with hormones in",
-   "kind": "concept",
-   "points": [
-    "Teens: more oil, sweat, and acne; protect self-esteem",
-    "Pregnancy: dark line, stretch marks, and itch are expected",
-    "Itchy palms and soles in pregnancy: report"
+   "label": "Pregnancy",
+   "cells": [
+    "Dark midline, face patches, stretch marks, mild belly itch",
+    "Strong itch on palms and soles: possible liver problem"
    ]
   },
   {
-   "title": "Protect older skin",
-   "link": "needs care to",
-   "kind": "action",
-   "points": [
-    "Lift, don’t drag; pat, don’t rub",
-    "Pad, don’t tape; lukewarm, not hot",
-    "Bathe every other day, then moisturize damp skin",
-    "Purple forearm patches and dry skin are expected"
-   ]
-  },
-  {
-   "title": "Report at any age",
-   "link": "always includes",
-   "kind": "danger",
-   "points": [
-    "Bruises in patterns, protected areas, or different stages",
-    "A changing mole or a sore that won’t heal",
-    "Rash with fever, poor feeding, or sleepiness",
-    "Skin tear with spreading redness or pus"
+   "label": "Older adult",
+   "cells": [
+    "Dry, thin skin, age spots, flat purple forearm patches",
+    "Skin tear with spreading redness or pus; sore that will not heal"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "A mole that changes is reported at any age",
+  "Lift, do not drag; pat, do not rub"
+ ],
+ "tell": "Harmless findings stay flat, fade, or match the age. Worrying ones spread, change, form a pattern, or come with illness.",
+ "cues": [
   {
-   "from": 4,
-   "to": 5,
-   "label": "Rough handling causes new tears and bruises"
+   "see": "Parent wants to scrub off the white coating",
+   "do": "Teach: leave it; it protects the skin"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "A newborn with rash and fever is seen first"
+   "see": "Pregnant visitor exposed to fifth disease",
+   "do": "Have them call their provider"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "Less collagen, oil, and fat make skin fragile"
+   "see": "Older adult with fragile forearms",
+   "do": "Gauze wrap, no tape; pad the rails"
   }
  ],
- "nclex": "Cross out the normal changes for the client’s age. The finding left over, such as infection, patterned bruises, or a changing mole, is the answer."
+ "nclex": "Bruises in different stages, in hidden places, or with a story that does not fit mean possible abuse. Assess in private and report.",
+ "hook": "Flat and fading: fine. Fever, pattern, or change: phone."
 }

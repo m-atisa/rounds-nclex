@@ -17,13 +17,16 @@ import { ProgressPage } from './pages/Progress';
 import { Vocab } from './pages/Vocab';
 import { FinalTestPage } from './pages/FinalTest';
 import { ConceptMapPage } from './pages/ConceptMap';
+import { FilePage, FilesPage, LessonFilesPage } from './pages/Files';
 import { NotFound } from './pages/NotFound';
+import { Crash } from './pages/Crash';
 import './styles/app.css';
 
 // Hash routing keeps deep links working on static hosting (GitHub Pages) without server rewrites.
 const router = createHashRouter([
   {
     element: <Layout />,
+    errorElement: <Crash />,
     children: [
       { path: '/', element: <Home /> },
       { path: '/learn', element: <Learn /> },
@@ -32,6 +35,9 @@ const router = createHashRouter([
       { path: '/learn/:moduleId', element: <ModulePage /> },
       { path: '/learn/:moduleId/:topicId', element: <TopicPage /> },
       { path: '/learn/:moduleId/:topicId/map', element: <ConceptMapPage /> },
+      { path: '/learn/:moduleId/:topicId/files', element: <LessonFilesPage /> },
+      { path: '/files', element: <FilesPage /> },
+      { path: '/files/:docId', element: <FilePage /> },
       { path: '/flashcards', element: <Flashcards /> },
       { path: '/practice', element: <PracticeBuilder /> },
       { path: '/dosage', element: <DosagePage /> },

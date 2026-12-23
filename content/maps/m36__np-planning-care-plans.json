@@ -1,86 +1,83 @@
 {
- "center": "Planning and care plans",
- "note": "Decide with the client what should change, and how you will know it did.",
- "branches": [
+ "layout": "compare",
+ "center": "Goal, outcome, or intervention?",
+ "note": "Most planning errors mix up these three. Ask: who is doing it?",
+ "columns": [
   {
-   "title": "Goals and outcomes",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Goal: the client response you hope for.",
-    "Outcome: something you see or measure that proves it.",
-    "Short-term: hours to days. Long-term: a week to months."
+   "title": "Goal",
+   "kind": "concept"
+  },
+  {
+   "title": "Outcome",
+   "kind": "test"
+  },
+  {
+   "title": "Intervention",
+   "kind": "action"
+  }
+ ],
+ "rows": [
+  {
+   "label": "What it is",
+   "cells": [
+    "The healthy response you hope for",
+    "The measurable proof it happened",
+    "What the nurse does to help"
    ]
   },
   {
-   "title": "Write a good goal",
-   "link": "is written with",
-   "kind": "action",
-   "points": [
-    "Client, action verb, measurable result, time limit.",
-    "One goal per diagnosis, one action per goal.",
-    "Use state, show, walk. Avoid know, understand, feel better.",
-    "Ask what matters most to the client."
+   "label": "Who acts",
+   "cells": [
+    "The client will...",
+    "The client shows or states...",
+    "The nurse assists, teaches, gives..."
    ]
   },
   {
-   "title": "The plan of care",
-   "link": "is recorded in",
-   "kind": "concept",
-   "points": [
-    "Starts at admission. Covers the top 3–5 problems.",
-    "Update it as soon as the client changes.",
-    "The registered nurse develops it; others give input."
+   "label": "Example",
+   "cells": [
+    "Clear airway",
+    "SpO2 92 percent or higher within 48 hours",
+    "Teach coughing every 2 hours while awake"
    ]
   },
   {
-   "title": "Plan formats",
-   "link": "can be laid out as",
-   "kind": "teach",
-   "points": [
-    "Column plan: 3, 4, or 5 columns, read across.",
-    "Concept map: client in the center, links show patterns.",
-    "Standardized plan: preprinted, so individualize it.",
-    "Clinical pathway: provider-ordered, team plan, day by day."
+   "label": "Must have",
+   "cells": [
+    "One goal for each nursing diagnosis",
+    "Action verb, how well, and by when",
+    "What, how much, how often"
    ]
   },
   {
-   "title": "Share decisions",
-   "link": "works best with",
-   "kind": "teach",
-   "points": [
-    "Best model: client and provider decide together.",
-    "Preschooler: play. School-age: handle equipment. Teen: include directly.",
-    "Memory loss: one step at a time, repeat calmly."
-   ]
-  },
-  {
-   "title": "Avoid these errors",
-   "link": "fails when",
-   "kind": "danger",
-   "points": [
-    "\"The nurse will…\" is an intervention, not a goal.",
-    "A preprinted plan left blank or unchanged.",
-    "A pathway change (variance) that no one documents."
+   "label": "Common error",
+   "cells": [
+    "Written about the nurse",
+    "“Understand,” “know,” or “feel better”",
+    "Vague: “Encourage fluids”"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Short-term is hours to days; long-term is a week to months.",
+  "List the top 3 to 5 diagnoses; begin planning at admission.",
+  "Update the plan as soon as the client changes."
+ ],
+ "tell": "“The client will walk to the bathroom by day 3” is a goal. “Assist the client to walk” is an intervention.",
+ "cues": [
   {
-   "from": 4,
-   "to": 1,
-   "label": "Clients work hardest on goals they value"
+   "see": "Answer choice begins “The nurse will...”",
+   "do": "Reject it as a goal"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Vague verbs cannot be measured"
+   "see": "Preprinted care plan",
+   "do": "Add this client’s own goals and needs"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Every format must be kept current and individual"
+   "see": "Client dislikes the goal",
+   "do": "Set a new goal together"
   }
  ],
- "nclex": "Pick the goal that starts with the client and has one action you can see, a realistic measure, and a time limit."
+ "nclex": "Pick the goal that is about the client, can be measured, has a deadline, and matters to the client.",
+ "hook": "“Who, does what, how well, by when?”"
 }

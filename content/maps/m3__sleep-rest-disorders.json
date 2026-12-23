@@ -1,90 +1,95 @@
 {
- "center": "Sleep–rest disorders",
- "note": "Safety order: breathing first, then falls and driving, then comfort.",
- "branches": [
+ "layout": "compare",
+ "center": "Which sleep disorder is it?",
+ "note": "Ask what happens at night, what happens by day, and what the bed partner sees.",
+ "columns": [
   {
    "title": "Insomnia",
-   "link": "includes",
-   "kind": "concept",
-   "points": [
-    "Trouble falling or staying asleep",
-    "Chronic: 3 nights a week for 3 months",
-    "First: find the cause, then CBT-I",
-    "Up after 20 minutes; same wake time daily"
-   ]
+   "kind": "concept"
   },
   {
-   "title": "Sleep apnea",
-   "link": "includes",
-   "kind": "sign",
-   "points": [
+   "title": "Obstructive sleep apnea",
+   "kind": "danger"
+  },
+  {
+   "title": "Narcolepsy",
+   "kind": "cause"
+  },
+  {
+   "title": "Restless legs",
+   "kind": "med"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Main clue",
+   "cells": [
+    "Cannot fall or stay asleep",
     "Loud snoring, pauses, morning headache",
-    "Apnea: 10 seconds or more",
-    "AHI: 5 mild, 15 moderate, 30 severe",
-    "No chest movement in the pause: central"
+    "Sudden sleep attacks by day",
+    "Evening urge to move; moving helps"
    ]
   },
   {
-   "title": "Narcolepsy and restless legs",
-   "link": "includes",
-   "kind": "sign",
-   "points": [
-    "Sleep attacks; weak knees with laughter, still aware",
-    "Restless legs: evening urge, relieved by moving",
-    "Check ferritin and iron first",
-    "Kicks during sleep: limb movement disorder"
+   "label": "Do not miss",
+   "cells": [
+    "Chronic: 3 nights weekly for 3 months",
+    "Pauses of 10 seconds or more",
+    "Knees buckle with laughter, still awake",
+    "Low iron; check ferritin first"
    ]
   },
   {
-   "title": "Tests and CPAP",
-   "link": "is checked and treated with",
-   "kind": "action",
-   "points": [
-    "Lab sleep study is the full test",
-    "Home test: likely sleep apnea, healthy heart and lungs",
-    "CPAP all night, every sleep",
-    "Fix leaks and dryness; bring it to surgery"
+   "label": "How it is found",
+   "cells": [
+    "Sleep diary for 1–2 weeks",
+    "Sleep study; events per hour: 5, 15, 30",
+    "Overnight and daytime sleep studies",
+    "The client’s story plus iron tests"
    ]
   },
   {
-   "title": "Sleep medicines",
-   "link": "may be treated with",
-   "kind": "med",
-   "points": [
-    "Zolpidem group: stop after sleep driving or walking",
-    "No alcohol, opioids, or next-day drowsy driving",
-    "Older adults: avoid; falls and confusion",
-    "Suvorexant: not in narcolepsy"
+   "label": "Main treatment",
+   "cells": [
+    "CBT-I first, not a pill",
+    "CPAP every time asleep",
+    "Wake-promoting medicine, planned naps",
+    "Iron if low; gabapentin-type medicine"
    ]
   },
   {
-   "title": "Keep clients safe",
-   "link": "puts clients at risk of",
-   "kind": "danger",
-   "points": [
-    "Apnea plus opioids: head up, CPAP, oxygen monitor",
-    "Drowsy driver: arrange another ride",
-    "Sleepwalker: lock doors, gate stairs, guide back",
-    "Bedwetting: never punish"
+   "label": "Teach",
+   "cells": [
+    "Up after 20 minutes; same wake time",
+    "Lose weight, no alcohol, sleep on side",
+    "No driving until controlled",
+    "Skip caffeine, alcohol, and diphenhydramine"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Drowsy driver: arrange another ride today",
+  "Older adults: avoid sleeping pills when possible; falls and confusion"
+ ],
+ "tell": "Awake with an urge to move: restless legs. Asleep and kicking without knowing it: periodic limb movements.",
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "CPAP splints the throat open"
+   "see": "Sleep apnea client needs an opioid after surgery",
+   "do": "CPAP on, head up, continuous oxygen monitor"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "sedatives raise fall and breathing risk"
+   "see": "Drove while asleep after taking zolpidem",
+   "do": "Stop the drug; report it"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "sleep attacks make driving unsafe"
+   "see": "Child screams, stares, and will not wake",
+   "do": "Night terror: keep safe, do not shake"
+  },
+  {
+   "see": "Hard to rouse, breathing slowly",
+   "do": "Wake the client; support breathing; call"
   }
  ],
- "nclex": "Hard to rouse with slow breathing? Wake the client first. For poor sleep, assess the cause before you give a pill."
+ "nclex": "Find the cause of poor sleep before giving a pill. Check breathing before any sedative or opioid.",
+ "hook": "Apnea severity goes 5, 15, 30: mild, moderate, severe."
 }

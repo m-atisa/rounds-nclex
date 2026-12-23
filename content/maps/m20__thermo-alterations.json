@@ -1,90 +1,66 @@
 {
-  "center": "Too hot or too cold",
-  "note": "Find the cause and check the brain. Then cool fast, or warm the trunk first.",
-  "branches": [
-    {
-      "title": "Fever or overheating?",
-      "link": "starts by asking",
-      "kind": "concept",
-      "points": [
-        "Fever: thermostat set higher by infection",
-        "Overheating: thermostat normal, heat wins",
-        "Fever medicine helps only fever",
-        "Overheating needs physical cooling"
-      ]
-    },
-    {
-      "title": "Heat exhaustion or stroke?",
-      "link": "is sorted by",
-      "kind": "sign",
-      "points": [
-        "Exhaustion: sweaty, dizzy, thinking stays clear",
-        "Stroke: confusion, seizure, or coma",
-        "Stroke is usually above 40°C (104°F)",
-        "Sweating does not rule out stroke"
-      ]
-    },
-    {
-      "title": "Cool heat stroke fast",
-      "link": "is treated by",
-      "kind": "action",
-      "points": [
-        "Ice-water tub, or ice at neck, armpits, groin",
-        "Core probe: rectal or esophageal",
-        "Stop near 38.9°C (102°F)",
-        "Nothing by mouth if confused"
-      ]
-    },
-    {
-      "title": "Surgery heat crisis",
-      "link": "can strike as",
-      "kind": "danger",
-      "points": [
-        "Malignant hyperthermia: inherited; set off by anesthesia",
-        "First signs: rising exhaled CO2, stiff jaw, fast pulse",
-        "Stop the gas; call for help",
-        "Give dantrolene; watch potassium"
-      ]
-    },
-    {
-      "title": "Warm the cold client",
-      "link": "is reversed by",
-      "kind": "action",
-      "points": [
-        "Remove wet clothes; keep flat; move gently",
-        "Warm trunk first, never limbs first",
-        "No shivering plus drowsy means worse",
-        "Frostbite: 37 to 39°C water; never rub"
-      ]
-    },
-    {
-      "title": "Teach families",
-      "link": "is prevented by",
-      "kind": "teach",
-      "points": [
-        "Under 3 months: 38°C needs care now",
-        "Sip fluids often; watch wet diapers",
-        "No aspirin, alcohol rubs, or cold baths",
-        "Check the back seat; call 911"
-      ]
-    }
-  ],
-  "links": [
-    {
-      "from": 1,
-      "to": 2,
-      "label": "Confusion after heat means cool right now"
-    },
-    {
-      "from": 0,
-      "to": 3,
-      "label": "Here too, fever medicine does not help"
-    },
-    {
-      "from": 4,
-      "to": 1,
-      "label": "In both, brain changes mean danger"
-    }
-  ],
-  "nclex": "In heat stroke, cooling comes first. In hypothermia, stop heat loss, handle gently, and warm the trunk. Aides measure; the nurse decides."
+ "layout": "pathway",
+ "center": "From overheated to heat stroke",
+ "note": "When heat gain beats heat loss, the brain fails. Cooling speed decides the outcome.",
+ "causes": [
+  "Hot weather, closed car, hard exercise",
+  "Very young or older age",
+  "Diuretics, anticholinergics, some psychiatric drugs",
+  "Too little fluid"
+ ],
+ "chain": [
+  "Body gains more heat than it can lose",
+  "Sweating drains water and salt",
+  "Core passes about 40°C (104°F)",
+  "Brain, muscle, and kidney cells are damaged"
+ ],
+ "early": [
+  "Heat exhaustion: thinking is clear",
+  "Cool, clammy skin; heavy sweat",
+  "Dizzy, nausea, fast weak pulse"
+ ],
+ "late": [
+  "Heat stroke: confusion or seizure",
+  "Hot skin, dry or sweaty",
+  "Low BP, collapse",
+  "Dark urine"
+ ],
+ "actions": [
+  {
+   "do": "Check thinking first",
+   "why": "Confusion means heat stroke, not exhaustion."
+  },
+  {
+   "do": "Clear thinking: shade, lie down, sip fluids",
+   "why": "Replaces lost water and salt."
+  },
+  {
+   "do": "Confused: call 911, cool in ice water",
+   "why": "Every minute above 40°C harms organs."
+  },
+  {
+   "do": "Stop cooling near 38.9°C (102°F)",
+   "why": "Prevents overcooling."
+  },
+  {
+   "do": "Skip fever medicine; treat shivering",
+   "why": "Setting is normal; shivering makes heat."
+  }
+ ],
+ "cues": [
+  {
+   "see": "Rigid jaw and rising carbon dioxide under anesthesia",
+   "do": "Stop the trigger, 100% oxygen, dantrolene"
+  },
+  {
+   "see": "Cold client stops shivering, gets drowsy",
+   "do": "Getting worse: handle gently, heart monitor, warm trunk first"
+  },
+  {
+   "see": "Frostbitten toes",
+   "do": "Warm, not hot, water soak; never rub"
+  }
+ ],
+ "nclex": "Mental status separates heat exhaustion from heat stroke. If the client is confused, cool first and do everything else second.",
+ "hook": "Clear head: rest and sip. Confused head: call and cool."
 }

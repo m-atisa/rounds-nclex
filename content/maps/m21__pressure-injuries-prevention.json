@@ -1,88 +1,68 @@
 {
- "center": "Preventing pressure injuries",
- "note": "Each step fights one cause: feed tissue, keep skin dry, turn on time, spread the weight.",
- "branches": [
+ "layout": "cycle",
+ "center": "The turning round",
+ "note": "Repeat the same short round all day. Each step protects skin that the last one uncovered.",
+ "steps": [
   {
-   "title": "Check risk and skin",
-   "link": "starts with",
+   "title": "Turn",
+   "kind": "action",
+   "points": [
+    "Bed: every 2 hours. Chair: every 1 hour",
+    "Lift with a sheet; do not drag"
+   ],
+   "next": "which uncovers skin to"
+  },
+  {
+   "title": "Look and feel",
    "kind": "test",
    "points": [
-    "Braden score on admission; 18 or less is at risk",
-    "Hospital: inspect bony spots twice a day",
-    "Home: weekly, or daily if bedbound or high risk",
-    "Trend weight, intake, albumin, hemoglobin"
-   ]
+    "Heels, tailbone, hips, and under devices",
+    "Red that will not blanch: keep off it"
+   ],
+   "next": "which may need you to"
   },
   {
-   "title": "Feed the tissue",
-   "link": "depends on",
-   "kind": "concept",
-   "points": [
-    "Protein and calories build padding and repair skin",
-    "Vitamin C, vitamin A, zinc, iron, and fluids",
-    "Poor intake: supplements between meals and a dietitian"
-   ]
-  },
-  {
-   "title": "Clean, dry, protected skin",
-   "link": "also needs",
-   "kind": "action",
+   "title": "Clean and protect",
+   "kind": "med",
    "points": [
     "Mild cleanser, warm water, pat dry",
-    "Barrier cream where skin gets wet; lotion on dry skin",
-    "One breathable pad, smooth sheets"
-   ]
+    "Barrier cream; one breathable pad"
+   ],
+   "next": "then you"
   },
   {
-   "title": "Turn on time",
-   "link": "relieves pressure when you",
-   "kind": "action",
+   "title": "Position",
+   "kind": "concept",
    "points": [
-    "Bed: at least every 2 hours",
-    "Chair: every hour; shift weight every 15 minutes",
-    "30° side tilt; never onto a red area",
-    "Turn by the clock, not by feel"
-   ]
+    "Head of bed 30 degrees or lower",
+    "Float heels with a pillow under the calves"
+   ],
+   "next": "then you"
   },
   {
-   "title": "Stop friction and shear",
-   "link": "also means you",
-   "kind": "action",
+   "title": "Feed",
+   "kind": "teach",
    "points": [
-    "Head of bed 30° or lower when allowed",
-    "Raise the knees slightly to stop sliding",
-    "Lift with a draw sheet and two staff",
-    "Short of breath: raise the head first"
-   ]
-  },
-  {
-   "title": "Devices and danger habits",
-   "link": "must avoid",
-   "kind": "danger",
-   "points": [
-    "Float heels with a pillow under the calves",
-    "Special beds never replace turning",
-    "Never use ring cushions or massage red bony areas",
-    "No hot water, powder, or cornstarch"
-   ]
+    "Protein, calories, vitamin C, zinc, fluids",
+    "Offer supplements if intake is poor"
+   ],
+   "next": "until it is time to"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "A higher risk score sets how hard you push prevention"
+   "see": "Red area over the tailbone",
+   "do": "Turn the client off it; never massage it"
   },
   {
-   "from": 5,
-   "to": 3,
-   "label": "Keep turning even on a special mattress"
+   "see": "Family brings a doughnut cushion",
+   "do": "Do not use it; the ring cuts blood flow"
   },
   {
-   "from": 4,
-   "to": 2,
-   "label": "Dragging scrapes skin that moisture has softened"
+   "see": "Short of breath with the head flat",
+   "do": "Raise the head; check the tailbone more often"
   }
  ],
- "nclex": "When a helper’s action needs correction, look for a ring cushion, massage, rubbing, hot water, powder, stacked pads, or less turning."
+ "nclex": "A special bed helps but never replaces turning. If a client refuses to turn, ask why and treat the pain first.",
+ "hook": "Bed 2, chair 1, shift every 15 minutes."
 }

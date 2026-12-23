@@ -1,71 +1,66 @@
 {
- "center": "Fit teaching to age, home, and tools",
- "note": "Teach the person who will do the care. Then watch them do it.",
+ "layout": "hub",
+ "center": "Fit teaching to the learner",
+ "note": "Teach to what the person can do, not to age alone. Then check who gives care at home.",
  "branches": [
   {
    "title": "Child",
-   "link": "is taught through",
-   "kind": "teach",
+   "link": "starts young with",
+   "kind": "concept",
    "points": [
     "Check the developmental stage first",
-    "Use play, toys, and short concrete words",
-    "Teach the caregiver, and include the child",
-    "School age: practice small tasks with adult oversight"
+    "Use play, dolls, and short concrete words",
+    "Teach the caregiver, but include the child"
    ]
   },
   {
    "title": "Teen",
-   "link": "is reached by",
-   "kind": "teach",
+   "link": "respects",
+   "kind": "action",
    "points": [
     "Talk to the teen, not only the parent",
-    "Give private time; be honest about its limits",
-    "Ask what they know and worry about",
-    "Do not use scare tactics"
+    "Offer private time; be honest about its limits",
+    "A parent’s yes is not the teen’s learning"
    ]
   },
   {
    "title": "Older adult",
-   "link": "is supported by",
-   "kind": "teach",
+   "link": "adapts for",
+   "kind": "test",
    "points": [
-    "Assess vision, hearing, grip, and memory",
-    "Allow time and repeat key points",
-    "Fix the barrier before handing over the task",
+    "Check vision, hearing, grip, and memory",
+    "Allow more time; repeat key points",
     "Ask how they want family involved"
    ]
   },
   {
-   "title": "Caregiver and home",
-   "link": "is made safe by",
-   "kind": "action",
+   "title": "Home caregiver",
+   "link": "depends on",
+   "kind": "danger",
    "points": [
-    "Willing, able, has time, has supplies",
-    "Watch each real caregiver do the skill",
-    "Plan a backup if the helper is away",
-    "Scared or tired: ask what support they need"
+    "Watching is not doing: see each caregiver do it",
+    "Confirm supplies, time, and a backup person",
+    "Not verified? Tell the team before discharge"
    ]
   },
   {
-   "title": "Judge a website",
-   "link": "is checked by",
-   "kind": "test",
+   "title": "Websites",
+   "link": "must judge",
+   "kind": "cause",
    "points": [
     "Who wrote it, and who pays for it?",
-    "Are references real and the date current?",
-    "Does it fit this client?",
-    "Red flags: guaranteed cure, buy now, stop medicine"
+    "Look for real references and a current date",
+    "Red flags: guaranteed cure, buy now, stop your medicine"
    ]
   },
   {
-   "title": "Digital tools and danger",
-   "link": "is limited by",
-   "kind": "danger",
+   "title": "Apps and portals",
+   "link": "can add",
+   "kind": "med",
    "points": [
     "Check device, internet, language, and login skills",
     "Portal messages are for routine needs only",
-    "New chest pain: call 911, not the portal",
-    "Stopped a medicine: check for harm first"
+    "If the tool does not fit, change the tool"
    ]
   }
  ],
@@ -73,18 +68,37 @@
   {
    "from": 0,
    "to": 3,
-   "label": "A parent who watched has not shown the skill"
+   "label": "a child’s care depends on the caregiver’s skill"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "label": "large print or a phone call may work better"
   },
   {
    "from": 4,
    "to": 5,
-   "label": "Online advice can lead a client to stop medicine"
-  },
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Family supports; it does not replace the client"
+   "label": "a good link is useless without access"
   }
  ],
- "nclex": "Ask who will do the care at home and whether you saw them do it. For online claims, listen first, unless the client may already be harmed."
+ "cues": [
+  {
+   "see": "Client sends a portal message about chest pain",
+   "do": "Call 911; never wait for a reply"
+  },
+  {
+   "see": "Client stopped a medicine after reading online",
+   "do": "Check for harm first; then talk and report"
+  },
+  {
+   "see": "Mother answers every question for a teen",
+   "do": "Ask the teen directly; offer private time"
+  },
+  {
+   "see": "Daughter watched the tube feeding once",
+   "do": "Have her do it while you watch"
+  }
+ ],
+ "nclex": "Ask who will do the care at home and whether you saw them do it. That beats handing out a link or leaflet.",
+ "hook": "Website check, the four W’s: Who wrote it, What proves it, When was it posted, Why is it there?"
 }

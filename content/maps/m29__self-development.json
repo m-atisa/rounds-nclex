@@ -1,84 +1,64 @@
 {
- "center": "Self-concept across life",
- "note": "How a person sees and values themselves. Relationships, culture, and illness shape it.",
- "branches": [
+ "layout": "ladder",
+ "center": "How the sense of self grows",
+ "note": "Erikson: each stage builds on the one before it.",
+ "axis": "Birth to older age",
+ "levels": [
   {
-   "title": "Parts of self",
-   "link": "is made of",
-   "kind": "concept",
-   "points": [
-    "Identity: who I am",
-    "Body image and roles",
-    "Self-esteem and self-awareness"
-   ]
+   "title": "Infant: trust",
+   "signs": [
+    "Birth to 1 year",
+    "Trouble: fear and mistrust"
+   ],
+   "do": "Answer needs the same way every time."
   },
   {
-   "title": "Real, ideal, public",
-   "link": "can be strained by",
-   "kind": "cause",
-   "points": [
-    "Real: who I think I am",
-    "Ideal: who I want to be",
-    "A big gap can cause distress"
-   ]
+   "title": "Toddler: autonomy",
+   "signs": [
+    "1 to 3 years; “me do it”",
+    "Trouble: shame and doubt"
+   ],
+   "do": "Offer two safe choices, never a false choice."
   },
   {
-   "title": "Young children",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Infant: trust through consistent care",
-    "Toddler: two safe choices",
-    "Preschooler: play, questions, not guilt"
-   ]
+   "title": "Child: initiative, then industry",
+   "signs": [
+    "3 to 6: play, imagination, questions",
+    "6 to 12: school skills and pride"
+   ],
+   "do": "Encourage play; praise effort."
   },
   {
-   "title": "School-age and teens",
-   "link": "grows with",
-   "kind": "concept",
-   "points": [
-    "School-age: small steps, praise effort",
-    "Teen: peers, privacy, identity",
-    "Explore the worry before teaching"
-   ]
+   "title": "Teen: identity",
+   "signs": [
+    "12 to 18 years; peers matter most",
+    "Trouble: role confusion"
+   ],
+   "do": "Explore the worry before you teach."
   },
   {
-   "title": "Adults",
-   "link": "matures through",
-   "kind": "concept",
-   "points": [
-    "Young adult: close relationships",
-    "Middle adult: contribute to others",
-    "Older adult: life review"
-   ]
-  },
-  {
-   "title": "Nurse actions",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Ask what the change means",
-    "Offer real choices and preferred name",
-    "Hopeless: ask directly about suicide"
-   ]
+   "title": "Adult: love, purpose, peace",
+   "signs": [
+    "18 to 40 intimacy; 40 to 65 giving back",
+    "Over 65: integrity or despair"
+   ],
+   "do": "Ask what gives meaning; invite the life story."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 5,
-   "label": "Client’s words show what to explore"
+   "see": "“I don’t recognize my body”",
+   "do": "Body image: ask what feels most changed"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Name the loss; find valued roles"
+   "see": "“I used to be the caregiver”",
+   "do": "Role: ask what is hardest to change"
   },
   {
-   "from": 3,
-   "to": 1,
-   "label": "Peer views can widen the gap"
+   "see": "“Nothing about me matters”",
+   "do": "Self-esteem: explore; check for suicide risk"
   }
  ],
- "nclex": "Match care to the life stage and explore meaning first. Hopeless words or giving things away mean safety first."
+ "nclex": "Hopeless or self-harm words need a direct safety check at any age. After that, explore before you teach.",
+ "hook": "“Trust me, let me, watch me, who am I, was it worth it?”"
 }

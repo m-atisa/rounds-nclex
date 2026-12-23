@@ -1,90 +1,118 @@
 {
- "center": "Health agencies and accreditation",
- "note": "Match the problem to the group whose job it is. Keep the client safe before you report.",
- "branches": [
+ "layout": "tree",
+ "center": "Who do I call?",
+ "note": "Ask what the problem is about. That points to the right agency.",
+ "groups": [
   {
-   "title": "Federal agencies",
-   "link": "is carried out by",
+   "title": "Federal",
    "kind": "concept",
-   "points": [
-    "CDC disease; FDA drugs and devices",
-    "CMS runs Medicare and Medicaid payment",
-    "OSHA protects workers; EPA protects the environment",
-    "AHRQ tools for quality"
+   "link": "national rules",
+   "children": [
+    {
+     "title": "CDC",
+     "points": [
+      "Disease control, isolation, vaccine schedules"
+     ]
+    },
+    {
+     "title": "FDA and CMS",
+     "points": [
+      "FDA: drugs, devices. CMS: Medicare, Medicaid"
+     ]
+    },
+    {
+     "title": "OSHA",
+     "points": [
+      "Worker safety"
+     ]
+    }
    ]
   },
   {
-   "title": "State, county, city",
-   "link": "comes closer through",
-   "kind": "concept",
-   "points": [
-    "State: licenses facilities, takes complaints, birth records",
-    "County: food safety, car seats, lead screening",
-    "City: TB, sexual health, dental clinics",
-    "Social services: Medicaid and WIC"
-   ]
-  },
-  {
-   "title": "Required or voluntary",
-   "link": "is sorted into",
-   "kind": "concept",
-   "points": [
-    "Required: license and board program approval",
-    "Voluntary: certification and accreditation",
-    "Board approval lets graduates take the NCLEX",
-    "CCNE: bachelor’s and graduate programs only"
-   ]
-  },
-  {
-   "title": "On survey day",
-   "link": "is checked by",
+   "title": "State and local",
    "kind": "action",
-   "points": [
-    "Say what you do, why, results",
-    "Not sure? Say how you find out",
-    "Fix unsafe care first, even if watched",
-    "File every report on time"
+   "link": "close to home",
+   "children": [
+    {
+     "title": "State",
+     "points": [
+      "Licenses facilities; takes care complaints",
+      "Board of Nursing: nurse licenses"
+     ]
+    },
+    {
+     "title": "County and city",
+     "points": [
+      "Food safety, outbreaks, free clinics"
+     ]
+    },
+    {
+     "title": "Social services",
+     "points": [
+      "Medicaid, WIC, abuse reports"
+     ]
+    }
    ]
   },
   {
-   "title": "After a serious event",
-   "link": "responds with",
-   "kind": "action",
-   "points": [
-    "Stop harm and assess the client",
-    "Report through the facility system",
-    "Find system causes, not someone to blame",
-    "Near misses count too"
+   "title": "Accreditation",
+   "kind": "med",
+   "link": "voluntary quality",
+   "children": [
+    {
+     "title": "Joint Commission",
+     "points": [
+      "Accredits hospitals; sets yearly safety goals"
+     ]
+    },
+    {
+     "title": "ACEN, CCNE, NLN CNEA",
+     "points": [
+      "Accredit nursing schools"
+     ]
+    }
    ]
   },
   {
-   "title": "Must report",
-   "link": "protects people by",
-   "kind": "danger",
-   "points": [
-    "Suspected child abuse: no proof needed",
-    "Disabled adult neglect: county social services",
-    "Impaired or diverting nurse: stop care, report",
-    "TB: mask, separate room, health department"
+   "title": "Associations",
+   "kind": "teach",
+   "link": "nurses’ voice",
+   "children": [
+    {
+     "title": "ANA",
+     "points": [
+      "Code of Ethics, standards"
+     ]
+    },
+    {
+     "title": "NSNA",
+     "points": [
+      "Nursing students"
+     ]
+    },
+    {
+     "title": "ICN",
+     "points": [
+      "Nurses worldwide"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Surveyors want honest learning from events"
+   "see": "Unsafe care in a nursing home",
+   "do": "Complaint to the state health agency"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "County social services takes abuse reports"
+   "see": "Coworker smells of alcohol",
+   "do": "Stop their care; tell the charge nurse now"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Accreditation is why surveyors visit"
+   "see": "Drug causes unexpected harm",
+   "do": "Treat the client, then report to FDA MedWatch"
   }
  ],
- "nclex": "Name the problem in one word: worker, disease, payment, drug, or facility. Then pick the group with that job."
+ "nclex": "Care for the sick client first, then call the agency. Report suspected abuse; you do not need proof.",
+ "hook": "License = law. Accreditation = applause: earned by choice, not required."
 }

@@ -1,90 +1,54 @@
 {
- "center": "Conflict and incivility at work",
- "note": "Conflict is normal. Bring it out early, and never give ground on safety.",
- "branches": [
+ "layout": "decide",
+ "center": "Which conflict style fits now?",
+ "note": "No style is always right. Match it to the danger, the time, and who cares most.",
+ "start": "Two people disagree at work. Move away from clients, then ask in order:",
+ "checks": [
   {
-   "title": "Four levels",
-   "link": "is sorted by",
-   "kind": "concept",
-   "points": [
-    "Intrapersonal: torn inside one person",
-    "Interpersonal: two people clash",
-    "Intergroup: departments or professions",
-    "Interorganizational: competing hospitals"
-   ]
+   "ask": "Could someone be hurt, or are there threats?",
+   "yes": "Keep your distance; call security.",
+   "why": "Personal safety comes before any talk."
   },
   {
-   "title": "Open or hidden",
-   "link": "can be",
-   "kind": "sign",
-   "points": [
-    "Overt: stated openly, easier to fix",
-    "Covert: gossip, sarcasm, sick calls, lateness",
-    "Surface it safely, without punishment",
-    "A “no conflict” unit may be hiding it"
-   ]
+   "ask": "Is client safety at stake?",
+   "yes": "Compete: stand firm, and do not give in.",
+   "why": "Never compromise or accommodate on safety."
   },
   {
-   "title": "Causes and prevention",
-   "link": "grows from",
-   "kind": "cause",
-   "points": [
-    "Unclear roles: leaders assign them",
-    "Unfair workload: set clear criteria",
-    "Angry families are often scared",
-    "Address early signs right away"
-   ]
+   "ask": "Are emotions too hot, or is it trivial?",
+   "yes": "Avoid for now; set a time to talk.",
+   "why": "A short pause helps. Long avoidance makes conflict grow."
   },
   {
-   "title": "Pick the style",
-   "link": "is handled by choosing",
-   "kind": "test",
-   "points": [
-    "Safety at risk: compete, stand firm",
-    "Complex issue: collaborate, win–win",
-    "Short time, equal power: compromise",
-    "Avoid to cool down; accommodate small things"
-   ]
+   "ask": "Does it matter much more to them than to you?",
+   "yes": "Accommodate: let them have it.",
+   "why": "Good for small things. Doing it always breeds resentment."
   },
   {
-   "title": "Steps in the moment",
-   "link": "is calmed by",
-   "kind": "action",
-   "points": [
-    "Safety and privacy first",
-    "Let each person speak",
-    "Facts and “we,” not blame",
-    "Agree on a plan and check back"
-   ]
-  },
-  {
-   "title": "Never tolerate",
-   "link": "turns harmful with",
-   "kind": "danger",
-   "points": [
-    "Incivility, verbal abuse, horizontal violence, bullying",
-    "Bullying is repeated; withholding report is sabotage",
-    "Document, report, do not join in",
-    "Threats: keep distance, call security"
-   ]
+   "ask": "Is time short, with equal power on both sides?",
+   "yes": "Compromise: each side gives something up.",
+   "why": "Fast middle ground, but both are only partly satisfied."
   }
  ],
- "links": [
+ "otherwise": "Collaborate: private place, each person speaks, facts and “we,” a win-win plan, then follow up.",
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "hidden conflict can grow into bullying"
+   "see": "Gossip, sarcasm, sick calls, lateness",
+   "do": "Hidden conflict: raise it safely and privately"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "the style guides how you talk it through"
+   "see": "Coworker keeps withholding report details",
+   "do": "Bullying: document facts and report it"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "the cause points to the best style"
+   "see": "Angry family member, no threats",
+   "do": "Listen; often fear; include them in decisions"
+  },
+  {
+   "see": "Asked for extra hours but too tired",
+   "do": "Decline; tell the supervisor why"
   }
  ],
- "nclex": "Move the conflict away from clients first. If anyone may be harmed, call security before talking."
+ "nclex": "First step for an argument near clients: move it somewhere private. If anyone may be harmed, call security first.",
+ "hook": "Who wins? Compete: me. Accommodate: you. Avoid: nobody. Compromise: half each. Collaborate: both."
 }

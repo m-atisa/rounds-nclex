@@ -1,90 +1,79 @@
 {
- "center": "Pressure injury care, step by step",
- "note": "Assess, diagnose, plan, act, evaluate. Look before you treat, and change what is not working.",
- "branches": [
+ "layout": "flow",
+ "center": "Pressure injury: assess to evaluate",
+ "note": "Measure the same way every time, so the numbers show if the plan works.",
+ "steps": [
   {
-   "title": "Assess first",
-   "link": "starts with",
+   "title": "Assess",
    "kind": "test",
    "points": [
-    "Risk score, good light, blanch test, feel the skin",
-    "“It looks red” from a helper: assess it yourself",
-    "Clean the wound before you measure or stage it",
-    "Chart size in cm, bed color, drainage, pain"
-   ]
+    "Press red skin: no blanch means damage",
+    "Clean first, then measure in cm",
+    "Chart bed color, drainage, odor, and pain"
+   ],
+   "next": "then name it"
   },
   {
-   "title": "Name the problem",
-   "link": "then moves to",
+   "title": "Diagnose",
    "kind": "concept",
    "points": [
-    "Intact but high risk: potential for impaired skin",
-    "Any injury, even Stage 1: impaired skin integrity",
-    "Open skin: risk for infection",
-    "Odor or shame: dignity and self-esteem"
-   ]
+    "Intact, blanching skin: potential for impairment",
+    "Any injury, even stage 1: impaired skin"
+   ],
+   "next": "then set a goal"
   },
   {
-   "title": "Write the outcome",
-   "link": "sets",
-   "kind": "concept",
-   "points": [
-    "Starts with “The client will”",
-    "Something you can see or count",
-    "Has a time limit",
-    "“Understand” and “quickly” cannot be measured"
-   ]
-  },
-  {
-   "title": "Act and protect",
-   "link": "is carried out by",
-   "kind": "action",
-   "points": [
-    "Turn on schedule, clean gently, control moisture",
-    "Give pain medicine before dressing changes",
-    "Change soiled or loose dressings right away",
-    "Culture first, then the antibiotic"
-   ]
-  },
-  {
-   "title": "Share the work",
-   "link": "is shared by",
+   "title": "Plan",
    "kind": "teach",
    "points": [
-    "Nurse: assess, stage, plan, teach, evaluate",
-    "LPN: set dressing change on a stable wound",
-    "Nursing assistant: turn, bathe, record meals, report redness",
-    "Teach family: turning, food, dressing, warning signs"
-   ]
+    "Client action or result, countable, with a date",
+    "“Wound is 25% smaller in 2 weeks”",
+    "“Understands nutrition” is not measurable"
+   ],
+   "next": "then act"
   },
   {
-   "title": "Evaluate and report",
-   "link": "ends with",
-   "kind": "danger",
+   "title": "Act",
+   "kind": "action",
    "points": [
-    "Healing: smaller, redder, new pink edges",
-    "Worse: deeper, more dead tissue, odor, pus",
-    "No progress in 2 weeks: revise the plan",
-    "New confusion, fast pulse, low pressure: see first"
+    "Relieve pressure, clean, keep moist, feed",
+    "Pain medicine before dressing changes"
+   ],
+   "next": "share the work"
+  },
+  {
+   "title": "Delegate",
+   "kind": "med",
+   "points": [
+    "Nursing assistant: turn, bathe, report redness",
+    "LPN: ordered dressing on a stable wound",
+    "RN: assess, stage, first teaching"
+   ],
+   "next": "then compare"
+  },
+  {
+   "title": "Evaluate",
+   "kind": "sign",
+   "points": [
+    "Better: smaller, more beefy red",
+    "Worse: deeper, more slough, pus; change plan"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 5,
-   "to": 0,
-   "label": "Not working? Assess again and revise"
+   "see": "Hard to wake after pain medicine",
+   "do": "Stop the dressing; check breathing; call for help"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Compare today’s numbers with the outcome"
+   "see": "Dressing is wet and loose early",
+   "do": "Change it now; do not wait"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "Findings decide the diagnosis"
+   "see": "Client suddenly stops eating",
+   "do": "Ask why before adding supplements"
   }
  ],
- "nclex": "For “first,” follow the steps: assess before treating. Exception: breathing or circulation trouble beats wound care every time."
+ "nclex": "Staging and evaluating belong to the RN. When the wound gets worse, change the plan instead of repeating it.",
+ "hook": "If you cannot count it or date it, it is not a goal."
 }

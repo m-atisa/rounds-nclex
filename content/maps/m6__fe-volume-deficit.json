@@ -1,89 +1,65 @@
 {
+ "layout": "pathway",
  "center": "Fluid volume deficit",
- "note": "The body has lost more fluid than it took in, so vessels run low and organs may starve.",
- "branches": [
+ "note": "The body has lost water and sodium together, so there is not enough blood to fill the vessels.",
+ "causes": [
+  "Vomiting, diarrhea, or stomach suction",
+  "Bleeding, burns, or draining wounds",
+  "Diuretics or heavy sweating",
+  "Older adults who feel little thirst",
+  "Infants: more of their weight is water"
+ ],
+ "chain": [
+  "Water and sodium leave the body",
+  "Blood volume falls",
+  "Less blood returns to the heart",
+  "Heart speeds up and vessels tighten",
+  "Kidneys hold water; organs start to starve"
+ ],
+ "early": [
+  "Thirst, dry mouth",
+  "Fast, weak pulse",
+  "Dizzy on standing",
+  "Dark, scant urine"
+ ],
+ "late": [
+  "Low BP while lying down",
+  "New confusion",
+  "Urine under 30 mL/hr",
+  "Cool, clammy skin"
+ ],
+ "actions": [
   {
-   "title": "Two types",
-   "link": "comes in",
-   "kind": "concept",
-   "points": [
-    "Hypovolemia: water and sodium lost together; sodium usually normal",
-    "Dehydration: mostly water lost; sodium above 145 mEq/L",
-    "Third-space shift: fluid stays in the body but leaves vessels"
-   ]
+   "do": "Check LOC, pulse, BP, and safety",
+   "why": "Finds shock and prevents a fall."
   },
   {
-   "title": "Where the fluid went",
-   "link": "is caused by",
-   "kind": "cause",
-   "points": [
-    "Gut: vomiting, diarrhea, stomach suction",
-    "Blood loss, burns, drains",
-    "Kidneys: diuretics, high glucose, diabetes insipidus",
-    "Fever, sweating, poor intake; infants and older adults first"
-   ]
+   "do": "Give fluids: oral, or isotonic IV as prescribed",
+   "why": "Isotonic fluid stays in the vessels."
   },
   {
-   "title": "Labs up, assessments down",
-   "link": "shows as",
-   "kind": "sign",
-   "points": [
-    "Up: hematocrit, BUN, urine specific gravity over 1.030",
-    "Down: weight, BP, urine, neck veins, skin turgor",
-    "Heart rate goes up, and it changes early",
-    "Older adults: confusion, falls, dizziness on standing"
-   ]
+   "do": "Weigh daily; measure all I&O",
+   "why": "1 kg lost is about 1 L of water."
   },
   {
-   "title": "When it becomes shock",
-   "link": "can worsen to",
-   "kind": "danger",
-   "points": [
-    "Early: rising pulse, restlessness, falling urine",
-    "Late: low BP, cool clammy skin, confusion",
-    "Lay flat with legs raised; never head-down",
-    "Then call for help and expect IV fluid"
-   ]
-  },
-  {
-   "title": "Replace and monitor",
-   "link": "is treated by",
-   "kind": "action",
-   "points": [
-    "Isotonic fluid: 0.9% saline or lactated Ringer’s",
-    "Report urine under 30 mL/hr or 0.5 mL/kg/hr",
-    "Working: BP and urine rise, pulse falls",
-    "Crackles or swollen neck veins: slow it, sit up, call"
-   ]
-  },
-  {
-   "title": "Teach and prevent",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Weigh daily; report a change over 2 lb",
-    "Small, frequent sips of oral rehydration solution",
-    "Sit first, then stand slowly",
-    "Aides measure; the nurse interprets"
-   ]
+   "do": "Recheck lungs during IV fluids",
+   "why": "Crackles mean too much, too fast."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 0,
-   "label": "The route of loss predicts the type and the sodium"
+   "see": "BP drops and pulse rises on standing",
+   "do": "Sit the client down; report it"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "A climbing pulse comes before the BP falls"
+   "see": "Urine under 30 mL/hr",
+   "do": "Assess perfusion and notify the provider"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "1 kg of weight equals about 1 L of fluid"
+   "see": "New crackles during fluids",
+   "do": "Slow the infusion; raise the head; notify"
   }
  ],
- "nclex": "Trend the pulse and urine, not just BP. If BP crashes, lay the client flat with legs raised, then call."
+ "nclex": "Fluid loss with confusion or low BP is a circulation problem. See that client first.",
+ "hook": "Everything is down except pulse and concentration: BP, weight, and urine fall; pulse, hematocrit, and specific gravity rise."
 }

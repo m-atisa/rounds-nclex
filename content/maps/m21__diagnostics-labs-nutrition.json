@@ -1,90 +1,100 @@
 {
- "center": "Skin tests, healing labs, and nutrition",
- "note": "Tests find the cause of a skin problem; labs and food show whether a wound can heal.",
- "branches": [
+ "layout": "tree",
+ "center": "Which skin test or lab?",
+ "note": "Match the question to the test, then use the healing labs to plan care.",
+ "groups": [
   {
-   "title": "Match the test",
-   "link": "starts with the question",
-   "kind": "test",
-   "points": [
-    "KOH: fungus, ring-shaped scaly patch",
-    "Tzanck: herpes-type virus, painful blister cluster",
-    "Biopsy: cancer or benign; culture: which germ",
-    "Nasal culture: boils that keep coming back"
+   "title": "Which germ?",
+   "kind": "cause",
+   "link": "infection",
+   "children": [
+    {
+     "title": "Culture",
+     "points": [
+      "Names the germ and the antibiotic"
+     ]
+    },
+    {
+     "title": "KOH scraping",
+     "points": [
+      "Fungus: ring-shaped scaly patch"
+     ]
+    },
+    {
+     "title": "Tzanck",
+     "points": [
+      "Herpes-type virus: grouped painful blisters"
+     ]
+    }
    ]
   },
   {
-   "title": "Allergy tests",
-   "link": "may involve",
-   "kind": "test",
-   "points": [
-    "Scratch: itchy raised bump in 15 to 20 minutes",
-    "Intradermal: more sensitive, keep emergency equipment close",
-    "Patch: keep back dry 48 hours, read again days later",
-    "Ask about antihistamines; they hide reactions"
-   ]
-  },
-  {
-   "title": "Labs that slow healing",
-   "link": "is slowed by",
-   "kind": "sign",
-   "points": [
-    "Low white cells: weak defense, hides infection",
-    "Low hemoglobin: less oxygen to the wound",
-    "Albumin under 3.5 g/dL: possible poor nutrition",
-    "High glucose in diabetes; long clotting time means bleeding"
-   ]
-  },
-  {
-   "title": "Feed the wound",
-   "link": "needs",
-   "kind": "action",
-   "points": [
-    "More calories and protein",
-    "Vitamin C builds collagen; vitamin A grows skin",
-    "Poor intake: small, frequent meals and a dietitian",
-    "Working: weight and intake up, wound smaller"
-   ]
-  },
-  {
-   "title": "Daily skin care",
-   "link": "is supported by",
-   "kind": "teach",
-   "points": [
-    "Adults bathe daily; children, older adults every other day",
-    "Lukewarm water, mild cleanser, pat dry, moisturize while damp",
-    "Ask about home remedies without judgment",
-    "No peroxide, alcohol, or butter on wounds"
-   ]
-  },
-  {
-   "title": "First actions",
-   "link": "can require",
+   "title": "Is it cancer?",
    "kind": "danger",
-   "points": [
-    "Throat tightness in testing: stay, call help, emergency equipment",
-    "Bleeding with high INR: press firmly, then call provider",
-    "Culture first, then give the antibiotic promptly",
-    "Pus, spreading redness, fever: report infection"
+   "link": "tissue sample",
+   "children": [
+    {
+     "title": "Biopsy",
+     "points": [
+      "Changing mole or sore that will not heal"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is it allergy?",
+   "kind": "med",
+   "link": "skin reaction",
+   "children": [
+    {
+     "title": "Scratch or intradermal",
+     "points": [
+      "Read in minutes; keep emergency gear near",
+      "Ask about antihistamines first"
+     ]
+    },
+    {
+     "title": "Patch",
+     "points": [
+      "Keep dry 48 hours; read again days later"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Can it heal?",
+   "kind": "test",
+   "link": "blood labs",
+   "children": [
+    {
+     "title": "Albumin under 3.5",
+     "points": [
+      "Poor nutrition; also check weight and intake"
+     ]
+    },
+    {
+     "title": "Low white cells or hemoglobin",
+     "points": [
+      "Weak defense; less oxygen"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "Allergy testing can trigger a severe reaction"
+   "see": "Wound bleeding with a high INR",
+   "do": "Press firmly first, then call the provider"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Low albumin and weight loss call for a nutrition plan"
+   "see": "Patch test client plans to exercise",
+   "do": "Teach: keep the back dry 48 hours"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "A culture is only useful before antibiotics"
+   "see": "Low albumin and weight loss",
+   "do": "Ask for a dietitian; more protein and calories"
   }
  ],
- "nclex": "Check every lab against its normal range first. The abnormal value that threatens safety soonest, such as a very low white count, is reported first."
+ "nclex": "Low white cells can hide the signs of infection, so report even small changes in the wound.",
+ "hook": "KOH: fungus. Tzanck: herpes-type virus. Culture: germ and drug. Biopsy: cancer."
 }

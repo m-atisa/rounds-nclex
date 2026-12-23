@@ -1,90 +1,96 @@
 {
- "center": "Mobility: inherited disorders and daily life",
- "note": "Each disorder hides one deadly risk. Know it and act on it first.",
- "branches": [
+ "layout": "compare",
+ "center": "Four inherited or nerve disorders",
+ "note": "Each disorder has a clue you can see and a hidden danger that can kill or break.",
+ "columns": [
   {
-   "title": "Inherited disorders",
-   "link": "can start with",
-   "kind": "cause",
-   "points": [
-    "Duchenne: young boys, Gowers sign, big calves",
-    "Marfan: tall, long limbs, loose joints",
-    "ALS: motor neurons fail, thinking usually stays",
-    "OI: bones break with little force"
+   "title": "Duchenne dystrophy",
+   "kind": "cause"
+  },
+  {
+   "title": "Marfan syndrome",
+   "kind": "danger"
+  },
+  {
+   "title": "ALS",
+   "kind": "concept"
+  },
+  {
+   "title": "Osteogenesis imperfecta",
+   "kind": "med"
+  }
+ ],
+ "rows": [
+  {
+   "label": "What fails",
+   "cells": [
+    "Muscle, over time",
+    "Connective tissue",
+    "Motor nerves; feeling stays normal",
+    "Collagen, so bones break easily"
    ]
   },
   {
-   "title": "Sciatica cues",
-   "link": "is limited by",
-   "kind": "sign",
-   "points": [
-    "Low back pain running down one leg",
-    "Positive straight-leg raise at 30–70 degrees",
-    "Worse with bending",
-    "Most cases improve in weeks"
+   "label": "What you see",
+   "cells": [
+    "Young boy climbs up his legs to stand; big calves",
+    "Tall, long limbs, loose joints",
+    "Twitching, weakness; thinking usually clear",
+    "Many fractures, blue whites of eyes, short"
    ]
   },
   {
-   "title": "Life threats",
-   "link": "can turn deadly with",
-   "kind": "danger",
-   "points": [
-    "Marfan: tearing chest or back pain, call 911",
-    "ALS: wet voice or cough at meals",
-    "Myotonic MD: fainting, heart rhythm",
-    "Sciatica: bladder change or saddle numbness"
+   "label": "Hidden danger",
+   "cells": [
+    "Weak breathing and heart failure",
+    "Aorta can tear",
+    "Choking and breathing failure",
+    "Fracture from normal handling"
    ]
   },
   {
-   "title": "Gentle, active care",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "OI: lift by the buttocks, never ankles",
-    "MD: stretch, splint, cough exercises, heart checks",
-    "Sciatica: stay active, bent knees when resting",
-    "Give pain medicine before therapy"
+   "label": "Nurse does",
+   "cells": [
+    "Stretch, night splints, cough exercises, heart checks",
+    "Heart imaging; no contact sports or heavy lifting",
+    "Upright meals, breathing checks, early speech device",
+    "Lift by buttocks and trunk; never pull limbs"
    ]
   },
   {
-   "title": "Canes, walkers, crutches",
-   "link": "is aided by",
-   "kind": "teach",
-   "points": [
-    "Cane: strong side, moves with weak leg",
-    "Walker, weak leg, then strong leg",
-    "Crutches: weight on hands, not armpits",
-    "Stairs: up with the good, down with the bad"
-   ]
-  },
-  {
-   "title": "Whole person, whole team",
-   "link": "also affects",
-   "kind": "concept",
-   "points": [
-    "Hopeless words: ask directly about suicide",
-    "PT: walking. OT: dressing and daily tasks",
-    "Use a qualified interpreter and teach-back",
-    "Home: rugs out, lights and rails in"
+   "label": "Teach",
+   "cells": [
+    "Never stop steroids suddenly; avoid heavy weights",
+    "Tearing chest or back pain: call 911",
+    "Plan wishes early; talk to the client",
+    "Swimming builds safe strength"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Offer family history review and genetic counseling",
+  "Cane: strong side, moves with weak leg. Walker: walker, weak, strong",
+  "Hopeless words after losing mobility: ask directly about suicide"
+ ],
+ "tell": "Twitching with no numbness is ALS. Tingling that comes and goes suggests multiple sclerosis.",
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "each disorder has one main deadly risk"
+   "see": "Tall teen with sudden tearing back pain",
+   "do": "Emergency: suspect aortic tear; call 911"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "movement helps more than bed rest"
+   "see": "Cough or wet voice at meals",
+   "do": "Stop eating; sit up; get swallow evaluation"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "pain relief and support keep clients moving"
+   "see": "Sciatica plus groin numbness or bladder change",
+   "do": "Report now: nerve emergency"
+  },
+  {
+   "see": "Client puts crutch pads into armpits",
+   "do": "Reteach: weight on hands, pads 2–3 fingers below"
   }
  ],
- "nclex": "In a chronic disorder, find the hidden airway, heart, or nerve emergency before comfort or teaching."
+ "nclex": "Look for the airway, heart, or nerve emergency before comfort or teaching.",
+ "hook": "Stairs: up with the good, down with the bad."
 }

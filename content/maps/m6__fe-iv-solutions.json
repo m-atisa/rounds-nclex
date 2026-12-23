@@ -1,90 +1,50 @@
 {
- "center": "IV solutions: where the fluid goes",
- "note": "Small particles spread out. Large molecules stay in the vessels and pull fluid in.",
- "branches": [
+ "layout": "decide",
+ "center": "Which IV fluid, and is it working?",
+ "note": "Small-particle fluids spread out. Large-particle fluids stay in the vessels and pull water in.",
+ "start": "A client has an IV fluid ordered or running. Ask in this order:",
+ "checks": [
   {
-   "title": "Crystalloids",
-   "link": "spread out as",
-   "kind": "med",
-   "points": [
-    "Normal saline and lactated Ringer's expand vessels and tissues",
-    "Lactated Ringer's: lactate becomes bicarbonate, helps acidosis",
-    "D5W acts like plain water; poor for volume",
-    "Dextrose gives a little energy, not nutrition"
-   ]
+   "ask": "Hives, wheezing, or a BP drop while albumin or dextran runs?",
+   "yes": "Stop the infusion, stay, and call for help.",
+   "why": "Large-particle fluids can cause anaphylaxis, mostly in the first minutes."
   },
   {
-   "title": "Colloids",
-   "link": "stay in vessels as",
-   "kind": "med",
-   "points": [
-    "Albumin 5% or 25%; dextran 40 is the man-made one",
-    "Pull fluid from tissues into the blood",
-    "Used in shock and burns",
-    "Major burns: lactated Ringer's first, albumin after 24 hours"
-   ]
+   "ask": "New crackles, short of breath, or fast weight gain?",
+   "yes": "Raise the head, slow the fluid, then call.",
+   "why": "This is overload. Older, heart, and kidney clients are at risk."
   },
   {
-   "title": "Low albumin",
-   "link": "is shown by",
-   "kind": "sign",
-   "points": [
-    "Normal albumin is 3.5 to 5.0 g/dL",
-    "Edema, fluid in the belly, low blood pressure",
-    "Wounds heal slowly",
-    "Prealbumin changes within days; inflammation lowers both proteins"
-   ]
+   "ask": "Is blood volume low from vomiting, bleeding, or a new burn?",
+   "yes": "Expect 0.9% saline or lactated Ringer’s.",
+   "why": "They fill vessels and tissues. Major burns: lactated Ringer’s first."
   },
   {
-   "title": "Before and during",
-   "link": "is made safe by",
-   "kind": "action",
-   "points": [
-    "Match the bag to the order: fluid, volume, rate",
-    "Baseline: vital signs, lungs, weight, labs",
-    "Count the IV fluid as intake",
-    "Working: BP up, urine at least 0.5 mL/kg/hr"
-   ]
+   "ask": "Is albumin low, with edema and low BP?",
+   "yes": "Expect albumin 5% or 25%.",
+   "why": "Albumin pulls fluid back into the vessels."
   },
   {
-   "title": "Fluid overload",
-   "link": "can cause",
-   "kind": "danger",
-   "points": [
-    "Highest risk: older adults, heart or kidney disease",
-    "New crackles, short of breath, fast weight gain",
-    "First: raise the head of the bed, slow the fluid",
-    "Then assess and call the provider"
-   ]
-  },
-  {
-   "title": "Anaphylaxis",
-   "link": "can cause",
-   "kind": "danger",
-   "points": [
-    "Highest risk in the first minutes of a colloid",
-    "Itching, hives, hoarse voice, wheezing, BP drop",
-    "First: stop the infusion",
-    "Stay, call for help, notify the provider"
-   ]
+   "ask": "Does the client need water but has a good BP?",
+   "yes": "Expect D5W or a dextrose mix.",
+   "why": "D5W acts like plain water. It is not for shock or nutrition."
   }
  ],
- "links": [
+ "otherwise": "Keep watching: BP, urine of at least 0.5 mL/kg/hr, lungs, and weight. Count the IV fluid as intake.",
+ "cues": [
   {
-   "from": 2,
-   "to": 1,
-   "label": "Low albumin is one reason a colloid is ordered"
+   "see": "Hematocrit falls after 2 L saline, vital signs stable",
+   "do": "Likely dilution; assess and report"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Large molecules can set off an allergic reaction"
+   "see": "Hematocrit falls, pulse fast, BP low",
+   "do": "Think bleeding; report right away"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "Too much volume, too fast, overfills the vessels"
+   "see": "Metabolic acidosis with low volume",
+   "do": "Lactated Ringer’s: lactate becomes bicarbonate"
   }
  ],
- "nclex": "A hematocrit drop after saline with stable vital signs is dilution. With a fast heart rate and low BP, think bleeding."
+ "nclex": "Allergic signs: stop the fluid. Overload signs: sit the client up and slow the fluid. Know which comes first.",
+ "hook": "Crystalloids Cross into tissue. Colloids Cling to the vessels."
 }

@@ -1,90 +1,87 @@
 {
- "center": "Evidence, judgment, and the client together",
- "note": "Take away one leg and the stool falls.",
- "branches": [
+ "layout": "compare",
+ "center": "Three legs of evidence-based practice",
+ "note": "Good care needs all three: proof, nurse judgment, and the client’s choice.",
+ "nclex": "Pick the option that blends evidence, assessment, and client wishes. “Always” signals tradition. Low oxygen comes before teaching a colleague.",
+ "hook": "A three-legged stool: take away one leg and it falls.",
+ "cues": [
   {
-   "title": "Three legs",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Best current evidence",
-    "Your assessment and judgment",
-    "What the client values and chooses",
-    "Experience alone is not evidence"
+   "see": "Coworker withholds oxygen, COPD client at 84%",
+   "do": "Give oxygen now, target 88 to 92%, teach later"
+  },
+  {
+   "see": "“We’ve always rubbed red heels”",
+   "do": "Tradition: stop rubbing, take pressure off"
+  },
+  {
+   "see": "Client on warfarin takes ginkgo",
+   "do": "Bleeding risk: tell provider and pharmacist"
+  },
+  {
+   "see": "Unit policy conflicts with strong new evidence",
+   "do": "Take it to manager or practice council"
+  }
+ ],
+ "columns": [
+  {
+   "title": "Best evidence",
+   "kind": "test"
+  },
+  {
+   "title": "Nurse judgment",
+   "kind": "concept"
+  },
+  {
+   "title": "Client choice",
+   "kind": "teach"
+  }
+ ],
+ "rows": [
+  {
+   "label": "It asks",
+   "cells": [
+    "What works, for whom, how well?",
+    "What does my assessment show right now?",
+    "What does this person value and choose?"
    ]
   },
   {
-   "title": "Where it came from",
-   "link": "comes from",
-   "kind": "cause",
-   "points": [
-    "Nightingale: data proved clean wards save lives",
-    "Cochrane: test care in randomized trials",
-    "Sackett: defined evidence-based medicine",
-    "National reports 2001, 2011: standardize safe care"
+   "label": "Sounds like",
+   "cells": [
+    "“Studies show…”",
+    "“She is sleepier than an hour ago.”",
+    "“My faith does not allow blood.”"
    ]
   },
   {
-   "title": "Slow to change",
-   "link": "is slowed by",
-   "kind": "cause",
-   "points": [
-    "About 17 years from study to bedside",
+   "label": "COPD and low oxygen",
+   "cells": [
+    "Give at 88% or less; aim for 88 to 92%",
+    "Watch sleepiness, breathing effort, blood gases",
+    "Explain why; ask what worries them"
+   ]
+  },
+  {
+   "label": "Fake version",
+   "cells": [
     "“We’ve always done it this way”",
-    "Ask why first, then champions and training",
-    "Pilot on one unit; measure safety"
+    "“In my 15 years…” with no assessment",
+    "Accepting “no” without asking why"
    ]
   },
   {
-   "title": "Oxygen in COPD",
-   "link": "is handled by",
-   "kind": "action",
-   "points": [
-    "Never withhold when oxygen is low",
-    "Give at SpO2 88% or less; aim 88–92%",
-    "Watch blood gases and new sleepiness",
-    "Too high: lower flow, never shut off"
-   ]
-  },
-  {
-   "title": "Client choices",
-   "link": "protects by",
-   "kind": "teach",
-   "points": [
-    "Refusal: ask why, check understanding",
-    "Tell provider, document, offer options",
-    "Cost barrier: case manager, covered option",
-    "Supplements: check drug interactions"
-   ]
-  },
-  {
-   "title": "Law and retired habits",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Standard of care follows current evidence",
-    "Do not rub red skin or shave sites",
-    "Babies sleep on their backs",
-    "Policy outdated? Take it to the council"
+   "label": "When it is missing",
+   "cells": [
+    "About 17 years from study to bedside",
+    "Protocol harms a client who does not fit",
+    "Forced care breaks the right to refuse"
    ]
   }
  ],
- "links": [
-  {
-   "from": 0,
-   "to": 4,
-   "label": "Honoring an informed refusal is evidence-based care"
-  },
-  {
-   "from": 2,
-   "to": 5,
-   "label": "Old habits can fall below the standard"
-  },
-  {
-   "from": 1,
-   "to": 3,
-   "label": "New evidence replaced the hypoxic drive belief"
-  }
+ "shared": [
+  "Client says no: ask why, check understanding, tell provider, document, offer options",
+  "Cannot afford it: case manager and a covered option",
+  "Change a unit: champions, training, one-unit pilot, measure safety"
  ],
- "nclex": "Pick the option that blends evidence, assessment, and client wishes. “Always” signals tradition. Low oxygen comes before teaching a colleague."
+ "tell": "Research makes new knowledge. Evidence-based practice uses it. Quality improvement uses your own unit’s data to fix a local problem."
 }

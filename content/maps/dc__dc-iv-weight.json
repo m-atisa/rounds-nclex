@@ -1,84 +1,82 @@
 {
- "center": "Weight-based IV drips",
- "note": "Dose × kg × 60 ÷ concentration = mL/hr. Skip the 60 if hourly.",
- "branches": [
+ "layout": "compare",
+ "center": "Three kinds of weight-based IV",
+ "note": "Read the units in the order. They tell you which math to use.",
+ "columns": [
   {
-   "title": "Core formula",
-   "link": "set up the",
-   "kind": "concept",
-   "points": [
-    "Dose × kg × 60 ÷ mcg/mL = mL/hr",
-    "Pounds ÷ 2.2 = kilograms first",
-    "Bag mg × 1,000 ÷ mL = mcg/mL"
+   "title": "mcg/kg/min drip",
+   "kind": "med"
+  },
+  {
+   "title": "units/kg/hr drip",
+   "kind": "test"
+  },
+  {
+   "title": "Child fluids, mL/kg",
+   "kind": "action"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Used for",
+   "cells": [
+    "Dopamine, dobutamine, propofol",
+    "Heparin, DKA insulin",
+    "Shock bolus and hourly maintenance"
    ]
   },
   {
-   "title": "Heart and pressure drips",
-   "link": "titrate",
-   "kind": "med",
-   "points": [
-    "Dopamine, dobutamine, norepinephrine, milrinone",
-    "Check blood pressure often while titrating",
-    "Central line is best for vasopressors"
+   "label": "Setup",
+   "cells": [
+    "Dose × kg × 60 ÷ mcg per mL",
+    "Dose × kg ÷ units per mL",
+    "Bolus: 20 mL × kg. Hourly: 4-2-1 rule"
    ]
   },
   {
-   "title": "Heparin protocol",
-   "link": "follow the",
-   "kind": "med",
-   "points": [
-    "Bolus 80 units/kg, then 18 units/kg/hr",
-    "No × 60: the order is hourly",
-    "Adjust by lab result and protocol table"
+   "label": "Times 60?",
+   "cells": [
+    "Yes, minutes to hours",
+    "No, already hourly",
+    "No"
    ]
   },
   {
-   "title": "Insulin in ketoacidosis",
-   "link": "start at",
-   "kind": "med",
-   "points": [
-    "Often 0.1 units/kg/hr",
-    "Hold if potassium is below 3.5",
-    "Check glucose every hour"
+   "label": "Example",
+   "cells": [
+    "5 × 80 × 60 ÷ 1,600 = 15 mL/hr",
+    "18 × 80 = 1,440 units; ÷ 100 = 14.4 mL/hr",
+    "25 kg: 40 + 20 + 5 = 65 mL/hr"
    ]
   },
   {
-   "title": "Fluids for children",
-   "link": "size",
-   "kind": "action",
-   "points": [
-    "Shock bolus: 20 mL/kg, then reassess",
-    "Newborn or heart disease: 10 mL/kg",
-    "Hourly fluid: 4, then 2, then 1 mL/kg"
-   ]
-  },
-  {
-   "title": "Errors and harm",
-   "link": "watch for",
-   "kind": "danger",
-   "points": [
-    "Missing × 60: rate 60 times too low",
-    "Pale, cool, swollen site: stop the drip",
-    "Work backward to check the dose at handoff"
+   "label": "Watch for",
+   "cells": [
+    "Bag still in mg; change to mcg",
+    "Follow the aPTT or anti-Xa table",
+    "Heart disease or newborn: 10 mL/kg bolus"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Pounds ÷ 2.2 first. Pounds more than double the dose.",
+  "Work backward at handoff to confirm the running dose."
+ ],
+ "tell": "See “per minute”? Multiply by 60. See “per hour”? Do not. This one step causes answers 60 times too high or low.",
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "These orders are per kilogram per minute"
+   "see": "aPTT over 90 on heparin",
+   "do": "Hold 1 hour, then lower, per protocol"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Both are ordered per hour, so skip the 60"
+   "see": "DKA, potassium under 3.5",
+   "do": "Hold insulin; replace potassium first"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Each skipped step gives a wrong rate"
+   "see": "Child bolus just finished",
+   "do": "Reassess before giving another"
   }
  ],
- "nclex": "Expect pounds, a bag in mg, and a dose in mcg/kg/min. Convert everything first and round only at the end."
+ "nclex": "Heparin often starts with 80 units/kg, then 18 units/kg/hr. Check the lab before changing any rate.",
+ "hook": "4-2-1: “4 for the first ten, 2 for the next ten, 1 for the rest.”"
 }

@@ -1,7 +1,9 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { getTopic } from '../../data';
 import type { Question } from '../../data/types';
+import { questionPages, refLabel } from '../../lib/course';
 import { guideFor, useGuidePanel } from '../../lib/guide';
+import { useCoursePack } from '../../store/coursePack';
 import type { Confidence, Score } from '../../lib/scoring';
 import type { HintKind } from '../../store/progress';
 import { cx } from '../../lib/util';
@@ -119,7 +121,10 @@ export function Feedback({
   const head = revealedOnly ? 'Answer revealed' : score.correct ? 'Correct' : score.score > 0 ? 'Partially correct' : 'Not quite';
   const guide = hideGuide ? null : guideFor(q);
   const part = guide && getTopic(q.moduleId, guide.main.topicId)?.sections?.[guide.main.sec];
-  const isOpen = panel.q?.id === q.id;
+  const isOpen = panel.q?.id === q.id && panel.view === 'guide';
+  const pack = useCoursePack((s) => s.pack);
+  const page = questionPages(q, pack)[0];
+  const courseOpen = panel.q?.id === q.id && panel.view === 'course';
   return (
     <motion.div
       className={cx('feedback', kind)}
@@ -163,6 +168,8 @@ export function Feedback({
           </div>
         </div>
       )}
+      {(part || page) && (
+        <div className="fb-links">
       {part && (
         <button type="button" className="fb-guide" onClick={() => (isOpen ? panel.close() : panel.open(q))} aria-expanded={isOpen}>
           <Icon name="book" />
@@ -172,6 +179,18 @@ export function Feedback({
           </span>
           <Icon name="chevronRight" />
         </button>
+      )}
+          {page && (
+            <button type="button" className="fb-guide" onClick={() => (courseOpen ? panel.close() : panel.open(q, 'course'))} aria-expanded={courseOpen}>
+              <Icon name="slides" />
+              <span>
+                <b>{courseOpen ? 'Hide the course file' : 'See it in your course files'}</b>
+                <small>{refLabel(page)}</small>
+              </span>
+              <Icon name="chevronRight" />
+            </button>
+          )}
+        </div>
       )}
       <p className="faint fb-cats">
         {q.cjmm} · {q.focus} · {q.clientNeed}

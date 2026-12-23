@@ -1,84 +1,83 @@
 {
- "center": "Religion in client care",
- "note": "Common practices are clues. Ask each client, then plan care around the answer.",
- "branches": [
+ "layout": "compare",
+ "center": "Faith practices that change care",
+ "note": "Use this to know what to ask. Never assume from a label.",
+ "columns": [
   {
-   "title": "Ask first",
-   "link": "starts when you",
-   "kind": "action",
-   "points": [
-    "Same faith, different practices",
-    "Ask about diet, prayer, dress, and rituals",
-    "Never act on a label alone"
-   ]
+   "title": "Muslim clients",
+   "kind": "concept"
   },
   {
-   "title": "Holy days and prayer",
-   "link": "makes room for",
-   "kind": "concept",
-   "points": [
-    "Move tests that can safely wait",
-    "Never delay urgent care",
-    "Fasting with diabetes needs a provider plan"
-   ]
+   "title": "Jewish clients",
+   "kind": "teach"
   },
   {
-   "title": "Diet and medicines",
-   "link": "shapes",
-   "kind": "med",
-   "points": [
-    "Kosher: no pork, shellfish, or meat with dairy",
+   "title": "Hindu clients",
+   "kind": "sign"
+  },
+  {
+   "title": "Jehovah’s Witnesses",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Food",
+   "cells": [
     "Halal: no pork or alcohol",
-    "Heparin and gelatin may come from pigs"
+    "Kosher: no pork or shellfish; no meat with dairy",
+    "No beef; often vegetarian",
+    "Ask; many avoid foods made with blood"
    ]
   },
   {
-   "title": "Items and modesty",
-   "link": "protects",
-   "kind": "action",
-   "points": [
-    "Keep religious items safe and close",
-    "Ask before removing a head covering",
-    "Offer a same-gender caregiver when possible"
+   "label": "Daily care",
+   "cells": [
+    "Five prayers; modesty; same-gender caregiver if possible",
+    "Sabbath, Friday to Saturday sundown",
+    "Cleanliness, prayer, and family presence",
+    "Ask what each client wants"
    ]
   },
   {
-   "title": "Refusing treatment",
-   "link": "respects",
-   "kind": "danger",
-   "points": [
-    "Capable adults may refuse care",
-    "Witnesses: ask about each blood product privately",
-    "Child in danger: tell the provider now"
+   "label": "Treatment",
+   "cells": [
+    "Check medicines for pork or alcohol",
+    "Saving a life overrides Sabbath rules",
+    "Ask about animal-based medicines and herbs",
+    "Whole blood refused; other products are personal choices, so ask each"
    ]
   },
   {
-   "title": "Birth and death",
-   "link": "guides",
-   "kind": "teach",
-   "points": [
-    "Muslims and Jews: burial, ideally within 24 hours",
-    "Hindus usually choose cremation",
-    "Catholics may want a priest when seriously ill"
+   "label": "After death",
+   "cells": [
+    "Same-gender washing; burial within 24 hours",
+    "Burial within 24 hours, not on Sabbath",
+    "Family may wash body; usually cremation",
+    "Ask the family"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Ask: “What practices should we plan your care around?”",
+  "Illness often excuses a client from fasting.",
+  "Ask before moving any religious item."
+ ],
+ "tell": "Move routine tests around prayer or holy days. Never delay urgent care for them; explain the risk and let the client decide.",
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "Ask what the client will accept"
+   "see": "Capable adult refuses blood",
+   "do": "Document exactly what is accepted; tell provider"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Fasting changes medicine safety"
+   "see": "Buddhist client limits opioids near death",
+   "do": "Ask why; offer smaller doses, other comfort"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Ask about rites before they are needed"
+   "see": "Catholic client is dying",
+   "do": "Ask about calling a priest"
   }
  ],
- "nclex": "Ask the client first, then accommodate. Delay only what can safely wait. Urgent safety needs come before rituals."
+ "nclex": "A capable adult may refuse treatment for religious reasons. Make sure they know the risks, then respect it.",
+ "hook": "“Ask, don’t assume.” Same faith, different person."
 }

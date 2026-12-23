@@ -1,90 +1,56 @@
 {
- "center": "Child safety from birth to teens",
- "note": "Injury takes more children’s lives than illness. Remove the danger; do not rely on warnings.",
- "branches": [
+ "layout": "ladder",
+ "center": "What hurts children at each age",
+ "note": "As a child moves farther and does more, the main danger changes. Teach one step ahead.",
+ "axis": "Child moves farther from the adult",
+ "levels": [
   {
-   "title": "Risks change with age",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Infant: suffocation, falls",
-    "Toddler: drowning, poison, burns",
-    "School age: cars, bikes",
-    "Teen: crashes, guns, suicide, drugs"
-   ]
+   "title": "Infant",
+   "signs": [
+    "Sleep suffocation, falls, car crashes",
+    "Report 100.4°F or higher right away"
+   ],
+   "do": "On the back, alone, bare firm crib; rear-facing car seat"
   },
   {
-   "title": "Safe start",
-   "link": "is built by",
-   "kind": "action",
-   "points": [
-    "Before pregnancy: folic acid, medicine review",
-    "Baby sleeps on back, alone, in a bare crib",
-    "Stop swaddling when rolling starts",
-    "Heel stick at 24 to 48 hours old"
-   ]
+   "title": "Toddler and preschooler",
+   "signs": [
+    "Drowning, poisoning, burns, choking, hot cars",
+    "Under 4: no whole grapes, nuts, or popcorn"
+   ],
+   "do": "Fence pools, lock up medicines, water heater 120°F or lower"
   },
   {
-   "title": "Car seats",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "Rear-facing until the seat’s limit",
-    "Then harness, then booster to 4 ft 9 in",
-    "Back seat until 13",
-    "No puffy coat under the straps"
-   ]
+   "title": "School-age",
+   "signs": [
+    "Cars, bikes, falls, strangers",
+    "Booster until about 4 feet 9 inches"
+   ],
+   "do": "Level, snug helmet; booster, then belt; back seat until 13"
   },
   {
-   "title": "Block home dangers",
-   "link": "is protected at home by",
-   "kind": "action",
-   "points": [
-    "Fence pool on four sides; stay within reach",
-    "Lock medicines; Poison Help 1-800-222-1222",
-    "Water heater 120°F or lower",
-    "Guns unloaded, locked, ammunition apart"
-   ]
-  },
-  {
-   "title": "Teach teens",
-   "link": "is guided by",
-   "kind": "teach",
-   "points": [
-    "Talk with the teen alone",
-    "Ask directly about suicide",
-    "Seat belt, no phone, no alcohol",
-    "Concussion signs: out of play that day"
-   ]
-  },
-  {
-   "title": "Get help now",
-   "link": "needs urgent care for",
-   "kind": "danger",
-   "points": [
-    "Young infant: rectal 100.4°F or higher",
-    "Swallowed button battery, even if well",
-    "Child alone in a hot car: call 911",
-    "Head injury: harder to wake"
-   ]
+   "title": "Teen",
+   "signs": [
+    "Crashes, guns, suicide, drugs",
+    "Mouth sores and worn teeth: ask about vomiting"
+   ],
+   "do": "Interview alone; ask about mood; lock guns, store ammunition apart"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Match the barrier to the age"
+   "see": "Toddler swallowed a button battery",
+   "do": "Emergency department now, even if well"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Hidden suicide risk needs direct questions"
+   "see": "Legs touch the seat back while rear-facing",
+   "do": "Keep rear-facing until the seat’s limit"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Fever may be a baby’s only sign"
+   "see": "Baby falls asleep on a parent on the couch",
+   "do": "Move baby to the crib, on the back"
   }
  ],
- "nclex": "Choose the step that removes the hazard now: a fence, lock, bare crib, or car seat beats “be careful.”"
+ "nclex": "Match the teaching to the age. The best answer removes the hazard; telling a young child to be careful is not enough.",
+ "hook": "Crib, cabinet, curb, car keys: danger grows up with the child."
 }

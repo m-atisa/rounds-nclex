@@ -1,85 +1,100 @@
 {
- "center": "Critical thinking",
- "note": "Use facts and sound reasoning to decide what matters and what to do.",
+ "layout": "hub",
+ "center": "Six skills of a critical thinker",
+ "note": "Each skill answers a different question at the bedside.",
  "branches": [
   {
-   "title": "Six core skills",
-   "link": "is built from",
-   "kind": "concept",
-   "points": [
-    "Intellect finds what matters. Inquiry asks why.",
-    "Reasoning draws conclusions. Creativity finds new ways.",
-    "Reflection learns from events. Intuition senses trouble."
-   ]
-  },
-  {
-   "title": "Find key cues",
-   "link": "starts by finding",
+   "title": "Intellect",
    "kind": "sign",
    "points": [
-    "A key (salient) cue shows a change or something unexpected.",
-    "Group related cues into a pattern.",
-    "A cue that does not fit may be most urgent."
-   ]
+    "What here matters most?",
+    "Salient cue: new, unexpected, or delayed development.",
+    "Fact: “SpO2 is 89 percent.” Inference: “It’s pneumonia.”"
+   ],
+   "link": "spots cues"
   },
   {
-   "title": "Reason it out",
-   "link": "reasons in two ways",
+   "title": "Reasoning",
+   "kind": "concept",
+   "points": [
+    "Deductive: general rule to this client.",
+    "Inductive: this client’s cues to a conclusion.",
+    "Both give a hunch you must confirm."
+   ],
+   "link": "draws conclusions"
+  },
+  {
+   "title": "Inquiry",
    "kind": "test",
    "points": [
-    "Deductive: general rule to one client.",
-    "Inductive: specific cues to a general conclusion.",
-    "Both give a hunch to confirm, not a diagnosis."
-   ]
+    "Why do we do it this way?",
+    "“We’ve always done it” is not evidence.",
+    "Blend research, judgment, and client values."
+   ],
+   "link": "asks why"
   },
   {
-   "title": "Facts, not labels",
-   "link": "relies on",
-   "kind": "teach",
-   "points": [
-    "Fact: can be checked. Inference: goes beyond the facts.",
-    "Chart what the client said and did.",
-    "Never write \"difficult\" or \"drug seeking.\""
-   ]
-  },
-  {
-   "title": "Use it at the bedside",
-   "link": "leads to",
+   "title": "Creativity",
    "kind": "action",
    "points": [
-    "Quick safety scan every time you enter.",
-    "Usual plan fails: change the method, keep the safety rules.",
-    "Question routines and look for current evidence.",
-    "After an event, name what you will change."
-   ]
+    "What if we tried another way?",
+    "Will not drink water? Offer ice pops.",
+    "Change the method, never the safety rule."
+   ],
+   "link": "finds new ways"
   },
   {
-   "title": "Thinking traps",
-   "link": "is harmed by",
+   "title": "Intuition",
    "kind": "danger",
    "points": [
-    "Copying others, jumping to a cause, or only two choices.",
-    "Judging from one event, or using feelings as facts.",
-    "Gut feeling: assess and tell someone, never skip checks."
-   ]
+    "“Something is off” is a cue.",
+    "Assess now and get help.",
+    "Never ignore it; never act on it alone."
+   ],
+   "link": "senses trouble"
+  },
+  {
+   "title": "Reflection",
+   "kind": "teach",
+   "points": [
+    "What happened, and why?",
+    "What will I do differently?",
+    "Late dose? Plan care around timed medicines."
+   ],
+   "link": "learns from it"
   }
  ],
  "links": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Key cues are the raw material for reasoning"
+   "from": 4,
+   "to": 0,
+   "label": "A gut feeling sends you to look for cues"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "label": "Questioning habits opens better options"
   },
   {
    "from": 5,
-   "to": 3,
-   "label": "Facts are the cure for faulty reasoning"
-  },
-  {
-   "from": 0,
-   "to": 4,
-   "label": "Reflection turns mistakes into safer habits"
+   "to": 1,
+   "label": "Looking back sharpens the next conclusion"
   }
  ],
- "nclex": "Choose the option that gathers or uses objective data. New one-sided weakness or a falling oxygen level comes first."
+ "cues": [
+  {
+   "see": "Chart says “drug seeking”",
+   "do": "Chart the client’s words and actions instead"
+  },
+  {
+   "see": "One cue does not fit the pattern",
+   "do": "Keep it; ask if it is new"
+  },
+  {
+   "see": "“Everyone skips it” (bandwagon)",
+   "do": "Follow policy, not the crowd"
+  }
+ ],
+ "nclex": "Get facts before conclusions. A gut feeling or label means assess, not assume.",
+ "hook": "Deductive goes DOWN from a rule to one client. Inductive goes IN from cues to an idea."
 }

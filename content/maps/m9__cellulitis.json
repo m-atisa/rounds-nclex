@@ -1,88 +1,68 @@
 {
+ "layout": "pathway",
  "center": "Cellulitis",
- "note": "A bacterial infection of the skin and the tissue just under it that can spread fast.",
- "branches": [
+ "note": "Skin germs get in through a break and spread in deep skin. Watch the border and the whole client.",
+ "causes": [
+  "Cuts, bites, or cracked skin",
+  "Athlete’s foot between the toes",
+  "Lymphedema or past cellulitis",
+  "Diabetes, poor blood flow, numb feet"
+ ],
+ "chain": [
+  "Strep or staph enters a skin break",
+  "Germs multiply in the dermis and tissue below",
+  "Fluid and white cells rush in: heat and swelling",
+  "Infection reaches lymph vessels or blood",
+  "Sepsis, or deep tissue starts to die"
+ ],
+ "early": [
+  "Warm, swollen, tender skin",
+  "Red or lilac; purple on dark skin",
+  "Flat edge without a sharp border",
+  "Pus or soft lump means abscess"
+ ],
+ "late": [
+  "Red streaks or fever over 38.3°C (101°F)",
+  "Fast pulse, low BP, confusion",
+  "Pain far worse than the skin looks",
+  "Blisters, gray skin, or eye pain"
+ ],
+ "actions": [
   {
-   "title": "How it starts",
-   "link": "begins when",
-   "kind": "cause",
-   "points": [
-    "Skin germs enter through a cut, bite, or crack",
-    "Highest risk: athlete’s foot, lymphedema, prior cellulitis",
-    "Diabetes and numb feet hide small wounds",
-    "Older adults may have no skin break"
-   ]
+   "do": "Check vital signs and mental status",
+   "why": "Finds sepsis before you focus on skin."
   },
   {
-   "title": "What you see and feel",
-   "link": "shows as",
-   "kind": "sign",
-   "points": [
-    "Warm, swollen, tender skin with a flat edge",
-    "Darker skin: feel for warmth and firmness; compare limbs",
-    "Raised, sharp edge: erysipelas; pus or soft lump: abscess"
-   ]
+   "do": "Trace the border; recheck every 2 hours",
+   "why": "Growth past the line means spread."
   },
   {
-   "title": "Check for spread",
-   "link": "is tracked by",
-   "kind": "test",
-   "points": [
-    "Trace the border with date and time; recheck every 2 hours",
-    "Cultures before antibiotics; lactate if sepsis is possible",
-    "Better by 48 hours: smaller area, no fever"
-   ]
+   "do": "Check allergies, draw cultures, give antibiotics on time",
+   "why": "Cultures come first if the client is stable."
   },
   {
-   "title": "Treat and support",
-   "link": "is treated with",
-   "kind": "action",
-   "points": [
-    "Check allergies, then give antibiotics on time",
-    "Abscess: incision and drainage comes first",
-    "Elevate the limb, then check foot pulses and color",
-    "Never massage the infected area"
-   ]
+   "do": "Raise the limb; never massage it",
+   "why": "Lifting eases swelling. Massage can spread germs."
   },
   {
-   "title": "Teach from day one",
-   "link": "needs teaching about",
-   "kind": "teach",
-   "points": [
-    "Take every dose even when redness fades",
-    "Check feet daily; dry between toes; treat athlete’s foot",
-    "Wash hands 20 seconds before and after touching it",
-    "Use teach-back and a trained interpreter"
-   ]
-  },
-  {
-   "title": "Red flags: call now",
-   "link": "becomes dangerous with",
-   "kind": "danger",
-   "points": [
-    "Red streaks, spread past the line, fever over 38.3°C (101°F)",
-    "Fast pulse, low BP, confusion, lactate 2 or more: sepsis",
-    "Pain out of proportion, blisters, gray skin: deep infection",
-    "Eye pain, bulging eye, or vision change"
-   ]
+   "do": "Teach: finish every dose; check feet daily",
+   "why": "Redness fades before the germs are gone."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "Treating athlete’s foot closes the door germs use"
+   "see": "Severe pain, dusky skin, blisters",
+   "do": "Call now; keep NPO; expect surgery"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Redness past the line means assess, then call"
+   "see": "Bright red, raised, sharp border on the cheek",
+   "do": "Think erysipelas: strep near the surface"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "Pus means drain; no pus means antibiotic and elevation"
+   "see": "Soft lump draining pus, “spider bite”",
+   "do": "Expect drainage and culture; think MRSA"
   }
  ],
- "nclex": "Warmth and soreness inside the line are expected. See the client with spread, sepsis signs, or pain out of proportion first."
+ "nclex": "Warmth and soreness inside the line are expected. See the client with spread, sepsis signs, or extreme pain first.",
+ "hook": "Mark, Measure, Monitor. Past the line, pick up the line and call."
 }

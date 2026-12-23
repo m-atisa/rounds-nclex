@@ -1,88 +1,81 @@
 {
- "center": "ABGs and lung tests",
- "note": "Tests that show oxygen level, acid balance, and what is wrong inside the lungs.",
- "branches": [
+ "layout": "flow",
+ "center": "Read an ABG in six steps",
+ "note": "Use the same order every time, and the numbers will name the problem.",
+ "steps": [
   {
-   "title": "Normal ABG values",
-   "link": "starts with knowing",
-   "kind": "concept",
-   "points": [
-    "pH 7.35–7.45; PaCO₂ 35–45; HCO₃⁻ 22–26",
-    "PaO₂ 80–100 mm Hg; SaO₂ 95–100%",
-    "CO₂ is the lungs’ acid; bicarbonate is the kidneys’ base"
-   ]
-  },
-  {
-   "title": "Read in the same order",
-   "link": "is interpreted by",
+   "title": "pH",
    "kind": "test",
    "points": [
-    "pH, then CO₂, then bicarbonate, then oxygen",
-    "Respiratory: pH and CO₂ move opposite ways",
-    "Metabolic: pH and bicarbonate move the same way",
-    "Normal pH with both abnormal: fully compensated"
-   ]
+    "Normal 7.35–7.45",
+    "Under 7.35 is acid; over 7.45 is alkaline"
+   ],
+   "next": "check lungs"
   },
   {
-   "title": "Common causes",
-   "link": "points to causes",
+   "title": "Carbon dioxide (lungs)",
    "kind": "cause",
    "points": [
-    "Slow breathing or opioids: respiratory acidosis",
-    "Panic or pain with fast breathing: respiratory alkalosis",
-    "Diabetic ketoacidosis: metabolic acidosis with Kussmaul breathing",
-    "Vomiting: metabolic alkalosis"
-   ]
+    "Normal 35–45. It acts as an acid",
+    "Over 45: slow breathing. Under 35: fast breathing"
+   ],
+   "next": "check kidneys"
   },
   {
-   "title": "Limits of pulse oximetry",
-   "link": "can be misread through",
+   "title": "Bicarbonate (kidneys)",
+   "kind": "med",
+   "points": [
+    "Normal 22–26. It acts as a base",
+    "Low: ketoacidosis. High: vomiting"
+   ],
+   "next": "find the match"
+  },
+  {
+   "title": "Match the pH",
+   "kind": "concept",
+   "points": [
+    "Carbon dioxide opposite to pH: respiratory",
+    "Bicarbonate same way as pH: metabolic"
+   ],
+   "next": "is it fixed yet?"
+  },
+  {
+   "title": "Compensation",
+   "kind": "teach",
+   "points": [
+    "Other value normal: none yet",
+    "Both abnormal, pH abnormal: partial",
+    "Both abnormal, pH normal: full"
+   ],
+   "next": "last, oxygen"
+  },
+  {
+   "title": "Oxygen",
    "kind": "danger",
    "points": [
-    "It says nothing about carbon dioxide",
-    "Cold fingers, movement, and polish distort it",
-    "Anemia and carbon monoxide can look normal"
-   ]
-  },
-  {
-   "title": "Care around ABG and procedures",
-   "link": "needs nursing care:",
-   "kind": "action",
-   "points": [
-    "ABG: press 5 minutes, 10 or more with anticoagulants",
-    "Then check color, warmth, and pulse of the hand",
-    "Bronchoscopy: nothing by mouth until gag reflex returns",
-    "Thoracentesis: sit leaning forward; watch for pneumothorax"
-   ]
-  },
-  {
-   "title": "Danger results",
-   "link": "demands action for",
-   "kind": "danger",
-   "points": [
-    "Asthma attack with normal or rising CO₂: client is tiring",
-    "Peak flow under 50% of best: emergency",
-    "Stridor after bronchoscopy: call for help",
-    "Before contrast: report high creatinine or past reaction"
+    "PaO₂ 80–100; SaO₂ 95–100%",
+    "Lower means hypoxemia, even if pH is normal"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "normals tell you which value is off"
+   "see": "Asthma attack, fast breathing, “normal” CO₂ of 42",
+   "do": "Client is tiring; escalate now"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "SpO₂ can look fine while CO₂ climbs"
+   "see": "Artery puncture on a client taking warfarin",
+   "do": "Press 10 minutes or more; check the hand"
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "the cause should match the pattern you read"
+   "see": "Smoke exposure with SpO₂ 99%",
+   "do": "Do not trust it; expect a carboxyhemoglobin level"
+  },
+  {
+   "see": "Stridor after bronchoscopy",
+   "do": "Emergency: call for help, support the airway"
   }
  ],
- "nclex": "Acute, uncompensated, and symptomatic comes before chronic and compensated. A normal CO₂ in a tiring asthma client is an emergency."
+ "nclex": "Example: pH 7.28, CO₂ 55, bicarbonate 24 is respiratory acidosis, uncompensated. New and uncompensated comes before chronic and compensated.",
+ "hook": "ROME: Respiratory Opposite, Metabolic Equal."
 }

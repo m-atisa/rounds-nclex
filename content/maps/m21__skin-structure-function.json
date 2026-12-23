@@ -1,88 +1,82 @@
 {
- "center": "Skin layers and skin jobs",
- "note": "Three layers do five jobs. Damage a layer, and you can predict which job fails.",
- "branches": [
+ "layout": "compare",
+ "center": "Three skin layers and their jobs",
+ "note": "Find the damaged layer, name the job it lost, then protect that job.",
+ "columns": [
   {
-   "title": "Epidermis: the barrier",
-   "link": "is covered by",
-   "kind": "concept",
-   "points": [
-    "Thin outer layer with no blood vessels",
-    "Keratin makes it tough; melanin blocks some UV light",
-    "Damage here: no bleeding, only a mild sting"
+   "title": "Epidermis (top)",
+   "kind": "action"
+  },
+  {
+   "title": "Dermis (middle)",
+   "kind": "cause"
+  },
+  {
+   "title": "Fat layer (bottom)",
+   "kind": "med"
+  }
+ ],
+ "rows": [
+  {
+   "label": "What is in it",
+   "cells": [
+    "Tough cells and pigment; no blood vessels",
+    "Vessels, nerves, sweat and oil glands, collagen",
+    "Fat and larger vessels"
    ]
   },
   {
-   "title": "Dermis: the working layer",
-   "link": "is fed by",
-   "kind": "concept",
-   "points": [
-    "Holds blood vessels, nerves, sweat and oil glands, collagen",
-    "A wound that bleeds or truly hurts has reached the dermis",
-    "Long-term steroids thin it: bruises and skin tears",
-    "Scars have no hair, sweat glands, or oil glands"
+   "label": "Main job",
+   "cells": [
+    "Keeps germs out and water in",
+    "Feeds, feels, cools, and gives strength",
+    "Cushions, insulates, anchors"
    ]
   },
   {
-   "title": "Fat layer: cushion and warmth",
-   "link": "is padded by",
-   "kind": "concept",
-   "points": [
-    "Cushions bones, holds heat, anchors the skin",
-    "Less fat means feeling cold and more pressure injuries",
-    "Thin client in surgery: pad bony areas first"
+   "label": "Clue it is damaged",
+   "cells": [
+    "Shallow and moist; does not bleed",
+    "Bleeds, hurts, may scar",
+    "Deep crater; yellow fat may show"
    ]
   },
   {
-   "title": "Five jobs that can fail",
-   "link": "works through",
-   "kind": "sign",
-   "points": [
-    "Protection fails: infection and fluid loss",
-    "Sensation fails: burns and blisters go unnoticed",
-    "Temperature control fails: chilling or overheating",
-    "Vitamin D is low with age, dark skin, little sun"
+   "label": "If it fails",
+   "cells": [
+    "Infection and fluid loss",
+    "Unfelt injury, overheating, tearing",
+    "Pressure injury; feels cold"
    ]
   },
   {
-   "title": "Replace the lost job",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "No feeling: daily mirror checks and a bath thermometer",
-    "Cold, numb feet: socks and blankets, never a heating pad",
-    "Fragile skin: lift, pad, and avoid tape",
-    "Feverish and flushed: fewer blankets, cool room"
-   ]
-  },
-  {
-   "title": "Report right away",
-   "link": "sends warnings such as",
-   "kind": "danger",
-   "points": [
-    "Large skin loss with fast pulse, low blood pressure, low urine",
-    "New blister, redness, or open area on a numb foot",
-    "White, leathery, painless burn: deep, nerves destroyed",
-    "Older adult, hot, dry skin in a heat wave"
+   "label": "Nurse protects by",
+   "cells": [
+    "Clean, dry, moisturize, cover",
+    "Check numb skin daily; test water heat",
+    "Pad bones, turn often, keep warm"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Infants: thin skin loses heat and absorbs products fast",
+  "Older adults: thin, dry skin tears easily and heals slowly"
+ ],
+ "tell": "If it bleeds, the wound has gone past the epidermis, because that layer has no blood vessels.",
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Nerves and vessels in the dermis do these jobs"
+   "see": "New blister on a numb foot",
+   "do": "Report today; the client feels no warning"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Lost padding and insulation must be replaced"
+   "see": "Numb foot with pus or fever",
+   "do": "See this client first"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "The job that fails tells you the danger"
+   "see": "Feverish client, not shivering",
+   "do": "Fewer blankets, light cotton, cool room"
   }
  ],
- "nclex": "Find the damaged layer, name the job it lost, then protect that job. With large skin loss, fluid loss and infection come before comfort or body image."
+ "nclex": "Skin that cannot feel cannot warn. Look at it every day, and treat a new open area there as urgent.",
+ "hook": "Top guards, middle feels and feeds, bottom cushions."
 }

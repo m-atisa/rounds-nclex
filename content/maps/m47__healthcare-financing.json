@@ -1,90 +1,82 @@
 {
- "center": "Paying for health care",
- "note": "If a client cannot afford care, the plan fails. Spot the cost barrier and act early.",
- "branches": [
-  {
-   "title": "Cost words",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Premium: monthly, keeps the plan",
-    "Deductible: paid first each year",
-    "Co-pay: set dollars; coinsurance: percent",
-    "Maximum: the most paid in a year"
-   ]
-  },
-  {
-   "title": "Private plans",
-   "link": "is bought through",
-   "kind": "concept",
-   "points": [
-    "HMO: network only, referral needed",
-    "POS: choose in or out each time",
-    "PPO: no referral; network costs less",
-    "High-deductible: clients may skip care"
-   ]
-  },
+ "layout": "compare",
+ "center": "Medicare, Medicaid, or CHIP?",
+ "note": "Medicare goes mostly by age or disability. Medicaid goes by income. CHIP is for children.",
+ "columns": [
   {
    "title": "Medicare",
-   "link": "is covered at 65 by",
-   "kind": "concept",
-   "points": [
-    "Also some disabilities, kidney failure, ALS",
-    "A hospital, B medical, D drugs",
-    "C replaces A and B; Medigap adds",
-    "No long-term help with daily tasks"
+   "kind": "action"
+  },
+  {
+   "title": "Medicaid",
+   "kind": "med"
+  },
+  {
+   "title": "CHIP",
+   "kind": "teach"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Who",
+   "cells": [
+    "65 or older; some disabilities; kidney failure; ALS",
+    "Low income, and meets state rules",
+    "Under 19, income just above Medicaid limits"
    ]
   },
   {
-   "title": "Medicaid and CHIP",
-   "link": "is covered by income through",
-   "kind": "concept",
-   "points": [
-    "Medicaid: low income; rules differ by state",
-    "Medicaid can pay for long-term nursing homes",
-    "CHIP: under 19, above Medicaid limits",
-    "Apply at county social services"
+   "label": "Who pays",
+   "cells": [
+    "Federal",
+    "Federal and state together",
+    "Federal and state together"
    ]
   },
   {
-   "title": "Protections and safety nets",
-   "link": "is protected by",
-   "kind": "teach",
-   "points": [
-    "Stay on a parent’s plan until 26",
-    "No denial for past health problems",
-    "Free screening in network",
-    "Lost job: COBRA, Marketplace, or Medicaid"
+   "label": "What to know",
+   "cells": [
+    "A hospital, B visits, C private bundle, D drugs",
+    "Rules differ from state to state",
+    "Child is covered even if parents are not"
    ]
   },
   {
-   "title": "Find the danger",
-   "link": "needs the nurse for",
-   "kind": "danger",
-   "points": [
-    "Emergency: go now, no referral needed",
-    "Ask what doses were skipped or cut",
-    "Treat physical danger before coverage",
-    "Ask about generics; refer before discharge"
+   "label": "Common trap",
+   "cells": [
+    "Does not pay for long-term custodial care",
+    "It is not based on age alone",
+    "It is for children, not the parents"
+   ]
+  },
+  {
+   "label": "Where to send them",
+   "cells": [
+    "Medicare enrollment or case manager",
+    "Local social services office",
+    "Local social services office"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Ask about coverage before discharge, and refer the same day",
+  "Skipped doses may mean the client cannot afford them"
+ ],
+ "tell": "Medicare cares for the older adult. Medicaid gives aid for low income. A client may have both.",
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "Cost can lead clients to skip medicine"
+   "see": "Pills last weeks past the refill date",
+   "do": "Ask about cost without judgment; call the prescriber"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Some people qualify for both"
+   "see": "Client is losing job coverage next week",
+   "do": "Case management or social work today"
   },
   {
-   "from": 4,
-   "to": 1,
-   "label": "Preventive care is free before the deductible"
+   "see": "Client turns 26 next month",
+   "do": "Plan now; parent’s coverage ends"
   }
  ],
- "nclex": "Physical danger comes first. Then use the correct coverage rule and refer the same day."
+ "nclex": "Premium keeps the plan. Deductible is paid first. Then a co-pay is a set amount, and coinsurance is a percent.",
+ "hook": "MediCARE: care for the aged. MedicAID: aid for low income. Part D: drugs."
 }

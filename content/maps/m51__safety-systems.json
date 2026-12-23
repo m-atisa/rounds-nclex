@@ -1,87 +1,95 @@
 {
- "center": "Safety actions, teamwork, and national goals",
- "note": "Once a risk is found, act: protect first, restrict least, and report clearly.",
+ "layout": "hub",
+ "center": "Safety systems that prevent harm",
+ "note": "Simple habits, done every time, catch errors before they reach the client.",
  "branches": [
   {
-   "title": "Clean hands and safe supplies",
-   "link": "starts with",
+   "title": "Clean hands",
    "kind": "action",
    "points": [
-    "Alcohol rub for most care",
-    "Soap and water: soiled hands, C. difficile, norovirus",
-    "Latex: ask about bananas, kiwi, avocado"
-   ]
+    "Before and after every client contact",
+    "C. difficile or visible soil: soap and water",
+    "Gloves never replace hand hygiene"
+   ],
+   "link": "starts with"
   },
   {
-   "title": "Prevent falls",
-   "link": "includes",
-   "kind": "action",
+   "title": "Falls",
+   "kind": "test",
    "points": [
-    "Bed low and locked, call light in reach",
-    "Hourly rounds; offer the toilet",
-    "After a fall: assess before moving"
-   ]
+    "Low, locked bed; call light; hourly rounds",
+    "After a fall: assess before moving",
+    "Then notify, chart facts, file report"
+   ],
+   "link": "prevents"
   },
   {
-   "title": "Restraints last",
-   "link": "limits",
+   "title": "Restraints",
    "kind": "danger",
    "points": [
-    "Find the cause and try other steps first",
-    "Timed order, never as needed",
+    "Last resort; never an as-needed order",
     "Quick-release knot on the bed frame",
-    "Release every 2 hours; check blood flow"
-   ]
+    "Release at least every 2 hours"
+   ],
+   "link": "limits"
   },
   {
    "title": "Fire",
-   "link": "responds to",
-   "kind": "danger",
+   "kind": "cause",
    "points": [
-    "Rescue, alarm, contain, extinguish",
-    "Pull, aim at base, squeeze, sweep",
-    "No flames or petroleum near oxygen"
-   ]
+    "Rescue, Alarm, Contain, Extinguish",
+    "Extinguisher: Pull, Aim, Squeeze, Sweep",
+    "Home oxygen: no smoking, candles, or flames"
+   ],
+   "link": "plans for"
   },
   {
-   "title": "Clear communication",
-   "link": "depends on",
-   "kind": "action",
+   "title": "Clear reports",
+   "kind": "teach",
    "points": [
-    "Situation, background, assessment, recommendation",
+    "SBAR: situation, background, assessment, recommendation",
     "Read back phone orders and critical results",
-    "Speak up twice, then go up the chain",
-    "Client getting worse: rapid response team"
-   ]
+    "Handoff leaves time for questions"
+   ],
+   "link": "depends on"
   },
   {
-   "title": "Rules and goals",
-   "link": "is guided by",
+   "title": "Yearly safety goals",
    "kind": "concept",
    "points": [
-    "Two identifiers, never the room number",
-    "Time-out before the cut",
-    "Report near misses; keep reports out of chart",
-    "OSHA enforces; NIOSH studies"
-   ]
+    "Two identifiers; never the room number",
+    "Time-out before the incision",
+    "Alarm sounds: check the client first"
+   ],
+   "link": "is measured by"
   }
  ],
  "links": [
   {
    "from": 1,
    "to": 2,
-   "label": "Meeting needs early avoids restraints"
+   "label": "Try rounds and toileting before any restraint"
   },
   {
    "from": 4,
    "to": 5,
-   "label": "Speaking up makes the time-out work"
-  },
-  {
-   "from": 0,
-   "to": 5,
-   "label": "Hand cleaning is also a national goal"
+   "label": "Read-back meets the goal for critical results"
   }
  ],
- "nclex": "New agitation: look for low oxygen, pain, or a full bladder before you restrain or sedate."
+ "cues": [
+  {
+   "see": "Oxygen low and client worse after first steps",
+   "do": "Stay; call the rapid response team"
+  },
+  {
+   "see": "Latex allergy and surgery today",
+   "do": "Latex-free supplies; ask for the first case"
+  },
+  {
+   "see": "Incident report completed",
+   "do": "Do not mention it in the chart"
+  }
+ ],
+ "nclex": "In a fire, move the client in danger first. In a restraint question, choose the least restrictive answer that keeps the client safe.",
+ "hook": "RACE for the fire, PASS for the extinguisher, SBAR for the phone."
 }

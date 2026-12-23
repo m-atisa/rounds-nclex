@@ -1,90 +1,105 @@
 {
- "center": "The nurse as collaborator",
- "note": "One shared goal, combined skills, no duplicate work, and the client as partner.",
- "branches": [
+ "layout": "tree",
+ "center": "Who owns this problem?",
+ "note": "Turn the problem into a body function or a need, then call the person who owns it.",
+ "groups": [
   {
-   "title": "What collaboration is",
-   "link": "means",
-   "kind": "concept",
-   "points": [
-    "Set goals with the client, not for them",
-    "Nurse, providers, and client share one plan",
-    "Good verbs: involve, encourage, agree on",
-    "QSEN: know it, do it, value it"
-   ]
-  },
-  {
-   "title": "Who owns the problem",
-   "link": "starts by matching",
-   "kind": "test",
-   "points": [
-    "PT: walking, stairs. OT: dressing, cooking",
-    "SLP: swallowing. RD: disease diets",
-    "Social worker: money, coping, protection",
-    "Case manager: home health and services"
-   ]
-  },
-  {
-   "title": "Partners beyond the unit",
-   "link": "also includes",
-   "kind": "concept",
-   "points": [
-    "Peers, professions, nursing groups, legislators",
-    "ACT: serious mental illness",
-    "PACE: older adults staying home",
-    "Schools and long-term care"
-   ]
-  },
-  {
-   "title": "Delegate safely",
-   "link": "is done through",
+   "title": "Therapists",
    "kind": "action",
-   "points": [
-    "Right task, circumstance, person, directions, supervision",
-    "UAP: routine task, stable client",
-    "LPN: stable, predictable client",
-    "Tell the aide exactly what to report"
+   "link": "function",
+   "children": [
+    {
+     "title": "Physical therapist",
+     "points": [
+      "Walking, stairs, strength, transfers"
+     ]
+    },
+    {
+     "title": "Occupational therapist",
+     "points": [
+      "Dressing, buttoning, cooking"
+     ]
+    },
+    {
+     "title": "Speech or respiratory therapist",
+     "points": [
+      "Speech: swallowing. Respiratory: oxygen, ventilator, breathing treatments"
+     ]
+    }
    ]
   },
   {
-   "title": "What teamwork gains",
-   "link": "leads to",
-   "kind": "teach",
-   "points": [
-    "Fewer errors, complications, and deaths",
-    "Shorter stays, fewer repeat tests, lower cost",
-    "Staff stay longer and feel respected",
-    "Client follows the plan better"
+   "title": "Support team",
+   "kind": "med",
+   "link": "resources",
+   "children": [
+    {
+     "title": "Social worker",
+     "points": [
+      "Money, coping, abuse, counseling"
+     ]
+    },
+    {
+     "title": "Case manager",
+     "points": [
+      "Home health, equipment, moving between settings"
+     ]
+    },
+    {
+     "title": "Dietitian or pharmacist",
+     "points": [
+      "Dietitian: disease diets",
+      "Pharmacist: many drugs, herbs, interactions"
+     ]
+    }
    ]
   },
   {
-   "title": "RN never hands off",
-   "link": "fails when",
-   "kind": "danger",
-   "points": [
-    "Assessment, teaching, evaluation, unstable clients",
-    "Aide reports a change: assess first",
-    "Wet voice or cough: stop oral intake",
-    "Conflicting teaching: agree on one method"
+   "title": "Nursing team",
+   "kind": "concept",
+   "link": "care",
+   "children": [
+    {
+     "title": "RN keeps",
+     "points": [
+      "Assessment, teaching, evaluation, unstable clients",
+      "First 15 minutes of a transfusion"
+     ]
+    },
+    {
+     "title": "LPN gets",
+     "points": [
+      "Stable, predictable clients"
+     ]
+    },
+    {
+     "title": "Aide gets",
+     "points": [
+      "Routine tasks for stable clients",
+      "Say what, when, and what to report"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "scope decides who can do each task"
+   "see": "Aide reports a new change",
+   "do": "Go assess the client yourself first"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "the RN keeps accountability for the outcome"
+   "see": "Coughing or wet voice with thin liquids",
+   "do": "Stop drinking; ask for a speech therapist"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "shared goals lead to better outcomes"
+   "see": "“I cannot afford my insulin”",
+   "do": "Assess today’s supply; refer to social work"
+  },
+  {
+   "see": "Two disciplines teach it two ways",
+   "do": "Agree on one method; hold a team conference"
   }
  ],
- "nclex": "Assess the client first, then call the right expert, and choose the answer that includes the client."
+ "nclex": "Assess first, then call the expert. Choose the answer that sets goals with the client.",
+ "hook": "PT = Paths. OT = Occupations. SLP = Swallow and Speech. RD = Recipes for disease."
 }

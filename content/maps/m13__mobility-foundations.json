@@ -1,90 +1,54 @@
 {
- "center": "Normal mobility and safe movement",
- "note": "If the client cannot help, choose equipment plus enough staff.",
- "branches": [
+ "layout": "decide",
+ "center": "Can I move this client safely?",
+ "note": "Check the client first. Then let their strength choose the equipment, not your back.",
+ "start": "A client needs to get up or transfer. Ask in this order:",
+ "checks": [
   {
-   "title": "Three systems move us",
-   "link": "depends on",
-   "kind": "concept",
-   "points": [
-    "Nerves fire, muscles pull, bones and joints move",
-    "Blood brings oxygen and calcium",
-    "Ligament: bone to bone (sprain)",
-    "Tendon: muscle to bone (strain)"
-   ]
+   "ask": "Any new danger: weak side, severe limb pain, cold or numb limb?",
+   "yes": "Do not move; check the 5 Ps; report now.",
+   "why": "Pain out of proportion comes early. A lost pulse comes late."
   },
   {
-   "title": "Look and measure",
-   "link": "is assessed by",
-   "kind": "test",
-   "points": [
-    "Watch the client walk in first",
-    "Head to toe, proximal to distal, compare sides",
-    "ROM: stop at resistance or pain",
-    "Strength 0–5; grade 3 beats gravity only"
-   ]
+   "ask": "Dizzy or pale while sitting on the edge of the bed?",
+   "yes": "Help them lie down; check BP.",
+   "why": "BP can drop after bed rest. Standing now means a fall."
   },
   {
-   "title": "Fall risk",
-   "link": "is screened with",
-   "kind": "sign",
-   "points": [
-    "TUG 12 seconds or more: at risk",
-    "Morse 45 or more: often high risk",
-    "Shuffling, past fall, sedative, confusion",
-    "Dizzy when dangling: lie back down, check BP"
-   ]
+   "ask": "Unable to bear weight or help?",
+   "yes": "Use a full-body lift with two staff.",
+   "why": "Lifting over about 35 pounds by hand injures nurses."
   },
   {
-   "title": "Safe handling",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "Over about 35 lb of client weight: use equipment",
-    "Cannot bear weight: full-body lift, two staff",
-    "Some weight, follows directions: sit-to-stand lift",
-    "Falling client: ease down, guard the head"
-   ]
+   "ask": "Bears some weight and follows directions?",
+   "yes": "Use a sit-to-stand lift.",
+   "why": "It keeps the client working while the device takes the load."
   },
   {
-   "title": "Stay strong",
-   "link": "is kept by teaching",
-   "kind": "teach",
-   "points": [
-    "150 minutes a week plus strength twice",
-    "Calcium 1,000–1,200 mg with vitamin D",
-    "Lose weight to spare the knees",
-    "Folic acid 400 mcg before pregnancy"
-   ]
-  },
-  {
-   "title": "5 Ps: report now",
-   "link": "is threatened by",
-   "kind": "danger",
-   "points": [
-    "Pain, pulses, pallor, paresthesia, paralysis",
-    "Pain out of proportion: compartment syndrome",
-    "Lost pulse is a late sign",
-    "New one-sided weakness"
-   ]
+   "ask": "Fall risk: Morse 45 or more, Up and Go 12 seconds or more?",
+   "yes": "Gait belt, alarm, toileting schedule, therapy referral.",
+   "why": "A high score needs a written plan, not just a note."
   }
  ],
- "links": [
+ "otherwise": "Walk with a gait belt: stand on the weaker side, slightly behind. Bed low and locked, call light close.",
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "comparing sides shows a new nerve or blood flow problem"
+   "see": "Client starts to fall while walking",
+   "do": "Ease them down; protect the head"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "risk level decides the help and device"
+   "see": "Joint resists or hurts during range of motion",
+   "do": "Stop there; never force it"
   },
   {
-   "from": 4,
-   "to": 0,
-   "label": "loading keeps bone and muscle working"
+   "see": "Lifts leg off bed, drops with light push",
+   "do": "Strength grade 3 of 5; report if new"
+  },
+  {
+   "see": "Staff pull client up by the armpits",
+   "do": "Stop them; use a slide sheet"
   }
  ],
- "nclex": "Make the client safe first, assess next, and never wait for a missing pulse to report."
+ "nclex": "If the client cannot help, choose the device and more staff, not better body mechanics.",
+ "hook": "5 Ps: Pain, Pulse, Pallor, Paresthesia, Paralysis. A sPrain is a ligament; a sTrain is a Tendon."
 }

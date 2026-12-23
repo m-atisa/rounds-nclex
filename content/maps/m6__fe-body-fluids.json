@@ -1,90 +1,111 @@
 {
- "center": "Body fluids and where they live",
- "note": "Water with dissolved salts keeps every cell working. Age changes how much there is.",
- "branches": [
+ "layout": "tree",
+ "center": "Where body fluid lives",
+ "note": "Most water is inside cells. Very young and very old clients run out first.",
+ "groups": [
   {
-   "title": "Jobs of body fluid",
-   "link": "works by",
+   "title": "Inside cells",
    "kind": "concept",
-   "points": [
-    "Cools the body through sweat",
-    "Carries oxygen, food, and wastes",
-    "Keeps cell shape; cushions brain, joints, and fetus",
-    "Fluid gained should equal fluid lost"
+   "link": "most water",
+   "children": [
+    {
+     "title": "Intracellular fluid",
+     "points": [
+      "About two-thirds of body water",
+      "Main particle: potassium",
+      "Keeps cells plump"
+     ]
+    }
    ]
   },
   {
-   "title": "Where fluid sits",
-   "link": "is divided into",
-   "kind": "concept",
-   "points": [
-    "Inside cells: about two-thirds of body water",
-    "Between cells: largest part outside cells; edema collects here",
-    "In vessels: about 5 L of blood",
-    "Special spaces: spinal, lung lining, joint, eye fluid"
-   ]
-  },
-  {
-   "title": "What balance means",
-   "link": "is measured by",
-   "kind": "test",
-   "points": [
-    "Volume: intake and output, weight, assessment",
-    "Concentration: which IV fluid is ordered",
-    "Electrolytes: lab values",
-    "Sodium is mostly outside cells, potassium inside"
-   ]
-  },
-  {
-   "title": "Body water by age",
-   "link": "falls with",
-   "kind": "cause",
-   "points": [
-    "Premature infant 90%, newborn 75%",
-    "Adult 60%, older adult 45 to 50%",
-    "Muscle holds water; fat holds very little",
-    "Smaller reserve means the same loss hurts more"
-   ]
-  },
-  {
-   "title": "Who dries out fastest",
-   "link": "endangers",
-   "kind": "danger",
-   "points": [
-    "Infants: large surface area, immature kidneys, cry for thirst",
-    "Older adults: weak thirst, fewer working kidney units",
-    "Few wet diapers plus sleepiness: seen today",
-    "Fast bleeding drains the vessels first"
-   ]
-  },
-  {
-   "title": "What the nurse does",
-   "link": "is protected by",
+   "title": "Outside cells",
    "kind": "action",
-   "points": [
-    "Offer fluids on a schedule; do not wait for thirst",
-    "Keep drinks in reach on the stronger side",
-    "Do not trust skin turgor in older adults",
-    "Long time without food or drink: call for fluids"
+   "link": "about one-third",
+   "children": [
+    {
+     "title": "Between cells (interstitial)",
+     "points": [
+      "Largest part outside the cells",
+      "Edema collects here"
+     ]
+    },
+    {
+     "title": "In vessels (blood)",
+     "points": [
+      "About 5 L in an adult",
+      "Fast bleeding empties it first"
+     ]
+    },
+    {
+     "title": "Special spaces",
+     "points": [
+      "Spinal, lung lining, joint, and eye fluid"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Who dries out",
+   "kind": "danger",
+   "link": "watch closely",
+   "children": [
+    {
+     "title": "Infants",
+     "points": [
+      "Premature 90%, newborn 75% water",
+      "Lose fluid in hours; cannot ask for a drink"
+     ]
+    },
+    {
+     "title": "Older adults",
+     "points": [
+      "45 to 50% water; adults 60%",
+      "Weak thirst; skin tents even when hydrated"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What to check",
+   "kind": "test",
+   "link": "three balances",
+   "children": [
+    {
+     "title": "Volume",
+     "points": [
+      "Intake and output, daily weight, assessment"
+     ]
+    },
+    {
+     "title": "Concentration",
+     "points": [
+      "Type of IV fluid ordered"
+     ]
+    },
+    {
+     "title": "Electrolytes",
+     "points": [
+      "Lab values"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Age extremes plus an ongoing loss mean highest risk"
+   "see": "Older adult says “I’m not thirsty”",
+   "do": "Offer drinks on a schedule; check urine"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Fluid between cells is the first reserve to refill vessels"
+   "see": "Baby with diarrhea, sleepy, few wet diapers",
+   "do": "Needs to be seen today; report now"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Aides measure and record; the nurse interprets"
+   "see": "Newborn under a radiant warmer",
+   "do": "Weigh daily; unseen water loss rises"
   }
  ],
- "nclex": "Pick the client at an extreme of age with an ongoing loss. “Not thirsty” does not mean hydrated."
+ "nclex": "Pick the client at an extreme of age with an ongoing loss. Not thirsty does not mean hydrated.",
+ "hook": "A cell is a banana in seawater: potassium inside, sodium outside."
 }

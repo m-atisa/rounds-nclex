@@ -1,88 +1,54 @@
 {
- "center": "Discomfort and pain assessment",
- "note": "The client’s report is the best evidence. Fit the tool to the person.",
- "branches": [
+ "layout": "decide",
+ "center": "Which pain tool fits this client?",
+ "note": "Self-report is best. Watch behavior only when the client truly cannot tell you.",
+ "start": "You need to assess pain. Breathing is stable. Ask in this order:",
+ "checks": [
   {
-   "title": "Core triad",
-   "link": "centers on",
-   "kind": "concept",
-   "points": [
-    "Pain, fatigue, and poor sleep feed each other",
-    "Acute pain: fast pulse, high BP, sweating",
-    "Chronic pain: vital signs often normal"
-   ]
+   "ask": "Can the client use numbers, about age 8 and up?",
+   "yes": "Use 0 to 10; keep the same scale every time.",
+   "why": "The rating is what the client says, even while laughing."
   },
   {
-   "title": "Other alterations",
-   "link": "also includes",
-   "kind": "sign",
-   "points": [
-    "Dyspnea: nasal flaring, extra muscles",
-    "Nausea, hunger, sleep problems",
-    "Anxiety, lost faith, caregiver strain",
-    "Unsafe home; noisy hospital room"
-   ]
+   "ask": "Can the client point, age 3 and up?",
+   "yes": "Use the FACES scale; the client picks the face.",
+   "why": "Also helps with a language barrier. The nurse never picks."
   },
   {
-   "title": "Interview and tests",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "Look first, then ask open questions",
-    "Current problem, history, lifestyle",
-    "Hemoglobin for fatigue; sleep study for apnea"
-   ]
+   "ask": "Is it a young child, 2 months to 7 years?",
+   "yes": "Score behavior with FLACC.",
+   "why": "Face, legs, activity, cry, and consolability show likely pain."
   },
   {
-   "title": "Pick the pain tool",
-   "link": "is measured with",
-   "kind": "test",
-   "points": [
-    "Numbers: about age 8 and up",
-    "FACES: age 3 and up; client points",
-    "FLACC: 2 months to 7 years",
-    "PAINAD: dementia. CPOT: ventilator, over 2"
-   ]
+   "ask": "Is it advanced dementia?",
+   "yes": "Try yes or no questions first, then use PAINAD.",
+   "why": "New agitation is pain until proven otherwise. Do not sedate first."
   },
   {
-   "title": "Cannot self-report",
-   "link": "needs these steps:",
-   "kind": "action",
-   "points": [
-    "Try yes or no questions first",
-    "Look for a painful cause",
-    "Score behavior, then ask family",
-    "Try an analgesic and rescore"
-   ]
-  },
-  {
-   "title": "Act on danger",
-   "link": "must not miss",
-   "kind": "danger",
-   "points": [
-    "Breathing comes before pain",
-    "Shoulder ache plus fatigue: think heart",
-    "Hopeless words: ask about suicide",
-    "Hidden bruises: interview alone, then report"
-   ]
+   "ask": "Is the adult critically ill or on a ventilator?",
+   "yes": "Use CPOT.",
+   "why": "It scores face, movement, muscle tension, and ventilator or voice cues."
   }
  ],
- "links": [
+ "otherwise": "Look for a painful cause, ask family about usual behavior, then try an ordered pain medicine and rescore.",
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "pain needs a tool the client can use"
+   "see": "Nasal flaring and extra muscle use, plus pain",
+   "do": "Treat breathing first"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "no self-report means watch and score behavior"
+   "see": "Shoulder ache and sudden fatigue, older adult",
+   "do": "Think heart; stay, check vital signs, get help"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "labored breathing is treated first"
+   "see": "“They would be better off without me”",
+   "do": "Ask directly about suicide"
+  },
+  {
+   "see": "Hidden bruises and a withdrawn child",
+   "do": "Interview alone; report the suspicion"
   }
  ],
- "nclex": "Assess before you act, believe the rating, and reassess: IV in 15–30 minutes, oral in 30–60 minutes."
+ "nclex": "Believe the rating, then reassess: 15–30 minutes after IV medicine, 30–60 minutes after oral.",
+ "hook": "FACES point. FLACC, PAINAD, and CPOT: you watch."
 }

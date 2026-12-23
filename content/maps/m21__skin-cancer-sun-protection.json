@@ -1,90 +1,82 @@
 {
- "center": "Skin cancer and sun protection",
- "note": "UV light damages skin cells over years; most skin cancer can be prevented or found early.",
- "branches": [
+ "layout": "compare",
+ "center": "Three skin cancers",
+ "note": "The most common one rarely spreads. The most serious one often starts as a changing mole.",
+ "columns": [
   {
-   "title": "Who is at risk",
-   "link": "is more likely with",
-   "kind": "cause",
-   "points": [
-    "Sunburns, tanning beds, and years of outdoor work",
-    "Fair skin, many moles, parent with melanoma, older age",
-    "Every skin tone can get it; darker skin is diagnosed later",
-    "Doxycycline and griseofulvin make skin burn faster"
+   "title": "Basal cell",
+   "kind": "action"
+  },
+  {
+   "title": "Squamous cell",
+   "kind": "med"
+  },
+  {
+   "title": "Melanoma",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Looks like",
+   "cells": [
+    "Pearly or waxy bump with rolled edges",
+    "Rough, scaly, crusted bump or sore",
+    "Uneven, many-colored, or changing mole"
    ]
   },
   {
-   "title": "Three cancers",
-   "link": "has three types",
-   "kind": "concept",
-   "points": [
-    "Basal cell: pearly bump, most common, rarely spreads",
-    "Squamous cell: rough, scaly, crusted, can spread",
-    "Melanoma: changing dark spot, most serious, spreads early",
-    "Actinic keratosis: scaly pink patch, precancer"
+   "label": "Behavior",
+   "cells": [
+    "Most common; slow; rarely spreads",
+    "Can spread",
+    "Most serious; can spread early"
    ]
   },
   {
-   "title": "ABCDE of moles",
-   "link": "is spotted with",
-   "kind": "sign",
-   "points": [
-    "Asymmetry, ragged Border, mixed Color",
-    "Diameter over 6 mm, about a pencil eraser",
-    "Evolving matters most, at any size",
-    "Itching, crusting, or bleeding counts as change"
+   "label": "Starts from",
+   "cells": [
+    "Bottom of the epidermis",
+    "Flat surface cells; often from sun-damaged rough spots",
+    "Pigment cells"
    ]
   },
   {
-   "title": "Find it early",
-   "link": "is caught by",
-   "kind": "test",
-   "points": [
-    "Monthly head-to-toe self-exam with mirrors or a partner",
-    "Include scalp, palms, soles, between toes, and nails",
-    "Report new spots and sores that do not heal",
-    "High risk: add a yearly provider exam"
+   "label": "Client may say",
+   "cells": [
+    "“This sore keeps bleeding and never heals.”",
+    "“This crusty spot on my lip will not go.”",
+    "“My mole looks different now.”"
    ]
   },
   {
-   "title": "Protect the skin",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Broad-spectrum SPF 30 or higher, cloudy days too",
-    "Reapply every 2 hours and after swimming or sweating",
-    "Hat, long sleeves, shade 10 a.m. to 4 p.m.",
-    "Under 6 months: shade and clothing first; no tanning beds"
-   ]
-  },
-  {
-   "title": "After a biopsy",
-   "link": "is confirmed by biopsy",
-   "kind": "action",
-   "points": [
-    "Keep the site clean and covered",
-    "Bleeding: press firmly about 10 minutes, then call",
-    "Report redness, swelling, or drainage",
-    "Keep using sunscreen whatever the result"
+   "label": "Nurse does",
+   "cells": [
+    "Describe, measure, refer for biopsy",
+    "Describe, measure, refer for biopsy",
+    "Refer promptly; do not wait for more signs"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Broad-spectrum SPF 30 or higher; reapply every 2 hours and after swimming",
+  "Shade from 10 to 4; no tanning beds; monthly self-exam"
+ ],
+ "tell": "Check ABCDE: Asymmetry, Border, Color, Diameter over 6 mm, Evolving. Change matters at any size.",
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "UV damage adds up, so protection helps at every age"
+   "see": "Small mole, 4 mm, but it changed",
+   "do": "Refer it; change matters more than size"
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "A changing mole may be melanoma"
+   "see": "Client wants a “base tan” before vacation",
+   "do": "Teach: any tan is skin damage"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "A suspicious spot leads to a biopsy"
+   "see": "Client takes doxycycline in summer",
+   "do": "Warn of fast sunburn; cover up, use sunscreen"
   }
  ],
- "nclex": "Any changing mole needs a prompt check, even a tiny one. Most common is basal cell; most serious is melanoma."
+ "nclex": "A new, changing, bleeding, or non-healing spot is reported, whatever its size. Every skin tone needs sun protection.",
+ "hook": "Basal: pearl. Squamous: scale. Melanoma: change."
 }

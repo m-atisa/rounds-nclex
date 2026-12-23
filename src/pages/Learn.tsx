@@ -4,7 +4,7 @@ import { CONCEPT_MAPS, MODULE_BY_ID, UNGROUPED_MODULES, UNITS, UNIT_ALIASES, UNI
 import type { Module, Topic } from '../data/types';
 import { Icon } from '../components/Icon';
 import { TopicArticle, sectionId } from '../components/TopicArticle';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { statusOf } from '../lib/analytics';
 import { cx } from '../lib/util';
 import { useProgress } from '../store/progress';
@@ -42,6 +42,9 @@ export function Learn() {
         <span className="eyebrow">Learn</span>
         <h1>Lessons</h1>
         <p>Plain-language lessons built from your course slides and study guides. Each one ends with questions you can practice.</p>
+        <Link className="text-link" to="/files">
+          Browse the original course files
+        </Link>
       </header>
       {UNITS.map((u) => (
         <section className={cx('section unit-section', u.isNew && 'is-new-section')} key={u.slug} aria-label={u.title}>
@@ -198,13 +201,20 @@ export function ModulePage() {
 }
 
 /** Breadcrumbs, lesson switcher and the study-mode tabs shared by a lesson and its concept map. */
-export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'guide' | 'map' }) {
+export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'guide' | 'map' | 'files' }) {
   const read = useProgress((s) => s.read);
   const i = m.topics.indexOf(topic);
   const key = topicKey(m.id, topic.id);
   const n = m.questions.filter((q) => q.topic === topic.id).length;
   const base = `/learn/${m.id}/${topic.id}`;
-  const suffix = tab === 'map' ? '/map' : '';
+  const suffix = tab === 'guide' ? '' : `/${tab}`;
+  const tabs = useRef<HTMLElement>(null);
+  // On a phone the open tab can sit past the edge: bring it into view without moving the page.
+  useEffect(() => {
+    const box = tabs.current;
+    const on = box?.querySelector<HTMLElement>('.on');
+    if (box && on) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.clientWidth) / 2;
+  }, [tab, key]);
   return (
     <div className="lesson-head">
       <nav className="crumbs">
@@ -217,12 +227,12 @@ export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'g
       <details className="lesson-switch" key={topic.id}>
         <summary>
           Lesson {i + 1} of {m.topics.length}
-          {tab === 'map' ? `: ${topic.title}` : ` in ${modTag(m)}`}
+          {tab !== 'guide' ? `: ${topic.title}` : ` in ${modTag(m)}`}
         </summary>
         <ol>
           {m.topics.map((t, k) => (
             <li key={t.id}>
-              <Link to={`/learn/${m.id}/${t.id}${CONCEPT_MAPS[`${m.id}:${t.id}`] ? suffix : ''}`} className={cx(t.id === topic.id && 'current')}>
+              <Link to={`/learn/${m.id}/${t.id}${tab !== 'map' || CONCEPT_MAPS[`${m.id}:${t.id}`] ? suffix : ''}`} className={cx(t.id === topic.id && 'current')}>
                 <span className="ls-n">{read[topicKey(m.id, t.id)] ? <Icon name="check" width={13} /> : k + 1}</span>
                 {t.title}
               </Link>
@@ -230,7 +240,7 @@ export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'g
           ))}
         </ol>
       </details>
-      <nav className="lesson-tabs" aria-label="Ways to study this lesson">
+      <nav className="lesson-tabs" ref={tabs} aria-label="Ways to study this lesson">
         <Link to={base} className={cx(tab === 'guide' && 'on')} aria-current={tab === 'guide' ? 'page' : undefined}>
           Study guide
         </Link>
@@ -239,6 +249,9 @@ export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'g
             Concept map
           </Link>
         )}
+        <Link to={`${base}/files`} className={cx(tab === 'files' && 'on')} aria-current={tab === 'files' ? 'page' : undefined}>
+          Course files
+        </Link>
         {n > 0 && (
           <Link to={`/practice?modules=${m.id}&topics=${key}`}>
             Practice <span className="hide-sm">({n})</span>

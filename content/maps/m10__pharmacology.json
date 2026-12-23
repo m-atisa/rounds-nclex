@@ -1,90 +1,87 @@
 {
- "center": "Anti-inflammatory drugs: help and harm",
- "note": "Most block prostaglandins, which cause symptoms but also protect the body.",
- "branches": [
+ "layout": "compare",
+ "center": "Four pain and swelling drugs",
+ "note": "They block the pain signal, and also some of the body’s protection.",
+ "nclex": "Match each drug to its famous danger: NSAID and black stools, aspirin and ringing ears, acetaminophen and liver, sudden steroid stop and low BP.",
+ "hook": "Acetaminophen ends pain and fever, not puffiness. Steroids: sugar up, potassium down, bones thin, germs hide.",
+ "cues": [
   {
-   "title": "Prostaglandins",
-   "link": "work by blocking",
-   "kind": "concept",
-   "points": [
-    "Bad jobs: swelling, pain, fever",
-    "Good jobs: protect stomach, kidney blood flow, clotting",
-    "Blocking the good jobs explains the side effects",
-    "Opioids treat severe pain, not inflammation"
+   "see": "Weak, dizzy, low BP after stopping prednisone",
+   "do": "Report now: adrenal insufficiency"
+  },
+  {
+   "see": "Ringing ears on high-dose aspirin",
+   "do": "Hold and report: toxicity"
+  },
+  {
+   "see": "Older adult on warfarin, ibuprofen ordered",
+   "do": "Question the order: bleeding risk"
+  },
+  {
+   "see": "Teen with flu, parent offers aspirin",
+   "do": "No: Reye syndrome risk"
+  }
+ ],
+ "columns": [
+  {
+   "title": "NSAID (ibuprofen)",
+   "kind": "med"
+  },
+  {
+   "title": "Aspirin",
+   "kind": "concept"
+  },
+  {
+   "title": "Acetaminophen",
+   "kind": "action"
+  },
+  {
+   "title": "Steroid (prednisone)",
+   "kind": "sign"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Treats",
+   "cells": [
+    "Pain, fever, swelling",
+    "Pain, fever, swelling; stops platelets clumping",
+    "Pain and fever only; not swelling",
+    "Strong swelling and immune flares"
    ]
   },
   {
-   "title": "NSAIDs",
-   "link": "include",
-   "kind": "med",
-   "points": [
-    "Treat swelling, pain, and fever",
-    "With food; no alcohol; never two NSAIDs",
-    "Risks: GI bleed, kidney injury, fluid gain, heart events",
-    "Black stools: hold the drug and notify provider"
+   "label": "Famous danger",
+   "cells": [
+    "Stomach bleeding, kidney injury, heart events",
+    "Bleeding; ringing ears mean toxicity",
+    "Liver damage",
+    "High glucose, low potassium, thin bones, hidden infection"
    ]
   },
   {
-   "title": "Aspirin and acetaminophen",
-   "link": "include",
-   "kind": "med",
-   "points": [
-    "Aspirin also stops platelets; tinnitus means toxicity",
-    "No aspirin for a child or teen with a virus",
-    "Acetaminophen: pain and fever, not swelling",
-    "Acetaminophen harms the liver; count hidden doses"
+   "label": "Question it when",
+   "cells": [
+    "Ulcer, kidney disease, heart disease, blood thinner",
+    "Child or teen with a virus",
+    "Liver disease or heavy alcohol use",
+    "New infection signs; diabetes may need more insulin"
    ]
   },
   {
-   "title": "Question the order",
-   "link": "needs a check for",
-   "kind": "danger",
-   "points": [
-    "Warfarin or another anticoagulant",
-    "Kidney disease or rising creatinine",
-    "Ulcer or GI bleeding",
-    "Heart disease; dehydrated older adult"
-   ]
-  },
-  {
-   "title": "Corticosteroids",
-   "link": "include the strongest",
-   "kind": "med",
-   "points": [
-    "Glucose up, potassium down, bones thin",
-    "Infection hides: report pain or low-grade fever",
-    "Also: weight gain, round face, high BP, ulcers",
-    "Clients with diabetes may need more insulin"
-   ]
-  },
-  {
-   "title": "Teach steroid safety",
-   "link": "needs teaching on",
-   "kind": "teach",
-   "points": [
-    "Morning, with food",
-    "Never skip, double, or stop suddenly; taper",
-    "Weakness, dizziness, low BP: adrenal insufficiency",
-    "Tell every provider, even the dentist"
+   "label": "Teach",
+   "cells": [
+    "With food; never two NSAIDs; no alcohol",
+    "With food; report black stools",
+    "Count hidden doses in cold medicines",
+    "Morning with food; never stop suddenly; taper"
    ]
   }
  ],
- "links": [
-  {
-   "from": 0,
-   "to": 1,
-   "label": "Lost protection leads to bleeding and kidney injury"
-  },
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Side effects tell you which orders to question"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "label": "Long use puts the adrenal glands to sleep"
-  }
+ "shared": [
+  "Black stools or less urine: hold the NSAID or aspirin and report",
+  "A normal temperature on these drugs does not rule out infection",
+  "Opioids treat severe pain, not inflammation"
  ],
- "nclex": "Match each drug to its famous danger: NSAID and black stools, aspirin and tinnitus, acetaminophen and liver, steroid stopped suddenly and low BP."
+ "tell": "Is there swelling? Acetaminophen will not help it. Is there a bleeding, kidney, or ulcer history? NSAIDs and aspirin are the wrong answer."
 }

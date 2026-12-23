@@ -1,90 +1,77 @@
 {
- "center": "Chain of infection and asepsis",
- "note": "Six links must connect for infection to spread. Breaking any one link stops it.",
- "branches": [
+ "layout": "cycle",
+ "center": "Chain of infection",
+ "note": "Germs need all six links to spread. Nursing care breaks the easiest link.",
+ "steps": [
   {
-   "title": "The six links",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Germ, then the reservoir where it lives",
-    "Way out, then how it travels",
-    "Way in, then a susceptible host",
-    "Colonized: germs present, no harm, can still spread"
-   ]
-  },
-  {
-   "title": "Who is most at risk",
-   "link": "lands in",
+   "title": "Infectious agent",
    "kind": "cause",
    "points": [
-    "Very young, very old, or poorly nourished",
-    "Diabetes, steroids, chemotherapy, or transplant medicines",
-    "Lines, catheters, and wounds open a door",
-    "Antibiotics and acid reducers weaken gut defenses"
-   ]
+    "Bacteria, virus, fungus, or parasite",
+    "Break it: clean, disinfect, sterilize"
+   ],
+   "next": "lives in a"
   },
   {
-   "title": "Match precautions to spread",
-   "link": "is sorted by",
+   "title": "Reservoir",
+   "kind": "concept",
+   "points": [
+    "People, food, water, equipment",
+    "Break it: change wet dressings, empty drains"
+   ],
+   "next": "leaves by a"
+  },
+  {
+   "title": "Portal of exit",
+   "kind": "sign",
+   "points": [
+    "Cough, blood, stool, wound drainage",
+    "Break it: cover coughs, contain drainage"
+   ],
+   "next": "travels by"
+  },
+  {
+   "title": "Mode of transmission",
+   "kind": "danger",
+   "points": [
+    "Contact, droplet, or airborne",
+    "Break it: hand hygiene and the right PPE"
+   ],
+   "next": "gets in by a"
+  },
+  {
+   "title": "Portal of entry",
    "kind": "test",
    "points": [
-    "Contact: gown, gloves; MRSA wound, C. diff, scabies",
-    "Droplet: mask; influenza, pertussis, meningococcal meningitis",
-    "Airborne: N95, negative pressure; TB, measles, chickenpox",
-    "Start when illness is suspected, not when confirmed"
-   ]
+    "Broken skin, catheters, airway, mouth",
+    "Break it: sterile technique, remove lines early"
+   ],
+   "next": "reaches a"
   },
   {
-   "title": "Hands and protective gear",
-   "link": "is broken by",
-   "kind": "action",
-   "points": [
-    "Hand hygiene is the most important step",
-    "C. diff: soap and water, bleach cleaning",
-    "On: gown, mask, eyewear, gloves",
-    "Off: gloves, eyewear, gown, mask, then clean hands"
-   ]
-  },
-  {
-   "title": "Clean versus sterile technique",
-   "link": "is blocked by",
-   "kind": "action",
-   "points": [
-    "Clean: oral care, feeding tube, enema",
-    "Sterile: urinary catheter, central line dressing, surgery",
-    "Outer 1 inch and below waist are not sterile",
-    "Torn, wet, or in doubt: discard and start again"
-   ]
-  },
-  {
-   "title": "Protect the host and teach",
-   "link": "is prevented by",
+   "title": "Susceptible host",
    "kind": "teach",
    "points": [
-    "Vaccines, protein, fluids, and intact skin",
-    "Cover coughs and wounds; do not share towels",
-    "Never recap needles; use a sharps container",
-    "COVID-19: new confusion or falling oxygen, act now"
-   ]
+    "Very young, very old, weak immunity",
+    "Break it: vaccines, nutrition, rest"
+   ],
+   "next": "who becomes a new source"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "How the germ travels decides which gear you wear"
+   "see": "Diarrhea from C. difficile",
+   "do": "Soap and water, gown and gloves, bleach"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Sterile technique guards every opening into the body"
+   "see": "Suspected tuberculosis or measles",
+   "do": "Negative-pressure room; N95 on staff"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Each link has a nursing action that breaks it"
+   "see": "Catheter no longer needed",
+   "do": "Ask for an order to remove it"
   }
  ],
- "nclex": "Ask how this germ travels, then choose the action that breaks that link now. Isolate on suspicion."
+ "nclex": "Hand hygiene breaks the most links. When unsure, choose the action that stops transmission.",
+ "hook": "Ask at each link: “Where is it now, how does it move, who is next?”"
 }

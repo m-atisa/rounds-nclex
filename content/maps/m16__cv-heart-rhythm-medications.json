@@ -1,90 +1,54 @@
 {
- "center": "Heart failure and rhythm drugs",
- "note": "Drugs that ease the heart’s load, strengthen its squeeze, or steady its rate.",
- "branches": [
+ "layout": "decide",
+ "center": "Give the heart drug or hold it?",
+ "note": "Check for harm, pulse, pressure, and potassium before the dose goes in.",
+ "nclex": "If the drug may be causing harm, stop or hold it first. Then assess the client and call the provider.",
+ "hook": "Four Ps before the dose: Poisoned? Pulse? Pressure? Potassium?",
+ "cues": [
   {
-   "title": "Four levers",
-   "link": "works by moving",
-   "kind": "concept",
-   "points": [
-    "Preload is filling stretch; diuretics and nitrates lower it",
-    "Afterload is resistance; vasodilators lower it, norepinephrine raises it",
-    "Digoxin and milrinone strengthen the squeeze",
-    "Digoxin, beta blockers, and diltiazem slow the rate"
-   ]
+   "see": "Yellow-green halos, nausea, irregular pulse on digoxin",
+   "do": "Hold dose, put on monitor, call provider"
   },
   {
-   "title": "Heart failure pillars",
-   "link": "is treated long term with",
-   "kind": "med",
-   "points": [
-    "ARNI or ACE inhibitor or ARB, plus a beta blocker",
-    "Spironolactone: watch for high potassium",
-    "Dapagliflozin: genital infection, ketoacidosis with near-normal glucose",
-    "Diuretics and digoxin ease symptoms, not survival"
-   ]
+   "see": "Chest pain remains 5 minutes after first nitroglycerin",
+   "do": "Call 911; may repeat, 3 doses total"
   },
   {
-   "title": "Check before giving",
-   "link": "must be checked with",
-   "kind": "test",
-   "points": [
-    "Digoxin: full-minute apical pulse; often hold below 60",
-    "Potassium and magnesium before digoxin, diuretics, and milrinone",
-    "BP before nitrates; hold if systolic is below 90",
-    "Amiodarone: ECG, lungs, thyroid, liver, and eyes"
-   ]
+   "see": "New cough and short breath on amiodarone",
+   "do": "Report: possible lung damage"
   },
   {
-   "title": "Digoxin toxicity",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Early: poor appetite, nausea, yellow-green halos, confusion",
-    "Worst: slow pulse, heart block, new irregular beats",
-    "Low potassium and weak kidneys raise the risk",
-    "Hold, monitor, call; immune fab for severe toxicity"
-   ]
-  },
-  {
-   "title": "Nitroglycerin",
-   "link": "relieves chest pain with",
-   "kind": "med",
-   "points": [
-    "Sit; one tablet under the tongue",
-    "Call 911 if not better 5 minutes after first dose",
-    "No more than 3 doses, 5 minutes apart",
-    "Avoid within 24 hours of sildenafil, 48 of tadalafil"
-   ]
-  },
-  {
-   "title": "Shock drips",
-   "link": "supports low output with",
-   "kind": "action",
-   "points": [
-    "Give fluid first; pressors cannot fill an empty tank",
-    "Use a pump; usual goal is MAP at least 65",
-    "Pale, cool IV site: stop, leave catheter, aspirate",
-    "Milrinone: watch for low BP and ventricular rhythms"
-   ]
+   "see": "Pressor IV site is pale, cool, painful",
+   "do": "Stop drip, leave catheter in, aspirate"
   }
  ],
- "links": [
+ "start": "A heart failure or rhythm drug is due. Is it safe to give?",
+ "checks": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Water pills waste potassium, making digoxin more toxic"
+   "ask": "Any sign the drug is hurting the client now?",
+   "yes": "Stop or hold it, assess, call provider",
+   "why": "Halos, lip swelling, or a cool pressor site come first"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "Wider veins lower preload and the need for oxygen"
+   "ask": "Digoxin, beta blocker, or diltiazem: apical pulse below 60 or ordered limit?",
+   "yes": "Hold it and call the provider",
+   "why": "These drugs slow the heart; count one full minute"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "The pulse and potassium check catches toxicity early"
+   "ask": "Nitrate: systolic below 90, or sildenafil within 24 hours, tadalafil 48?",
+   "yes": "Do not give; call the provider",
+   "why": "Together they can crash the BP"
+  },
+  {
+   "ask": "Potassium low before digoxin, or high before spironolactone?",
+   "yes": "Hold it and report the level",
+   "why": "Low potassium makes digoxin toxic, even at a normal level"
+  },
+  {
+   "ask": "Pressor ordered, but the client is low on fluid?",
+   "yes": "Give the ordered fluid first",
+   "why": "Squeezing empty vessels does not feed organs"
   }
  ],
- "nclex": "If the drug may be causing harm, stop or hold it first. Then assess the client and call the provider."
+ "otherwise": "Give it. For nitroglycerin, sit the client down. For drips, use a pump; usual goal is mean pressure 65 or more."
 }

@@ -1,90 +1,62 @@
 {
- "center": "Infection cues, stages, and sepsis",
- "note": "Infection can stay local, spread through the body, or trigger sepsis that damages organs.",
- "branches": [
+ "layout": "ladder",
+ "center": "From infection to septic shock",
+ "note": "Infection can climb from one sore spot to failing organs in hours. Catch it on a low step.",
+ "axis": "More of the body is failing",
+ "levels": [
   {
-   "title": "Local or whole-body cues",
-   "link": "shows as",
-   "kind": "sign",
-   "points": [
-    "Local: redness, heat, swelling, pain at one site",
-    "Whole body: fever, chills, fast pulse, fatigue",
-    "Darker skin: feel for warmth and firmness",
-    "Red streaks or chills: infection is spreading"
-   ]
+   "title": "Local infection",
+   "signs": [
+    "One site: red, warm, swollen, painful",
+    "Darker skin: feel for heat and firmness"
+   ],
+   "do": "Treat the cause; mark the edges; culture before antibiotics"
   },
   {
-   "title": "Stages of infection",
-   "link": "moves through",
-   "kind": "concept",
-   "points": [
-    "Incubation: no symptoms yet",
-    "Prodromal: vague aches, already spreading; stay home",
-    "Illness: specific signs at their peak",
-    "Convalescent: slow recovery; finish the antibiotic"
-   ]
-  },
-  {
-   "title": "Labs and cultures",
-   "link": "is confirmed by",
-   "kind": "test",
-   "points": [
+   "title": "Whole-body infection",
+   "signs": [
+    "Fever, chills, fast pulse, tired",
     "More neutrophils and bands: acute bacterial infection",
-    "More lymphocytes: viral; more eosinophils: parasites or allergy",
-    "Cultures before the first antibiotic, two sites",
-    "Lactate above 2 mmol/L: poor perfusion"
-   ]
+    "Older adult: may be cool or confused"
+   ],
+   "do": "Vital signs often; fluids, rest; screen for sepsis"
   },
   {
-   "title": "Spot sepsis early",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "New confusion, breathing 22 or more, systolic 100 or less",
-    "Temperature above 38°C or below 36°C",
-    "Urine under 0.5 mL/kg/hr",
-    "Older adults may have no fever at all"
-   ]
+   "title": "Sepsis: organs in trouble",
+   "signs": [
+    "New confusion or breathing 22 or more",
+    "Systolic BP 100 or less",
+    "Urine under 0.5 mL/kg/hr; lactate over 2"
+   ],
+   "do": "Call rapid response; cultures, lactate, antibiotic, and fluids fast"
   },
   {
-   "title": "First-hour sepsis care",
-   "link": "is treated by",
-   "kind": "action",
-   "points": [
-    "Call rapid response: situation first, say sepsis",
-    "Cultures and lactate, then antibiotic within 1 hour",
-    "Fluids, often 30 mL/kg; recheck after each bolus",
-    "MAP still under 65: norepinephrine by pump"
-   ]
-  },
-  {
-   "title": "Fever care and teaching",
-   "link": "is supported by",
-   "kind": "teach",
-   "points": [
-    "Shivering: light blanket. Sweating: dry linens, fluids",
-    "No aspirin for children or teens",
-    "Under 3 months, 38°C or higher: seen now",
-    "After sepsis: tired for months; report new infection early"
-   ]
+   "title": "Septic shock",
+   "signs": [
+    "Mean arterial pressure under 65 despite fluids",
+    "Mottled skin, scant urine, hard to wake"
+   ],
+   "do": "Antibiotic within 1 hour; norepinephrine by pump; check perfusion often"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Whole-body cues plus organ changes suggest sepsis"
+   "see": "Client is shivering as the temperature climbs",
+   "do": "Light blanket; do not cool yet"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "In shock, never delay the antibiotic for a hard draw"
+   "see": "Client is flushed and sweating",
+   "do": "Dry linens, fewer covers, more fluids"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Escalate first; bedside comfort tasks come after"
+   "see": "New crackles during the fluid bolus",
+   "do": "Stop the bolus; call the provider"
+  },
+  {
+   "see": "Vague aches a week after an exposure",
+   "do": "Prodromal stage: already spreading; stay home"
   }
  ],
- "nclex": "New confusion with fast breathing or low BP in a client with infection is sepsis until proven otherwise. Escalate first."
+ "nclex": "New confusion with fast breathing or low BP in a client with infection is sepsis until proven otherwise. Escalate first.",
+ "hook": "Sepsis is about TIME: Temperature high or low, Infection signs, Mental decline, Extremely ill."
 }

@@ -1,90 +1,45 @@
 {
- "center": "Caring for a grieving client",
- "note": "What surrounds the loss decides how hard grief is. Find the risks, listen, and connect to help.",
- "branches": [
+ "layout": "decide",
+ "center": "Helping a grieving client",
+ "note": "Rule out danger first. Most grief then needs presence, not medicine.",
+ "start": "A client is grieving. Ask yourself in this order:",
+ "checks": [
   {
-   "title": "What shapes grief",
-   "link": "depends on",
-   "kind": "cause",
-   "points": [
-    "Sudden or violent loss is harder",
-    "Weak support, illness, or money stress",
-    "Past losses or past depression",
-    "Culture and faith guide how it shows"
-   ]
+   "ask": "Is there new chest tightness or trouble breathing?",
+   "yes": "Assess heart and lungs now.",
+   "why": "Never call it “just grief” until an emergency is ruled out."
   },
   {
-   "title": "Losses to notice",
-   "link": "can come from",
-   "kind": "concept",
-   "points": [
-    "Many losses close together overwhelm coping",
-    "Miscarriage, pet, ex-spouse: real losses",
-    "Name the loss; never minimize it",
-    "Ask about every loss, not only the newest"
-   ]
+   "ask": "Are there thoughts of suicide?",
+   "yes": "Ask directly, stay, remove means, report.",
+   "why": "Share 988. A plan or goodbye gifts raise the danger."
   },
   {
-   "title": "Assess the client",
-   "link": "begins with",
-   "kind": "sign",
-   "points": [
-    "Sleep, eating, support, alcohol, past losses",
-    "Weight, hygiene, cuts, unexplained pain",
-    "New chest tightness: rule out heart trouble",
-    "No daily function for 6 months: assess more"
-   ]
+   "ask": "Is the client using alcohol, drugs, or sleep pills to cope?",
+   "yes": "Ask without judgment; refer.",
+   "why": "Stopping heavy drinking suddenly can cause withdrawal within hours."
   },
   {
-   "title": "Safety first",
-   "link": "always includes",
-   "kind": "danger",
-   "points": [
-    "Ask every client directly about suicide",
-    "Saved pills or hopeless words: stay, report",
-    "Sudden stop in heavy drinking: check withdrawal",
-    "Violent or unexplained death: call medical examiner"
-   ]
-  },
-  {
-   "title": "Give care",
-   "link": "is eased by",
-   "kind": "action",
-   "points": [
-    "Listen at eye level; offer silence",
-    "No false reassurance or unasked advice",
-    "Ask, never assume, about customs",
-    "Ask the client how much to share"
-   ]
-  },
-  {
-   "title": "Treatment and support",
-   "link": "improves with",
-   "kind": "med",
-   "points": [
-    "Counseling and support groups come first",
-    "Antidepressants treat depression, not grief",
-    "Avoid sedatives; try sleep habits first",
-    "Nurses grieve too: debrief, take breaks"
-   ]
+   "ask": "Is daily life still blocked after 6 months or more?",
+   "yes": "Refer for grief therapy.",
+   "why": "Normal grief is strong for 3 to 6 months, then eases."
   }
  ],
- "links": [
+ "otherwise": "Sit down, listen, use the name of the person who died, and teach that waves of grief are normal.",
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "Risk factors tell you what to ask"
+   "see": "“At least you can have another baby”",
+   "do": "Avoid this; say “This is a real loss”"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "One warning sign changes the priority"
+   "see": "Muslim client has just died",
+   "do": "Ask family before touching or washing the body"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Unseen losses need someone to listen"
+   "see": "Nurse feels numb after many deaths",
+   "do": "Debrief, rest, use employee assistance"
   }
  ],
- "nclex": "When every choice is kind, pick safety first, then listening and validating, then teaching or referral."
+ "nclex": "Ask about beliefs; never assume. The best reply is open, honest, and about the client’s feelings.",
+ "hook": "Safe first, then sit, listen, and link to help."
 }

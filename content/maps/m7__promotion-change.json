@@ -1,87 +1,68 @@
 {
- "center": "Prevention and behavior change",
- "note": "Match care to the timing of disease and to how ready the client is.",
- "branches": [
+ "layout": "ladder",
+ "center": "Stages of change",
+ "note": "Match your words to the client’s stage. Pushing a plan too early makes people push back.",
+ "axis": "More ready to change",
+ "levels": [
   {
-   "title": "Primary prevention",
-   "link": "can be",
-   "kind": "concept",
-   "points": [
-    "Before the disease or injury happens",
-    "Vaccines, helmets, safe lifting",
-    "High risk but no problem yet is still primary"
-   ]
+   "title": "Precontemplation: not ready",
+   "signs": [
+    "“I don’t see a reason to stop”",
+    "Not thinking about change"
+   ],
+   "do": "Explore beliefs; ask permission to share facts"
   },
   {
-   "title": "Secondary prevention",
-   "link": "can be",
-   "kind": "test",
-   "points": [
-    "Find disease early, before symptoms",
-    "Screening: blood pressure, vision, Pap test",
-    "Teaching skin self-exams counts here"
-   ]
+   "title": "Contemplation: unsure",
+   "signs": [
+    "“Part of me wants to, but…”",
+    "Sees reasons for and against"
+   ],
+   "do": "Explore both sides and confidence; no quit plan yet"
   },
   {
-   "title": "Tertiary prevention",
-   "link": "can be",
-   "kind": "action",
-   "points": [
-    "The disease is already there",
-    "Limit harm and restore function",
-    "Rehab after a stroke; foot checks in diabetes"
-   ]
+   "title": "Preparation: getting ready",
+   "signs": [
+    "“I picked a quit date”",
+    "Planning, but not doing it yet"
+   ],
+   "do": "Help with first steps, supplies, and support"
   },
   {
-   "title": "Stages of change",
-   "link": "is guided by",
-   "kind": "teach",
-   "points": [
-    "No reason to change: explore beliefs",
-    "Part of me wants to: explore mixed feelings",
-    "Picked a date: plan first steps",
-    "Doing it: solve triggers; slips are expected"
-   ]
+   "title": "Action: doing it",
+   "signs": [
+    "“I quit 3 weeks ago”",
+    "Evenings or stress are hard"
+   ],
+   "do": "Solve triggers; praise effort; arrange support"
   },
   {
-   "title": "Talk and set goals",
-   "link": "is built by",
-   "kind": "action",
-   "points": [
-    "Open questions, affirm effort, reflect",
-    "No threats, lectures, or “why” blame",
-    "Client chooses the first change",
-    "Goal: what, how much, how often, review date"
-   ]
-  },
-  {
-   "title": "Safety checks",
-   "link": "must include",
-   "kind": "danger",
-   "points": [
-    "Chest tightness with activity: see provider first",
-    "Stopped insulin for a supplement: contact now",
-    "“Natural” is not always safe: ask and review",
-    "Ginkgo with warfarin: call the prescriber"
-   ]
+   "title": "Maintenance: keeping it up",
+   "signs": [
+    "“I’ve kept this up for months”",
+    "A slip is common, not failure"
+   ],
+   "do": "Plan for setbacks; keep what works"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "The stage tells you what to say next"
+   "see": "Vaccine, helmet, or class before any problem",
+   "do": "Primary prevention: stop it before it starts"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Replacing treatment can bring harm fast"
+   "see": "Screening with no known disease",
+   "do": "Secondary prevention: find it early"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "Ask: has the condition already started?"
+   "see": "Foot-care teaching for a client with diabetes",
+   "do": "Tertiary prevention: limit harm"
+  },
+  {
+   "see": "Chest tightness when starting exercise",
+   "do": "Stop; needs evaluation before any plan"
   }
  ],
- "nclex": "Teaching can be any level. Look at the purpose. For change questions, name the stage, then pick the matching response."
+ "nclex": "Teaching can be any prevention level, so look at the purpose. For change questions, name the stage, then match the response.",
+ "hook": "Please Come Prepared And Motivated Today: Precontemplation, Contemplation, Preparation, Action, Maintenance, Termination."
 }

@@ -1,90 +1,54 @@
 {
- "center": "Health, wellness, and illness",
- "note": "Health keeps changing and is personal. Assess the whole person and what stands in the way.",
- "branches": [
+ "layout": "decide",
+ "center": "What does this client need first?",
+ "note": "Health moves up and down, even in chronic illness. Look for what changed, then what blocks care.",
+ "start": "A client has a health problem or missed care. Ask in this order:",
+ "checks": [
   {
-   "title": "What health means",
-   "link": "is defined by",
-   "kind": "concept",
-   "points": [
-    "More than having no disease",
-    "A moving line from wellness to illness",
-    "Ask: what does being healthy mean to you?",
-    "Wellness is possible with chronic disease"
-   ]
+   "ask": "Is there a new change from this client’s baseline?",
+   "yes": "Assess it right away.",
+   "why": "New confusion is never just aging. A chronic illness can flare."
   },
   {
-   "title": "Nine kinds of wellness",
-   "link": "is made of",
-   "kind": "concept",
-   "points": [
-    "Physical, emotional, social, spiritual",
-    "Financial, career, intellectual",
-    "Creative and environmental",
-    "Look for strengths, not only problems"
-   ]
+   "ask": "Does the client sound hopeless?",
+   "yes": "Ask directly about suicide.",
+   "why": "“I don’t see the point” is a safety cue."
   },
   {
-   "title": "Words to tell apart",
-   "link": "is described by",
-   "kind": "sign",
-   "points": [
-    "Disease: body change. Illness: how it feels",
-    "Acute: sudden and short, not always severe",
-    "Chronic: 3 months or longer; can still flare",
-    "Remission is not a cure"
-   ]
+   "ask": "Did cost, a ride, reading, or housing block care?",
+   "yes": "Match each barrier to a resource.",
+   "why": "Missed care is a clue to assess, not proof of not caring."
   },
   {
-   "title": "Barriers to care",
-   "link": "is blocked by",
-   "kind": "cause",
-   "points": [
-    "Money, housing, food, transport, reading, safety",
-    "Missed visits: ask why before you teach",
-    "Match each barrier to a resource",
-    "Done when the barrier is gone, not referred"
-   ]
+   "ask": "Will a family member give the care at home?",
+   "yes": "Watch the caregiver do the skill.",
+   "why": "Willing does not mean able."
   },
   {
-   "title": "Family and roles",
-   "link": "is supported by",
-   "kind": "teach",
-   "points": [
-    "Willing does not mean able; watch the skill",
-    "Alert client chooses who gets information",
-    "Let the client do what they can",
-    "No safe help at home: call before discharge"
-   ]
-  },
-  {
-   "title": "Act right away",
-   "link": "is threatened by",
-   "kind": "danger",
-   "points": [
-    "New confusion is never just aging",
-    "Cannot finish a sentence: check breathing",
-    "“I don’t see the point”: ask about suicide",
-    "Fix the urgent body problem before the barrier"
-   ]
+   "ask": "Was a referral made?",
+   "yes": "Check that the barrier is really gone.",
+   "why": "A referral is an action. It is not the outcome."
   }
  ],
- "links": [
+ "otherwise": "Ask what being healthy means to the client. Build on strengths across body, mind, social, spiritual, work, money, and surroundings.",
+ "cues": [
   {
-   "from": 3,
-   "to": 5,
-   "label": "Rationed medicine can become an emergency"
+   "see": "BP high at three visits, client feels fine",
+   "do": "Disease without illness; still needs treatment"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "A chronic label can hide a new change"
+   "see": "No refrigerator for insulin",
+   "do": "Find safe storage before more teaching"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "A strong friend or hobby can support recovery"
+   "see": "Symptoms gone, “I’m cured” in remission",
+   "do": "Teach follow-up; the disease can return"
+  },
+  {
+   "see": "Visitor asks for the alert client’s results",
+   "do": "Ask the client who may know"
   }
  ],
- "nclex": "New change from baseline first. If nothing is urgent, assess the barrier before teaching or judging."
+ "nclex": "New change from baseline first. If nothing is urgent, assess the barrier before you teach or judge.",
+ "hook": "Disease is in the body. Illness is in the person’s day. Acute means sudden, not severe."
 }

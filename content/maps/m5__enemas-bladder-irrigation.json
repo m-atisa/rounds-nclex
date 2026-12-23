@@ -1,90 +1,120 @@
 {
+ "layout": "tree",
  "center": "Enemas and bladder irrigation",
- "note": "Two skills that run fluid into the body by tube: into the bowel or into the bladder.",
- "branches": [
+ "note": "Pick the right solution, know when to refuse, and keep the bladder draining.",
+ "groups": [
   {
-   "title": "Pick the right enema",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Tap water is hypotonic: never repeat it. Water intoxication lowers sodium.",
-    "Normal saline is isotonic: safest large volume, also for children.",
-    "Sodium phosphate: about 120 mL, only one in 24 hours.",
-    "Oil-retention: 150–200 mL, held 30–60 minutes."
+   "title": "Enemas that empty",
+   "kind": "action",
+   "link": "empty bowel",
+   "children": [
+    {
+     "title": "Tap water",
+     "points": [
+      "750 to 1000 mL; bag 12 to 18 inches up",
+      "Never repeat: water intoxication"
+     ]
+    },
+    {
+     "title": "Normal saline",
+     "points": [
+      "Same volume; least fluid shift",
+      "Safest large-volume choice"
+     ]
+    },
+    {
+     "title": "Sodium phosphate",
+     "points": [
+      "About 120 mL; pulls in water",
+      "One in 24 hours; never under age 2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Enemas with other jobs",
+   "kind": "med",
+   "link": "soften or vent",
+   "children": [
+    {
+     "title": "Oil-retention",
+     "points": [
+      "150 to 200 mL; hold 30 to 60 minutes",
+      "Softens hard stool"
+     ]
+    },
+    {
+     "title": "Return-flow or carminative",
+     "points": [
+      "Lets trapped gas out"
+     ]
+    }
    ]
   },
   {
    "title": "Do not give an enema",
-   "link": "is unsafe with",
    "kind": "danger",
-   "points": [
-    "Bowel obstruction, perforation, or severe belly pain of unknown cause.",
-    "Recent rectal or colon surgery.",
-    "Very low neutrophils or platelets.",
-    "Sodium phosphate with kidney disease, dehydration, or older age."
+   "link": "hold",
+   "children": [
+    {
+     "title": "Belly danger",
+     "points": [
+      "Obstruction, perforation, or unexplained severe pain",
+      "Recent rectal or colon surgery"
+     ]
+    },
+    {
+     "title": "Blood danger",
+     "points": [
+      "Very low neutrophils: infection",
+      "Very low platelets: bleeding"
+     ]
+    }
    ]
   },
   {
-   "title": "Give the enema",
-   "link": "is done by",
-   "kind": "action",
-   "points": [
-    "Left Sims position, right knee flexed. Lukewarm fluid.",
-    "Insert 3–4 inches toward the umbilicus. Bag 12–18 inches above the anus.",
-    "Cramping: clamp, slow down, breathe deeply, then restart.",
-    "Pale, sweaty, slow pulse: stop. This is a vagal response."
-   ]
-  },
-  {
-   "title": "Run bladder irrigation",
-   "link": "also includes",
-   "kind": "action",
-   "points": [
-    "3-way catheter, sterile normal saline only, closed system.",
-    "Goal: light pink to clear urine.",
-    "Darker red with good outflow: increase the inflow as ordered.",
-    "True urine output = outflow minus inflow. Expect at least 30 mL/hour."
-   ]
-  },
-  {
-   "title": "Blocked catheter",
-   "link": "can go wrong as",
-   "kind": "sign",
-   "points": [
-    "Outflow less than inflow, firm bladder, severe pain, leaking.",
-    "First: stop the inflow.",
-    "Then check kinks, hand-irrigate per policy, and notify.",
-    "Spasms: check that the catheter drains before giving medicine."
-   ]
-  },
-  {
-   "title": "After prostate surgery",
-   "link": "needs watching for",
-   "kind": "danger",
-   "points": [
-    "Hemorrhage: bright red, large clots, fast pulse, falling BP.",
-    "Low sodium: confusion, vomiting, high BP, slow pulse.",
-    "Alpha-blockers drop BP on standing. Sit first, rise slowly.",
-    "Oxybutynin can confuse older adults: hold and notify."
+   "title": "Bladder irrigation (CBI)",
+   "kind": "test",
+   "link": "flush clots",
+   "children": [
+    {
+     "title": "Running well",
+     "points": [
+      "Three-way catheter; normal saline only",
+      "Urine light pink to clear"
+     ]
+    },
+    {
+     "title": "Output math",
+     "points": [
+      "Outflow minus inflow is true urine",
+      "4650 minus 3000 is 1650 mL"
+     ]
+    },
+    {
+     "title": "Blocked",
+     "points": [
+      "Pain, full bladder, little outflow",
+      "Stop the inflow first"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "A negative urine output means fluid is trapped"
+   "see": "Cramping while the enema runs",
+   "do": "Clamp briefly, slow it, coach deep breaths"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Absorbed water lowers sodium in both skills"
+   "see": "Tube meets resistance",
+   "do": "Stop; never force it"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Assess the abdomen and labs before inserting"
+   "see": "New confusion soon after prostate surgery (TURP)",
+   "do": "Suspect low sodium; call provider now"
   }
  ],
- "nclex": "When bladder irrigation outflow stops and the bladder is firm, stop the inflow first. Then check for kinks, hand-irrigate per policy, and notify the provider."
+ "nclex": "When irrigation outflow stops, stop the inflow first. Then check kinks, hand-irrigate per policy, and notify the provider.",
+ "hook": "“Left side, low bag, slow flow.” For CBI: “No out? No in!”"
 }

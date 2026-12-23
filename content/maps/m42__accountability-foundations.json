@@ -1,84 +1,116 @@
 {
- "center": "Accountability in nursing",
- "note": "You answer for what you do, decide, and fail to do.",
- "branches": [
+ "layout": "tree",
+ "center": "Who answers for nursing care?",
+ "note": "Know who owns the decision and which rule sets the limit.",
+ "groups": [
   {
-   "title": "Key words",
-   "link": "begins with",
+   "title": "The nurse",
    "kind": "concept",
-   "points": [
-    "Responsibility: the duty; a task can be handed off",
-    "Accountability: answering for results; stays with you",
-    "Omissions count too"
+   "link": "you answer",
+   "children": [
+    {
+     "title": "Responsibility",
+     "points": [
+      "The duty; can be handed off"
+     ]
+    },
+    {
+     "title": "Accountability",
+     "points": [
+      "Answering for results",
+      "Never handed off"
+     ]
+    }
    ]
   },
   {
-   "title": "Who sets the rules",
-   "link": "is guided by",
-   "kind": "concept",
-   "points": [
-    "State practice act sets legal scope",
-    "Policy may be stricter, never looser",
-    "ANA writes the ethics code and practice standards"
-   ]
-  },
-  {
-   "title": "Autonomy and governance",
-   "link": "gives nurses",
-   "kind": "concept",
-   "points": [
-    "Profession regulates itself through state boards",
-    "Each nurse acts independently within scope",
-    "Practice councils change unit policy"
-   ]
-  },
-  {
-   "title": "Five components",
-   "link": "rests on",
-   "kind": "teach",
-   "points": [
-    "Education and body of knowledge",
-    "Service to others and code of ethics",
-    "Autonomy and professional organization"
-   ]
-  },
-  {
-   "title": "Accountable response",
-   "link": "is shown by",
-   "kind": "action",
-   "points": [
-    "Assess the client first",
-    "Tell the provider and chart the truth",
-    "File an event report; follow up"
-   ]
-  },
-  {
-   "title": "Breaks in accountability",
-   "link": "is broken by",
+   "title": "State",
    "kind": "danger",
-   "points": [
-    "Charting care not done or back-timing",
-    "Co-signing what you did not see",
-    "Letting an impaired coworker give care"
+   "link": "law",
+   "children": [
+    {
+     "title": "Nurse Practice Act",
+     "points": [
+      "Sets legal scope"
+     ]
+    },
+    {
+     "title": "Board of nursing",
+     "points": [
+      "Licenses and disciplines"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Profession",
+   "kind": "teach",
+   "link": "standards",
+   "children": [
+    {
+     "title": "ANA",
+     "points": [
+      "Code of Ethics",
+      "What every RN must do"
+     ]
+    },
+    {
+     "title": "NCSBN",
+     "points": [
+      "Writes NCLEX and model rules"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Employer",
+   "kind": "test",
+   "link": "local policy",
+   "children": [
+    {
+     "title": "Policy",
+     "points": [
+      "May be stricter than law",
+      "Never broader than law"
+     ]
+    },
+    {
+     "title": "Joint Commission",
+     "points": [
+      "Accredits the organization"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The client",
+   "kind": "action",
+   "link": "own choices",
+   "children": [
+    {
+     "title": "Rights",
+     "points": [
+      "Must be told about advance directives",
+      "Need not sign one"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Freedom to act ends at legal scope"
+   "see": "Hospital policy allows an illegal task",
+   "do": "Refuse; law outranks policy"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Ethics and evidence guide each action"
+   "see": "“We have always done it this way”",
+   "do": "Look for current evidence"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Honesty separates the two"
+   "see": "You forgot to chart a dose",
+   "do": "Write a late entry with real times"
   }
  ],
- "nclex": "Pick the answer that protects the client first, stays in scope, tells the truth, and keeps ownership."
+ "nclex": "You can delegate the task, never your accountability. If it is outside your legal scope, policy cannot make it safe.",
+ "hook": "“Law draws the fence. Policy can shrink the yard, never grow it.”"
 }

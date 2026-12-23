@@ -24,9 +24,10 @@ The **32 course modules**, plus the **Vital Signs** and **Dosage Calculation** s
 Module 6 is Fluids & Electrolytes. **Unit 6** is a separate course grouping.
 
 - **Learn**: 204 plain-language lessons. Each opens with **Key points** (a two-minute version), then explains the topic in plain words, with key terms and short numbered parts. Every part starts with a one-sentence **key idea**. Each lesson includes *Common traps*, *How the NCLEX tests this* (a sample question reasoned step by step), a *Worked case*, NCLEX tips, red flags, and self-checks. On wide screens a side rail tracks your place in the lesson.
-- **Concept maps** (a tab on every lesson, `#/learn/<module>/<lesson>/map`): one page with the big idea in the center, six linked boxes, how the boxes connect, and the NCLEX priority. Each box has ruled lines for notes. Show it filled in or blank (to fill in from memory), type notes on screen (saved in the browser), and print on Letter or 11 × 17 with an optional lined notes page.
+- **Concept maps** (a tab on every lesson, `#/learn/<module>/<lesson>/map`): one page in the shape that fits the idea: a comparison table, a tree, steps in order, a yes/no decision path, a cause-to-care pathway, a ladder of levels, a cycle, or a hub with linked boxes. Every map ends with *If you see this, do this* cues, the NCLEX priority, and a memory hook, and has ruled lines for notes. Show it filled in or blank (to fill in from memory), type notes on screen (saved in the browser), and print on Letter or 11 × 17 with an optional lined notes page.
 - **Reveal answer** (practice, the question bank, and lesson questions; key **R**): shows the answer and why without answering. Revealed questions never count in the score or progress.
 - **Study guide beside the answer**: once an answer is shown, a right-hand panel opens the lesson part that teaches it, with the deciding lines highlighted. When a question needs more than one part, up to two extra parts appear below as short highlighted excerpts that expand on request. It opens by itself on wide screens in practice (toggle under the session header) and from a button everywhere else. On phones it is a bottom sheet.
+- **Course files** (sidebar, a tab on every lesson, a button on lesson parts, and a button beside every answer): browse and search the original slides, study guides and readings. From a lesson part or an answered question it opens the slide that teaches it, with the supporting lines highlighted. The files themselves are never published: each student adds their own copy once per device (see *Course files* below).
 - **Practice**: filter by unit, module, topic, nursing skill, NCSBN clinical-judgment step, format, and difficulty. Content and strategy hints are available, and every option has its own rationale.
 - **Exam**: timed, with no hints, flag-and-review, and an optional confidence rating. The report breaks down performance and flags answers that were right but shaky.
 - **Mistake review** (after every practice session and exam): step through missed, shaky, or all questions, with your answer beside the correct one and every rationale. **Topics to work on** ranks the topics you missed, each with *Read the lesson* and *Practice this topic*. **Retake** builds a new set from only the topics you missed (unseen and previously missed questions first; exams keep their timing). The Progress page shows the same topic list across all sessions.
@@ -54,8 +55,12 @@ content/                 authored packs (window.NURSE_DATA.push({...}))
   xq-vs-calc.js          Vital Signs numeric-entry items (temperature conversion, MAP)
   dc.js, guides-dc-*.js  Dosage Calculation: question generator (answers computed from stem numbers) and 9 lessons
   corrections/*.json     reviewed fixes to lessons and questions, applied on import (format: docs/audit-2026-12.md)
-  maps/*.json            one concept map per lesson, named <module>__<lesson>.json
+  maps/*.json            one concept map per lesson, named <module>__<lesson>.json (`layout`: hub, flow, cycle, compare, tree, pathway, ladder, decide; word limits in scripts/lib/corrections.mjs)
 scripts/import-data.mjs  converts content/*.js → src/data/raw/*.json, applying corrections and maps (runs on build; --check validates only)
+scripts/course-pack/     builds the private course file and links lessons and questions to its pages
+src/data/course/links.json  file titles and page numbers only (no course text)
+src/lib/course.ts        finds and highlights the course page behind a lesson part or question
+src/store/coursePack.ts  keeps the student's own course file in the browser (IndexedDB)
 src/data/index.ts        loads packs, module colours/icons, UNITS (course order), topic order for new lessons
 src/data/types.ts        Question / Topic / Flashcard types
 src/data/data.test.ts    content-integrity tests (every question validated)
@@ -67,6 +72,14 @@ docs/                    source maps (course-units 1–5, unit-6, unit-7, unit-8
 ```
 
 Source decks and PDFs live in the sibling `../source/` folder. They are not published.
+
+## Course files
+
+The original slides and readings belong to the course and its publisher, so they stay out of this public repository. The site only knows their titles and page numbers.
+
+1. Build one private file from the course folder (macOS; scanned pages are read on this computer): `python3 scripts/course-pack/build.py ../source ../course-pack`
+2. On the site, open **Course files** and add `rounds-course-files.rounds`. It is kept in that browser and never uploaded. Repeat on each device (AirDrop works for a phone).
+3. After changing lessons, questions or source files, refresh the links: `node scripts/course-pack/link.mjs ../course-pack`
 
 ## Develop
 

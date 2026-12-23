@@ -1,86 +1,82 @@
 {
- "center": "Bowel elimination across life",
- "note": "What stool and bowel control look like at each age, and which changes are warnings.",
- "branches": [
+ "layout": "compare",
+ "center": "Bowels from birth to old age",
+ "note": "Ask what is normal for this age before you call it a problem.",
+ "columns": [
   {
    "title": "Newborn and infant",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Meconium within 24 hours. None by 48 hours: report.",
-    "Breastfed: mustard yellow, seedy, loose. Formula: tan to green, pasty.",
-    "Solids make stool firmer and smellier."
-   ]
+   "kind": "concept"
   },
   {
-   "title": "Toddler to teen",
-   "link": "develops into",
-   "kind": "teach",
-   "points": [
-    "Some control at 18–24 months; trained by 3–4 years.",
-    "Look for readiness signs. Praise, never punish.",
-    "Holding stool at school makes it hard and painful."
-   ]
+   "title": "Toddler and child",
+   "kind": "teach"
   },
   {
    "title": "Pregnancy and birth",
-   "link": "is slowed by",
-   "kind": "cause",
-   "points": [
-    "Progesterone slows the bowel; the uterus presses on it.",
-    "Keep prenatal vitamins. Add fluid, fiber, and walking.",
-    "After birth, fear of pain delays stool. Soften it.",
-    "Cesarean gas pain: walk early and often."
-   ]
+   "kind": "cause"
   },
   {
    "title": "Older adult",
-   "link": "is slowed further by",
-   "kind": "cause",
-   "points": [
-    "Less activity, fluid, and fiber; weak muscles; opioids and iron.",
-    "Nightly laxatives weaken natural reflexes.",
-    "Toilet after breakfast. Answer the call light fast.",
-    "A daily bowel movement is not required."
+   "kind": "action"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Normal",
+   "cells": [
+    "Breastfed: mustard, seedy. Formula: tan to green, pasty.",
+    "Some control 18 to 24 months; trained by 36 to 48.",
+    "Slower bowel and bloating; hemorrhoids come late.",
+    "A daily stool is not required."
    ]
   },
   {
-   "title": "Lasting change: refer",
-   "link": "should be referred for",
-   "kind": "test",
-   "points": [
-    "Weeks of new constipation, diarrhea, or thinner stool.",
-    "Blood in stool or new leaking of stool.",
-    "Colorectal cancer screening starts at 45 for average risk."
+   "label": "Why trouble starts",
+   "cells": [
+    "Formula or food change; infection",
+    "Holding stool after pain, or avoiding school bathrooms",
+    "Progesterone, uterus pressure, and iron",
+    "Less activity, fluid, and fiber; more medicines"
    ]
   },
   {
-   "title": "Emergency signs",
-   "link": "is an emergency with",
-   "kind": "danger",
-   "points": [
-    "Intussusception: pain in waves, knees to chest, vomiting, jelly-like stool.",
-    "Nothing by mouth. Notify the provider immediately.",
-    "Infant with few wet diapers and sunken soft spot: dehydration."
+   "label": "Red flag",
+   "cells": [
+    "No meconium by 48 hours; sunken soft spot",
+    "Waves of pain, knees up, currant jelly stool",
+    "No gas, vomiting, swollen belly",
+    "Change lasting weeks, blood, or new leaking"
+   ]
+  },
+  {
+   "label": "Nurse does",
+   "cells": [
+    "Count wet diapers; report no stool",
+    "Start when ready; praise, never punish",
+    "Fluid, fiber, walking; keep taking prenatal vitamins",
+    "Toilet after breakfast; review drugs; limit laxatives"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Fluid, fiber, activity, and routine help after infancy.",
+  "Straining and holding stool make the next one worse."
+ ],
+ "tell": "Seedy yellow stool is normal for a breastfed baby. Blood and mucus with waves of pain in a young child is an emergency.",
+ "cues": [
   {
-   "from": 0,
-   "to": 5,
-   "label": "Watery stools dry out infants fastest"
+   "see": "Child screams in waves, calm in between",
+   "do": "Suspect intussusception; call provider now"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Calm between pain spells does not mean better"
+   "see": "Older adult takes laxatives daily",
+   "do": "Teach habits; report the overuse"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Never write off a lasting change as aging"
+   "see": "Gas pain after cesarean birth",
+   "do": "Help the client walk early and often"
   }
  ],
- "nclex": "Rule out what is normal for the age. What is left, such as pain in waves with vomiting in a toddler, is the priority."
+ "nclex": "Sudden and severe beats slow and chronic. Pain in waves with vomiting comes before long-standing constipation.",
+ "hook": "“24 most, 48 report” for the first newborn stool."
 }

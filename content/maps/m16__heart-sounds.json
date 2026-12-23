@@ -1,90 +1,78 @@
 {
- "center": "Heart sounds",
- "note": "What each heart sound means, and when an extra sound is a warning.",
- "branches": [
+ "layout": "compare",
+ "center": "S3 or S4?",
+ "note": "Both are extra low sounds. Timing tells you if the ventricle is too full or too stiff.",
+ "nclex": "Judge the sound with the client. A new sound plus new symptoms gets reported; an expected sound in a well client gets charted.",
+ "hook": "S3 says Ken-tuc-KY: extra sound after S2. S4 says TEN-nes-see: extra sound before S1.",
+ "cues": [
   {
-   "title": "Normal lub-dub",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Sounds come from valves closing, not opening",
-    "S1: mitral and tricuspid close; comes with carotid pulse",
-    "S2: aortic and pulmonic close; loudest at the top",
-    "S2 split that comes and goes with breathing is normal"
+   "see": "New S3, crackles, weight gain in an adult",
+   "do": "Report: worsening heart failure"
+  },
+  {
+   "see": "New murmur with fainting or chest pain",
+   "do": "Report now; blood flow is blocked or leaking"
+  },
+  {
+   "see": "Unsure which sound is S1",
+   "do": "Feel carotid pulse; S1 comes with it"
+  },
+  {
+   "see": "S2 splits on breathing in, then closes",
+   "do": "Normal: chart it"
+  }
+ ],
+ "columns": [
+  {
+   "title": "S3",
+   "kind": "sign"
+  },
+  {
+   "title": "S4",
+   "kind": "cause"
+  }
+ ],
+ "rows": [
+  {
+   "label": "When you hear it",
+   "cells": [
+    "Just after S2, early in filling",
+    "Just before S1, late in filling"
    ]
   },
   {
-   "title": "Exam and technique",
-   "link": "is heard using",
-   "kind": "test",
-   "points": [
-    "Inspect, palpate, percuss, then listen",
-    "Feel the carotids one at a time",
-    "Diaphragm, firm: S1, S2. Bell, light: S3, S4",
-    "Listen on bare skin"
+   "label": "What it means",
+   "cells": [
+    "Very full ventricle: too much volume",
+    "Stiff ventricle: atrium pushes against a hard wall"
    ]
   },
   {
-   "title": "Where to listen",
-   "link": "is checked at",
-   "kind": "test",
-   "points": [
-    "Aortic: right second space. Pulmonic: left second space",
-    "Erb’s point: left third space",
-    "Tricuspid: left lower breastbone edge",
-    "Mitral and apical pulse: fifth space, midclavicular line"
+   "label": "Can be normal in",
+   "cells": [
+    "Children, young adults, late pregnancy",
+    "Adult athletes and healthy older adults with no symptoms"
    ]
   },
   {
-   "title": "S3 and S4 gallops",
-   "link": "may include",
-   "kind": "sign",
-   "points": [
-    "S3 comes after S2: a very full ventricle",
-    "S4 comes before S1: a stiff ventricle",
-    "S3 can be normal in children, young adults, late pregnancy",
-    "S4 can be normal in adult athletes and older adults"
+   "label": "Worry when",
+   "cells": [
+    "New in an older adult, with crackles or weight gain",
+    "Any child, or anyone with chest pain or short breath"
    ]
   },
   {
-   "title": "Murmurs",
-   "link": "may also include",
-   "kind": "sign",
-   "points": [
-    "Swishing sound from rough, turbulent blood flow",
-    "Often innocent in a pink newborn who feeds well",
-    "Infant: poor feeding, blue color, or low oxygen needs follow-up",
-    "Healthy adults should have none"
-   ]
-  },
-  {
-   "title": "When to report",
-   "link": "becomes urgent with",
-   "kind": "danger",
-   "points": [
-    "New S3 with crackles and weight gain: fluid overload",
-    "New murmur with fainting, dizziness, or chest pain",
-    "Any S4 in a child",
-    "Heartbeat tap shifted down and left: enlarged left ventricle"
+   "label": "How to hear it",
+   "cells": [
+    "Bell, light touch, at the apex",
+    "Bell, light touch, at the apex"
    ]
   }
  ],
- "links": [
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Pressing the bell hard hides low S3 and S4 sounds"
-  },
-  {
-   "from": 3,
-   "to": 5,
-   "label": "The same S3 is normal or a warning; check the client"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "label": "New murmur plus symptoms means blocked or leaking flow"
-  }
+ "shared": [
+  "Normal sounds are valves closing: S1 mitral and tricuspid, S2 aortic and pulmonic",
+  "Diaphragm, firm pressure: S1 and S2. Bell, light pressure: S3 and S4",
+  "Apex: left fifth rib space, midclavicular line; Erb’s point: left third space"
  ],
- "nclex": "Judge the sound with the client. A new sound plus new symptoms needs a report; an expected sound in a well client gets charted."
+ "tell": "Ask: does the extra sound come after S2 or before S1? After means full. Before means stiff. Then ask if the client has symptoms."
 }

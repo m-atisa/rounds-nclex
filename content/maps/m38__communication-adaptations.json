@@ -1,90 +1,116 @@
 {
- "center": "Adapting communication to the client",
- "note": "Find the real barrier, fix access, and keep the client’s own voice.",
- "branches": [
+ "layout": "tree",
+ "center": "Match the fix to the barrier",
+ "note": "Ask first: is this new? If not, find the exact barrier and remove it.",
+ "groups": [
   {
-   "title": "Find the barrier",
-   "link": "begins by asking",
-   "kind": "test",
-   "points": [
-    "Hearing, vision, language, or thinking?",
-    "Test understanding and speaking separately",
-    "Hearing aids in, glasses on, noise down",
-    "Treat pain before teaching"
-   ]
-  },
-  {
-   "title": "Aphasia types",
-   "link": "may be caused by",
-   "kind": "concept",
-   "points": [
-    "Expressive: understands, cannot get words out",
-    "Receptive: words flow, meaning is lost",
-    "Yes-or-no questions, pictures, time",
-    "Do not finish their sentences"
-   ]
-  },
-  {
-   "title": "Match the age",
-   "link": "changes with",
-   "kind": "concept",
-   "points": [
-    "Infant: turning away means pause",
-    "Toddler: one step, show on a toy",
-    "School-age: honest words, handle supplies",
-    "Teen: private time, limits of confidentiality"
-   ]
-  },
-  {
-   "title": "Interpreters and aids",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Qualified interpreter, never a child",
-    "Speak to the client, short segments",
-    "Deaf client: ask preference, ASL interpreter",
-    "Goal met when the aid is truly used"
-   ]
-  },
-  {
-   "title": "Respect older adults",
-   "link": "is kept respectful by",
-   "kind": "teach",
-   "points": [
-    "Preferred name; no “sweetie”",
-    "Face the client, low normal pitch",
-    "Do not shout",
-    "Talk to the client, not only family"
-   ]
-  },
-  {
-   "title": "New change: emergency",
-   "link": "is an emergency when",
+   "title": "Sudden change",
    "kind": "danger",
-   "points": [
-    "Sudden aphasia or garbled speech",
-    "New arm weakness or facial droop",
-    "Call stroke alert or rapid response",
-    "Partner present? Screen for violence alone"
+   "link": "emergency",
+   "children": [
+    {
+     "title": "New trouble speaking or weakness",
+     "points": [
+      "Call stroke alert or rapid response now"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Speech or language",
+   "kind": "concept",
+   "link": "find the gap",
+   "children": [
+    {
+     "title": "Expressive aphasia",
+     "points": [
+      "Understands, cannot get words out",
+      "Yes or no questions, pictures, time"
+     ]
+    },
+    {
+     "title": "Receptive aphasia",
+     "points": [
+      "Words flow but make no sense",
+      "Gestures, pictures, simple cues"
+     ]
+    },
+    {
+     "title": "Other language or Deaf client",
+     "points": [
+      "Qualified interpreter; never a child",
+      "Look at and speak to the client"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hearing or vision",
+   "kind": "action",
+   "link": "fix access",
+   "children": [
+    {
+     "title": "Hearing loss",
+     "points": [
+      "Aids in, noise off, face the client",
+      "Low normal pitch; do not shout"
+     ]
+    },
+    {
+     "title": "Low vision",
+     "points": [
+      "Glasses on, large print, good light"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Age",
+   "kind": "teach",
+   "link": "fit the stage",
+   "children": [
+    {
+     "title": "Infant or toddler",
+     "points": [
+      "Infant turns away: pause",
+      "Toddler: one step; show on a toy"
+     ]
+    },
+    {
+     "title": "School-age or teen",
+     "points": [
+      "School-age: honest words, touch the supplies",
+      "Teen: private time; explain limits of secrecy"
+     ]
+    },
+    {
+     "title": "Older adult",
+     "points": [
+      "Preferred name; never “sweetie”",
+      "Talk to the client, not only family"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "old aphasia: adapt; new aphasia: call for help"
+   "see": "Client in severe pain before teaching",
+   "do": "Treat the pain first, then teach"
   },
   {
-   "from": 0,
-   "to": 3,
-   "label": "the barrier decides which aid fits"
+   "see": "Partner answers every question",
+   "do": "See the client alone; ask about safety"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "speak to the client directly every time"
+   "see": "Picture board sits unused on the table",
+   "do": "Goal not met; practice until it works"
+  },
+  {
+   "see": "Client on a breathing tube looks restless",
+   "do": "Ask yes or no: “Are you in pain?”"
   }
  ],
- "nclex": "Ask “Is this new?” first. If it is new, get urgent help. If not, fix access and wait."
+ "nclex": "Trouble speaking does not mean trouble understanding or deciding. Test each one separately.",
+ "hook": "Expressive: cannot EXpress. Receptive: cannot REceive."
 }

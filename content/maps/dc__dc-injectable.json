@@ -1,84 +1,83 @@
 {
- "center": "Injections, insulin, and reconstitution",
- "note": "Read the strength, find the mL, and pick a syringe that can measure it.",
- "branches": [
+ "layout": "compare",
+ "center": "Which syringe, which math?",
+ "note": "Pick the smallest syringe that holds the dose, then round to its marks.",
+ "columns": [
   {
-   "title": "Dose from a vial",
-   "link": "solve with",
-   "kind": "concept",
-   "points": [
-    "Desired ÷ Have × label volume = mL",
-    "Read the strength on the vial in your hand",
-    "Same drug, different strengths: volume changes"
+   "title": "1-mL syringe",
+   "kind": "concept"
+  },
+  {
+   "title": "3-mL syringe",
+   "kind": "test"
+  },
+  {
+   "title": "Insulin syringe",
+   "kind": "danger"
+  },
+  {
+   "title": "Prefilled syringe",
+   "kind": "med"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Use for",
+   "cells": [
+    "Doses under 1 mL",
+    "Doses from 1 to 3 mL",
+    "U-100 insulin only",
+    "Set doses, such as enoxaparin"
    ]
   },
   {
-   "title": "Pick the syringe",
-   "link": "measure with",
-   "kind": "action",
-   "points": [
-    "Under 1 mL: 1-mL syringe, hundredths",
-    "1 to 3 mL: 3-mL syringe, tenths",
-    "Insulin: insulin syringe only"
+   "label": "Round to",
+   "cells": [
+    "Hundredth: 0.25 mL",
+    "Tenth: 1.4 mL",
+    "Whole units, never mL",
+    "The dose mark"
    ]
   },
   {
-   "title": "Heparin and enoxaparin",
-   "link": "double-check",
-   "kind": "med",
-   "points": [
-    "Heparin comes in many strengths per mL",
-    "Dose smaller than the syringe: expel extra drug",
-    "Full prefilled dose: keep the air bubble"
+   "label": "Example",
+   "cells": [
+    "5,000 units ÷ 10,000 per mL = 0.5 mL",
+    "70 mg ÷ 50 mg per mL = 1.4 mL",
+    "10 regular + 20 NPH = 30 units",
+    "Need 75 mg from 80: push out 5 mg"
    ]
   },
   {
-   "title": "Insulin",
-   "link": "count in units",
-   "kind": "med",
-   "points": [
-    "Meal dose = carbohydrate grams ÷ ratio",
-    "Add the correction dose for current glucose",
-    "Mixing: regular (clear) first, then NPH (cloudy)"
-   ]
-  },
-  {
-   "title": "Powdered drugs",
-   "link": "mix by label",
-   "kind": "action",
-   "points": [
-    "Use the diluent and amount on the label",
-    "Use the label’s final strength for the math",
-    "Write date, time, strength, and initials on vial"
-   ]
-  },
-  {
-   "title": "Stop and check",
-   "link": "never miss",
-   "kind": "danger",
-   "points": [
-    "Never give potassium chloride IV push or IM",
-    "Lidocaine mixes are IM only",
-    "Glucose under 70: hold insulin and treat"
+   "label": "Common mistake",
+   "cells": [
+    "Wrong heparin vial strength",
+    "Using it for tiny doses",
+    "Drawing insulin up in mL",
+    "Pushing the bubble out of a full dose"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Formula: desired ÷ have × 1 mL.",
+  "Mixed powder: use the strength printed on the label.",
+  "Heparin and insulin need an independent double check."
+ ],
+ "tell": "Mealtime insulin: 60 g carbs ÷ 10 = 6 units, plus 2 units correction = 8 units. If glucose is under 70, treat the low first.",
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "The volume decides the syringe and rounding"
+   "see": "Mixing regular and NPH",
+   "do": "Draw clear regular before cloudy NPH"
   },
   {
-   "from": 4,
-   "to": 0,
-   "label": "The label strength becomes the Have"
+   "see": "Vial of powder just mixed",
+   "do": "Label date, time, strength, and initials"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Check glucose before every dose"
+   "see": "Mixed vial has no label",
+   "do": "Throw it out"
   }
  ],
- "nclex": "Expect small volumes rounded to the hundredth, label-based reconstitution, and insulin totals from two parts."
+ "nclex": "Read the strength on the vial every time. Heparin vials look alike but can be ten times stronger.",
+ "hook": "“Under one, tiny one.” Clear before cloudy."
 }

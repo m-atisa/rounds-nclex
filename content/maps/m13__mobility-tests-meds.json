@@ -1,90 +1,130 @@
 {
- "center": "Mobility: ages, tests, and medicines",
- "note": "New confusion, a fall, or stiffness after a drug change? Suspect the drug.",
- "branches": [
+ "layout": "tree",
+ "center": "Mobility tests, exercise, and drugs",
+ "note": "Each item has one safety question. Ask it before the test, the exercise, or the dose.",
+ "groups": [
   {
-   "title": "Bones across life",
-   "link": "changes with age:",
-   "kind": "concept",
-   "points": [
-    "Child: porous bone; plate weaker than ligaments",
-    "Adult: weight-bearing builds; bed rest drains",
-    "Older: slow height loss; muscle still trainable",
-    "Report 2 cm loss since the last visit"
-   ]
-  },
-  {
-   "title": "Imaging safety",
-   "link": "is seen with",
+   "title": "Tests",
    "kind": "test",
-   "points": [
-    "MRI: ask about implants and metal work",
-    "CT or x-ray: ask about pregnancy",
-    "Contrast: past reaction and kidneys, not shellfish",
-    "DXA: no calcium pill for 24 hours"
+   "link": "ask first",
+   "children": [
+    {
+     "title": "MRI",
+     "points": [
+      "Metal, implants, patches, fear of tight spaces"
+     ]
+    },
+    {
+     "title": "Contrast dye",
+     "points": [
+      "Past reaction? Kidney function? Shellfish does not matter",
+      "Metformin: may be held 48 hours with weak kidneys"
+     ]
+    },
+    {
+     "title": "DXA bone scan",
+     "points": [
+      "No calcium pill for 24 hours before",
+      "T-score −2.5 or lower is osteoporosis"
+     ]
+    }
    ]
   },
   {
-   "title": "Labs and needle tests",
-   "link": "is measured by",
-   "kind": "test",
-   "points": [
-    "Calcium: about 8.5–10.5 mg/dL",
-    "CK very high, dark urine: fluids, hourly output",
-    "ALP: normally higher in growing children",
-    "After joint aspiration: report fever, redness"
+   "title": "Labs",
+   "kind": "sign",
+   "link": "what it flags",
+   "children": [
+    {
+     "title": "Calcium 8.5–10.5 mg/dL",
+     "points": [
+      "High: bone loss, long bed rest",
+      "Low: too little vitamin D"
+     ]
+    },
+    {
+     "title": "CK very high, dark urine",
+     "points": [
+      "Muscle breakdown: IV fluids, hourly urine"
+     ]
+    },
+    {
+     "title": "Alkaline phosphatase",
+     "points": [
+      "Normally high in growing children"
+     ]
+    }
    ]
   },
   {
-   "title": "Keep joints moving",
-   "link": "is protected by",
+   "title": "Exercise",
    "kind": "action",
-   "points": [
-    "Passive ROM: no contracture, no strength gain",
-    "Isometric: muscle work inside a cast",
-    "Short, frequent walks; let clients do it",
-    "No long-term pillow under the knees"
+   "link": "pick by goal",
+   "children": [
+    {
+     "title": "Passive",
+     "points": [
+      "Nurse moves joint; prevents tightness, not weakness"
+     ]
+    },
+    {
+     "title": "Isometric",
+     "points": [
+      "Tighten, no movement; good inside a cast"
+     ]
+    },
+    {
+     "title": "Resistive",
+     "points": [
+      "Push against a load; builds strength"
+     ]
+    }
    ]
   },
   {
-   "title": "Muscle medicines",
-   "link": "is treated with",
-   "kind": "med",
-   "points": [
-    "Cyclobenzaprine: sleepy, dry mouth, cannot urinate",
-    "Methocarbamol: dark urine is harmless",
-    "Baclofen: never stop suddenly",
-    "Older adults: avoid relaxants; falls"
-   ]
-  },
-  {
-   "title": "Report now",
-   "link": "becomes an emergency with",
+   "title": "Muscle drugs",
    "kind": "danger",
-   "points": [
-    "Missed baclofen: fever, confusion, rigid muscles",
-    "After botulinum toxin: trouble swallowing or breathing",
-    "Black stools on an NSAID",
-    "Baby’s fracture that does not fit the story"
+   "link": "watch",
+   "children": [
+    {
+     "title": "Baclofen",
+     "points": [
+      "Never stop suddenly: fever, confusion, rigid muscles, seizures"
+     ]
+    },
+    {
+     "title": "Cyclobenzaprine",
+     "points": [
+      "Sleepy, dry mouth, trouble urinating; falls"
+     ]
+    },
+    {
+     "title": "Botulinum toxin",
+     "points": [
+      "Trouble swallowing or breathing: emergency"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 4,
-   "to": 5,
-   "label": "stopping suddenly or side effects cause crises"
+   "see": "Child “sprains” near a joint",
+   "do": "Treat as growth plate fracture until ruled out"
   },
   {
-   "from": 0,
-   "to": 3,
-   "label": "loading bone and muscle keeps them strong"
+   "see": "Broken bone in a baby who cannot walk",
+   "do": "Suspect abuse; make safe; report"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "check kidney labs before contrast"
+   "see": "Older adult: sudden height loss, back pain",
+   "do": "Report; possible spine fracture"
+  },
+  {
+   "see": "Black stools on ibuprofen",
+   "do": "Check vital signs; report now"
   }
  ],
- "nclex": "Treat a child’s sprain near a joint as a growth plate injury, and treat any missed baclofen as urgent."
+ "nclex": "A missed baclofen dose or empty pump is urgent. Call now, not at the next refill.",
+ "hook": "Blasts Build bone. Clasts Chew it."
 }

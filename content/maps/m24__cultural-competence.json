@@ -1,90 +1,81 @@
 {
- "center": "Culturally competent nursing care",
- "note": "Ask, adapt, and keep learning. Good care fits the client and is still safe.",
- "branches": [
+ "layout": "flow",
+ "center": "Care across language and culture",
+ "note": "Get language help first, then listen, then build one plan the client accepts.",
+ "steps": [
   {
-   "title": "What it is",
-   "link": "is built on",
-   "kind": "concept",
-   "points": [
-    "A lifelong process, never finished",
-    "Look at your own culture and biases",
-    "Humility: the client is the expert",
-    "Fairness: speak up when language help is missing"
-   ]
-  },
-  {
-   "title": "Assess first",
-   "link": "starts with",
-   "kind": "test",
-   "points": [
-    "Preferred language, and can they read it?",
-    "What caused this? What will help?",
-    "Foods, prayer times, remedies, caregiver gender",
-    "Who helps you make decisions?"
-   ]
-  },
-  {
-   "title": "Use an interpreter",
-   "link": "is made clear by",
-   "kind": "action",
-   "points": [
-    "Free and qualified; phone or video is fine",
-    "Face the client: “How is your pain?”",
-    "Short sentences, no slang, normal volume",
-    "Child: only in an emergency, until help connects"
-   ]
-  },
-  {
-   "title": "Plan together",
-   "link": "use",
-   "kind": "action",
-   "points": [
-    "LEARN: listen, explain, acknowledge, recommend, negotiate",
-    "Harmless practice: keep it",
-    "Can fit: adjust it with the dietitian or pharmacist",
-    "Harmful practice: explain the risk, change it together"
-   ]
-  },
-  {
-   "title": "Safety comes first",
-   "link": "can be missed in",
+   "title": "Get an interpreter",
    "kind": "danger",
    "points": [
-    "Open flame near oxygen: put it out",
-    "Tea instead of insulin: check for ketoacidosis",
-    "Ginkgo with warfarin: watch for bleeding",
-    "Sudden chest pain after bed rest: get help now"
-   ]
+    "Qualified and free; phone or video is fine",
+    "Not family; a child only in an emergency"
+   ],
+   "next": "brief them"
+  },
+  {
+   "title": "Talk to the client",
+   "kind": "action",
+   "points": [
+    "Face the client: “How is your pain?”",
+    "Short sentences, normal volume, no slang"
+   ],
+   "next": "then ask"
+  },
+  {
+   "title": "Listen first",
+   "kind": "test",
+   "points": [
+    "“What caused this? What will help?”",
+    "Ask about foods, prayer, remedies, who decides"
+   ],
+   "next": "then explain"
+  },
+  {
+   "title": "Explain and acknowledge",
+   "kind": "concept",
+   "points": [
+    "Share your view in plain words",
+    "Say what is alike and different; no judging"
+   ],
+   "next": "sort practices"
+  },
+  {
+   "title": "Keep, tweak, or change",
+   "kind": "med",
+   "points": [
+    "Harmless: keep it, such as prayer before surgery",
+    "Can fit: adjust it, such as low-sodium soup",
+    "Harmful: change it, such as honey under age 1"
+   ],
+   "next": "agree on plan"
   },
   {
    "title": "Prove it worked",
-   "link": "is shown by",
    "kind": "teach",
    "points": [
-    "“Yes” or a nod is not proof",
-    "Client explains or shows it through the interpreter",
-    "Eats and moves in a way that fits beliefs",
-    "Chart the interpreter ID and language"
+    "Teach-back through the interpreter; “yes” is not proof",
+    "Chart the interpreter’s ID and language"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "You can only negotiate a plan you understand"
+   "see": "Prayer candle lit near oxygen",
+   "do": "Put it out; offer a battery candle"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Teach-back goes through the interpreter"
+   "see": "Spouse offers to interpret for surgery consent",
+   "do": "Decline kindly; use a qualified interpreter"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "Once stable, return to beliefs and planning"
+   "see": "Client takes ginkgo with warfarin",
+   "do": "Watch for bleeding; tell the provider"
+  },
+  {
+   "see": "Client drinks tea instead of taking insulin",
+   "do": "Check glucose and ketones now"
   }
  ],
- "nclex": "For consent, results, or teaching: get the qualified interpreter, speak to the client, include family if the client agrees, then teach-back."
+ "nclex": "For consent, results, or teaching: qualified interpreter, speak to the client, include family if the client agrees, then teach-back.",
+ "hook": "LEARN: Listen, Explain, Acknowledge, Recommend, Negotiate. Listening always comes first."
 }

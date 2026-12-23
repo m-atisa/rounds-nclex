@@ -1,90 +1,54 @@
 {
- "center": "Research care: rights and safety first",
- "note": "A study participant is your client first.",
- "branches": [
+ "layout": "decide",
+ "center": "Should this study step go on?",
+ "note": "A study participant is your client first. Check safety, approval, understanding, and freedom.",
+ "nclex": "Ask whose right is at stake. Honor it now, then notify the investigator. Emergency care always comes before study data.",
+ "hook": "Respect: free to choose. Beneficence: free from harm. Justice: fair to all.",
+ "cues": [
   {
-   "title": "How research works",
-   "link": "begins with",
-   "kind": "concept",
-   "points": [
-    "Question, data, hypothesis, study, conclusion",
-    "Numbers: quantitative, “how many?”",
-    "Words and themes: qualitative, “what is it like?”",
-    "Research helps make nursing a profession"
-   ]
+   "see": "“The study drug will cure me”",
+   "do": "Hold consent; investigator explains again"
   },
   {
-   "title": "Who can join",
-   "link": "is judged by",
-   "kind": "test",
-   "points": [
-    "Must meet inclusion criteria",
-    "One exclusion criterion rules them out",
-    "Children: parent permission plus own agreement",
-    "Impaired adults: representative plus own agreement"
-   ]
+   "see": "Daughter signed, client pulls arm away",
+   "do": "Stop the research-only step, notify the team"
   },
   {
-   "title": "Three ethics principles",
-   "link": "protects by",
-   "kind": "concept",
-   "points": [
-    "Respect: free choice, no pressure",
-    "Beneficence: protect from harm",
-    "Justice: fair selection",
-    "Course exam also lists privacy under justice"
-   ]
+   "see": "Study papers left at the front desk",
+   "do": "Secure them first, then report"
   },
   {
-   "title": "Consent",
-   "link": "needs",
-   "kind": "action",
-   "points": [
-    "Investigator explains and obtains it",
-    "Nurse checks understanding and free choice",
-    "May quit anytime; usual care continues",
-    "Drowsy or confused: consent waits"
-   ]
-  },
-  {
-   "title": "Speak up",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "Bad reaction: treat first, hold study drug",
-    "Says no: stop the research-only step",
-    "No IRB approval: decline to help",
-    "Pressure on prisoners: report to IRB"
-   ]
-  },
-  {
-   "title": "Privacy",
-   "link": "needs",
-   "kind": "teach",
-   "points": [
-    "Confidential: team knows, will not tell",
-    "Anonymous: no one can tell",
-    "Breach: stop it, then report",
-    "Lock forms; use codes, not names"
-   ]
+   "see": "Interviews about living with a new ostomy",
+   "do": "Qualitative: words and themes, not numbers"
   }
  ],
- "links": [
+ "start": "You are asked to help with a research step for your client.",
+ "checks": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "Respect for persons is why consent is voluntary"
+   "ask": "Is the client having a bad reaction or emergency?",
+   "yes": "Treat first, hold study drug, notify",
+   "why": "Beneficence: client before protocol"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "New exclusion condition means hold the dose"
+   "ask": "Is review board (IRB) approval missing?",
+   "yes": "Decline to help and report",
+   "why": "No approval means no protection"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Privacy rules protect participants too"
+   "ask": "Drowsy, confused, or unable to explain the study?",
+   "yes": "Consent waits; tell the investigator",
+   "why": "Investigator explains and obtains consent; nurse checks understanding"
+  },
+  {
+   "ask": "Does the client say no, or feel pushed?",
+   "yes": "Stop; honor it; usual care continues",
+   "why": "They may quit anytime; pressure on prisoners goes to the IRB"
+  },
+  {
+   "ask": "Child or impaired adult without both needed permissions?",
+   "yes": "Wait for both",
+   "why": "Parent or representative permits, and the client agrees when able"
   }
  ],
- "nclex": "Ask whose right is at stake. Honor it now, then notify the investigator. Emergency care always comes before study data."
+ "otherwise": "Go on. Client must meet inclusion rules and no exclusion rule. Keep it private: use codes, lock forms."
 }

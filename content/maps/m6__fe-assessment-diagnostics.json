@@ -1,90 +1,84 @@
 {
- "center": "Checking fluid balance: assessment and labs",
- "note": "Put weight, vital signs, urine, and labs together. No single clue is enough.",
- "branches": [
+ "layout": "flow",
+ "center": "Checking fluid balance",
+ "note": "One finding can fool you. Collect clues in order until they agree, then act.",
+ "steps": [
   {
-   "title": "Daily weight",
-   "link": "is tracked by",
-   "kind": "test",
-   "points": [
-    "Same time, same scale, same clothing",
-    "After voiding, before breakfast",
-    "1 kg is about 1 L of fluid",
-    "Weighed differently? Reweigh before you report"
-   ]
-  },
-  {
-   "title": "Too little fluid",
-   "link": "is shown by",
-   "kind": "sign",
-   "points": [
-    "Fast, weak pulse; BP drops on standing",
-    "Dry, sticky mouth; sunken eyes",
-    "Infant: sunken soft spot, fewer wet diapers",
-    "Dizzy on standing: help the client sit first"
-   ]
-  },
-  {
-   "title": "Too much fluid",
-   "link": "is shown by",
-   "kind": "sign",
-   "points": [
-    "Fast weight gain, swelling",
-    "New crackles, full neck veins",
-    "Bed rest: check the low back for swelling",
-    "Slow the IV per policy and call"
-   ]
-  },
-  {
-   "title": "Urine and intake",
-   "link": "are measured by",
+   "title": "Weigh first",
    "kind": "action",
    "points": [
-    "Minimum urine: 0.5 mL/kg/hr",
-    "Low? Check tubing and bladder, then call",
-    "Ice chips count as half their volume",
-    "Bladder irrigation: subtract what went in"
-   ]
+    "Same time, scale, and clothes; after voiding, before breakfast",
+    "1 kg is about 1 L of fluid"
+   ],
+   "next": "then count"
   },
   {
-   "title": "Lab clues",
-   "link": "are confirmed with",
+   "title": "Count intake and output",
+   "kind": "concept",
+   "points": [
+    "Ice chips count as half their volume",
+    "Bladder irrigation: subtract what went in",
+    "Fever and breathing losses are not on the sheet"
+   ],
+   "next": "do the math"
+  },
+  {
+   "title": "Check urine minimum",
    "kind": "test",
    "points": [
-    "Blood osmolality 280 to 300; urine 200 to 800",
-    "Specific gravity 1.005 to 1.030; high means concentrated",
-    "Hematocrit rises with water loss, falls with added fluid",
-    "Early bleeding: the first hematocrit may look normal"
-   ]
+    "Kilograms × 0.5 × hours",
+    "80 kg needs 40 mL/hr, 320 mL per 8 hours"
+   ],
+   "next": "look at client"
   },
   {
-   "title": "Do not be fooled",
-   "link": "can mislead by",
+   "title": "Look and listen",
+   "kind": "sign",
+   "points": [
+    "Dry: weak fast pulse, BP drops on standing, sunken eyes",
+    "Wet: crackles, full neck veins, swelling",
+    "Infant soft spot: sunken is dry; bulging is urgent"
+   ],
+   "next": "compare labs"
+  },
+  {
+   "title": "Read the labs",
+   "kind": "med",
+   "points": [
+    "Water loss raises hematocrit, osmolality, specific gravity",
+    "Blood osmolality 280 to 300 mOsm/kg",
+    "Urine specific gravity 1.005 to 1.030"
+   ],
+   "next": "clues agree"
+  },
+  {
+   "title": "Act and report",
    "kind": "danger",
    "points": [
-    "Older skin tents even when hydrated",
-    "Fever losses never show on the intake and output sheet",
-    "Bulging infant soft spot: report promptly",
+    "Dry: safety first, then fluids as ordered",
+    "Wet: head up, slow IV, call",
     "Hard to wake: report this first"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 4,
-   "label": "Water loss raises all the concentration tests together"
+   "see": "Weight is off by 3 kg on a new scale",
+   "do": "Reweigh the same way before you report"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "The scale catches losses the record misses"
+   "see": "Older adult’s skin tents",
+   "do": "Confirm with mouth, weight, and urine"
   },
   {
-   "from": 3,
-   "to": 1,
-   "label": "Low urine can mean poor kidney blood flow"
+   "see": "Hand spasm with a BP cuff inflated",
+   "do": "Trousseau sign: low calcium; report"
+  },
+  {
+   "see": "Only 350 mL of urine in 24 hours",
+   "do": "Too little to clear wastes; report now"
   }
  ],
- "nclex": "Do the math first: kilograms times 0.5 times hours. Then compare with what the client made."
+ "nclex": "Do the math before you decide: 40 mL/hr is enough for an 80 kg client but low for a 90 kg client.",
+ "hook": "Same, same, same: same time, same scale, same clothes. Then 1 kg is 1 L."
 }

@@ -1,86 +1,50 @@
 {
- "center": "Patient rights",
- "note": "Inform the client, respect the choice, keep them safe, and document.",
- "branches": [
+ "layout": "decide",
+ "center": "Is this consent valid?",
+ "note": "The provider explains and obtains consent. The nurse witnesses and speaks up.",
+ "start": "You are asked to witness a signature. Stop if any answer is yes:",
+ "checks": [
   {
-   "title": "Core principles",
-   "link": "rest on",
-   "kind": "concept",
-   "points": [
-    "Respect, dignity, and autonomy.",
-    "Access to safe, quality care.",
-    "Protection by law and facility policy."
-   ]
+   "ask": "Sedated, confused, or unable to reason right now?",
+   "yes": "Do not witness; notify the provider.",
+   "why": "Consent needs capacity at the time of signing."
   },
   {
-   "title": "Informed consent",
-   "link": "are used in",
-   "kind": "test",
-   "points": [
-    "Needs information, capacity, and free choice.",
-    "Provider explains. Nurse witnesses and checks understanding.",
-    "Client may withdraw consent at any time."
-   ]
+   "ask": "Cannot explain the procedure, or still has questions?",
+   "yes": "Call the provider back to explain.",
+   "why": "Explaining surgery is not the nurse’s job."
   },
   {
-   "title": "Advance directives",
-   "link": "are planned with",
-   "kind": "teach",
-   "points": [
-    "Ask every adult, then document the answer.",
-    "Having one is never required for care.",
-    "Living will: treatments. Agent: decides only if client cannot."
-   ]
+   "ask": "Speaks another language or uses sign language?",
+   "yes": "Get a qualified interpreter first.",
+   "why": "Family, and above all children, should not interpret."
   },
   {
-   "title": "Laws that protect",
-   "link": "are enforced by",
-   "kind": "concept",
-   "points": [
-    "Emergency care law: screen and stabilize, whatever the ability to pay.",
-    "Privacy law: clients may see and copy records.",
-    "Civil rights law: free, qualified interpreters."
-   ]
+   "ask": "Being rushed, scared, or pushed by anyone?",
+   "yes": "Stop; speak with the client alone.",
+   "why": "Consent must be a free choice."
   },
   {
-   "title": "Rights by age",
-   "link": "change with",
-   "kind": "concept",
-   "points": [
-    "Child: family stays; ask the child's agreement.",
-    "Teen: private care within safety limits.",
-    "Pregnant: chooses provider and birth setting.",
-    "Older adult: may appeal a Medicare discharge."
-   ]
-  },
-  {
-   "title": "Rights violations",
-   "link": "are broken by",
-   "kind": "danger",
-   "points": [
-    "Restraint or sedation because staff are busy.",
-    "Using a child or relative to interpret consent.",
-    "Signing while sedated, rushed, or pressured.",
-    "Delaying care because the client missed a responsibility."
-   ]
+   "ask": "Is the client a minor?",
+   "yes": "Get parent or guardian consent.",
+   "why": "Some care is excepted by state law."
   }
  ],
- "links": [
+ "otherwise": "All clear? Witness the signature. The client can still say no later, even after signing.",
+ "cues": [
   {
-   "from": 3,
-   "to": 5,
-   "label": "Know the law to spot the violation"
+   "see": "Unconscious, life at risk, no family",
+   "do": "Treat now; consent is implied"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Both protect the client's own decision"
+   "see": "Client has no advance directive",
+   "do": "Give information; care stays the same"
   },
   {
-   "from": 4,
-   "to": 1,
-   "label": "Age changes who gives consent"
+   "see": "Restraint requested because unit is short-staffed",
+   "do": "Refuse; restraints are for immediate safety"
   }
  ],
- "nclex": "Pick the answer that informs, asks, and documents. Reject answers that decide for a capable client."
+ "nclex": "If the client does not understand, stop and call the provider. Do not explain the surgery yourself.",
+ "hook": "“Provider informs, patient decides, nurse witnesses.”"
 }

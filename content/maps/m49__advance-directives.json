@@ -1,85 +1,87 @@
 {
- "center": "Advance directives",
- "note": "If the client can decide, ask the client. The paper speaks only when the client cannot.",
- "branches": [
+ "layout": "compare",
+ "center": "Wishes, a spokesperson, or an order?",
+ "note": "These papers speak only when the client cannot. A client who can decide always comes first.",
+ "columns": [
   {
-   "title": "What it is",
-   "link": "is defined as",
-   "kind": "concept",
-   "points": [
-    "Legal paper stating care wishes ahead of time",
-    "Used only when the client cannot decide",
-    "Client may change it any time, even before a procedure"
+   "title": "Living will",
+   "kind": "concept"
+  },
+  {
+   "title": "Health care power of attorney",
+   "kind": "med"
+  },
+  {
+   "title": "DNR order",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "It says",
+   "cells": [
+    "WHAT treatments I want or refuse",
+    "WHO decides if I cannot",
+    "Do not do CPR"
    ]
   },
   {
-   "title": "Two main types",
-   "link": "comes in two forms:",
-   "kind": "concept",
-   "points": [
-    "Living will says what treatments are wanted",
-    "Health care power of attorney says who decides",
-    "Five Wishes: plain words, comfort, messages to family"
+   "label": "Signed by",
+   "cells": [
+    "The client, while able to decide",
+    "The client, while able to decide",
+    "A provider"
    ]
   },
   {
-   "title": "Who decides?",
-   "link": "names a decider:",
-   "kind": "concept",
-   "points": [
-    "Client first, then guardian or named agent",
-    "No agent, usual order: spouse, adult children, parents, siblings; state law decides",
-    "Agent follows the client’s wishes, not their own"
+   "label": "Takes effect",
+   "cells": [
+    "When the client cannot decide",
+    "When the client cannot decide",
+    "When the heart or breathing stops"
    ]
   },
   {
-   "title": "Nurse’s role",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Ask at admission; get copies on the chart",
-    "Never require one; same care either way",
-    "Check understanding of life support",
-    "Report when orders do not match wishes"
+   "label": "Limits",
+   "cells": [
+    "Cannot foresee every situation",
+    "Agent must follow the client’s wishes, not their own",
+    "CPR only; a breathing tube needs its own order"
    ]
   },
   {
-   "title": "Wishes or orders?",
-   "link": "is not the same as",
-   "kind": "danger",
-   "points": [
-    "DNR is a provider order; it covers only CPR",
-    "DNI is separate: covers the breathing tube",
-    "No order in hand: continue CPR, tell provider"
-   ]
-  },
-  {
-   "title": "Teach the family",
-   "link": "needs clear teaching:",
-   "kind": "teach",
-   "points": [
-    "DNR does not mean \"do not treat\"",
-    "Pain medicine, oxygen, antibiotics can continue",
-    "Portable order form: keep where responders see it"
+   "label": "Nurse does",
+   "cells": [
+    "Copy on chart; tell provider if no matching order",
+    "Record the agent’s name; call that person",
+    "Keep giving pain relief, oxygen, and other care"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "The client may change or cancel anytime, even moments before a procedure",
+  "Ask at admission; never require one",
+  "No agent: guardian, spouse, then family in state order"
+ ],
+ "tell": "Client’s wishes: advance directive. Provider’s signature that staff can act on: medical order, such as DNR or MOST.",
+ "cues": [
   {
-   "from": 1,
-   "to": 4,
-   "label": "a living will needs a matching provider order"
+   "see": "Family says DNR, but no order is found",
+   "do": "Start CPR; tell the provider at once"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "the nurse makes sure the team knows the agent"
+   "see": "Client before surgery: “I changed my mind”",
+   "do": "Stop; confirm understanding; notify; document"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "families often confuse no CPR with no care"
+   "see": "Daughter disagrees with the named agent",
+   "do": "Work with the agent; involve ethics if needed"
+  },
+  {
+   "see": "Family thinks DNR means no care",
+   "do": "Teach: it means no CPR only"
   }
  ],
- "nclex": "Client able to decide? Their words win. If not, follow the written wishes and named agent, and call the provider about any mismatch."
+ "nclex": "Can the client decide? Their words now beat any paper and any relative.",
+ "hook": "Will = What. Power = Person. DNR means do not resuscitate, not “do not treat.”"
 }

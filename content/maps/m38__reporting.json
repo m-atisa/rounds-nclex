@@ -1,90 +1,82 @@
 {
- "center": "Reporting, handoff, SBAR, and phone orders",
- "note": "Name what is urgent, what is pending, and who owns it. Then close the loop.",
- "branches": [
+ "layout": "flow",
+ "center": "A safe call to the provider",
+ "note": "If the client is unstable, get help now. If stable, prepare, then be brief and clear.",
+ "steps": [
   {
-   "title": "Safe handoff",
-   "link": "transfers care by",
-   "kind": "concept",
-   "points": [
-    "Moves information, authority, responsibility",
-    "Identify the client; protect privacy",
-    "Name pending items and who owns them",
-    "Always allow questions"
-   ]
-  },
-  {
-   "title": "SBAR parts",
-   "link": "is organized by",
-   "kind": "concept",
-   "points": [
-    "Situation: the problem now",
-    "Background: only what matters",
-    "Assessment: findings and your concern",
-    "Recommendation: a clear request, with urgency"
-   ]
-  },
-  {
-   "title": "Before you call",
-   "link": "needs preparation:",
+   "title": "Prepare",
    "kind": "test",
    "points": [
-    "Assess first; have the chart open",
-    "Vital signs, labs, medicines, allergies",
-    "Never guess a value",
-    "Most urgent item first"
-   ]
+    "Assess the client yourself first",
+    "Chart open: vital signs, labs, medicines, allergies",
+    "Never guess a value; say you will check"
+   ],
+   "next": "then call"
   },
   {
-   "title": "Phone results",
-   "link": "also covers",
+   "title": "Situation",
+   "kind": "sign",
+   "points": [
+    "Who you are, which client, the problem now",
+    "“SpO₂ fell to 87% on 2 L”"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Background",
+   "kind": "concept",
+   "points": [
+    "Only the history that matters today",
+    "“Day 2 after bowel surgery, has COPD”"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Assessment",
+   "kind": "cause",
+   "points": [
+    "Findings plus what you think",
+    "“Hard to wake; I suspect the opioid”"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Recommendation",
    "kind": "action",
    "points": [
-    "Write result, time, caller’s name",
-    "Read it back",
-    "Notify the provider directly",
-    "Assess the client"
-   ]
+    "One exact request, with how soon",
+    "“Please come now. May I give naloxone?”"
+   ],
+   "next": "then order"
   },
   {
-   "title": "Phone orders",
-   "link": "is made safe by",
-   "kind": "action",
+   "title": "Close the loop",
+   "kind": "teach",
    "points": [
-    "Drug, dose, route, how often",
-    "Spell unclear names; question odd doses",
-    "Write, read back, get confirmation",
-    "RN takes it, never the aide"
-   ]
-  },
-  {
-   "title": "When it is not working",
-   "link": "is not finished if",
-   "kind": "danger",
-   "points": [
-    "Unstable: rapid response, stay with client",
-    "No callback: charge nurse, go up",
-    "Worse after the call: escalate again",
-    "“It’s in the chart” is not a handoff"
+    "Write it, read it back, hear “correct”",
+    "Drug, dose, route, how often; as-needed reason",
+    "Chart time; recheck client; worse means call again"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 1,
-   "label": "good data makes SBAR short and clear"
+   "see": "Critical lab result by phone",
+   "do": "Write, read back, tell provider directly, assess client"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "both need write down, read back, confirm"
+   "see": "Sound-alike drug, or an odd dose",
+   "do": "Ask to spell it; question it before accepting"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "unowned problems get missed"
+   "see": "No callback and you are still worried",
+   "do": "Tell the charge nurse; go up the chain"
+  },
+  {
+   "see": "Aide answers a call with a medicine order",
+   "do": "Take the phone yourself"
   }
  ],
- "nclex": "Ask first: is this client unstable? If yes, get help now. If no, prepare, report, and read back."
+ "nclex": "Read-back proves you heard the words. It does not prove the order is safe.",
+ "hook": "Shift report: say what changed, what is pending, and who owns it."
 }

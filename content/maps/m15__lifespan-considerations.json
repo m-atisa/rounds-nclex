@@ -1,86 +1,110 @@
 {
- "center": "Oxygenation across the lifespan",
- "note": "Know what is normal for this age or stage; the new change left over is the priority.",
- "branches": [
+ "layout": "tree",
+ "center": "Breathing across the lifespan",
+ "note": "Cross off what is normal for this age or stage. What is left is the problem.",
+ "groups": [
   {
-   "title": "Why children tire fast",
-   "link": "risk is high because",
+   "title": "Infants and children",
    "kind": "cause",
-   "points": [
-    "Short, narrow airway: small swelling blocks a lot",
-    "Lungs still developing; soft airway cartilage",
-    "Belly breathing is normal under age 6"
-   ]
-  },
-  {
-   "title": "Child in distress",
-   "link": "watch the child for",
-   "kind": "sign",
-   "points": [
-    "Retractions, grunting, nasal flaring, head bobbing",
-    "Upper airway: stridor, long breath in. At rest, or blue lips: emergency",
-    "Slow heart rate and quiet: near arrest, act now",
-    "Newborn pauses under 20 seconds are normal"
+   "link": "small airway",
+   "children": [
+    {
+     "title": "Normal",
+     "points": [
+      "Infant 30–60 breaths; belly breathing under age 6",
+      "Newborn: pauses under 20 seconds, blue hands"
+     ]
+    },
+    {
+     "title": "Distress",
+     "points": [
+      "Retractions, grunting, flaring, head bobbing",
+      "Stridor at rest, or quiet with slow pulse"
+     ]
+    },
+    {
+     "title": "Choking, cannot cry or cough",
+     "points": [
+      "Infant: 5 back blows, 5 chest thrusts",
+      "Over 1 year: 5 back blows, 5 abdominal thrusts",
+      "Unresponsive: start CPR"
+     ]
+    }
    ]
   },
   {
    "title": "Pregnancy",
-   "link": "changes in pregnancy:",
-   "kind": "concept",
-   "points": [
-    "Raised diaphragm, deeper breaths, smaller oxygen reserve",
-    "Low carbon dioxide and pH near 7.44 are expected",
-    "SpO₂ under 95% or breathless at rest: follow up"
-   ]
-  },
-  {
-   "title": "Choking",
-   "link": "airway blocked, so",
-   "kind": "action",
-   "points": [
-    "Strong cough or cry: encourage coughing and watch",
-    "Infant: 5 back blows, 5 chest thrusts, head low",
-    "Over 1 year: 5 back blows, 5 abdominal thrusts",
-    "Unresponsive: start CPR; no blind sweeps"
-   ]
-  },
-  {
-   "title": "Pregnancy care",
-   "link": "protects two lives with",
-   "kind": "action",
-   "points": [
-    "Side-lying; dizzy on her back means turn her first",
-    "Check every drug; do not stop asthma medicine alone",
-    "Involve lung and obstetric providers"
+   "kind": "med",
+   "link": "less reserve",
+   "children": [
+    {
+     "title": "Normal",
+     "points": [
+      "Stuffy nose, breathless on stairs",
+      "Low carbon dioxide; pH about 7.44"
+     ]
+    },
+    {
+     "title": "Report",
+     "points": [
+      "SpO₂ under 95% or breathless at rest",
+      "Fever or fast breathing"
+     ]
+    },
+    {
+     "title": "Care",
+     "points": [
+      "Side-lying, never flat on the back",
+      "Check every drug; keep treating asthma"
+     ]
+    }
    ]
   },
   {
    "title": "Older adults",
-   "link": "hides illness in",
-   "kind": "danger",
-   "points": [
-    "Pneumonia: new confusion, weakness, fast rates, maybe no fever",
-    "Weak cough and reflux raise aspiration risk",
-    "Upright for meals and after; small bites"
+   "kind": "sign",
+   "link": "hidden illness",
+   "children": [
+    {
+     "title": "Can be normal",
+     "points": [
+      "Base crackles that clear with a cough",
+      "Weaker cough; curved spine"
+     ]
+    },
+    {
+     "title": "Pneumonia may look like",
+     "points": [
+      "New confusion, weakness, fast pulse, no fever"
+     ]
+    },
+    {
+     "title": "Prevent aspiration",
+     "points": [
+      "Upright for and after meals; small bites"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "small airways and curious mouths lead to choking"
+   "see": "Toddler choked earlier; wheeze on one side",
+   "do": "Suspect an inhaled object; report now"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "smaller reserve means faster drops in oxygen"
+   "see": "Pregnant client on her back: dizzy, BP drops",
+   "do": "Turn her to her side first"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "silent cough means full blockage"
+   "see": "Infant’s fast pulse drops and baby goes quiet",
+   "do": "Give oxygen and breathing support; call for help"
+  },
+  {
+   "see": "Child coughs hard and cries after a grape",
+   "do": "Encourage coughing; stay and watch"
   }
  ],
- "nclex": "Cross off what is normal for the age or stage. Act on what is left, especially a quiet infant with a slow heart rate."
+ "nclex": "In a child, effort beats rate. Act on retractions, grunting, or stridor at rest even if the rate looks normal.",
+ "hook": "Infant choking: 5 and 5, head down, never the belly."
 }

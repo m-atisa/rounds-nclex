@@ -42,9 +42,9 @@ describe('study guide beside a question', () => {
 });
 
 describe('concept maps', () => {
-  it('has one map with six branches for every lesson', () => {
+  it('has one map for every lesson', () => {
     const lessons = MODULES.flatMap((m) => m.topics.map((t) => `${m.id}:${t.id}`));
-    expect(lessons.filter((k) => CONCEPT_MAPS[k]?.branches.length !== 6)).toEqual([]);
+    expect(lessons.filter((k) => !CONCEPT_MAPS[k]?.layout)).toEqual([]);
     expect(Object.keys(CONCEPT_MAPS).length).toBe(lessons.length);
   });
 });

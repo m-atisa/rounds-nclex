@@ -1,90 +1,49 @@
 {
- "center": "Perfusion emergencies: brain, heart, pressure",
- "note": "Spot the cluster of cues, then do the first safe action.",
- "branches": [
+ "layout": "decide",
+ "center": "Which emergency is this?",
+ "note": "One number fools you. The cluster of signs names the emergency and the first move.",
+ "nclex": "Airway and breathing first, sudden beats chronic, and organ damage, not the number, makes high BP an emergency.",
+ "hook": "BE-FAST: Balance, Eyes, Face, Arm, Speech, Time.",
+ "cues": [
   {
-   "title": "Stroke signs",
-   "link": "can strike the",
-   "kind": "sign",
-   "points": [
-    "BE-FAST: balance, eyes, face, arm, speech, time",
-    "Right brain: left weakness, left neglect, impulsive",
-    "Left brain: right weakness, aphasia, cautious",
-    "TIA signs go away but still need care now"
-   ]
+   "see": "Thirsty client with new slurred speech",
+   "do": "Nothing by mouth until swallow screen is passed"
   },
   {
-   "title": "Heart failure signs",
-   "link": "can back up from",
-   "kind": "sign",
-   "points": [
-    "Left side backs into lungs: crackles, needs pillows, S3",
-    "Right side backs into body: neck veins, edema, weight",
-    "Low urine with crackles is pump failure, not dehydration",
-    "Chest pain at rest or lasting longer is unstable"
-   ]
+   "see": "Low urine, but crackles and swollen legs",
+   "do": "Pump failure: no bolus, report"
   },
   {
-   "title": "Pressure crisis and shock",
-   "link": "show up as",
-   "kind": "danger",
-   "points": [
-    "Over about 180/120 plus organ damage is an emergency",
-    "Pink frothy sputum means fluid in the air sacs",
-    "Early shock: fast pulse, narrow pulse pressure, restless",
-    "Warm skin and slow pulse: spinal cord shock"
-   ]
+   "see": "Arm weakness gone after ten minutes",
+   "do": "Still an emergency: TIA warns of stroke"
   },
   {
-   "title": "Stroke first actions",
-   "link": "need fast",
-   "kind": "action",
-   "points": [
-    "Ask the time last known well",
-    "Check glucose; get CT before any clot drug",
-    "Nothing by mouth until a swallow screen is passed",
-    "Head up, suction, frequent neuro checks"
-   ]
-  },
-  {
-   "title": "Fluid overload actions",
-   "link": "need careful",
-   "kind": "action",
-   "points": [
-    "Sit upright with legs down; give oxygen",
-    "Give diuretics as prescribed; no fluid bolus",
-    "Weigh daily: same scale, same time",
-    "Better: weight down, crackles less, oxygen up"
-   ]
-  },
-  {
-   "title": "Pressure crisis actions",
-   "link": "need steady",
-   "kind": "action",
-   "points": [
-    "Notify the provider now",
-    "Lower BP slowly; a fast drop starves organs",
-    "Treat pain, full bladder, and low oxygen",
-    "Watch urine, neuro status, and lungs"
-   ]
+   "see": "Left side weak, impulsive, ignores left arm",
+   "do": "Right-brain stroke: fall safety, cue to left"
   }
  ],
- "links": [
+ "start": "A client with heart or vessel disease suddenly looks worse. What is it?",
+ "checks": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Sudden one-sided signs start the stroke clock"
+   "ask": "Pink frothy sputum, or crackles with falling oxygen?",
+   "yes": "Sit up, legs down, oxygen, call for help",
+   "why": "Fluid fills the air sacs; give ordered diuretic, no bolus"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Crackles and low oxygen mean sit up first"
+   "ask": "Sudden face droop, arm weakness, speech, vision, or balance trouble?",
+   "yes": "Stroke alert; note time last known well",
+   "why": "Check glucose; CT must come before any clot buster"
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "Very high pressure can push fluid into the lungs"
+   "ask": "Fast pulse, narrow pulse pressure, restless, low urine?",
+   "yes": "Suspect bleeding or shock; get help",
+   "why": "BP falls late, so do not wait for it"
+  },
+  {
+   "ask": "BP over about 180/120 with confusion, chest pain, or less urine?",
+   "yes": "Notify now; lower it slowly with ordered drugs",
+   "why": "A fast drop starves the brain, heart, and kidneys"
   }
  ],
- "nclex": "Cluster the cues before acting. Airway and breathing come first, sudden beats chronic, and organ damage, not the number, makes high BP an emergency."
+ "otherwise": "High BP, no symptoms: recheck, look for pain, full bladder, or missed pills. Stable heart failure: weigh daily, same scale and time."
 }

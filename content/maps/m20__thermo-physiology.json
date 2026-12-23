@@ -1,90 +1,59 @@
 {
- "center": "How the body balances heat",
- "note": "Heat made must equal heat lost. When a number does not fit the client, recheck it first.",
- "branches": [
+ "layout": "cycle",
+ "center": "The body’s thermostat",
+ "note": "The brain checks core temperature all day and corrects it. Fever raises the setting itself.",
+ "steps": [
   {
-   "title": "Heat control",
-   "link": "is run by",
-   "kind": "concept",
-   "points": [
-    "The hypothalamus acts as the thermostat",
-    "Cold: shiver and narrow skin vessels",
-    "Hot: sweat and widen skin vessels",
-    "Core stays steady; skin temperature swings"
-   ]
-  },
-  {
-   "title": "Making heat",
-   "link": "is gained by",
+   "title": "Body gets too warm",
    "kind": "cause",
    "points": [
-    "Muscle work, shivering, and high metabolism",
-    "Thyroid and stress hormones",
-    "Fever raises the thermostat setting",
-    "Newborns burn brown fat, not shivering"
-   ]
+    "Exercise, hot room, high thyroid",
+    "Hypothalamus senses it"
+   ],
+   "next": "so the body turns on"
   },
   {
-   "title": "Losing heat",
-   "link": "is lost by",
-   "kind": "concept",
+   "title": "Cooling",
+   "kind": "action",
    "points": [
-    "Conduction: touching something cooler",
-    "Convection: moving air or water",
-    "Radiation: no contact, such as cold walls",
-    "Evaporation: wet skin; dry it first"
-   ]
+    "Skin vessels widen; sweating starts",
+    "Nurse: light clothes, fan, fluids"
+   ],
+   "next": "if too much heat is lost"
   },
   {
-   "title": "Reading the number",
-   "link": "is judged by",
+   "title": "Body gets too cool",
    "kind": "sign",
    "points": [
-    "Fever: 38.0 °C (100.4 °F) or higher",
-    "Below 35 °C: hypothermia",
-    "Compare with baseline and time of day",
-    "Older adult: small rise plus confusion counts"
-   ]
+    "Wet skin, wind, cold surfaces, older age",
+    "Newborns lose heat fastest"
+   ],
+   "next": "so the body turns on"
   },
   {
-   "title": "Choosing a site",
-   "link": "is measured by",
-   "kind": "test",
+   "title": "Warming",
+   "kind": "med",
    "points": [
-    "Heart-lung artery catheter is the gold standard",
-    "Oral: wait 15 to 30 minutes after drinks",
-    "No rectal: low neutrophils, bleeding risk, diarrhea",
-    "Same site and device for trends"
-   ]
-  },
-  {
-   "title": "Danger signs",
-   "link": "turns deadly with",
-   "kind": "danger",
-   "points": [
-    "Above 40 °C with confusion: heatstroke",
-    "Cold and no longer shivering: worse",
-    "Heatstroke needs cooling, not fever medicine",
-    "Shivering during fever: do not cool hard"
-   ]
+    "Skin vessels narrow; shivering makes heat",
+    "Nurse: dry, cover, block drafts"
+   ],
+   "next": "if too much heat builds"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Fever resets it; heatstroke overwhelms it"
+   "see": "Shivering with a new fever",
+   "do": "One light blanket; do not cool aggressively"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Humid air blocks sweat from cooling"
+   "see": "Sweating as a fever breaks",
+   "do": "Change damp linens; replace fluids"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "A poor technique gives a false number"
+   "see": "Low platelets or neutropenia",
+   "do": "No rectal temperature; use another site"
   }
  ],
- "nclex": "If the reading and the client disagree, believe the client. Check technique, use another site, then act on the true value."
+ "nclex": "Fever: the setting is raised, so fever medicine helps. Hyperthermia: the setting is normal, so cool the body.",
+ "hook": "Heat leaves four ways: touch (conduction), air (convection), rays (radiation), sweat (evaporation)."
 }

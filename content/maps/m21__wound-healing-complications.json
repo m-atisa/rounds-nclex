@@ -1,89 +1,45 @@
 {
- "center": "Wound complications and first actions",
- "note": "Timing is the clue: bleeding first, infection next, reopening near the end of week 1.",
- "branches": [
+ "layout": "decide",
+ "center": "Something is wrong with the incision",
+ "note": "Check for the fastest killer first, and stay with the client while others call.",
+ "start": "A client after surgery has a new wound problem. Ask in this order:",
+ "checks": [
   {
-   "title": "Bleeding",
-   "link": "comes first as",
-   "kind": "danger",
-   "points": [
-    "Highest risk in the first 48 hours",
-    "Early: restless, fast pulse. Late: low pressure",
-    "Dry dressing can hide bleeding: check swelling, urine",
-    "Soaked dressing: press firmly, then call surgeon"
-   ]
+   "ask": "Are organs showing through the wound?",
+   "yes": "Stay, call, cover with sterile saline-moist dressings, bend knees.",
+   "why": "Evisceration is a surgical emergency. Never push organs back."
   },
   {
-   "title": "Infection",
-   "link": "comes next as",
-   "kind": "sign",
-   "points": [
-    "Usually day 3 to 5: pain and redness get worse",
-    "Pus, odor, fever, rising white cells",
-    "Higher risk: weak immunity, dirty wound, bowel surgery"
-   ]
+   "ask": "Is the client bleeding, or restless with a fast pulse?",
+   "yes": "Press on visible bleeding; call the surgeon; watch vital signs.",
+   "why": "Highest risk is the first 48 hours. Dressing may be dry."
   },
   {
-   "title": "Treat and check",
-   "link": "is treated with",
-   "kind": "action",
-   "points": [
-    "Culture first, then antibiotic on time",
-    "Mark the edge of the redness",
-    "Working: redness inside the line, drainage clear",
-    "Doses given does not prove it works"
-   ]
+   "ask": "Did it “pop” with a gush of pink fluid?",
+   "yes": "Low Fowler’s, knees bent, sterile moist dressing, call surgeon.",
+   "why": "Dehiscence: the edges split, often near the end of week 1."
   },
   {
-   "title": "Wound reopens (dehiscence)",
-   "link": "can become",
-   "kind": "danger",
-   "points": [
-    "“Something popped,” pink gush, edges apart",
-    "Often near day 5 to 8",
-    "Stay, head low, knees bent, moist sterile cover",
-    "Call surgeon; watch for organs"
-   ]
-  },
-  {
-   "title": "Organs out (evisceration)",
-   "link": "can worsen to",
-   "kind": "danger",
-   "points": [
-    "Surgical emergency: stay and call for help",
-    "Cover with sterile gauze wet with saline",
-    "Knees bent, nothing by mouth, watch for shock",
-    "Never push organs back in"
-   ]
-  },
-  {
-   "title": "Prevent it",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Hold a pillow on the cut when coughing",
-    "No heavy lifting; prevent constipation",
-    "Protein, glucose control, no smoking",
-    "Report pus, fever, bleeding, or open edges"
-   ]
+   "ask": "Is there pus, spreading redness, or fever?",
+   "yes": "Mark the redness, report, culture, then give antibiotics.",
+   "why": "Infection often shows on days 3 to 5."
   }
  ],
- "links": [
+ "otherwise": "Mild early redness, itching, and a firm ridge are expected. Teach splinting with a pillow for every cough.",
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "An opened wound can let organs push through"
+   "see": "Dry dressing, swollen belly, falling urine output",
+   "do": "Suspect internal bleeding; notify surgeon now"
   },
   {
-   "from": 5,
-   "to": 3,
-   "label": "Less strain on the cut lowers the risk"
+   "see": "Fear of coughing after belly surgery",
+   "do": "Splint with a pillow; keep coughing"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "Infection weakens the wound"
+   "see": "Chemotherapy client with a slight fever",
+   "do": "Report promptly; signs can be faint"
   }
  ],
- "nclex": "See first: active bleeding or organs out, then a wound that popped, then infection. Expected healing signs come last."
+ "nclex": "A dry dressing does not rule out bleeding. Restlessness and a fast pulse come first; low blood pressure comes late.",
+ "hook": "Evisceration: Stay, Cover, Knees, Call."
 }

@@ -1,90 +1,64 @@
 {
- "center": "Blood pressure and organ blood flow",
- "note": "A reading is only as good as the technique. MAP (mean arterial pressure) shows if organs get enough blood.",
- "branches": [
+ "layout": "ladder",
+ "center": "Blood pressure levels and action",
+ "note": "Use the average of two good readings. The higher category of either number wins.",
+ "axis": "Pressure and risk rise",
+ "levels": [
   {
-   "title": "What sets the pressure",
-   "link": "is set by",
-   "kind": "cause",
-   "points": [
-    "Heart output, artery resistance, blood volume",
-    "Pain, stress, exercise, caffeine: raise it",
-    "Opioids, bleeding, sepsis, sleep: lower it",
-    "Children: normal rises with age"
-   ]
+   "title": "Normal",
+   "signs": [
+    "Below 120 and below 80",
+    "Too low if dizzy, confused, or little urine"
+   ],
+   "do": "Praise healthy habits; recheck at routine visits"
   },
   {
-   "title": "Adult categories",
-   "link": "is sorted by",
-   "kind": "concept",
-   "points": [
-    "Normal: below 120 and below 80",
-    "Elevated: 120 to 129 and below 80",
-    "Stage 1: 130 to 139 or 80 to 89",
-    "Stage 2: 140 or more, or 90 or more"
-   ]
+   "title": "Elevated",
+   "signs": [
+    "120 to 129 and below 80",
+    "Top number only; bottom is still normal"
+   ],
+   "do": "Less salt, more activity; recheck in 3 to 6 months"
   },
   {
-   "title": "Get a true reading",
-   "link": "depends on",
-   "kind": "action",
-   "points": [
-    "Rest 5 minutes; back, feet, arm supported",
-    "Small cuff reads high; large reads low",
-    "Feel the pulse first, then listen",
-    "Average two readings, 1 to 2 minutes apart"
-   ]
+   "title": "Stage 1",
+   "signs": [
+    "130 to 139, or 80 to 89",
+    "Example: 118/84 is stage 1"
+   ],
+   "do": "Lifestyle; medicine if risk is high or it stays up"
   },
   {
-   "title": "Work out the MAP",
-   "link": "is averaged by",
-   "kind": "test",
-   "points": [
-    "Lower number plus one third of the gap",
-    "120/80 gives about 93",
-    "Normal is about 70 to 100",
-    "Below 65: organs at risk; act"
-   ]
+   "title": "Stage 2",
+   "signs": [
+    "140 or higher, or 90 or higher",
+    "Example: 128/92 is stage 2"
+   ],
+   "do": "Lifestyle plus medicine, often two drugs in one pill"
   },
   {
-   "title": "Home checks",
-   "link": "is tracked with",
-   "kind": "teach",
-   "points": [
-    "Upper-arm cuff in the right size",
-    "Two readings, morning and evening",
-    "Write down every one; bring the log",
-    "Never change pills from one reading"
-   ]
-  },
-  {
-   "title": "Act now",
-   "link": "is an emergency with",
-   "kind": "danger",
-   "points": [
-    "Above 180/120 plus chest pain or confusion",
-    "Tearing pain with a big arm difference",
-    "Child: systolic below 70 + (2 × age)",
-    "Dizzy on standing: sit or lie down first"
-   ]
+   "title": "Severe: above 180 or above 120",
+   "signs": [
+    "No symptoms: recheck; call provider promptly",
+    "Chest pain, confusion, weakness: emergency"
+   ],
+   "do": "Look for organ damage; if present, get emergency care now"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 1,
-   "label": "Poor technique puts clients in the wrong category"
+   "see": "BP 92/50, so MAP is 64",
+   "do": "Too low for most adults; check mind, skin, urine; report"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Low MAP plus confusion needs help now"
+   "see": "Cuff too small for the arm",
+   "do": "Reads falsely high; change the cuff"
   },
   {
-   "from": 4,
-   "to": 2,
-   "label": "Same rest, position, and cuff rules at home"
+   "see": "Dizzy on standing",
+   "do": "Sit or lay the client down first"
   }
  ],
- "nclex": "If the number does not fit the client, look at the client first, then recheck by hand. Sick client plus bad number: call for help."
+ "nclex": "Sick client plus a bad number: call for help. A number that does not fit: check the client, then recheck by hand.",
+ "hook": "MAP: gap ÷ 3, plus the bottom number. For 92/50: 42 ÷ 3 = 14; 14 + 50 = 64. Normal: 70 to 100."
 }

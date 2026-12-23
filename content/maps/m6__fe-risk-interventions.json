@@ -1,90 +1,54 @@
 {
- "center": "Preventing fluid and electrolyte problems",
- "note": "Spot the client at risk early, then keep what goes in equal to what goes out.",
- "branches": [
+ "layout": "decide",
+ "center": "Give, hold, or call?",
+ "note": "Before any drug or fluid, ask what it does to potassium and volume, and where the client is now.",
+ "start": "A diuretic, potassium, or IV fluid is due. Ask in this order:",
+ "checks": [
   {
-   "title": "Who is at risk",
-   "link": "start with",
-   "kind": "cause",
-   "points": [
-    "Losses: vomiting, diarrhea, fever, sweat",
-    "Illness: burns, bleeding, head or kidney injury",
-    "Long-term: heart, kidney, liver disease, diabetes",
-    "Infants lose fluid fast; older adults feel less thirst"
-   ]
+   "ask": "Is it furosemide or hydrochlorothiazide, and potassium is under 3.5?",
+   "yes": "Hold it and call the provider.",
+   "why": "These drugs lose potassium. A lower level can harm the heart."
   },
   {
-   "title": "Drugs that change balance",
-   "link": "can come from",
-   "kind": "med",
-   "points": [
-    "Steroids hold sodium and water",
-    "Laxatives lose fluid; antacids add minerals",
-    "Salt substitutes are mostly potassium",
-    "Ask about every store-bought product"
-   ]
+   "ask": "Is it spironolactone, and potassium is high?",
+   "yes": "Hold it and call; ask about salt substitutes.",
+   "why": "It keeps potassium. Salt substitutes are mostly potassium."
   },
   {
-   "title": "Diuretics and potassium",
-   "link": "depend on",
-   "kind": "med",
-   "points": [
-    "Furosemide and hydrochlorothiazide lose potassium",
-    "Below 3.5: hold the dose and call",
-    "Spironolactone keeps potassium; hold if high",
-    "Dizzy on standing: back to bed, then check BP"
-   ]
+   "ask": "Is it IV potassium?",
+   "yes": "Dilute, use a pump, confirm urine output first.",
+   "why": "IV push can stop the heart. Poor urine output traps potassium."
   },
   {
-   "title": "What the nurse does",
-   "link": "calls for",
-   "kind": "action",
-   "points": [
-    "No order needed: safety, comfort, records, teaching",
-    "Order needed: IV fluids, diet, medicines, fluid limits",
-    "Weak or confused: use fall precautions",
-    "Fluid limit: count ice chips and pill water"
-   ]
+   "ask": "Is IV fluid running with weight gain, crackles, or dyspnea?",
+   "yes": "Slow it, raise the head, notify the provider.",
+   "why": "Older adults and heart or kidney clients overload fast."
   },
   {
-   "title": "IV safety",
-   "link": "must avoid",
-   "kind": "danger",
-   "points": [
-    "Never push IV potassium; dilute it, use a pump",
-    "Check urine first: at least 0.5 mL/kg/hr",
-    "Overload: head up, slow fluid, call",
-    "Hives or wheezing with a colloid: stop it"
-   ]
-  },
-  {
-   "title": "Teach the client",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Drink before thirst in hot weather",
-    "Heavy sweat: replace salt as well as water",
-    "Baby: count wet diapers, call early",
-    "Weigh daily if told; report fast gains"
-   ]
+   "ask": "Is the client dizzy, weak, or confused?",
+   "yes": "Start fall precautions now; no order needed.",
+   "why": "Safety, comfort, records, and teaching are independent nursing actions."
   }
  ],
- "links": [
+ "otherwise": "Give as ordered and track weight, intake, and output. IV fluids, diet changes, and fluid limits need an order.",
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Salt substitute plus spironolactone can raise potassium too high"
+   "see": "Client on spironolactone uses “low-salt” seasoning",
+   "do": "Stop the substitute; check potassium"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Match the teaching to the client's own risk"
+   "see": "Infant and adult both vomiting",
+   "do": "See the infant first"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Lost potassium may need careful IV replacement"
+   "see": "Client on a 1,200 mL fluid limit",
+   "do": "Count ice chips, soup, and pill water"
+  },
+  {
+   "see": "Daily laxative use for months",
+   "do": "Check potassium; teach fiber and fluids"
   }
  ],
- "nclex": "Before any drug, ask what it does to potassium and where potassium is now. Then give, or hold and call."
+ "nclex": "Check potassium before every diuretic. Below 3.5, hold the ones that waste it. High, hold the one that spares it.",
+ "hook": "Spironolactone Spares potassium. Furosemide Flushes it out."
 }

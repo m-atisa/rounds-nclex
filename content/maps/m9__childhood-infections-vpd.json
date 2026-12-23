@@ -1,90 +1,92 @@
 {
- "center": "Vaccine-preventable childhood infections",
- "note": "Serious airway, brain, toxin, and gut infections that vaccines prevent but nurses must still recognize.",
- "branches": [
+ "layout": "compare",
+ "center": "Four vaccine-preventable dangers",
+ "note": "Each one can stop breathing or circulation. Know the clue, the first move, and when precautions end.",
+ "columns": [
   {
-   "title": "Airway infections",
-   "link": "can block breathing through",
-   "kind": "concept",
-   "points": [
-    "Pertussis: infants stop breathing instead of whooping",
-    "Epiglottitis: drooling, tripod, muffled voice; never look with tongue blade",
-    "Diphtheria: gray throat membrane; never scrape it",
-    "New stridor: airway is narrowing, get help"
+   "title": "Pertussis",
+   "kind": "sign"
+  },
+  {
+   "title": "Meningococcal disease",
+   "kind": "danger"
+  },
+  {
+   "title": "Diphtheria",
+   "kind": "cause"
+  },
+  {
+   "title": "Tetanus",
+   "kind": "med"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Clue",
+   "cells": [
+    "Coughing fits, then a whoop; infants may just stop breathing",
+    "Fever with spots that do not blanch",
+    "Gray membrane in the throat",
+    "Locked jaw; painful spasms from noise or touch"
    ]
   },
   {
-   "title": "Brain and blood infections",
-   "link": "can spread to",
-   "kind": "concept",
-   "points": [
-    "Fever with spots that do not blanch is an emergency",
-    "Spots merging, low BP, oozing: shock and clotting failure",
-    "Infant meningitis: bulging fontanel, poor feeding, irritable",
-    "No spleen or sickle cell: any fever is urgent"
+   "label": "Can kill by",
+   "cells": [
+    "Apnea in young infants",
+    "Shock and clotting failure within hours",
+    "Blocked airway; heart damage",
+    "Spasms that stop breathing"
    ]
   },
   {
-   "title": "Toxin and nerve diseases",
-   "link": "can paralyze through",
-   "kind": "concept",
-   "points": [
-    "Tetanus: locked jaw, painful spasms; dark, quiet room",
-    "Polio: short phrases and weak cough mean failing breathing",
-    "The child is awake: explain and calm",
-    "Having tetanus gives no immunity; vaccinate"
+   "label": "Do first",
+   "cells": [
+    "Monitor nonstop; stay during fits; suction and oxygen ready",
+    "Isolate, get cultures and antibiotic fast, treat shock",
+    "Airway gear ready; antitoxin early; never scrape the membrane",
+    "Guard the airway; dark, quiet room; tetanus immune globulin"
    ]
   },
   {
-   "title": "Precautions and end points",
-   "link": "is contained by",
-   "kind": "action",
-   "points": [
-    "Meningococcal and Hib: droplet, 24 hours of antibiotics",
-    "Pertussis: droplet, 5 days of antibiotics",
-    "Rotavirus: contact, soap and water, bleach",
-    "Start on suspicion; do not wait for cultures"
+   "label": "Precautions",
+   "cells": [
+    "Droplet: 5 days of antibiotics",
+    "Droplet: 24 hours of antibiotics",
+    "Droplet until 2 negative cultures",
+    "Standard; it does not spread between people"
    ]
   },
   {
-   "title": "Treat and protect contacts",
-   "link": "is treated with",
-   "kind": "med",
-   "points": [
-    "Meningococcal contacts: antibiotic, ideally within 24 hours",
-    "Dirty wound: booster if 5 or more years",
-    "Under 3 doses plus dirty wound: immune globulin too",
-    "Rotavirus: 5 mL oral rehydration every 1 to 2 minutes"
-   ]
-  },
-  {
-   "title": "Vaccines and family talks",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Tdap every pregnancy at 27 to 36 weeks",
-    "Flu yearly from 6 months; no aspirin",
-    "Hesitant family: ask, listen, recommend clearly",
-    "Poor access: rides, evening clinics, free vaccines"
+   "label": "Protect others",
+   "cells": [
+    "Antibiotics for close contacts; Tdap in every pregnancy",
+    "Antibiotics for close contacts, ideally within 24 hours",
+    "Check, treat, and vaccinate close contacts",
+    "Dirty wound: booster if last dose 5 or more years ago"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Isolate on suspicion; report to the health department",
+  "Having the disease does not replace the vaccine",
+  "Vaccine doubts: ask, listen, then recommend clearly"
+ ],
+ "tell": "Whoop or blue spells: pertussis. Spots that do not fade: meningococcal. Gray throat: diphtheria. Locked jaw: tetanus.",
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Pertussis spreads most when it looks like a cold"
+   "see": "Drooling, muffled voice, sitting in a tripod",
+   "do": "Suspect epiglottitis; nothing in the mouth; call"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Give antibiotics fast, then treat close contacts"
+   "see": "Child with watery rotavirus diarrhea",
+   "do": "Small sips of rehydration drink; soap and water"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "Vaccine doses decide whether immune globulin is needed"
+   "see": "Child with flu and fever",
+   "do": "No aspirin; start antivirals early if high risk"
   }
  ],
- "nclex": "A changing airway or spots that do not blanch with poor perfusion come first. Isolate on suspicion, then culture and treat."
+ "nclex": "A failing airway, or spots that do not blanch with poor perfusion, comes before every stable child.",
+ "hook": "Precautions end at “1 day, 5 days, 2 cultures”: meningococcal, pertussis, diphtheria. Tetanus boosters: “Dirty 5, clean 10.”"
 }

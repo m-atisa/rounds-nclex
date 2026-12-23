@@ -1,90 +1,54 @@
 {
- "center": "Advocacy actions and informed consent",
- "note": "Assess first. If any part of consent is missing, stop and tell the provider.",
- "branches": [
+ "layout": "decide",
+ "center": "Is this consent valid?",
+ "note": "Consent needs capacity, information, and free choice. If one is missing, nobody signs yet.",
+ "start": "A client is about to sign consent for a procedure. Ask:",
+ "checks": [
   {
-   "title": "Three parts of consent",
-   "link": "is valid with",
-   "kind": "concept",
-   "points": [
-    "Capacity: able to decide right now",
-    "Informed: knows risks, benefits, and options",
-    "Free choice: no pressure",
-    "Client may withdraw at any time"
-   ]
+   "ask": "Is it a life-threatening emergency with no one able to consent?",
+   "yes": "Treatment goes ahead; consent is implied.",
+   "why": "Waiting could cost the client’s life."
   },
   {
-   "title": "Who does what",
-   "link": "is divided by",
-   "kind": "concept",
-   "points": [
-    "Provider explains and obtains consent",
-    "Nurse checks understanding and witnesses",
-    "Trained interpreter, never family or a child",
-    "Agent or guardian signs when capacity is lost"
-   ]
+   "ask": "Is the client drowsy, confused, or just given an opioid?",
+   "yes": "Stop; tell the provider.",
+   "why": "No capacity right now means no valid consent."
   },
   {
-   "title": "Assess first",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "What does the client understand and want?",
-    "Reading level, support, coping",
-    "Is the history reliable?",
-    "Ask what makes the plan hard"
-   ]
+   "ask": "Is the client unsure what will be done, or the risks?",
+   "yes": "Stop; the provider must explain again.",
+   "why": "The nurse checks understanding but does not explain the surgery."
   },
   {
-   "title": "Stop and tell the provider",
-   "link": "acts by",
-   "kind": "danger",
-   "points": [
-    "Drowsy after an opioid or sedative",
-    "Cannot describe the procedure",
-    "Feels pushed, or changes their mind",
-    "No legal decision-maker: add social services"
-   ]
+   "ask": "Does the client feel pushed, or want to change their mind?",
+   "yes": "Stop; support the choice; tell the provider.",
+   "why": "Consent must be free and can be withdrawn at any time."
   },
   {
-   "title": "Build the client’s skills",
-   "link": "acts by",
-   "kind": "teach",
-   "points": [
-    "Plain language in small steps",
-    "Teach-back shows what the client learned",
-    "Apps, texts, and telehealth visits",
-    "Safe support, such as a hospital-run group"
-   ]
-  },
-  {
-   "title": "Protect vulnerable clients",
-   "link": "acts by",
-   "kind": "action",
-   "points": [
-    "Psychiatric clients may refuse medicine",
-    "Restraint and seclusion: emergencies only",
-    "Abuse of rights: protection and advocacy agency",
-    "Family support and education: NAMI"
-   ]
+   "ask": "Does the client need another language or sign language?",
+   "yes": "Get a qualified medical interpreter first.",
+   "why": "Never family, and never a child."
   }
  ],
- "links": [
+ "otherwise": "Witness and document. No capacity: the guardian or health care agent signs. No one named: tell the provider and social services.",
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "What you find may mean consent must wait"
+   "see": "Client with a mental illness refuses a pill",
+   "do": "Respect it; explore why; never hide it"
   },
   {
-   "from": 0,
-   "to": 1,
-   "label": "Each part has a person responsible for it"
+   "see": "Seclusion used because a client cursed",
+   "do": "Rights violation: stop it and report"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Skills help clients speak up for their rights"
+   "see": "Client has a DNR order and new pain",
+   "do": "Treat it; DNR means only no CPR"
+  },
+  {
+   "see": "Family asks the nurse to be surrogate",
+   "do": "Decline; the nurse is never the surrogate"
   }
  ],
- "nclex": "Do not explain the surgery for the surgeon. Do not witness an unsure client. True emergency with no decision-maker: consent is implied."
+ "nclex": "Do not explain the surgery for the surgeon. Do not witness for an unsure client. Stop and tell the provider.",
+ "hook": "CIV: Capacity, Informed, Voluntary. A living will states wishes. A health care power of attorney names a person."
 }

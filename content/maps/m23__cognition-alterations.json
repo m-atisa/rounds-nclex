@@ -1,90 +1,95 @@
 {
- "center": "Cognitive changes across the lifespan",
- "note": "Sort by onset and course. New and sudden always comes first.",
- "branches": [
+ "layout": "compare",
+ "center": "Delirium, dementia, or depression?",
+ "note": "How fast it started tells you the most. More than one can happen together.",
+ "columns": [
   {
-   "title": "Sort by time course",
-   "link": "is sorted by",
-   "kind": "concept",
-   "points": [
-    "Delirium: hours to days, attention fluctuates",
-    "Dementia: gradual, permanent",
-    "Depression: gradual, oriented, “I don’t know”",
-    "More than one can happen together"
+   "title": "Delirium",
+   "kind": "danger"
+  },
+  {
+   "title": "Dementia",
+   "kind": "concept"
+  },
+  {
+   "title": "Depression",
+   "kind": "sign"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Starts",
+   "cells": [
+    "Suddenly, over hours to days",
+    "Slowly, over months to years",
+    "Gradually; time varies"
    ]
   },
   {
-   "title": "Developmental causes",
-   "link": "may begin with",
-   "kind": "cause",
-   "points": [
-    "Learning disability: normal intelligence",
-    "Intellectual disability: IQ 70–75 or lower, daily limits",
-    "Down syndrome: extra chromosome 21",
-    "FASD: alcohol in pregnancy, preventable"
+   "label": "Attention",
+   "cells": [
+    "Poor; comes and goes all day",
+    "Normal until late",
+    "Somewhat decreased"
    ]
   },
   {
-   "title": "What is normal?",
-   "link": "is compared with",
-   "kind": "test",
-   "points": [
-    "Older adult: mild slow word recall",
-    "Not normal: lost on known routes, unpaid bills",
-    "Teen: private talk, ask about self-harm",
-    "Child: illness or dehydration can confuse"
+   "label": "Orientation",
+   "cells": [
+    "Changes through the day",
+    "Lost little by little",
+    "Usually intact"
    ]
   },
   {
-   "title": "Dementia care",
-   "link": "is supported by",
-   "kind": "action",
-   "points": [
-    "Meet the feeling, then redirect",
-    "Routine, simple words, real choices",
-    "Confabulation is not lying",
-    "Check caregiver stress; offer respite"
+   "label": "What you hear",
+   "cells": [
+    "Rambling; drifts off mid-sentence",
+    "Fills gaps with made-up details, not lying",
+    "“I don’t know”; low energy"
    ]
   },
   {
-   "title": "Psychosis safety",
-   "link": "can include",
-   "kind": "danger",
-   "points": [
-    "Command voices: ask about intent first",
-    "Do not argue or agree",
-    "Hospital onset: check drugs, oxygen, last drink",
-    "Steroids can cause it; report"
+   "label": "Can it reverse?",
+   "cells": [
+    "Often, if the cause is treated",
+    "Rarely; plan for support",
+    "Usually, with treatment"
    ]
   },
   {
-   "title": "Prevention",
-   "link": "is lowered by",
-   "kind": "teach",
-   "points": [
-    "Universal: everyone",
-    "Selective: high-risk groups",
-    "Indicated: early signs already present",
-    "No alcohol in pregnancy; helmets, car seats, vaccines"
+   "label": "Nurse does first",
+   "cells": [
+    "Check oxygen, vital signs, glucose, medicines",
+    "Meet the feeling, then redirect; keep routine",
+    "Ask about mood and suicide directly"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Sudden change in dementia is delirium until proven otherwise",
+  "Slow word recall can be normal; getting lost on known routes is not",
+  "Vascular dementia drops in steps; Alzheimer disease slides slowly"
+ ],
+ "tell": "Ask the family: “When were they last themselves?” Hours or days means delirium. Months or years means dementia.",
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "sudden change in dementia means check for delirium"
+   "see": "Voices tell the client to hurt someone",
+   "do": "Ask about intent first; start safety steps"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "delirium can cause hallucinations"
+   "see": "Shaking, sweating, fast pulse after last drink",
+   "do": "Suspect alcohol withdrawal; notify the provider"
   },
   {
-   "from": 5,
-   "to": 1,
-   "label": "some childhood causes can be prevented"
+   "see": "Client with dementia asks for a dead spouse",
+   "do": "“You miss him.” Then redirect; do not argue"
+  },
+  {
+   "see": "Worn-out caregiver",
+   "do": "Ask about stress; offer respite care"
   }
  ],
- "nclex": "When every client has a thinking problem, see the one that is new, sudden, or has abnormal vital signs."
+ "nclex": "When every client has a thinking problem, see the one that is new, sudden, or has abnormal vital signs.",
+ "hook": "Delirium: a sudden storm. Dementia: a slow sunset. Depression: a heavy fog that can lift."
 }

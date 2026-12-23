@@ -1,90 +1,124 @@
 {
- "center": "Culture: ask, do not assume",
- "note": "Culture is learned, shared, and passed on. It shapes health choices, but each person holds it differently.",
- "branches": [
+ "layout": "tree",
+ "center": "Culture words that matter",
+ "note": "Culture is learned and shared, and it changes. Group facts start a question. They never end one.",
+ "groups": [
   {
-   "title": "What culture is",
-   "link": "is made of",
+   "title": "How culture is passed on",
    "kind": "concept",
-   "points": [
-    "Learned from others, not inborn",
-    "Values and beliefs are hidden under behavior",
-    "Always changing as people adapt",
-    "People belong to many groups at once"
+   "link": "learned",
+   "children": [
+    {
+     "title": "Enculturation",
+     "points": [
+      "A child learns the family’s own culture"
+     ]
+    },
+    {
+     "title": "Acculturation",
+     "points": [
+      "Adds the new culture, keeps the old one"
+     ]
+    },
+    {
+     "title": "Assimilation",
+     "points": [
+      "Lets most of the old culture go"
+     ]
+    }
    ]
   },
   {
-   "title": "How it passes and changes",
-   "link": "changes through",
-   "kind": "concept",
-   "points": [
-    "Enculturation: adults teach children",
-    "Acculturation: adopts the new, keeps heritage",
-    "Assimilation: lets go of old customs",
-    "Culture shock: can happen in a hospital too"
-   ]
-  },
-  {
-   "title": "Assess the client",
-   "link": "starts with",
-   "kind": "test",
-   "points": [
-    "Ask: what do you think caused this?",
-    "Ask: who should help you decide?",
-    "Race and ethnicity: the client tells you",
-    "Views: biomedical, natural balance, or spiritual"
-   ]
-  },
-  {
-   "title": "Fit care to beliefs",
-   "link": "is respected by",
+   "title": "How clients explain illness",
    "kind": "action",
-   "points": [
-    "Safe or harmless: keep it",
-    "Can be adjusted: change the plan to fit",
-    "Harmful: explain the risk, agree on something safer",
-    "Herb or tea: learn ingredients, ask the pharmacist"
+   "link": "believed",
+   "children": [
+    {
+     "title": "Biomedical",
+     "points": [
+      "Germs, genes, or injury: drugs and surgery"
+     ]
+    },
+    {
+     "title": "Natural balance",
+     "points": [
+      "Hot and cold, or energy: diet and herbs",
+      "Check herbs with the pharmacist"
+     ]
+    },
+    {
+     "title": "Spiritual",
+     "points": [
+      "Faith, spirits, evil eye: prayer or healer",
+      "Keep safe rituals and amulets"
+     ]
+    }
    ]
   },
   {
-   "title": "Barriers to care",
-   "link": "is harmed by",
+   "title": "What blocks good care",
    "kind": "danger",
-   "points": [
-    "Stereotype: a fixed idea about everyone in a group",
-    "Ethnocentrism: my way is the best way",
-    "Imposition: pushing my way on the client",
-    "Hidden bias: can lead to undertreated pain"
+   "link": "avoid",
+   "children": [
+    {
+     "title": "Stereotype",
+     "points": [
+      "“They all…” said as a fact"
+     ]
+    },
+    {
+     "title": "Ethnocentrism",
+     "points": [
+      "“Our way is the normal way”"
+     ]
+    },
+    {
+     "title": "Cultural imposition",
+     "points": [
+      "Making the client follow your way"
+     ]
+    }
    ]
   },
   {
-   "title": "Teach and protect",
-   "link": "is supported by",
+   "title": "What opens the door",
    "kind": "teach",
-   "points": [
-    "Use a qualified interpreter, never a child",
-    "Teach the relative who cooks or gives care",
-    "Newcomer who is hopeless: ask about suicide",
-    "Capable client chooses who decides; document it"
+   "link": "do this",
+   "children": [
+    {
+     "title": "Ask the client",
+     "points": [
+      "“What do you think caused this?”",
+      "“Who should help you decide?”"
+     ]
+    },
+    {
+     "title": "Race and ethnicity",
+     "points": [
+      "Client tells you; never chart from looks"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "You must know the belief before you can plan"
+   "see": "Client wears a harmless healing amulet",
+   "do": "Leave it on, or move it with permission"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Asking is the cure for assuming"
+   "see": "Daughter answers for a capable client",
+   "do": "Ask the client who should decide; document it"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Moving to a new culture can harm mood and sleep"
+   "see": "Child offers to interpret",
+   "do": "Get a qualified interpreter"
+  },
+  {
+   "see": "Client drinks an herbal tea daily",
+   "do": "Learn the ingredients; check for drug interactions"
   }
  ],
- "nclex": "The best first answer usually explores the client's own belief. Reject answers that correct, assume, or reassure."
+ "nclex": "The best first answer explores the client’s own belief. Reject answers that correct, assume, or reassure.",
+ "hook": "Enculturation: raised in it. Acculturation: adds to it. Assimilation: absorbed by it."
 }

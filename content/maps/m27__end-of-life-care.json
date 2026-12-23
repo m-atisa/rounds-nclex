@@ -1,89 +1,119 @@
 {
- "center": "End-of-life care",
- "note": "When cure is no longer the goal, comfort, dignity, and the client’s wishes guide every step.",
- "branches": [
+ "layout": "tree",
+ "center": "Comfort at the end of life",
+ "note": "The goal is comfort. Follow the client’s wishes and prepare the family.",
+ "groups": [
   {
-   "title": "Palliative or hospice",
-   "link": "is delivered through",
-   "kind": "concept",
-   "points": [
-    "Palliative: any stage, alongside treatment",
-    "Hospice: likely 6 months or less, comfort focus",
-    "A client can leave hospice and return",
-    "Children on Medicaid can get both"
-   ]
-  },
-  {
-   "title": "Expected changes",
-   "link": "brings",
-   "kind": "sign",
-   "points": [
-    "Cool, blotchy hands, feet, and knees",
-    "Breathing with pauses; gurgling sounds",
-    "Low intake, dark urine, falling blood pressure",
-    "Hearing may last, so keep talking"
-   ]
-  },
-  {
-   "title": "Ease symptoms",
-   "link": "puts first",
+   "title": "Breathing",
    "kind": "action",
-   "points": [
-    "Morphine for pain and air hunger",
-    "Scheduled dose, breakthrough dose, and laxative",
-    "Gurgling: turn to side, no deep suction",
-    "Dry mouth: mouth care, not IV fluids"
+   "link": "ease it",
+   "children": [
+    {
+     "title": "Short of breath",
+     "points": [
+      "Raise the head; opioid as ordered"
+     ]
+    },
+    {
+     "title": "Noisy, wet breathing",
+     "points": [
+      "Turn to the side; no deep suction"
+     ]
+    },
+    {
+     "title": "Pauses in breathing",
+     "points": [
+      "Expected near death; explain to family"
+     ]
+    }
    ]
   },
   {
-   "title": "Restless client",
-   "link": "must check for",
-   "kind": "danger",
-   "points": [
-    "Look for pain, full bladder, constipation, low oxygen",
-    "Medicine if still unsafe after checking",
-    "Avoid wrist restraints"
+   "title": "Pain",
+   "kind": "med",
+   "link": "prevent it",
+   "children": [
+    {
+     "title": "Constant pain",
+     "points": [
+      "Scheduled opioid, plus a laxative",
+      "Hard to wake: assess breathing"
+     ]
+    }
    ]
   },
   {
-   "title": "Wishes and the law",
-   "link": "must follow",
-   "kind": "danger",
-   "points": [
-    "No DNR order means start CPR",
-    "DNR means no CPR, not no care",
-    "Stopping refused treatment is allowed",
-    "Never give a lethal dose"
-   ]
-  },
-  {
-   "title": "Family and after death",
-   "link": "ends with",
+   "title": "Food and fluids",
    "kind": "teach",
-   "points": [
-    "Encourage goodbyes; include teens in talks",
-    "Give private time and honor customs",
-    "Injury death: leave tubes, call medical examiner",
-    "Body flat, pillow under head, eyes closed"
+   "link": "do not force",
+   "children": [
+    {
+     "title": "Not eating",
+     "points": [
+      "Normal part of dying"
+     ]
+    },
+    {
+     "title": "Dry mouth",
+     "points": [
+      "Swab and lip balm; no lemon-glycerin"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Type of care",
+   "kind": "concept",
+   "link": "ask the goal",
+   "children": [
+    {
+     "title": "Palliative",
+     "points": [
+      "Any stage; cure can continue"
+     ]
+    },
+    {
+     "title": "Hospice",
+     "points": [
+      "About 6 months or less; comfort focus"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Client’s choices",
+   "kind": "danger",
+   "link": "know them",
+   "children": [
+    {
+     "title": "No DNR order",
+     "points": [
+      "Start CPR"
+     ]
+    },
+    {
+     "title": "Refuses treatment",
+     "points": [
+      "Legal; allow natural death"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 3,
-   "label": "Restlessness can be a problem you can fix"
+   "see": "Cool, blotchy hands and feet",
+   "do": "Light blanket, no heating pad; tell family it is expected"
   },
   {
-   "from": 4,
-   "to": 2,
-   "label": "Comfort care goes on with a DNR"
+   "see": "“Am I dying?”",
+   "do": "Ask what they understand; answer honestly"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Knowing what is normal lowers fear"
+   "see": "Family wants a feeding tube near death",
+   "do": "Explain it rarely adds comfort; teach mouth care"
   }
  ],
- "nclex": "Relieve suffering, look for a fixable cause, honor the client’s wishes, and tell the family the truth."
+ "nclex": "Treat distress first, then teach. Asleep but easy to wake still gets the scheduled pain dose.",
+ "hook": "Palliative: any time. Hospice: last months. Both: comfort."
 }

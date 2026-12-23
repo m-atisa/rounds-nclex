@@ -1,86 +1,45 @@
 {
- "center": "Prioritizing care",
- "note": "Rank by how soon a delay would harm the client, not by ease or personality.",
- "branches": [
+ "layout": "decide",
+ "center": "Who do I see first?",
+ "note": "Ask the same questions in the same order for every client and every option.",
+ "start": "You have several clients or several actions. Ask in this order:",
+ "checks": [
   {
-   "title": "Look before you rank",
-   "link": "starts with",
-   "kind": "action",
-   "points": [
-    "After report, make a quick safety round of everyone.",
-    "Check breathing, lines, alarms, call lights, and fall risks.",
-    "Learn timed tasks, staff, supplies, and client wishes."
-   ]
+   "ask": "Is airway, breathing, or circulation failing right now?",
+   "yes": "Go to this client first and act.",
+   "why": "Minutes matter. Airway comes before breathing, then circulation."
   },
   {
-   "title": "Rank by urgency",
-   "link": "is ranked by",
-   "kind": "concept",
-   "points": [
-    "High: threat to life, airway, breathing, or circulation.",
-    "Medium: harmful but not life threatening.",
-    "Low: minor and easy to fix.",
-    "New or falling values beat stable, long-standing ones."
-   ]
+   "ask": "Is this new, sudden, or getting worse?",
+   "yes": "See next; assess, then report.",
+   "why": "Unstable and unexpected beats stable and expected."
   },
   {
-   "title": "Rank your tasks",
-   "link": "sorts tasks into",
-   "kind": "action",
-   "points": [
-    "Must do: first sepsis antibiotic, new confusion, mealtime insulin.",
-    "Should do: routine dressing, daily weight.",
-    "Nice to do: hair care, tidying. Often delegate."
-   ]
+   "ask": "Could someone be harmed soon: fall, suicide, bleeding, wrong drug?",
+   "yes": "Make it safe, then assess further.",
+   "why": "Safety comes right after physical survival needs."
   },
   {
-   "title": "Emergency triage",
-   "link": "uses",
-   "kind": "test",
-   "points": [
-    "Emergent: levels 1–2, life threatening or high risk.",
-    "Urgent: level 3, stable but needs two or more resources.",
-    "Nonurgent: levels 4–5, one resource or none."
-   ]
-  },
-  {
-   "title": "Real-world limits",
-   "link": "must weigh",
-   "kind": "teach",
-   "points": [
-    "Fairness: need sets the order, not likability.",
-    "Short staff or supplies: tell the manager.",
-    "Delegate within scope, then check the result.",
-    "Take your breaks. Plan around client routines."
-   ]
-  },
-  {
-   "title": "Traps that harm",
-   "link": "goes wrong with",
-   "kind": "danger",
-   "points": [
-    "Doing the easiest task first.",
-    "Trusting report without looking yourself.",
-    "Skipping rechecks after a change or a treatment."
-   ]
+   "ask": "Is a treatment or medicine time-critical?",
+   "yes": "Do it on time.",
+   "why": "Late insulin, antibiotics, or Parkinson drugs cause harm."
   }
  ],
- "links": [
+ "otherwise": "Stable and expected can wait: routine teaching, chronic problems, comfort requests. Delegate what is safe to delegate.",
+ "cues": [
   {
-   "from": 0,
-   "to": 5,
-   "label": "Your own quick look prevents old-data errors"
+   "see": "Expected finding for the diagnosis",
+   "do": "Lower priority; keep watching"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "Urgent clients turn into must-do tasks"
+   "see": "Restless or newly confused client",
+   "do": "Check oxygen first"
   },
   {
-   "from": 4,
-   "to": 1,
-   "label": "Life threats come before emotional needs"
+   "see": "Two unstable clients at once",
+   "do": "Take one; send help to the other"
   }
  ],
- "nclex": "Ask three questions: Is it airway, breathing, or circulation? Is it new? Who is harmed soonest by waiting?"
+ "nclex": "Acute beats chronic, unstable beats stable, actual beats potential, and ABCs beat all of them.",
+ "hook": "“Is it killing them, changing on them, or able to hurt them?”"
 }

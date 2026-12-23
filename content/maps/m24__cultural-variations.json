@@ -1,90 +1,104 @@
 {
- "center": "Cultural variations in care",
- "note": "A cultural pattern is a clue to ask about. It is never a rule about one person.",
+ "layout": "hub",
+ "center": "Cultural differences at the bedside",
+ "note": "A pattern is a clue to ask about, never a rule about the person.",
  "branches": [
   {
    "title": "Communication",
-   "link": "begins with",
+   "link": "shows up in",
    "kind": "concept",
    "points": [
     "Looking down or silence may show respect",
     "A nod may mean “I hear you,” not “yes”",
-    "Check with teach-back or a return demonstration",
-    "New confusion or slurred speech is never cultural"
+    "Check with teach-back"
    ]
   },
   {
    "title": "Space and time",
-   "link": "is shaped by",
-   "kind": "concept",
+   "link": "shapes",
+   "kind": "action",
    "points": [
-    "Explain and ask before you touch",
-    "Same-gender caregiver when possible",
-    "Late? Ask why, then plan together",
-    "Tie medicine times to daily events"
-   ]
-  },
-  {
-   "title": "Skin and oxygen checks",
-   "link": "are checked by",
-   "kind": "test",
-   "points": [
-    "Dark skin: look at mouth, eyelid lining, nail beds, palms",
-    "Feel for warmth, swelling, and firmness",
-    "Pulse oximeter may read falsely high",
-    "Hard palate shows yellow color best"
+    "Intimate space is 0 to 18 inches: explain, then ask",
+    "Offer a same-gender caregiver when possible",
+    "Late client: ask why; tie medicines to daily events"
    ]
   },
   {
    "title": "Who controls health",
-   "link": "is matched by",
+   "link": "depends on",
+   "kind": "cause",
+   "points": [
+    "“I control it”: give goals, logs, and choices",
+    "“God or fate decides”: link faith with treatment",
+    "A belief is not refusal or noncompliance"
+   ]
+  },
+  {
+   "title": "Food and faith",
+   "link": "includes",
    "kind": "teach",
    "points": [
-    "“I control it”: give logs, goals, choices",
-    "“God or fate”: link faith with treatment",
-    "“The doctor decides”: involve the trusted person",
-    "A belief is not noncompliance"
+    "Ask about diet laws, fasting, washing, and hair",
+    "Fasting with diabetes: plan dose times with the provider",
+    "Heparin comes from pigs: tell the client honestly"
    ]
   },
   {
-   "title": "Food, faith, family",
-   "link": "is honored by",
-   "kind": "action",
+   "title": "Dark skin assessment",
+   "link": "changes",
+   "kind": "test",
    "points": [
-    "Ask about diet laws, fasting, and washing",
-    "Heparin and enoxaparin come from pigs: be honest",
-    "Shaky while fasting: check glucose first",
-    "Family may speak; confirm the legal decision-maker"
+    "Pale or blue looks ashen: check mouth, eyelids, nail beds",
+    "Jaundice: check the hard palate and sclera",
+    "Inflammation: feel for warmth and firmness"
    ]
   },
   {
-   "title": "Genes and drug safety",
-   "link": "can cause",
+   "title": "Genes and drugs",
+   "link": "can alter",
    "kind": "danger",
    "points": [
-    "Carbamazepine: check the gene test; report any rash",
-    "Warfarin: may need less; watch bleeding",
-    "Codeine: too sleepy, slow breathing: help first",
-    "ACE inhibitor: lip or tongue swelling, call 911"
+    "Carbamazepine: gene test for at-risk ancestry; report any rash",
+    "Warfarin: some clients need less; watch bleeding",
+    "Codeine: some clients get too sleepy; check breathing"
    ]
   }
  ],
  "links": [
   {
    "from": 0,
+   "to": 1,
+   "label": "pulling away from touch is a message, so ask"
+  },
+  {
+   "from": 2,
    "to": 3,
-   "label": "Ask what the client believes before you teach"
+   "label": "faith can support the plan if you include it"
   },
   {
    "from": 4,
    "to": 5,
-   "label": "Diet, fasting, and genes all change medicine safety"
-  },
-  {
-   "from": 2,
-   "to": 5,
-   "label": "Trust the client's signs over one number"
+   "label": "a drug rash is easier to miss on dark skin"
   }
  ],
- "nclex": "Safety comes before culture questions. Once the client is stable, ask the person, not the group."
+ "cues": [
+  {
+   "see": "Oxygen reads 96%, dark skin, labored breathing",
+   "do": "Trust the client; assess and escalate"
+  },
+  {
+   "see": "Swollen lips or tongue on an ACE inhibitor",
+   "do": "Emergency: airway first; stop the drug"
+  },
+  {
+   "see": "Client nods but says little",
+   "do": "Ask the client to show or explain it"
+  },
+  {
+   "see": "Client refuses cold water after birth",
+   "do": "Offer warm fluids"
+  }
+ ],
+ "nclex": "Safety comes before culture questions. Once the client is stable, ask the person, not the group.",
+ "hook": "Change the form, not the goal: warm fluids still hydrate, and a helped walk still prevents clots."
 }

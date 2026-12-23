@@ -1,88 +1,57 @@
 {
- "center": "Wound types and first aid",
- "note": "Four questions about any wound predict its infection risk, its healing, and your first action.",
- "branches": [
+ "layout": "ladder",
+ "center": "How dirty is the wound?",
+ "note": "The more germs in a wound, the higher the risk of infection.",
+ "axis": "Infection risk rises",
+ "levels": [
   {
-   "title": "Name the wound",
-   "link": "is described by",
-   "kind": "concept",
-   "points": [
-    "Intentional: made for therapy; unintentional: accident",
-    "Open: skin broken; closed: skin intact, such as a bruise",
-    "Always note size, place, drainage, and pain"
-   ]
+   "title": "Class 1: Clean",
+   "signs": [
+    "Planned surgery; sterile field kept",
+    "No gut, urinary, or airway tract entered",
+    "Example: hernia repair"
+   ],
+   "do": "Keep the dressing clean; teach the signs of infection"
   },
   {
-   "title": "How dirty is it?",
-   "link": "is classed by germs",
-   "kind": "cause",
-   "points": [
-    "Clean: no gut, urinary, genital, or airway tract entered",
-    "Clean-contaminated: controlled entry, no spill",
-    "Contaminated: fresh accident, spill, or sterile break",
-    "Dirty or infected: pus or dead tissue; highest risk"
-   ]
+   "title": "Class 2: Clean-contaminated",
+   "signs": [
+    "Gut, urinary, or airway tract entered under control",
+    "Example: planned gallbladder or colon surgery"
+   ],
+   "do": "Watch temperature and wound at each dressing change"
   },
   {
-   "title": "How deep is it?",
-   "link": "heals according to depth",
-   "kind": "concept",
-   "points": [
-    "Partial-thickness: into the dermis; same skin regrows, little scar",
-    "Full-thickness: all layers lost; fills with scar",
-    "Deeper means slower healing and more infection"
-   ]
+   "title": "Class 3: Contaminated",
+   "signs": [
+    "Fresh accident wound, or gut contents spill",
+    "Example: dog bite 2 hours old"
+   ],
+   "do": "Rinse out dirt with saline; ask about tetanus shots"
   },
   {
-   "title": "Fresh bleeding wound",
-   "link": "first needs",
-   "kind": "action",
-   "points": [
-    "Gloves, firm direct pressure, then raise the part",
-    "Soaked gauze: add more on top, never remove",
-    "Bleeding stopped: rinse with saline, cover, wrapped ice",
-    "Heavy limb bleeding despite pressure: tourniquet"
-   ]
-  },
-  {
-   "title": "Watch the healing wound",
-   "link": "is rechecked for",
-   "kind": "sign",
-   "points": [
-    "Thin pink drainage early is expected",
-    "Pain should fade; rising pain is a warning",
-    "Pus, odor, spreading redness, fever: report infection",
-    "Culture first, then the antibiotic promptly"
-   ]
-  },
-  {
-   "title": "Shock and hidden bleeding",
-   "link": "can lead to",
-   "kind": "danger",
-   "points": [
-    "Fast weak pulse, cool clammy skin, low pressure, restless",
-    "Lay flat, keep pressure on, call for help",
-    "Bruise tense, hard, growing on a blood thinner",
-    "Improving: pulse down, pressure and urine up, calmer"
-   ]
+   "title": "Class 4: Dirty or infected",
+   "signs": [
+    "Pus, dead tissue, or infection already there",
+    "Example: burst appendix with pus"
+   ],
+   "do": "Culture as ordered before antibiotics; watch for sepsis"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 4,
-   "label": "More germs at the start means more infection later"
+   "see": "Wound bleeding fast",
+   "do": "Gloves, press firmly, then raise the limb"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Uncontrolled bleeding leads to shock"
+   "see": "Blood soaks through the gauze",
+   "do": "Add more on top; never lift the first layer"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Full-thickness wounds need the closest watch"
+   "see": "Fast pulse, cool clammy skin, restless",
+   "do": "Treat as shock; call for help"
   }
  ],
- "nclex": "Stop the bleeding before you clean, cover, or assess the wound further. Blood loss kills in minutes; infection takes hours to days."
+ "nclex": "Stop the bleeding before you clean the wound or ask about tetanus. Watch for shock the whole time.",
+ "hook": "Clean, controlled entry, contaminated, crawling with germs: risk climbs with each C."
 }

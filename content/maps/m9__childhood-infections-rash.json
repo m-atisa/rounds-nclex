@@ -1,90 +1,103 @@
 {
- "center": "Childhood rash and gland illnesses",
- "note": "Contagious illnesses told apart by their rash, how they spread, and who they can harm.",
- "branches": [
+ "layout": "tree",
+ "center": "Childhood rashes by precaution",
+ "note": "Sort by how it spreads. That tells you the room, who to protect, and when the child can return.",
+ "groups": [
   {
-   "title": "Measles",
-   "link": "includes",
-   "kind": "concept",
-   "points": [
-    "Cough, runny nose, red eyes, high fever, then face-down rash",
-    "White spots inside cheeks come before the rash",
-    "Airborne room and N95 until 4 days after rash",
-    "Fast breathing or crackles: pneumonia, act now"
-   ]
-  },
-  {
-   "title": "Rubella and mumps",
-   "link": "includes",
-   "kind": "concept",
-   "points": [
-    "Rubella: mild pink rash, nodes behind ears; home 7 days",
-    "Rubella harms a fetus: deafness, cataracts, heart defects",
-    "Mumps: swollen cheeks and jaw; home 5 days",
-    "Stiff neck or one painful testis: report"
-   ]
-  },
-  {
-   "title": "Fifth disease and roseola",
-   "link": "includes",
-   "kind": "concept",
-   "points": [
-    "Fifth: slapped cheeks, then lacy rash; school is fine",
-    "Danger in pregnancy and sickle cell disease",
-    "Roseola: high fever ends, then pink trunk rash",
-    "Seizure: turn on side, clear area, time it"
-   ]
-  },
-  {
-   "title": "Strep and mono",
-   "link": "includes",
-   "kind": "concept",
-   "points": [
-    "Scarlet fever: sandpaper rash, strawberry tongue",
-    "Droplet precautions until 24 hours of antibiotics; finish them all",
-    "Mono: no contact sports for 3 to 4 weeks",
-    "Sudden left upper belly or shoulder pain: ruptured spleen"
-   ]
-  },
-  {
-   "title": "After a measles exposure",
-   "link": "is limited by",
-   "kind": "action",
-   "points": [
-    "MMR within 72 hours if healthy and 12 months or older",
-    "Immune globulin within 6 days: pregnant, very young, or weak immunity",
-    "Non-immune staff: off work day 5 through day 21",
-    "Watch for symptoms for 21 days; call before visiting"
-   ]
-  },
-  {
-   "title": "Protect others first",
-   "link": "always requires",
+   "title": "Airborne",
    "kind": "danger",
-   "points": [
-    "Suspect measles: mask and isolate before anything else",
-    "Only immune staff care for measles",
-    "Never MMR in pregnancy; give it after delivery",
-    "No aspirin for fever in children"
+   "link": "N95, closed door",
+   "children": [
+    {
+     "title": "Measles",
+     "points": [
+      "Cough, runny nose, red eyes, white mouth spots",
+      "Rash starts on the face",
+      "Isolate until 4 days after rash starts"
+     ]
+    },
+    {
+     "title": "Chickenpox (add contact)",
+     "points": [
+      "Isolate until every sore is crusted"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Droplet",
+   "kind": "concept",
+   "link": "mask on entry",
+   "children": [
+    {
+     "title": "Rubella",
+     "points": [
+      "Mild pink rash; nodes behind the ears",
+      "Home 7 days after rash; harms a fetus"
+     ]
+    },
+    {
+     "title": "Mumps",
+     "points": [
+      "Swollen jaw; home 5 days after swelling",
+      "Report painful testis or stiff neck"
+     ]
+    },
+    {
+     "title": "Scarlet fever",
+     "points": [
+      "Sandpaper rash, strawberry tongue",
+      "Safe after 24 hours of antibiotics; finish all"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Standard",
+   "kind": "action",
+   "link": "hand hygiene",
+   "children": [
+    {
+     "title": "Fifth disease",
+     "points": [
+      "Slapped cheeks, then lacy rash; school is fine",
+      "Danger: pregnancy, sickle cell disease"
+     ]
+    },
+    {
+     "title": "Roseola",
+     "points": [
+      "High fever ends, then the rash appears",
+      "Watch for febrile seizures"
+     ]
+    },
+    {
+     "title": "Mononucleosis",
+     "points": [
+      "No contact sports for 3 to 4 weeks"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 4,
-   "label": "Contagious 4 days before the rash, so contacts are already exposed"
+   "see": "Unvaccinated child: fever, cough, red eyes, face rash",
+   "do": "Mask and airborne room before anything else"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Rubella is mild for the child but dangerous for a fetus"
+   "see": "Healthy child exposed to measles yesterday",
+   "do": "MMR within 72 hours"
   },
   {
-   "from": 2,
-   "to": 0,
-   "label": "Rash after fever ends is roseola; rash while sickest is measles"
+   "see": "Pregnant and not immune, exposed to measles",
+   "do": "Immune globulin within 6 days; never MMR"
+  },
+  {
+   "see": "Mono with sudden left shoulder pain",
+   "do": "Emergency: suspect a ruptured spleen"
   }
  ],
- "nclex": "For a suspected airborne rash illness, mask and isolate first. Then assess, treat, and report."
+ "nclex": "For a suspected airborne rash, mask and isolate first. Then assess, treat, and report.",
+ "hook": "Isolation clock 4-5-7-24: Measles 4 days, Mumps 5 days, Rubella 7 days, Strep 24 hours of antibiotics."
 }

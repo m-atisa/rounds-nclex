@@ -1,90 +1,87 @@
 {
- "center": "Managing care and delegation",
- "note": "Use people, time, and money so every client gets safe care.",
- "branches": [
+ "layout": "compare",
+ "center": "Who can do this task?",
+ "note": "The RN hands off tasks, never judgment, and still answers for the result.",
+ "columns": [
   {
-   "title": "Managed care plans",
-   "link": "is paid through",
-   "kind": "concept",
-   "points": [
-    "Goals: less cost, less waste, better outcomes",
-    "HMO: primary provider refers; lower cost in network",
-    "PPO: see specialists directly; costs more",
-    "Emergencies: nearest hospital, any plan"
+   "title": "RN",
+   "kind": "action"
+  },
+  {
+   "title": "LPN/LVN",
+   "kind": "concept"
+  },
+  {
+   "title": "Assistive personnel (UAP)",
+   "kind": "med"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Clients",
+   "cells": [
+    "New, unstable, changing, or complex",
+    "Stable, with a predictable outcome",
+    "Stable, for routine tasks only"
    ]
   },
   {
-   "title": "Care models",
-   "link": "is organized by",
-   "kind": "concept",
-   "points": [
-    "Case method: one nurse, one shift",
-    "Primary nursing: one RN plans the whole stay",
-    "Team: RN leads LPNs and UAP",
-    "Functional: split by task; care is broken up"
+   "label": "Assess",
+   "cells": [
+    "First assessment; decides what findings mean",
+    "Collects data; reports changes",
+    "Measures and reports numbers; does not interpret"
    ]
   },
   {
-   "title": "Who does what",
-   "link": "is divided by",
-   "kind": "concept",
-   "points": [
-    "RN: assess, plan, teach, evaluate, unstable clients",
-    "LPN: stable clients, routine treatments, reinforce teaching",
-    "UAP: basic care and routine vital signs",
-    "New or changing client goes back to the RN"
+   "label": "Teach",
+   "cells": [
+    "First teaching and discharge teaching",
+    "Reinforces what the RN taught",
+    "None"
    ]
   },
   {
-   "title": "Five rights of delegation",
-   "link": "is made safe by",
-   "kind": "action",
-   "points": [
-    "Right task and right circumstance",
-    "Right person: trained and checked",
-    "Right directions: what, when, what to report",
-    "Right supervision: follow up and evaluate"
+   "label": "Tasks",
+   "cells": [
+    "Care plan, evaluation, blood, delegation",
+    "Dressings, routine treatments, medicines within state scope",
+    "Bathing, feeding, walking, toileting, routine vital signs, intake and output"
    ]
   },
   {
-   "title": "Handoffs and short staffing",
-   "link": "is protected by",
-   "kind": "teach",
-   "points": [
-    "Written record plus a spoken report",
-    "SBAR: situation, background, assessment, recommendation",
-    "Short staffed: call the supervisor first",
-    "Never give RN-only work to UAP"
-   ]
-  },
-  {
-   "title": "Danger signs",
-   "link": "is threatened by",
-   "kind": "danger",
-   "points": [
-    "New breathing or alertness change: see first",
-    "Coughing while being fed: stop and assess",
-    "Impaired coworker: tell the charge nurse now",
-    "Unsafe request: explain risk, offer a safe option"
+   "label": "Never",
+   "cells": [
+    "Give away judgment",
+    "First assessment, care plan, unstable client",
+    "Medicines, teaching, a client who may choke"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Give clear directions: what, when, and what to report",
+  "Any new or changed finding goes back to the RN",
+  "Handoff needs a written record and a spoken report"
+ ],
+ "tell": "Cross out assess, teach, plan, and evaluate. Then cross out new or unstable clients. What is left can be delegated.",
+ "cues": [
   {
-   "from": 2,
-   "to": 3,
-   "label": "Roles decide what can be delegated"
+   "see": "Client coughs while the UAP feeds them",
+   "do": "Stop feeding; the RN assesses now"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "If the client changes, stop delegating and assess"
+   "see": "Unit is short; told to delegate assessments",
+   "do": "Refuse; call the supervisor"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "Every model depends on a clear handoff"
+   "see": "One RN plans care for the whole stay",
+   "do": "Primary nursing; one shift is case method"
+  },
+  {
+   "see": "HMO client wants a specialist",
+   "do": "Needs a primary care referral; PPO does not"
   }
  ],
- "nclex": "Cross out assess, teach, and evaluate. Then cross out new or unstable clients. What is left can be delegated."
+ "nclex": "The delegating RN stays accountable. Pick the most stable client and the most routine task to give away.",
+ "hook": "Keep TAPE-U with the RN: Teaching, Assessment, Planning, Evaluation, Unstable clients."
 }

@@ -1,90 +1,83 @@
 {
- "center": "Protect, screen, and test the senses",
- "note": "Sensory loss creeps in quietly, so look for it on schedule.",
- "branches": [
+ "layout": "flow",
+ "center": "Test the senses, step by step",
+ "note": "Start with the talk, test one side at a time, and refer what is abnormal.",
+ "nclex": "Test each eye, ear, and nostril alone. An abnormal screen means refer, not wait. Fluid after head trauma means protect and report.",
+ "hook": "Grown-up ear: pull up. Little one’s ear (under 3): pull down. Both go back.",
+ "cues": [
   {
-   "title": "Prevent",
-   "link": "is lowered by",
-   "kind": "teach",
-   "points": [
-    "Newborn erythromycin eye ointment: gonorrhea only",
-    "Nothing goes in the ear canal",
-    "Lower volume, wear ear and eye protection",
-    "Block UVA and UVB; quit smoking"
-   ]
+   "see": "Clear fluid from ear after a fall",
+   "do": "Pack nothing; loose sterile pad; call provider"
   },
   {
-   "title": "Screen on schedule",
-   "link": "is caught by",
+   "see": "Baby’s photo shows one white pupil",
+   "do": "Prompt eye referral"
+  },
+  {
+   "see": "Pregnant, headache, spots in vision",
+   "do": "Check BP now and report"
+  },
+  {
+   "see": "Timed Up and Go takes 15 seconds",
+   "do": "Fall risk: start precautions"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Talk and watch",
+   "kind": "concept",
+   "points": [
+    "Aids in, ears clear, glasses on",
+    "Clues: squinting, loud TV, falling grades"
+   ],
+   "next": "then eyes"
+  },
+  {
+   "title": "Eyes",
    "kind": "test",
    "points": [
-    "Newborn hearing: 1-3-6 months rule",
-    "Vision once between ages 3 and 5",
-    "Diabetes: yearly eye exam",
-    "Black adults 40 and older: dilated every 2 years"
-   ]
+    "Snellen at 20 feet; Rosenbaum at 14 inches",
+    "Cover the other eye; do not press"
+   ],
+   "next": "then ears"
   },
   {
-   "title": "Test eyes and ears",
-   "link": "is measured by",
-   "kind": "test",
+   "title": "Ears",
+   "kind": "sign",
    "points": [
-    "Snellen 20 feet; Rosenbaum 14 inches",
-    "Otoscope: adult up and back; under 3 down and back",
-    "Conductive: Weber to bad ear, bone beats air",
-    "Sensorineural: Weber to good ear, air beats bone"
-   ]
+    "Blocked (conductive): Weber louder in bad ear",
+    "Nerve (sensorineural): louder in good ear",
+    "Normal Rinne: air longer than bone"
+   ],
+   "next": "then touch"
   },
   {
-   "title": "Red flags",
-   "link": "needs action for",
-   "kind": "danger",
-   "points": [
-    "Clear ear or nose fluid after trauma: CSF",
-    "Pack nothing; loose sterile pad; call provider",
-    "Infant eye bleeding plus torn eardrum: report DSS",
-    "Pregnancy: headache with spots, check BP"
-   ]
-  },
-  {
-   "title": "Test touch and balance",
-   "link": "is checked by",
-   "kind": "test",
-   "points": [
-    "Eyes closed, random order, compare sides",
-    "Romberg positive: worse with eyes closed",
-    "TUG 12 seconds or more: fall risk",
-    "Stay within arm’s reach"
-   ]
-  },
-  {
-   "title": "Interview and adapt",
-   "link": "starts with",
+   "title": "Touch",
    "kind": "action",
    "points": [
-    "Check aids and ears before saying confused",
-    "Watch for squinting, loud TV, falling grades",
-    "Face the client, lower pitch, no shouting",
-    "Abnormal screen means referral"
+    "Eyes closed, random spots, compare sides",
+    "Do not say “now I’m touching you”"
+   ],
+   "next": "then balance"
+  },
+  {
+   "title": "Balance",
+   "kind": "danger",
+   "points": [
+    "Stay within arm’s reach",
+    "Romberg positive: worse with eyes closed",
+    "Timed Up and Go: 12 seconds or more, fall risk"
+   ],
+   "next": "then decide"
+  },
+  {
+   "title": "Refer and schedule",
+   "kind": "teach",
+   "points": [
+    "Newborn hearing: screen 1, diagnose 3, treat 6 months",
+    "Vision: once between ages 3 and 5",
+    "Diabetes: eye exam every year"
    ]
   }
- ],
- "links": [
-  {
-   "from": 1,
-   "to": 2,
-   "label": "Bedside tests turn a complaint into a result"
-  },
-  {
-   "from": 2,
-   "to": 5,
-   "label": "Refer what you find abnormal"
-  },
-  {
-   "from": 0,
-   "to": 1,
-   "label": "Prevention slows loss; screening finds it early"
-  }
- ],
- "nclex": "Test each eye, ear, and nostril alone. An abnormal screen means refer, not wait. Fluid after head trauma means protect and report."
+ ]
 }

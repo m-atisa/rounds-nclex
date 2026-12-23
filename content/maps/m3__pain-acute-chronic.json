@@ -1,89 +1,85 @@
 {
- "center": "Acute and chronic pain",
- "note": "Pain is what the client says it is. Normal vital signs never rule it out.",
- "branches": [
+ "layout": "compare",
+ "center": "Acute pain or chronic pain?",
+ "note": "Both are real. The body stops showing chronic pain, so the client’s report matters most.",
+ "columns": [
   {
-   "title": "Describe the pain",
-   "link": "is described by",
-   "kind": "sign",
-   "points": [
-    "Location, intensity, quality, duration",
-    "Radiating spreads from the source",
-    "Referred is felt elsewhere: heart to jaw or arm"
+   "title": "Acute pain",
+   "kind": "danger"
+  },
+  {
+   "title": "Chronic pain",
+   "kind": "concept"
+  }
+ ],
+ "rows": [
+  {
+   "label": "How long",
+   "cells": [
+    "Recent cause; fades as tissue heals",
+    "Lasts over 3 months; may have no clear cause"
    ]
   },
   {
-   "title": "Mechanisms and gate",
-   "link": "arises from",
-   "kind": "cause",
-   "points": [
-    "Tissue: somatic is sharp, visceral is cramping",
-    "Nerve: burning, tingling, electric",
-    "Sensitized system: fibromyalgia, normal tests",
-    "Touch, TENS, and calm close the gate"
+   "label": "Vital signs",
+   "cells": [
+    "Often up: pulse, BP, breathing, sweating",
+    "Often normal, even at 8 out of 10"
    ]
   },
   {
-   "title": "Types over time",
-   "link": "is sorted into",
-   "kind": "concept",
-   "points": [
-    "Acute: recent cause, fades with healing",
-    "Chronic: over 3 months, vital signs adapt",
-    "Incident: premedicate; end-of-dose: report",
-    "Phantom pain is real"
+   "label": "Client looks",
+   "cells": [
+    "Guarding, grimacing, restless",
+    "Tired, withdrawn, sad, sleeping badly; may look calm"
    ]
   },
   {
-   "title": "Treat and reassess",
-   "link": "is relieved by",
-   "kind": "action",
-   "points": [
-    "Believe, treat, then recheck",
-    "IV: 15–30 minutes; oral: 30–60 minutes",
-    "SMART goals about function",
-    "Home opioids: continue baseline plus extra doses"
+   "label": "Goal",
+   "cells": [
+    "Relief so the client can breathe, cough, and walk",
+    "Better function: “walk to the mailbox daily,” not always zero pain"
    ]
   },
   {
-   "title": "Age and barriers",
-   "link": "is missed because of",
-   "kind": "cause",
-   "points": [
-    "Older adults under-report; never give less for age",
-    "Dementia: use a behavior scale such as PAINAD",
-    "Newborn: breastfeed, skin-to-skin, sucrose",
-    "Fear of addiction, cost, bias"
+   "label": "Nurse does",
+   "cells": [
+    "Treat early; give medicine before painful activity",
+    "Keep baseline medicine going; add nondrug care; ask about mood"
    ]
   },
   {
-   "title": "Danger signs",
-   "link": "becomes dangerous with",
-   "kind": "danger",
-   "points": [
-    "Jaw or arm pain, pale, sweaty: call for help",
-    "Sleepy after opioids: hold and notify",
-    "Epidural with new leg weakness: notify now",
-    "Nerve block with numb lips: stop infusion"
+   "label": "Watch for",
+   "cells": [
+    "Sudden or changed pain, which may mean a complication",
+    "New or different pain is a new problem; ask about hopeless words"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Recheck: 15–30 minutes after IV, 30–60 after oral",
+  "Burning, tingling means nerve pain; cramping means an organ",
+  "Massage, heat, cold, and TENS help “close the gate”"
+ ],
+ "tell": "Pain that returns before each dose is due is end-of-dose failure. Report it. It is not drug-seeking.",
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "the client’s words point to the mechanism"
+   "see": "Jaw or arm pain, pale and sweaty",
+   "do": "Suspect the heart; stay and call for help"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "the type of pain decides the timing"
+   "see": "Pain only when walking or at dressing changes",
+   "do": "Give the as-needed dose before the activity"
   },
   {
-   "from": 4,
-   "to": 3,
-   "label": "finding the barrier opens the way to relief"
+   "see": "Epidural and new leg weakness",
+   "do": "Notify the provider now"
+  },
+  {
+   "see": "Dementia: grimaces and resists turning",
+   "do": "Use a behavior scale; treat the pain"
   }
  ],
- "nclex": "Believe the client, use a tool that fits, treat before painful care, and judge success by what the client can do."
+ "nclex": "Pain is what the client says it is. Normal vital signs never rule it out.",
+ "hook": "Acute pain shouts. Chronic pain whispers. Believe both."
 }

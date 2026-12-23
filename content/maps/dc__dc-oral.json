@@ -1,85 +1,70 @@
 {
- "center": "Oral tablets and liquids",
- "note": "Convert units first. Then divide desired by have, times the quantity.",
- "branches": [
+ "layout": "flow",
+ "center": "Oral dose in five steps",
+ "note": "Worked example: 0.1 mg ordered; tablets are 50 mcg each.",
+ "steps": [
   {
-   "title": "The core formula",
-   "link": "solve with",
+   "title": "Read both",
+   "kind": "sign",
+   "points": [
+    "Order: 0.1 mg by mouth.",
+    "Label: 50 mcg per tablet.",
+    "One dose or the whole day?"
+   ],
+   "next": "Then match units"
+  },
+  {
+   "title": "Match units",
    "kind": "concept",
    "points": [
-    "Desired ÷ Have × Quantity",
-    "Desired is the order; Have is the label strength",
-    "Quantity is 1 tablet or the label volume"
-   ]
+    "0.1 mg = 100 mcg.",
+    "Never divide mg by mcg."
+   ],
+   "next": "Then calculate"
   },
   {
-   "title": "Convert units first",
-   "link": "start by",
-   "kind": "action",
+   "title": "Calculate",
+   "kind": "test",
    "points": [
-    "1 g = 1,000 mg and 1 mg = 1,000 mcg",
-    "Change the order into the label’s unit",
-    "Example: 0.1 mg = 100 mcg"
-   ]
-  },
-  {
-   "title": "Splitting tablets",
-   "link": "check before",
-   "kind": "danger",
-   "points": [
-    "Split only plain, scored tablets",
-    "Never split or crush extended-release or enteric-coated tablets",
-    "Capsules cannot be split evenly"
-   ]
-  },
-  {
-   "title": "Measuring liquids",
-   "link": "measure with",
-   "kind": "action",
-   "points": [
-    "Use an oral syringe or marked cup",
-    "Never use a kitchen spoon",
-    "Shake suspensions first",
-    "Give doses in mL, not teaspoons"
-   ]
-  },
-  {
-   "title": "Oral potassium chloride",
-   "link": "watch",
-   "kind": "med",
-   "points": [
-    "Ordered in mEq; often 20 mEq per 15 mL",
-    "Dilute in at least 120 mL cold water or juice",
-    "Check potassium level and urine output first"
-   ]
+    "Desired ÷ have × quantity.",
+    "100 ÷ 50 × 1 = 2 tablets.",
+    "Liquid: 500 mg ÷ 250 mg × 5 mL = 10 mL."
+   ],
+   "next": "Then question it"
   },
   {
    "title": "Does it make sense?",
-   "link": "finish with",
-   "kind": "test",
+   "kind": "danger",
    "points": [
-    "Most doses are 0.5 to 3 tablets",
-    "More than 3 tablets: stop and recheck",
-    "Call the pharmacy for a better strength"
+    "More than 2 to 3 tablets: stop, recheck.",
+    "Split only scored, plain tablets.",
+    "Never crush extended-release or enteric-coated."
+   ],
+   "next": "Then give"
+  },
+  {
+   "title": "Give it safely",
+   "kind": "action",
+   "points": [
+    "Oral syringe or marked cup, never a kitchen spoon.",
+    "Liquid potassium: dilute in at least 4 oz."
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 0,
-   "label": "Matching units make the formula work"
+   "see": "Math says 8 tablets for one dose",
+   "do": "Stop; recheck order, units, and strength"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Check every answer before giving it"
+   "see": "Cannot swallow an extended-release tablet",
+   "do": "Ask for another form; do not crush"
   },
   {
-   "from": 2,
-   "to": 5,
-   "label": "A half tablet needs a score line"
+   "see": "Label reads 250 mg per 5 mL",
+   "do": "Multiply by 5, not by 1"
   }
  ],
- "nclex": "Convert first, use the label volume, follow the rounding rule, and question any dose over about 3 tablets."
+ "nclex": "If the answer looks odd, do not give it. Recheck the units, the label, and the order first.",
+ "hook": "“Want over got, times what it comes in.”"
 }

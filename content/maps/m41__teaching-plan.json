@@ -1,90 +1,81 @@
 {
- "center": "Teaching plan from need to proof",
- "note": "Find the barrier first. Then teach, check, and reteach a new way.",
- "branches": [
+ "layout": "cycle",
+ "center": "The teaching cycle",
+ "note": "Find the real gap, teach a little, check it, and go around again until the client can do it.",
+ "steps": [
   {
-   "title": "Assess the learning need",
-   "link": "begins with",
+   "title": "Find the gap",
    "kind": "test",
    "points": [
-    "What does the client know and believe?",
-    "Can they see, hear, grip, and remember?",
-    "What language do they prefer?",
-    "Home, support, supplies, and money"
-   ]
+    "What does the client know, do, and have at home?",
+    "Missed doses: ask about cost, side effects, or beliefs"
+   ],
+   "next": "then check if"
   },
   {
-   "title": "Ready to learn?",
-   "link": "depends on",
-   "kind": "sign",
+   "title": "Ready right now?",
+   "kind": "danger",
    "points": [
-    "Motivated means wanting to learn",
-    "Ready means able to learn now",
     "Pain, nausea, fear, or fatigue block learning",
-    "Treat the symptom, then teach"
-   ]
+    "Treat the symptom first; use hearing aids and glasses"
+   ],
+   "next": "then agree on"
   },
   {
    "title": "Set a goal you can see",
-   "link": "is aimed by",
    "kind": "concept",
    "points": [
-    "Client will show, name, or describe",
-    "Say when it will be checked",
-    "“Understand” cannot be measured",
-    "Physical limit: adapt or train a caregiver"
-   ]
+    "“Client will show…” with a check date",
+    "“Understand” cannot be measured"
+   ],
+   "next": "then"
   },
   {
-   "title": "Teach and check",
-   "link": "is carried out by",
-   "kind": "action",
-   "points": [
-    "Plain language for everyone, small chunks",
-    "Teach-back: “Did I explain this clearly?”",
-    "Return demonstration for a skill",
-    "Error: reteach that gap a different way"
-   ]
-  },
-  {
-   "title": "Plan not followed? Ask why",
-   "link": "is repaired by",
+   "title": "Teach small pieces",
    "kind": "teach",
    "points": [
-    "Cost, side effects, beliefs, or confusion",
-    "Do not label the client noncompliant",
-    "Match the help to the barrier",
-    "Use a qualified interpreter, not family"
-   ]
+    "Plain words for everyone; most important first",
+    "Qualified interpreter and materials in the client’s language"
+   ],
+   "next": "then"
   },
   {
-   "title": "Stop and speak up",
-   "link": "is unsafe when",
-   "kind": "danger",
+   "title": "Check it",
+   "kind": "action",
    "points": [
-    "New confusion or hard to wake: assess now",
-    "Essential skill not shown before discharge",
-    "No safe way to store supplies",
-    "Client says a dangerous plan in teach-back"
-   ]
-  }
- ],
- "links": [
-  {
-   "from": 0,
-   "to": 4,
-   "label": "The barrier decides the action"
+    "Teach-back checks your explanation",
+    "Return demonstration checks the skill"
+   ],
+   "next": "then"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Sudden change is an emergency, not poor readiness"
-  },
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Check the exact action the goal names"
+   "title": "Reteach or record",
+   "kind": "med",
+   "points": [
+    "Error: teach that part a different way",
+    "Chart what the client said or did"
+   ],
+   "next": "and look again to"
   }
  ],
- "nclex": "Ask first: is this really a knowledge gap? If it is pain, cost, hearing, or a side effect, more teaching is the wrong answer."
+ "cues": [
+  {
+   "see": "Client says “yes, I understand”",
+   "do": "Ask the client to explain or show it"
+  },
+  {
+   "see": "Pain is 8 and teaching is due",
+   "do": "Treat the pain; teach later"
+  },
+  {
+   "see": "Can explain it but cannot open the vial",
+   "do": "Adapt the tool or train a helper"
+  },
+  {
+   "see": "Going home alone, skill still unsafe",
+   "do": "Tell the team before discharge"
+  }
+ ],
+ "nclex": "Ask first: is this really a knowledge gap? If it is pain, cost, hearing, or a side effect, more teaching is wrong.",
+ "hook": "Motivated means “I want to.” Ready means “I can right now.” You need both."
 }

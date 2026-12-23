@@ -1,90 +1,87 @@
 {
- "center": "Clot and cholesterol drugs",
- "note": "Drugs that prevent or dissolve clots, and drugs that slow artery plaque.",
- "branches": [
+ "layout": "compare",
+ "center": "Blood thinners: lab, danger, antidote",
+ "note": "Each drug has its own lab and its own antidote. Mixing them up is the trap.",
+ "nclex": "If a drug is causing bleeding, stop it first. Then check the client, notify the provider, and expect the matching antidote.",
+ "hook": "Heparin: aPTT and Protamine. Warfarin: INR and vitamin K. Clot buster: the only one that dissolves.",
+ "cues": [
   {
-   "title": "Match drug to clotting step",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Platelet plug: aspirin and clopidogrel stop clumping",
-    "Clotting cascade: heparin, enoxaparin, warfarin, apixaban",
-    "Only clot busters (-ase) dissolve a clot already there",
-    "Statins lower LDL, so plaque builds more slowly"
+   "see": "Platelets fall by half on heparin",
+   "do": "Stop all heparin; this causes new clots"
+  },
+  {
+   "see": "Severe headache during a clot buster",
+   "do": "Stop infusion, call, expect a CT scan"
+  },
+  {
+   "see": "Muscle pain and dark urine on a statin",
+   "do": "Hold statin, report muscle breakdown"
+  },
+  {
+   "see": "Head hit while taking a blood thinner",
+   "do": "Emergency department, even if feeling fine"
+  }
+ ],
+ "columns": [
+  {
+   "title": "Heparin",
+   "kind": "med"
+  },
+  {
+   "title": "Warfarin",
+   "kind": "concept"
+  },
+  {
+   "title": "Apixaban, rivaroxaban",
+   "kind": "action"
+  },
+  {
+   "title": "Clot buster (alteplase)",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Main job",
+   "cells": [
+    "Stops clots growing; works fast",
+    "Prevents clots; takes days to work",
+    "Prevents clots; steady dose by mouth",
+    "Dissolves a clot already there"
    ]
   },
   {
-   "title": "Right lab for each drug",
-   "link": "is monitored with",
-   "kind": "test",
-   "points": [
-    "Heparin: aPTT or anti-Xa, plus platelets",
-    "Warfarin: INR, usually 2 to 3",
-    "Enoxaparin and apixaban: kidney function, CBC; no INR",
-    "Statin: baseline liver tests; CK if muscles hurt"
+   "label": "Watch this",
+   "cells": [
+    "aPTT or anti-Xa, plus platelets",
+    "INR, usually 2 to 3",
+    "Kidney function and blood count; no INR",
+    "Neuro checks and BP, very often"
    ]
   },
   {
-   "title": "Bleeding or danger signs",
-   "link": "can cause",
-   "kind": "danger",
-   "points": [
-    "Black stool, pink urine, sudden severe headache",
-    "Falling BP with a rising pulse: hidden bleeding",
-    "Platelets halved on heparin: HIT, which causes new clots",
-    "Muscle pain with dark urine: statin muscle breakdown"
+   "label": "If serious bleeding",
+   "cells": [
+    "Protamine sulfate",
+    "Vitamin K plus clotting factors (PCC)",
+    "PCC; vitamin K does not work",
+    "Stop it now; call provider; CT scan"
    ]
   },
   {
-   "title": "Reversal",
-   "link": "is reversed with",
-   "kind": "med",
-   "points": [
-    "Heparin: protamine sulfate",
-    "Warfarin: vitamin K; add PCC for serious bleeding",
-    "Apixaban or rivaroxaban: PCC, not vitamin K",
-    "Always stop or hold the drug first"
-   ]
-  },
-  {
-   "title": "Clot buster for stroke",
-   "link": "treats stroke with",
-   "kind": "action",
-   "points": [
-    "Up to 4.5 hours from last known well",
-    "CT shows no bleeding; BP below 185/110 before",
-    "Keep BP below 180/105 for 24 hours after",
-    "No blood thinners for 24 hours and until repeat scan"
-   ]
-  },
-  {
-   "title": "Client teaching",
-   "link": "is made safe by",
-   "kind": "teach",
-   "points": [
-    "No NSAIDs unless approved; soft toothbrush, electric razor",
-    "Same amount of leafy greens weekly with warfarin",
-    "Enoxaparin: abdomen, keep the bubble, never rub",
-    "Head injury: emergency department, even if you feel fine"
+   "label": "Key teaching or rule",
+   "cells": [
+    "Enoxaparin: abdomen, keep air bubble, never rub",
+    "Same amount of leafy greens each week",
+    "Do not skip or stop on your own",
+    "Stroke: within 4.5 hours of last known well"
    ]
   }
  ],
- "links": [
-  {
-   "from": 1,
-   "to": 3,
-   "label": "Know the lab and antidote as a pair for each drug"
-  },
-  {
-   "from": 2,
-   "to": 3,
-   "label": "Bleeding signs tell you to stop the drug and reverse it"
-  },
-  {
-   "from": 4,
-   "to": 2,
-   "label": "Headache or vomiting during the drug may mean a brain bleed"
-  }
+ "shared": [
+  "Black stool, pink urine, or falling BP with fast pulse means bleeding",
+  "No NSAIDs unless approved; soft toothbrush, electric razor",
+  "Aspirin and clopidogrel block platelets; only the prescriber stops them"
  ],
- "nclex": "When a drug is causing harm, remove the cause first: stop the infusion or hold the dose, then notify the provider."
+ "tell": "Ask which lab is in the question. aPTT points to heparin, INR to warfarin. For a clot buster, look for the clock and BP under 185/110 before it starts."
 }

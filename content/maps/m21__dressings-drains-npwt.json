@@ -1,95 +1,99 @@
 {
- "center": "Dressings, drains, and wound VACs",
- "note": "Tools that keep a wound moist, remove drainage, and warn you when something is wrong.",
- "branches": [
+ "layout": "tree",
+ "center": "Dressings, drains, and wound vacuums",
+ "note": "Match the dressing to the drainage, and keep every drain working and below the wound.",
+ "groups": [
   {
-   "title": "Match the dressing",
-   "link": "begins with choosing",
-   "kind": "concept",
-   "points": [
-    "Dry bed: add moisture (hydrogel). Heavy drainage: absorb (alginate, foam)",
-    "Film or hydrocolloid: shallow, light drainage, not infected",
-    "Red protect, yellow cleanse, black debride",
-    "Stable dry heel eschar: leave intact and float the heel"
+   "title": "Dry or clean red wound",
+   "kind": "teach",
+   "link": "add moisture",
+   "children": [
+    {
+     "title": "Saline gauze, wet-to-moist",
+     "points": [
+      "Moist and fluffed; keep off healthy skin",
+      "Change before it dries"
+     ]
+    },
+    {
+     "title": "Hydrogel, transparent film",
+     "points": [
+      "Hydrogel wets a dry bed",
+      "Film: shallow, little drainage"
+     ]
+    }
    ]
   },
   {
-   "title": "Wet-to-moist change",
-   "link": "protects tissue with",
+   "title": "Draining wound",
    "kind": "action",
-   "points": [
-    "Premedicate about 30 minutes before; pull tape toward the wound",
-    "Moist, not dripping; fluffed and loose, never packed tight",
-    "Keep gauze off intact skin; cover with a dry ABD pad",
-    "Stuck gauze: moisten with sterile saline first"
+   "link": "absorb it",
+   "children": [
+    {
+     "title": "Alginate or foam",
+     "points": [
+      "For heavy drainage; never on a dry wound"
+     ]
+    },
+    {
+     "title": "Hydrocolloid",
+     "points": [
+      "Light to moderate drainage; not if infected"
+     ]
+    }
    ]
   },
   {
-   "title": "Read the drainage",
-   "link": "is judged by",
-   "kind": "sign",
-   "points": [
-    "Expected: red, then pink, then straw-colored, and less each day",
-    "Sudden increase or bright red: possible bleeding",
-    "Thick, cloudy, or foul: possible infection",
-    "Sudden stop with swelling: kinked or clotted tube"
+   "title": "Drains",
+   "kind": "test",
+   "link": "remove fluid",
+   "children": [
+    {
+     "title": "Jackson-Pratt, Hemovac",
+     "points": [
+      "Empty, squeeze flat, plug, then measure",
+      "Pin below the wound"
+     ]
+    },
+    {
+     "title": "Penrose",
+     "points": [
+      "No suction; drains into the dressing",
+      "Change often; protect skin"
+     ]
+    }
    ]
   },
   {
-   "title": "JP, Hemovac, and Penrose",
-   "link": "drains fluid through",
-   "kind": "action",
-   "points": [
-    "JP or Hemovac: empty, compress with port open, then plug",
-    "Pin the bulb below the wound; record each drain separately",
-    "Round bulb with little fluid: look for an air leak",
-    "Penrose has no suction; the dressing collects the fluid"
-   ]
-  },
-  {
-   "title": "Wound VAC (NPWT)",
-   "link": "may use suction from",
-   "kind": "med",
-   "points": [
-    "Check pressure and mode against the order every shift",
-    "Firm, collapsed foam is working; hissing or puffy means a leak",
-    "Off about 2 hours: replace the dressing per policy",
-    "Count foam pieces removed and placed"
-   ]
-  },
-  {
-   "title": "Danger signs",
-   "link": "can harm through",
+   "title": "Wound vacuum",
    "kind": "danger",
-   "points": [
-    "Bright red blood in VAC: stop it, leave dressing on, press, get help",
-    "Fast pulse with bright red drain output: check client, call now",
-    "Wet-to-dry order on a clean red wound: hold and clarify",
-    "White, soft, wrinkled edges: too much moisture on skin"
+   "link": "steady suction",
+   "children": [
+    {
+     "title": "Keep it safe",
+     "points": [
+      "Check the seal, pressure, and tubing",
+      "Off over 2 hours: replace the dressing",
+      "Count foam pieces out"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "Deep, clean, red wounds need moist gauze"
+   "see": "Bright red blood in wound vacuum tubing",
+   "do": "Stop suction, leave dressing, press, get help"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Color and amount tell you whether the drain site is healing"
+   "see": "Wet-to-dry ordered for a clean red wound",
+   "do": "Question it; it tears healthy tissue"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Suction can worsen bleeding, so stop therapy first"
-  },
-  {
-   "from": 2,
-   "to": 5,
-   "label": "A sudden change in drainage is the warning"
+   "see": "Drain bulb will not stay flat",
+   "do": "Suspect an air leak; check and report"
   }
  ],
- "nclex": "When a device may be causing bleeding, stop the device first, then apply pressure and get help. Assess, report, and document after the client is safe."
+ "nclex": "Drainage should get lighter and less each day. A sudden increase or bright red output means check vital signs and report now.",
+ "hook": "Dry wound: add water. Wet wound: add a sponge. Drain: squeeze, then seal."
 }

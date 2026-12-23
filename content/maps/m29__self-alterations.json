@@ -1,89 +1,83 @@
 {
- "center": "Alterations in self",
- "note": "You cannot judge these by looks. Check body danger and self-harm first.",
- "branches": [
+ "layout": "compare",
+ "center": "Which eating disorder is it?",
+ "note": "Ask what drives the eating. Body size will not tell you.",
+ "columns": [
   {
-   "title": "Eating patterns",
-   "link": "can show as",
-   "kind": "concept",
-   "points": [
-    "Anorexia: self-starvation, distorted body image",
-    "Bulimia: binges, then purging, fasting, or exercise",
-    "Binge-eating: binges without purging"
+   "title": "Anorexia nervosa",
+   "kind": "danger"
+  },
+  {
+   "title": "Bulimia nervosa",
+   "kind": "sign"
+  },
+  {
+   "title": "Binge-eating disorder",
+   "kind": "concept"
+  },
+  {
+   "title": "ARFID",
+   "kind": "teach"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Pattern",
+   "cells": [
+    "Starves self",
+    "Binges, then purges",
+    "Binges without purging",
+    "Avoids many foods"
    ]
   },
   {
-   "title": "Other eating problems",
-   "link": "may also be",
-   "kind": "concept",
-   "points": [
-    "ARFID: avoids food from fear or texture",
-    "Pica: eats nonfood; check for lead",
-    "Rumination: rechews food brought back up"
+   "label": "What drives it",
+   "cells": [
+    "Distorted body image",
+    "Body worry plus loss of control",
+    "Loss of control over eating",
+    "Texture, or fear of choking; not thinness"
    ]
   },
   {
-   "title": "Body danger",
-   "link": "becomes urgent with",
-   "kind": "danger",
-   "points": [
-    "Purging: low potassium, unsafe heart rhythm",
-    "Restriction: slow heart rate, dizzy on standing",
-    "Refeeding: phosphorus, potassium, magnesium fall"
+   "label": "Body clues",
+   "cells": [
+    "Slow pulse, low BP, dizzy on standing",
+    "Low potassium; weight may be normal",
+    "Weight gain is possible",
+    "Weight loss or poor nutrition"
    ]
   },
   {
-   "title": "SCOFF screen",
-   "link": "is screened with",
-   "kind": "test",
-   "points": [
-    "Five questions, asked privately as written",
-    "Two or more yes: refer",
-    "A screen does not diagnose"
-   ]
-  },
-  {
-   "title": "Personality disorders",
-   "link": "may involve",
-   "kind": "sign",
-   "points": [
-    "Rigid patterns that harm relationships",
-    "Firm, steady, respectful limits",
-    "Chart behavior and words, not labels"
-   ]
-  },
-  {
-   "title": "Nursing care",
-   "link": "is helped by",
-   "kind": "action",
-   "points": [
-    "Hopeless words: ask directly about suicide",
-    "Build trust and set small goals",
-    "Work with mental health and dietitian"
+   "label": "Biggest danger",
+   "cells": [
+    "Heart problems; refeeding crash",
+    "Deadly heart rhythm",
+    "Shame, depression, and weight-related illness",
+    "Missing key nutrients"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "SCOFF: two or more yes answers means refer, not diagnose.",
+  "Chart exact words and actions, never “manipulative.”",
+  "Self-harm words change the priority to safety."
+ ],
+ "tell": "Purging separates bulimia from binge eating. Body-image worry separates anorexia from ARFID. Eating nonfood items is pica; check for lead.",
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "Purging and restriction harm the heart"
+   "see": "Potassium 2.9 in client who vomits",
+   "do": "Report first; watch heart rhythm"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Positive screen leads to referral"
+   "see": "First days of refeeding",
+   "do": "Watch phosphorus, potassium, magnesium"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Assess self-harm risk first"
-  },
-  {
-   "from": 1,
-   "to": 2,
-   "label": "Any restriction can harm nutrition"
+   "see": "Dizzy when standing up",
+   "do": "Help client sit or lie down first"
   }
  ],
- "nclex": "Report low potassium, low phosphorus, fainting, or self-harm words before body-image teaching. Normal weight does not mean safe."
+ "nclex": "Unstable body before counseling. Low potassium or a slow pulse comes before body-image talk.",
+ "hook": "“Normal weight is not normal labs.”"
 }

@@ -1,88 +1,106 @@
 {
+ "layout": "hub",
  "center": "Comfort care",
- "note": "Assess first, try safe nonmedicine steps early, and protect from burns, falls, and drug harm.",
+ "note": "Start with what needs no order, keep it safe, then check whether it worked.",
  "branches": [
   {
    "title": "No order needed",
-   "link": "starts with",
    "kind": "action",
    "points": [
-    "Reposition, back rub, music, humor",
-    "Cannot speak: ask yes or no questions",
-    "Swap a negative thought for a helpful one"
-   ]
+    "Reposition, back rub, clean linens",
+    "Music, humor, reading, slow breathing",
+    "Cannot speak: ask yes or no questions"
+   ],
+   "link": "start with"
   },
   {
-   "title": "Heat and cold",
-   "link": "uses",
-   "kind": "action",
+   "title": "Heat or cold",
+   "kind": "danger",
    "points": [
-    "Cold first for a new injury; heat for stiffness",
-    "Check feeling, color, and pulses before",
-    "Cloth barrier; skin check every 5–10 minutes",
-    "No heat on possible appendicitis"
-   ]
+    "New injury: cold for 24–48 hours; stiffness: heat",
+    "Cloth barrier; check skin every 5–10 minutes",
+    "Often 15–20 minutes at a time",
+    "No heat on bleeding or possible appendicitis"
+   ],
+   "link": "use safely"
   },
   {
-   "title": "Better sleep",
-   "link": "protects",
+   "title": "Sleep",
    "kind": "teach",
    "points": [
-    "Same wake time; bed only for sleep and sex",
+    "Same wake time every day",
+    "Awake 20 minutes: get up, dim light, calm activity",
     "No late caffeine, alcohol, or heavy meals",
-    "Hospital: less noise, light, and waking",
-    "Sleep medicine is the last resort"
-   ]
+    "Hospital: group care, cut noise and light"
+   ],
+   "link": "protect with"
   },
   {
-   "title": "Relax and move",
-   "link": "teaches",
-   "kind": "teach",
+   "title": "Relaxation",
+   "kind": "concept",
    "points": [
-    "Belly breathing, imagery, muscle relaxation",
-    "T’ai chi or yoga: start slow",
-    "Severe pain first gets medicine, then teaching"
-   ]
+    "Treat severe pain first; teach when client can focus",
+    "Belly breathing: slow, not fast",
+    "Muscle relaxation: tense 5–15 seconds, then let go"
+   ],
+   "link": "calm the body"
   },
   {
-   "title": "Medicine safety",
-   "link": "watches for harm from",
+   "title": "Medicines",
    "kind": "med",
    "points": [
     "One NSAID only; report black stools",
     "Milnacipran: check BP and pulse; never stop suddenly",
-    "No St. John’s wort with an SNRI",
-    "Pregabalin: sleepy, dizzy, weight gain"
-   ]
+    "Ask about supplements; no St. John’s wort with milnacipran"
+   ],
+   "link": "if still needed"
   },
   {
    "title": "Fibromyalgia",
-   "link": "is applied in",
-   "kind": "concept",
+   "kind": "sign",
    "points": [
     "Widespread pain, fatigue, poor sleep over 3 months",
-    "Normal tests; the pain is real",
-    "Remove pressure; pace gentle exercise",
-    "Hopeless words: ask about suicide"
-   ]
+    "Normal tests, but the pain is real",
+    "Pace gentle exercise; start slow"
+   ],
+   "link": "common example"
   }
  ],
  "links": [
   {
-   "from": 5,
-   "to": 2,
-   "label": "poor sleep makes pain and fatigue worse"
-  },
-  {
-   "from": 5,
-   "to": 4,
-   "label": "often treated with milnacipran or pregabalin"
-  },
-  {
    "from": 0,
-   "to": 3,
-   "label": "relaxation is a step you can start yourself"
+   "to": 2,
+   "label": "comfort steps come before a sleeping pill"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "label": "gentle relaxation and movement ease symptoms"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "label": "milnacipran, duloxetine, or pregabalin may help"
   }
  ],
- "nclex": "Find the cause and try comfort steps before a sleeping pill. After any sedative, prevent falls."
+ "cues": [
+  {
+   "see": "Skin mottled or numb under a pack",
+   "do": "Remove it; assess the skin; report"
+  },
+  {
+   "see": "Client feels faint in a sitz bath",
+   "do": "Stay, keep them seated, call for help"
+  },
+  {
+   "see": "Older adult asks for a sleeping pill",
+   "do": "Ask about the cause; try sleep habits first"
+  },
+  {
+   "see": "BP and pulse up on milnacipran",
+   "do": "Rest 5 minutes, recheck; report if still high"
+  }
+ ],
+ "nclex": "Try comfort steps before a sleeping pill. After any sedative: bed low, call light in reach.",
+ "hook": "Fresh is frozen, stiff is steamed."
 }

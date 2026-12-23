@@ -1,90 +1,81 @@
 {
- "center": "Inflammatory skin disorders",
- "note": "The skin’s alarm rings too long: itching, color change, swelling, and a damaged barrier.",
- "branches": [
+ "layout": "tree",
+ "center": "Itchy, inflamed skin that is not catching",
+ "note": "Calm the skin, remove the trigger, and aim for control. Most of these come back.",
+ "groups": [
   {
-   "title": "Allergic contact dermatitis",
-   "link": "can be allergic",
+   "title": "Contact dermatitis",
    "kind": "cause",
-   "points": [
-    "Immune reaction 1 to 3 days after contact; needs earlier exposure",
-    "Shaped like the item: watch, glove edge, plant streak",
-    "Patch test confirms it",
-    "Poison ivy: the oil spreads it, not blister fluid"
+   "link": "touched something",
+   "children": [
+    {
+     "title": "Allergic",
+     "points": [
+      "Rash is shaped like the item",
+      "Needs an earlier exposure; patch test",
+      "Nickel, latex, poison ivy"
+     ]
+    },
+    {
+     "title": "Irritant",
+     "points": [
+      "Red, dry, cracked; no clear shape",
+      "Soap, urine, or stool; anyone can react"
+     ]
+    }
    ]
   },
   {
-   "title": "Irritant contact dermatitis",
-   "link": "can be irritant",
-   "kind": "cause",
-   "points": [
-    "Direct damage from soap, chemicals, urine, or stool",
-    "Can happen on the first exposure; no item shape",
-    "Dry, cracked hands: hand rub, lukewarm water, moisturizer",
-    "Never stop hand hygiene"
-   ]
-  },
-  {
-   "title": "Eczema and psoriasis",
-   "link": "can be long-term",
-   "kind": "sign",
-   "points": [
-    "Eczema: weak barrier; cheeks in infants, skin creases in older children",
-    "Psoriasis: thick plaques, silvery scale, elbows, knees, scalp",
-    "Darker skin: look for purple, gray, or brown",
-    "Goal for psoriasis is remission, not cure"
-   ]
-  },
-  {
-   "title": "Calm the skin",
-   "link": "is calmed by",
-   "kind": "action",
-   "points": [
-    "Find the trigger and wash it off",
-    "Short lukewarm bath, pat dry, moisturize within minutes",
-    "Cool compresses, short nails, soft cotton",
-    "Avoid hot water, rubbing, and fragrance"
-   ]
-  },
-  {
-   "title": "Use medicines safely",
-   "link": "is treated with",
+   "title": "Long-term disorders",
    "kind": "med",
-   "points": [
-    "Benzoyl peroxide: thin layer over whole area; bleaches fabric",
-    "Acne takes several weeks to improve",
-    "Steroid cream: thin layer, only as long as ordered",
-    "Thin, shiny skin with visible vessels: report steroid damage"
+   "link": "flares and rests",
+   "children": [
+    {
+     "title": "Eczema",
+     "points": [
+      "Short lukewarm bath, pat dry, moisturize within minutes",
+      "Cotton, not wool; short nails"
+     ]
+    },
+    {
+     "title": "Psoriasis",
+     "points": [
+      "Thick, scaly plaques; immune cause",
+      "Goal is remission, not cure"
+     ]
+    }
    ]
   },
   {
-   "title": "When to act fast",
-   "link": "can turn into",
-   "kind": "danger",
-   "points": [
-    "Hives in minutes with hoarseness: airway emergency",
-    "Warm, swollen, draining patch or fever: infection",
-    "Teen hints at disappearing: ask directly about suicide",
-    "Document latex allergy; use latex-free gloves"
+   "title": "Acne",
+   "kind": "action",
+   "link": "blocked pores",
+   "children": [
+    {
+     "title": "Benzoyl peroxide",
+     "points": [
+      "Thin layer over the whole area",
+      "Bleaches cloth; takes several weeks",
+      "Mild dryness and peeling are expected"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 3,
-   "label": "Removing the allergen matters more than any cream"
+   "see": "Itchy line where the watch sits",
+   "do": "Suspect nickel allergy; remove the item"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Moisture repairs the weak barrier and slows itching"
+   "see": "Client fears poison ivy blister fluid",
+   "do": "Fluid does not spread it; wash off plant oil"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "Less scratching means fewer skin infections"
+   "see": "Teen with acne says life is pointless",
+   "do": "Ask directly about suicide; stay with them"
   }
  ],
- "nclex": "Find and remove the trigger first. A delayed rash shaped like an item is dermatitis; hives within minutes with a voice change is an airway emergency."
+ "nclex": "First find and remove the trigger. Use steroid creams as a thin layer, because too much thins the skin.",
+ "hook": "Allergic draws the outline. Irritant just burns. Eczema: soak, pat, seal."
 }

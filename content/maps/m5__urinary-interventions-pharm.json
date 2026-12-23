@@ -1,88 +1,119 @@
 {
- "center": "Urinary care, drugs, and dialysis",
- "note": "What nurses do, give, and watch to help the bladder and kidneys do their job.",
- "branches": [
+ "layout": "tree",
+ "center": "Urinary drugs and dialysis",
+ "note": "Ask what the treatment does to the bladder, the potassium, or the blood.",
+ "groups": [
   {
-   "title": "Nurse actions, no order needed",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Over 2,000 mL of fluid a day unless restricted.",
-    "Measure all intake and output. Count ice chips as half.",
-    "Do not delay voiding. Do not strain.",
-    "Limit caffeine, alcohol, and artificial sweeteners."
-   ]
-  },
-  {
-   "title": "Catheter safety",
-   "link": "is protected by",
-   "kind": "action",
-   "points": [
-    "Bag below the bladder, off the floor, no kinks, closed system.",
-    "Ask every day: is it still needed?",
-    "Fever with flank pain in a catheterized client: see first."
-   ]
-  },
-  {
-   "title": "Bladder drugs",
-   "link": "may be treated with",
+   "title": "Calm the bladder",
    "kind": "med",
-   "points": [
-    "Oxybutynin calms the bladder. Avoid in glaucoma.",
-    "Bethanechol empties the bladder. Not with asthma or blocked flow.",
-    "Phenazopyridine: orange urine; treats pain, not infection.",
-    "Mirabegron can raise BP."
+   "link": "for urgency",
+   "children": [
+    {
+     "title": "Oxybutynin",
+     "points": [
+      "Dry mouth, constipation, confusion",
+      "Avoid in glaucoma"
+     ]
+    },
+    {
+     "title": "Mirabegron",
+     "points": [
+      "Can raise BP; check it"
+     ]
+    }
    ]
   },
   {
-   "title": "Diuretics",
-   "link": "gets rid of fluid with",
-   "kind": "med",
-   "points": [
-    "Check potassium, sodium, BUN, creatinine, and BP first.",
-    "Furosemide and hydrochlorothiazide lose potassium: hold if low.",
-    "Spironolactone keeps potassium: hold if high; no salt substitutes.",
-    "Give in the morning. Weigh daily."
-   ]
-  },
-  {
-   "title": "Dialysis",
-   "link": "if kidneys fail needs",
+   "title": "Help it empty",
    "kind": "action",
-   "points": [
-    "Hemodialysis: blood through a machine, about three times a week.",
-    "Fistula arm: no BP, IV, or blood draws. Feel thrill, hear bruit.",
-    "Peritoneal: fluid in the abdomen, daily, strict aseptic technique."
+   "link": "for retention",
+   "children": [
+    {
+     "title": "Bethanechol",
+     "points": [
+      "Not with asthma, ulcer, or blockage",
+      "Watch for slow pulse, low BP"
+     ]
+    }
    ]
   },
   {
-   "title": "Hold, report, or teach",
-   "link": "becomes unsafe with",
+   "title": "Treat a UTI",
+   "kind": "teach",
+   "link": "cure or comfort",
+   "children": [
+    {
+     "title": "Antibiotic",
+     "points": [
+      "Cures it; finish every dose"
+     ]
+    },
+    {
+     "title": "Phenazopyridine",
+     "points": [
+      "Pain relief only",
+      "Orange-red urine is expected"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Move extra water",
+   "kind": "test",
+   "link": "check labs first",
+   "children": [
+    {
+     "title": "Furosemide, HCTZ",
+     "points": [
+      "Lose potassium",
+      "Low potassium: hold and report"
+     ]
+    },
+    {
+     "title": "Spironolactone",
+     "points": [
+      "Keeps potassium",
+      "No salt substitutes"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Replace kidneys",
    "kind": "danger",
-   "points": [
-    "New confusion or full bladder on oxybutynin: hold, scan, notify.",
-    "No thrill or bruit: possible clot. Report now.",
-    "Cloudy peritoneal drainage or belly pain: infection.",
-    "Burning gone: still finish the antibiotic."
+   "link": "dialysis",
+   "children": [
+    {
+     "title": "Hemodialysis",
+     "points": [
+      "Fistula arm: no BP, needles, IVs",
+      "Feel thrill; hear bruit"
+     ]
+    },
+    {
+     "title": "Peritoneal",
+     "points": [
+      "Strict clean technique",
+      "Cloudy fluid: report infection"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 5,
-   "label": "Blocking the squeeze signal can cause retention"
+   "see": "Potassium is low before furosemide",
+   "do": "Hold the dose; call provider"
   },
   {
-   "from": 0,
-   "to": 3,
-   "label": "Daily weight and output show if a diuretic works"
+   "see": "Less dialysis fluid drains than went in",
+   "do": "Check kinks; turn side to side"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "A catheter gives germs a direct path to the bladder"
+   "see": "No thrill or bruit in fistula",
+   "do": "Report now; it may be clotted"
   }
  ],
- "nclex": "Before any diuretic, ask: would this dose push an abnormal potassium or BP further? If yes, hold it and notify the provider."
+ "nclex": "Before a diuretic, check potassium, sodium, BUN, creatinine, and BP. Give it in the morning to prevent night falls.",
+ "hook": "Anticholinergic: “can’t pee, can’t see, can’t spit, can’t poop.” Cholinergic does the opposite."
 }

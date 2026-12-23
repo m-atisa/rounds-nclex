@@ -1,84 +1,50 @@
 {
- "center": "IV pump rates in mL/hr",
- "note": "Pumps use milliliters per hour, never drops per minute.",
- "branches": [
+ "layout": "decide",
+ "center": "Which pump setup do I use?",
+ "note": "The pump always wants mL/hr. The wording tells you the math.",
+ "start": "The question asks for a pump rate. Look for these clues:",
+ "checks": [
   {
-   "title": "Continuous fluids",
-   "link": "calculate",
-   "kind": "concept",
-   "points": [
-    "mL ÷ hours = mL/hr",
-    "Add the volumes when bags run in a row",
-    "1,000 mL over 8 hours = 125 mL/hr"
-   ]
+   "ask": "Is the time in minutes?",
+   "yes": "mL ÷ minutes × 60.",
+   "why": "100 mL over 30 min: 100 ÷ 30 × 60 = 200 mL/hr."
   },
   {
-   "title": "Piggybacks",
-   "link": "convert minutes for",
-   "kind": "action",
-   "points": [
-    "mL ÷ minutes × 60 = mL/hr",
-    "100 mL over 30 minutes = 200 mL/hr",
-    "Set volume to be infused to bag volume"
-   ]
+   "ask": "Is it potassium chloride?",
+   "yes": "Find mL/hr, then check mEq/hr.",
+   "why": "20 mEq over 2 hours is 10 mEq/hr, the usual peripheral limit."
   },
   {
-   "title": "IV potassium",
-   "link": "double-check",
-   "kind": "danger",
-   "points": [
-    "Always on a pump, never IV push",
-    "Find both mL/hr and mEq/hr",
-    "Usual peripheral limit is 10 mEq/hr"
-   ]
+   "ask": "Is the IV running behind?",
+   "yes": "Assess client, then mL left ÷ hours left.",
+   "why": "600 mL ÷ 4 hours = 150 mL/hr, if policy allows."
   },
   {
-   "title": "Behind or ahead",
-   "link": "assess, then fix",
-   "kind": "action",
-   "points": [
-    "Assess lungs, edema, and IV site first",
-    "Volume left ÷ hours left = new rate",
-    "Large change: call the prescriber"
-   ]
+   "ask": "Is it TPN, heparin, insulin, or another drug drip?",
+   "yes": "Never speed it up to catch up.",
+   "why": "A fast catch-up gives a sudden overdose."
   },
   {
-   "title": "Never catch up",
-   "link": "keep steady",
-   "kind": "med",
-   "points": [
-    "Parenteral nutrition, heparin, and insulin",
-    "A faster rate changes the dose",
-    "Keep the ordered rate and report it"
-   ]
-  },
-  {
-   "title": "Blood transfusion",
-   "link": "start slowly",
-   "kind": "action",
-   "points": [
-    "Stay for the first 15 minutes",
-    "Use filtered tubing and normal saline only",
-    "Finish within 4 hours"
-   ]
+   "ask": "Is it blood?",
+   "yes": "Start slow; stay for 15 minutes.",
+   "why": "Reactions show early. Finish within 4 hours."
   }
  ],
- "links": [
+ "otherwise": "Plain fluids: total mL ÷ total hours. 1,000 mL over 8 hours is 125 mL/hr.",
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Some infusions must not be sped up"
+   "see": "Pump question lists a drop factor",
+   "do": "Ignore it; answer in mL/hr"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "A correct pump rate can still be unsafe"
+   "see": "Time is 90 minutes",
+   "do": "Use 1.5 hours, not 1.9"
   },
   {
-   "from": 5,
-   "to": 3,
-   "label": "Both use volume left ÷ time left"
+   "see": "Potassium site burns or swells",
+   "do": "Stop the infusion; assess the site"
   }
  ],
- "nclex": "Ignore the drug dose and drop factor. Use volume and time, convert minutes, round as told, then ask if it is safe."
+ "nclex": "Never give potassium by IV push. Always use a pump, and check mEq/hr as well as mL/hr.",
+ "hook": "“Minutes? Times sixty. Hours? Just divide.”"
 }

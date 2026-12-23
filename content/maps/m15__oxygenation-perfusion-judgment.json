@@ -1,90 +1,45 @@
 {
- "center": "Oxygenation and perfusion decline",
- "note": "Oxygen must get into the blood, then the heart must carry it to the tissues.",
- "branches": [
+ "layout": "decide",
+ "center": "Is my client declining?",
+ "note": "Oxygen must get into the blood, and that blood must reach the tissues. Check both.",
+ "start": "SpO₂ drops, or the client says “Something does not feel right.” Ask in order:",
+ "checks": [
   {
-   "title": "Oxygen delivery",
-   "link": "depends on",
-   "kind": "concept",
-   "points": [
-    "SpO₂: how full each red cell load is",
-    "Hemoglobin: how much carrier there is; anemia hides behind normal SpO₂",
-    "Cardiac output: heart rate times stroke volume",
-    "When SpO₂ falls, heart rate rises to compensate"
-   ]
+   "ask": "Does the client look worse: restless, dusky, or only a few words?",
+   "yes": "Stay, sit up, call rapid response, check oxygen while acting.",
+   "why": "The client’s look beats the number. Leaving puts them in danger."
   },
   {
-   "title": "Who is at risk",
-   "link": "is made likelier by",
-   "kind": "cause",
-   "points": [
-    "Abdominal incision: shallow breaths and weak cough",
-    "Opioids and bed rest lower lung expansion",
-    "Smoking harms both airways and blood vessels",
-    "Low fluid intake lowers blood volume"
-   ]
+   "ask": "Stable, but could the reading or setup be wrong?",
+   "yes": "Check probe, warm finger, flowmeter, tubing, and prongs.",
+   "why": "A loose probe or kinked tube is a quick fix."
   },
   {
-   "title": "Cues of decline",
-   "link": "shows up as",
-   "kind": "sign",
-   "points": [
-    "Early: restlessness, fast breathing, fast heart rate",
-    "Speaks only a few words before pausing",
-    "Urine under 30 mL/h; BP falling while heart rate rises",
-    "Late: blue color, slow heart rate"
-   ]
+   "ask": "Is shallow breathing or mucus the problem?",
+   "yes": "Sit up, deep breathe, splint and cough, use the spirometer.",
+   "why": "Nurses can start these without an order."
   },
   {
-   "title": "First actions",
-   "link": "is treated by",
-   "kind": "action",
-   "points": [
-    "Stable low reading: check probe and oxygen setup first",
-    "Sit upright, deep breathe, splint and cough, use spirometer",
-    "Getting worse: stay, call for help, sit up, check oxygen",
-    "Change oxygen only by order or protocol"
-   ]
-  },
-  {
-   "title": "Report and evaluate",
-   "link": "is followed with",
-   "kind": "test",
-   "points": [
-    "SBAR ends with a clear request",
-    "Compare several cues with baseline, not one number",
-    "Best proof: SpO₂, rate, effort, and speech improve together",
-    "UAP collects vital signs; the RN interprets them"
-   ]
-  },
-  {
-   "title": "Discharge teaching",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Pick one or two goals the client chooses",
-    "Breathe in slowly on the spirometer; never blow",
-    "Report new breathlessness, chest pain, confusion, or one swollen calf",
-    "Advise quitting smoking, offer help, respect the choice"
-   ]
+   "ask": "Is blood flow low: urine under 30 mL/hr, BP falling, weak pulses?",
+   "yes": "Report the trend; check for bleeding and low intake.",
+   "why": "Kidneys lose blood flow early. Low urine is not only about fluids."
   }
  ],
- "links": [
+ "otherwise": "Keep trending SpO₂, breathing rate, effort, pulse, and urine against baseline. Aides may measure; the nurse interprets.",
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "the heart speeds up when each beat carries less oxygen"
+   "see": "SpO₂ 98% but pale, tired, low hemoglobin",
+   "do": "Suspect too little oxygen delivery; report"
   },
   {
-   "from": 1,
-   "to": 3,
-   "label": "pain control and splinting make coughing possible"
+   "see": "Client blows into the spirometer",
+   "do": "Reteach: breathe in slowly, hold 3–5 seconds"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "every action needs a recheck against baseline"
+   "see": "One calf swollen, red, or painful",
+   "do": "Get prompt care; suspect a clot"
   }
  ],
- "nclex": "Treat the client, not the monitor. If the client is getting worse, stay at the bedside and bring help to the room."
+ "nclex": "Stay with a declining client and bring help to the room. End SBAR with a clear request.",
+ "hook": "Stay, Sit, Summon, SBAR."
 }

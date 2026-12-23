@@ -1,86 +1,76 @@
 {
- "center": "Making clinical decisions",
- "note": "Choose the safest best action now, for the client who could be harmed soonest.",
- "branches": [
+ "layout": "flow",
+ "center": "Six steps to a safe decision",
+ "note": "One case runs through every step: SpO2 fell from 97 to 90.",
+ "steps": [
   {
-   "title": "Five decision types",
-   "link": "are sorted into",
-   "kind": "concept",
-   "points": [
-    "Ethical and value-based: beliefs, dignity, privacy.",
-    "Prioritization: what comes first and what can wait.",
-    "Time management: arranging work. Scheduling: fixed times.",
-    "Personal and professional: career choices."
-   ]
-  },
-  {
-   "title": "Six course steps",
-   "link": "follow",
-   "kind": "action",
-   "points": [
-    "Recognize the problem, then analyze the information.",
-    "Prioritize options, then list solutions.",
-    "Act on the best one, then evaluate the result.",
-    "Watching is a decision too. Document why."
-   ]
-  },
-  {
-   "title": "Who comes first?",
-   "link": "are ranked by",
+   "title": "Recognize",
    "kind": "sign",
    "points": [
-    "Airway, then breathing, then circulation.",
-    "Body needs before feelings, unless safety is at immediate risk.",
-    "New, unexpected, or worsening beats old and stable."
-   ]
+    "What needs deciding right now?",
+    "New drop after surgery: this is urgent."
+   ],
+   "next": "Then analyze"
   },
   {
-   "title": "Who should do it?",
-   "link": "decide who acts",
-   "kind": "teach",
-   "points": [
-    "Registered nurse: assess, teach, evaluate, unstable clients.",
-    "Practical nurse: stable, predictable clients; reinforces teaching.",
-    "Unlicensed staff: routine tasks. The nurse stays accountable."
-   ]
-  },
-  {
-   "title": "Cues change with age",
-   "link": "adjust for",
+   "title": "Analyze",
    "kind": "concept",
    "points": [
-    "Child: low blood pressure is a late shock sign.",
-    "Pregnancy: stabilize the parent first.",
-    "Older adult: new confusion may mean infection or low oxygen."
-   ]
+    "New or old? Stable or getting worse?",
+    "90 may be baseline in COPD, not here."
+   ],
+   "next": "Then rank"
   },
   {
-   "title": "Stop and get help",
-   "link": "must catch",
+   "title": "Prioritize",
    "kind": "danger",
    "points": [
-    "Never been trained or checked off on a task.",
-    "Unlicensed staff report an abnormal finding: go assess.",
-    "Calling first when raising the bed would help now."
+    "Airway, breathing, circulation first.",
+    "Then safety, then feelings and teaching."
+   ],
+   "next": "Then list options"
+  },
+  {
+   "title": "List solutions",
+   "kind": "test",
+   "points": [
+    "Sit up, check breathing, oxygen per order, call.",
+    "Narrow to a few safe choices; do not stall."
+   ],
+   "next": "Then act"
+  },
+  {
+   "title": "Act",
+   "kind": "action",
+   "points": [
+    "In your scope? Ordered? Are you competent?",
+    "Sit client up, then report. Keep unstable clients."
+   ],
+   "next": "Then check"
+  },
+  {
+   "title": "Evaluate",
+   "kind": "teach",
+   "points": [
+    "SpO2 back up? Breathing easier?",
+    "Not better? Go back to step one."
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "Prioritization is the type tested most"
+   "see": "Aide reports an abnormal vital sign",
+   "do": "Go assess the client yourself"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Unstable clients stay with the registered nurse"
+   "see": "Urine under 30 mL/hr for 2 hours",
+   "do": "Report now; do not wait for rounds"
   },
   {
-   "from": 4,
-   "to": 2,
-   "label": "Age changes which cues are urgent"
+   "see": "Bath and timed medicine both due",
+   "do": "Give the medicine first"
   }
  ],
- "nclex": "Several options may be right. Choose the one that is safest, most urgent, and within the nurse role."
+ "nclex": "See the new, unstable, or unexpected change first. Delegate only stable, routine tasks, never judgment.",
+ "hook": "“New beats old, now beats maybe, shaky beats steady.”"
 }

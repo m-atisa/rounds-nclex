@@ -1,85 +1,118 @@
 {
- "center": "Ethical dilemmas across the lifespan",
- "note": "Two good things conflict. Put the client first, know the law, use the team.",
- "branches": [
+ "layout": "tree",
+ "center": "Hard choices: who decides?",
+ "note": "Find the decision maker first. Then ask what the law allows.",
+ "groups": [
   {
-   "title": "What a dilemma is",
-   "link": "starts with",
+   "title": "Capable adult",
    "kind": "concept",
-   "points": [
-    "Two rights or duties clash. No perfect answer.",
-    "Classic pair: client choice versus doing good.",
-    "Causes: technology, social change, divided loyalties."
+   "link": "client decides",
+   "children": [
+    {
+     "title": "Any age",
+     "points": [
+      "Old age is not incapacity",
+      "Family cannot override"
+     ]
+    },
+    {
+     "title": "Pregnant client",
+     "points": [
+      "Decides about her own body"
+     ]
+    }
    ]
   },
   {
-   "title": "Private results",
-   "link": "raises",
+   "title": "Child or teen",
    "kind": "teach",
-   "points": [
-    "HIV and genetic results belong to the client.",
-    "Urge sharing with those at risk. Never force it.",
-    "Health insurers cannot use genetic results. Life insurers may."
+   "link": "limits apply",
+   "children": [
+    {
+     "title": "Parents",
+     "points": [
+      "Usually decide for the child",
+      "Not when life or safety is at risk"
+     ]
+    },
+    {
+     "title": "Teen",
+     "points": [
+      "May consent to some care, by state",
+      "Never promise total secrecy"
+     ]
+    }
    ]
   },
   {
-   "title": "Brain death and donation",
-   "link": "includes",
-   "kind": "test",
-   "points": [
-    "Brain death is legal death. A vegetative state is not.",
-    "Call the organ agency for every death or imminent death.",
-    "Trained staff, not the bedside nurse, ask the family."
-   ]
-  },
-  {
-   "title": "End of life",
-   "link": "is common at",
+   "title": "Client cannot decide",
    "kind": "action",
-   "points": [
-    "Do-not-resuscitate means no CPR. All other care continues.",
-    "Stopping treatment equals never starting it, ethically.",
-    "Give enough opioid for relief, with relief as the intent."
+   "link": "surrogate",
+   "children": [
+    {
+     "title": "Health care agent",
+     "points": [
+      "Uses the client’s known wishes",
+      "Provider assesses capacity"
+     ]
+    }
    ]
   },
   {
-   "title": "Age and stage",
-   "link": "changes with",
-   "kind": "concept",
-   "points": [
-    "Child: parents decide, but not against life or safety.",
-    "Teen: private care, unless there is danger or abuse.",
-    "Pregnant: a capable client may refuse treatment.",
-    "Older adult: assume capacity; assess for each decision."
+   "title": "Near death",
+   "kind": "med",
+   "link": "relief is allowed",
+   "children": [
+    {
+     "title": "Allowed",
+     "points": [
+      "Withholding equals withdrawing",
+      "Opioids for comfort"
+     ]
+    },
+    {
+     "title": "Causing death",
+     "points": [
+      "Euthanasia: illegal in every state",
+      "Aid in dying: some states, not NC"
+     ]
+    }
    ]
   },
   {
-   "title": "Never acceptable",
-   "link": "stops at",
-   "kind": "danger",
-   "points": [
-    "A fake or slow code.",
-    "Giving a drug to cause death.",
-    "Keeping abuse or threats of harm secret."
+   "title": "Is it death?",
+   "kind": "sign",
+   "link": "organ donation",
+   "children": [
+    {
+     "title": "Brain death",
+     "points": [
+      "Legal death; no breathing alone"
+     ]
+    },
+    {
+     "title": "Vegetative state",
+     "points": [
+      "Alive; eyes open, unaware"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 5,
-   "label": "Intent separates relief from euthanasia"
+   "see": "Daughter wants everything; capable client wants hospice",
+   "do": "Support the client; arrange family meeting"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "The client's own wishes still guide care"
+   "see": "Family asks nurse about organ donation",
+   "do": "Notify the organ donation organization"
   },
   {
-   "from": 4,
-   "to": 0,
-   "label": "Safety and choice pull harder at each age"
+   "see": "Client with DNR has pain or infection",
+   "do": "Treat it; DNR stops only CPR"
   }
  ],
- "nclex": "Support the capable client's wish, listen to the family's fear, then use the chain of command or ethics committee."
+ "nclex": "Your first loyalty is the client, before family, colleagues, or policy. Call the ethics committee when conflict will not resolve.",
+ "hook": "“DNR does not mean do not treat.”"
 }

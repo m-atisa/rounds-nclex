@@ -1,89 +1,54 @@
 {
- "center": "Blood pressure",
- "note": "The push of blood on artery walls, highest when the heart squeezes.",
- "branches": [
+ "layout": "decide",
+ "center": "Can I trust this BP reading?",
+ "note": "Look at the client first, then the limb, then the cuff, then the number.",
+ "nclex": "If a reading does not fit a well client, recheck it correctly. If the client has symptoms, act on the client first.",
+ "hook": "Cuff too Small, reading too Steep. Arm too High, reading too Low.",
+ "cues": [
   {
-   "title": "The numbers",
-   "link": "is read as",
-   "kind": "concept",
-   "points": [
-    "Systolic: heart squeezes. Diastolic: heart rests",
-    "Pulse pressure: top minus bottom, normally 30 to 50",
-    "Compare with the client’s own usual reading",
-    "Wide with age: stiff arteries. Narrow: less blood per beat"
-   ]
+   "see": "Pulse pressure narrows and pulse rises after surgery",
+   "do": "Suspect bleeding; report now"
   },
   {
-   "title": "What changes it",
-   "link": "is set by",
-   "kind": "cause",
-   "points": [
-    "Up: stronger pump, tight vessels, more fluid, thick blood",
-    "Down: bleeding, dehydration, wide vessels, weak heart",
-    "Short-term rise: pain, stress, coffee, smoking, exercise"
-   ]
+   "see": "Gray vision while standing for BP check",
+   "do": "Help sit or lie down at once"
   },
   {
-   "title": "Correct technique",
-   "link": "is measured with",
-   "kind": "action",
-   "points": [
-    "Rest 5 minutes, back supported, bare arm at heart level",
-    "Feel the pulse vanish; pump 30 higher",
-    "Let air out 2 to 3 mm Hg per second",
-    "First tap over silence, in adults and children"
-   ]
+   "see": "106/64, but usual BP is 148/86",
+   "do": "Low for this client: assess and report"
   },
   {
-   "title": "Limb choice",
-   "link": "must avoid",
-   "kind": "danger",
-   "points": [
-    "Dialysis fistula, running IV, cast, or injury",
-    "Side with armpit lymph nodes removed",
-    "Both arms out: thigh cuff, listen behind the knee",
-    "Chart the site; thigh reads higher"
-   ]
-  },
-  {
-   "title": "Technique errors",
-   "link": "can be wrong from",
-   "kind": "cause",
-   "points": [
-    "Small cuff or low arm: falsely high",
-    "Large cuff or raised arm: falsely low",
-    "Missed silent gap: falsely low systolic",
-    "Odd number and no symptoms: recheck before acting"
-   ]
-  },
-  {
-   "title": "Drop on standing",
-   "link": "can fall with",
-   "kind": "sign",
-   "points": [
-    "Down 20 systolic or 10 diastolic within 3 minutes",
-    "Lie 5 minutes first, then stand; stay close",
-    "Gray vision or pale: sit or lie down at once",
-    "Never stand a client who may be bleeding"
-   ]
+   "see": "Both arms cannot be used",
+   "do": "Thigh cuff; listen behind knee; chart site"
   }
  ],
- "links": [
+ "start": "The BP number looks odd or does not match what you expected.",
+ "checks": [
   {
-   "from": 0,
-   "to": 1,
-   "label": "A narrow gap plus a fast pulse means falling volume"
+   "ask": "Any confusion, chest pain, short breath, fainting, or pale clammy skin?",
+   "yes": "Act on the client first; call provider",
+   "why": "Over 180/120 with these signs means organs are at risk"
   },
   {
-   "from": 2,
-   "to": 4,
-   "label": "Good technique prevents false highs and lows"
+   "ask": "Is there a fistula, running IV, injury, or lymph node removal here?",
+   "yes": "Use the other arm",
+   "why": "A cuff here can harm the limb or the line"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Low volume and wide vessels make BP drop on standing"
+   "ask": "Is the cuff the wrong size, or the arm off heart level?",
+   "yes": "Fix it, then measure again",
+   "why": "Small cuff or low arm reads high; the opposite reads low"
+  },
+  {
+   "ask": "Did you skip feeling for the pulse before pumping?",
+   "yes": "Feel pulse vanish, pump 30 higher",
+   "why": "A silent gap can hide the true systolic"
+  },
+  {
+   "ask": "Standing: down 20 systolic or 10 diastolic within 3 minutes?",
+   "yes": "Sit down, protect from falls, report",
+   "why": "Either drop alone counts as orthostatic hypotension"
   }
  ],
- "nclex": "If a reading does not fit a well client, recheck it correctly. If the client has symptoms, act on the client first."
+ "otherwise": "Compare with the client’s usual BP. Rest 5 minutes, back supported, retake, then chart the reading and site."
 }

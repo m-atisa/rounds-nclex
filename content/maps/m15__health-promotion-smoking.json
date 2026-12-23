@@ -1,86 +1,74 @@
 {
- "center": "Health promotion and quitting smoking",
- "note": "Prevent lung harm early, and match your help to how ready the client is.",
- "branches": [
+ "layout": "flow",
+ "center": "Helping a client quit smoking",
+ "note": "Match your help to how ready the client is, and keep the door open.",
+ "steps": [
   {
-   "title": "What harms lungs",
-   "link": "is needed because of",
-   "kind": "cause",
+   "title": "Ask",
+   "kind": "test",
    "points": [
-    "Smoke, wood smoke, aerosol sprays, and pollution",
-    "Infections, low hemoglobin, and sedating medicines",
-    "Smoke: more mucus, slower cilia, late symptoms"
-   ]
+    "Ask every client about tobacco",
+    "Pack-years: packs per day times years",
+    "Example: 1½ packs for 20 years is 30"
+   ],
+   "next": "then"
   },
   {
-   "title": "Risks to sort",
-   "link": "starts by sorting",
+   "title": "Advise",
+   "kind": "teach",
+   "points": [
+    "“Quitting is the best thing for your lungs.”",
+    "No threats, shame, or “why” questions"
+   ],
+   "next": "then"
+  },
+  {
+   "title": "Assess readiness",
    "kind": "concept",
    "points": [
-    "Can change: pressure, weight, diabetes, smoking, stress",
-    "Cannot change: age, family history, genetics",
-    "Pack-years = packs per day × years"
-   ]
+    "Not ready: respect it; offer help later",
+    "Ready: make a plan today"
+   ],
+   "next": "if ready"
   },
   {
-   "title": "Vaccines and clean air",
-   "link": "prevents illness with",
-   "kind": "action",
-   "points": [
-    "Yearly flu vaccine for client and household",
-    "Pneumococcal vaccine: age 50 and up, or lung disease",
-    "Poor air day: stay inside, windows closed"
-   ]
-  },
-  {
-   "title": "Ready or not?",
-   "link": "asks every client:",
-   "kind": "action",
-   "points": [
-    "Ask, advise, assess, assist, arrange",
-    "Not ready: respect the choice, keep door open",
-    "Ready: quit date, triggers, quitline, medicine",
-    "No threats, shame, or \"why\" questions"
-   ]
-  },
-  {
-   "title": "Quitting aids",
-   "link": "is supported by",
+   "title": "Assist",
    "kind": "med",
    "points": [
-    "Patch plus gum or lozenge beats patch alone",
+    "Quit date, triggers, counseling",
+    "Patch plus gum beats patch alone",
     "Gum: chew, park; no coffee or soda",
-    "Varenicline: with food, report mood changes",
-    "Bupropion: not with a seizure disorder"
-   ]
+    "No bupropion with a seizure disorder"
+   ],
+   "next": "then"
   },
   {
-   "title": "Expected or danger?",
-   "link": "watches for",
-   "kind": "danger",
+   "title": "Arrange follow-up",
+   "kind": "action",
    "points": [
-    "Expected: irritable, hungry, cough worse for a while",
-    "Too much nicotine: nausea, dizziness, palpitations",
-    "Smoking near oxygen: fire risk, act first"
+    "Quitline or visit; a slip is not failure",
+    "Worse cough and irritability are expected"
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "a ready client gets medicine plus counseling"
+   "see": "Smoking near home oxygen",
+   "do": "Fire risk: stop it now, then teach"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "smoking on a patch can cause nicotine excess"
+   "see": "Nausea, dizziness, palpitations on nicotine replacement",
+   "do": "Suspect too much nicotine; ask about smoking"
   },
   {
-   "from": 0,
-   "to": 2,
-   "label": "infection and irritants trigger flares"
+   "see": "“I have COPD, so I skip vaccines”",
+   "do": "Correct it: flu yearly; ask about pneumococcal"
+  },
+  {
+   "see": "Poor air quality day and lung disease",
+   "do": "Stay inside; windows closed"
   }
  ],
- "nclex": "Assess readiness before you plan. If oxygen and cigarettes are in the same room, handle that safety risk first."
+ "nclex": "Assess readiness before planning. “I’m not ready” means respect and an open door, not a quit date.",
+ "hook": "The 5 A’s: Ask, Advise, Assess, Assist, Arrange."
 }

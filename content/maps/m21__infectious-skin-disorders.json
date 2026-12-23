@@ -1,90 +1,91 @@
 {
- "center": "Infectious skin disorders",
- "note": "Germs, fungi, or parasites get past the skin barrier; the pattern tells you which one.",
- "branches": [
+ "layout": "compare",
+ "center": "Four germs, four skin clues",
+ "note": "Each germ leaves its own clue. The clue tells you the isolation and the teaching.",
+ "columns": [
   {
-   "title": "Four causes, four clues",
-   "link": "is caused by",
-   "kind": "cause",
-   "points": [
-    "Bacteria: impetigo, honey-colored crusts",
-    "Viruses: blisters in chickenpox, shingles, cold sores",
-    "Fungi: itchy, scaly, warm and moist areas",
-    "Parasites: nits on hair, or thin burrows that itch at night"
+   "title": "Bacteria: impetigo",
+   "kind": "med"
+  },
+  {
+   "title": "Virus: chickenpox",
+   "kind": "danger"
+  },
+  {
+   "title": "Fungus: tinea",
+   "kind": "teach"
+  },
+  {
+   "title": "Parasite: lice, scabies",
+   "kind": "cause"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Classic clue",
+   "cells": [
+    "Honey-colored crusts",
+    "Itchy blisters in different stages at once",
+    "Ring-shaped scaly patch; cracks between toes",
+    "Nits on hair, or itchy burrows"
    ]
   },
   {
-   "title": "Chickenpox and shingles",
-   "link": "includes the virus of",
-   "kind": "sign",
-   "points": [
-    "Chickenpox: spots, blisters, and crusts all at once",
-    "Shingles: painful band of blisters on one side",
-    "Shingles fluid can give chickenpox to non-immune people",
-    "Immune staff only; never pregnant or non-immune staff"
+   "label": "Precautions",
+   "cells": [
+    "Contact until 24 hours of antibiotics",
+    "Airborne plus contact until all lesions crust",
+    "Standard; do not share personal items",
+    "Contact; scabies until 24 hours after treatment"
    ]
   },
   {
-   "title": "Precautions and when to stop",
-   "link": "is contained with",
-   "kind": "action",
-   "points": [
-    "Chickenpox, widespread shingles: airborne plus contact until all crusted",
-    "Shingles in one area, healthy client: cover it, standard precautions",
-    "Impetigo: contact until 24 hours of antibiotics",
-    "Scabies: contact until 24 hours after treatment"
+   "label": "Treatment",
+   "cells": [
+    "Wash off crusts, then antibiotic ointment",
+    "Cool baths, short nails, acetaminophen",
+    "Keep dry; finish the antifungal",
+    "Lice: medicine, comb nits. Scabies: cream neck to toes"
    ]
   },
   {
-   "title": "Treat it fully",
-   "link": "is cleared by",
-   "kind": "med",
-   "points": [
-    "Impetigo: wash off crusts, then antibiotic ointment",
-    "Fungus: finish the antifungal even after itching stops",
-    "Lice: no conditioner first, comb nits, recheck in a week",
-    "Scabies: whole household at once, neck to toes"
+   "label": "Back to school",
+   "cells": [
+    "24 hours after treatment starts",
+    "When every lesion is crusted",
+    "Once treatment starts; shower shoes, dry feet",
+    "Follow policy; treat close contacts too"
    ]
   },
   {
-   "title": "Teach the family",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Do not share combs, hats, towels, or shoes",
-    "Hot-wash bedding; bag items that cannot be washed",
-    "No foggers; vacuum instead",
-    "Scabies itch can last 2 to 4 weeks after cure"
-   ]
-  },
-  {
-   "title": "Act now",
-   "link": "becomes dangerous with",
-   "kind": "danger",
-   "points": [
-    "Fever with spreading redness or pus: call the provider",
-    "Aspirin plus viral illness, vomiting, sleepiness: possible Reye syndrome",
-    "Any fungal infection with a weak immune system",
-    "Pregnant or non-immune staff exposed: employee health now"
+   "label": "Common mistake",
+   "cells": [
+    "Sharing towels",
+    "Giving aspirin: Reye syndrome",
+    "Stopping when the itch stops",
+    "Conditioner before lice medicine; it blocks the drug"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Clean hands, short nails, no shared towels, combs, or hats",
+  "Fever with fast-spreading redness needs care now"
+ ],
+ "tell": "Honey crust is bacteria. Blisters are virus. Ring or cracks are fungus. Nits or burrows are parasites.",
+ "cues": [
   {
-   "from": 0,
-   "to": 2,
-   "label": "How a germ spreads decides the precautions"
+   "see": "Scabies itch two weeks after treatment",
+   "do": "Expected for 2 to 4 weeks; reassure"
   },
   {
-   "from": 1,
-   "to": 5,
-   "label": "Varicella can harm pregnancy and weak immune systems"
+   "see": "Pregnant, nonimmune nurse assigned to chickenpox",
+   "do": "Change the assignment"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Skipped doses or shared items bring it back"
+   "see": "Scabies found in one family member",
+   "do": "Treat all close contacts at the same time"
   }
  ],
- "nclex": "Chickenpox stays contagious until every lesion is crusted. A gown and N95 do not replace immunity, so assign only staff with documented immunity."
+ "nclex": "Start the right precautions first, then treat. Chickenpox needs a negative-pressure room and staff who are immune.",
+ "hook": "Bacteria: honey. Virus: bubbles. Fungus: rings. Bugs: burrows."
 }

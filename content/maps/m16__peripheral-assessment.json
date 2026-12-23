@@ -1,89 +1,68 @@
 {
- "center": "Cardiovascular and pulse assessment",
- "note": "Clues you see, feel, and hear that show if blood reaches the body.",
- "branches": [
+ "layout": "ladder",
+ "center": "Pulse strength: what 0 to 4+ means",
+ "note": "Grade the pulse, compare both sides, and ask if it is new.",
+ "nclex": "A new change on one side is more urgent than an old, stable abnormal finding.",
+ "hook": "Artery trouble: pale, cool, pulseless. Vein clot: warm, red, swollen.",
+ "cues": [
   {
-   "title": "Ask and look first",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "Ask about pain, fatigue, short breath, and lightheadedness",
-    "Chest pain: provokes, quality, region, severity, timing",
-    "Then inspect, palpate, percuss, and listen",
-    "Look for blue lips, pallor, swelling, and neck veins"
-   ]
+   "see": "Warm, red, swollen calf on one side",
+   "do": "Possible vein clot: no rubbing, notify provider"
   },
   {
-   "title": "Five pulse checks",
-   "link": "is measured by",
-   "kind": "test",
-   "points": [
-    "Rate, rhythm, volume, elasticity, and equal sides",
-    "0 absent, 1+ weak, 2+ normal, 4+ bounding",
-    "Use fingertips, never the thumb",
-    "Compare with the other side and with yesterday"
-   ]
+   "see": "Radial counted higher than apical",
+   "do": "Impossible: two nurses recount together"
   },
   {
-   "title": "Apical pulse",
-   "link": "is most accurate with",
-   "kind": "action",
-   "points": [
-    "Fifth rib space, left midclavicular line, one full minute",
-    "Use for irregular pulse, heart drugs, and young children",
-    "Two nurses count together to find a pulse deficit",
-    "Radial can never be higher than apical; recount"
-   ]
+   "see": "Slow refill and cold hands from outdoors",
+   "do": "Warm the hands, then recheck"
   },
   {
-   "title": "Neck clues",
-   "link": "can show",
-   "kind": "sign",
-   "points": [
-    "Bulging neck veins: right heart backing up or fluid overload",
-    "Flat neck veins are normal, or fit low volume",
-    "Blowing carotid sound: narrowing and stroke risk",
-    "Press one carotid at a time"
-   ]
-  },
-  {
-   "title": "Weak or hidden pulse",
-   "link": "is clarified with",
-   "kind": "action",
-   "points": [
-    "Doppler: gel, 45-degree angle, mark the spot",
-    "Refill is normally under 2 to 3 seconds",
-    "Cold hands slow refill: warm them, then recheck"
-   ]
-  },
-  {
-   "title": "Limb in danger",
-   "link": "becomes urgent with",
-   "kind": "danger",
-   "points": [
-    "New cold, pale, pulseless foot: report now",
-    "Cool, hairless leg: poor artery flow",
-    "Warm, red, swollen calf: possible vein clot",
-    "New neck vein bulging with crackles: sit up, report"
-   ]
+   "see": "Whooshing sound over the carotid",
+   "do": "Report: narrowing, stroke risk; press one side only"
   }
  ],
- "links": [
+ "axis": "Pulse gets stronger",
+ "levels": [
   {
-   "from": 1,
-   "to": 5,
-   "label": "Comparing sides reveals the limb that is losing blood flow"
+   "title": "0: absent",
+   "signs": [
+    "Cannot feel it; foot may be pale, cold",
+    "New and one-sided: limb is in danger"
+   ],
+   "do": "Try Doppler with gel, 45-degree angle. New loss: notify provider now."
   },
   {
-   "from": 2,
-   "to": 1,
-   "label": "An irregular radial pulse means count the apical"
+   "title": "1+: weak, thready",
+   "signs": [
+    "Easy to lose under your fingers",
+    "Low blood volume or weak heart output"
+   ],
+   "do": "Check BP, skin, urine, and bleeding. Compare with baseline."
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Use a Doppler to confirm, but do not delay reporting"
+   "title": "2+: normal",
+   "signs": [
+    "Easy to feel, equal on both sides",
+    "Refill under 2 to 3 seconds"
+   ],
+   "do": "Chart it. Irregular rhythm: count apical one full minute."
+  },
+  {
+   "title": "3+: full",
+   "signs": [
+    "Stronger than usual",
+    "Exercise, fever, or anxiety"
+   ],
+   "do": "Let the client rest, check temperature, then recount."
+  },
+  {
+   "title": "4+: bounding",
+   "signs": [
+    "You cannot press it away",
+    "Fluid overload: swollen neck veins, crackles"
+   ],
+   "do": "Sit the client up, check lungs and weight, report."
   }
- ],
- "nclex": "Compare side to side and with the baseline. A new change on one side is more urgent than an old, stable abnormal finding."
+ ]
 }

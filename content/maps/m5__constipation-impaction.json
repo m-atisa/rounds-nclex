@@ -1,85 +1,66 @@
 {
- "center": "Constipation and fecal impaction",
- "note": "The longer stool sits, the harder it gets. Keep it moving, or remove it safely.",
- "branches": [
+ "layout": "pathway",
+ "center": "From constipation to impaction",
+ "note": "Stool that sits loses water, hardens, and finally blocks the way out.",
+ "causes": [
+  "Opioids, iron, antihistamines, some antacids",
+  "Bed rest and too little activity",
+  "Low fiber or low fluid",
+  "Ignoring the urge; no privacy",
+  "Laxative overuse weakens reflexes"
+ ],
+ "chain": [
+  "Stool moves slowly through the colon",
+  "Colon keeps pulling water out",
+  "Stool turns into a hard, stuck mass",
+  "Pressure harms the bowel wall; urine may back up"
+ ],
+ "early": [
+  "Fewer than 3 stools a week",
+  "Hard, dry stool with straining",
+  "Gas and belly discomfort"
+ ],
+ "late": [
+  "Liquid seepage, no formed stool",
+  "Rectal pain; urge but nothing passes",
+  "Nausea, vomiting, swollen belly"
+ ],
+ "actions": [
   {
-   "title": "How stool gets stuck",
-   "link": "happens when",
-   "kind": "cause",
-   "points": [
-    "Slow stool loses water and turns hard and dry.",
-    "Opioids, iron, antihistamines, antacids, antidepressants constipate.",
-    "Bed rest, low fluid, no privacy, ignoring the urge."
-   ]
+   "do": "Rule out a blockage before any laxative",
+   "why": "Pushing against a blockage can burst the bowel."
   },
   {
-   "title": "Constipation signs",
-   "link": "shows up as",
-   "kind": "sign",
-   "points": [
-    "Fewer than 3 stools a week, hard stool, straining.",
-    "Judge by a change from the client's usual pattern.",
-    "3 a day to 3 a week can be normal."
-   ]
+   "do": "Seepage? Check for impaction; no antidiarrheal",
+   "why": "Slowing the bowel makes the mass worse."
   },
   {
-   "title": "Impaction signs",
-   "link": "can become",
-   "kind": "sign",
-   "points": [
-    "Liquid, foul seepage with no formed stool.",
-    "Rectal pain, urges with no result, poor appetite, nausea.",
-    "Can also block urine flow."
-   ]
+   "do": "Remove impaction gently, as ordered; watch the pulse",
+   "why": "Touching the rectum can slow the heart."
   },
   {
-   "title": "Prevent and teach",
-   "link": "is prevented by",
-   "kind": "teach",
-   "points": [
-    "Fiber: 25 g women, 38 g men, always with fluid.",
-    "Toilet after breakfast, feet up, lean forward, no rush.",
-    "Child holding stool: toilet routine, never punish, consider abuse."
-   ]
+   "do": "Add fluid along with fiber",
+   "why": "Goal: 25 g women, 38 g men. Dry fiber hardens."
   },
   {
-   "title": "Treat it safely",
-   "link": "is treated with",
-   "kind": "med",
-   "points": [
-    "Try fiber, fluid, and activity before laxatives.",
-    "Opioid constipation: add a stimulant such as senna.",
-    "Manual removal: small pieces, check the pulse, nurse only."
-   ]
-  },
-  {
-   "title": "Stop and report",
-   "link": "is dangerous when",
-   "kind": "danger",
-   "points": [
-    "Vomiting, distention, no gas: hold laxatives and notify.",
-    "Rigid belly and fever: possible hole in the bowel.",
-    "Pulse drops during removal: stop, lay flat, monitor.",
-    "Lasting change in habits: refer to the provider."
-   ]
+   "do": "Toilet after breakfast, feet up, with privacy",
+   "why": "Eating triggers the natural urge."
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 2,
-   "to": 5,
-   "label": "An antidiarrheal makes an impaction worse"
+   "see": "Leaking liquid, no formed stool for days",
+   "do": "Assess for impaction"
   },
   {
-   "from": 3,
-   "to": 1,
-   "label": "Fiber without fluid makes stool harder"
+   "see": "Pulse drops during manual removal",
+   "do": "Stop right away; check vital signs"
   },
   {
-   "from": 0,
-   "to": 4,
-   "label": "A softener alone cannot overcome opioid slowing"
+   "see": "Starting opioids",
+   "do": "Ask for a stimulant such as senna"
   }
  ],
- "nclex": "Liquid stool after days without a formed stool is impaction until proven otherwise. Assess before giving any bowel drug."
+ "nclex": "Liquid stool in a constipated client is impaction until proven otherwise. Assess first, and give no antidiarrheal.",
+ "hook": "“Water leaks around a rock.” The leak is not diarrhea."
 }

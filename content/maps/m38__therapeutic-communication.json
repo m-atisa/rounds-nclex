@@ -1,90 +1,85 @@
 {
- "center": "Therapeutic and assertive communication",
- "note": "Pick the reply that keeps the client talking, unless there is danger.",
- "branches": [
+ "layout": "compare",
+ "center": "Replies that open or close talk",
+ "note": "A good reply stays on the client’s feeling and invites them to say more.",
+ "columns": [
   {
-   "title": "Clear message",
-   "link": "starts with a",
-   "kind": "concept",
-   "points": [
-    "Simple words, right time, right pace",
-    "Words and body language match",
-    "Be honest: “I will find out”",
-    "It worked only if the client understood"
+   "title": "Opens the talk",
+   "kind": "action"
+  },
+  {
+   "title": "Shuts it down",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Client is afraid",
+   "cells": [
+    "“Tell me what is most frightening.”",
+    "“Don’t worry, it will be fine.” This is false reassurance"
    ]
   },
   {
-   "title": "Nonverbal cues",
-   "link": "is read through",
-   "kind": "sign",
-   "points": [
-    "Read in context, with culture and setting",
-    "Describe it and ask; do not assume",
-    "Ask before you touch",
-    "Chart behavior, not labels"
+   "label": "Client feels ignored",
+   "cells": [
+    "“You feel unheard. Tell me more.”",
+    "“Our nurses work very hard.” This is defensive"
    ]
   },
   {
-   "title": "Replies that help",
-   "link": "opens up with",
-   "kind": "action",
-   "points": [
-    "Open question: “What worries you most?”",
-    "Reflection: “You feel unheard”",
-    "Silence: sit and stay attentive",
-    "Focused question for urgent facts"
+   "label": "Client wants advice",
+   "cells": [
+    "“What matters most to you as you decide?”",
+    "“If I were you, I would do it.” This is advice"
    ]
   },
   {
-   "title": "Replies that block",
-   "link": "is shut down by",
-   "kind": "danger",
-   "points": [
-    "False reassurance: “It will be fine”",
-    "Advice: “If I were you…”",
-    "“Why” questions and judgment",
-    "Changing the subject; being defensive"
+   "label": "Client skipped treatment",
+   "cells": [
+    "“What made it hard this week?”",
+    "“Why didn’t you take it?” This sounds like blame"
    ]
   },
   {
-   "title": "Speak up assertively",
-   "link": "protects clients with",
-   "kind": "action",
-   "points": [
-    "“I” statement, finding, clear request",
-    "Passive backs off; aggressive attacks",
-    "Repeat calmly after pushback",
-    "Client worse: call rapid response"
+   "label": "Client is crying",
+   "cells": [
+    "Sit quietly and stay attentive",
+    "“Let’s talk about lunch.” This changes the subject"
    ]
   },
   {
-   "title": "Channel and check",
-   "link": "is confirmed by",
-   "kind": "teach",
-   "points": [
-    "Urgent: phone or in person, not portal",
-    "Use the approved secure system",
-    "A nod is not proof",
-    "Ask the client to explain or show"
+   "label": "Provider brushes you off",
+   "cells": [
+    "“I am concerned. This is new. Please assess now.”",
+    "“Sorry to bother you” is passive; “You never listen” is aggressive"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Body language: describe it and ask; never assume",
+  "A nod is not proof; ask the client to explain or show",
+  "Urgent news goes by phone or in person, not by portal"
+ ],
+ "tell": "Cross out any reply that promises, advises, judges, asks “why,” or changes the subject. Then pick the one about the feeling.",
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "a cue tells you what to explore"
+   "see": "Says “I’m fine” but looks tearful",
+   "do": "“I notice tears. Tell me what is happening.”"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "blocked talk hides poor understanding"
+   "see": "Sudden stroke signs",
+   "do": "Ask: “When were they last acting normally?”"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "urgent concerns need a direct voice"
+   "see": "Client worsens; provider delays",
+   "do": "Call rapid response; do not wait"
+  },
+  {
+   "see": "Portal message: swollen lips or self-harm thoughts",
+   "do": "Phone right now"
   }
  ],
- "nclex": "Cross out replies that promise, advise, judge, or change the subject. Then pick the one about feelings."
+ "nclex": "If the client is in physical danger, act first. Otherwise explore the feeling before giving facts.",
+ "hook": "Open door: What, Tell me, You feel. Closed door: Why, Don’t worry, If I were you."
 }

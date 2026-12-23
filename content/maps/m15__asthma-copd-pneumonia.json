@@ -1,84 +1,94 @@
 {
- "center": "Asthma, COPD, and pneumonia",
- "note": "Three threats to oxygen. For each one, ask: is this client tiring out?",
- "branches": [
+ "layout": "compare",
+ "center": "Asthma, COPD, or pneumonia?",
+ "note": "Findings all over the lungs point to airways. Findings over one lobe point to infection.",
+ "columns": [
   {
    "title": "Asthma",
-   "link": "narrows airways in",
-   "kind": "concept",
-   "points": [
-    "Reversible spasm, swelling, and mucus trap air",
-    "Narrow lower airways: wheezes in all fields; long breath out",
-    "Triggers: smoke, pollen, respiratory infection"
-   ]
+   "kind": "action"
   },
   {
    "title": "COPD",
-   "link": "permanently damages in",
-   "kind": "concept",
-   "points": [
-    "Keeps carbon dioxide; oxygen goal usually 88–92%",
-    "Barrel chest and clubbing are baseline",
-    "Flare: worse than usual, green sputum, more rescue use"
-   ]
+   "kind": "concept"
   },
   {
    "title": "Pneumonia",
-   "link": "fills alveoli in",
-   "kind": "concept",
-   "points": [
-    "Crackles over one lobe, fever, colored sputum",
-    "Older adult: confusion, maybe no fever",
-    "Dysphagia, stroke, or reflux raises aspiration risk"
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "What is wrong",
+   "cells": [
+    "Spasm, swelling, mucus; mostly reversible",
+    "Permanent damage; carbon dioxide stays in",
+    "Infected alveoli fill with fluid"
    ]
   },
   {
-   "title": "Acute asthma steps",
-   "link": "is treated by",
-   "kind": "action",
-   "points": [
+   "label": "What you hear",
+   "cells": [
+    "Wheezes in all fields; long breath out",
+    "Quiet sounds, wheezes, rhonchi",
+    "Crackles or bronchial sounds over one lobe"
+   ]
+  },
+  {
+   "label": "Main clues",
+   "cells": [
+    "Tight chest after smoke, pollen, or a cold",
+    "Barrel chest and clubbing are baseline",
+    "Fever, colored sputum; older adults: new confusion"
+   ]
+  },
+  {
+   "label": "Oxygen goal",
+   "cells": [
+    "The prescribed target",
+    "Often 88–92%",
+    "Prescribed target; 88–92% if client retains carbon dioxide"
+   ]
+  },
+  {
+   "label": "Do first",
+   "cells": [
     "Sit up, oxygen, albuterol, steroid, reassess",
-    "Never sedate; restlessness means low oxygen",
-    "Louder wheeze with better speech means improvement"
+    "Sit up, bronchodilator, pursed lips, oxygen to target",
+    "Sit up, oxygen, cultures, then antibiotic without delay"
    ]
   },
   {
-   "title": "Pneumonia and COPD care",
-   "link": "is managed with",
-   "kind": "action",
-   "points": [
-    "Cultures first, then antibiotics without delay",
-    "Head up 30° or more; swallow screen first",
-    "COPD: pursed-lip breathing, paced activity, lower excess oxygen"
-   ]
-  },
-  {
-   "title": "Failure signs and zones",
-   "link": "turns deadly when",
-   "kind": "danger",
-   "points": [
-    "Silent chest, drowsy, slowing breaths: call rapid response",
-    "Normal or rising CO₂ while breathing fast means tiring",
-    "Peak flow: green 80%, yellow 50–79%, red under 50%"
+   "label": "Teach",
+   "cells": [
+    "Daily controller; peak flow zones",
+    "Quit smoking; pace activity; report sputum changes",
+    "Finish antibiotics; spirometer, fluids, vaccines"
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Upright position, oxygen to target, watch for tiring",
+  "Drowsy or confused means trouble, not rest"
+ ],
+ "tell": "Judge a COPD flare against that client’s usual: more breathless, more or greener sputum, more rescue inhaler use.",
+ "cues": [
   {
-   "from": 0,
-   "to": 5,
-   "label": "tired muscles let carbon dioxide rise"
+   "see": "Wheezing stops, client drowsy, breathing slows",
+   "do": "Silent chest: call rapid response; stay"
   },
   {
-   "from": 2,
-   "to": 0,
-   "label": "infection can trigger an asthma flare"
+   "see": "Peak flow under 50% of personal best",
+   "do": "Red zone: rescue medicine and emergency care"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "too much oxygen can make a retainer drowsy"
+   "see": "Restless client in an asthma attack",
+   "do": "Treat low oxygen; never sedate"
+  },
+  {
+   "see": "Stroke client with a weak cough",
+   "do": "Nothing by mouth until a swallow screen"
   }
  ],
- "nclex": "The quiet, sleepy client is sicker than the loud, wheezing one. See that client first and call for help."
+ "nclex": "The quiet, sleepy client is sicker than the loud, wheezing one. See that client first.",
+ "hook": "Asthma: all over, comes and goes. COPD: all over, stays. Pneumonia: one place, plus fever."
 }

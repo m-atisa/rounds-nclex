@@ -1,90 +1,67 @@
 {
- "center": "Quality improvement: a loop that never ends",
- "note": "Measure, compare, test small, check, repeat.",
- "branches": [
+ "layout": "cycle",
+ "center": "PDSA: a small test that repeats",
+ "note": "Predict, test small, check the numbers, then decide. Then go around again.",
+ "nclex": "Percent done is process; rate of harm is outcome. Never adopt before Study, and never let paperwork outrank a client.",
+ "hook": "Structure: what we have. Process: what we do. Outcome: what the client gets.",
+ "cues": [
   {
-   "title": "Review the care",
-   "link": "starts by asking",
-   "kind": "test",
-   "points": [
-    "One profession: intraprofessional; several: interprofessional",
-    "During the stay: concurrent audit",
-    "After discharge: retrospective audit",
-    "Peer review: preset standards, never punishment"
-   ]
+   "see": "Audit shows a client missed clot prevention now",
+   "do": "Check that client, call provider, then report"
   },
   {
-   "title": "Compare and measure",
-   "link": "is judged by",
-   "kind": "test",
-   "points": [
-    "Structure: staff, equipment, skill mix",
-    "Process: was the step done?",
-    "Outcome: what happened to the client",
-    "Rate = events ÷ device days × 1,000"
-   ]
+   "see": "4 infections in 2,000 catheter days",
+   "do": "Rate is 2 per 1,000 device days"
   },
   {
-   "title": "Resource use",
-   "link": "can show",
-   "kind": "cause",
-   "points": [
-    "Overuse: given but will not help",
-    "Underuse: helpful care not given",
-    "Misuse: right care done wrong",
-    "Unneeded catheter: remove it by protocol"
-   ]
+   "see": "Pilot looks good on day two",
+   "do": "Finish Study before spreading it"
   },
   {
-   "title": "Test a change (PDSA)",
-   "link": "is handled by",
-   "kind": "action",
-   "points": [
-    "Plan: goal, prediction, who, data",
-    "Do: small test, record problems",
-    "Study: compare results with prediction",
-    "Act: adopt, adapt, or abandon"
-   ]
-  },
+   "see": "New faster workflow skips barcode scanning",
+   "do": "Stop: cut waste, never safety steps"
+  }
+ ],
+ "steps": [
   {
-   "title": "Name the program",
-   "link": "begins with",
+   "title": "Plan",
    "kind": "concept",
    "points": [
-    "TQM: whole-organization philosophy",
-    "CQI: one problem, step by step",
-    "Six Sigma: fewer defects; Lean: less waste",
-    "Quality assurance: check results after change"
-   ]
+    "Set a goal and predict the result",
+    "Decide who, what, where, when, which data",
+    "Find gaps: audits, benchmarks, peer review"
+   ],
+   "next": "try it small"
   },
   {
-   "title": "Client before project",
-   "link": "protects by",
-   "kind": "danger",
+   "title": "Do",
+   "kind": "action",
    "points": [
-    "Audit gap: check that client first",
-    "Never drop a safety step to save time",
-    "Do not spread before Study",
-    "Aides log data; the RN interprets"
-   ]
-  }
- ],
- "links": [
-  {
-   "from": 1,
-   "to": 3,
-   "label": "The biggest harmful gap picks the test"
+    "Test on a small scale, like one unit",
+    "Record data and problems as they happen",
+    "Client needs insulin: give it, log the delay"
+   ],
+   "next": "look at the data"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Concurrent audits can still prevent harm"
+   "title": "Study",
+   "kind": "test",
+   "points": [
+    "Compare results with your prediction",
+    "Process: percent of steps done",
+    "Outcome: infections, falls, readmissions"
+   ],
+   "next": "decide what to do"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "Results are checked again after spreading"
+   "title": "Act",
+   "kind": "teach",
+   "points": [
+    "Goal met: adopt",
+    "Mostly works, one barrier: adapt and retest",
+    "Worse: abandon and plan again"
+   ],
+   "next": "start the next cycle"
   }
- ],
- "nclex": "Find the clue word: percent done is process, rate of harm is outcome. Never adopt before Study, and never let paperwork outrank a client."
+ ]
 }

@@ -1,85 +1,113 @@
 {
- "center": "How the bowel works and fails",
- "note": "How speed through the colon decides the stool, and when the problem is an emergency.",
- "branches": [
+ "layout": "tree",
+ "center": "When the bowel goes wrong",
+ "note": "The colon soaks up water. Speed decides whether stool is loose or hard.",
+ "groups": [
   {
-   "title": "Normal stool",
-   "link": "depends on",
-   "kind": "concept",
-   "points": [
-    "Soft, formed, brown, about 75% water.",
-    "The colon soaks up water. More time means harder stool.",
-    "Eating triggers the urge to go, often after breakfast."
-   ]
-  },
-  {
-   "title": "What changes the speed",
-   "link": "is changed by",
+   "title": "Too fast",
    "kind": "cause",
-   "points": [
-    "Slows: opioids, iron, bed rest, low fiber, low fluid, surgery.",
-    "Speeds: antibiotics, laxatives, stress.",
-    "Pain or no privacy makes people hold stool."
+   "link": "loses water",
+   "children": [
+    {
+     "title": "Diarrhea",
+     "points": [
+      "Fluid and electrolytes first",
+      "Then protect the skin",
+      "Infants and elders dry out fastest"
+     ]
+    }
    ]
   },
   {
-   "title": "Too fast: diarrhea",
-   "link": "when fast becomes",
-   "kind": "sign",
-   "points": [
-    "Fluid and electrolyte loss comes first, then skin breakdown.",
-    "Infants and older adults dry out fastest.",
-    "Keep the commode close. Clean, pat dry, apply a barrier."
+   "title": "Too slow",
+   "kind": "concept",
+   "link": "gets hard",
+   "children": [
+    {
+     "title": "Constipation",
+     "points": [
+      "Under 3 stools a week, or hard to pass"
+     ]
+    },
+    {
+     "title": "Impaction",
+     "points": [
+      "Liquid seeps around a stuck mass",
+      "Not true diarrhea"
+     ]
+    }
    ]
   },
   {
-   "title": "Too slow: constipation",
-   "link": "when slow becomes",
-   "kind": "sign",
-   "points": [
-    "Fewer than 3 a week OR hard to pass, even if daily.",
-    "Liquid seepage after days without stool: suspect impaction.",
-    "Check for impaction before any antidiarrheal."
-   ]
-  },
-  {
-   "title": "Stopped: obstruction",
-   "link": "when stopped becomes",
+   "title": "Stopped",
    "kind": "danger",
-   "points": [
-    "Distention, vomiting, no stool, no gas.",
-    "Mechanical block: early high-pitched sounds. Ileus: quiet or absent.",
-    "Nothing by mouth. No laxative. Notify the provider.",
-    "Firm, painful hernia with vomiting: see first."
+   "link": "can perforate",
+   "children": [
+    {
+     "title": "Mechanical blockage",
+     "points": [
+      "Scar bands, hernia, twist, or telescoping",
+      "High-pitched sounds early"
+     ]
+    },
+    {
+     "title": "Paralytic ileus",
+     "points": [
+      "Bowel is open but not moving",
+      "Quiet or no bowel sounds"
+     ]
+    }
    ]
   },
   {
-   "title": "Inflamed pouches",
-   "link": "can also develop",
-   "kind": "danger",
-   "points": [
-    "Diverticulosis: pouches only. Diverticulitis: inflamed, lower left pain, fever.",
-    "Can block, perforate, or bleed.",
-    "Rigid belly with sudden severe pain: perforation. Report immediately."
+   "title": "Pouches",
+   "kind": "sign",
+   "link": "can inflame",
+   "children": [
+    {
+     "title": "Diverticulosis",
+     "points": [
+      "Pouches are there"
+     ]
+    },
+    {
+     "title": "Diverticulitis",
+     "points": [
+      "Pouches inflamed: pain and fever",
+      "Can block, burst, or bleed"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "No control",
+   "kind": "action",
+   "link": "find the cause",
+   "children": [
+    {
+     "title": "Fecal incontinence",
+     "points": [
+      "A sign, not a disease",
+      "Check nerves, muscle, mood, impaction"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 4,
-   "label": "Surgery and opioids can stop the bowel (ileus)"
+   "see": "Firm, painful hernia with vomiting",
+   "do": "See first; bowel may be trapped"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "Impaction seepage looks like diarrhea"
+   "see": "Sudden worse pain, rigid belly, fever",
+   "do": "Suspect perforation; report now"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Both can end in perforation"
+   "see": "Gas and bloating after surgery",
+   "do": "Help client walk, if allowed"
   }
  ],
- "nclex": "Distended belly, vomiting, and no gas means the bowel may be blocked: put nothing in, and notify the provider. A rigid belly is an emergency."
+ "nclex": "No stool, no gas, vomiting, and a swollen belly mean blockage. Report it fast and give no laxative.",
+ "hook": "“-osis: pouches exist. -itis: pouches are on fire.”"
 }

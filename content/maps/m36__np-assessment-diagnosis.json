@@ -1,86 +1,62 @@
 {
- "center": "Assessment and nursing diagnosis",
- "note": "Gather good data, find the pattern, then name a problem nurses can treat.",
- "branches": [
+ "layout": "flow",
+ "center": "From cues to a nursing diagnosis",
+ "note": "One case all the way through: a client after surgery.",
+ "steps": [
   {
-   "title": "Collect data",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "Assessment is ongoing; every later phase is built on it.",
-    "Subjective: what the client or family says.",
-    "Objective: what you see, hear, or measure.",
-    "Sources disagree? Resolve it before acting."
-   ]
-  },
-  {
-   "title": "Analyze cues",
-   "link": "makes sense through",
+   "title": "Collect",
    "kind": "test",
    "points": [
-    "Compare with normal ranges and the client's own baseline.",
-    "Group related cues to see the pattern.",
-    "Look for gaps and findings that do not match."
-   ]
+    "Subjective: client says “It hurts to cough.”",
+    "Objective: crackles, weak cough, SpO2 91 percent.",
+    "Parents speak for infants; do not rush older adults."
+   ],
+   "next": "Then sort"
   },
   {
-   "title": "Types of diagnosis",
-   "link": "is sorted into",
+   "title": "Analyze",
    "kind": "concept",
    "points": [
-    "Problem-focused: signs are present now.",
-    "Risk: risk factors only, no signs yet.",
-    "Health promotion: the client wants to improve.",
-    "Syndrome: a group of diagnoses that occur together."
-   ]
+    "Compare with normal and with this client’s baseline.",
+    "Cluster: crackles, weak cough, and low oxygen fit together.",
+    "Look for gaps and things that do not match."
+   ],
+   "next": "Then name it"
   },
   {
-   "title": "Write the statement",
-   "link": "is written with",
+   "title": "Name the problem",
+   "kind": "sign",
+   "points": [
+    "Nursing: a response nurses treat (airway clearance).",
+    "Medical: the disease (pneumonia).",
+    "Collaborative: a complication you watch for with the provider."
+   ],
+   "next": "Then write it"
+  },
+  {
+   "title": "Write it right",
    "kind": "action",
    "points": [
-    "Problem-focused: problem, related to cause, as evidenced by signs.",
-    "Risk: label plus risk factors. Never \"as evidenced by.\"",
-    "Choose a cause nurses can treat, not a disease."
-   ]
-  },
-  {
-   "title": "Whose problem is it?",
-   "link": "is separated from",
-   "kind": "teach",
-   "points": [
-    "Nursing diagnosis: a client response; the RN makes it.",
-    "Medical diagnosis: a disease named by the provider.",
-    "Collaborative problem: a complication watched with the provider."
-   ]
-  },
-  {
-   "title": "Traps and red flags",
-   "link": "goes wrong when",
-   "kind": "danger",
-   "points": [
-    "New confusion in an older adult means illness until ruled out.",
-    "One odd reading: recheck, do not diagnose.",
-    "Do not judge, assume, or rush the client."
+    "Problem now: three parts, with “as evidenced by.”",
+    "Risk: two parts, no signs yet.",
+    "Readiness and syndrome: label alone can work."
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "Signs present now rule out a risk diagnosis"
+   "see": "Client says “no pain” but is grimacing",
+   "do": "Assess further; the data do not match"
   },
   {
-   "from": 0,
-   "to": 5,
-   "label": "Bad data lead to a wrong diagnosis and plan"
+   "see": "One odd reading, client looks well",
+   "do": "Recheck before you name a problem"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "The type decides how many parts to write"
+   "see": "Older adult confused since this morning",
+   "do": "Treat as possible illness, not age"
   }
  ],
- "nclex": "Check the type first. A risk statement with \"as evidenced by,\" or a disease as the cause, is written wrong."
+ "nclex": "Assess before you diagnose. Use a pattern of cues, never one finding or a guess.",
+ "hook": "“Problem, because, proof.” A risk has no proof yet."
 }

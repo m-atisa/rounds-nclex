@@ -1,86 +1,81 @@
 {
- "center": "Urinary assessment and tests",
- "note": "Asking, examining, and testing to find where a kidney or bladder problem is.",
- "branches": [
+ "layout": "compare",
+ "center": "Urinary tests: expected or report?",
+ "note": "Most test questions ask one thing: is this finding normal, or do I call?",
+ "columns": [
   {
-   "title": "Ask directly",
-   "link": "starts with",
-   "kind": "concept",
-   "points": [
-    "No standard screening test exists. Ask specific, private questions.",
-    "“Do you ever leak when you cough or laugh?”",
-    "Incontinence and retention are never normal aging.",
-    "New confusion may be the first infection sign in an older adult."
+   "title": "Expected",
+   "kind": "concept"
+  },
+  {
+   "title": "Report it",
+   "kind": "danger"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Kidney blood labs",
+   "cells": [
+    "BUN 8 to 20. Creatinine 0.5 to 1.2.",
+    "Both rise: kidney damage. BUN alone rises: think dehydration."
    ]
   },
   {
-   "title": "Examine",
-   "link": "continues with",
-   "kind": "sign",
-   "points": [
-    "Firm swelling above the pubic bone: full bladder.",
-    "Fever with flank tenderness: kidney infection. Report promptly.",
-    "Check fluid status: weight, intake and output, BP, pulse, mouth."
+   "label": "Kidney clearance",
+   "cells": [
+    "GFR 90 to 110. Creatinine clearance 80 to 140. GFR drops with age.",
+    "These fall when kidneys fail, the opposite of creatinine."
    ]
   },
   {
-   "title": "Urine tests",
-   "link": "is checked by",
-   "kind": "test",
-   "points": [
-    "Culture before the first antibiotic dose.",
-    "Residual: measure right after voiding, best by bladder scan.",
-    "24-hour urine: discard first void, save all, add last.",
-    "Clean catch: collect the middle of the stream."
+   "label": "Urinalysis",
+   "cells": [
+    "Clear, pale yellow. No glucose, blood, or bacteria. Specific gravity 1.005 to 1.030.",
+    "Glucose, blood, bacteria, or more than a trace of protein."
    ]
   },
   {
-   "title": "Kidney labs",
-   "link": "is confirmed by",
-   "kind": "test",
-   "points": [
-    "Kidney disease: BUN and creatinine rise, GFR and clearance fall.",
-    "Dehydration: high BUN and specific gravity, normal creatinine.",
-    "Normal: BUN 8–20, creatinine 0.5–1.2, specific gravity 1.005–1.030."
+   "label": "Contrast dye",
+   "cells": [
+    "Warm feeling can happen. Push fluids after, if allowed.",
+    "Hives, wheeze, or tight throat. Before: past dye reaction, metformin, poor kidney labs."
    ]
   },
   {
-   "title": "Before dye or biopsy",
-   "link": "requires safety checks before",
-   "kind": "action",
-   "points": [
-    "Report metformin, past dye reaction, asthma, and rising creatinine.",
-    "If metformin was held, restart only after kidneys are rechecked.",
-    "Biopsy: report blood thinners or a high INR."
+   "label": "After cystoscopy",
+   "cells": [
+    "Pink urine and mild burning for a short time.",
+    "Bright red urine, clots, fever, or cannot void."
    ]
   },
   {
-   "title": "After the test",
-   "link": "needs watching for",
-   "kind": "danger",
-   "points": [
-    "Biopsy: rising pulse and falling BP mean bleeding. Keep flat, notify.",
-    "Cystoscopy: pink urine is expected; clots, fever, no voiding are not.",
-    "Wheezing or tight throat with dye: stop the infusion first."
+   "label": "After kidney biopsy",
+   "cells": [
+    "Bed rest as ordered, with stable vital signs.",
+    "Pulse up and BP down: bleeding until proven otherwise."
    ]
   }
  ],
- "links": [
+ "shared": [
+  "Collect a urine culture before the first antibiotic dose.",
+  "Measure post-void residual right after the client voids.",
+  "24-hour urine: discard the first void, save the last."
+ ],
+ "tell": "Creatinine in the blood goes up when kidneys fail. Clearance goes down. Leaking and retention are never normal aging.",
+ "cues": [
   {
-   "from": 3,
-   "to": 4,
-   "label": "Weak kidneys cannot clear dye or metformin"
+   "see": "Antibiotic and urine culture both ordered",
+   "do": "Collect the culture first"
   },
   {
-   "from": 1,
-   "to": 2,
-   "label": "A firm lower belly calls for a bladder scan"
+   "see": "One void thrown out of 24-hour urine",
+   "do": "Restart the test; tell the lab"
   },
   {
-   "from": 4,
-   "to": 5,
-   "label": "Each check before a test prevents the danger after it"
+   "see": "Past reaction to contrast dye",
+   "do": "Tell provider before the test"
   }
  ],
- "nclex": "After any invasive test, link it to its main risk. After kidney biopsy, a rising pulse with falling BP means bleeding: keep flat and notify now."
+ "nclex": "After any scope or biopsy, check for bleeding first. A rising pulse can come before the BP falls.",
+ "hook": "“Blood creatinine climbs, clearance crashes.”"
 }

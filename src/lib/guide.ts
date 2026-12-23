@@ -26,11 +26,28 @@ export function questionsByPart(moduleId: string, topicId: string): Map<number, 
   return out;
 }
 
-/** The study-guide panel: which question it is explaining (null = closed). */
-export const useGuidePanel = create<{ q: Question | null; open: (q: Question) => void; close: () => void }>((set) => ({
+export interface PartRef {
+  moduleId: string;
+  topicId: string;
+  sec: number;
+}
+interface GuidePanelState {
+  /** The question being explained, or the lesson part whose course pages are open (both null = closed). */
+  q: Question | null;
+  part: PartRef | null;
+  view: 'guide' | 'course';
+  open: (q: Question, view?: 'guide' | 'course') => void;
+  openPart: (part: PartRef) => void;
+  close: () => void;
+}
+/** The side panel: study guide or course files for a question, or course files for a lesson part. */
+export const useGuidePanel = create<GuidePanelState>((set) => ({
   q: null,
-  open: (q) => set({ q }),
-  close: () => set((s) => (s.q ? { q: null } : s)),
+  part: null,
+  view: 'guide',
+  open: (q, view = 'guide') => set({ q, view, part: null }),
+  openPart: (part) => set({ part, view: 'course', q: null }),
+  close: () => set((s) => (s.q || s.part ? { q: null, part: null } : s)),
 }));
 
 /** Wide enough to show the question and the study guide side by side. */

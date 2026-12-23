@@ -1,88 +1,60 @@
 {
- "center": "Respiratory assessment",
- "note": "Using eyes, ears, hands, and questions to find low oxygen before the monitor does.",
- "branches": [
+ "layout": "ladder",
+ "center": "Hypoxia: from restless to failing",
+ "note": "The brain feels low oxygen first, so behavior changes before color does.",
+ "axis": "Oxygen is running out",
+ "levels": [
   {
-   "title": "History questions",
-   "link": "begins with",
-   "kind": "test",
-   "points": [
-    "Baseline lung disease, smoking, and recent illness",
-    "Pack-years = packs per day × years smoked",
-    "Pillows needed to sleep track orthopnea",
-    "Daily rescue inhaler use means poor control"
-   ]
+   "title": "Baseline",
+   "signs": [
+    "Full sentences, calm, even chest rise",
+    "Clubbing or barrel chest can be long-standing"
+   ],
+   "do": "Write down what is normal for this client"
   },
   {
-   "title": "Early hypoxia",
-   "link": "finds early",
-   "kind": "sign",
-   "points": [
+   "title": "Early: restless and fast",
+   "signs": [
     "New restlessness, irritability, or confusion",
-    "Fast heart rate and fast breathing; blood pressure often up",
-    "Check oxygen and lungs before any sedative"
-   ]
+    "Fast pulse and breathing; BP often up"
+   ],
+   "do": "Check SpO₂ and lungs before giving any sedative"
   },
   {
-   "title": "Late hypoxia",
-   "link": "must not miss",
-   "kind": "danger",
-   "points": [
-    "Blue lips and tongue; check inside mouth in darker skin",
-    "Slow heart rate and low blood pressure",
-    "Hard to wake: call rapid response"
-   ]
+   "title": "Severe distress",
+   "signs": [
+    "Only 1–3 words per breath",
+    "Tripod posture, neck muscles, retractions"
+   ],
+   "do": "Sit upright, give oxygen as ordered, get help, stay"
   },
   {
-   "title": "Breath sounds",
-   "link": "listens for",
-   "kind": "test",
-   "points": [
-    "Bronchial sounds over a lung base mean solid lung",
-    "Crackles: fluid. Rhonchi: mucus, often clears with cough",
-    "Wheezes: narrow small airways. Rub: inflamed pleura",
-    "Stridor: upper airway narrowing, often on breathing in; emergency"
-   ]
-  },
-  {
-   "title": "Look and feel",
-   "link": "also uses",
-   "kind": "sign",
-   "points": [
-    "Tripod posture or 1–3 words per breath: severe distress",
-    "Pneumonia: dull, more vibration, bronchial sounds",
-    "Pneumothorax: hollow, less vibration, less chest rise",
-    "Clubbing and barrel chest are long-standing"
-   ]
-  },
-  {
-   "title": "What to do first",
-   "link": "leads to",
-   "kind": "action",
-   "points": [
-    "See new or worsening signs first",
-    "Sit up, give oxygen as ordered, call the provider",
-    "Quiet chest plus drowsy after wheezing: call rapid response",
-    "AP measures and reports; the RN assesses and decides"
-   ]
+   "title": "Late: blue, slow, and low",
+   "signs": [
+    "Blue lips, tongue, or inside the mouth",
+    "Slow pulse, low BP, hard to wake"
+   ],
+   "do": "Call rapid response; support the airway"
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "untreated, fast signs turn slow and low"
+   "see": "High crowing sound on breathing in",
+   "do": "Stridor: call for help; support the airway"
   },
   {
-   "from": 3,
-   "to": 5,
-   "label": "stridor or a silent chest means get help now"
+   "see": "Wheezing fades and client gets drowsy",
+   "do": "Little air is moving; call rapid response"
   },
   {
-   "from": 3,
-   "to": 4,
-   "label": "sounds and touch together separate fluid from air"
+   "see": "Low gurgling clears after a cough",
+   "do": "Rhonchi: mucus in large airways; keep coughing"
+  },
+  {
+   "see": "Dull, more vibration, bronchial sounds at a base",
+   "do": "Suspect pneumonia; report"
   }
  ],
- "nclex": "New restlessness is low oxygen until proven otherwise. Treat the client, not the number, and see new changes before long-standing findings."
+ "nclex": "New restlessness is low oxygen until proven otherwise. See new or worsening signs before long-standing ones.",
+ "hook": "Early is restless and fast. Late is blue, slow, and low."
 }

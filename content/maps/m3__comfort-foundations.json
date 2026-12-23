@@ -1,89 +1,122 @@
 {
- "center": "Comfort",
- "note": "Comfort is what the client says it is. It is more than having no pain.",
- "branches": [
+ "layout": "tree",
+ "center": "Five parts of comfort",
+ "note": "A client can have no pain and still be miserable. Find which part is hurting.",
+ "groups": [
   {
-   "title": "Five domains",
-   "link": "has parts:",
-   "kind": "concept",
-   "points": [
-    "Physical: body. Emotional: feelings",
-    "Psychospiritual: meaning and faith",
-    "Sociocultural: people, values, respect",
-    "Environmental: noise, light, home safety"
-   ]
-  },
-  {
-   "title": "What shapes it",
-   "link": "is shaped by",
-   "kind": "cause",
-   "points": [
-    "Expectations and past experience",
-    "Culture changes how pain is shown, not how much",
-    "Genes: sickle cell, Marfan, SCN9A",
-    "Bias leads to unequal pain care"
-   ]
-  },
-  {
-   "title": "Signs of discomfort",
-   "link": "is assessed by",
-   "kind": "sign",
-   "points": [
-    "Best sign: the client’s own report",
-    "Acute: fast pulse, high BP, sweating",
-    "Chronic: vital signs may be normal",
-    "Watch guarding, grimacing, restlessness"
-   ]
-  },
-  {
-   "title": "Set priorities",
-   "link": "is planned by",
-   "kind": "action",
-   "points": [
-    "Airway and breathing first",
-    "Then pain and safety, then fears",
-    "Ask what would help; tailor the plan"
-   ]
-  },
-  {
-   "title": "Treat everyone fairly",
-   "link": "depends on",
-   "kind": "action",
-   "points": [
-    "Notice your own bias first",
-    "Trained interpreter, not family",
-    "Drug use history never cancels pain relief",
-    "Ask about herbs; respect sacred items"
-   ]
-  },
-  {
-   "title": "Teach and watch",
-   "link": "is protected by",
+   "title": "Physical",
    "kind": "danger",
-   "points": [
-    "Healthy: prayer, support, massage, relaxation",
-    "Alcohol with opioids or acetaminophen is unsafe",
-    "Daily heavy drinker: supervised withdrawal",
-    "Cannot feel pain: check skin daily"
+   "link": "body",
+   "children": [
+    {
+     "title": "Clues",
+     "points": [
+      "Pain, nausea, breathlessness, tiredness"
+     ]
+    },
+    {
+     "title": "Do",
+     "points": [
+      "Breathing first, then treat pain"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Emotional",
+   "kind": "sign",
+   "link": "feelings",
+   "children": [
+    {
+     "title": "Clues",
+     "points": [
+      "“I’m scared”; crying, anger, grief"
+     ]
+    },
+    {
+     "title": "Do",
+     "points": [
+      "Sit, listen, name the feeling"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Psychospiritual",
+   "kind": "concept",
+   "link": "meaning",
+   "children": [
+    {
+     "title": "Clues",
+     "points": [
+      "“Why did God let this happen?”"
+     ]
+    },
+    {
+     "title": "Do",
+     "points": [
+      "Ask about beliefs; offer the chaplain"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sociocultural",
+   "kind": "med",
+   "link": "people, values",
+   "children": [
+    {
+     "title": "Clues",
+     "points": [
+      "Wrong name used; caregiver burden; stigma"
+     ]
+    },
+    {
+     "title": "Do",
+     "points": [
+      "Use their name; get a trained interpreter"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Environmental",
+   "kind": "action",
+   "link": "place",
+   "children": [
+    {
+     "title": "Clues",
+     "points": [
+      "Noise, light, cold, no privacy"
+     ]
+    },
+    {
+     "title": "Do",
+     "points": [
+      "Dim lights, close door, adjust temperature"
+     ]
+    }
    ]
   }
  ],
- "links": [
+ "cues": [
   {
-   "from": 1,
-   "to": 2,
-   "label": "baseline and culture change what you will see"
+   "see": "Calm client, normal vital signs, pain 8/10",
+   "do": "Believe it and treat it"
   },
   {
-   "from": 2,
-   "to": 3,
-   "label": "believe the report, then rank the need"
+   "see": "Drug use history, asks for pain relief",
+   "do": "Treat fully; tolerance may raise the need"
   },
   {
-   "from": 1,
-   "to": 4,
-   "label": "knowing about bias helps close the gap"
+   "see": "Shaky and sweaty days after last drink",
+   "do": "Suspect alcohol withdrawal; use scale; notify"
+  },
+  {
+   "see": "Client cannot feel pain",
+   "do": "Inspect the skin every day"
   }
  ],
- "nclex": "Believe the client over the monitor. Breathing and safety come first, then pain, then feelings and faith."
+ "nclex": "Airway, breathing, and safety come first. Then pain, then feelings and faith.",
+ "hook": "Body, Feelings, Meaning, People, Place."
 }
