@@ -108,10 +108,11 @@
     "cultural-variations|Personal space and touch"
    ],
    "hl": [
-    "New slurred speech, new confusion, or stopping to catch a breath needs urgent assessment in every client.",
-    "Respect for authority, modesty",
-    "Respect, thinking it over"
-   ]
+    "Avoids eye contact",
+    "Long silence",
+    "Pulls back from touch"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m24-cv-004",
@@ -313,7 +314,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 3,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "involve the trusted person, such as the provider",
+    "What do you think caused this illness"
+   ]
   },
   {
    "id": "m24-cv-010",
@@ -485,7 +491,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "crossed arms, covering up, or shorter answers"
+   ]
   },
   {
    "id": "m24-cv-015",
@@ -626,9 +636,11 @@
     "cultural-variations|Time: past, present, and future views"
    ],
    "hl": [
-    "Explain which times truly matter, such as insulin with meals or antibiotics on schedule.",
-    "Tie doses to daily events"
-   ]
+    "Explain which times truly matter",
+    "Ask about the client’s usual day",
+    "texts, or a phone alarm"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m24-cv-019",
@@ -661,7 +673,11 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "hlChecked": true,
+   "hl": [
+    "Treat that as a reason to plan, not a label"
+   ]
   },
   {
    "id": "m24-cv-020",
@@ -1349,7 +1365,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Pain is what the client says it is",
+    "Some clients are stoic, and others cry out",
+    "Do a full pain assessment for everyone"
+   ]
   },
   {
    "id": "m24-cv-039",
@@ -1475,7 +1497,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Do a full pain assessment for everyone",
+    "Ask what the pain means and what helps, and watch for guarding"
+   ]
   },
   {
    "id": "m24-cv-042",

@@ -8,7 +8,7 @@ import { Icon, type IconName } from '../components/Icon';
 import { Ring } from '../components/ui';
 import { statusOf } from '../lib/analytics';
 import { createSession } from '../lib/session';
-import { shuffle } from '../lib/util';
+import { freshFirst } from '../lib/fresh';
 import { useLive } from '../store/prefs';
 import { useProgress } from '../store/progress';
 import { buildRows } from './Results';
@@ -47,7 +47,7 @@ export function FinalTestPage() {
   const [minutes, setMinutes] = useState(PRESETS[0]?.min ?? 60);
   const [timed, setTimed] = useState(true);
   const [askConfidence, setAskConfidence] = useState(true);
-  const { startSession, attempts, sessions } = useProgress();
+  const { startSession, attempts, seen: shown, sessions } = useProgress();
   const live = useLive('exam');
   const navigate = useNavigate();
 
@@ -76,7 +76,7 @@ export function FinalTestPage() {
   };
 
   const start = () => {
-    const qs: Question[] = isRandom ? shuffle(all).slice(0, n) : all.slice((p.from ?? 1) - 1, p.to);
+    const qs: Question[] = isRandom ? freshFirst(all, { attempts, seen: shown }).slice(0, n) : all.slice((p.from ?? 1) - 1, p.to);
     const title = isRandom ? `${test.title} · Random ${n}` : preset === 'full' ? test.title : `${test.title} · Q${p.from}–${p.to}`;
     startSession(createSession(qs, { mode: 'exam', title, timeLimitSec: timed ? minutes * 60 : null, askConfidence, source: FINAL_SOURCE }));
     navigate('/session');
@@ -157,7 +157,7 @@ export function FinalTestPage() {
           </div>
           <ul className="perks">
             <li>
-              <Icon name="list" /> {isRandom ? 'Shuffled questions' : 'Same order and wording as the test'}
+              <Icon name="list" /> {isRandom ? 'Shuffled, new questions first' : 'Same order and wording as the test'}
             </li>
             <li>
               <Icon name="flag" /> Flag &amp; revisit any question

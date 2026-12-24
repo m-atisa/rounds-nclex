@@ -1,0 +1,75 @@
+[
+ {
+  "lesson": "m5/fecal-incontinence",
+  "find": "signs of fluid loss come first.",
+  "replace": "signs of fluid loss (low BP, fast pulse, dizziness, dry mouth) come first.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m5x-051",
+  "set": {
+   "hl": [
+    "Help clients stay social with planning"
+   ],
+   "guide": [
+    "fecal-incontinence|What does daily care look like?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5x-054",
+  "set": {
+   "hl": [
+    "Kegel exercises to strengthen",
+    "Avoid straining, which weakens"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-x3-036",
+  "set": {
+   "hl": [
+    "Interview: the extent, onset, and duration",
+    "History and lifestyle: births",
+    "Perianal exam: look for"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-x3-042",
+  "set": {
+   "hl": [
+    "Client will have a soft, formed BM within 4 hours",
+    "Client will maintain perineal hygiene",
+    "Client will identify strategies to maintain social",
+    "Each names the client, an observable result"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-x3-044",
+  "set": {
+   "hl": [
+    "True incontinence vs. impaction seepage"
+   ],
+   "guide": [
+    "fecal-incontinence|Common traps"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-x3-045",
+  "set": {
+   "hl": [
+    "signs of fluid loss (low BP",
+    "Open skin comes before psychosocial"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

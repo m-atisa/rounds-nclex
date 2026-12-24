@@ -845,8 +845,9 @@
     "ebp-foundations|What is evidence-based practice?"
    ],
    "hl": [
-    "Studies show"
-   ]
+    "“An expert panel recommends…” is evidence"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m45-x1-024",
@@ -958,7 +959,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "The barrier your course names is tradition",
+    "Lack of time, skill, or resources slows change",
+    "So does a policy or training plan"
+   ]
   },
   {
    "id": "m45-x1-027",
@@ -993,7 +1000,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "respected peers who understand the evidence"
+   ]
   },
   {
    "id": "m45-x1-028",
@@ -1028,7 +1039,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "refers for cost help, and checks how the client uses"
+   ]
   },
   {
    "id": "m45-x1-029",
@@ -2120,7 +2135,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "an interacting drug, or bleeding, hold the study dose"
+   ]
   },
   {
    "id": "m45-x1-056",
@@ -2193,7 +2212,12 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Use only the information needed",
+    "Use code numbers instead of names, and lock data away"
+   ]
   },
   {
    "id": "m45-x1-058",
@@ -2266,7 +2290,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Children (need parent permission plus the child’s assent when able)",
+    "Explain the study in words the child knows",
+    "No study with human participants should start without IRB approval"
+   ],
+   "guide": [
+    "research-methods|Who can be in a study?",
+    "research-methods|Research consent: what does the nurse do?"
+   ]
   },
   {
    "id": "m45-x1-060",
@@ -2301,7 +2335,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "A participant may ask questions or withdraw at any time",
+    "There is no penalty, and usual care continues"
+   ]
   },
   {
    "id": "m45-x1-061",
@@ -3249,7 +3288,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Shared traits of the client group",
+    "The control or main alternative",
+    "How long the study runs"
+   ]
   },
   {
    "id": "m45-x1-085",
@@ -3323,7 +3368,11 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "recording urine output, walking a stable client, or reporting dizziness"
+   ]
   },
   {
    "id": "m45-x1-087",
@@ -3539,7 +3588,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "only means the result is unlikely to be chance",
+    "A real but tiny benefit may not justify more cost or nursing time",
+    "is the difference big enough to change nursing practice"
+   ]
   }
  ]
 }

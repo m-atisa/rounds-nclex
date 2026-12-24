@@ -1,0 +1,5 @@
+[
+ {"id":"m21f-036","set":{"hl":["Tachycardia — heart rate climbing","Low urine output — for example","Swelling, firmness, or distention","Falling hemoglobin on lab work"]},"why":"Hemoglobin line was not highlighted"},
+ {"id":"m21f-043","set":{"hl":["New confusion or agitation","A small temperature rise above their own baseline","Loss of appetite","Refusing therapy or a drop in function","The skin near the incision is newly warm and firm"],"guide":["wound-healing-intention-phases|How do older adults heal?"]},"why":"Appetite, therapy and local signs were not highlighted"},
+ {"id":"m21-x5-091","set":{"hl":["Risk is higher with obesity, malnutrition, infection, diabetes, long-term steroids, and straining","Straining includes chronic cough"]},"why":"The line listing the risk factors was not highlighted"}
+]

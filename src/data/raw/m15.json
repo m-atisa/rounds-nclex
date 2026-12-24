@@ -1367,7 +1367,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Link shallow postoperative breathing to hypoxemia, then separate compensating responses from signs that compensation has failed.",
-   "hintStrategy": "Ask whether each finding shows the body working harder (early) or the body giving out (late)."
+   "hintStrategy": "Ask whether each finding shows the body working harder (early) or the body giving out (late).",
+   "hlChecked": true,
+   "hl": [
+    "Restless, anxious, irritable",
+    "Tachycardia (fast heart rate)",
+    "Tachypnea (fast breathing)"
+   ]
   },
   {
    "id": "m15-007",
@@ -1496,7 +1502,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "Link chronic alveolar damage in COPD to CO₂ retention, renal compensation, and the usual oxygen target for CO₂ retainers.",
-   "hintStrategy": "Use the pH first (normal or not), then which side of 7.40 it sits on to name the primary problem; then judge whether the oxygen plan is safe."
+   "hintStrategy": "Use the pH first (normal or not), then which side of 7.40 it sits on to name the primary problem; then judge whether the oxygen plan is safe.",
+   "hlChecked": true,
+   "hl": [
+    "This is fully compensated respiratory acidosis, the client's baseline",
+    "The kidneys kept bicarbonate for years",
+    "have a lower target, often 88–92%"
+   ],
+   "guide": [
+    "diagnostics-abg|What is compensation?",
+    "diagnostics-abg|When can pulse oximetry fool you?"
+   ]
   },
   {
    "id": "m15-011",
@@ -1818,7 +1834,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "hintContent": "Connect oxygen fire safety, the COPD oxygen target, and how secondhand smoke affects the airways.",
-   "hintStrategy": "Check each instruction for two risks: fire, and harm to a client who retains CO₂."
+   "hintStrategy": "Check each instruction for two risks: fire, and harm to a client who retains CO₂.",
+   "hlChecked": true,
+   "hl": [
+    "by anyone in the room or home",
+    "Keep oxygen away from open flames",
+    "Use water-based lubricant for dry lips"
+   ]
   },
   {
    "id": "m15-022",
@@ -1922,7 +1944,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the modifiable risk factors on the slides and the genetic influences on hemoglobin described in the lifespan content.",
-   "hintStrategy": "For each finding, ask: could this client change it with treatment or lifestyle?"
+   "hintStrategy": "For each finding, ask: could this client change it with treatment or lifestyle?",
+   "hlChecked": true,
+   "hl": [
+    "Modifiable: hypertension, obesity, smoking, diabetes, stress",
+    "modifiable risk factors that affect"
+   ]
   },
   {
    "id": "m15-027",
@@ -2455,7 +2482,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Link the ABG, the breath sounds, and the response to high-flow oxygen to the idea of a tiring client.",
-   "hintStrategy": "Select findings that describe what is happening now, not the history that led to it."
+   "hintStrategy": "Select findings that describe what is happening now, not the history that led to it.",
+   "hlChecked": true,
+   "hl": [
+    "Rising CO₂, a quieter chest, and falling SpO₂ on high oxygen",
+    "a quieter chest, cyanosis on high oxygen",
+    "Read the ABG: low pH and high CO₂"
+   ]
   },
   {
    "id": "m15-044",

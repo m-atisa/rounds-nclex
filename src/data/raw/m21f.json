@@ -83,7 +83,19 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "Recall what albumin tells you about protein status, how smoking and high glucose affect oxygen and WBCs, and why both malnutrition and obesity delay healing.",
-   "hintStrategy": "Sort each finding into 'helps healing,' 'neutral,' or 'hurts healing.' Select only the ones that reduce oxygen, nutrients, or immune function at the wound."
+   "hintStrategy": "Sort each finding into 'helps healing,' 'neutral,' or 'hurts healing.' Select only the ones that reduce oxygen, nutrients, or immune function at the wound.",
+   "hlChecked": true,
+   "hl": [
+    "Low albumin (below 3.5 g/dL",
+    "Fat tissue has a poor blood supply",
+    "nicotine causes vasoconstriction",
+    "High blood glucose weakens WBCs"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?",
+    "wound-healing-factors-exudate|How do diabetes and stacked risks matter?"
+   ]
   },
   {
    "id": "m21f-003",
@@ -504,15 +516,16 @@
    "hintStrategy": "Evaluate each finding on its own: does it reduce oxygen, nutrients, or immune function? Check lab values against normal ranges before deciding.",
    "guide": [
     "wound-healing-factors-exudate|Which medicines slow healing?",
-    "wound-healing-factors-exudate|How do exercise and smoking affect healing?",
-    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?"
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?"
    ],
    "hl": [
-    "Block the inflammation a wound needs to start healing",
-    "Kills fast-dividing cells, including new wound cells, and lowers WBCs",
-    "nicotine causes vasoconstriction, so less blood reaches the wound.",
-    "Eating 50% or less of meals"
-   ]
+    "Block the inflammation a wound needs",
+    "Kills fast-dividing cells",
+    "means the body lacks building blocks",
+    "nicotine causes vasoconstriction"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21f-011",
@@ -552,7 +565,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall what a secondary-intention wound should look like 3 weeks in, what each exudate type means, and what yellow tissue in the bed represents.",
-   "hintStrategy": "Compare each finding with the expected direction of healing. Select findings that show the wound getting worse, not the ones that look normal."
+   "hintStrategy": "Compare each finding with the expected direction of healing. Select findings that show the wound getting worse, not the ones that look normal.",
+   "hlChecked": true,
+   "hl": [
+    "Wound bigger or deeper",
+    "Thick, cloudy, colored",
+    "A wound going backward needs follow-up"
+   ]
   },
   {
    "id": "m21f-012",
@@ -659,7 +678,13 @@
    "hintContent": "Recall what produces the healing ridge, when it is normally felt, and why obesity affects incision strength.",
    "hintStrategy": "Ask what the missing finding tells you about the phase of healing, then link it to the complication most likely at this point after surgery.",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "No ridge by about POD 9",
+    "Collagen is not building well",
+    "so she is at risk for dehiscence"
+   ]
   },
   {
    "id": "m21f-015",
@@ -1203,7 +1228,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall how the body compensates for blood loss and which lab value reflects it.",
-   "hintStrategy": "Ask of each finding: would losing blood cause this? Eliminate findings that point the opposite direction."
+   "hintStrategy": "Ask of each finding: would losing blood cause this? Eliminate findings that point the opposite direction.",
+   "hlChecked": true,
+   "hl": [
+    "Tachycardia — heart rate climbing",
+    "Low urine output — for example",
+    "Swelling, firmness, or distention",
+    "Falling hemoglobin on lab work"
+   ]
   },
   {
    "id": "m21f-037",
@@ -1243,7 +1275,18 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall how nutrition status, weight, and smoking affect healing, and the normal range for albumin.",
-   "hintStrategy": "Judge each finding separately as 'helps,' 'neutral,' or 'delays' healing, checking any lab value against its normal range."
+   "hintStrategy": "Judge each finding separately as 'helps,' 'neutral,' or 'delays' healing, checking any lab value against its normal range.",
+   "hlChecked": true,
+   "hl": [
+    "Unplanned weight loss",
+    "Low albumin (below 3.5 g/dL",
+    "Fat tissue has a poor blood supply",
+    "nicotine causes vasoconstriction"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?"
+   ]
   },
   {
    "id": "m21f-038",
@@ -1351,7 +1394,18 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "hintContent": "Recall how aging blunts the inflammatory and fever response and which skin changes are normal with aging.",
-   "hintStrategy": "Separate 'expected in an older adult or early after surgery' from 'new change on POD 5.' New changes are the cues."
+   "hintStrategy": "Separate 'expected in an older adult or early after surgery' from 'new change on POD 5.' New changes are the cues.",
+   "hlChecked": true,
+   "hl": [
+    "New confusion or agitation",
+    "A small temperature rise above their own baseline",
+    "Loss of appetite",
+    "Refusing therapy or a drop in function",
+    "The skin near the incision is newly warm and firm"
+   ],
+   "guide": [
+    "wound-healing-intention-phases|How do older adults heal?"
+   ]
   },
   {
    "id": "m21f-044",

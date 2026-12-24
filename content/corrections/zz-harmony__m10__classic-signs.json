@@ -1,0 +1,4 @@
+[
+ {"lesson":"m10/classic-signs","find":"Outline redness with a skin marker","replace":"Inspect in good light so color changes and swelling show. Outline redness with a skin marker","why":"Good light is part of the taught technique in the answer key but was missing"},
+ {"id":"m10-x1-048","set":{"hl":["check warmth with the back of your hand","Always compare with the same spot on the other side","Inspect in good light","Outline redness with a skin marker"]},"why":"One line per correct action"}
+]

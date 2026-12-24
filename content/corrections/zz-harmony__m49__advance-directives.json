@@ -1,0 +1,142 @@
+[
+ {
+  "lesson": "m49/advance-directives",
+  "find": "A client with a DNR still gets full nursing care, pain control, and other treatments they want.",
+  "replace": "A client with a DNR still gets full nursing care, pain control, and other treatments they want. Refusing a feeding tube does not stop safe sips or food by mouth.",
+  "why": "Adds the common feeding tube mix-up."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "find": "A provider signs it. It is an order, not an advance directive.",
+  "replace": "A provider signs it. It is an order, not an advance directive. Keep the original where emergency responders can see it, and take it to the hospital.",
+  "why": "Adds where the form is kept."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "find": "Access medical records.",
+  "replace": "Access medical records, once the nurse checks the signed document that names them.",
+  "why": "Adds the check before sharing records."
+ },
+ {
+  "lesson": "m49/advance-directives",
+  "find": "It is written ahead of time, while the person has capacity.",
+  "replace": "It is written ahead of time, while the person has capacity. Any adult can suddenly lose the ability to speak, so healthy adults should plan too.",
+  "why": "Adds why healthy adults need one."
+ },
+ {
+  "id": "m49-ad-009",
+  "set": {
+   "hl": [
+    "Refusing a feeding tube does not stop safe sips",
+    "A client with a DNR still gets full nursing care"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-010",
+  "set": {
+   "hl": [
+    "The named proxy decides. If none, follow the state’s surrogate order",
+    "appoints a trusted person",
+    "Then the proxy follows the living will"
+   ],
+   "guide": [
+    "advance-directives|Living will vs. power of attorney for health care",
+    "advance-directives|Common traps"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-017",
+  "set": {
+   "hl": [
+    "Keep the original where emergency responders can see it"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-018",
+  "set": {
+   "hl": [
+    "Stop the procedure or plan",
+    "Confirm the client understands what they are choosing",
+    "Notify the provider at once",
+    "Document the client’s words, the time, and who was told"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-025",
+  "set": {
+   "hl": [
+    "Access medical records, once the nurse checks the signed document"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-029",
+  "set": {
+   "hl": [
+    "Any adult can suddenly lose the ability to speak"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-030",
+  "set": {
+   "hl": [
+    "A client with a DNR still gets full nursing care",
+    "It tells staff not to start CPR if the heart or breathing stops"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-031",
+  "set": {
+   "hl": [
+    "Advocate when care does not match the client’s known wishes"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-039",
+  "set": {
+   "hl": [
+    "A living will refusing CPR does not, by itself, stop the code team",
+    "A client with a DNR still gets full nursing care",
+    "Stop the procedure or plan if the client says",
+    "Advocate when care does not match the client’s known wishes"
+   ],
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?",
+    "advance-directives|Clients can change their minds",
+    "advance-directives|The nurse’s role with advance directives"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-ad-042",
+  "set": {
+   "hl": [
+    "While the client can still make and voice a choice, you ask the client",
+    "Assess understanding of life-sustaining treatments",
+    "The provider must write the order, based on the client’s wishes"
+   ],
+   "guide": [
+    "advance-directives|The nurse’s role with advance directives",
+    "advance-directives|What is an advance directive?",
+    "advance-directives|Is a living will the same as a DNR?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

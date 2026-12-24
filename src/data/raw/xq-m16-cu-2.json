@@ -107,7 +107,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "When potassium is low, more digoxin binds",
+    "So do kidney decline and older age",
+    "A small body size raises risk too",
+    "Amiodarone, verapamil, and some antibiotics"
+   ]
   },
   {
    "id": "m16-hfr-004",
@@ -492,7 +499,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "eye exam, and thyroid and liver tests before long-term use"
+   ]
   },
   {
    "id": "m16-hfr-015",
@@ -631,7 +642,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Use an infusion pump only",
+    "A central line is preferred",
+    "Check BP every few minutes",
+    "mottled fingers and toes"
+   ]
   },
   {
    "id": "m16-hfr-019",
@@ -1178,7 +1196,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Hypotension: watch BP closely",
+    "Report new ectopy or runs of VT"
+   ]
   },
   {
    "id": "m16-hfr-034",
@@ -1214,7 +1237,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "New cough, shortness of breath, crackles",
+    "Slow pulse, dizziness, long PR"
+   ]
   },
   {
    "id": "m16-hfr-035",
@@ -1501,7 +1529,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "poor appetite, nausea, vomiting",
+    "yellow-green halos around lights",
+    "bradycardia, heart block, extra beats"
+   ]
   }
  ]
 }

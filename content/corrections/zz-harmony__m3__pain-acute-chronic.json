@@ -1,0 +1,117 @@
+[
+ {
+  "lesson": "m3/pain-acute-chronic",
+  "append": {
+   "section": "Describing pain: location, intensity, quality, duration",
+   "field": "bullets",
+   "value": "<b>Possible heart pain:</b> a new jaw, arm, or back ache with pale, sweaty skin is an emergency. Stay, check vital signs and oxygen, and call for help."
+  },
+  "why": "Guide named the referral sites but not the first action"
+ },
+ {
+  "id": "m3-pn-001",
+  "set": {
+   "hl": [
+    "Jaw, neck, left arm, or upper back",
+    "is an emergency. Stay, check vital signs and oxygen"
+   ]
+  },
+  "why": "Points to the first action"
+ },
+ {
+  "id": "m3-pn-003",
+  "set": {
+   "hl": [
+    "ask the client to point. Does it stay put or spread",
+    "mild, moderate, or severe, or a 0–10 rating",
+    "sharp, dull, burning, cramping, or throbbing",
+    "when it started, how long it lasts"
+   ]
+  },
+  "why": "Duration line was not highlighted"
+ },
+ {
+  "id": "m3-pn-004",
+  "set": {
+   "hl": [
+    "rubbing the sore spot, massage, vibration, and TENS",
+    "cold slows nerve signals and swelling",
+    "distraction, relaxation, imagery, music, and clear explanations"
+   ]
+  },
+  "why": "Heat and cold line in this part was not highlighted"
+ },
+ {
+  "id": "m3-pn-005",
+  "set": {
+   "hl": [
+    "Clients describe burning, shooting, tingling",
+    "Light touch may hurt",
+    "Diabetic neuropathy, shingles"
+   ]
+  },
+  "why": "Light touch line was not highlighted"
+ },
+ {
+  "lesson": "m3/pain-acute-chronic",
+  "find": "Give the PRN before the activity",
+  "replace": "Give the PRN before the activity, about 30–60 minutes ahead for an oral dose",
+  "why": "Guide did not say how far ahead to premedicate"
+ },
+ {
+  "id": "m3-pn-013",
+  "set": {
+   "guide": [
+    "pain-acute-chronic|Risk factors and barriers to pain relief",
+    "pain-acute-chronic|Adolescents, adults, and older adults"
+   ],
+   "hl": [
+    "Fear of addiction or side effects; stoicism",
+    "Fear the client will get addicted or too sleepy",
+    "Some fear addiction or think pain is normal with age"
+   ]
+  },
+  "why": "Family and pain-with-age lines were not highlighted"
+ },
+ {
+  "lesson": "m3/pain-acute-chronic",
+  "append": {
+   "section": "Risk factors and barriers to pain relief",
+   "field": "bullets",
+   "value": "<b>Fear of addiction:</b> name the fear, then teach that short-term opioid use for acute pain, taken as prescribed, seldom leads to addiction. Do not promise zero risk."
+  },
+  "why": "Guide named the fear but not how to answer it"
+ },
+ {
+  "id": "m3-pn-014",
+  "set": {
+   "hl": [
+    "name the fear, then teach that short-term opioid use",
+    "Fear of addiction or side effects; stoicism"
+   ]
+  },
+  "why": "Points to the teaching line"
+ },
+ {
+  "lesson": "m3/pain-acute-chronic",
+  "find": "Protect the numb limb; report numb lips, metallic taste, or ringing ears",
+  "replace": "Protect the numb limb; for numb lips, metallic taste, or ringing ears, stop the infusion and call for help",
+  "why": "Guide said only report; m3-pn-033 correctly stops the infusion first"
+ },
+ {
+  "id": "m3-pn-038",
+  "set": {
+   "guide": [
+    "pain-acute-chronic|Breakthrough, central, and phantom pain",
+    "pain-acute-chronic|Pain theories and the gate at the bedside",
+    "pain-acute-chronic|Nursing process: problems, SMART goals, and reassessment"
+   ],
+   "hl": [
+    "Give the PRN before the activity",
+    "distraction, relaxation, imagery, music, and clear explanations",
+    "advocate when relief falls short"
+   ]
+  },
+  "why": "Nondrug and reporting lines were not highlighted"
+ }
+]

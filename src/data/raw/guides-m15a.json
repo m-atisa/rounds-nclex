@@ -138,7 +138,7 @@
      "heading": "What happens inside the alveoli?",
      "keyIdea": "Oxygen moves from the alveoli into the blood, CO₂ moves out, and hemoglobin carries the oxygen away.",
      "source": "Oxygenation slides 6, 8, 20; anemia example added",
-     "body": "<p>Each alveolus is a tiny sac with a wall only one cell thick. It is wrapped in a net of tiny blood vessels called capillaries. Gas moves from where there is a lot to where there is little. This is called <b>diffusion</b>.</p><p>Air in the alveolus has lots of oxygen. Blood arriving from the body has little. So oxygen moves into the blood. That blood carries lots of CO₂, so CO₂ moves into the alveolus and is breathed out.</p><p>Once in the blood, most oxygen rides on <b>hemoglobin</b> inside red blood cells. If hemoglobin is low, as in severe anemia or bleeding, the blood can't carry enough oxygen. This is true even when each hemoglobin is fully loaded.</p><p>So the lungs deliver oxygen well only when two things work. The alveoli must be open and full of air. The capillaries must have good blood flow.</p>",
+     "body": "<p>Each alveolus is a tiny sac with a wall only one cell thick. It is wrapped in a net of tiny blood vessels called capillaries. Gas moves from where there is a lot to where there is little. This is called <b>diffusion</b>.</p><p>Air in the alveolus has lots of oxygen. Blood arriving from the body has little. So oxygen moves into the blood. That blood carries lots of CO₂, so CO₂ moves into the alveolus and is breathed out.</p><p>Once in the blood, most oxygen rides on <b>hemoglobin</b> inside red blood cells. If hemoglobin is low, as in severe anemia or bleeding, the blood can't carry enough oxygen. This is true even when each hemoglobin is fully loaded. More oxygen flow cannot replace lost hemoglobin, so report signs of bleeding and prepare for blood replacement. After a transfusion, look for a slower heart rate and easier walking, not a higher SpO₂.</p><p>So the lungs deliver oxygen well only when two things work. The alveoli must be open and full of air. The capillaries must have good blood flow.</p>",
      "example": "A client with a slow GI bleed has hemoglobin 6.4 g/dL. The client is tired and short of breath walking to the bathroom. HR 118, RR 24, SpO₂ 98%. How? SpO₂ only shows the percent of hemoglobin carrying oxygen. The few trucks are full, but there are too few trucks. Tissues are hypoxic despite a normal SpO₂."
     },
     {
@@ -166,14 +166,15 @@
        ]
       ]
      },
-     "example": "Three days after knee surgery, a client says, \"Something is wrong.\" RR 30, HR 124, SpO₂ 88% on room air. Lungs are clear, and the chest rises evenly. Air is moving fine, so think blood flow: a clot may be blocking the lung. Stay with the client, raise the head of the bed, give oxygen per protocol, and call the provider now.",
+     "example": "Three days after knee surgery, a client says, \"Something is wrong.\" RR 30, HR 124, SpO₂ 88% on room air. Lungs are clear, and the chest rises evenly. Air is moving fine, so think blood flow: a clot may be blocking the lung. A swollen, tender calf makes a clot more likely. Stay with the client, raise the head of the bed, give oxygen per protocol, and call the provider now.",
      "check": {
       "q": "Is pneumonia with fluid-filled alveoli an airflow or a blood-flow problem?",
       "a": "Airflow. Fluid and inflammation keep fresh air out of the alveoli, even though blood still flows past. Lung-expansion care helps airflow problems. Anticoagulants treat clot (blood-flow) problems."
      },
      "bullets": [
       "<b>The ratio in words:</b> your course uses about 0.8 as a normal V/Q, meaning air and blood nearly match. Blocked airflow gives a <b>low V/Q</b> (blood passes poorly ventilated alveoli; with no air at all, it is a shunt). Blocked blood flow, such as a clot, gives a <b>high V/Q</b> (too little blood for the air; with no blood flow at all, it is dead space).",
-      "<b>Fluid in the alveoli:</b> new crackles and low SpO₂ while IV fluids run fast mean fluid overload. Sit the client up, slow the infusion, and call the provider."
+      "<b>Fluid in the alveoli:</b> new crackles and low SpO₂ while IV fluids run fast mean fluid overload. Sit the client up, slow the infusion, and call the provider.",
+      "<b>Match the action to the problem:</b> sitting up, deep breathing, coughing, and incentive spirometry open alveoli (airflow). Anticoagulants treat clots (blood flow)."
      ]
     },
     {
@@ -234,7 +235,7 @@
      "heading": "Hypoxemia vs. hypoxia: what is the difference?",
      "keyIdea": "Hypoxemia is low oxygen in the blood; left untreated, it becomes hypoxia, low oxygen in the tissues.",
      "source": "Oxygenation slides 8, 15, 19",
-     "body": "<p><b>Hypoxemia</b> is low oxygen in the blood. You find it with numbers like PaO₂ and SaO₂. If it is not treated, it leads to <b>hypoxia</b>, which means low oxygen delivery to the tissues.</p><p>You see hypoxia in the client's brain, energy, and behavior. Mild oxygen problems cause vague signs that are easy to brush off: fatigue, irritability, and discomfort. Severe problems can be fatal. So take small changes seriously.</p><p>Oxygenation links to other concepts: acid–base balance, cellular regulation, cognition, comfort, perfusion, and stress and coping. Low oxygen clouds thinking. Breathlessness feeds anxiety.</p>",
+     "body": "<p><b>Hypoxemia</b> is low oxygen in the blood. You find it with numbers like PaO₂ and SaO₂. If it is not treated, it leads to <b>hypoxia</b>, which means low oxygen delivery to the tissues.</p><p>You see hypoxia in the client's brain, energy, and behavior. Mild oxygen problems cause vague signs that are easy to brush off: fatigue, irritability, and discomfort. Severe problems can be fatal. So take small changes seriously: assess breath sounds and effort, and give oxygen per protocol.</p><p>Oxygenation links to other concepts: acid–base balance, cellular regulation, cognition, comfort, perfusion, and stress and coping. Low oxygen clouds thinking. Breathlessness feeds anxiety.</p>",
      "example": "A client with pneumonia is irritable and very tired. ABG: pH 7.44, PaCO₂ 36, PaO₂ 58, SaO₂ 89%. The pH and CO₂ are normal, but oxygen is low. That is hypoxemia. The irritability and fatigue show the brain is not getting enough. Hypoxia is developing. Normal pH and CO₂ do not mean normal oxygen."
     },
     {
@@ -966,7 +967,7 @@
      "heading": "Rate words: too fast, too slow, none",
      "keyIdea": "Hyperventilation blows off CO₂ (alkalosis); hypoventilation keeps CO₂ in (acidosis).",
      "source": "Oxygenation slide 11; CO₂ effects and examples added",
-     "body": "<p>Your slides use under 10 as the cutoff for bradypnea. Some textbooks use under 12. Use your course's number on exams.</p><p>Never assume fast breathing is just anxiety. Rule out low oxygen first. Do not use a paper bag. If the cause is asthma or a clot, rebreathing air lowers oxygen even more.</p>",
+     "body": "<p>Your slides use under 10 as the cutoff for bradypnea. Some textbooks use under 12. Use your course's number on exams.</p><p>Never assume fast breathing is just anxiety. Rule out low oxygen first. If SpO₂ is low with wheezes, give oxygen and the rescue inhaler as ordered. Do not use a paper bag. If the cause is asthma or a clot, rebreathing air lowers oxygen even more.</p>",
      "table": {
       "caption": "Rate and depth changes",
       "headers": [
@@ -991,13 +992,13 @@
        [
         "<b>Hyperventilation</b>",
         "Fast, deep breathing in and out",
-        "Falls (blown off) → respiratory alkalosis",
+        "Falls (blown off) → respiratory alkalosis: tingling around the mouth and fingers, lightheadedness",
         "Anxiety, panic, pain"
        ],
        [
         "<b>Hypoventilation</b>",
         "Breathing too slowly or too shallowly. Too little O₂ reaches the lungs, and CO₂ is retained.",
-        "Rises (kept in) → respiratory acidosis",
+        "Rises (kept in) → respiratory acidosis: drowsiness, headache",
         "Opioids, sedatives, fatigue, COPD"
        ],
        [
@@ -1018,7 +1019,7 @@
      "heading": "Dyspnea and orthopnea: what the client feels",
      "keyIdea": "Dyspnea is what the client feels; orthopnea is breathlessness lying flat that improves when sitting up.",
      "source": "Oxygenation slides 11, 21",
-     "body": "<p><b>Dyspnea</b> is labored breathing or shortness of breath. Your slides describe it as painful. Many sources describe it more broadly as uncomfortable breathing. Either way, it is subjective data. Ask the client to rate it, for example from 0 to 10. Ask what makes it better or worse.</p><p><b>Orthopnea</b> is trouble breathing when lying flat. Lying down lets belly organs push up on the diaphragm. It also lets fluid spread across the lungs. Sitting up relieves it. If lying flat caused the distress, sit the client up first.</p><p>Document how many pillows the client needs to sleep. More pillows means things are getting worse.</p>",
+     "body": "<p><b>Dyspnea</b> is labored breathing or shortness of breath. Your slides describe it as painful. Many sources describe it more broadly as uncomfortable breathing. Either way, it is subjective data. A normal SpO₂ does not rule out a problem, so assess breath sounds and effort too. Ask the client to rate it, for example from 0 to 10. Ask what makes it better or worse.</p><p><b>Orthopnea</b> is trouble breathing when lying flat. Lying down lets belly organs push up on the diaphragm. It also lets fluid spread across the lungs. Sitting up relieves it. If lying flat caused the distress, sit the client up first.</p><p>Document how many pillows the client needs to sleep. More pillows means things are getting worse.</p>",
      "example": "M.L. has trouble breathing when she lies down to sleep. She takes two puffs of her rescue inhaler and props herself up on 3 pillows. That is orthopnea, and it warns that she is getting worse. A few hours later she wakes up coughing, sweating, and dizzy, and she passes out."
     },
     {
@@ -1054,7 +1055,8 @@
      "bullets": [
       "A client with type 1 diabetes has glucose 520, fruity breath, and deep, regular breathing at 32/min. This is Kussmaul. The provider treats the cause.",
       "A client with end-stage heart failure breathes deeper, then shallower, then stops for 20 seconds. Document Cheyne-Stokes.",
-      "A client with a brain injury now has clusters of shallow breaths with random 15–20 second pauses. The Glasgow Coma Scale score is falling. This is Biot. Call the provider now."
+      "A client with a brain injury now has clusters of shallow breaths with random 15–20 second pauses. The Glasgow Coma Scale score is falling. This is Biot. Call the provider now.",
+      "<b>Weigh what is new.</b> A new pattern with a pupil change or falling alertness after a head injury is an emergency. A long-standing pattern at end of life is expected."
      ],
      "analogy": "Cheyne-Stokes is like a wave rolling in and out, then a calm pause. Biot is like static on a radio: random bursts and random silence.",
      "check": {
@@ -1391,7 +1393,10 @@
        ]
       ]
      },
-     "example": "A client with a 40-pack-year COPD history has usual shortness of breath on exertion. ABG: pH 7.36, PaCO₂ 56, HCO₃⁻ 31, PaO₂ 62. The pH is normal, but both values are high. pH is on the acid side of 7.40, and CO₂ is the acid. This is fully compensated respiratory acidosis, the client's baseline. The kidneys kept bicarbonate for years."
+     "example": "A client with a 40-pack-year COPD history has usual shortness of breath on exertion. ABG: pH 7.36, PaCO₂ 56, HCO₃⁻ 31, PaO₂ 62. The pH is normal, but both values are high. pH is on the acid side of 7.40, and CO₂ is the acid. This is fully compensated respiratory acidosis, the client's baseline. The kidneys kept bicarbonate for years.",
+     "bullets": [
+      "<b>Which ABG first?</b> Acute beats chronic. A drowsy client with an abnormal pH and no compensation needs you before a client whose ABG is fully compensated."
+     ]
     },
     {
      "heading": "What is the nurse's job for an ABG?",
@@ -1751,7 +1756,7 @@
         "<b>Venturi mask</b>",
         "Set by the adapter",
         "24–50%, precise",
-        "<b>Most precise.</b> Color-coded adapters mix a fixed amount of room air. Good for COPD with CO₂ retention. Keep side ports open."
+        "<b>Most precise.</b> Color-coded adapters mix a fixed amount of room air. Good for COPD with CO₂ retention. The adapter must match the ordered percent. Keep side ports open."
        ],
        [
         "<b>Partial rebreather</b>",
@@ -1824,7 +1829,7 @@
      "source": "Added for the NCLEX — not in course materials",
      "body": "<p>Oxygen is not flammable by itself. But it helps fires start more easily and burn hotter and faster. That is why the safety rules are strict. Any heat or spark source near oxygen needs correction right away. Teach clients and families these rules.</p>",
      "bullets": [
-      "No smoking by anyone in the room or home. Post \"No Smoking: Oxygen in Use\" signs.",
+      "No smoking or vaping by anyone in the room or home. Post \"No Smoking: Oxygen in Use\" signs.",
       "Keep oxygen away from open flames and heat: candles, gas stoves, fireplaces, space heaters.",
       "Use water-based lubricant for dry lips and nose. Never petroleum jelly or oil-based products.",
       "Store cylinders upright and secured in a stand or cart so they can't fall.",
@@ -1837,7 +1842,7 @@
      "heading": "Is the oxygen working?",
      "keyIdea": "Oxygen is working when the body's alarm signs calm down; if they don't, escalate.",
      "source": "Added for the NCLEX — not in course materials (uses M.L.’s intubation, slide 25)",
-     "body": "<p>After every change, reassess. Oxygen is working when SpO₂ reaches target, breathing slows and eases, heart rate falls, alertness improves, and color gets better.</p><p>It is not working when SpO₂ stays low, breathing stays fast with neck muscles working, or new restlessness or confusion appears. A cannula tops out at about 6 L/min. Still low at that level means the device has maxed out. Tell the provider so a bigger device can be ordered.</p><p>A client who keeps getting worse on high-flow masks may need a breathing tube and ventilator. Watch for rising CO₂, falling alertness, and exhaustion.</p>",
+     "body": "<p>After every change, reassess. Oxygen is working when SpO₂ reaches target, breathing slows and eases, heart rate falls, alertness improves, and color gets better.</p><p>It is not working when SpO₂ stays low, breathing stays fast with neck muscles working, or new restlessness or confusion appears. If a titration order is in place, raise the head of the bed and turn the flow up within that range first. A cannula tops out at about 6 L/min. Still low at that level means the device has maxed out. Tell the provider so a bigger device can be ordered.</p><p>A client who keeps getting worse on high-flow masks may need a breathing tube and ventilator. Watch for rising CO₂, falling alertness, and exhaustion.</p>",
      "example": "One hour after a pneumonia client went up to 6 L/min by cannula, SpO₂ is 87%. RR 32 with neck muscles working, plus new restlessness and confusion. The oxygen is not working. Raise the head of the bed, stay, and call the provider or rapid response. Compare a client who now speaks full sentences, whose HR fell from 118 to 96, with pink lips. That client is improving."
     },
     {
@@ -2167,7 +2172,7 @@
      "source": "Oxygenation slide 28",
      "body": "<p>The baby depends on the mother's oxygen. So lung problems in pregnancy need prompt care. Your slides list these priorities.</p><p>Lying flat on the back lets the heavy uterus press on large blood vessels. Blood flow to the heart and placenta drops. If a pregnant client becomes hypotensive while supine, turn her to her side first.</p>",
      "bullets": [
-      "Monitor oxygenation during labor to protect the baby's oxygen.",
+      "Monitor the mother's oxygenation and the fetal heart rate, as prescribed, during illness and labor. The baby depends on her oxygen.",
       "Avoid positions that may harm the fetus, especially lying flat on the back. Side-lying helps.",
       "Treat the underlying problem promptly so mother and baby get enough oxygen.",
       "Involve both the pulmonologist and the obstetrician. Medicine changes are made with both.",

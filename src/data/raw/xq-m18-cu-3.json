@@ -555,7 +555,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Gentamicin, tobramycin, amikacin",
+    "Furosemide, bumetanide",
+    "Aspirin, especially high doses",
+    "Cisplatin, carboplatin"
+   ]
   },
   {
    "id": "m18-hi-017",
@@ -1004,10 +1011,11 @@
     "hearing-impairment|Talking with a client who has hearing loss"
    ],
    "hl": [
-    "Flag the hearing loss per policy and show how the call light works.",
-    "A client who cannot hear may miss a fire alarm, a call-system reply, or a car.",
-    "Rephrase or write key points"
-   ]
+    "Flag the hearing loss per policy",
+    "Keep working aids and a spare battery in reach",
+    "Face the client to teach, and write down key safety points"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m18-hi-028",

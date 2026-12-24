@@ -1,0 +1,116 @@
+[
+ {
+  "lesson": "m44/ethical-principles",
+  "find": "and her barriers to taking them.",
+  "replace": "her barriers to taking them, and what she already does on her own.",
+  "why": "Guide did not say to ask about current self-care"
+ },
+ {
+  "id": "m44-pro-017",
+  "set": {
+   "hl": [
+    "and what she already does on her own"
+   ]
+  },
+  "why": "Points to the extended step"
+ },
+ {
+  "id": "m44-pro-023",
+  "set": {
+   "hl": [
+    "Checking a neighbor’s lab results",
+    "Posting a wound photo with the face cropped",
+    "Talking about a client in the elevator",
+    "Log off workstations"
+   ]
+  },
+  "why": "Three of four violations were not highlighted"
+ },
+ {
+  "id": "m44-x1-034",
+  "set": {
+   "hl": [
+    "may withdraw at any time without penalty",
+    "the nurse holds the consent and calls the provider"
+   ]
+  },
+  "why": "The stop and notify action was not highlighted"
+ },
+ {
+  "id": "m44-x1-051",
+  "set": {
+   "hl": [
+    "Ask what the client understands and why they are refusing",
+    "Make sure the provider explains the risks of refusing",
+    "Document the client’s own words",
+    "leave the door open if they change their mind"
+   ]
+  },
+  "why": "Explore and risk steps were not highlighted"
+ },
+ {
+  "lesson": "m44/ethical-principles",
+  "find": "Handoff to the oncoming nurse",
+  "replace": "Handoff to the oncoming nurse, or sharing needed facts with the infection prevention nurse",
+  "why": "Guide did not cover infection prevention staff"
+ },
+ {
+  "id": "m44-x1-054",
+  "set": {
+   "hl": [
+    "mandatory abuse and disease reports",
+    "sharing needed facts with the infection prevention nurse"
+   ]
+  },
+  "why": "Points to the extended row"
+ },
+ {
+  "lesson": "m44/ethical-principles",
+  "find": "Discuss them before procedures and make sure they are followed.",
+  "replace": "Discuss them before procedures, put a copy in the record, tell the provider, and make sure they are followed. Making one is always the client’s choice.",
+  "why": "Guide did not say to get a copy and tell the provider"
+ },
+ {
+  "id": "m44-x1-055",
+  "set": {
+   "guide": [
+    "ethical-principles|Advance directives, ethics committees, and decisions",
+    "ethical-principles|North Carolina practice note"
+   ],
+   "hl": [
+    "put a copy in the record, tell the provider",
+    "names an agent, who decides only when the client cannot"
+   ]
+  },
+  "why": "Points to the copy and notify line"
+ },
+ {
+  "id": "m44-x1-056",
+  "set": {
+   "hl": [
+    "Involve the ethics committee if the conflict goes on",
+    "The ethics committee helps when clients cannot state their wishes",
+    "It is also a resource for routine questions"
+   ]
+  },
+  "why": "Routine guidance line was not highlighted"
+ },
+ {
+  "lesson": "m44/ethical-principles",
+  "append": {
+   "section": "Doing good with the least harm",
+   "field": "bullets",
+   "value": "<b>Three decision models:</b> in paternalism, the provider decides. In consumerism, the provider gives the facts and the client decides, often with the insurer. In mutualism, client and provider decide together."
+  },
+  "why": "Consumerism was not taught in this module"
+ },
+ {
+  "id": "nur111-final-199",
+  "set": {
+   "hl": [
+    "In consumerism, the provider gives the facts"
+   ]
+  },
+  "why": "Only paternalism was highlighted"
+ }
+]

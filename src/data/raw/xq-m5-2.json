@@ -1367,7 +1367,14 @@
    "rationale": "Modifiable risk factors are those a person can change or that can be reduced. They include obesity, pregnancy, medical procedures requiring anesthesia, medications for other conditions, lower socioeconomic status and education, poor hygiene, poor diet and food handling, and travel. Opioids and iron are classic constipating drugs, and anesthesia slows peristalsis. Family history and age matter for screening, which makes them tempting, but they cannot be changed.",
    "takeaway": "Modifiable bowel risk factors include obesity, anesthesia, constipating medications, and poor diet; age and family history are not modifiable.",
    "hintContent": "Ask of each finding: could this client or the care team change or reduce it?",
-   "hintStrategy": "In risk-factor SATA items, separate modifiable from nonmodifiable factors before deciding."
+   "hintStrategy": "In risk-factor SATA items, separate modifiable from nonmodifiable factors before deciding.",
+   "hlChecked": true,
+   "hl": [
+    "Extra belly weight presses on the bladder",
+    "Anesthesia slows peristalsis",
+    "Opioids and iron constipate",
+    "Low fiber causes constipation"
+   ]
   },
   {
    "id": "m5-x2-038",
@@ -1558,7 +1565,14 @@
    "rationale": "Bowel training builds a predictable pattern by using routine and the gastrocolic reflex. The client sits upright on a toilet or commode with feet supported and leaning slightly forward, at the same time each day, with privacy and time. Clients are taught never to ignore the urge, and to keep up fluid, fiber, and activity. Expecting results in a few days is tempting because it encourages the client, but it sets up disappointment, since a pattern may take weeks to develop.",
    "takeaway": "Bowel training: same time daily after a meal, upright and supported, private and unhurried, and never ignore the urge.",
    "hintContent": "Picture the position and routine that make defecation easiest and most predictable.",
-   "hintStrategy": "Reject SATA options that set unrealistic time frames or choose convenience over effectiveness."
+   "hintStrategy": "Reject SATA options that set unrealistic time frames or choose convenience over effectiveness.",
+   "hlChecked": true,
+   "hl": [
+    "Teach the client never to ignore the urge",
+    "Sit upright, feet supported, leaning slightly forward",
+    "Bowel training uses the same time each day",
+    "Give privacy and enough time"
+   ]
   },
   {
    "id": "m5-x2-043",
@@ -2168,7 +2182,11 @@
    "rationale": "Bowels are sluggish after giving birth because of labor, decreased intake, and stretched abdominal muscles. Pain from a tear, stitches, or hemorrhoids can make a new mother afraid to have a bowel movement, and delaying lets stool harden and makes the next one more painful. The nurse gives pain medication, encourages fluid, fiber, and walking, and gives a stool softener as ordered. Advising her to wait sounds kind, but it feeds the cycle of hard, painful stool.",
    "takeaway": "After birth, treat pain and keep stool soft with fluid, fiber, walking, and a softener as ordered; never advise delaying.",
    "hintContent": "Think about what happens to stool when a client delays a bowel movement out of fear.",
-   "hintStrategy": "In comfort-and-safety SATA items, reject any option that would worsen the underlying cycle, even if it sounds gentle."
+   "hintStrategy": "In comfort-and-safety SATA items, reject any option that would worsen the underlying cycle, even if it sounds gentle.",
+   "hlChecked": true,
+   "hl": [
+    "Give pain medicine and a stool softener as ordered"
+   ]
   },
   {
    "id": "m5-x2-059",
@@ -2206,7 +2224,13 @@
    "rationale": "Constipation is common in older adults for four main reasons: reduced activity, inadequate fluid and fiber, muscle weakness, and medication side effects. Many older adults limit fluids to avoid incontinence, and dental problems can make fruits and vegetables hard to chew. Opioids slow the bowel, so the nurse reviews the medication list and reports contributing drugs. The walking and the oatmeal with prunes are protective, so selecting them would mean reading every detail as a problem.",
    "takeaway": "Older adults become constipated from low activity, low fluid and fiber, muscle weakness, and medications.",
    "hintContent": "Sort each finding into one that slows the bowel or one that helps it.",
-   "hintStrategy": "In SATA items with mixed findings, some options are protective; do not select them just because they mention bowel habits."
+   "hintStrategy": "In SATA items with mixed findings, some options are protective; do not select them just because they mention bowel habits.",
+   "hlChecked": true,
+   "hl": [
+    "Less movement slows peristalsis",
+    "dental problems, less fresh food",
+    "Many drugs, such as opioids and iron"
+   ]
   },
   {
    "id": "m5-x2-060",
@@ -2314,7 +2338,13 @@
    "rationale": "In older adults, a change in bowel habits lasting weeks should be referred to the primary care provider. New constipation, new diarrhea, narrower stools, or blood in the stool can be an early sign of a serious problem such as colorectal cancer, whose risk rises with age. Bowel incontinence is not a normal part of aging. A lifelong every-other-day pattern and a single hard stool after low intake may look like \"constipation,\" but neither is a lasting change from the client's own norm.",
    "takeaway": "Refer any change in an older adult's bowel habits that lasts weeks, any blood in the stool, and new bowel incontinence.",
    "hintContent": "Ask of each report: is this a lasting change from the client's own normal pattern?",
-   "hintStrategy": "In referral SATA items, separate stable long-standing patterns and one-time events from new, persistent changes."
+   "hintStrategy": "In referral SATA items, separate stable long-standing patterns and one-time events from new, persistent changes.",
+   "hlChecked": true,
+   "hl": [
+    "should be referred to the primary care provider",
+    "thinner stools, or blood in the stool",
+    "is not a normal part of aging either"
+   ]
   },
   {
    "id": "m5-x2-063",
@@ -2594,7 +2624,12 @@
    "takeaway": "Nighttime incontinence in a client taking an evening diuretic and a sedative points to medication timing; collaborate to move the diuretic to the morning.",
    "hintContent": "Compare the medication times with the times the client was found wet.",
    "hintStrategy": "In MAR exhibits, look for a timing pattern that links a drug to the problem, then choose the action that fixes the cause.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "the usual fix is a morning dose",
+    "Sedatives dull the feeling of a full bladder"
+   ]
   },
   {
    "id": "m5-x2-070",
@@ -2988,7 +3023,13 @@
    "rationale": "A wet client with a firm, distended bladder above the pubis has overflow incontinence from retention. The bladder will not empty, so the nurse assesses with a bladder scan and notifies the provider so the bladder can be drained and the obstruction treated, for example with medication, catheterization, or a TURP. Because urine sits stagnant, these clients are prone to UTIs. Pads are tempting because the client is wet, but mopping the floor does not fix the clog.",
    "takeaway": "Overflow incontinence needs the bladder assessed and emptied, not just pads.",
    "hintContent": "Ask whether the real problem is too much leaking or a bladder that will not empty.",
-   "hintStrategy": "In SATA items, reject options that only manage the symptom when the cause is still untreated."
+   "hintStrategy": "In SATA items, reject options that only manage the symptom when the cause is still untreated.",
+   "hlChecked": true,
+   "hl": [
+    "expect a bladder scan and catheterization",
+    "Stagnant urine grows bacteria",
+    "The bladder overfills and urine dribbles out"
+   ]
   },
   {
    "id": "m5-x2-080",

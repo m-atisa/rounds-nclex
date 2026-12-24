@@ -1,0 +1,84 @@
+[
+ {
+  "id": "m20-ta-009",
+  "set": {
+   "hl": [
+    "Later come high potassium, dysrhythmias",
+    "Treat high potassium and dysrhythmias"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m20-ta-010",
+  "set": {
+   "hl": [
+    "For frostbite, treat hypothermia first",
+    "Remove wet clothing to stop evaporation",
+    "So warm the trunk first"
+   ],
+   "guide": [
+    "thermo-alterations|Frostbite, chilblains, and rewarming that fails",
+    "thermo-alterations|Rewarming safely: trunk first, handle gently"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m20-ta-020",
+  "set": {
+   "hl": [
+    "Mental status is the deciding cue",
+    "Look for confusion, slurred speech",
+    "exertional heat stroke often sweats"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m20-ta-028",
+  "set": {
+   "hl": [
+    "Adults over 75 sense temperature poorly",
+    "people without cooling or heat",
+    "Medicines that impair cooling"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m20-ta-031",
+  "set": {
+   "hl": [
+    "Fever care (Part 1)"
+   ],
+   "guide": [
+    "thermo-alterations|Worked case: Mr. Kierstein's fever after travel",
+    "thermo-alterations|Teaching at home and across care settings"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m20-ta-034",
+  "set": {
+   "hl": [
+    "Give pain medicine as prescribed",
+    "Then rewarm the part in water",
+    "Give tetanus prophylaxis",
+    "Pad and raise it afterward"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m20-ta-042",
+  "set": {
+   "hl": [
+    "Infants have a large head",
+    "Adults over 75 sense temperature poorly"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

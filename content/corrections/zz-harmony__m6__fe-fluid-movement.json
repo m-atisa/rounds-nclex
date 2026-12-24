@@ -1,0 +1,108 @@
+[
+ {
+  "lesson": "m6/fe-fluid-movement",
+  "find": "Cutting sodium is how you cut retained fluid.",
+  "replace": "Cutting sodium is how you cut retained fluid. Main sources are table salt, canned soups, and processed foods.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m6q-013",
+  "set": {
+   "hl": [
+    "It moves sodium out of the cell and potassium in",
+    "That means moving them uphill",
+    "This needs energy, called ATP",
+    "Magnesium helps switch the pump on"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6q-016",
+  "set": {
+   "hl": [
+    "That is why we say water follows sodium",
+    "Cutting sodium is how you cut",
+    "Main sources are table salt"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-035",
+  "set": {
+   "hl": [
+    "Albumin goes down",
+    "More protein in her diet treats the cause"
+   ],
+   "guide": [
+    "fe-fluid-movement|Why does edema form?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-051",
+  "set": {
+   "hl": [
+    "Filtration · Fluid",
+    "Osmosis · Water only",
+    "Diffusion · Particles"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-053",
+  "set": {
+   "hl": [
+    "Pressure goes up: more push",
+    "Albumin goes down",
+    "Lymph drainage is lost"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-056",
+  "set": {
+   "hl": [
+    "If the ECF gets more concentrated, water leaves",
+    "Hypertonic (more concentrated)",
+    "When osmolality rises, water leaves"
+   ],
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?",
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-057",
+  "set": {
+   "hl": [
+    "Diffusion is particles moving across",
+    "No energy is needed",
+    "In the tissues, oxygen is high",
+    "Carbon dioxide moves the opposite way"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-050",
+  "set": {
+   "hl": [
+    "Edema: swelling from fluid",
+    "Ascites: fluid in the abdomen",
+    "Low blood pressure: less fluid stays",
+    "Slow wound healing"
+   ],
+   "guide": [
+    "fe-iv-solutions|Why does albumin matter so much?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

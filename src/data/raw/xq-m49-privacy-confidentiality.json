@@ -70,7 +70,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Past, present, or future physical or mental health",
+    "Care provided. Example",
+    "Payment for health care. Example",
+    "PHI can be spoken, written"
+   ]
   },
   {
    "id": "m49-pc-003",
@@ -136,13 +143,14 @@
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true,
    "guide": [
-    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
-    "privacy-confidentiality|When may PHI be shared?"
+    "privacy-confidentiality|When may PHI be shared?",
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?"
    ],
    "hl": [
-    "A client asks that her ex-husband not be told she is here.",
-    "Being a client is private too."
-   ]
+    "If a possible abuser shows up",
+    "A client asks that her ex-husband"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m49-pc-005",
@@ -179,7 +187,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Privacy is the client’s right to choose who knows",
+    "The client decides what to tell you",
+    "such as only by cell phone"
+   ],
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
+    "privacy-confidentiality|The Privacy Rule and Security Rule"
+   ]
   },
   {
    "id": "m49-pc-006",
@@ -317,7 +335,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "always, about their own health",
+    "asks about today’s pain level",
+    "to approve an MRI"
+   ]
   },
   {
    "id": "m49-pc-009",
@@ -422,7 +446,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "fall risk, and oxygen needs",
+    "so they do not need to know who has HIV"
+   ]
   },
   {
    "id": "m49-pc-012",
@@ -527,7 +556,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "screens turned away from the hall",
+    "automatic logoff, encryption"
+   ]
   },
   {
    "id": "m49-pc-015",
@@ -630,7 +664,11 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A board in public view never shows"
+   ]
   },
   {
    "id": "m49-pc-017",
@@ -769,7 +807,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A curtain does not block sound",
+    "moving the talk to a private space"
+   ]
   },
   {
    "id": "m49-pc-021",
@@ -808,7 +851,17 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Report it right away to your supervisor",
+    "The nurse can face firing, Board discipline",
+    "Confidentiality breaches are conduct issues"
+   ],
+   "guide": [
+    "privacy-confidentiality|What is a breach? What do I do?",
+    "privacy-confidentiality|North Carolina practice note"
+   ]
   },
   {
    "id": "m49-pc-022",
@@ -870,7 +923,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "if locked out, get an urgent reset"
+   ]
   },
   {
    "id": "m49-pc-024",
@@ -909,7 +966,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Read your client’s chart, not the chart",
+    "not outside the care unit",
+    "Take no names or record numbers home"
+   ]
   },
   {
    "id": "m49-pc-025",
@@ -1056,7 +1119,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Fix sign-in sheets that ask",
+    "Remind a coworker to log off",
+    "how to limit visitors or calls"
+   ]
   },
   {
    "id": "m49-pc-029",
@@ -1169,7 +1238,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Protect that care’s privacy, but be honest",
+    "Serious risk of harm, such as thoughts of suicide"
+   ],
+   "guide": [
+    "privacy-confidentiality|North Carolina practice note",
+    "privacy-confidentiality|When may PHI be shared?"
+   ]
   },
   {
    "id": "m49-pc-032",
@@ -1274,7 +1352,12 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "At bedside report, ask the client who may stay",
+    "the full picture needed to give safe care"
+   ]
   },
   {
    "id": "m49-pc-035",
@@ -1492,7 +1575,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Deleting a post does not erase it",
+    "Details can identify them",
+    "or message current clients on personal accounts"
+   ]
   },
   {
    "id": "m49-pc-039",

@@ -131,7 +131,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "hintContent": "Sort each task into doing a routine task versus assessing, teaching, or judging.",
-   "hintStrategy": "In delegation SATA items, cross out every option that contains an assessment verb, a teaching verb, or a decision."
+   "hintStrategy": "In delegation SATA items, cross out every option that contains an assessment verb, a teaching verb, or a decision.",
+   "hlChecked": true,
+   "hl": [
+    "UAP can take vital signs",
+    "Keep the unit upright and below chest level"
+   ]
   },
   {
    "id": "m15-x3-005",
@@ -333,7 +338,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Ask which findings come from pressure on the heart and great vessels, not just from lung collapse.",
-   "hintStrategy": "When a SATA asks for progression, select only findings that are new to the worse condition, not findings shared by both."
+   "hintStrategy": "When a SATA asks for progression, select only findings that are new to the worse condition, not findings shared by both.",
+   "hlChecked": true,
+   "hl": [
+    "Trachea shifted toward the healthy side",
+    "Jugular vein distention (JVD)",
+    "Fast heart rate and low BP"
+   ]
   },
   {
    "id": "m15-x3-010",
@@ -493,7 +504,15 @@
    "focus": "Nursing Interventions",
    "hintContent": "Ask what is stopping air from leaving the chest right now.",
    "hintStrategy": "If you can see a simple, reversible cause of deterioration, the first action is to reverse it.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Relieve the kink or remove the clamp first"
+   ],
+   "guide": [
+    "pneumothorax-chest-tubes|What if something goes wrong?",
+    "pneumothorax-chest-tubes|What is a tension pneumothorax?"
+   ]
   },
   {
    "id": "m15-x3-015",
@@ -669,7 +688,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "hintContent": "For each action, ask whether it keeps the unit below the chest and the tube open.",
-   "hintStrategy": "In 'requires intervention' SATAs, select only the unsafe actions; do not select correct actions just because they look unusual."
+   "hintStrategy": "In 'requires intervention' SATAs, select only the unsafe actions; do not select correct actions just because they look unusual.",
+   "hlChecked": true,
+   "hl": [
+    "Keep the unit upright and below chest level",
+    "Do not clamp routinely",
+    "Do not strip or milk"
+   ]
   },
   {
    "id": "m15-x3-020",
@@ -1012,7 +1037,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Sort each finding as diffuse or localized.",
-   "hintStrategy": "In 'rather than' SATAs, select only the findings unique to the second condition."
+   "hintStrategy": "In 'rather than' SATAs, select only the findings unique to the second condition.",
+   "hlChecked": true,
+   "hl": [
+    "Findings are localized",
+    "SpO₂ falls and WBC rises"
+   ]
   },
   {
    "id": "m15-x3-028",
@@ -1050,7 +1080,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "hintContent": "Think about which actions reduce the work of breathing safely over time.",
-   "hintStrategy": "Reject options that tell the client to change a prescribed therapy on their own or to stop a helpful activity."
+   "hintStrategy": "Reject options that tell the client to change a prescribed therapy on their own or to stop a helpful activity.",
+   "hlChecked": true,
+   "hl": [
+    "Care: albuterol and ipratropium",
+    "Home: use prescribed oxygen only",
+    "more or green or yellow sputum"
+   ]
   },
   {
    "id": "m15-x3-029",
@@ -1086,7 +1122,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Consider both the infection and this client's aspiration risk.",
-   "hintStrategy": "In 'needs further teaching' SATAs, select every statement that would lead to harm if the client followed it."
+   "hintStrategy": "In 'needs further teaching' SATAs, select every statement that would lead to harm if the client followed it.",
+   "hlChecked": true,
+   "hl": [
+    "finish every antibiotic dose",
+    "no lying flat after meals"
+   ]
   },
   {
    "id": "m15-x3-030",
@@ -1712,7 +1753,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Ask whether each statement respects the client's choice.",
-   "hintStrategy": "In 'requires intervention' SATAs about communication, select every nontherapeutic technique."
+   "hintStrategy": "In 'requires intervention' SATAs about communication, select every nontherapeutic technique.",
+   "hlChecked": true,
+   "hl": [
+    "Avoid \"why\" questions",
+    "Avoid threats",
+    "Respects the right to choose"
+   ]
   },
   {
    "id": "m15-x3-047",
@@ -1747,7 +1794,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "hintContent": "Separate expected withdrawal from signs of too much nicotine.",
-   "hintStrategy": "Evaluate each statement independently against the correct technique for that specific form."
+   "hintStrategy": "Evaluate each statement independently against the correct technique for that specific form.",
+   "hlChecked": true,
+   "hl": [
+    "Let it dissolve slowly",
+    "Rotate sites",
+    "Too much nicotine causes nausea, dizziness, palpitations, and headache",
+    "Report them"
+   ]
   },
   {
    "id": "m15-x3-048",
@@ -1782,7 +1836,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Ask which statements describe something the client can actually change.",
-   "hintStrategy": "For understanding SATAs, select statements that are both accurate and lead to helpful action."
+   "hintStrategy": "For understanding SATAs, select statements that are both accurate and lead to helpful action.",
+   "hlChecked": true,
+   "hl": [
+    "Modifiable: hypertension, obesity, smoking, diabetes, stress",
+    "His age and family history are real risks",
+    "modifiable risk factors that affect"
+   ]
   },
   {
    "id": "m15-x3-049",
@@ -1822,7 +1882,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "hintContent": "Think about every way smoke can reach the child, including on people.",
-   "hintStrategy": "Reject options that offer a 'compromise' exposure; partial avoidance is not avoidance."
+   "hintStrategy": "Reject options that offer a 'compromise' exposure; partial avoidance is not avoidance.",
+   "hlChecked": true,
+   "hl": [
+    "Smoke residue clings",
+    "fully smoke-free home and car",
+    "household need yearly flu shots",
+    "Stay inside on poor AQI days"
+   ],
+   "guide": [
+    "health-promotion-smoking|Smoke around children and home oxygen",
+    "health-promotion-smoking|What harms healthy lungs?"
+   ]
   },
   {
    "id": "m15-x3-050",
@@ -1860,7 +1931,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the categories of factors that harm the respiratory system.",
-   "hintStrategy": "For each client, decide whether the detail is a risk or a protective behavior."
+   "hintStrategy": "For each client, decide whether the detail is a risk or a protective behavior.",
+   "hlChecked": true,
+   "hl": [
+    "Less working hemoglobin carries less oxygen",
+    "Opioids and sedatives slow breathing",
+    "Avoid wood smoke and aerosol sprays"
+   ]
   }
  ]
 }

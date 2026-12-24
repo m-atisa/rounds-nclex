@@ -334,7 +334,12 @@
    "alsoTests": [
     "perfusion-emergencies"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Weight gain of about 1 kg",
+    "waking up short of breath"
+   ]
   },
   {
    "id": "m16-x3-010",
@@ -970,7 +975,17 @@
    ],
    "rationale": "Normal pregnancy changes include higher cardiac output and pulse, a BP that dips in the second trimester, and a 40% to 50% increase in blood volume that requires more iron. Late in pregnancy, lying flat lets the uterus compress the vena cava, so side-lying is taught. Clotting factors rise and the uterus slows venous return from the legs, so a swollen, painful calf must be reported promptly, not watched. The statement that BP should climb steadily is tempting because many people assume pregnancy raises BP, but a rising BP is a warning sign, not a normal change.",
    "takeaway": "Pregnancy: pulse up, BP dips mid-pregnancy, more iron needed, side-lying late in pregnancy, and report a swollen, painful calf.",
-   "alsoTests": []
+   "alsoTests": [],
+   "hlChecked": true,
+   "guide": [
+    "lifespan|How does pregnancy change circulation?",
+    "lifespan|What is supine hypotensive syndrome?"
+   ],
+   "hl": [
+    "the pulse may be up 10–15 bpm",
+    "She needs more dietary iron",
+    "turn her to her side first"
+   ]
   },
   {
    "id": "m16-x3-027",
@@ -1343,10 +1358,12 @@
     "lifespan|How does pregnancy change circulation?"
    ],
    "hl": [
-    "BP of 140/90 or higher in pregnancy is not normal. Report it.",
-    "Because plasma rises more, the hematocrit drops slightly",
-    "fibrin, fibrinogen, and factors VII, VIII, IX, and X rise."
-   ]
+    "Pulse 10–15 bpm above prepregnancy",
+    "Slightly lower Hct",
+    "Higher WBC and clotting factors",
+    "BP of 140/90 or higher"
+   ],
+   "hlChecked": true
   }
  ]
 }

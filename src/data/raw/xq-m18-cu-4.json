@@ -70,7 +70,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Wear the eye shield at night",
+    "Do not bend at the waist",
+    "Avoid heavy lifting and straining",
+    "Report right away: sudden or worsening pain"
+   ]
   },
   {
    "id": "m18-ey-003",
@@ -741,7 +748,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Keep the room uncluttered and well lit",
+    "Keep the call light, glasses",
+    "Describe food by clock position",
+    "Screen for depression and isolation"
+   ]
   },
   {
    "id": "m18-ey-023",
@@ -1004,7 +1018,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "so many clients stop their drops when they feel fine",
+    "If side effects bother the client"
+   ]
   },
   {
    "id": "m18-ey-031",

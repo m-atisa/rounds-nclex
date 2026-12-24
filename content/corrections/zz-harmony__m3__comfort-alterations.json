@@ -1,0 +1,138 @@
+[
+ {
+  "lesson": "m3/comfort-alterations",
+  "find": "It does not equal a self-reported rating.",
+  "replace": "It does not equal a self-reported rating. A CPOT score above 2 suggests pain.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "find": "If behaviors ease, pain was the likely cause.",
+  "replace": "Rescore with the same tool once it takes effect. If behaviors ease, pain was the likely cause.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "find": "A heart attack may show only as fatigue, dyspnea, or confusion.",
+  "replace": "A heart attack may show only as fatigue, dyspnea, or confusion. Get vital signs, oxygen saturation, and an ECG per protocol before treating the ache.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "append": {
+   "section": "Physical alterations: dyspnea, fatigue, GI, and sleep",
+   "field": "bullets",
+   "value": "<b>Vomiting for days</b> drains fluid and potassium. Check electrolytes, intake and output, mucous membranes, skin turgor, and lying and standing BP and pulse."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/comfort-alterations",
+  "find": "A caregiver may feel torn between a loved one and self.",
+  "replace": "A caregiver may feel torn between a loved one and self. Watch for isolation, guilt, and skipped health care of their own.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m3-ca-002",
+  "set": {
+   "hl": [
+    "Breathing comes before pain",
+    "Sit upright; oxygen and inhalers"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-006",
+  "set": {
+   "hl": [
+    "A CPOT score above 2 suggests pain",
+    "Rescore with the same tool"
+   ],
+   "guide": [
+    "comfort-alterations|When the client cannot self-report"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-007",
+  "set": {
+   "hl": [
+    "Try self-report: yes/no",
+    "Search for causes: surgery",
+    "Observe behavior with a fitting tool",
+    "Ask a proxy"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-008",
+  "set": {
+   "hl": [
+    "Watch for referred pain",
+    "A heart attack may show only as",
+    "Get vital signs, oxygen saturation, and an ECG"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-010",
+  "set": {
+   "hl": [
+    "Children may fear the exam",
+    "Children and clients with mental impairments may cry",
+    "Client points to one of six faces"
+   ],
+   "guide": [
+    "comfort-alterations|Exam, diagnostic tests, and lifespan considerations",
+    "comfort-alterations|When the client cannot self-report",
+    "comfort-alterations|Pain scales for clients who can self-report"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-013",
+  "set": {
+   "hl": [
+    "It is subjective, so ask the client",
+    "Audible, labored breathing; stridor"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-019",
+  "set": {
+   "hl": [
+    "Vomiting for days",
+    "track intake, output, and weight"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-023",
+  "set": {
+   "hl": [
+    "A caregiver may feel torn",
+    "Watch for isolation, guilt"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-ca-038",
+  "set": {
+   "hl": [
+    "Her right knee and hips hurt too",
+    "the core triad of chronic pain",
+    "Widespread burning pain suggests more"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

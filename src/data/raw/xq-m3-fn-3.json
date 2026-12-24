@@ -70,7 +70,12 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Check skin, sensation, and circulation before you start. Put a cloth layer",
+    "Recheck the skin every 5 to 10 minutes. Stop for blisters"
+   ]
   },
   {
    "id": "m3-cc-003",
@@ -208,7 +213,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Keep regular bed and wake times",
+    "Use a calm ritual: reading",
+    "Exercise in the morning or afternoon"
+   ]
   },
   {
    "id": "m3-cc-007",
@@ -404,7 +415,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Keep regular bed and wake times",
+    "Watching TV or scrolling in bed teaches the brain",
+    "Use a calm ritual: reading"
+   ]
   },
   {
    "id": "m3-cc-013",
@@ -942,7 +959,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Record them and tell the provider",
+    "St. John’s wort adds a risk of serotonin syndrome"
+   ]
   },
   {
    "id": "m3-cc-029",
@@ -1012,7 +1034,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Check BP and pulse at baseline and over time",
+    "Record them and tell the provider"
+   ]
   },
   {
    "id": "m3-cc-031",

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "m51-ns-003",
+  "set": {
+   "hl": [
+    "wash a puncture or cut with soap and water",
+    "tell the charge nurse and employee health, then go",
+    "The source client is tested",
+    "the nurse is tested for hepatitis B immunity"
+   ]
+  },
+  "why": "Baseline test step was not highlighted"
+ },
+ {
+  "id": "m51-ns-006",
+  "set": {
+   "hl": [
+    "such as a cut, chapped hands",
+    "of the eyes, nose, or mouth, as from a splash",
+    "Blood on intact skin is not an exposure incident"
+   ]
+  },
+  "why": "Broken skin line was not highlighted"
+ },
+ {
+  "id": "m51-ns-033",
+  "set": {
+   "hl": [
+    "Find your stressors, keep healthy habits",
+    "debriefing teams, and employee assistance programs"
+   ]
+  },
+  "why": "Self-care line was not highlighted"
+ },
+ {
+  "lesson": "m51/nurse-safety",
+  "find": "debriefing teams, and employee assistance programs.",
+  "replace": "debriefing teams, and employee assistance programs. If a coworker seems numb or drained, ask in private how they are coping, and offer the employee assistance program.",
+  "why": "Guide listed the signs without the first action"
+ },
+ {
+  "id": "m51-ns-034",
+  "set": {
+   "hl": [
+    "ask in private how they are coping",
+    "Numbness, dread, less empathy"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "lesson": "m51/nurse-safety",
+  "find": "frequent breaks, many wasted doses",
+  "replace": "long or frequent breaks, offering to give other nurses’ opioids, many wasted doses",
+  "why": "List left out a common diversion sign"
+ },
+ {
+  "id": "m51-ns-035",
+  "set": {
+   "hl": [
+    "offering to give other nurses’ opioids, many wasted doses"
+   ]
+  },
+  "why": "Points to the extended line"
+ }
+]

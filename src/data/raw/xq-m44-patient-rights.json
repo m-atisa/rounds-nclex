@@ -72,7 +72,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "after a low bed, bed alarm, toileting rounds",
+    "No restraint or seclusion for coercion"
+   ]
   },
   {
    "id": "m44-pr-003",
@@ -109,7 +114,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Purpose, risks, benefits, alternatives",
+    "No threats, rushing, or pressure",
+    "use a qualified interpreter if language",
+    "If not, stop and call the provider"
+   ]
   },
   {
    "id": "m44-pr-004",
@@ -660,7 +672,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Give complete, accurate health information",
+    "Ask questions and say when they do not understand",
+    "Accept the results of refusing treatment"
+   ]
   },
   {
    "id": "m44-pr-019",
@@ -790,7 +808,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Parents are partners, not visitors",
+    "Share complete, honest information",
+    "Let parents stay with the child"
+   ]
   },
   {
    "id": "m44-pr-023",
@@ -856,7 +880,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "See teens alone for part of the visit",
+    "Teens should hear the limits of privacy up front",
+    "also values supportive parents"
+   ]
   },
   {
    "id": "m44-pr-025",
@@ -889,13 +919,12 @@
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true,
    "guide": [
-    "patient-rights|Children and teens: family and privacy",
-    "ethical-dilemmas|Teens and pregnant clients: whose rights?"
+    "patient-rights|Children and teens: family and privacy"
    ],
    "hl": [
-    "Promise only the privacy you can keep.",
-    "Abuse, or a risk of suicide or of harming others, must be shared."
-   ]
+    "If a teen plans suicide, stay and tell"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-pr-026",
@@ -1129,7 +1158,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Privacy, including mail and phone calls",
+    "Freedom from physical or chemical restraints",
+    "choosing their own schedule"
+   ]
   },
   {
    "id": "m44-pr-032",
@@ -1260,7 +1295,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "should start early in pregnancy",
+    "includes an obstetrician",
+    "may be a hospital, a birth center",
+    "free, qualified interpreters"
+   ],
+   "guide": [
+    "patient-rights|Pregnant clients: choices in birth",
+    "patient-rights|Which laws and policies protect clients?"
+   ]
   },
   {
    "id": "m44-pr-036",
@@ -1473,7 +1519,16 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "staff open a record only when their work requires it",
+    "confidentiality breaches are conduct issues"
+   ],
+   "guide": [
+    "patient-rights|Which laws and policies protect clients?",
+    "patient-rights|North Carolina practice note"
+   ]
   },
   {
    "id": "m44-pr-040",
@@ -1513,7 +1568,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Knock, keep the body covered",
+    "Respect, dignity, and autonomy"
+   ],
+   "guide": [
+    "patient-rights|What are patient rights?"
+   ]
   },
   {
    "id": "m44-pr-041",

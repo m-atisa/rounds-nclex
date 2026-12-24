@@ -1,0 +1,145 @@
+[
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "That is why the first dose is often taken at bedtime.",
+  "replace": "That is why the first dose is often taken at bedtime. Teach the client to rise slowly.",
+  "why": "Two items key slow position changes"
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "and check the BP. Compare them",
+  "replace": "and check the BP. Ask about dizziness. Compare them",
+  "why": "Item keys the symptom check"
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "It can worsen angina.",
+  "replace": "It can worsen angina. New chest pain means get an ECG and notify the provider.",
+  "why": "Item keys the action"
+ },
+ {
+  "lesson": "m16/cv-bp-medications",
+  "find": "Report side effects such as cough, sexual problems, or tiredness.",
+  "replace": "Report side effects such as dizziness, cough, sexual problems, or tiredness.",
+  "why": "Item keys reporting dizziness"
+ },
+ {
+  "id": "m16-bpm-002",
+  "set": {
+   "hl": [
+    "Teach the client to rise slowly",
+    "potassium and creatinine at baseline",
+    "it causes a dry, hacking cough",
+    "Bradykinin also drives angioedema"
+   ]
+  },
+  "why": "Lab and position lines"
+ },
+ {
+  "id": "m16-bpm-005",
+  "set": {
+   "hl": [
+    "Potassium near 6.0 with weak legs",
+    "Bradykinin also drives angioedema"
+   ]
+  },
+  "why": "Potassium emergency line"
+ },
+ {
+  "id": "m16-bpm-010",
+  "set": {
+   "hl": [
+    "count the apical pulse for a full minute",
+    "Ask about dizziness",
+    "Compare them with the hold parameters"
+   ]
+  },
+  "why": "New symptom line"
+ },
+ {
+  "id": "m16-bpm-019",
+  "set": {
+   "hl": [
+    "A clonidine patch is changed every 7 days",
+    "Teach never to skip doses or run out",
+    "Common effects come from a quieter nervous system"
+   ]
+  },
+  "why": "Rebound and dizziness lines"
+ },
+ {
+  "id": "m16-bpm-020",
+  "set": {
+   "hl": [
+    "Side effects follow",
+    "A quick BP drop can trigger reflex tachycardia",
+    "The edema comes from widened arterioles"
+   ]
+  },
+  "why": "Headache, flushing, and fast pulse lines"
+ },
+ {
+  "id": "m16-bpm-022",
+  "set": {
+   "hl": [
+    "Hold per the order for a slow pulse or heart block",
+    "They slow the heart rate and AV conduction"
+   ]
+  },
+  "why": "Hold line was not highlighted"
+ },
+ {
+  "id": "m16-bpm-030",
+  "set": {
+   "hl": [
+    "New chest pain means get an ECG",
+    "Watch for reflex tachycardia"
+   ]
+  },
+  "why": "New action line"
+ },
+ {
+  "id": "m16-bpm-037",
+  "set": {
+   "hl": [
+    "High BP is silent",
+    "Ask about each reason without judging",
+    "Take the drug every day, even when you feel well"
+   ]
+  },
+  "why": "Ask-about-reasons line"
+ },
+ {
+  "id": "m16-bpm-040",
+  "set": {
+   "hl": [
+    "Rise in stages",
+    "Avoid hot showers",
+    "Report side effects such as dizziness"
+   ]
+  },
+  "why": "Report-dizziness line"
+ },
+ {
+  "id": "m16-bpm-041",
+  "set": {
+   "hl": [
+    "systolic near 195 at 1 hour",
+    "the drop should be no more than about 25%"
+   ]
+  },
+  "why": "Outcome line was not highlighted"
+ },
+ {
+  "id": "nur111-final-293",
+  "set": {
+   "hl": [
+    "Teach the client to rise slowly",
+    "first dose is often taken at bedtime",
+    "it causes a dry, hacking cough",
+    "Bradykinin also drives angioedema"
+   ]
+  },
+  "why": "Rise-slowly line"
+ }
+]

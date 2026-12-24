@@ -2,7 +2,8 @@ import { useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { MODULE_BY_ID, UNITS, getTopic, unitModules, modTag } from '../data';
 import { Icon, type IconName } from '../components/Icon';
-import { emptyFilters, matchQuestions, recommendations, recordsFromAttempts, smartPick, statusOf, streak } from '../lib/analytics';
+import { emptyFilters, matchQuestions, recommendations, recordsFromAttempts, statusOf, streak } from '../lib/analytics';
+import { freshFirst } from '../lib/fresh';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
 
@@ -24,7 +25,7 @@ export function ModuleGlyph({ icon }: { icon: IconName }) {
 
 
 export function Home() {
-  const { attempts, days, active, startSession, lastTopic, read } = useProgress();
+  const { attempts, seen, days, active, startSession, lastTopic, read } = useProgress();
   const navigate = useNavigate();
   const records = useMemo(() => recordsFromAttempts(attempts), [attempts]);
   const answered = records.length;
@@ -39,7 +40,7 @@ export function Home() {
 
   const quick = (pool: 'smart' | 'weak') => {
     const f = { ...emptyFilters(), pool };
-    const qs = smartPick(matchQuestions(f, attempts), attempts, 10);
+    const qs = freshFirst(matchQuestions(f, { attempts, seen }), { attempts, seen }).slice(0, 10);
     if (!qs.length) return navigate('/practice');
     startSession(createSession(qs, { mode: 'practice', title: pool === 'weak' ? 'Weak spots' : 'Quick 10', source: `pool=${pool}` }));
     navigate('/session');
@@ -71,7 +72,7 @@ export function Home() {
       <div className="quick-actions">
         <button type="button" className="quick" onClick={() => quick('smart')}>
           <b>Quick 10</b>
-          <span>A mixed set with hints and rationales</span>
+          <span>New questions, mixed, with hints and rationales</span>
         </button>
         <button type="button" className="quick" onClick={() => (answered ? quick('weak') : navigate('/practice'))}>
           <b>{answered ? 'Review weak spots' : 'Choose a topic'}</b>

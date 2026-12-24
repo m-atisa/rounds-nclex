@@ -171,7 +171,7 @@
       "<b>A healing ridge forms.</b> In a closed incision, new collagen makes a firm ridge under the line. You can usually feel it by about the end of week 1. That is a good sign. On POD 3, no ridge is still expected.",
       "<b>Granulation tissue fills the wound.</b> New tiny blood vessels plus collagen make it. Healthy granulation is beefy red, moist, and bumpy. It bleeds easily when touched. Pale pink, dry, or dusky tissue means poor blood supply.",
       "<b>New skin covers the top.</b> Epithelial cells move in from the edges. An open wound shows a thin pink rim and gets smaller and shallower.",
-      "<b>Protect healthy granulation.</b> Keep it moist and handle it gently. Never use wet-to-dry gauze on a clean, red wound; it pulls the new tissue off."
+      "<b>Protect healthy granulation.</b> Keep it moist and handle it gently. If it oozes a little, press gently, finish the change, and chart it. Never use wet-to-dry gauze on a clean, red wound; it pulls the new tissue off."
      ],
      "example": "Ms. R has a BMI of 41. She is on POD 9 after an open hernia repair. Her edges look closed, but the nurse feels no firm ridge. Collagen is not building well. The incision is weaker than it looks, so she is at risk for dehiscence (the wound reopening). The nurse reports it and reinforces splinting and no heavy lifting.",
      "check": {
@@ -218,10 +218,8 @@
       "a": "A closed incision is not yet strong. The scar keeps maturing for 1–2 years and never regains full strength. Follow the surgeon's lifting limits."
      },
      "bullets": [
-      [
-       "<b>Scar care once the wound is fully closed:</b> use sunscreen so the scar does not darken. Gentle massage or silicone sheets may help flatten it. Ask the surgeon when to start.",
-       "<b>Lifting:</b> follow the surgeon’s limit and date. No pain does not mean full strength."
-      ]
+      "<b>Scar care once the wound is fully closed:</b> use sunscreen so the scar does not darken. Gentle massage or silicone sheets may help flatten it. Ask the surgeon when to start.",
+      "<b>Lifting:</b> follow the surgeon’s limit and date. No pain does not mean full strength."
      ]
     },
     {
@@ -661,7 +659,7 @@
      "heading": "How do you teach with cultural respect?",
      "keyIdea": "Fit healing foods and plans into the client's own beliefs and customs, and work together instead of dismissing a practice.",
      "source": "Added for the NCLEX — not in course materials (Tissue Integrity slide 62 lists culturally competent care as an objective)",
-     "body": "<p>Good teaching fits the client's life. Ask about beliefs, food customs, and practices before you plan. Then find protein, vitamin C, and zinc sources that fit those values.</p><p>Some practices, like fasting, could affect healing. Do not dismiss them. Talk respectfully and work together. You might adjust meal timing or medicine schedules to protect healing and honor the belief.</p>",
+     "body": "<p>Good teaching fits the client's life. Ask about beliefs, food customs, and practices before you plan. Then find protein, vitamin C, and zinc sources that fit those values. With no meat, fish, or eggs, use beans, lentils, and dairy for protein.</p><p>Some practices, like fasting, could affect healing. Do not dismiss them. Talk respectfully and work together. You might adjust meal timing or medicine schedules to protect healing and honor the belief.</p>",
      "example": "A Muslim client with a leg wound plans to fast from dawn to sunset during Ramadan. The nurse does not say “You can't fast.” Instead, the nurse helps plan protein-rich meals before dawn and after sunset and involves the provider on medicine timing.",
      "check": {
       "q": "A Hindu client follows a lacto-vegetarian diet (dairy, but no meat, fish, or eggs). Which protein foods fit?",

@@ -128,7 +128,7 @@
      "heading": "Heat and cold: use them safely",
      "keyIdea": "Cold numbs and limits swelling; heat relaxes muscles and boosts blood flow; both can injure skin, so check often and limit time.",
      "source": "Module 3 study guide §6, Skills 3.7–3.10 and 3.12, p. 175; safety limits added for the NCLEX",
-     "body": "<p><b>Cold</b> narrows blood vessels. It slows swelling and bleeding and dulls nerve signals, so it numbs pain. Use it first for a new injury, usually for the first 24 to 48 hours. <b>Heat</b> widens blood vessels. It relaxes tight muscles, eases stiffness, and brings blood to heal tissue later on.</p><p>Both can burn or freeze skin. The highest risk is in clients who cannot feel damage starting. Think of nerve damage from diabetes, spinal cord injury, poor circulation, or confusion. Older adults and young children have thin, fragile skin.</p>",
+     "body": "<p><b>Cold</b> narrows blood vessels. It slows swelling and bleeding and dulls nerve signals, so it numbs pain. Use it first for a new injury, usually for the first 24 to 48 hours. Raise the injured part too, so swelling drains. <b>Heat</b> widens blood vessels. It relaxes tight muscles, eases stiffness, and brings blood to heal tissue later on.</p><p>Both can burn or freeze skin. The highest risk is in clients who cannot feel damage starting. Think of nerve damage from diabetes, spinal cord injury, poor circulation, or confusion. Older adults and young children have thin, fragile skin.</p>",
      "table": {
       "headers": [
        "Course skill",
@@ -164,8 +164,8 @@
       ]
      },
      "bullets": [
-      "Check skin, sensation, and circulation before you start.",
-      "Recheck the skin every 5 to 10 minutes. Stop for blisters, numbness, mottling, or more pain.",
+      "Check skin, sensation, and circulation before you start. Put a cloth layer between the pack and the skin.",
+      "Recheck the skin every 5 to 10 minutes. Stop for blisters, numbness, mottling, or more pain, and tell the provider.",
       "Limit time, often 15 to 20 minutes, per the order and policy. Long use can reverse the effect.",
       "No heat on a new injury, a bleeding area, or a belly with possible appendicitis.",
       "Client feels faint in a sitz bath? Stay, keep them seated, and call for help. Do not stand them up alone."
@@ -200,7 +200,7 @@
        ],
        [
         "Intake",
-        "Avoid caffeine, alcohol, and heavy meals late in the evening."
+        "Avoid caffeine, alcohol, and heavy meals late in the evening. Alcohol may bring sleep on, but it breaks up sleep later."
        ],
        [
         "Activity and medicine",
@@ -280,7 +280,7 @@
      "heading": "Collaborative therapies: teach and watch for harm",
      "keyIdea": "Medicines and referrals need an order or another team member, but the nurse teaches safe use, watches for harm, and asks about every supplement.",
      "source": "Module 3 study guide §6 (referrals) and §7 (case medicines), pp. 171, 174–175; drug safety added for the NCLEX from FDA labels",
-     "body": "<p>A <b>collaborative</b> therapy needs an order or another discipline. Your job is to give it safely, teach, monitor, and speak up. Ask every client about herbs, poultices, and supplements. Record them, because some interact with prescribed drugs.</p><p><b>Palliative care</b> eases symptoms and stress at any stage of serious illness. It can run alongside treatment aimed at a cure. It is not the same as hospice.</p>",
+     "body": "<p>A <b>collaborative</b> therapy needs an order or another discipline. Your job is to give it safely, teach, monitor, and speak up. Ask every client about herbs, poultices, and supplements. Record them and tell the provider, because some interact with prescribed drugs.</p><p><b>Palliative care</b> eases symptoms and stress at any stage of serious illness. It can run alongside treatment aimed at a cure. It is not the same as hospice.</p>",
      "table": {
       "headers": [
        "Therapy",

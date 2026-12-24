@@ -1,0 +1,5 @@
+[
+ {"lesson":"m46/care-models-access","find":"high diabetes and hypertension rates, food deserts, and no internet","replace":"high diabetes and hypertension rates, food deserts (no grocery store nearby), and no internet","why":"Food desert was not explained"},
+ {"id":"m46-pro-019","set":{"hl":["Assess health, function, support, insurance","Facilitate and coordinate services","Advocate for options and services","Evaluate outcomes such as readmissions"]},"why":"The insurance step was not highlighted"},
+ {"id":"m46-x1-044","set":{"hl":["Anyone; sliding fee scale","social work for Medicaid or marketplace options"],"guide":["care-models-access|Who is uninsured, underinsured, or covered?","care-models-access|Worked case: uninsured client with chest pain"]},"why":"The social work line is in the worked case"}
+]

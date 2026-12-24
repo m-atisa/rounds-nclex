@@ -67,7 +67,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Teach condom use and no sex",
+    "Daily suppressive therapy cuts outbreaks",
+    "Keep the client well hydrated"
+   ]
   },
   {
    "id": "m9-amx-003",
@@ -790,7 +796,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "its oral and IV doses are the same",
+    "so many other drugs build up"
+   ]
   },
   {
    "id": "m9-amx-024",
@@ -1344,7 +1355,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Dark urine, fatigue, or a falling hemoglobin"
+   ]
   },
   {
    "id": "m9-amx-040",

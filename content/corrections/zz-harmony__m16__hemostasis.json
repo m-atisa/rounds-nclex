@@ -1,0 +1,49 @@
+[
+ {
+  "lesson": "m16/hemostasis",
+  "append": {
+   "section": "How do nurses keep leg blood moving?",
+   "field": "bullets",
+   "value": "<b>Delegate:</b> after the RN checks the legs, a UAP can apply SCDs and must report calf pain, swelling, or numbness at once. The RN decides if compression is safe."
+  },
+  "why": "Delegation item had no teaching line"
+ },
+ {
+  "id": "m16-x2-006",
+  "set": {
+   "hl": [
+    "after the RN checks the legs",
+    "should fit between sleeve and leg"
+   ]
+  },
+  "why": "New delegation line"
+ },
+ {
+  "id": "m16-x2-016",
+  "set": {
+   "hl": [
+    "Ankle pumps and leg exercises",
+    "Early walking as soon as allowed",
+    "Enough fluids (unless restricted)",
+    "Signs of a leg clot"
+   ],
+   "guide": [
+    "promotion-interventions|How do you keep blood moving in bed?",
+    "hemostasis|Why do clots form in the legs?"
+   ]
+  },
+  "why": "Walking and fluids lines were not highlighted"
+ },
+ {
+  "id": "nur111-final-096",
+  "set": {
+   "hl": [
+    "The extrinsic path starts",
+    "The intrinsic path starts",
+    "Both meet at factor X",
+    "turns fibrinogen into fibrin"
+   ]
+  },
+  "why": "Factor X line was not highlighted"
+ }
+]

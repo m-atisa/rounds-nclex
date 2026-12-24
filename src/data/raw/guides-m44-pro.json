@@ -188,7 +188,7 @@
        ],
        [
         "Social justice",
-        "Same pain care for an uninsured client; getting an interpreter. Same care regardless of economic status, ethnicity, age, gender, religion, citizenship, disability, or sexual orientation",
+        "Same pain care for an uninsured client; getting an interpreter; working to open access to care. Same care regardless of economic status, ethnicity, age, gender, religion, citizenship, disability, or sexual orientation",
         "Justice (fairness at one bedside)"
        ]
       ]
@@ -202,7 +202,7 @@
      "heading": "What is values clarification?",
      "source": "Module 44 study guide, pp. 1, 3–4 (glossary; Al-Banna’s 7-step process); Ethics slides 3",
      "keyIdea": "Values clarification helps you spot your own values so they do not steer the client, and helps clients choose what fits their values.",
-     "body": "<p>Values clarification is how people identify, examine, and develop their own values. It has three parts: <b>choosing</b> freely, <b>prizing</b> (feeling good about) the choice, and <b>acting</b> on it. It lasts a lifetime. It also helps clients make health decisions that stay consistent with their values.</p><p><b>For you, it is a self-check.</b> It keeps you from projecting your biases onto clients. Before caring for a client whose choices bother you, ask, “What do I value here? How might it show in my care?”</p><p><b>For the client, it supports good choices.</b> Use it when a client’s values conflict with health care advice. Stay neutral. Do not share your values unless the client asks directly. Even then, turn the focus right back to the client. Al-Banna’s seven steps guide the talk. Each step is a question, not advice.</p>",
+     "body": "<p>Values clarification is how people identify, examine, and develop their own values. It has three parts: <b>choosing</b> freely, <b>prizing</b> (feeling good about) the choice, and <b>acting</b> on it. It lasts a lifetime. It also helps clients make health decisions that stay consistent with their values.</p><p><b>For you, it is a self-check.</b> It keeps you from projecting your biases onto clients. Talk strong feelings over with a mentor, and give the same care you give anyone. Before caring for a client whose choices bother you, ask, “What do I value here? How might it show in my care?”</p><p><b>For the client, it supports good choices.</b> Use it when a client’s values conflict with health care advice. Stay neutral. Do not share your values unless the client asks directly. Even then, turn the focus right back to the client. Al-Banna’s seven steps guide the talk. Each step is a question, not advice.</p>",
      "steps": [
       "List alternatives: “What other ways have you thought about handling this?”",
       "Examine consequences: “What could happen if you chose that? How do you think that will be helpful?”",
@@ -299,7 +299,7 @@
        [
         "3",
         "Promotes, advocates for, and protects the patient’s rights, health, and safety",
-        "Reporting an impaired colleague"
+        "Reporting an impaired colleague; questioning an unsafe order"
        ],
        [
         "4",
@@ -346,7 +346,7 @@
      "steps": [
       "Put the client first: no lecturing, delays, or withheld information.",
       "Seek guidance from the charge nurse, supervisor, or ethics committee to arrange a safe transfer of care.",
-      "Keep giving care until another qualified nurse takes over."
+      "Keep giving care until another qualified nurse takes over. If relief is late, tell the charge nurse and stay. Leaving without a handoff is abandonment."
      ],
      "example": "A nurse who opposes sterilization is assigned to prep a client for a tubal ligation in 30 minutes. First, she tells the charge nurse so another nurse can be assigned. Until then, she keeps the client safe and keeps her views to herself."
     },
@@ -704,7 +704,10 @@
      "check": {
       "q": "A nurse tells a capable client, “If you won’t quit drinking, I’ll ask the doctor to stop your pain pills.” What is wrong?",
       "a": "It is paternalism: pressure to override a capable adult’s choice. It violates autonomy and risks harm. Instead, teach the risks, offer help to cut back, and respect his decision."
-     }
+     },
+     "bullets": [
+      "<b>Three decision models:</b> in paternalism, the provider decides. In consumerism, the provider gives the facts and the client decides, often with the insurer. In mutualism, client and provider decide together."
+     ]
     },
     {
      "heading": "Who decides? Capacity and informed consent",
@@ -762,7 +765,7 @@
       ],
       "rows": [
        [
-        "Handoff to the oncoming nurse",
+        "Handoff to the oncoming nurse, or sharing needed facts with the infection prevention nurse",
         "Yes",
         "Needed for care"
        ],
@@ -882,7 +885,7 @@
      "heading": "Advance directives, ethics committees, and decisions",
      "source": "Module 44 study guide, pp. 5–7 (Related Concepts: legal issues; Outcome 44.4 goal of ethical reasoning; ethics committees); decision steps added for the NCLEX",
      "keyIdea": "Decide ethically with a step-by-step process, not by feelings or habit, and call the ethics committee when conflict will not resolve.",
-     "body": "<p>Advance directives protect a client’s choices when they can no longer speak. Discuss them before procedures and make sure they are followed. If family demands care the client refused in a valid directive, tell the provider. Involve the ethics committee if the conflict goes on.</p><p>A surrogate should decide based on what the client would have wanted. When family and team disagree about that, do not take sides. The ethics committee helps when clients cannot state their wishes. It mediates conflicts between the client or family and the provider or facility. It is also a resource for routine questions.</p><p>Your course guide says The Joint Commission mandates ethics committees; see the course note at the end. On the NCLEX, know the committee is the resource to call.</p>",
+     "body": "<p>Advance directives protect a client’s choices when they can no longer speak. Discuss them before procedures, put a copy in the record, tell the provider, and make sure they are followed. Making one is always the client’s choice. If family demands care the client refused in a valid directive, tell the provider. Involve the ethics committee if the conflict goes on.</p><p>A surrogate should decide based on what the client would have wanted. When family and team disagree about that, do not take sides. The ethics committee helps when clients cannot state their wishes. It mediates conflicts between the client or family and the provider or facility. It is also a resource for routine questions.</p><p>Your course guide says The Joint Commission mandates ethics committees; see the course note at the end. On the NCLEX, know the committee is the resource to call.</p>",
      "steps": [
       "Gather facts: clinical data, capacity, wishes, directives, and the legal decision-maker.",
       "Name the principles in conflict.",
@@ -967,7 +970,7 @@
      "body": "<p>June D’Angelo, 49, comes to the ED with a severe migraine and BP 210/104 mm Hg. It is her sixth ED visit for the same problem. She never filled her daily blood pressure pill. She takes daily walks instead, because she fears missing work for frequent primary HCP appointments.</p><p>Later, a woman who says she is June’s supervisor, “Mrs. Jones,” calls the ED. She asks if June was treated today. The case has three parts.</p>",
      "steps": [
       "<b>Part 1, the conflict:</b> autonomy (her choice not to take a daily pill) vs beneficence (preventing a hypertensive crisis or stroke). Nonmaleficence is also at stake.",
-      "<b>Part 1, before teaching:</b> assess her health literacy, her beliefs about hypertension and drugs, and her barriers to taking them. Warning “you could have a stroke” without knowing why is paternalistic.",
+      "<b>Part 1, before teaching:</b> assess her health literacy, her beliefs about hypertension and drugs, her barriers to taking them, and what she already does on her own. Warning “you could have a stroke” without knowing why is paternalistic.",
       "<b>Part 1, discharge planning:</b> include June herself, her primary HCP, and outpatient support. Use teach-back.",
       "<b>Part 2, the barrier:</b> asking about barriers uncovers her fear of missing work. This is a social and economic factor, not a lack of caring. Her walking is a strength.",
       "<b>Part 2, the plan:</b> arrange a bedside phone consult with her primary HCP and a clinical nurse specialist (CNS) to build an outpatient BP plan, such as a once-daily drug, home BP checks, telehealth, or evening visits.",
@@ -1212,7 +1215,7 @@
      "heading": "Outcome thinking vs duty thinking",
      "source": "Module 44 study guide, pp. 2–3, 8 (glossary; Exemplar 44.A frameworks); Ethics slides 8; Kant and weaknesses added",
      "keyIdea": "Teleologic theories ask which outcome is best; deontologic theories ask which duty must be kept, whatever the outcome.",
-     "body": "<p><b>Teleologic</b> (consequence-based) theories judge an act only by its outcome. <b>Utilitarianism</b> is the best-known type: the greatest good for the greatest number, with the fewest harmed. Its rule, the <b>principle of utility</b>, applies when resources, medications, or treatments are limited.</p><p>Disaster triage uses it. Staff and supplies go first to those who will benefit most. A client who cannot survive gets comfort care. The weakness: it could justify harming one person to help many.</p><p><b>Deontologic</b> (principles-based) theories say an act is right if it keeps a duty, whatever the result. Immanuel Kant is linked to it. Tell the truth. Keep promises. Never use a person merely as a means. The weakness: duties can clash, and rigid rules can ignore context.</p><p>Your course guide glosses consequence-based theories with the question “Was the action fair?” Current standard: these theories ask whether the outcome was good. Fairness is the concern of justice. On a course exam, expect the course’s wording; on the NCLEX, link outcome words to teleology.</p>",
+     "body": "<p><b>Teleologic</b> (consequence-based) theories judge an act only by its outcome. <b>Utilitarianism</b> is the best-known type: the greatest good for the greatest number, with the fewest harmed. Its rule, the <b>principle of utility</b>, applies when resources, medications, or treatments are limited.</p><p>Disaster triage uses it. Staff and supplies go first to those likely to live with care and likely to die without it. A client who cannot survive gets comfort care. The weakness: it could justify harming one person to help many.</p><p><b>Deontologic</b> (principles-based) theories say an act is right if it keeps a duty, whatever the result. Immanuel Kant is linked to it. Tell the truth. Keep promises. Never use a person merely as a means. The weakness: duties can clash, and rigid rules can ignore context.</p><p>Your course guide glosses consequence-based theories with the question “Was the action fair?” Current standard: these theories ask whether the outcome was good. Fairness is the concern of justice. On a course exam, expect the course’s wording; on the NCLEX, link outcome words to teleology.</p>",
      "analogy": "Teleologic thinking is like a coach who picks plays by the scoreboard: whatever wins is right. Deontologic thinking is like a referee: some rules cannot be broken, even to win.",
      "bullets": [
       "<b>Fair scarce-resource plans:</b> clear clinical criteria for likely benefit, applied the same to everyone, decided by a triage team separate from bedside staff.",
@@ -1297,7 +1300,7 @@
       ]
      },
      "steps": [
-      "Assess the client first: vital signs and symptoms.",
+      "Assess the client first: vital signs and symptoms. Already home? Call the charge nurse now so someone can assess the client.",
       "Notify the provider and follow new orders.",
       "Document the facts in the record.",
       "Complete an event report per policy, and be honest with the client per the facility’s disclosure policy. Do not mention the event report in the chart."
@@ -1330,7 +1333,7 @@
       "Name it: “This is moral distress,” not weakness.",
       "Talk it through: debrief with colleagues, a mentor, or a spiritual advisor.",
       "Get help with the issue: request an ethics consult, and attend ethics education.",
-      "Avoid unhealthy responses: avoiding the client, cynicism, or quitting without addressing the cause."
+      "Avoid unhealthy responses: avoiding the client, cynicism, or quitting without addressing the cause. Coping is working when the nurse sees the family’s goals and can speak up."
      ],
      "table": {
       "caption": "Evidence on ethical support",
@@ -1565,7 +1568,7 @@
       "<b>At-risk behavior</b> (a drift, such as skipping barcode scanning “because it’s faster”): coaching.",
       "<b>Reckless behavior</b> (conscious disregard of a big risk): discipline.",
       "Conduct issues go to the Board, not just the employer: diversion, impairment on duty, fraud, boundary violations, and confidentiality breaches. Alternative-to-discipline programs exist for substance use.",
-      "Child maltreatment: NC is a universal reporting state (G.S. 7B-301). Anyone who suspects abuse, neglect, or dependency of a juvenile under 18 reports to the county DSS director. Report suspicion; do not wait for proof. Knowingly failing to report is a crime. Good-faith reporters are immune.",
+      "Child maltreatment: NC is a universal reporting state (G.S. 7B-301). Anyone who suspects abuse, neglect, or dependency of a juvenile under 18 reports to the county DSS director. Report suspicion; do not wait for proof. Keep the child safe, chart what you see, and quote the caregiver’s story. Knowingly failing to report is a crime. Good-faith reporters are immune.",
       "Suspected abuse or neglect of a disabled adult needing protective services is reported to county DSS (G.S. 108A-102).",
       "Good Samaritan law (G.S. 90-21.14): protects unpaid emergency care unless there is gross negligence, wanton conduct, or intentional wrongdoing. It does not cover care in your paid job."
      ]

@@ -1,0 +1,31 @@
+[
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "Recheck a very high blood pressure by hand.",
+  "replace": "Recheck a very high or very low blood pressure by hand, with the right cuff size.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "starting with a smoke-free home and car.",
+  "replace": "starting with a smoke-free home and car. Offer quit-smoking help, limit pets that worsen symptoms, and teach emergency signs.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m36/clinical-judgment",
+  "find": "Stay with her, keep her safe, and call the provider using SBAR",
+  "replace": "Stay with her, keep her safe, and call the provider using SBAR: when it began, vital signs, and diuretic and digoxin doses",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m36-cj-039",
+  "set": {
+   "hl": [
+    "Did the client meet the expected outcome",
+    "collect new data and compare them",
+    "Then decide what to do next"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

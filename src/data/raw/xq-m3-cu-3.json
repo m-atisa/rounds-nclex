@@ -172,7 +172,12 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Always review the medicine list",
+    "Steroids, decongestants"
+   ]
   },
   {
    "id": "m3-sd-006",
@@ -240,7 +245,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Keep the same wake time every day",
+    "limit time in bed to the hours actually slept"
+   ]
   },
   {
    "id": "m3-sd-008",
@@ -278,7 +288,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "no alcohol or other sedatives with these drugs",
+    "no driving, machinery, or risky tasks",
+    "Boxed warning: sleepwalking"
+   ]
   },
   {
    "id": "m3-sd-009",
@@ -373,7 +389,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "postural hypotension , a fall risk",
+    "If a client is dizzy, sit them down"
+   ]
   },
   {
    "id": "m3-sd-012",
@@ -588,7 +609,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "The hallmark is the sleep attack",
+    "Cataplexy: sudden weakness"
+   ]
   },
   {
    "id": "m3-sd-018",
@@ -1201,7 +1227,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Weight loss can lower the AHI",
+    "A wedge or a device worn on the back",
+    "Alcohol and sedatives relax the throat"
+   ]
   },
   {
    "id": "m3-sd-036",
@@ -1423,7 +1455,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 1,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Good goals name a client action"
+   ]
   },
   {
    "id": "m3-sd-042",

@@ -259,7 +259,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If the client is in trouble, call for help at once",
+    "When a skill is new or unclear, stop and get help first"
+   ]
   },
   {
    "id": "m49-lr-009",
@@ -1091,7 +1096,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "even if no client was hurt",
+    "Practicing beyond your scope, or without a valid license",
+    "falsifying records",
+    "Breaking client confidentiality"
+   ]
   },
   {
    "id": "m49-lr-032",
@@ -1129,7 +1141,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Be prepared: understand the client",
+    "Know facility and program policies",
+    "Perform only skills you have learned"
+   ]
   },
   {
    "id": "m49-lr-033",
@@ -1283,7 +1301,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "licensure-regulation|What does the NCSBN do?",
+    "licensure-regulation|North Carolina practice note"
+   ],
+   "hl": [
+    "Disciplines nurses?",
+    "Administers the exam, per your slides",
+    "Board rules on RN and LPN scope"
+   ]
   },
   {
    "id": "m49-lr-036",
@@ -1359,7 +1387,13 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Perform only skills you have learned",
+    "Seek help BEFORE you try",
+    "let the staff nurse do the procedure"
+   ]
   },
   {
    "id": "m49-lr-038",
@@ -1434,7 +1468,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Signs out more opioids than peers",
+    "Clients say pain is not relieved",
+    "Frequent breaks, late arrivals"
+   ]
   },
   {
    "id": "m49-lr-040",
@@ -1471,7 +1511,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Be prepared: understand the client",
+    "Perform only skills you have learned",
+    "Seek help BEFORE you try"
+   ]
   },
   {
    "id": "m49-lr-041",
@@ -1541,7 +1587,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Be prepared: understand the client",
+    "Perform only skills you have learned",
+    "Know facility and program policies"
+   ]
   },
   {
    "id": "m49-lr-042",
@@ -1578,7 +1630,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "licensure-regulation|What does the Board of Nursing do?",
+    "licensure-regulation|What is a nolo contendere plea?"
+   ],
+   "hl": [
+    "approves who may test and grants the license after passing",
+    "always disclose it"
+   ]
   }
  ]
 }

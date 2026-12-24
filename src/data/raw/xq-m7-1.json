@@ -63,7 +63,13 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A chronic illness can still change suddenly",
+    "Exacerbation: a sudden worsening",
+    "Look at current findings and the change"
+   ]
   },
   {
    "id": "m7-x1-002",
@@ -364,7 +370,16 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Support the client’s own roles",
+    "What would you most like to be able to do"
+   ],
+   "guide": [
+    "wellness-context|How does illness affect the family?",
+    "wellness-context|What does being healthy mean?"
+   ]
   },
   {
    "id": "m7-x1-009",
@@ -494,7 +509,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "priority": false
+   "priority": false,
+   "hlChecked": true,
+   "hl": [
+    "Health is relative and always changing",
+    "People move back and forth along the line"
+   ]
   },
   {
    "id": "m7-x1-013",
@@ -525,7 +545,12 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "No internet at home",
+    "Cannot read the instructions"
+   ]
   },
   {
    "id": "m7-x1-014",
@@ -684,7 +709,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "A chronic illness can still change suddenly",
+    "Do not assume “chronic” means stable",
+    "Look at current findings and the change"
+   ]
   },
   {
    "id": "m7-x1-019",
@@ -719,7 +750,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Look for strengths, not only problems",
+    "A reliable friend might drive",
+    "A creative hobby may help",
+    "Intellectual: lifelong learning"
+   ]
   },
   {
    "id": "m7-x1-020",
@@ -757,7 +795,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Ask concrete, neutral questions",
+    "Explain why you ask"
+   ]
   },
   {
    "id": "m7-x1-021",
@@ -792,7 +835,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "such as housing, clinics, and pharmacies",
+    "In a community, work with local leaders",
+    "They come from barriers and unequal access"
+   ]
   },
   {
    "id": "m7-x1-022",
@@ -862,7 +911,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "People may feel ill without disease",
+    "Illness · The person feels unwell",
+    "Injury · Damage or loss"
+   ]
   },
   {
    "id": "m7-x1-024",
@@ -1547,7 +1602,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Screening is the key word",
+    "A blood pressure check for an adult with no known diagnosis is secondary"
+   ]
   },
   {
    "id": "m7-x1-043",
@@ -1582,7 +1642,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "restores health and reduces the impact of chronic disease",
+    "Rehab after a stroke is tertiary",
+    "daily foot checks for a client who already has diabetes are tertiary"
+   ]
   },
   {
    "id": "m7-x1-044",
@@ -1653,7 +1719,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Open-ended questions explore thoughts and feelings",
+    "Reflection repeats and validates",
+    "May I share some options?"
+   ]
   },
   {
    "id": "m7-x1-046",
@@ -1691,7 +1763,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Assess habits, beliefs, readiness, resources, and support"
+   ]
   },
   {
    "id": "m7-x1-047",
@@ -1731,7 +1807,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Ask what got in the way and what worked, praise progress, and revise together"
+   ]
   },
   {
    "id": "m7-x1-048",
@@ -1766,7 +1846,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Ask about every product without judgment",
+    "Record its name, dose, and how often it is used",
+    "needs pharmacist or prescriber review"
+   ]
   },
   {
    "id": "m7-x1-049",
@@ -2452,7 +2538,15 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "bone density, joint stability",
+    "heart strength, circulation",
+    "insulin sensitivity and glucose control",
+    "activity can help mood, stress, and sleep",
+    "It raises endurance, strength, mobility, balance"
+   ]
   },
   {
    "id": "m7-x1-067",
@@ -2527,7 +2621,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Ask about usual activity, symptoms, falls",
+    "Review diagnoses, restrictions, and medicines",
+    "no safe place to walk",
+    "afraid of falling"
+   ]
   },
   {
    "id": "m7-x1-069",
@@ -2562,7 +2663,12 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "The RN can delegate routine walks",
+    "The UAP records the distance"
+   ]
   },
   {
    "id": "m7-x1-070",
@@ -2600,7 +2706,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Older adults (65+) follow the adult guidelines",
+    "Add muscle strengthening on 2 or more days",
+    "practice standing up from a chair"
+   ],
+   "guide": [
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How do I assess and support activity?"
+   ]
   },
   {
    "id": "m7-x1-071",
@@ -2638,7 +2754,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Track endurance, recovery, function, and confidence"
+   ],
+   "guide": [
+    "fitness-exercise|Common traps"
+   ]
   },
   {
    "id": "m7-x1-072",
@@ -2676,7 +2799,18 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Teach a warm-up first",
+    "Use safe footwear",
+    "Progress slowly from the starting point",
+    "New chest discomfort, severe breathlessness"
+   ],
+   "guide": [
+    "fitness-exercise|How hard is the client working?",
+    "fitness-exercise|When must activity stop?"
+   ]
   }
  ]
 }

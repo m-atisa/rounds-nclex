@@ -1,0 +1,91 @@
+[
+ {
+  "id": "m45-pro-005",
+  "set": {
+   "hl": [
+    "respected peers who understand the evidence",
+    "teach the evidence and the new steps",
+    "teach clients what to expect and why",
+    "pilot on one unit and track outcomes"
+   ]
+  },
+  "why": "Staff and client teaching lines were not highlighted"
+ },
+ {
+  "id": "m45-pro-013",
+  "set": {
+   "guide": [
+    "ebp-foundations|What is evidence-based practice?",
+    "ebp-foundations|Why does new evidence take 17 years?"
+   ],
+   "hl": [
+    "What has been shown to work, for whom, and how well",
+    "What does this person value, believe, and choose",
+    "Habits evidence has retired"
+   ]
+  },
+  "why": "Evidence and preference lines were not shown first"
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "find": "“Studies show…” is evidence.",
+  "replace": "“Studies show…” or “An expert panel recommends…” is evidence.",
+  "why": "This part did not say expert opinion counts as evidence"
+ },
+ {
+  "id": "m45-x1-023",
+  "set": {
+   "hl": [
+    "“An expert panel recommends…” is evidence"
+   ]
+  },
+  "why": "Points to the extended row"
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "find": "Lack of time, skill, or resources also slows change.",
+  "replace": "Lack of time, skill, or resources slows change too. So does a policy or training plan that has not been updated.",
+  "why": "Guide did not list outdated policy as a barrier"
+ },
+ {
+  "id": "m45-x1-026",
+  "set": {
+   "hl": [
+    "The barrier your course names is tradition",
+    "Lack of time, skill, or resources slows change",
+    "So does a policy or training plan"
+   ]
+  },
+  "why": "Only tradition was highlighted"
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "find": "respected peers model the new practice.",
+  "replace": "respected peers who understand the evidence model the new practice and coach others.",
+  "why": "Guide did not say champions must understand the evidence"
+ },
+ {
+  "id": "m45-x1-027",
+  "set": {
+   "hl": [
+    "respected peers who understand the evidence"
+   ]
+  },
+  "why": "Points to the extended line"
+ },
+ {
+  "lesson": "m45/ebp-foundations",
+  "find": "Asks the case manager and provider about a covered option with similar evidence",
+  "replace": "Asks the case manager and provider about a covered option with similar evidence, refers for cost help, and checks how the client uses the treatment now",
+  "why": "Guide did not cover cost referral or checking current use"
+ },
+ {
+  "id": "m45-x1-028",
+  "set": {
+   "hl": [
+    "refers for cost help, and checks how the client uses"
+   ]
+  },
+  "why": "Points to the extended row"
+ }
+]

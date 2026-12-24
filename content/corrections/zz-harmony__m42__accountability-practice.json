@@ -1,0 +1,74 @@
+[
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "so growing sleepiness is a warning.",
+  "replace": "so growing sleepiness is a warning. Stay, rouse the client, check the airway and breathing, and hold the next opioid dose.",
+  "why": "Item keys this action; no line taught it"
+ },
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "For a very low neutrophil count, screen visitors,",
+  "replace": "For a very low neutrophil count, clean your hands before every contact, screen visitors,",
+  "why": "Item keys hand hygiene"
+ },
+ {
+  "lesson": "m42/accountability-practice",
+  "find": "like an LPN caring for stable clients.",
+  "replace": "like an LPN giving scheduled medicines and doing routine dressing changes for stable clients.",
+  "why": "Item keys these tasks"
+ },
+ {
+  "id": "m42-pro-024",
+  "set": {
+   "hl": [
+    "Burns in a pattern",
+    "Document objective findings and the client’s own words",
+    "You need no proof"
+   ]
+  },
+  "why": "Exact-words line was not highlighted"
+ },
+ {
+  "id": "m42-pro-028",
+  "set": {
+   "hl": [
+    "Human error (a slip)",
+    "At-risk behavior (a drift)",
+    "Knowingly ignoring a big risk"
+   ]
+  },
+  "why": "Reckless row was not highlighted"
+ },
+ {
+  "id": "m42-x1-033",
+  "set": {
+   "hl": [
+    "Sedation rises before breathing slows",
+    "Stay, rouse the client"
+   ]
+  },
+  "why": "Action now taught"
+ },
+ {
+  "id": "m42-x1-052",
+  "set": {
+   "hl": [
+    "Then go up the chain of command right away",
+    "If it stays unsafe, hold it and tell the prescriber",
+    "Document who, when, what was said"
+   ]
+  },
+  "why": "Monitoring and charting step was not highlighted"
+ },
+ {
+  "id": "m42-x1-057",
+  "set": {
+   "hl": [
+    "like an LPN giving scheduled medicines",
+    "Reinforces only",
+    "Is the client stable and predictable"
+   ]
+  },
+  "why": "One line per answer"
+ }
+]

@@ -267,7 +267,7 @@
      "heading": "Fire and oxygen safety: RACE and PASS",
      "keyIdea": "In a fire, rescue clients in danger first, then alarm, contain, and extinguish or evacuate; oxygen feeds fire, so keep flames and sparks away.",
      "source": "Module 51 study guide §5, Relate answers 5 and 6, p. 2871 (oxygen safety and COPD oxygen use); RACE and PASS added for the NCLEX",
-     "body": "<p>Oxygen does not burn, but it makes everything else burn hotter and faster. Fires start where heat, fuel, and oxygen meet, such as a spark near oxygen tubing.</p><p>To evacuate, move clients sideways first, past the fire doors on the same floor. Move clients who walk first, then wheelchairs, then beds. Never use elevators. Oxygen zone valves are shut per policy, usually by respiratory therapy or the charge nurse.</p><p>Your course also links oxygen and COPD. A client who turns up the flow risks rising CO2. Teach the client not to change the flow without an order and to report shortness of breath instead. Many at-risk clients have a target SpO2 of 88% to 92%. Never withhold oxygen from a hypoxic client.</p>",
+     "body": "<p>Oxygen does not burn, but it makes everything else burn hotter and faster. Fires start where heat, fuel, and oxygen meet, such as a spark near oxygen tubing.</p><p>To evacuate, move clients sideways first, past the fire doors on the same floor. Move clients who walk first, then wheelchairs, then beds. Never use elevators. Oxygen zone valves are shut per policy, usually by respiratory therapy or the charge nurse.</p><p>Your course also links oxygen and COPD. A client who turns up the flow risks rising CO2. If the client is drowsy on too much oxygen, return to the ordered flow and check breathing first. Teach the client not to change the flow without an order and to report shortness of breath instead. Many at-risk clients have a target SpO2 of 88% to 92%. Never withhold oxygen from a hypoxic client.</p>",
      "table": {
       "headers": [
        "RACE (fire response)",
@@ -327,7 +327,7 @@
      "heading": "SBAR, handoffs, and read-back",
      "keyIdea": "Structured, two-way communication prevents errors: report with SBAR, give handoffs that allow questions, and read back every verbal order and critical result.",
      "source": "Module 51 study guide §2, Figure 51.1 answer 8, p. 2865 (nurse contacts the provider directly using SBAR); Table 51.2, p. 2871 (teamwork and collaboration); handoff and read-back added for the NCLEX",
-     "body": "<p>Communication failures are a leading cause of serious events. In Figure 51.1, a nurse told a mother to call the physician about her struggling child. The nurse must call the provider directly, using SBAR. Assess first, and have vital signs, labs, meds, and allergies at hand. End with a clear request and time frame.</p><p>A <b>handoff</b> passes responsibility as well as facts. Hospital goals require a set process that lets giver and receiver talk. Do it face to face, at the bedside when you can, with the client involved and few interruptions. SBAR or I-PASS keeps it complete.</p><p><b>Read-back:</b> write down a phone order or critical result, read it back, and get confirmation.</p>",
+     "body": "<p>Communication failures are a leading cause of serious events. In Figure 51.1, a nurse told a mother to call the physician about her struggling child. The nurse must call the provider directly, using SBAR. Assess first, and have vital signs, labs, meds, and allergies at hand. End with a clear request and time frame.</p><p>A <b>handoff</b> passes responsibility as well as facts. Hospital goals require a set process that lets giver and receiver talk. Do it face to face, at the bedside when you can, with the client involved and few interruptions. SBAR or I-PASS keeps it complete. Include recent changes, pending tests, and tasks due soon.</p><p><b>Read-back:</b> write down a phone order or critical result, read it back, and get confirmation.</p>",
      "table": {
       "headers": [
        "SBAR part",
@@ -489,7 +489,7 @@
        ],
        [
         "Procedures (Goal 1)",
-        "Site marked with the client involved; time-out before the incision"
+        "Site marked with the client involved; time-out before the incision to confirm the right client, site, and procedure"
        ],
        [
         "Infection (Goal 5)",
@@ -497,7 +497,7 @@
        ],
        [
         "Suicide (Goal 8)",
-        "Validated screening; remove risky objects; 1:1 watch if high risk"
+        "Validated screening; ask directly about a plan; remove risky objects; 1:1 watch if high risk"
        ],
        [
         "Falls (Goal 11)",

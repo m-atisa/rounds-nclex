@@ -266,7 +266,12 @@
     "Correct. Pulling by the arms causes friction and injures fragile skin. The nurse must assess the bruise and correct the UAP's technique (lift with a draw sheet) now."
    ],
    "rationale": "Evaluation checks each goal separately. Three findings show goals met. The new bruise shows the plan is not being followed: pulling fragile skin causes bruising and tears. UAPs do the turning and repositioning, so the RN must follow up by assessing the client and reinforcing safe technique (lift, don't drag).",
-   "takeaway": "Evaluate each goal separately; a new injury from unsafe handling needs follow-up now."
+   "takeaway": "Evaluate each goal separately; a new injury from unsafe handling needs follow-up now.",
+   "hlChecked": true,
+   "hl": [
+    "Ask them to report any new bruise",
+    "Never pull a client up by the arms"
+   ]
   },
   {
    "id": "m21c-007",
@@ -337,7 +342,15 @@
     "Incorrect. Occlusion increases steroid absorption and is not used unless prescribed."
    ],
    "rationale": "A vesicular rash that ends sharply where the dye touched the skin, appearing days after exposure in a client already sensitized by earlier dye use, is allergic contact dermatitis. It is not infectious, so precautions and antifungals do not apply. Care is to avoid and document the allergen, reduce inflammation with cool compresses and a thin, uncovered layer of topical corticosteroid, and monitor the response.",
-   "takeaway": "Allergic contact dermatitis is not contagious: avoid the allergen, apply a thin layer of steroid, and monitor."
+   "takeaway": "Allergic contact dermatitis is not contagious: avoid the allergen, apply a thin layer of steroid, and monitor.",
+   "hlChecked": true,
+   "hl": [
+    "Remove and avoid it",
+    "Document allergies, such as latex",
+    "Soothe: cool compresses",
+    "Medicate as prescribed: topical steroids",
+    "Evaluate: less itch and redness, no new lesions"
+   ]
   },
   {
    "id": "m21c-008",
@@ -385,7 +398,13 @@
     "Correct. A pearly, bleeding sore that won't heal on a sun-exposed area suggests basal cell carcinoma."
    ],
    "rationale": "Knowing normal aging lets the nurse pick out what is not normal. Thin skin, senile purpura, and unchanged age spots are expected. Bruises in different stages in protected areas suggest possible abuse. A mole meeting ABCDE criteria and a pearly sore that bleeds and won't heal suggest skin cancer and need referral.",
-   "takeaway": "Expected aging vs. red flags: patterned bruises, ABCDE moles, and non-healing sores need follow-up."
+   "takeaway": "Expected aging vs. red flags: patterned bruises, ABCDE moles, and non-healing sores need follow-up.",
+   "hlChecked": true,
+   "hl": [
+    "Bruises in different stages",
+    "A mole that is new, changing",
+    "A sore that does not heal"
+   ]
   },
   {
    "id": "m21c-009",
@@ -648,7 +667,13 @@
     "Incorrect. The nurse describes and reports; the provider diagnoses."
    ],
    "rationale": "A focused skin assessment includes a history (onset, symptoms, new exposures, home remedies) and a description of the lesions (type, size, color, shape, distribution, drainage). The nurse describes and reports findings without squeezing lesions or diagnosing.",
-   "takeaway": "Describe, don't diagnose; measure, map, and ask about exposures."
+   "takeaway": "Describe, don't diagnose; measure, map, and ask about exposures.",
+   "hlChecked": true,
+   "hl": [
+    "Ask: When did it start",
+    "Look: lesion type, size in mm or cm",
+    "Feel: temperature, tenderness"
+   ]
   },
   {
    "id": "m21c-018",
@@ -931,7 +956,18 @@
     "Incorrect. The hair should be rechecked in about a week, since a second treatment is often needed."
    ],
    "rationale": "Correct parent teaching for childhood skin infections: return to school when chickenpox lesions are crusted, no aspirin for viral illness, avoid picking warts, keep nails short with impetigo, and recheck hair after lice treatment.",
-   "takeaway": "Chickenpox crusted = back to school; no aspirin; recheck lice."
+   "takeaway": "Chickenpox crusted = back to school; no aspirin; recheck lice.",
+   "hlChecked": true,
+   "guide": [
+    "infectious-skin-disorders|What is chickenpox?",
+    "infectious-skin-disorders|What are shingles, herpes, and warts?",
+    "infectious-skin-disorders|What is impetigo?"
+   ],
+   "hl": [
+    "return when all lesions are crusted",
+    "They spread by touch, including picking and biting",
+    "Prevent spread: short nails"
+   ]
   },
   {
    "id": "m21c-027",
@@ -1002,7 +1038,14 @@
     "Incorrect. Gentle cleansing and sun protection are preventive habits."
    ],
    "rationale": "Risk factors for skin disorders span the module: aging (thin skin, slow healing), genetics and family history (psoriasis and eczema run in families), medications (steroids thin skin), and poor nutrition. Protective habits such as moisturizing, mild cleansers, and sunscreen lower risk.",
-   "takeaway": "Age, genetics, medications, and nutrition all raise skin risk."
+   "takeaway": "Age, genetics, medications, and nutrition all raise skin risk.",
+   "hlChecked": true,
+   "hl": [
+    "eczema and psoriasis run in families",
+    "older adults heal slowly",
+    "antifungals may thin skin",
+    "Poor nutrition: skin changes and slow healing"
+   ]
   },
   {
    "id": "m21c-029",
@@ -1213,7 +1256,13 @@
     "Incorrect. Older adults bathe every other day; more bathing dries the skin."
    ],
    "rationale": "Older skin has fewer oil glands and dries easily. Care follows the independent nursing interventions on the slides: bathe older adults every other day, use mild or liquid cleansers, moisturize after bathing, and prevent scratch damage with short nails.",
-   "takeaway": "Dry older skin: mild cleanser, moisturize damp skin, short nails, every-other-day bathing."
+   "takeaway": "Dry older skin: mild cleanser, moisturize damp skin, short nails, every-other-day bathing.",
+   "hlChecked": true,
+   "hl": [
+    "Bathe every other day in lukewarm water with a mild",
+    "Moisturize right after bathing",
+    "Keep nails short"
+   ]
   }
  ]
 }

@@ -229,37 +229,149 @@ export function resolveGuideRef(ref: string, q: Pick<Question, 'topic'>, m: Guid
   return t && sec >= 0 ? { topicId: t.id, sec } : null;
 }
 
+const lineCache = new WeakMap<TopicSection, { key: string; terms: Set<string> }[]>();
+/** The teaching lines of a part (no self-check, no case story) with their search terms. */
+function lineTermsOf(s: TopicSection) {
+  let v = lineCache.get(s);
+  if (!v) lineCache.set(s, (v = sectionLines(s).filter((l) => l.key !== 'c' && !l.key.startsWith('e:')).map((l) => ({ key: l.key, terms: new Set(terms(l.html)) }))));
+  return v;
+}
+
+/** What the highlighted lines must back up: the correct choice, or each correct choice of a select-all item. */
+export function answerParts(q: Question): Map<string, number>[] {
+  const part = (i: number, options: string[], extra: unknown[]) => {
+    const w = new Map<string, number>();
+    const add = (txt: unknown, k: number) => new Set(terms(txt)).forEach((x) => w.set(x, Math.max(w.get(x) ?? 0, k)));
+    extra.forEach((x) => add(x, 1));
+    add((q as { optionRationales?: string[] }).optionRationales?.[i], 1);
+    add(options[i], 2);
+    return w;
+  };
+  if (q.type === 'sata') return q.answer.map((i) => part(i, q.options, []));
+  if (q.type === 'mcq') return [part(q.answer, q.options, [q.takeaway])];
+  return [];
+}
+
+/** Share of an answer's deciding words found in some text (0 to 1). Words the module never teaches count against it. */
+function support(answer: Map<string, number>, have: Set<string>, idf: Map<string, number>, rare: number): number {
+  let got = 0;
+  let total = 0;
+  answer.forEach((w, t) => {
+    const x = w * (idf.get(t) ?? rare);
+    total += x;
+    if (have.has(t)) got += x;
+  });
+  return total ? got / total : 0;
+}
+
+/** A line backs up an answer from here; below it the overlap is mostly chance. */
+export const SUPPORTED = 0.3;
+
 export function matchGuide(q: Question, m: GuideModule | undefined): GuideMatch | null {
   if (!m) return null;
-  const { idf } = indexOf(m);
+  const { idf, docs } = indexOf(m);
+  const rare = Math.log(1 + docs.length * 2) * 0.6;
   const query = queryOf(q);
+  const parts = answerParts(q);
+  const multi = parts.length > 1;
   const section = (topicId: string, sec: number) => m.topics.find((t) => t.id === topicId)!.sections![sec];
-  const hit = (topicId: string, sec: number, max: number): GuideHit => ({ topicId, sec, lines: linesFor(section(topicId, sec), q, query, idf, max) });
-
-  const fixed = (q.guide ?? []).map((g) => resolveGuideRef(g, q, m)).filter((x): x is { topicId: string; sec: number } => !!x);
-  if (fixed.length) return { main: hit(fixed[0].topicId, fixed[0].sec, 3), more: fixed.slice(1, 3).map((f) => hit(f.topicId, f.sec, 2)) };
+  const linesOf = (topicId: string, sec: number) => lineTermsOf(section(topicId, sec));
+  /** The line of a part that best backs up one answer. Long lines need a little more. */
+  const bestLine = (topicId: string, sec: number, a: Map<string, number>) => {
+    let best = { key: '', v: 0 };
+    for (const l of linesOf(topicId, sec)) {
+      const v = support(a, l.terms, idf, rare) * Math.pow(12 / Math.max(12, l.terms.size), 0.25);
+      if (v > best.v) best = { key: l.key, v };
+    }
+    return best;
+  };
+  const hit = (topicId: string, sec: number, max: number): GuideHit => {
+    const s = section(topicId, sec);
+    let lines = linesFor(s, q, query, idf, max);
+    if (multi) {
+      // Select all that apply: each correct choice gets the line that teaches it, not three lines on one of them.
+      const byHand = q.hl?.length ? pickedLines(s, q.hl) : [];
+      const own = new Set(byHand);
+      for (const a of parts) {
+        if (linesOf(topicId, sec).some((l) => own.has(l.key) && support(a, l.terms, idf, rare) >= SUPPORTED)) continue;
+        const b = bestLine(topicId, sec, a);
+        if (b.v >= SUPPORTED) own.add(b.key);
+      }
+      if (own.size) lines = [...own];
+    } else if (parts.length && !q.hl?.length) {
+      // One answer: the line that backs it up is always among the highlighted ones.
+      const b = bestLine(topicId, sec, parts[0]);
+      if (b.v >= SUPPORTED && !lines.includes(b.key)) lines = [b.key, ...lines.slice(0, max - 1)];
+    }
+    return { topicId, sec, lines };
+  };
+  const isBacked = (h: GuideHit, a: Map<string, number>) => linesOf(h.topicId, h.sec).some((l) => h.lines.includes(l.key) && support(a, l.terms, idf, rare) >= SUPPORTED);
 
   const ranked = rankSections(q, m);
-  // A hand-picked line decides the part when it sits outside the best-ranked one.
-  const picked = q.hl?.length ? ranked.slice(0, 40).find((r) => pickedLines(section(r.d.topicId, r.d.sec), q.hl!).length) : undefined;
-  const best = picked ?? ranked[0];
-  if (!best || best.v <= 0) return null;
-  // Another part is worth showing only if it covers deciding terms the main part lacks.
-  const covered = new Set(best.d.tf.keys());
-  const more: GuideHit[] = [];
-  for (const r of ranked.filter((x) => x !== best).slice(0, 7)) {
-    if (more.length >= 2 || r.v < best.v * 0.65) break;
-    if (/^(How the NCLEX|Worked case)/i.test(r.d.heading)) continue;
-    let gain = 0;
-    let total = 0;
-    query.forEach((w, t) => {
-      const x = w * (idf.get(t) ?? 0);
-      total += x;
-      if (r.d.tf.has(t) && !covered.has(t)) gain += x;
+  const fixed = (q.guide ?? []).map((g) => resolveGuideRef(g, q, m)).filter((x): x is { topicId: string; sec: number } => !!x);
+  let main: GuideHit;
+  let more: GuideHit[] = [];
+  if (fixed.length) {
+    main = hit(fixed[0].topicId, fixed[0].sec, 3);
+    more = fixed.slice(1, 3).map((f) => hit(f.topicId, f.sec, 2));
+  } else {
+    // Among the closest parts, prefer the one whose lines back up the most correct answers.
+    const close = ranked.slice(0, 8).map((r) => {
+      const backed = parts.length ? parts.reduce((s, a) => s + Math.min(1, bestLine(r.d.topicId, r.d.sec, a).v * 1.6), 0) / parts.length : 0;
+      return { ...r, v: r.v * (0.6 + backed) };
     });
-    if (gain / total < 0.15) continue;
-    more.push(hit(r.d.topicId, r.d.sec, 2));
-    r.d.tf.forEach((_, k) => covered.add(k));
+    close.sort((a, b) => b.v - a.v);
+    // A hand-picked line decides the part when it sits outside the best-ranked one.
+    const picked = q.hl?.length ? ranked.slice(0, 40).find((r) => pickedLines(section(r.d.topicId, r.d.sec), q.hl!).length) : undefined;
+    const best = picked ?? close[0];
+    if (!best || best.v <= 0) return null;
+    main = hit(best.d.topicId, best.d.sec, 3);
+    if (!multi) {
+      // Another part is worth showing only if it covers deciding terms the main part lacks.
+      const covered = new Set(best.d.tf.keys());
+      const top = ranked.find((r) => r.d === best.d)!.v;
+      for (const r of ranked.filter((x) => x.d !== best.d).slice(0, 7)) {
+        if (more.length >= 2 || r.v < top * 0.65) break;
+        if (/^(How the NCLEX|Worked case)/i.test(r.d.heading)) continue;
+        let gain = 0;
+        let total = 0;
+        query.forEach((w, t) => {
+          const x = w * (idf.get(t) ?? 0);
+          total += x;
+          if (r.d.tf.has(t) && !covered.has(t)) gain += x;
+        });
+        if (gain / total < 0.15) continue;
+        more.push(hit(r.d.topicId, r.d.sec, 2));
+        r.d.tf.forEach((_, k) => covered.add(k));
+      }
+    }
   }
-  return { main: hit(best.d.topicId, best.d.sec, 3), more };
+  // Any correct answer still without a line: bring in the part that teaches it, at most two extra parts in all.
+  while (more.length < 2 && !q.hlChecked) {
+    const open = parts.filter((a) => ![main, ...more].some((h) => isBacked(h, a)));
+    if (!open.length) break;
+    const used = new Set([main, ...more].map((h) => `${h.topicId}#${h.sec}`));
+    let add: { r: (typeof ranked)[number]; v: number } | null = null;
+    for (const r of ranked.slice(0, 25)) {
+      if (used.has(`${r.d.topicId}#${r.d.sec}`) || /^How the NCLEX/i.test(r.d.heading)) continue;
+      const v = open.reduce((s, a) => {
+        const b = bestLine(r.d.topicId, r.d.sec, a).v;
+        return b >= SUPPORTED + 0.05 ? s + b : s;
+      }, 0);
+      if (v > (add?.v ?? 0)) add = { r, v };
+    }
+    if (!add) break;
+    more.push({ topicId: add.r.d.topicId, sec: add.r.d.sec, lines: [...new Set(open.map((a) => bestLine(add!.r.d.topicId, add!.r.d.sec, a)).filter((b) => b.v >= SUPPORTED).map((b) => b.key))] });
+  }
+  return { main, more };
+}
+
+/** Correct answers that no highlighted line backs up (indexes into answerParts). Used by the content audit. */
+export function unbacked(q: Question, m: GuideModule, g: GuideMatch): number[] {
+  const { idf, docs } = indexOf(m);
+  const rare = Math.log(1 + docs.length * 2) * 0.6;
+  const lines = [g.main, ...g.more].flatMap((h) =>
+    sectionLines(m.topics.find((t) => t.id === h.topicId)!.sections![h.sec]).filter((l) => h.lines.includes(l.key)).map((l) => new Set(terms(l.html))),
+  );
+  return answerParts(q).flatMap((a, i) => (lines.some((l) => support(a, l, idf, rare) >= SUPPORTED) ? [] : [i]));
 }

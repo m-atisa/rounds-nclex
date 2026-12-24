@@ -681,7 +681,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Deprivation, orientation: clocks",
+    "Deprivation, people: regular social contact",
+    "Deprivation, touch and smell",
+    "Deprivation, sight and sound"
+   ]
   },
   {
    "id": "m18-sp-020",
@@ -722,7 +729,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Music, chiming clocks",
+    "Varied flavors",
+    "Flowers, brewed coffee",
+    "Massage, grooming"
+   ]
   },
   {
    "id": "m18-sp-021",
@@ -1316,7 +1330,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Opioids and sedatives dull awareness",
+    "Lowers tolerance for stimuli",
+    "Missing, broken, or dead-battery aids",
+    "or too much (ICU noise"
+   ]
   },
   {
    "id": "m18-sp-038",
@@ -1355,7 +1376,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "broken hearing aids, or no way to get out",
+    "A client with a deficit is at higher risk for both"
+   ]
   },
   {
    "id": "m18-sp-039",

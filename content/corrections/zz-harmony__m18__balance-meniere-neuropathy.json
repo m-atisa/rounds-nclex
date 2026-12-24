@@ -1,0 +1,78 @@
+[
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "find": "Sedation plus confusion means falls.",
+  "replace": "Sedation plus confusion means falls. Sips of water or sugar-free candy ease a dry mouth.",
+  "why": "Dry mouth care was missing."
+ },
+ {
+  "lesson": "m18/balance-meniere-neuropathy",
+  "find": "The drugs add sedation and imbalance.",
+  "replace": "Blood pressure drugs, such as a diuretic or lisinopril, lower standing pressure. Gabapentin and meclizine add sedation and imbalance.",
+  "why": "Says which drugs add to dizziness and why."
+ },
+ {
+  "id": "m18-bn-006",
+  "set": {
+   "hl": [
+    "Sips of water or sugar-free candy ease a dry mouth",
+    "Trouble starting urine on meclizine",
+    "no alcohol or sedatives"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-bn-009",
+  "set": {
+   "hl": [
+    "Dim the lights and cut noise",
+    "Move the client’s head slowly",
+    "Give prescribed antiemetics"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-bn-011",
+  "set": {
+   "hl": [
+    "about 1,500 to 2,000 mg a day",
+    "Caffeine and alcohol: limit or avoid",
+    "tracks triggers such as stress"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-bn-018",
+  "set": {
+   "hl": [
+    "Inspect both feet every day; use a mirror",
+    "Test bath water with a bath thermometer",
+    "Wear well-fitting shoes and clean socks"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-bn-030",
+  "set": {
+   "hl": [
+    "Blood pressure drugs, such as a diuretic or lisinopril",
+    "Gabapentin and meclizine add sedation"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-bn-032",
+  "set": {
+   "hl": [
+    "About half of clients report an upper respiratory infection",
+    "Vertigo starts suddenly and lasts for days"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

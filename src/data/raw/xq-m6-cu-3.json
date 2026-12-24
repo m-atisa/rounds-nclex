@@ -185,7 +185,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "For new crackles or dyspnea, stop the infusion",
+    "A strong fluid that leaks out of the vein can damage tissue",
+    "providers usually cap the rise at about 8 to 10 mEq/L in 24 hours"
+   ]
   },
   {
    "id": "m6-ivt-006",
@@ -321,7 +327,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "urine output, heart rate, and daily weight return to normal limits",
+    "serum sodium falling slowly toward 135–145 mEq/L",
+    "Providers usually limit the drop to about 10 mEq/L in 24 hours"
+   ]
   },
   {
    "id": "m6-ivt-010",
@@ -422,7 +434,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Cool, pale, swollen, painful; may be taut",
+    "Cool, pale, and puffy means fluid in the tissue"
+   ]
   },
   {
    "id": "m6-ivt-013",
@@ -1267,7 +1284,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Before starting, confirm the reason and the newest sodium",
+    "Use a smart pump, never gravity",
+    "often every 2 to 4 hours, or as ordered",
+    "providers usually cap the rise at about 8 to 10 mEq/L in 24 hours"
+   ]
   },
   {
    "id": "m6-ivt-037",

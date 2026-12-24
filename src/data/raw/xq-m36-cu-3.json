@@ -38,7 +38,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "such as assessing, teaching, turning, and comfort measures"
+   ]
   },
   {
    "id": "m36-ie-002",
@@ -141,7 +145,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If a result is abnormal, assess the client yourself",
+    "Delegation never transfers accountability"
+   ]
   },
   {
    "id": "m36-ie-005",
@@ -657,7 +666,11 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "verbal and nonverbal communication. Trust helps teaching stick"
+   ]
   },
   {
    "id": "m36-ie-020",
@@ -1064,7 +1077,11 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Follow up and get the actual numbers"
+   ]
   },
   {
    "id": "m36-ie-032",
@@ -1136,7 +1153,16 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "the client made progress but did not fully reach the outcome",
+    "Reteach any safety gap before the client leaves"
+   ],
+   "guide": [
+    "np-implementation-evaluation|Drawing conclusions: met, partially met, not met",
+    "np-implementation-evaluation|Evaluation: planned, continuous reassessment"
+   ]
   },
   {
    "id": "m36-ie-034",
@@ -1167,7 +1193,12 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Compare daily weights to judge fluid balance",
+    "measures the client’s progress toward goals"
+   ]
   },
   {
    "id": "m36-ie-035",
@@ -1338,7 +1369,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Check the method of implementation",
+    "Was the time frame long enough",
+    "Select new interventions",
+    "rate pain 30 to 60 minutes after an oral analgesic"
+   ],
+   "guide": [
+    "np-implementation-evaluation|Goal not met? Review the whole plan",
+    "np-implementation-evaluation|Implementation: the action phase"
+   ]
   },
   {
    "id": "m36-ie-040",
@@ -1379,7 +1421,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "choosing the right task and person, giving clear directions, supervising",
+    "to the right person with clear directions: what to do, what to report",
+    "when the client’s condition is stable and predictable"
+   ]
   },
   {
    "id": "m36-ie-041",
@@ -1414,7 +1462,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "use the incentive spirometer, early walking, and a raised head of the bed"
+   ]
   },
   {
    "id": "m36-ie-042",

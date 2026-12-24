@@ -3,7 +3,8 @@ import type { Question } from '../data/types';
 import { FORMAT_LABEL, formatOf, type Format } from '../data/types';
 import type { Attempt } from '../store/progress';
 import type { Mastery } from './scoring';
-import { dayKey, shuffle } from './util';
+import { isUnseen, type History } from './fresh';
+import { dayKey } from './util';
 
 /* ------------------------------------------------------------------ */
 /* Per-question status                                                  */
@@ -211,7 +212,7 @@ export function filtersToParams(f: Filters) {
   return p.toString();
 }
 
-export function matchQuestions(f: Filters, attempts: Record<string, Attempt[]>): Question[] {
+export function matchQuestions(f: Filters, h: History): Question[] {
   const has = (arr: string[], v: string) => !arr.length || arr.includes(v);
   return QUESTIONS.filter((q) => {
     if (!has(f.modules, q.moduleId)) return false;
@@ -223,31 +224,10 @@ export function matchQuestions(f: Filters, attempts: Record<string, Attempt[]>):
     }
     if (!has(f.types, formatOf(q)) || !has(f.focus, q.focus) || !has(f.cjmm, q.cjmm) || !has(f.difficulty, String(q.difficulty)))
       return false;
-    const st = statusOf(attempts, q.id);
-    if (f.pool === 'new') return st === 'new';
+    if (f.pool === 'new') return isUnseen(h, q.id);
+    const st = statusOf(h.attempts, q.id);
     if (f.pool === 'missed') return st === 'missed' || st === 'skipped';
     if (f.pool === 'weak') return st === 'missed' || st === 'skipped' || st === 'fragile';
     return true;
   });
-}
-
-/** Smart order: missed → fragile → unseen → mastered, randomized within each tier; case items stay together. */
-export function smartPick(qs: Question[], attempts: Record<string, Attempt[]>, n: number): Question[] {
-  const tier: Record<QStatus, number> = { missed: 0, skipped: 0, fragile: 1, new: 2, mastered: 3 };
-  const picked = shuffle(qs)
-    .sort((a, b) => tier[statusOf(attempts, a.id)] - tier[statusOf(attempts, b.id)])
-    .slice(0, n);
-  return picked;
-}
-
-/** Balanced random pick across modules (for exams). */
-export function balancedPick(qs: Question[], n: number): Question[] {
-  const byMod = new Map<string, Question[]>();
-  shuffle(qs).forEach((q) => byMod.set(q.moduleId, [...(byMod.get(q.moduleId) ?? []), q]));
-  const lists = [...byMod.values()];
-  const out: Question[] = [];
-  while (out.length < n && lists.some((l) => l.length)) {
-    for (const l of lists) if (l.length && out.length < n) out.push(l.shift()!);
-  }
-  return shuffle(out);
 }

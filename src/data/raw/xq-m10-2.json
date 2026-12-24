@@ -821,7 +821,13 @@
    "rationale": "Ibuprofen blocks the COX enzyme, so less prostaglandin is produced. Because prostaglandins drive fever, pain, and aches, the nurse expects all three to improve. Ibuprofen does not kill microorganisms or shorten the illness, so infection-control teaching still applies. The tempting error is assuming that feeling better means the infection is gone; the client remains contagious even when the fever is controlled.",
    "takeaway": "NSAIDs relieve prostaglandin-driven fever, pain, and aches; they do not treat the infection.",
    "hintContent": "List the signature effects of prostaglandins.",
-   "hintStrategy": "For each option, ask whether it is a prostaglandin effect; select only those."
+   "hintStrategy": "For each option, ask whether it is a prostaglandin effect; select only those.",
+   "hlChecked": true,
+   "hl": [
+    "The result is less pain, fever, and swelling",
+    "They do not kill germs",
+    "They cause pain by making nerves more sensitive"
+   ]
   },
   {
    "id": "m10-x2-022",
@@ -993,8 +999,11 @@
     "mediators|Common traps"
    ],
    "hl": [
-    "when a client takes two of these drugs together, such as ibuprofen with aspirin, naproxen, or prednisone."
-   ]
+    "Aspirin and NSAIDs block COX",
+    "Lower prostaglandins too; for severe cases",
+    "The risk of a bleed climbs"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m10-x2-026",
@@ -1036,10 +1045,12 @@
     "mediators|When do mediators go overboard?"
    ],
    "hl": [
-    "A sudden, body-wide release is anaphylaxis.",
-    "swelling, wheezing, trouble breathing.",
-    "low blood pressure, abnormal rhythm, dizziness, shock."
-   ]
+    "release is anaphylaxis",
+    "swelling, wheezing, trouble breathing",
+    "low blood pressure, abnormal rhythm, dizziness",
+    "hives, itching, cyanosis or pallor"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m10-x2-027",
@@ -1954,7 +1965,13 @@
    "rationale": "Acute inflammation develops over minutes to hours, shows classic signs such as pain, tenderness, and impaired function, and is led by neutrophils, often with increased bands. Acute cholecystitis is an example that may need hospitalization or surgery. Fatigue and weight loss over months and a lymphocyte- and macrophage-rich biopsy are tempting because they are inflammatory findings, but they point to a chronic process. Sorting findings by onset and cell type separates the two types.",
    "takeaway": "Acute: hours, classic signs, neutrophils and bands. Chronic: months, fatigue and weight loss, lymphocytes and macrophages.",
    "hintContent": "Use timing and cell type to sort each finding.",
-   "hintStrategy": "Mark each option acute or chronic, then select only the acute ones."
+   "hintStrategy": "Mark each option acute or chronic, then select only the acute ones.",
+   "hlChecked": true,
+   "hl": [
+    "Rapid: minutes to hours",
+    "Neutrophils (high WBC and bands)",
+    "Classic signs: redness, heat, swelling, pain, loss of function"
+   ]
   },
   {
    "id": "m10-x2-051",
@@ -1991,7 +2008,13 @@
    "rationale": "Chronic inflammation lasts months to years and includes allergies, COPD, and autoimmune diseases such as SLE and RA. Acute inflammation, such as a sprain, sunburn, or cellulitis, develops quickly and resolves once the cause is neutralized. Allergies are the most commonly missed chronic example because each individual reaction seems brief, but repeated exposure keeps restarting the response. Recognizing the type guides the nursing goal: healing for acute, long-term self-management for chronic.",
    "takeaway": "Chronic examples: allergies, COPD, SLE, RA. Acute examples: sprain, sunburn, cellulitis, appendicitis.",
    "hintContent": "Consider the time course of each condition, not how severe it sounds.",
-   "hintStrategy": "Classify each client by duration; recurring conditions over years are chronic."
+   "hintStrategy": "Classify each client by duration; recurring conditions over years are chronic.",
+   "hlChecked": true,
+   "hl": [
+    "COPD: years of airway inflammation",
+    "such as SLE: the body attacks its own tissue",
+    "Allergies: repeated reactions"
+   ]
   },
   {
    "id": "m10-x2-052",
@@ -2874,7 +2897,13 @@
    "rationale": "The common anaphylaxis triggers are foods, insect stings, medications (such as penicillin, NSAIDs, and anesthetics), and latex. Each correct statement links a listed trigger to a serious reaction: lip swelling with an NSAID, hives and wheezing with latex, and throat tightness with an anesthetic. These must be documented with the type of reaction and communicated so the team can avoid the triggers and set up a latex-safe environment. Codeine nausea is tempting because it is a medication reaction, but it is a side effect, not an allergy.",
    "takeaway": "Ask about foods, stings, medications (penicillin, NSAIDs, anesthetics), and latex, and document the type of each reaction.",
    "hintContent": "Match each statement to a listed trigger group and a serious reaction.",
-   "hintStrategy": "Select statements that pair a known trigger with airway, skin, or circulation signs; reject side effects and preferences."
+   "hintStrategy": "Select statements that pair a known trigger with airway, skin, or circulation signs; reject side effects and preferences.",
+   "hlChecked": true,
+   "hl": [
+    "Penicillin (and related antibiotics), NSAIDs, anesthetics",
+    "some catheters and medical equipment",
+    "write down the type of reaction"
+   ]
   },
   {
    "id": "m10-x2-074",
@@ -2911,7 +2940,11 @@
    "rationale": "Anaphylaxis signs are grouped by body system. Circulation signs include low BP, a fast or abnormal heart rhythm, dizziness or lightheadedness, and shock, all caused by vasodilation and fluid leak. Wheezing (airway), abdominal cramps (GI), and wheals (skin) are also signs of anaphylaxis, which makes them tempting, but they belong to other systems. Sorting by system helps the nurse recognize when two or more systems are involved.",
    "takeaway": "Circulation signs of anaphylaxis: low BP, fast or abnormal rhythm, dizziness, and shock.",
    "hintContent": "Sort each finding into airway, circulation, GI, or skin.",
-   "hintStrategy": "Every option may be a sign of the condition; the stem asks only for one system, so classify before selecting."
+   "hintStrategy": "Every option may be a sign of the condition; the stem asks only for one system, so classify before selecting.",
+   "hlChecked": true,
+   "hl": [
+    "fast or irregular heart rhythm"
+   ]
   },
   {
    "id": "m10-x2-075",
@@ -2948,7 +2981,14 @@
    "rationale": "Once a client is stable, routine tasks such as vital signs, assistance with elimination, and reporting specific observations can be delegated. Because a biphasic reaction can occur, the RN tells the UAP exactly which changes to report immediately. Listening to the lungs is tempting because it targets the same risk, but auscultation is assessment. Teaching and evaluation also stay with the RN.",
    "takeaway": "For a stable client after anaphylaxis, delegate vital signs, basic care, and reporting; keep assessment, teaching, and evaluation.",
    "hintContent": "Which tasks need clinical judgment?",
-   "hintStrategy": "Reject options containing assess, teach, or evaluate (or their synonyms) for UAP."
+   "hintStrategy": "Reject options containing assess, teach, or evaluate (or their synonyms) for UAP.",
+   "hlChecked": true,
+   "guide": [
+    "anaphylaxis|How the NCLEX tests this"
+   ],
+   "hl": [
+    "for a stable client after treatment, the UAP takes vital signs"
+   ]
   },
   {
    "id": "m10-x2-076",

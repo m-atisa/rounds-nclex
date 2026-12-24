@@ -507,7 +507,16 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Clients who climb over rails fall farther",
+    "two upper rails, low bed, and alarms"
+   ],
+   "guide": [
+    "safety-systems|Preventing falls, and responding to one",
+    "safety-systems|Common traps on safety questions"
+   ]
   },
   {
    "id": "m51-ss-015",
@@ -677,7 +686,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "return to the ordered flow and check breathing first"
+   ]
   },
   {
    "id": "m51-ss-020",
@@ -746,7 +759,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "lets giver and receiver talk",
+    "Do it face to face, at the bedside when you can",
+    "Include recent changes, pending tests"
+   ]
   },
   {
    "id": "m51-ss-022",
@@ -949,7 +968,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "to confirm the right client, site, and procedure"
+   ]
   },
   {
    "id": "m51-ss-028",
@@ -1086,13 +1109,14 @@
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true,
    "guide": [
-    "safety-foundations|Assessment step 1: interview and observation",
-    "safety-systems|Joint Commission goals: NPSGs become NPGs"
+    "safety-systems|Joint Commission goals: NPSGs become NPGs",
+    "safety-foundations|Assessment step 1: interview and observation"
    ],
    "hl": [
-    "Take any yes seriously right away. Stay with the client",
-    "remove risky objects; 1:1 watch if high risk"
-   ]
+    "ask directly about a plan",
+    "Stay with the client, keep the setting safe"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-ss-032",
@@ -1369,7 +1393,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "smoking, alcohol, and teratogenic drugs",
+    "Folic acid should start before conception"
+   ],
+   "guide": [
+    "safety-systems|Safety links and lifespan injury preview"
+   ]
   },
   {
    "id": "m51-ss-040",

@@ -600,10 +600,9 @@
     "cognition-assessment|When thinking skills break down"
    ],
    "hl": [
-    "Attention and executive function",
-    "Executive function is controlled by the frontal cortex.",
-    "Poor judgment and decisions"
-   ]
+    "planning and stopping unsafe actions"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-x1-017",
@@ -677,7 +676,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Test understanding apart from speech",
+    "may still follow directions and point to a picture board",
+    "Cannot name a cup but points to it when asked"
+   ]
   },
   {
    "id": "m23-x1-019",
@@ -715,7 +720,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Cut down noise and distractions",
+    "Give one task at a time and allow time",
+    "Make sure glasses and hearing aids are on",
+    "Can the client recall your teaching after a short break"
+   ],
+   "guide": [
+    "cognition-assessment|How do you support strengths?",
+    "cognition-assessment|How does memory work?"
+   ]
   },
   {
    "id": "m23-x1-020",
@@ -793,7 +809,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Assess airway, breathing, and circulation",
+    "Check vital signs, oxygen level, and a focused neuro exam"
+   ]
   },
   {
    "id": "m23-x1-022",
@@ -910,10 +931,12 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "hl": [
-    "A screening score flags a concern; it does not name the cause or prove the client is safe.",
-    "Hearing aids or glasses missing or not working.",
-    "Pain, fatigue, or medication effects."
-   ]
+    "A screening score flags a concern",
+    "A normal score does not prove the client can drive",
+    "Hearing aids or glasses missing",
+    "Pain, fatigue, or medication effects"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-x1-025",
@@ -1590,10 +1613,10 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "hl": [
-    "Normal with age: pausing for a name, using a calendar, learning an app slowly.",
-    "Not normal: getting lost on a known route or not paying bills.",
-    "Moderate or severe decline is not."
-   ]
+    "sudden decline is never normal",
+    "Not normal: getting lost on a known route"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-x1-043",
@@ -2638,10 +2661,11 @@
     "delirium|What does delirium look like?"
    ],
    "hl": [
-    "Ask what changed: a new drug, a procedure, missing hearing aids, poor intake, untreated pain, or a room move.",
-    "Ask family when the client last seemed like themselves.",
-    "Substance use or withdrawal (alcohol, drugs, medicines)"
-   ]
+    "Ask what changed: a new drug",
+    "Substance use or withdrawal",
+    "urinary retention, adverse drug events"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-x1-069",
@@ -2681,10 +2705,11 @@
     "delirium|Nursing diagnoses, goals, and recovery"
    ],
    "hl": [
-    "Recovery means no injury, orientation, clear communication, and ADLs back toward baseline, not just calm behavior.",
-    "Sleep-wake pattern restored",
-    "“Client calm” is not enough if the client is now too sedated to engage."
-   ]
+    "Recovery means no injury",
+    "Perform ADLs",
+    "Sleep-wake pattern restored"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-x1-070",
@@ -2765,7 +2790,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Trained staff use it with its official steps",
+    "Chart the behaviors you saw",
+    "Include the change in handoff"
+   ]
   },
   {
    "id": "m23-x1-072",

@@ -1,0 +1,29 @@
+[
+ {
+  "lesson": "m10/inflammation-overview",
+  "find": "You may delegate data collection, like vital signs, to assistive personnel.",
+  "replace": "You may delegate routine data collection (vital signs, intake and output) and basic care like bathing to assistive personnel.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m10c-002",
+  "set": {
+   "hl": [
+    "For an inside organ, local signs are tenderness, guarding",
+    "Swelling (edema)",
+    "Pain, tenderness, guarding over an organ"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m10-x1-027",
+  "set": {
+   "hl": [
+    "You may delegate routine data collection",
+    "Assessment, teaching, and deciding what findings mean stay with you"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

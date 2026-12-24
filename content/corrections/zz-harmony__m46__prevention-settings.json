@@ -1,0 +1,43 @@
+[
+ {
+  "lesson": "m46/prevention-settings",
+  "find": "quit-smoking help, prenatal care, job safety, sanitation,",
+  "replace": "quit-smoking help, prenatal care, safety teaching (helmets, seat belts, job safety), handwashing, sanitation,",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "find": "explain, offer choices, protect privacy.",
+  "replace": "explain each step first, offer choices such as a support person, stop when asked, and protect privacy. Do not press for details of the trauma.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m46/prevention-settings",
+  "find": "Re-teach a new way if needed.",
+  "replace": "Re-teach a new way if needed. A “yes” or a word-for-word repeat does not prove understanding.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m46-x1-010",
+  "set": {
+   "hl": [
+    "When a plan fails, look for a life barrier",
+    "Skips doses to stretch pills",
+    "Lives alone; no ride after a procedure"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m46-x1-026",
+  "set": {
+   "hl": [
+    "Use plain words: “high blood pressure,”",
+    "Teach 2–3 key points, safety first",
+    "Demonstrate. Check numeracy",
+    "Tell me how you will take this tomorrow morning"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

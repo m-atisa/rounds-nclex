@@ -106,7 +106,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "goals are about values, attitudes, and willingness",
+    "Name a concern and a personally valued goal"
+   ]
   },
   {
    "id": "m41-x1-004",
@@ -407,11 +412,11 @@
     "learning-theories|How do I build a teaching sequence?"
    ],
    "hl": [
-    "Give praise or encouragement with each attempt or at each phase.",
-    "Model the skill. Ask for repeat demonstrations until performance is satisfactory.",
-    "Acknowledge the learner’s prior learning experiences and build on them.",
-    "Present information from simple to complex."
-   ]
+    "Give praise or encouragement with each attempt",
+    "It focuses on imitation and modeling",
+    "teach the most essential points first in small chunks"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m41-x1-011",
@@ -487,7 +492,17 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Client Teaching",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Observed return demonstration",
+    "Discussion and expressed choices over time",
+    "Adapt the equipment or get help if physical ability limits the movement"
+   ],
+   "guide": [
+    "learning-theories|What are the three learning domains?",
+    "learning-theories|Worked case: three domains in one routine"
+   ]
   },
   {
    "id": "m41-x1-013",
@@ -885,7 +900,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Need to know why they should learn something",
+    "Prefer to be treated as capable of self-direction",
+    "they usually want to use what they learn soon",
+    "Identify the learner’s past experiences"
+   ]
   },
   {
    "id": "m41-x1-023",
@@ -966,7 +988,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Present information from simple to complex",
+    "organize the content, teach the most essential points first",
+    "Using it beats reciting it"
+   ],
+   "guide": [
+    "learning-theories|How do I build a teaching sequence?",
+    "learning-theories|What are the three learning domains?"
+   ]
   },
   {
    "id": "m41-x1-025",
@@ -1151,11 +1183,12 @@
     "teaching-plan|Compliance, adherence, and the “noncompliant” label"
    ],
    "hl": [
-    "First find out why they are not following the plan.",
-    "Cost or insurance problems.",
+    "First find out why they are not following the plan",
+    "Cost or insurance problems",
     "Side effects.",
-    "Misunderstanding."
-   ]
+    "Limited support or trouble using supplies"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m41-x1-029",
@@ -1744,7 +1777,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Record the learner, need, content, method",
+    "Say exactly what the client explained or demonstrated",
+    "Include follow-up practice"
+   ]
   },
   {
    "id": "m41-x1-043",
@@ -1784,7 +1823,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "use a qualified interpreter",
+    "written materials in the client’s language",
+    "teach-back for everyone",
+    "such as work hours that affect meals"
+   ],
+   "guide": [
+    "teaching-plan|How do I handle literacy and language?",
+    "teaching-plan|What do I assess before teaching?"
+   ]
   },
   {
    "id": "m41-x1-044",
@@ -1829,9 +1879,11 @@
     "learning-theories|What are the three learning domains?"
    ],
    "hl": [
-    "Watch the client perform with real or training equipment.",
-    "if the learner must physically do it, it is psychomotor."
-   ]
+    "until performance is satisfactory",
+    "Watch the client perform with real",
+    "Use the exact device from home"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m41-x1-045",
@@ -1996,12 +2048,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "guide": [
-    "teaching-plan|How do teach-back and return demonstration work?"
+    "teaching-plan|Worked case: reteaching should change something"
    ],
    "hl": [
-    "say what was right, name the missed step and why it matters, and practice it now.",
-    "Reteach the gap with different words or a different method."
-   ]
+    "Name the exact missing step",
+    "Check for contributors",
+    "Reteach just that part",
+    "show the whole sequence"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m41-x1-049",
@@ -2187,9 +2242,11 @@
     "lifespan-digital-learning|How do I teach adolescents?"
    ],
    "hl": [
-    "give the teen some time alone with you. Explain what you can and cannot keep private. Never promise total secrecy.",
-    "Involve the teen in the teaching."
-   ]
+    "Involve the teen in the teaching",
+    "Explain what you can and cannot keep private",
+    "Teens face environmental influences, peer pressure"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m41-x1-053",
@@ -2940,9 +2997,11 @@
     "lifespan-digital-learning|How do I judge online health information?"
    ],
    "hl": [
-    "Commercial sponsorship calls for caution. It does not prove every claim is false. A polished page or a recent date alone does not prove reliability.",
-    "personal stories, many shares, a high search rank, or a doctor’s photo."
-   ]
+    "It does not prove every claim is false",
+    "personal stories, many shares, a high search rank",
+    "Invite the client to share questionable pages"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m41-x1-071",
@@ -2980,7 +3039,13 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "assess internet, device, language, accessibility",
+    "Show the real login steps and have the client show you",
+    "Offer print or in-person follow-up"
+   ]
   },
   {
    "id": "m41-x1-072",

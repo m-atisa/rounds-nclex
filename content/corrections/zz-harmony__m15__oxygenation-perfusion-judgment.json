@@ -1,0 +1,100 @@
+[
+ {
+  "lesson": "m15/oxygenation-perfusion-judgment",
+  "find": "check SpO₂ and HR before and after.",
+  "replace": "check SpO₂ and HR before and after. Stop if he becomes very short of breath or SpO₂ drops.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m15-opj-002",
+  "set": {
+   "hl": [
+    "Damages airways and cilia",
+    "Strains the heart and vessels",
+    "Less volume and kidney blood flow"
+   ],
+   "guide": [
+    "oxygenation-perfusion-judgment|Worked case, 0700: Bob Turner’s chart and report"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-005",
+  "set": {
+   "hl": [
+    "HR is 96, RR 24",
+    "Bases are diminished",
+    "Urine was 25 mL last hour",
+    "He is pale and his mouth is dry"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-007",
+  "set": {
+   "hl": [
+    "Two cues sit on both lists",
+    "A restless, pale client needs a harder look"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-014",
+  "set": {
+   "hl": [
+    "Your first move is to sit him upright",
+    "Then coach deep breathing",
+    "Upright position; turn and reposition",
+    "Monitor activity tolerance"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-016",
+  "set": {
+   "hl": [
+    "Pace walks with rest",
+    "Stop if he becomes very short of breath"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-022",
+  "set": {
+   "hl": [
+    "The cluster that proves decline",
+    "HR climbed to 108",
+    "Increasing restlessness is an early sign",
+    "Speaking in short phrases"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-028",
+  "set": {
+   "hl": [
+    "Situation: “Bob Turner",
+    "Background: “He is 68",
+    "Assessment: “Bases are",
+    "Recommendation: “Please come"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-opj-030",
+  "set": {
+   "hl": [
+    "At 0945 HR is 92",
+    "He is calmer, speaks in full sentences"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

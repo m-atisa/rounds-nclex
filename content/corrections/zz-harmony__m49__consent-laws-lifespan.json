@@ -1,0 +1,137 @@
+[
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "find": "Tell the provider before consent is signed.",
+  "replace": "Tell the provider before consent is signed. If confusion comes and goes and care can wait, get consent when the client is clear.",
+  "why": "Item keys waiting for a clear time"
+ },
+ {
+  "lesson": "m49/consent-laws-lifespan",
+  "find": "It must be given freely, without pressure, fear, or undue influence.",
+  "replace": "It must be given freely, without pressure, fear, or undue influence. If a relative seems to push, talk with the client alone.",
+  "why": "Item keys a private talk"
+ },
+ {
+  "id": "m49-pro-033",
+  "set": {
+   "hl": [
+    "Check that the client can see, hear, and read",
+    "Arrange an official medical interpreter",
+    "Then witness the signature",
+    "call the provider back"
+   ]
+  },
+  "why": "Doubts line was not highlighted"
+ },
+ {
+  "id": "m49-pro-037",
+  "set": {
+   "hl": [
+    "Report promptly; don’t wait for proof",
+    "Document facts and exact words",
+    "Make the child safe and treat injuries"
+   ]
+  },
+  "why": "Exact-words step was not highlighted"
+ },
+ {
+  "id": "m49-pro-039",
+  "set": {
+   "hl": [
+    "Give care that meets the nursing standard for your training",
+    "safely hand the victim to someone qualified"
+   ]
+  },
+  "why": "Training line was not highlighted"
+ },
+ {
+  "id": "m49-pro-042",
+  "set": {
+   "hl": [
+    "frequent wastes with no witness",
+    "pain stays uncontrolled after large doses",
+    "offering to give others’ opioids"
+   ]
+  },
+  "why": "Pain cue was not highlighted"
+ },
+ {
+  "id": "m49-x1-073",
+  "set": {
+   "hl": [
+    "If confusion comes and goes",
+    "Watch for confusion, sedation"
+   ]
+  },
+  "why": "Timing now taught"
+ },
+ {
+  "id": "m49-x1-074",
+  "set": {
+   "hl": [
+    "If a relative seems to push",
+    "It must be given freely"
+   ]
+  },
+  "why": "Action now taught"
+ },
+ {
+  "id": "m49-x1-087",
+  "set": {
+   "hl": [
+    "Document the problem factually",
+    "Report through the chain of command",
+    "Give written notice and time to fix it",
+    "If not fixed, report to the right agency"
+   ]
+  },
+  "why": "Two steps were not highlighted"
+ },
+ {
+  "id": "m49-x1-090",
+  "set": {
+   "hl": [
+    "Tell them it will be kept when possible",
+    "Danger and abuse are other limits"
+   ]
+  },
+  "why": "Limits line was not highlighted"
+ },
+ {
+  "id": "m49-x1-092",
+  "set": {
+   "hl": [
+    "Emancipation: no longer under",
+    "a minor parent consenting for their own child",
+    "Cognitive impairment alone doesn’t remove"
+   ],
+   "guide": [
+    "consent-laws-lifespan|When can a minor consent?",
+    "consent-laws-lifespan|What if the client can’t decide?"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m49-x1-093",
+  "set": {
+   "hl": [
+    "Give care that meets the nursing standard for your training",
+    "safely hand the victim to someone qualified",
+    "Paid care, gross negligence"
+   ]
+  },
+  "why": "Training line was not highlighted"
+ },
+ {
+  "id": "m49-x1-100",
+  "set": {
+   "hl": [
+    "Bruising indicates physical abuse",
+    "untreated medical problems",
+    "Cultures may show STIs"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ }
+]

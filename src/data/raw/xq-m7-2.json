@@ -63,7 +63,12 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "starts gurgling and the oxygen level drops",
+    "Clear the airway first"
+   ]
   },
   {
    "id": "m7-x2-003",
@@ -611,7 +616,16 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "oral-health|How do I give oral care safely?",
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "If the client is awake and can spit",
+    "watch a safe return demonstration"
+   ]
   },
   {
    "id": "m7-x2-016",
@@ -757,7 +771,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Keep baby teeth healthy",
+    "Do not bottle-feed during sleep",
+    "rice-sized smear under age 3"
+   ]
   },
   {
    "id": "m7-x2-020",
@@ -836,7 +856,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Use a soft toothbrush",
+    "often side-lying with the head turned",
+    "controlling fluid and secretions with suction",
+    "Record findings, help given"
+   ]
   },
   {
    "id": "m7-x2-022",
@@ -879,9 +906,10 @@
     "oral-health|What should the oral assessment include?"
    ],
    "hl": [
-    "At risk: after oral surgery or radiation therapy.",
-    "At risk: chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders."
-   ]
+    "drugs that weaken immunity",
+    "after oral surgery or radiation therapy"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m7-x2-023",
@@ -1092,7 +1120,12 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "may be anxious",
+    "Ask about the cause first"
+   ]
   },
   {
    "id": "m7-x2-028",
@@ -1265,7 +1298,12 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A client who cannot be awakened is not just in deep sleep",
+    "Assess right away for causes such as low blood sugar"
+   ]
   },
   {
    "id": "m7-x2-033",
@@ -1721,7 +1759,19 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Older adults go to bed and wake earlier",
+    "Their sleep is more fragmented",
+    "Less of it with age",
+    "Earlier, lighter sleep is normal"
+   ],
+   "guide": [
+    "sleep-rest|How does sleep change with age?",
+    "sleep-rest|Common traps",
+    "sleep-rest|What are NREM and REM sleep?"
+   ]
   },
   {
    "id": "m7-x2-045",
@@ -1849,7 +1899,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Substances: caffeine, nicotine",
+    "avoid work, screens, or caffeine before bed"
+   ]
   },
   {
    "id": "m7-x2-048",

@@ -1,0 +1,56 @@
+[
+ {
+  "lesson": "m21/lifespan-skin",
+  "find": "Use a lift or draw sheet to prevent friction and skin tears.",
+  "replace": "Use a lift or draw sheet to prevent friction and skin tears. Never pull a client up by the arms.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m21/lifespan-skin",
+  "find": "More skin per pound means faster loss of fluid and heat, especially with fever, burns, or large rashes.",
+  "replace": "More skin per pound means faster loss of fluid and heat, especially with fever, burns, or large rashes. So check hydration first: urine output, moist mouth, and fluid intake.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m21c-006",
+  "set": {
+   "hl": [
+    "Ask them to report any new bruise",
+    "Never pull a client up by the arms"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21c-008",
+  "set": {
+   "hl": [
+    "Bruises in different stages",
+    "A mole that is new, changing",
+    "A sore that does not heal"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21c-035",
+  "set": {
+   "hl": [
+    "Bathe every other day in lukewarm water with a mild",
+    "Moisturize right after bathing",
+    "Keep nails short"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x2-035",
+  "set": {
+   "hl": [
+    "More skin per pound means faster loss",
+    "So check hydration first"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

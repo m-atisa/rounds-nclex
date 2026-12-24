@@ -1,0 +1,84 @@
+[
+ {
+  "id": "m5q-002",
+  "set": {
+   "guide": [
+    "urinary-physiology-alterations|Too much urine or too little?",
+    "urinary-physiology-alterations|Is the bladder emptying normally?"
+   ],
+   "hl": [
+    "Scant urine: less than 400",
+    "The kidneys are making almost nothing",
+    "voiding at night, often waking"
+   ]
+  },
+  "why": "Anuria row was not highlighted"
+ },
+ {
+  "id": "m5q-005",
+  "set": {
+   "guide": [
+    "urinary-physiology-alterations|What changes how a client voids?",
+    "urinary-physiology-alterations|Which risk factors can be changed?"
+   ],
+   "hl": [
+    "Anesthesia and pain drugs dull",
+    "Diuretics raise output",
+    "Anxiety, no privacy",
+    "diseases such as Parkinson"
+   ]
+  },
+  "why": "Anesthesia and diuretic rows were not highlighted"
+ },
+ {
+  "id": "m5q-007",
+  "set": {
+   "hl": [
+    "Family history of incontinence",
+    "diseases such as Parkinson",
+    "an enlarged prostate that squeezes the urethra",
+    "smaller bladder capacity"
+   ]
+  },
+  "why": "Prostate and capacity rows were not highlighted"
+ },
+ {
+  "id": "m5q-008",
+  "set": {
+   "hl": [
+    "control the concentration and makeup of the blood",
+    "get rid of extra fluid and electrolytes",
+    "nerves and muscles, including the heart, need",
+    "by keeping or releasing water and sodium"
+   ]
+  },
+  "why": "Nerve, muscle, and blood pressure lines were not highlighted"
+ },
+ {
+  "id": "m5-x1-016",
+  "set": {
+   "hl": [
+    "Obesity, which puts extra pressure",
+    "Medications taken for other conditions",
+    "Poor hygiene, which raises infection risk"
+   ]
+  },
+  "why": "Obesity row was not highlighted"
+ },
+ {
+  "id": "m5-x1-017",
+  "set": {
+   "guide": [
+    "urinary-physiology-alterations|How much urine is enough?",
+    "urinary-physiology-alterations|Worked case: low output the day after surgery"
+   ],
+   "hl": [
+    "Output below the expected amount for 2 hours or more",
+    "check the tubing for kinks first",
+    "Then assess fluid status and notify the provider",
+    "Assess fluid status: intake, weight"
+   ]
+  },
+  "why": "Assess and notify lines were not highlighted"
+ }
+]

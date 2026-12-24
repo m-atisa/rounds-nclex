@@ -1,0 +1,9 @@
+[
+ {"lesson":"m50/patient-safety-culture","find":"Beers Criteria drugs, such as benzodiazepines, in adults 65 and older","replace":"Beers Criteria drugs, such as benzodiazepines, zolpidem, and diphenhydramine, in adults 65 and older","why":"Sedative-hypnotics and sedating antihistamines were not named"},
+ {"lesson":"m50/patient-safety-culture","find":"Skipping scanning because it is slow; pre-pouring meds","replace":"Skipping scanning because it is slow; scanning a copied barcode; borrowing another client’s dose; pre-pouring meds","why":"Two common shortcuts were not listed"},
+ {"lesson":"m50/patient-safety-culture","find":"Illegible or miscopied orders","replace":"Illegible or miscopied orders; missed drug interactions","why":"Interaction alerts were not mentioned"},
+ {"id":"m50-pro-035","set":{"hl":["Write objective facts: what you saw, did, and who you told","File it as soon as the client is safe","Send it to risk management per policy"]},"why":"Facts and routing lines were not highlighted"},
+ {"id":"m50-pro-038","set":{"hl":["is an inadvertent slip: console the nurse and fix the system","Unintended slip, lapse, or mistake","Transposed pump digits while interrupted"]},"why":"The lapse line was not highlighted"},
+ {"id":"m50-pro-040","set":{"hl":["Wrong client, drug, or dose","LASA mix-ups","Wrong dose, interaction, allergy","missed drug interactions"]},"why":"The CPOE row was not highlighted"},
+ {"id":"m50-x1-086","set":{"hl":["Reviewing and trending incident reports","Root cause analysis after a sentinel event","Disclosure to the client and family per policy"]},"why":"The RCA row was not highlighted"}
+]

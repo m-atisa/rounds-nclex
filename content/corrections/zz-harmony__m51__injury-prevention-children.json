@@ -1,0 +1,136 @@
+[
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "The AAP advises against baby walkers.",
+  "replace": "The AAP advises against baby walkers. They let babies reach stairs and hot things fast. A stationary play center is safer.",
+  "why": "Adds why and what to use."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "Quarter grapes lengthwise.",
+  "replace": "Quarter grapes lengthwise. Cook hard vegetables until soft and cut them small.",
+  "why": "Adds a safe way to serve vegetables."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "never tell a caller you are alone.",
+  "replace": "never tell a caller you are alone. Say your parent cannot come to the phone.",
+  "why": "Adds what to say."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "Ask directly about suicide; the 988 Lifeline takes calls and texts.",
+  "replace": "Giving away belongings is a warning sign. Ask directly about suicide; the 988 Lifeline takes calls and texts.",
+  "why": "Moves a key warning sign into the lesson body."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "no alcohol or drugs, and few passengers.",
+  "replace": "no alcohol or drugs, and few passengers. Never ride with a driver who has been drinking or using drugs.",
+  "why": "Adds the passenger rule."
+ },
+ {
+  "lesson": "m51/injury-prevention-children",
+  "find": "have her lie tilted to the left, not flat on her back.",
+  "replace": "have her lie tilted to the left, not flat on her back. Dizzy with low blood pressure while flat? Turn her to the left first.",
+  "why": "Adds the sign and the first action."
+ },
+ {
+  "id": "m51-ipc-008",
+  "set": {
+   "hl": [
+    "labored breathing, wheezing, or grunting",
+    "no wet diaper for 8 hours",
+    "Skin color change, petechiae, or rash",
+    "Any trauma; high-pitched cry"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-009",
+  "set": {
+   "hl": [
+    "The AAP advises against baby walkers",
+    "They let babies reach stairs and hot things fast",
+    "A stationary play center is safer"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-018",
+  "set": {
+   "hl": [
+    "explore by touch and move fast",
+    "Raise crib rails fully every time you step away",
+    "Answer parents honestly, in plain words"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-019",
+  "set": {
+   "hl": [
+    "Quarter grapes lengthwise",
+    "Cook hard vegetables until soft and cut them small"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-025",
+  "set": {
+   "hl": [
+    "lock the door, open it to no one",
+    "Say your parent cannot come to the phone",
+    "Post emergency numbers and plan a check-in call"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-030",
+  "set": {
+   "hl": [
+    "Giving away belongings is a warning sign",
+    "Ask directly about suicide"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-033",
+  "set": {
+   "hl": [
+    "Teach safe driving: seat belts, no phone",
+    "Never ride with a driver who has been drinking"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-036",
+  "set": {
+   "hl": [
+    "Mother and baby wear matching ID bands",
+    "Never leave the baby alone in the room",
+    "Hand the baby only to staff",
+    "Move the baby in the crib, not carried in arms",
+    "Do not share personal details about yourself or the baby"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-ipc-038",
+  "set": {
+   "hl": [
+    "Turn her to the left first",
+    "tilted to the left, not flat on her back"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

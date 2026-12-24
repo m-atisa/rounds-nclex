@@ -1,0 +1,61 @@
+[
+ {
+  "lesson": "m29/self-nursing-care",
+  "find": "with morning hygiene while protecting privacy.",
+  "replace": "with morning hygiene while protecting privacy. Routine vital signs and reporting what the client says are fine too.",
+  "why": "Completes the list of tasks for AP."
+ },
+ {
+  "id": "m29-u6-037",
+  "set": {
+   "hl": [
+    "Say your role and when you will return, then come back on time",
+    "Explain each procedure before you start, and tell the client promptly"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-070",
+  "set": {
+   "hl": [
+    "Your course says to promote small, achievable goals and affirm strengths",
+    "Then praise the actual effort or skill"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-073",
+  "set": {
+   "hl": [
+    "Routine vital signs and reporting what the client says",
+    "with morning hygiene while protecting privacy",
+    "AP reports hopeless words"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-075",
+  "set": {
+   "hl": [
+    "Ask what the change means to the client",
+    "at the client’s pace with a changed body",
+    "Explore privacy needs, wanted support people"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-076",
+  "set": {
+   "hl": [
+    "help them rebuild roles they value",
+    "Role loss can be eased by finding tasks",
+    "Rehab and social work can help with equipment"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

@@ -142,7 +142,7 @@
      "body": "<p><b>Blood pressure</b> is the force of blood against the artery walls. The <b>systolic</b> is the peak while the ventricles eject. The <b>diastolic</b> is the lowest pressure while the heart fills. Record both in mm Hg.</p><p>Three things set BP: <b>cardiac output</b>, <b>peripheral resistance</b> (artery size, blood thickness, and stiffness), and <b>blood volume</b>, about 5 L in an adult. When any of them rises, BP rises. The Module 16 lesson <i>Blood Pressure: What It Means and How to Measure It</i> teaches regulation in depth. Here, focus on what changes a single reading.</p>",
      "bullets": [
       "<b>Age and sex:</b> BP rises with age. Men run higher until about menopause; then women’s BP rises.",
-      "<b>Family history, lifestyle, obesity:</b> salt, alcohol, smoking, and inactivity raise BP over time.",
+      "<b>Family history, lifestyle, obesity:</b> salt, alcohol, smoking, and inactivity raise BP over time. Healthy changes lower it, even when high BP runs in the family.",
       "<b>Exercise, stress, pain:</b> raise BP for a while. Note them with the reading.",
       "<b>Position and time of day:</b> BP may drop on standing. It is lowest in sleep and usually highest late in the day.",
       "<b>Medicines and diseases:</b> opioids and antihypertensives lower BP; decongestants and NSAIDs raise it. Bleeding and sepsis lower it.",
@@ -217,11 +217,9 @@
      "bullets": [
       "<b>Organ-damage cues:</b> severe headache, confusion, vision change, chest pain, shortness of breath, new weakness or trouble speaking, seizure, or low urine output.",
       "<b>Low-perfusion cues:</b> dizziness, new confusion, pale or cool skin, a fast weak pulse, and urine below 0.5 mL/kg/hr.",
-      [
-       "<b>Dizzy on standing:</b> help the client sit or lie down first. Then chart, report, and review medicines.",
-       "<b>To check for orthostatic hypotension:</b> measure after 5 minutes lying down. Help the client sit, then stand, and measure again each time. Recheck at 1 and 3 minutes of standing.",
-       "<b>Pressure falling too fast on IV medicine,</b> or the client turns drowsy: slow the infusion per protocol and call the provider now."
-      ]
+      "<b>Dizzy on standing:</b> help the client sit or lie down first. Then chart, report, and review medicines.",
+      "<b>To check for orthostatic hypotension:</b> measure after 5 minutes lying down. Help the client sit, then stand, and measure again each time. Recheck at 1 and 3 minutes of standing.",
+      "<b>Pressure falling too fast on IV medicine,</b> or the client turns drowsy: slow the infusion per protocol and call the provider now."
      ],
      "check": {
       "q": "A client’s BP is 188/118. He feels fine, has no symptoms, and missed two days of his pills. Emergency?",

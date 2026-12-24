@@ -418,7 +418,12 @@
     "Correct. Stacked layers create ridges and trap moisture against the skin."
    ],
    "rationale": "Some pressure-injury risk factors are about the client, but others are about how the client is handled and what he rests on. Poor lifting technique, hard support surfaces, incorrect positioning, and misuse of pressure-relieving devices all raise risk, and the nurse can change every one of them through teaching. The ring cushion is tempting to accept because it seems to lift the bony area off the seat, but it actually cuts off blood flow around it. Toileting and protein shakes are protective and should be reinforced.",
-   "takeaway": "Handling, surfaces, and device use are risk factors the nurse can fix through caregiver teaching."
+   "takeaway": "Handling, surfaces, and device use are risk factors the nurse can fix through caregiver teaching.",
+   "hlChecked": true,
+   "hl": [
+    "Examples are a doughnut cushion",
+    "poor lifting and transfer technique, wrong positioning, hard surfaces"
+   ]
   },
   {
    "id": "m21-x4-011",
@@ -449,7 +454,12 @@
    ],
    "rationale": "Friction is rubbing of the skin against a surface, and it removes the top layer of skin like sandpaper, leaving shallow raw areas. Restless movement against the sheets is a classic cause, so protectors for the heels and elbows and smooth linens address it. Shear is the tempting look-alike, but shear stretches and tears deep vessels when the body slides and the skin stays still, so the surface often looks intact at first. Matching the mechanism to the finding tells the nurse which intervention will actually help.",
    "takeaway": "Friction scrapes the surface; shear tears deep vessels; match the intervention to the force.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "the sheet scrapes the skin like sandpaper",
+    "Smooth linens and heel and elbow protectors"
+   ]
   },
   {
    "id": "m21-x4-012",
@@ -692,7 +702,13 @@
     "Correct. Sedation takes away the urge to move and the ability to respond to discomfort."
    ],
    "rationale": "Normally, discomfort from pressure makes a person shift position long before tissue is harmed. Sedation, decreased mental status, spinal cord injury, stroke, and neuropathy each break this protective loop, either by blocking the sensation or by blocking the response. Clients with these factors need scheduled repositioning and skin checks rather than waiting for complaints. The client with neuropathy is easy to miss because the change is limited to the feet, but the heels are a common pressure site.",
-   "takeaway": "Sedation, dementia, paralysis, and neuropathy all disable the \"feel it, move it\" protection against pressure injury."
+   "takeaway": "Sedation, dementia, paralysis, and neuropathy all disable the \"feel it, move it\" protection against pressure injury.",
+   "hlChecked": true,
+   "hl": [
+    "A client who cannot move cannot relieve pressure",
+    "a confused, sedated, or unconscious client",
+    "from paralysis, stroke, neuropathy, or aging"
+   ]
   },
   {
    "id": "m21-x4-019",
@@ -725,7 +741,11 @@
    ],
    "rationale": "Pain is a risk factor for pressure injury because it makes clients reluctant to move. The best solution addresses the cause: give the prescribed analgesic, then reposition when it has taken effect, explaining why turning matters. This respects the client's comfort and still protects the skin. Documenting the refusal is tempting because clients may decline care, but here the refusal comes from untreated pain, which the nurse can fix.",
    "takeaway": "When pain is causing immobility, treat the pain so repositioning can happen.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Pain makes clients avoid moving, so treat the pain"
+   ]
   },
   {
    "id": "m21-x4-020",
@@ -862,7 +882,11 @@
    ],
    "rationale": "Pale, soft, wrinkled skin after long contact with sweat or urine is maceration, the softening that makes skin break down easily. The first step is to remove the source by changing damp linens and the gown and gently patting the skin dry. A barrier product and more frequent linen checks can follow. A barrier cream is tempting because it protects against moisture, but it should go on clean, dry skin after the wet linens are gone.",
    "takeaway": "Macerated skin needs the moisture removed first: dry linens, dry gown, and gentle patting.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Change damp linens and gowns first, then pat dry"
+   ]
   },
   {
    "id": "m21-x4-023",
@@ -926,7 +950,11 @@
    ],
    "rationale": "Prolonged pressure leads to reduced blood flow, ischemia, necrosis, and finally an ulcer when the dead tissue breaks down. Damage that occurred during 12 hours on the floor may not show its full extent for several days, so a wound can open even though pressure has been relieved since admission. The nurse explains this honestly and continues to protect the area. The infection explanation is tempting because open wounds can become infected, but it does not describe how this wound formed.",
    "takeaway": "Tissue killed by earlier pressure can still break down into an ulcer days later, even with good care since.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "This can show up days later, even after the pressure is relieved"
+   ]
   },
   {
    "id": "m21-x4-025",
@@ -2314,7 +2342,14 @@
     "Correct. Firm or spongy tissue over a prominence signals damage beneath intact skin."
    ],
    "rationale": "In darkly pigmented skin, a Stage 1 pressure injury may appear as an area darker than the surrounding skin, sometimes purplish or bluish, and blanching is often hard or impossible to see. The nurse therefore relies on good lighting and on touch and comparison: temperature, firmness or bogginess, and pain compared with nearby skin. Relying on the blanch test is tempting because it is the standard test in lighter skin, but it can miss injuries in darker skin.",
-   "takeaway": "For Stage 1 in dark skin: bright light, then compare temperature, firmness, and pain with nearby skin."
+   "takeaway": "For Stage 1 in dark skin: bright light, then compare temperature, firmness, and pain with nearby skin.",
+   "hlChecked": true,
+   "hl": [
+    "Use good natural or bright light",
+    "Is it warmer or cooler",
+    "Is there swelling (edema) or hardness",
+    "Is it tender"
+   ]
   },
   {
    "id": "m21-x4-062",
@@ -2388,7 +2423,12 @@
     "Incorrect. A clear-fluid blister is a Stage 2 pressure injury."
    ],
    "rationale": "Two categories fall outside the four stages. If slough or eschar covers the wound base so the deepest tissue cannot be seen, the wound is documented as unstageable rather than given a guessed stage. An intact area of persistent deep red, maroon, or purple discoloration, or a blood-filled blister, is a deep tissue pressure injury, which reflects damage near the bone. The blood-filled blister is easy to mislabel as Stage 2, but Stage 2 blisters contain clear or straw-colored fluid. Both categories must be reported.",
-   "takeaway": "Covered base = unstageable; maroon/purple intact skin or blood-filled blister = deep tissue pressure injury."
+   "takeaway": "Covered base = unstageable; maroon/purple intact skin or blood-filled blister = deep tissue pressure injury.",
+   "hlChecked": true,
+   "hl": [
+    "slough or eschar covers the base so you cannot see the deepest tissue",
+    "intact skin with lasting deep red, maroon, or purple color"
+   ]
   },
   {
    "id": "m21-x4-064",
@@ -2898,9 +2938,10 @@
     "pressure-injuries-nursing-process|Infection, nutrition, and teaching"
    ],
    "hl": [
-    "Bigger or deeper; more undermining",
-    "More or purulent drainage, odor"
-   ]
+    "A bigger wound or a new odor needs a nurse to assess it that day",
+    "Bigger or deeper; more undermining"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21-x4-073",
@@ -3118,7 +3159,11 @@
    ],
    "rationale": "Wounds, exposure during care, and loss of control can lead to compromised dignity and situational low self-esteem. A therapeutic response names the feeling and then offers concrete ways to protect the client's dignity, such as draping and letting the client control pauses. Normalizing the feeling or pointing out wound progress is tempting because it sounds comforting, but it moves the focus away from what the client is feeling, and a chaplain referral hands off a concern the nurse can address right now.",
    "takeaway": "Acknowledge feelings about a wound, then protect dignity with privacy and client control.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Name the feeling first. Then plan with the client"
+   ]
   },
   {
    "id": "m21-x4-079",
@@ -3403,9 +3448,9 @@
     "pressure-injuries-nursing-process|Who does what on the team?"
    ],
    "hl": [
-    "Turn and reposition, bathe, give incontinence care, help with meals, report redness or changes",
-    "Assess, stage, plan care, write the teaching plan, evaluate"
-   ]
+    "give incontinence care with barrier cream, help with meals and record intake"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21-x4-086",
@@ -3444,7 +3489,13 @@
     "Incorrect. Purulent drainage suggests infection, not healing."
    ],
    "rationale": "Signs that a pressure injury is healing include smaller and shallower measurements, more red granulation tissue, and new pink tissue at the edges. Signs of deterioration include larger or deeper measurements, increasing undermining, new or increasing slough or eschar, more or purulent drainage, odor, and maceration of the surrounding skin. Maceration is tempting to read as harmless moisture, but it shows the periwound skin is breaking down.",
-   "takeaway": "Healing = smaller, more granulation, pink edges; deterioration = deeper, more undermining, purulent drainage, maceration."
+   "takeaway": "Healing = smaller, more granulation, pink edges; deterioration = deeper, more undermining, purulent drainage, maceration.",
+   "hlChecked": true,
+   "hl": [
+    "Length, width, or depth getting smaller",
+    "More beefy red granulation",
+    "New pink tissue at the edges"
+   ]
   },
   {
    "id": "m21-x4-087",
@@ -3668,8 +3719,12 @@
     "pressure-injuries-nursing-process|Is the plan working?"
    ],
    "hl": [
-    "Is the skin healing, with smaller, shallower wounds and new pink edges? Is pain controlled? Is turning actually happening?"
-   ]
+    "Is the skin healing, with smaller",
+    "Is pain controlled",
+    "Is turning actually happening",
+    "Is the client eating, taking supplements"
+   ],
+   "hlChecked": true
   }
  ]
 }

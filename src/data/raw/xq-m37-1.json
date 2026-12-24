@@ -353,7 +353,12 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "The LPN collects data under supervision",
+    "The RN is accountable for assessment, planning"
+   ]
   },
   {
    "id": "m37-x1-009",
@@ -391,7 +396,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "nurse-collaborator|North Carolina practice note",
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "A task must be on the aide’s list AND right for that client",
+    "Nurse Aide II registry: NCBON",
+    "the client is stable and predictable",
+    "what, when, and what to report"
+   ]
   },
   {
    "id": "m37-x1-010",
@@ -492,7 +508,16 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "nurse-collaborator|What does the profession expect of you?",
+    "nurse-collaborator|Worked case: a client who refuses rehab"
+   ],
+   "hl": [
+    "support active client involvement in health decisions",
+    "Ask for a team conference with"
+   ]
   },
   {
    "id": "m37-x1-013",
@@ -1774,7 +1799,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Give handoff at the bedside and verify",
+    "Ownership: assign responsibility",
+    "Safety issues: critical lab values"
+   ]
   },
   {
    "id": "m37-x1-044",
@@ -1871,7 +1902,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Interdisciplinary rounds where each role is clear",
+    "Interprofessional education and joint simulation",
+    "with a named owner for each task"
+   ]
   },
   {
    "id": "m37-x1-047",
@@ -2117,7 +2154,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "voice a safety concern at least twice",
+    "use CUS: “I am concerned",
+    "Notify the charge nurse or supervisor per",
+    "Monitor, hold the drug"
+   ]
   },
   {
    "id": "m37-x1-053",
@@ -2258,7 +2302,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Respect the diversity, values, and preferences",
+    "thanking people for good catches, and admitting limits"
+   ]
   },
   {
    "id": "m37-x1-057",
@@ -2351,7 +2400,12 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Anger is often fear in disguise",
+    "Involving them in decisions restores autonomy"
+   ]
   },
   {
    "id": "m37-x1-060",
@@ -2626,7 +2680,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Ensure safety and privacy",
+    "Let each person speak without interruption. Summarize",
+    "State the issue with facts, not personalities",
+    "Use “we” to find solutions"
+   ]
   },
   {
    "id": "m37-x1-068",
@@ -2815,7 +2876,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Targets stop asking questions, delay calling for help",
+    "Missing facts harm clients"
+   ]
   },
   {
    "id": "m37-x1-074",
@@ -2945,7 +3011,12 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If a client needs care, meet that need first",
+    "move the talk to a private place"
+   ]
   },
   {
    "id": "m37-x1-078",
@@ -3059,10 +3130,12 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "hl": [
-    "Anger is often fear in disguise.",
-    "The nurse listens, admits the delay, and checks the client.",
-    "“What would help him feel safer tonight? We could do hourly rounds.”"
-   ]
+    "You’re worried about your dad",
+    "step into the family room",
+    "admits the delay, and checks the client",
+    "We could do hourly rounds"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m37-x1-081",
@@ -3173,7 +3246,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "It is working when absences and lateness fall",
+    "The fix is to bring it into the open"
+   ]
   },
   {
    "id": "m37-x1-083",

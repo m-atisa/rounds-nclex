@@ -313,7 +313,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Refusing a feeding tube does not stop safe sips",
+    "A client with a DNR still gets full nursing care"
+   ]
   },
   {
    "id": "m49-ad-010",
@@ -344,7 +349,17 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "The named proxy decides. If none, follow the state’s surrogate order",
+    "appoints a trusted person",
+    "Then the proxy follows the living will"
+   ],
+   "guide": [
+    "advance-directives|Living will vs. power of attorney for health care",
+    "advance-directives|Common traps"
+   ]
   },
   {
    "id": "m49-ad-011",
@@ -642,7 +657,11 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Keep the original where emergency responders can see it"
+   ]
   },
   {
    "id": "m49-ad-018",
@@ -682,7 +701,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Stop the procedure or plan",
+    "Confirm the client understands what they are choosing",
+    "Notify the provider at once",
+    "Document the client’s words, the time, and who was told"
+   ]
   },
   {
    "id": "m49-ad-019",
@@ -928,7 +954,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Access medical records, once the nurse checks the signed document"
+   ]
   },
   {
    "id": "m49-ad-026",
@@ -1059,7 +1089,11 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Any adult can suddenly lose the ability to speak"
+   ]
   },
   {
    "id": "m49-ad-030",
@@ -1097,7 +1131,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "A client with a DNR still gets full nursing care",
+    "It tells staff not to start CPR if the heart or breathing stops"
+   ]
   },
   {
    "id": "m49-ad-031",
@@ -1201,7 +1240,11 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Advocate when care does not match the client’s known wishes"
+   ]
   },
   {
    "id": "m49-ad-032",
@@ -1526,7 +1569,19 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "A living will refusing CPR does not, by itself, stop the code team",
+    "A client with a DNR still gets full nursing care",
+    "Stop the procedure or plan if the client says",
+    "Advocate when care does not match the client’s known wishes"
+   ],
+   "guide": [
+    "advance-directives|Is a living will the same as a DNR?",
+    "advance-directives|Clients can change their minds",
+    "advance-directives|The nurse’s role with advance directives"
+   ]
   },
   {
    "id": "m49-ad-040",
@@ -1619,7 +1674,18 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "While the client can still make and voice a choice, you ask the client",
+    "Assess understanding of life-sustaining treatments",
+    "The provider must write the order, based on the client’s wishes"
+   ],
+   "guide": [
+    "advance-directives|The nurse’s role with advance directives",
+    "advance-directives|What is an advance directive?",
+    "advance-directives|Is a living will the same as a DNR?"
+   ]
   }
  ]
 }

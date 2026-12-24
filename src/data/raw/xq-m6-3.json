@@ -262,7 +262,11 @@
    "rationale": "Corticosteroids such as prednisone cause the body to retain sodium, and water follows sodium, so clients can gain fluid weight and develop edema. A daily weight taken at the same time, on the same scale, in the same clothing is the most sensitive way to catch that gain early. The statements about losing water or urinating more describe diuretics, a common mix-up. The statement dismissing ankle swelling is tempting because some people expect minor side effects, but new edema is a sign of retention that the provider needs to know about.",
    "takeaway": "Steroids retain sodium and water, so teach daily weights and reporting of sudden gain or swelling.",
    "hintContent": "Ask yourself whether corticosteroids make the body lose or keep sodium and water.",
-   "hintStrategy": "For understanding questions, pick the statement that matches the drug's effect and includes a safe self-monitoring action."
+   "hintStrategy": "For understanding questions, pick the statement that matches the drug's effect and includes a safe self-monitoring action.",
+   "hlChecked": true,
+   "hl": [
+    "Teach daily weights and to report a fast gain"
+   ]
   },
   {
    "id": "m6-x3-007",
@@ -723,14 +727,16 @@
    "hintStrategy": "In risk SATA items, label each option with the direction of the imbalance before deciding whether it fits the stem.",
    "guide": [
     "fe-risk-interventions|Who is at risk?",
-    "fe-risk-interventions|Why are infants and older adults at risk?",
-    "fe-risk-interventions|Which medications change fluid balance?"
+    "fe-risk-interventions|Why are infants and older adults at risk?"
    ],
    "hl": [
-    "High blood glucose pulls extra water out in the urine.",
-    "Poor intake, plus losses from vomiting or laxative misuse.",
-    "They may be dehydrated without feeling thirsty."
-   ]
+    "More water is lost through skin and lungs",
+    "High blood glucose pulls extra water",
+    "losses from vomiting or laxative misuse",
+    "higher risk for fluid loss",
+    "They have less thirst, less muscle"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m6-x3-020",

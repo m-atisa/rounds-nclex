@@ -963,10 +963,12 @@
     "care-models-access|What does a case manager do?"
    ],
    "hl": [
+    "Assess health, function, support, insurance",
     "Facilitate and coordinate services",
-    "Advocate for options and services, including appealing denials.",
+    "Advocate for options and services",
     "Evaluate outcomes such as readmissions"
-   ]
+   ],
+   "hlChecked": true
   },
   {
    "id": "m46-pro-020",
@@ -1621,7 +1623,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "remove urinary catheters and IVs as soon as they are not needed",
+    "Start discharge planning on admission",
+    "Use teach-back to prevent readmissions",
+    "Open supply kits only when needed"
+   ]
   },
   {
    "id": "m46-pro-038",

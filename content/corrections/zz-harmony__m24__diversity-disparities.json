@@ -1,0 +1,136 @@
+[
+ {
+  "lesson": "m24/diversity-disparities",
+  "find": "Men and women also have different health promotion needs.",
+  "replace": "Men and women also have different health promotion needs. A woman caring for family may skip her own screenings. Some women need a partner’s permission or a ride to get care.",
+  "why": "Concrete examples keyed by an item"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "find": "Can you keep insulin cool? Where will you get meals?",
+  "replace": "Can you keep insulin cool? Where will you get meals? Do you have a phone and a ride?",
+  "why": "Item keys phone and ride"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "find": "simple schedules, shelter and clinic lists, skin and foot checks",
+  "replace": "simple schedules, clinic lists, skin and foot checks. Before discharge, confirm a safe, warm place to sleep with social work",
+  "why": "Two items key shelter and social work"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "find": "It also shows up as calling new confusion",
+  "replace": "It also shows up as skipping teaching because an older adult “cannot learn,” or as calling new confusion",
+  "why": "Item keys this form of ageism"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "find": "and ask how they communicate and what help they want.",
+  "replace": "and ask how they communicate and what help they want. Use short, simple sentences. Ask the caregiver about usual behavior and signs of pain.",
+  "why": "Item keys both"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "append": {
+   "section": "Disability and age: depending on others",
+   "field": "bullets",
+   "value": "<b>Remove the barrier:</b> arrange a height-adjustable table, a wheelchair scale, and safe lift help so the client gets the full exam."
+  },
+  "why": "No line taught the action"
+ },
+ {
+  "lesson": "m24/diversity-disparities",
+  "find": "not by appearance or calmness.",
+  "replace": "not by appearance or calmness. Compare unit pain data by race and ethnicity to find gaps.",
+  "why": "Item keys data review"
+ },
+ {
+  "id": "m24-dd-003",
+  "set": {
+   "hl": [
+    "may skip her own screenings",
+    "permission or a ride to get care"
+   ]
+  },
+  "why": "Examples now taught"
+ },
+ {
+  "id": "m24-dd-009",
+  "set": {
+   "hl": [
+    "Use the name and pronouns the client gives you",
+    "Recognize same-sex partners as family",
+    "let clients choose their visitors",
+    "Screen in private for depression"
+   ]
+  },
+  "why": "Support-person lines were not highlighted"
+ },
+ {
+  "id": "m24-dd-012",
+  "set": {
+   "hl": [
+    "speaking to the daughter instead of the client",
+    "skipping teaching because an older adult",
+    "just old age"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m24-dd-014",
+  "set": {
+   "hl": [
+    "Remove the barrier: arrange",
+    "Think of an exam table they cannot climb onto"
+   ]
+  },
+  "why": "Action line added"
+ },
+ {
+  "id": "m24-dd-015",
+  "set": {
+   "hl": [
+    "Raise awareness of disparities",
+    "Increase the number of health care providers from",
+    "Increase the use of trained interpreters",
+    "cross-cultural education for all"
+   ]
+  },
+  "why": "Interpreter line was not highlighted"
+ },
+ {
+  "id": "m24-dd-027",
+  "set": {
+   "hl": [
+    "Best practice care",
+    "Respond to concerns and distress",
+    "Racial equity training",
+    "Expanded Medicaid coverage"
+   ]
+  },
+  "why": "Concerns row was not highlighted"
+ },
+ {
+  "id": "m24-dd-032",
+  "set": {
+   "hl": [
+    "Use short, simple sentences",
+    "Ask the caregiver about usual behavior",
+    "diagnostic overshadowing"
+   ]
+  },
+  "why": "Caregiver line added"
+ },
+ {
+  "id": "m24-dd-040",
+  "set": {
+   "hl": [
+    "Assess pain with a standard scale for every client",
+    "Compare unit pain data by race",
+    "Notice your own implicit bias"
+   ]
+  },
+  "why": "One line per answer"
+ }
+]

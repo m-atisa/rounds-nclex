@@ -1,0 +1,82 @@
+[
+ {
+  "lesson": "m13/mobility-foundations",
+  "find": "The RN still assesses, scores fall risk, plans, teaches, and evaluates.",
+  "replace": "The RN tells the aide what to report, such as dizziness or new weakness. The RN still assesses, scores fall risk, plans, teaches, and evaluates.",
+  "why": "Report criteria are part of delegation."
+ },
+ {
+  "lesson": "m13/mobility-foundations",
+  "find": "shuffling gait, confusion, and poor judgment raise risk. Check often.",
+  "replace": "shuffling gait, confusion, restlessness, and poor judgment raise risk. So do sedating medicines. Check often.",
+  "why": "Agitation and sedatives raise fall risk."
+ },
+ {
+  "id": "m13-mf-002",
+  "set": {
+   "hl": [
+    "A strain tears a muscle or tendon, as in the low back, hamstring, or rotator cuff",
+    "A rotator cuff tear limits lifting the arm"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-mf-011",
+  "set": {
+   "hl": [
+    "24-hour activity, job demands",
+    "help needed with chores, and barriers such as stairs"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-mf-013",
+  "set": {
+   "hl": [
+    "Expose only the joint you are examining",
+    "starting with the side that does not hurt",
+    "Work head to toe and proximal to distal",
+    "Assess the client standing, sitting, and lying down"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-mf-032",
+  "set": {
+   "hl": [
+    "ROM exercises as Nurse Aide I tasks",
+    "tells the aide what to report",
+    "stand on the weaker side, slightly behind",
+    "Stop at resistance or pain"
+   ],
+   "guide": [
+    "mobility-foundations|Safe patient handling and body mechanics",
+    "mobility-foundations|Physical exam: posture, inspection, and range of motion"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-mf-037",
+  "set": {
+   "hl": [
+    "confusion, restlessness, and poor judgment raise risk",
+    "So do sedating medicines"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-mf-040",
+  "set": {
+   "hl": [
+    "Above that, use equipment",
+    "bed at your waist height, wheels locked"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

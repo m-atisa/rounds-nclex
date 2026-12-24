@@ -159,7 +159,14 @@
    "rationale": "Care for an inflamed appendix combines resting the organ (NPO), pain control, and close watching for systemic spread. Heat is avoided because vasodilation increases blood flow and swelling at an already inflamed site, and laxatives raise pressure in the bowel; both can lead to perforation. Pain medication is given as prescribed rather than withheld.",
    "takeaway": "Suspected appendicitis: NPO, IV fluids, analgesia, monitor systemic signs; no heat, laxatives, or enemas.",
    "hintContent": "Connect what heat does to blood vessels at an inflamed site with the risk of rupture, and recall the current approach to analgesia before surgery.",
-   "hintStrategy": "For each option ask: does it rest and protect the inflamed organ, or does it add blood flow or pressure to it?"
+   "hintStrategy": "For each option ask: does it rest and protect the inflamed organ, or does it add blood flow or pressure to it?",
+   "hlChecked": true,
+   "hl": [
+    "keep the client NPO",
+    "Give IV fluids, pain medicine, and antiemetics",
+    "Watch for worsening systemic signs",
+    "no heat, no laxatives, no enemas"
+   ]
   },
   {
    "id": "m10d-005",
@@ -353,7 +360,14 @@
    "rationale": "Mast cells release histamine and other mediators that dilate and leak vessels (hives, laryngeal swelling) and act on smooth muscle (vomiting, wheezing). When two or more body systems are involved suddenly after a likely trigger, or any airway sign is present, it is anaphylaxis and epinephrine is given immediately. The student has skin, GI, and airway involvement; normal BP does not change that.",
    "takeaway": "Two or more systems after a trigger, or any airway sign, = anaphylaxis. Do not wait for low BP.",
    "hintContent": "Connect each mediator effect (vessel leak, smooth muscle contraction, itching) with the body system where you would see it.",
-   "hintStrategy": "Keep only current findings, then count how many body systems they involve."
+   "hintStrategy": "Keep only current findings, then count how many body systems they involve.",
+   "hlChecked": true,
+   "hl": [
+    "two or more body systems react suddenly",
+    "Hives, itching, flushing",
+    "Nausea, vomiting, diarrhea",
+    "hoarse voice; stridor; wheezing"
+   ]
   },
   {
    "id": "m10d-010",

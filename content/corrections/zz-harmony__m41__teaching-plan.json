@@ -1,0 +1,96 @@
+[
+ {
+  "lesson": "m41/teaching-plan",
+  "find": "desire to learn, personal demands, and responsibilities.",
+  "replace": "desire to learn, personal demands, and responsibilities, such as work hours that affect meals and medicines.",
+  "why": "Item keys fitting the plan to work"
+ },
+ {
+  "id": "m41-u6-008",
+  "set": {
+   "hl": [
+    "Frame it as a check on yourself",
+    "Ask for their own words",
+    "Reteach the gap with different words",
+    "Check again, and plan reinforcement"
+   ]
+  },
+  "why": "One step per answer"
+ },
+ {
+  "id": "m41-u6-028",
+  "set": {
+   "hl": [
+    "names an observable action and when you will check it",
+    "gives you nothing to check",
+    "name one barrier with a practical response"
+   ]
+  },
+  "why": "The rule was not highlighted"
+ },
+ {
+  "id": "m41-x1-028",
+  "set": {
+   "hl": [
+    "First find out why they are not following the plan",
+    "Cost or insurance problems",
+    "Side effects.",
+    "Limited support or trouble using supplies"
+   ]
+  },
+  "why": "Technique barrier was not highlighted"
+ },
+ {
+  "id": "m41-x1-042",
+  "set": {
+   "hl": [
+    "Record the learner, need, content, method",
+    "Say exactly what the client explained or demonstrated",
+    "Include follow-up practice"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m41-x1-043",
+  "set": {
+   "hl": [
+    "use a qualified interpreter",
+    "written materials in the client’s language",
+    "teach-back for everyone",
+    "such as work hours that affect meals"
+   ],
+   "guide": [
+    "teaching-plan|How do I handle literacy and language?",
+    "teaching-plan|What do I assess before teaching?"
+   ]
+  },
+  "why": "Work line added; unrelated line dropped"
+ },
+ {
+  "id": "m41-x1-044",
+  "set": {
+   "hl": [
+    "until performance is satisfactory",
+    "Watch the client perform with real",
+    "Use the exact device from home"
+   ]
+  },
+  "why": "Show what counts as evidence"
+ },
+ {
+  "id": "m41-x1-048",
+  "set": {
+   "hl": [
+    "Name the exact missing step",
+    "Check for contributors",
+    "Reteach just that part",
+    "show the whole sequence"
+   ],
+   "guide": [
+    "teaching-plan|Worked case: reteaching should change something"
+   ]
+  },
+  "why": "This part teaches all four steps"
+ }
+]

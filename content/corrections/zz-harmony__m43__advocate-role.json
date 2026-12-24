@@ -1,0 +1,193 @@
+[
+ {
+  "lesson": "m43/advocate-role",
+  "find": "Respect the client’s choice, and show no approval or disapproval.",
+  "replace": "Respect the client’s choice, and show no approval or disapproval. Then stay involved: ask what matters most to the client now.",
+  "why": "Adds how to stay engaged after the choice."
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "find": "At the system level, report patterns to public health.",
+  "replace": "At the system level, report patterns to public health. Report unsafe work conditions to occupational safety officials.",
+  "why": "Adds where workplace hazards are reported."
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "find": "Workplace exposures and extreme heat.",
+  "replace": "Workplace exposures, such as lead dust carried home on work clothes, and extreme heat.",
+  "why": "Adds take-home lead."
+ },
+ {
+  "lesson": "m43/advocate-role",
+  "append": {
+   "section": "Exemplar 43.A: Why does the environment matter?",
+   "field": "bullets",
+   "value": "<b>Headache, dizziness, and nausea that ease away from home?</b> Suspect carbon monoxide. Ask about fuel-burning heat, a detector, and whether other people or pets feel sick."
+  },
+  "why": "Adds the carbon monoxide pattern and what to ask."
+ },
+ {
+  "id": "m43-pro-001",
+  "set": {
+   "hl": [
+    "Respect the client’s choice, and show no approval or disapproval",
+    "Then stay involved: ask what matters most"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-pro-007",
+  "set": {
+   "hl": [
+    "At the system level, report patterns to public health",
+    "Push for lead pipe replacement"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-pro-008",
+  "set": {
+   "hl": [
+    "Ask about fuel-burning heat, a detector, and whether other people or pets feel sick"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-pro-011",
+  "set": {
+   "hl": [
+    "When a request cannot be met, explain why in plain language",
+    "show no approval or disapproval",
+    "It often starts with a bedside pattern"
+   ],
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|What are the three jobs of an advocate?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-pro-014",
+  "set": {
+   "hl": [
+    "Speak in public or write for newspapers",
+    "Work through groups like the ANA",
+    "Lobby lawmakers or run for political office"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-005",
+  "set": {
+   "hl": [
+    "When a client refuses, first ask what they understand",
+    "Explore beliefs first"
+   ],
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Who makes the decision in other cultures?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-010",
+  "set": {
+   "hl": [
+    "Lead in old paint or pipes",
+    "lead dust carried home on work clothes",
+    "like carbon monoxide detectors"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-013",
+  "set": {
+   "hl": [
+    "At the system level, report patterns to public health",
+    "clean air rules",
+    "Speak in public or write for newspapers",
+    "Work through groups like the ANA"
+   ],
+   "guide": [
+    "advocate-role|Exemplar 43.A: Why does the environment matter?",
+    "advocate-role|What are the three jobs of an advocate?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-018",
+  "set": {
+   "hl": [
+    "At the system level, report patterns to public health",
+    "Teaching one family cannot fix"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-021",
+  "set": {
+   "hl": [
+    "Report unsafe work conditions to occupational safety officials"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-025",
+  "set": {
+   "hl": [
+    "Explore beliefs first",
+    "Teach in plain, culturally tailored language",
+    "Lower travel and cost barriers to care"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-026",
+  "set": {
+   "hl": [
+    "You watch care for safety and quality",
+    "You speak up if a treatment goes against",
+    "Tell the team those wishes, especially during anesthesia"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-027",
+  "set": {
+   "hl": [
+    "Mediate further discussion between the client and provider",
+    "show no approval or disapproval",
+    "Then stay involved: ask what matters most"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m43-x1-028",
+  "set": {
+   "hl": [
+    "coercion (pressuring the client until they agree)",
+    "You speak up if a treatment goes against",
+    "Never assume the family speaks for the client"
+   ],
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Speaking for a client who cannot decide",
+    "advocate-role|Who makes the decision in other cultures?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "m15-043",
+  "set": {
+   "hl": [
+    "Rising CO₂, a quieter chest, and falling SpO₂ on high oxygen",
+    "a quieter chest, cyanosis on high oxygen",
+    "Read the ABG: low pH and high CO₂"
+   ]
+  },
+  "why": "Cyanosis on high oxygen was not highlighted"
+ },
+ {
+  "id": "m15d-001",
+  "set": {
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?"
+   ],
+   "hl": [
+    "Worsening: speaking only a few words",
+    "neck muscle use, retractions"
+   ]
+  },
+  "why": "Restlessness and neck muscle use are taught in the attack part"
+ },
+ {
+  "id": "m15d-003",
+  "set": {
+   "hl": [
+    "in a client breathing 30 times a minute",
+    "Early, fast breathing blows off CO₂"
+   ]
+  },
+  "why": "The line on rising CO₂ in a fast-breathing client was not highlighted"
+ },
+ {
+  "id": "m15d-004",
+  "set": {
+   "hl": [
+    "Position the client upright",
+    "Apply oxygen and adjust it",
+    "Give the SABA",
+    "Escalate if the client is tiring",
+    "Never sedate"
+   ]
+  },
+  "why": "Each step needs its line"
+ },
+ {
+  "id": "m15d-008",
+  "set": {
+   "hl": [
+    "adjusted to a prescribed target of",
+    "Care: albuterol and ipratropium",
+    "Trend his alertness and repeat ABGs"
+   ]
+  },
+  "why": "Bronchodilator and monitoring lines were not highlighted"
+ },
+ {
+  "id": "m15d-037",
+  "set": {
+   "hl": [
+    "swallow screen before anything by mouth",
+    "head of bed at 30° or higher",
+    "Sit upright with the chin tucked"
+   ]
+  },
+  "why": "Swallow screen and head-of-bed lines were not highlighted"
+ },
+ {
+  "id": "m15-x3-027",
+  "set": {
+   "hl": [
+    "Findings are localized",
+    "SpO₂ falls and WBC rises"
+   ]
+  },
+  "why": "WBC line was not highlighted"
+ },
+ {
+  "id": "m15-x3-028",
+  "set": {
+   "hl": [
+    "Care: albuterol and ipratropium",
+    "Home: use prescribed oxygen only",
+    "more or green or yellow sputum"
+   ]
+  },
+  "why": "Paced activity line was not highlighted"
+ },
+ {
+  "id": "m15-x3-029",
+  "set": {
+   "hl": [
+    "finish every antibiotic dose",
+    "no lying flat after meals"
+   ]
+  },
+  "why": "Staying upright after meals was not highlighted"
+ }
+]

@@ -506,7 +506,16 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "prioritizing-care|Weighing ethics, safety, and resources",
+    "prioritizing-care|Seven pitfalls of prioritization"
+   ],
+   "hl": [
+    "What should differ is the urgency of their needs",
+    "Reassess on a schedule"
+   ]
   },
   {
    "id": "m36-pc-016",
@@ -576,7 +585,19 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "hint": "Find the options that save time by creating a new risk."
+   "hint": "Find the options that save time by creating a new risk.",
+   "hlChecked": true,
+   "guide": [
+    "prioritizing-care|Weighing ethics, safety, and resources",
+    "prioritizing-care|Start of shift: assess before you rank",
+    "prioritizing-care|Seven pitfalls of prioritization"
+   ],
+   "hl": [
+    "group tasks can help",
+    "Always make the nurse manager aware",
+    "Make a quick safety round of every client",
+    "Delegate within scope; the RN stays accountable"
+   ]
   },
   {
    "id": "m36-pc-018",
@@ -645,7 +666,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Aim for a win-win",
+    "do not assume based on a client’s background",
+    "Share your schedule so clients can plan"
+   ]
   },
   {
    "id": "m36-pc-020",
@@ -808,7 +835,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Giving tasks to LPNs and UAP saves time",
+    "The task must be within the worker’s scope",
+    "You must check the task when it is done"
+   ]
   },
   {
    "id": "m36-pc-025",
@@ -935,7 +968,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Do your own quick round first",
+    "Verify report findings yourself",
+    "Delegate within scope; the RN stays accountable"
+   ]
   },
   {
    "id": "m36-pc-029",
@@ -1000,7 +1039,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "guide": [
+    "prioritizing-care|Seven pitfalls of prioritization",
+    "prioritizing-care|Change, pop-ups, self-care, and delegation"
+   ],
+   "hl": [
+    "about 15 to 30 minutes after an IV opioid",
+    "The sooner you catch a change"
+   ]
   },
   {
    "id": "m36-pc-031",
@@ -1313,7 +1361,20 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "prioritizing-care|Change, pop-ups, self-care, and delegation",
+    "prioritizing-care|Must do, should do, nice to do",
+    "prioritizing-care|Seven pitfalls of prioritization"
+   ],
+   "hl": [
+    "The sooner you catch a change",
+    "You must check the task when it is done",
+    "Short breaks are a priority, not a reward",
+    "give real deadlines such as time-critical medicines",
+    "Reassess on a schedule"
+   ]
   },
   {
    "id": "m36-pc-040",
@@ -1349,7 +1410,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "It rises when the client’s condition changes",
+    "A nonacute client can become critical in an hour",
+    "With new thirst, vomiting, drowsiness"
+   ]
   },
   {
    "id": "m36-pc-041",

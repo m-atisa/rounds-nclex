@@ -1365,7 +1365,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Did the client meet the expected outcome",
+    "collect new data and compare them",
+    "Then decide what to do next"
+   ]
   },
   {
    "id": "m36-cj-040",

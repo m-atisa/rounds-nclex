@@ -109,7 +109,7 @@
       "<b>Stress, anxiety, and pain:</b> “fight or flight” speeds the heart and tightens vessels.",
       "<b>Race, sex, activity, and weight.</b>",
       "<b>Time of day:</b> usually lowest early in the morning.",
-      "<b>Medicines:</b> antihypertensives, diuretics, and some analgesics lower it.",
+      "<b>Medicines:</b> antihypertensives, diuretics, and some analgesics lower it. Ask older adults which blood pressure medicines they take.",
       "<b>Smoking and caffeine:</b> tighten vessels for a short time."
      ],
      "check": {
@@ -187,7 +187,10 @@
       "Place the stethoscope over the brachial artery. Pump to 30 mm Hg above your estimate.",
       "Deflate at 2–3 mm Hg per second. First sound = systolic. Silence = diastolic (adults). Note any gap."
      ],
-     "example": "A 78-year-old with long-standing high BP has a palpated estimate of 186. You pump to 216. Tapping starts at 184, vanishes at 166, returns at 148, and stops at 86. The BP is <b>184/86</b>, with a gap from 166 to 148 charted. The first sound is the systolic, not the sound after the gap."
+     "example": "A 78-year-old with long-standing high BP has a palpated estimate of 186. You pump to 216. Tapping starts at 184, vanishes at 166, returns at 148, and stops at 86. The BP is <b>184/86</b>, with a gap from 166 to 148 charted. The first sound is the systolic, not the sound after the gap.",
+     "bullets": [
+      "<b>At home:</b> clients use the same position, stay silent, and write down every reading, high or low, so the provider sees the true pattern."
+     ]
     },
     {
      "heading": "Which errors push the number up or down?",
@@ -243,7 +246,7 @@
        ],
        [
         "Haste or subconscious bias",
-        "Nurse records the expected value, not the real one"
+        "Nurse records the expected value, not the real one. If readings are all identical, watch the technique and compare with your own reading first."
        ]
       ]
      },
@@ -616,7 +619,7 @@
      "heading": "What do you feel, tap, and hear?",
      "keyIdea": "A slight apical vibration and S1 equal to S2 at Erb's point are normal; a carotid bruit is not.",
      "source": "Perfusion slides 5, 26–27; carotid bruit added for the NCLEX",
-     "body": "<p><b>Palpation.</b> Put your palm on the precordium. A slight vibration at the apex is normal. Feel the carotid pulses <b>one side at a time</b>. Pressing both can cut blood flow to the brain and slow the heart. They should feel equal.</p><p><b>Percussion.</b> The heart is solid, so tapping over it sounds dull. Normal dullness ends at the midclavicular line, 5th ICS. Dullness beyond that suggests an enlarged heart.</p><p><b>Auscultation.</b> Listen at all five areas. Expect clear S1 (“lub,” AV valves closing) and S2 (“dub,” semilunar valves closing). At Erb's point they are about equally loud. No murmurs (extra whooshing).</p><p>Then listen over each carotid with the bell. A low-pitched blowing sound is a <b>bruit</b>. It means rough flow through a narrowed artery, less blood to the brain, and higher stroke risk.</p>",
+     "body": "<p><b>Palpation.</b> Put your palm on the precordium. A slight vibration at the apex is normal. Feel the carotid pulses <b>one side at a time</b>. Pressing both can cut blood flow to the brain and slow the heart. If both are pressed, release at once, then reassess. They should feel equal.</p><p><b>Percussion.</b> The heart is solid, so tapping over it sounds dull. Normal dullness ends at the midclavicular line, 5th ICS. Dullness beyond that suggests an enlarged heart.</p><p><b>Auscultation.</b> Listen at all five areas. Expect clear S1 (“lub,” AV valves closing) and S2 (“dub,” semilunar valves closing). At Erb's point they are about equally loud. No murmurs (extra whooshing).</p><p>Then listen over each carotid with the bell. A low-pitched blowing sound is a <b>bruit</b>. It means rough flow through a narrowed artery, less blood to the brain, and higher stroke risk.</p>",
      "table": {
       "caption": "Where to listen",
       "headers": [
@@ -1222,7 +1225,7 @@
      "heading": "What are pulmonary edema and hypertensive emergency?",
      "keyIdea": "Pink frothy sputum means fluid in the air sacs; organ damage, not the BP number, defines a hypertensive emergency.",
      "source": "Added for the NCLEX — not in course materials (supports Case Study Part 3, Perfusion slide 43)",
-     "body": "<p><b>Acute pulmonary edema</b> happens when pressure in the left heart gets so high that fluid is forced into the lung's air sacs. Fluid overload, worsening heart failure, or very high BP can cause it. The key sign is <b>pink, frothy sputum</b> with crackles everywhere. The client is severely short of breath, anxious, and sweaty, and SpO₂ falls. Sit the client up with legs down and give oxygen. Suction, give diuretics as prescribed, and prepare for a ventilator.</p><p><b>Severe hypertension</b> is BP above about 180/120. It becomes a <b>hypertensive emergency</b> when there is acute organ damage.</p>",
+     "body": "<p><b>Acute pulmonary edema</b> happens when pressure in the left heart gets so high that fluid is forced into the lung's air sacs. Fluid overload, worsening heart failure, or very high BP can cause it. The key sign is <b>pink, frothy sputum</b> with crackles everywhere. The client is severely short of breath, anxious, and sweaty, and SpO₂ falls. Sit the client up with legs down and give oxygen. Suction, give diuretics as prescribed, and prepare for a ventilator.</p><p><b>Severe hypertension</b> is BP above about 180/120. It becomes a <b>hypertensive emergency</b> when there is acute organ damage. A rising troponin points to heart damage, and a rising creatinine points to kidney damage.</p>",
      "table": {
       "caption": "Organ damage that defines a hypertensive emergency",
       "headers": [
@@ -1661,7 +1664,7 @@
      "heading": "Monitoring, devices, and delegation",
      "keyIdea": "Track I&O and weights, check compression devices, and delegate only routine tasks on stable clients.",
      "source": "Perfusion slide 34; delegation added for the NCLEX",
-     "body": "<p><b>Intake and output.</b> Track what goes in and comes out. Falling urine output can be an early sign of poor kidney perfusion. More urine after a diuretic is expected.</p><p><b>Daily weights</b> best show fluid gain or loss. Same scale, same time (before breakfast), similar clothing. The nurse also watches cardiac monitors and pressure support devices for trends.</p><p><b>Compression devices.</b> Check the size and apply them smooth, with no wrinkles or rolled tops. Check skin, color, warmth, and pulses. If a device is hurting circulation, remove or loosen it first, then reassess.</p><p><b>Delegation.</b> A UAP can do routine tasks for stable clients: vital signs, weights, I&O. The nurse keeps judgment: new symptoms, evaluation, and teaching.</p>",
+     "body": "<p><b>Intake and output.</b> Track what goes in and comes out. Falling urine output can be an early sign of poor kidney perfusion. More urine after a diuretic is expected.</p><p><b>Daily weights</b> best show fluid gain or loss. Same scale, same time (before breakfast), similar clothing. The nurse also watches cardiac monitors and pressure support devices for trends.</p><p><b>Compression devices.</b> Check the size and apply them smooth, with no wrinkles or rolled tops. Check skin, color, warmth, and pulses. If a device is hurting circulation, remove or loosen it first, then reassess.</p><p><b>Delegation.</b> A UAP can do routine tasks for stable clients: vital signs, weights, I&O, and help with walking. The nurse keeps judgment: new symptoms, evaluation, and teaching.</p>",
      "example": "Which tasks go to the UAP? The daily weight of a stable heart failure client: yes. Checking the toes of a client with new numbness in one foot: no, that is a new symptom. Deciding if leg pain improved after a PRN analgesic: no, that is evaluation. Teaching home BP monitoring: no, that is teaching.",
      "bullets": [
       "<b>Report urine under 30 mL/hr.</b> It can mean the kidneys are not getting enough blood.",
@@ -2024,7 +2027,7 @@
        [
         "Vessels",
         "Less elastic; thickened inner and middle layers; rough lining; fat and calcium deposits",
-        "Higher BP, sometimes isolated systolic hypertension"
+        "Higher BP, sometimes isolated systolic hypertension (only the top number is high, so pulse pressure is wide)"
        ],
        [
         "Lungs",

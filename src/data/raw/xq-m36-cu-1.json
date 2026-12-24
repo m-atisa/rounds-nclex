@@ -173,7 +173,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "A low SpO2, fast breathing, and use of neck muscles",
+    "Getting oxygen into the blood"
+   ]
   },
   {
    "id": "m36-ad-006",
@@ -848,7 +853,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "never assume impairment, never rush",
+    "Give time, face the client, and make sure glasses",
+    "New confusion is a red flag",
+    "The client is the primary source whenever able"
+   ],
+   "guide": [
+    "np-assessment-diagnosis|Assessment across the lifespan",
+    "np-assessment-diagnosis|Subjective and objective data and their sources"
+   ]
   },
   {
    "id": "m36-ad-026",
@@ -881,7 +897,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Ask what is usual for this child and what has changed",
+    "Objective data come from your exam",
+    "Parents or guardians are the major source"
+   ]
   },
   {
    "id": "m36-ad-027",
@@ -1094,7 +1116,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Check each finding against normal ranges",
+    "Group related cues to see what is happening",
+    "Ask what is missing or does not fit"
+   ]
   },
   {
    "id": "m36-ad-033",
@@ -1457,7 +1485,12 @@
    "focus": "Pathophysiology",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "it changes as the client improves or declines",
+    "A disease process; fairly uniform across clients"
+   ]
   }
  ]
 }

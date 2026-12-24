@@ -1,0 +1,40 @@
+[
+ {
+  "id": "m21c-017",
+  "set": {
+   "hl": [
+    "Ask: When did it start",
+    "Look: lesion type, size in mm or cm",
+    "Feel: temperature, tenderness"
+   ]
+  },
+  "why": "Size and pattern step was not highlighted"
+ },
+ {
+  "id": "m21-x1-034",
+  "set": {
+   "hl": [
+    "A mole that changes, itches, crusts, or bleeds needs a check",
+    "Evolving: any change in size",
+    "Can spread early to lymph nodes"
+   ],
+   "guide": [
+    "skin-cancer-sun-protection|How do you spot melanoma early?"
+   ]
+  },
+  "why": "Open the warning-sign part"
+ },
+ {
+  "id": "m21-x1-056",
+  "set": {
+   "hl": [
+    "helps clients learn what their normal skin looks like",
+    "use good light, a full-length mirror",
+    "Check sun-exposed areas: face",
+    "Check the trunk, chest, and back",
+    "Check the feet: soles"
+   ]
+  },
+  "why": "Know-your-normal line was not highlighted"
+ }
+]

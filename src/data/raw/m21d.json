@@ -109,13 +109,14 @@
    "rationale": "The wound has pus and dead tissue (a dirty/infected wound), and the surrounding findings show the infection is spreading: redness extending up the calf, chills, fever, tachycardia, a soft BP, and a high WBC. High glucose and low albumin will also slow healing. Normal SpO₂ and platelets need no action.",
    "takeaway": "Spreading redness, fever, ↑ HR, ↑ WBC, and ↑ glucose around a dirty wound all need follow-up.",
    "guide": [
-    "wound-types-classification|How do you check a treated wound?",
+    "diagnostics-labs-nutrition|How do you prevent wound infection?",
     "diagnostics-labs-nutrition|Which labs predict wound healing?"
    ],
    "hl": [
-    "spreading redness, warmth, swelling, pus, odor, dead tissue, and fever.",
-    "high blood glucose matters too."
-   ]
+    "Infection is spreading when",
+    "high blood glucose matters too"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21d-002",
@@ -501,7 +502,14 @@
     "Correct. A non-healing scaly, crusted sore on sun-exposed skin suggests squamous cell carcinoma."
    ],
    "rationale": "Years of unprotected UV exposure in a fair-skinned client raise the risk of all three skin cancers. A biopsy distinguishes benign from cancerous tissue and is indicated for a pearly bleeding papule (basal cell), a lesion meeting ABCDE criteria (melanoma), and scaly, crusted, bleeding, or non-healing lesions (squamous cell). Stable freckles and unchanged age spots are usually benign.",
-   "takeaway": "Pearly, ABCDE, scaly-crusted, or non-healing → biopsy."
+   "takeaway": "Pearly, ABCDE, scaly-crusted, or non-healing → biopsy.",
+   "hlChecked": true,
+   "hl": [
+    "Pearly or waxy bump",
+    "Rough, scaly, crusted bump",
+    "A mole or dark spot that is uneven",
+    "sores that don't heal"
+   ]
   },
   {
    "id": "m21d-008",
@@ -676,7 +684,13 @@
     "Incorrect. Diabetes affects skin healing and infection risk but is not a melanoma risk factor."
    ],
    "rationale": "Melanoma risk rises with UV damage (blistering sunburns, tanning beds), many moles, and family history. These clients need monthly self-exams, yearly professional skin exams, and strict sun protection.",
-   "takeaway": "Sunburns, tanning beds, many moles, and family history raise melanoma risk."
+   "takeaway": "Sunburns, tanning beds, many moles, and family history raise melanoma risk.",
+   "hlChecked": true,
+   "hl": [
+    "blistering sunburns as a teen",
+    "Which findings raise melanoma risk",
+    "a parent with melanoma raises"
+   ]
   },
   {
    "id": "m21d-013",
@@ -710,7 +724,12 @@
    ],
    "rationale": "Persistent bleeding despite pressure is an actual complication, so this client is called first. Biopsy teaching includes pressing firmly and reporting bleeding that will not stop. A blister is expected after wart freezing, and burning pain is expected with shingles. New joint pain with psoriasis needs a prompt visit because it may be psoriatic arthritis, but it is not an emergency.",
    "takeaway": "Uncontrolled bleeding after a procedure comes before expected drug effects or refills.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If blood soaks the bandage",
+    "Bleeding that won't stop after a biopsy"
+   ]
   },
   {
    "id": "m21d-014",
@@ -972,7 +991,17 @@
     "Incorrect. Moderate pain is expected and managed routinely."
    ],
    "rationale": "Closed wounds can hide bleeding. A prolonged clotting time (high INR from an anticoagulant) increases the risk of excessive bleeding, so a tense, enlarging contusion plus signs of shock (tachycardia, cool clammy skin, low BP, restlessness) need immediate action.",
-   "takeaway": "Anticoagulant + enlarging contusion + shock signs = hidden bleeding."
+   "takeaway": "Anticoagulant + enlarging contusion + shock signs = hidden bleeding.",
+   "hlChecked": true,
+   "hl": [
+    "Fast pulse, cool clammy skin, low blood pressure, and restlessness after a wound",
+    "A bruise that becomes tense, hard, and keeps growing",
+    "most likely in a client who takes a"
+   ],
+   "guide": [
+    "wound-types-classification|How do you recognize shock?",
+    "wound-types-classification|Open or closed?"
+   ]
   },
   {
    "id": "m21d-021",

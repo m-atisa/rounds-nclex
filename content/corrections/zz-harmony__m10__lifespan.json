@@ -1,0 +1,6 @@
+[
+ {"id":"m10-x3-050","set":{"hl":["Check mental status","Count wet diapers","Check capillary refill","Children keep BP normal until they are close to collapse"]},"why":"Mental status line was not highlighted"},
+ {"id":"m10-x3-052","set":{"hl":["report new confusion, falls, weakness, or poor appetite right away","Instead, early signs are often subtle"]},"why":"The line on what the UAP reports was not highlighted"},
+ {"id":"m10-x3-054","set":{"hl":["use weight-based acetaminophen, small frequent fluids, and output tracking","Calculate every drug dose by weight in kilograms"]},"why":"The line on small frequent fluids was not highlighted"},
+ {"id":"m10-x3-055","set":{"hl":["Drooling, a muffled voice, or stridor = airway threat","a hoarse cry or stridor is an emergency","gives epinephrine now"]},"why":"Drooling and stridor line was not highlighted"}
+]

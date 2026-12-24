@@ -1,0 +1,87 @@
+[
+ {
+  "lesson": "m45/research-methods",
+  "find": "Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
+  "replace": "Stop the research-only step, even if a parent or daughter signed. Ask what is bothering them. Then notify the research team and document their words.",
+  "why": "Adds exploring and documenting the refusal."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "find": "like a new pregnancy, hold the study dose",
+  "replace": "like a new pregnancy, an interacting drug, or bleeding, hold the study dose",
+  "why": "Adds two more common exclusion conditions."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "find": "Use only the information needed, and store it securely.",
+  "replace": "Use only the information needed. Use code numbers instead of names, and lock data away.",
+  "why": "Makes the privacy steps concrete."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "find": "Children (need parent permission plus the child’s assent when able)",
+  "replace": "Children (need parent permission plus the child’s assent when able). Explain the study in words the child knows.",
+  "why": "Adds the age-appropriate explanation."
+ },
+ {
+  "lesson": "m45/research-methods",
+  "find": "reviews research protocols before and during a study",
+  "replace": "reviews research protocols, including the consent form, before and during a study",
+  "why": "Adds consent form review."
+ },
+ {
+  "id": "m45-pro-029",
+  "set": {
+   "hl": [
+    "Stop the research-only step",
+    "Ask what is bothering them",
+    "Then notify the research team and document their words"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-055",
+  "set": {
+   "hl": [
+    "an interacting drug, or bleeding, hold the study dose"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-057",
+  "set": {
+   "hl": [
+    "Use only the information needed",
+    "Use code numbers instead of names, and lock data away"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-059",
+  "set": {
+   "hl": [
+    "Children (need parent permission plus the child’s assent when able)",
+    "Explain the study in words the child knows",
+    "No study with human participants should start without IRB approval"
+   ],
+   "guide": [
+    "research-methods|Who can be in a study?",
+    "research-methods|Research consent: what does the nurse do?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-060",
+  "set": {
+   "hl": [
+    "A participant may ask questions or withdraw at any time",
+    "There is no penalty, and usual care continues"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

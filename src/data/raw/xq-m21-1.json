@@ -176,7 +176,13 @@
    ],
    "rationale": "Groups at highest risk for impaired tissue integrity include older adults, clients with limited mobility, clients with chronic illness such as diabetes, clients with trauma, and clients with invasive procedures or devices. The more risk factors a client has, the higher the risk. The client with diabetes on bed rest with a urinary catheter combines chronic illness, immobility, and invasive devices. The 78-year-old is tempting because age is a well-known risk, but a single factor in a mobile, healthy client is less concerning than several factors stacked together.",
    "takeaway": "Count risk factors: chronic illness + immobility + invasive devices outweighs age alone.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Risks add up",
+    "Clients with chronic illness, such as diabetes",
+    "Invasive procedures: surgery"
+   ]
   },
   {
    "id": "m21-x1-005",
@@ -802,7 +808,16 @@
     "Incorrect. Deciding on treatment requires assessment, which the nurse, not the AP, must do."
    ],
    "rationale": "Long-term steroids thin the dermis and weaken collagen, so the skin tears and bruises with minimal force. Safe handling means lifting instead of dragging, padding hard surfaces, patting instead of rubbing, and avoiding adhesive tape. The AP can carry out these routine protective measures and report new findings, but assessing and deciding how to treat a new injury belongs to the nurse. The tape instruction is tempting because keeping dressings secure seems important, but adhesive removal is a common cause of skin tears in fragile skin.",
-   "takeaway": "Steroid-thinned skin: lift, pad, pat, avoid tape, and have the AP report (not assess) new injuries."
+   "takeaway": "Steroid-thinned skin: lift, pad, pat, avoid tape, and have the AP report (not assess) new injuries.",
+   "hlChecked": true,
+   "hl": [
+    "Lift, don't drag",
+    "Pad bed rails",
+    "Ask them to report any new bruise"
+   ],
+   "guide": [
+    "lifespan-skin|How do you protect fragile older skin?"
+   ]
   },
   {
    "id": "m21-x1-023",
@@ -879,7 +894,14 @@
     "Correct. A spill on skin without sensation could cause a serious burn that the client would not feel."
    ],
    "rationale": "Nerve endings in the dermis warn of pressure, heat, and pain. When sensation is lost, every protective behavior that depends on feeling must be replaced with seeing, measuring, or scheduling: daily mirror checks, thermometer or forearm checks of water, scheduled weight shifts, and keeping heat sources off numb skin. Any instruction that relies on the client feeling a problem is wrong. The laptop option is tempting because clothing seems protective, but prolonged heat through fabric can still burn skin the client cannot feel.",
-   "takeaway": "When sensation is gone, replace feeling with looking, measuring, and scheduled movement."
+   "takeaway": "When sensation is gone, replace feeling with looking, measuring, and scheduled movement.",
+   "hlChecked": true,
+   "hl": [
+    "When feeling is lost, the client must replace feeling",
+    "That means daily skin checks",
+    "Shift weight on a schedule",
+    "Keep hot drinks and warm devices"
+   ]
   },
   {
    "id": "m21-x1-025",
@@ -916,7 +938,12 @@
     "Incorrect. Damaged skin cannot make vitamin D normally, and sun on open areas causes further injury."
    ],
    "rationale": "Intact skin protects against infection, keeps fluids in, and holds in body heat. When the epidermis and dermis are lost over a large area, all three protective functions fail at once, so care focuses on preventing infection (aseptic technique), monitoring and replacing fluid (intake, output, heart rate, blood pressure), and preventing heat loss (warm environment, limited exposure). Air-drying the wounds is tempting because it sounds natural, but it increases fluid loss, heat loss, and infection risk.",
-   "takeaway": "Large skin loss: protect against infection, fluid loss, and heat loss at the same time."
+   "takeaway": "Large skin loss: protect against infection, fluid loss, and heat loss at the same time.",
+   "hlChecked": true,
+   "hl": [
+    "After large skin loss, replace all three",
+    "Infection; fluid loss after a large burn"
+   ]
   },
   {
    "id": "m21-x1-026",
@@ -1118,7 +1145,17 @@
     "Correct. Visible fat means the injury went through the dermis into the subcutaneous tissue, so it certainly reached the dermis."
    ],
    "rationale": "The epidermis is avascular and has few pain endings, so an injury limited to it does not bleed and hurts little. Bleeding and pain to light touch tell the nurse the injury has reached the dermis, where vessels and nerve endings are. Visible fat means the wound has gone through the dermis entirely into the subcutaneous tissue. Redness without a break is tempting because it shows the area was injured, but the surface is intact, so no layer has been lost.",
-   "takeaway": "Bleeding, pain, or visible fat means the injury reached at least the dermis."
+   "takeaway": "Bleeding, pain, or visible fat means the injury reached at least the dermis.",
+   "hlChecked": true,
+   "hl": [
+    "Bleeding and pain mean the dermis has been reached",
+    "Pain nerve endings live in the dermis",
+    "Visible fat means the dermis is gone"
+   ],
+   "guide": [
+    "skin-structure-function|What does the epidermis do?",
+    "skin-structure-function|Common traps"
+   ]
   },
   {
    "id": "m21-x1-031",
@@ -1307,7 +1344,16 @@
    ],
    "rationale": "Clients should know their normal skin and report new or changing spots. A mole that has grown, changed color, and started to bleed is a classic warning sign of skin cancer, and malignant melanoma is the most serious neoplastic skin disorder. Melasma is tempting because it is a visible facial change that clients often worry about, but it is a benign pigment change triggered by sun and hormones. Freckles and long-standing small dark bumps are also benign.",
    "takeaway": "A new or changing mole, especially one that bleeds, needs prompt evaluation; stable, benign pigment changes can wait.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A mole that changes, itches, crusts, or bleeds needs a check",
+    "Evolving: any change in size",
+    "Can spread early to lymph nodes"
+   ],
+   "guide": [
+    "skin-cancer-sun-protection|How do you spot melanoma early?"
+   ]
   },
   {
    "id": "m21-x1-035",
@@ -2079,7 +2125,15 @@
     "Correct. These sun-exposed areas are easy to miss."
    ],
    "rationale": "Clients should know their normal skin and check it regularly, especially sun-exposed areas (face, neck, ears, scalp, arms, legs) plus the trunk, chest, and feet. Mirrors or a partner help with hard-to-see areas. Any new or changing spot should be checked by a provider promptly. Checking only sun-exposed areas is tempting because sun is the main risk factor, but lesions can appear anywhere, so a complete exam includes covered areas too.",
-   "takeaway": "Self-exam: know your normal, check everywhere (including scalp, back, and feet), and report changes promptly."
+   "takeaway": "Self-exam: know your normal, check everywhere (including scalp, back, and feet), and report changes promptly.",
+   "hlChecked": true,
+   "hl": [
+    "helps clients learn what their normal skin looks like",
+    "use good light, a full-length mirror",
+    "Check sun-exposed areas: face",
+    "Check the trunk, chest, and back",
+    "Check the feet: soles"
+   ]
   },
   {
    "id": "m21-x1-057",
@@ -2897,9 +2951,11 @@
     "infectious-skin-disorders|What is chickenpox?"
    ],
    "hl": [
-    "A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff.",
-    "airborne plus contact precautions in a negative-pressure room until all lesions crust."
-   ]
+    "needs airborne plus contact precautions, like chickenpox",
+    "with an N95 respirator, gown, and gloves",
+    "only staff with documented immunity"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21-x1-078",
@@ -2937,7 +2993,12 @@
     "Correct. Cool baths are a simple comfort measure for itching."
    ],
    "rationale": "Comfort care for chickenpox includes cool baths, loose cotton clothing, and short fingernails to limit scratching, which can cause scarring and bacterial infection. Fever is treated with acetaminophen, never aspirin, because aspirin during a viral illness is linked to Reye syndrome. The child can return to school only when all lesions are crusted. Returning after the fever is gone is tempting because fever often marks the contagious period, but chickenpox remains contagious until every lesion has crusted.",
-   "takeaway": "Chickenpox at home: cool baths, cotton clothes, short nails, acetaminophen (never aspirin), school when all lesions are crusted."
+   "takeaway": "Chickenpox at home: cool baths, cotton clothes, short nails, acetaminophen (never aspirin), school when all lesions are crusted.",
+   "hlChecked": true,
+   "hl": [
+    "cool baths, loose cotton clothes, and short nails",
+    "acetaminophen, never aspirin"
+   ]
   },
   {
    "id": "m21-x1-079",
@@ -3043,7 +3104,12 @@
     "Incorrect. The child stays home until 24 hours after treatment starts."
    ],
    "rationale": "Impetigo is a contagious bacterial infection with honey-colored crusts, often around the nose and mouth, that spreads by direct contact and scratching. Teaching includes gently washing off crusts with soap and water, patting dry, applying the antibiotic ointment, finishing the full course, keeping nails short, and not sharing towels or washcloths. The child stays home until 24 hours after treatment starts. Returning right after the first dose is tempting because treatment has started, but the rule is a full 24 hours of treatment.",
-   "takeaway": "Impetigo: wash crusts, apply ointment, finish the course, short nails, own towel, home until 24 hours of treatment."
+   "takeaway": "Impetigo: wash crusts, apply ointment, finish the course, short nails, own towel, home until 24 hours of treatment.",
+   "hlChecked": true,
+   "hl": [
+    "gently wash off crusts with soap and water",
+    "short nails, no scratching"
+   ]
   },
   {
    "id": "m21-x1-082",
@@ -3115,7 +3181,12 @@
     "Incorrect. Fungi grow in warm, moist areas; a tight, warm hat can make the problem worse."
    ],
    "rationale": "Tinea is a fungal infection that thrives in warm, moist, dark areas and spreads through shared personal items such as combs, brushes, and hats. Prevention includes hand hygiene, not sharing items, and finishing the antifungal even after symptoms improve. The insect spray option is tempting because it sounds like it would kill whatever is on the scalp, but that approach mixes tinea up with lice and adds a chemical exposure.",
-   "takeaway": "Tinea: no sharing combs, brushes, or hats; finish the antifungal; keep areas cool and dry."
+   "takeaway": "Tinea: no sharing combs, brushes, or hats; finish the antifungal; keep areas cool and dry.",
+   "hlChecked": true,
+   "hl": [
+    "Finish the full course, even after itching stops",
+    "Wash your hands after touching the area"
+   ]
   },
   {
    "id": "m21-x1-084",
@@ -3150,7 +3221,13 @@
     "Incorrect. Herpes simplex is a virus, not a fungus."
    ],
    "rationale": "Herpes simplex causes painful clusters of vesicles, often on the lips (cold sores). The virus stays in the body after the first outbreak and can flare again with stress, illness, or sun. The blister fluid contains virus, so avoiding touching the sores and washing hands help prevent spread. A Tzanck test, a scraping from the base of a blister, helps confirm a herpes-family virus. The idea that the virus leaves once sores heal is tempting because the skin looks normal again, but the virus remains dormant.",
-   "takeaway": "Herpes simplex stays in the body and can flare with stress, illness, or sun; avoid touching lesions and wash hands."
+   "takeaway": "Herpes simplex stays in the body and can flare with stress, illness, or sun; avoid touching lesions and wash hands.",
+   "hlChecked": true,
+   "hl": [
+    "The virus stays in the body",
+    "It can flare with stress, illness, or sun",
+    "Avoid touching the sores"
+   ]
   }
  ]
 }

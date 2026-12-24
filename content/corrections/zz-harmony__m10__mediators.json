@@ -1,0 +1,42 @@
+[
+ {
+  "lesson": "m10/mediators",
+  "find": "For severe cases",
+  "replace": "Lower prostaglandins too; for severe cases",
+  "why": "Prednisone item needs the guide to say corticosteroids lower prostaglandins"
+ },
+ {
+  "id": "m10-x2-025",
+  "set": {
+   "hl": [
+    "Aspirin and NSAIDs block COX",
+    "Lower prostaglandins too; for severe cases",
+    "The risk of a bleed climbs"
+   ]
+  },
+  "why": "Show the steroid row"
+ },
+ {
+  "id": "m10-x2-021",
+  "set": {
+   "hl": [
+    "The result is less pain, fever, and swelling",
+    "They do not kill germs",
+    "They cause pain by making nerves more sensitive"
+   ]
+  },
+  "why": "Highlight the effect, not only the mechanism"
+ },
+ {
+  "id": "m10-x2-026",
+  "set": {
+   "hl": [
+    "release is anaphylaxis",
+    "swelling, wheezing, trouble breathing",
+    "low blood pressure, abnormal rhythm, dizziness",
+    "hives, itching, cyanosis or pallor"
+   ]
+  },
+  "why": "Skin line was not highlighted"
+ }
+]

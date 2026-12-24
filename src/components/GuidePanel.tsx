@@ -77,9 +77,24 @@ function answersOf(q: Question): string[] {
   return [];
 }
 
+function AnswerBox({ q }: { q: Question }) {
+  const answers = answersOf(q);
+  if (!answers.length) return null;
+  return (
+    <div className="cf-answer">
+      <Icon name="check" />
+      <div>
+        <b>Correct answer{answers.length > 1 ? 's' : ''}</b>
+        {answers.map((a) => (
+          <Html as="p" key={a} html={a} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function CourseBody({ q, part, onClose }: { q: Question | null; part: PartRef | null; onClose: () => void }) {
   const heading = part && MODULE_BY_ID[part.moduleId].topics.find((t) => t.id === part.topicId)?.sections?.[part.sec]?.heading;
-  const answers = q ? answersOf(q) : [];
   return (
     <>
       <header className="guide-head">
@@ -95,17 +110,7 @@ function CourseBody({ q, part, onClose }: { q: Question | null; part: PartRef | 
       </header>
       {q && <Tabs q={q} />}
       <div className="guide-scroll">
-        {answers.length > 0 && (
-          <div className="cf-answer">
-            <Icon name="check" />
-            <div>
-              <b>Correct answer{answers.length > 1 ? 's' : ''}</b>
-              {answers.map((a) => (
-                <Html as="p" key={a} html={a} />
-              ))}
-            </div>
-          </div>
-        )}
+        {q && <AnswerBox q={q} />}
         <CoursePanel q={q ?? undefined} part={part ?? undefined} />
       </div>
     </>
@@ -151,9 +156,10 @@ function PanelBody({ q, onClose }: { q: Question; onClose: () => void }) {
       </header>
       <Tabs q={q} />
       <div className="guide-scroll" ref={scroller} onScroll={() => below && setBelow(false)}>
+        <AnswerBox q={q} />
         {marks.size > 0 && (
           <p className="guide-note">
-            <mark className="hl">Highlighted</mark> lines are what you need for this question.
+            <mark className="hl">Highlighted</mark> lines teach what this question tests.
           </p>
         )}
         <article className="article lesson guide-article">

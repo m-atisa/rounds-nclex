@@ -4,7 +4,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { FINAL_TEST, MODULE_BY_ID, QUESTIONS, modTag } from '../data';
 import { Icon, type IconName } from '../components/Icon';
 import { ModuleChips } from '../components/ModuleChips';
-import { balancedPick } from '../lib/analytics';
+import { pickEvenly } from '../lib/fresh';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
 import { useLive } from '../store/prefs';
@@ -24,7 +24,7 @@ export function ExamBuilder() {
   const [minutes, setMinutes] = useState(modules.length === 1 ? 40 : 15);
   const [timed, setTimed] = useState(true);
   const [askConfidence, setAskConfidence] = useState(true);
-  const { startSession } = useProgress();
+  const { attempts, seen, startSession } = useProgress();
   const live = useLive('exam');
   const navigate = useNavigate();
 
@@ -39,7 +39,7 @@ export function ExamBuilder() {
   };
 
   const start = () => {
-    const qs = balancedPick(pool, n);
+    const qs = pickEvenly(pool, (q) => q.moduleId, n, { attempts, seen });
     const title =
       modules.length === 1 ? `${modTag(MODULE_BY_ID[modules[0]])} exam · ${MODULE_BY_ID[modules[0]].title}` : modules.length ? 'Multi-module exam' : 'Comprehensive exam';
     startSession(createSession(qs, { mode: 'exam', title, timeLimitSec: timed ? minutes * 60 : null, askConfidence }));

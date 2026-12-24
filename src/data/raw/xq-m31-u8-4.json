@@ -621,7 +621,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "What is going on in your life right now",
+    "What usually helps",
+    "Who can you count on",
+    "Check vital signs, sleep, appetite",
+    "Ask about coping that harms"
+   ]
   },
   {
    "id": "m31-nc-018",
@@ -861,7 +869,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 1,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Give anticipatory guidance before a known stressor",
+    "Knowing what is coming lowers fear"
+   ]
   },
   {
    "id": "m31-nc-025",
@@ -1209,10 +1222,12 @@
     "stress-nursing-care|Crisis: types and crisis intervention"
    ],
    "hl": [
-    "Safety comes first: ask about suicide and harm to others.",
-    "Then focus on the current problem, not childhood history.",
-    "Mobilize supports and set small, concrete steps."
-   ]
+    "is short-term and directive",
+    "ask about suicide and harm to others",
+    "Then focus on the current problem",
+    "Mobilize supports and set small, concrete steps"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m31-nc-034",
@@ -1321,7 +1336,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Allow time, protect the skin, and limit rituals gradually by agreement",
+    "Praise each delay or shorter ritual",
+    "CBT with exposure and response prevention"
+   ]
   },
   {
    "id": "m31-nc-037",

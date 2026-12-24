@@ -672,7 +672,16 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "You interview the client privately, chart",
+    "You also ask about advance directives",
+    "Legal issues · Following federal"
+   ],
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ]
   },
   {
    "id": "m50-pro-010",
@@ -703,7 +712,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Quality dashboards are built",
+    "Copy-forward or late charting",
+    "Chart at the time of care"
+   ]
   },
   {
    "id": "m50-pro-011",
@@ -1624,7 +1639,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Write objective facts: what you saw, did, and who you told",
+    "File it as soon as the client is safe",
+    "Send it to risk management per policy"
+   ]
   },
   {
    "id": "m50-pro-036",
@@ -1723,7 +1744,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "is an inadvertent slip: console the nurse and fix the system",
+    "Unintended slip, lapse, or mistake",
+    "Transposed pump digits while interrupted"
+   ]
   },
   {
    "id": "m50-pro-039",
@@ -1791,7 +1818,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Wrong client, drug, or dose",
+    "LASA mix-ups",
+    "Wrong dose, interaction, allergy",
+    "missed drug interactions"
+   ]
   },
   {
    "id": "m50-pro-041",

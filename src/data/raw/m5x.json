@@ -44,7 +44,14 @@
    "rationale": "Incontinence happens when bladder pressure exceeds urethral pressure. Anything that adds volume (diuretics, high glucose), adds pressure (obesity, constipation), or damages control (diabetic nerve damage) raises risk. Smoking is also on her list. Adequate fluid spaced through the day and a high-fiber diet are prevention measures, not risks.",
    "takeaway": "Risk = more volume, more pressure, or less control. Adequate fluids and fiber protect the bladder.",
    "hintContent": "Connect the pressure explanation of incontinence (bladder vs. urethra) to medications, body weight, bowel habits, and chronic disease. Recall the lifestyle measures that prevent incontinence.",
-   "hintStrategy": "Judge each item on its own. Ask whether it adds bladder volume or pressure, weakens control, or is a recommended prevention habit."
+   "hintStrategy": "Judge each item on its own. Ask whether it adds bladder volume or pressure, weakens control, or is a recommended prevention habit.",
+   "hlChecked": true,
+   "hl": [
+    "Diuretics make more urine",
+    "Extra belly weight presses",
+    "High glucose pulls extra water",
+    "A rectum full of hard stool"
+   ]
   },
   {
    "id": "m5x-002",
@@ -189,7 +196,13 @@
    "rationale": "This is functional incontinence. Her bladder works, but dementia and impaired mobility slow her response to the urge to void. Treatment removes barriers: scheduled toileting, nonrestrictive clothing, assistive devices, home or environmental changes, and PT/OT. Drugs that target the bladder and daytime fluid limits do not address the cause.",
    "takeaway": "Functional incontinence: the bladder is fine, the trip to the toilet is the problem. Remove the barriers.",
    "hintContent": "Identify the type of incontinence from the cues (continent when assisted, dementia, walker). Then recall the therapies for that type.",
-   "hintStrategy": "For each option, ask: does this make it easier to reach the toilet in time, or does it treat a bladder problem she doesn’t have?"
+   "hintStrategy": "For each option, ask: does this make it easier to reach the toilet in time, or does it treat a bladder problem she doesn’t have?",
+   "hlChecked": true,
+   "hl": [
+    "when staff walk her to the toilet every 2 hours",
+    "a raised toilet seat, grab bars",
+    "functional incontinence means the response"
+   ]
   },
   {
    "id": "m5x-006",
@@ -256,7 +269,12 @@
    "takeaway": "Dribbling, restlessness, and a full lower abdomen = possible retention. Retention outranks routine incontinence care.",
    "hintContent": "Compare expected, stable incontinence patterns with signs of an overdistended bladder. Recall which form of retention is an emergency.",
    "hintStrategy": "Ask which resident has a new change that could cause harm if not addressed. The rest have expected findings for their known type.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "can be acute retention, an emergency",
+    "The bladder overfills and urine dribbles out"
+   ]
   },
   {
    "id": "m5x-008",
@@ -293,7 +311,14 @@
    "rationale": "Lifestyle prevention includes a healthy weight, exercise, stopping smoking, a high-fiber diet, avoiding bladder irritants (alcohol, caffeine, artificial sweeteners, acidic or spicy foods), and adequate fluid. Adequate fluid means more than 2,000 mL a day, spaced out and limited at night. Limiting fluid concentrates urine and irritates the bladder.",
    "takeaway": "Don’t limit daytime fluids: low intake means concentrated urine, which irritates the bladder. Avoid irritants, including artificial sweeteners.",
    "hintContent": "Recall the lifestyle changes that prevent incontinence, the bladder-irritant list, and the fluid recommendation.",
-   "hintStrategy": "Check each statement against the prevention list. Watch for swaps that sound healthy but add an irritant, and for fluid limits."
+   "hintStrategy": "Check each statement against the prevention list. Watch for swaps that sound healthy but add an irritant, and for fluid limits.",
+   "hlChecked": true,
+   "hl": [
+    "Reach a healthy weight, exercise, and stop smoking",
+    "spaced throughout the day",
+    "Limit fluids at night",
+    "Avoid bladder irritants"
+   ]
   },
   {
    "id": "m5x-009",
@@ -928,11 +953,10 @@
     "urinary-retention|Acute vs. chronic: which kind is it?"
    ],
    "hl": [
-    "Chronic retention means the client can urinate but can't fully empty.",
-    "Hard to start or keep the stream going",
-    "Weak flow",
-    "Frequency (small amounts often) and urgency after voiding"
-   ]
+    "Chronic retention means the client can urinate",
+    "The stream is weak or hard to start"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m5x-026",
@@ -1124,7 +1148,19 @@
    "rationale": "Normal voiding is promoted through positioning (a typical position that uses intra-abdominal pressure), relaxation (privacy, enough time, sensory stimuli), and timing (no delays). The Credé maneuver is listed as a way to reduce retention by decompressing the bladder.",
    "takeaway": "Promote voiding with position, privacy, time, running water, and no delays. Use the Credé maneuver when prescribed.",
    "hintContent": "Recall the measures for maintaining normal voiding habits and the ways to reduce urinary retention.",
-   "hintStrategy": "Ask whether each action helps the client relax and use normal positioning, or adds stress or delay."
+   "hintStrategy": "Ask whether each action helps the client relax and use normal positioning, or adds stress or delay.",
+   "hlChecked": true,
+   "hl": [
+    "Position: help the client into",
+    "Relaxation: give privacy",
+    "Sensory cues: run water",
+    "It is for a weak bladder with an open outlet",
+    "Use it only when it is in the care plan"
+   ],
+   "guide": [
+    "urinary-retention|How do you help a client void naturally?",
+    "urinary-retention|Credé, catheters, skin, and UTI prevention"
+   ]
   },
   {
    "id": "m5x-030",
@@ -1524,7 +1560,18 @@
    "rationale": "Risk factors in older adults include decreased activity, more medications, poor dentition, little fresh produce, self-limited fluid intake, and perceived constipation. Prevention includes fiber, fluid, exercise, responding to the urge, and avoiding overuse of laxatives, which blunt normal bowel reflexes.",
    "takeaway": "Older adults: a daily BM isn’t required. Laxative overuse backfires, and they shouldn’t limit fluids.",
    "hintContent": "Recall the lifespan factors for constipation in older adults and the prevention measures.",
-   "hintStrategy": "Check each statement against the prevention list. Watch for fluid restriction and for laxative use when a blockage is possible."
+   "hintStrategy": "Check each statement against the prevention list. Watch for fluid restriction and for laxative use when a blockage is possible.",
+   "hlChecked": true,
+   "hl": [
+    "normal ranges from 3 times a day to 3 times a week",
+    "may overuse laxatives and create real dependence",
+    "Toilet after meals, especially breakfast",
+    "Encourage regular activity, such as walking"
+   ],
+   "guide": [
+    "constipation-impaction|Pregnancy and older adults",
+    "constipation-impaction|How do fiber, fluid, and routine help?"
+   ]
   },
   {
    "id": "m5x-041",
@@ -1907,7 +1954,14 @@
    "takeaway": "Fecal incontinence leads to isolation. Plan strategies that keep the client socially active.",
    "hintContent": "Recall the psychosocial effects of fecal incontinence and the planned outcomes in the nursing process.",
    "hintStrategy": "Choose the response that keeps the client involved and gives practical help, not one that dismisses or withdraws.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Help clients stay social with planning"
+   ],
+   "guide": [
+    "fecal-incontinence|What does daily care look like?"
+   ]
   },
   {
    "id": "m5x-052",
@@ -2025,7 +2079,12 @@
    "rationale": "Fecal incontinence prevention includes regular physical activity, fiber, fluid, Kegel exercises, avoiding straining, and treating underlying causes such as infection. The same pelvic floor exercises used for urinary incontinence improve rectal muscle tone.",
    "takeaway": "Prevent fecal incontinence with activity, fiber, fluid, Kegels, and no straining.",
    "hintContent": "Recall the prevention measures for fecal incontinence and how Kegels affect the rectum.",
-   "hintStrategy": "Check each statement against the prevention list. Reject fluid limits, ignoring the urge, and laxative overuse."
+   "hintStrategy": "Check each statement against the prevention list. Reject fluid limits, ignoring the urge, and laxative overuse.",
+   "hlChecked": true,
+   "hl": [
+    "Kegel exercises to strengthen",
+    "Avoid straining, which weakens"
+   ]
   },
   {
    "id": "m5x-055",

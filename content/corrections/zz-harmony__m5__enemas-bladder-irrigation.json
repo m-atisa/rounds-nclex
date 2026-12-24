@@ -1,0 +1,77 @@
+[
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "only if ordered. Secure the catheter",
+  "replace": "only if ordered. The balloon presses on the surgical site to slow bleeding. Secure the catheter",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "Tell the client not to strain or try to void around the catheter.",
+  "replace": "Tell the client not to strain or try to void around the catheter. Have the client report severe pain or no drainage right away.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m5/enemas-bladder-irrigation",
+  "find": "Prime the tubing and hang the saline bags.",
+  "replace": "Prime the tubing, hang the saline bags, and connect them to the catheter’s inflow port.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m5-ec-015",
+  "set": {
+   "hl": [
+    "Suspected or confirmed bowel obstruction",
+    "Recent rectal or colon surgery",
+    "Severe neutropenia",
+    "Severe thrombocytopenia"
+   ],
+   "guide": [
+    "enemas-bladder-irrigation|When an enema is unsafe"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-ec-028",
+  "set": {
+   "hl": [
+    "Darker red, or small clots"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-ec-030",
+  "set": {
+   "hl": [
+    "The balloon presses on the surgical site",
+    "teach the client to keep the leg straight",
+    "Never add or release traction"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-ec-031",
+  "set": {
+   "hl": [
+    "Light pink to clear",
+    "Have the client report severe pain",
+    "Tell the client not to strain"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-ec-038",
+  "set": {
+   "hl": [
+    "After TURP",
+    "After TURBT",
+    "Gross hematuria with clots"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

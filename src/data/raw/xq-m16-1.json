@@ -181,6 +181,11 @@
    "takeaway": "Anything that speeds the heart shortens diastole and starves narrowed coronary arteries.",
    "alsoTests": [
     "cardiac-output"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "Fever, pain, anxiety, and activity all speed the heart",
+    "A fast heart rate also shortens diastole"
    ]
   },
   {
@@ -624,6 +629,12 @@
    "takeaway": "Delegate measuring and routine care; keep assessing, interpreting, and evaluating with the RN.",
    "alsoTests": [
     "promotion-interventions"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "A UAP can do routine tasks for stable clients",
+    "The nurse keeps judgment: new symptoms, evaluation",
+    "Same scale, same time (before breakfast)"
    ]
   },
   {
@@ -884,6 +895,12 @@
    "takeaway": "Pericardial compression shows as falling BP, rising HR, distended neck veins, and dyspnea.",
    "alsoTests": [
     "diagnostics"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "A client with a large pericardial effusion",
+    "BP is falling, heart rate is rising, and the neck veins are distended",
+    "The fluid is squeezing the heart"
    ]
   },
   {
@@ -1690,6 +1707,13 @@
    "alsoTests": [
     "perfusion-emergencies",
     "cardiac-output"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "a new S3 with crackles, orthopnea, weight gain, or JVD"
+   ],
+   "guide": [
+    "heart-sounds|When is an extra sound expected?"
    ]
   },
   {
@@ -1764,6 +1788,12 @@
    "takeaway": "Heart sounds are valves closing: S1 at the apex with the carotid pulse, S2 at the base.",
    "alsoTests": [
     "cardiac-anatomy"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "The mitral and tricuspid valves slam shut",
+    "almost the same time as the carotid pulse",
+    "It is loudest at the base"
    ]
   },
   {
@@ -2299,9 +2329,11 @@
     "cardiac-output|How does heart rate change cardiac output?"
    ],
    "hl": [
-    "Follow any hold parameters on the order.",
-    "Do not change the dose on your own."
-   ]
+    "If the rate and BP are above the limits and the client feels well, give the dose",
+    "Follow any hold parameters on the order",
+    "Do not change the dose on your own"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m16-x1-060",
@@ -2469,7 +2501,13 @@
    ],
    "rationale": "Cardiac output is judged at the bedside by end-organ perfusion: brain, kidneys, and skin. New restlessness, urine output under 30 mL/hr, cool and clammy skin, and delayed capillary refill all show that tissues are not getting enough blood flow. A BP near baseline and strong pulses suggest adequate output. The BP is tempting to include because \"after MI\" sounds dangerous, but a near-baseline value is reassuring, not a sign of low output.",
    "takeaway": "Low cardiac output shows in the brain (confusion), kidneys (low urine), and skin (cool, slow refill).",
-   "alsoTests": []
+   "alsoTests": [],
+   "hlChecked": true,
+   "hl": [
+    "Brain: alert and oriented",
+    "Kidneys: urine output",
+    "Skin: warm, dry"
+   ]
   },
   {
    "id": "m16-x1-065",
@@ -2544,6 +2582,10 @@
    "alsoTests": [
     "conduction-system",
     "promotion-interventions"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "Teach for rate-slowing drugs"
    ]
   },
   {
@@ -2584,6 +2626,11 @@
    "takeaway": "Very fast rates cut filling time: stroke volume, CO, BP, and coronary flow all fall while demand rises.",
    "alsoTests": [
     "cardiac-anatomy"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "the ventricles cannot fill. SV falls",
+    "shortens coronary filling"
    ]
   },
   {
@@ -3511,7 +3558,18 @@
    ],
    "rationale": "Each ECG measurement corresponds to a part of the conduction pathway: the PR interval is normally 0.12–0.20 seconds, and the QRS is normally less than 0.12 seconds. A long PR points to an AV node delay, and a wide QRS points to a bundle branch or ventricular delay. A rate of 40–60/min without P waves suggests the SA node is not leading and the AV junction is acting as a backup pacemaker. The QRS of 0.08 seconds is tempting to flag if you confuse it with the PR range, but it is a normal QRS duration.",
    "takeaway": "PR over 0.20 s, QRS 0.12 s or more, or a junctional rate without P waves needs follow-up.",
-   "alsoTests": []
+   "alsoTests": [],
+   "hlChecked": true,
+   "hl": [
+    "One P before every QRS",
+    "0.12–0.20 seconds",
+    "A wide QRS",
+    "Junctional rhythm. Narrow QRS"
+   ],
+   "guide": [
+    "conduction-system|How do you read the basic ECG?",
+    "conduction-system|What if the SA node fails?"
+   ]
   },
   {
    "id": "m16-x1-092",
@@ -3586,6 +3644,12 @@
    "takeaway": "Backup pacemakers: AV junction 40–60/min, ventricles 20–40/min; lower is slower.",
    "alsoTests": [
     "cardiac-output"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "each one lower in the path fires more slowly",
+    "Junctional rhythm. Narrow QRS",
+    "Last backup. Wide QRS"
    ]
   },
   {
@@ -3621,7 +3685,13 @@
    ],
    "rationale": "\"Treat the client, not the monitor.\" When an alarm shows a lethal rhythm, the nurse goes to the client and checks responsiveness. An unresponsive client gets a pulse check and, if pulseless, help is summoned and CPR is started. An alert, talking client cannot be in a pulseless rhythm, so the nurse checks the electrodes and leads for artifact. Silencing the alarm from the station is tempting because artifact is common, but it skips the assessment that tells real from false.",
    "takeaway": "For any lethal rhythm alarm, go to the client first; the client's condition decides what comes next.",
-   "alsoTests": []
+   "alsoTests": [],
+   "hlChecked": true,
+   "hl": [
+    "Go to the client first",
+    "Alarm shows chaos, client is talking",
+    "client is unresponsive with no pulse"
+   ]
   },
   {
    "id": "m16-x1-095",

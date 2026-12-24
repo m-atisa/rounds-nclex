@@ -1,0 +1,100 @@
+[
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "find": "Always review the medicine list.",
+  "replace": "Always review the medicine list, and ask what time each dose is taken.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "find": "Add time as sleep firms up.",
+  "replace": "Add time as sleep firms up. Do not drive if very sleepy in the first weeks.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "find": "Rise slowly, keep a light on, and call for help at night.",
+  "replace": "Rise slowly, keep a light on, and call for help at night. If a client is dizzy, sit them down and stay before checking BP.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m3/sleep-rest-disorders",
+  "append": {
+   "section": "Nursing process for sleep–rest disorders",
+   "field": "bullets",
+   "value": "<b>Good goals</b> name a client action, a number, and a deadline. “Understands sleep hygiene” cannot be measured."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m3-sd-005",
+  "set": {
+   "hl": [
+    "Always review the medicine list",
+    "Steroids, decongestants"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-sd-007",
+  "set": {
+   "hl": [
+    "Keep the same wake time every day",
+    "limit time in bed to the hours actually slept"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-sd-008",
+  "set": {
+   "hl": [
+    "no alcohol or other sedatives with these drugs",
+    "no driving, machinery, or risky tasks",
+    "Boxed warning: sleepwalking"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-sd-011",
+  "set": {
+   "hl": [
+    "postural hypotension , a fall risk",
+    "If a client is dizzy, sit them down"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-sd-017",
+  "set": {
+   "hl": [
+    "The hallmark is the sleep attack",
+    "Cataplexy: sudden weakness"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-sd-035",
+  "set": {
+   "hl": [
+    "Weight loss can lower the AHI",
+    "A wedge or a device worn on the back",
+    "Alcohol and sedatives relax the throat"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m3-sd-041",
+  "set": {
+   "hl": [
+    "Good goals name a client action"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

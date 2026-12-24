@@ -1,0 +1,71 @@
+[
+ {
+  "id": "m30-sc-001",
+  "set": {
+   "guide": [
+    "spiritual-care|Spirituality links to six other concepts",
+    "spiritual-care|Evaluation: did spiritual care work?"
+   ],
+   "hl": [
+    "Offer complementary options, such as relaxation",
+    "Compare what the client says and does with each outcome"
+   ]
+  },
+  "why": "The evaluation rule was not highlighted"
+ },
+ {
+  "id": "m30-sc-012",
+  "set": {
+   "hl": [
+    "may give spiritual care and bring meals",
+    "They may set up a visiting schedule",
+    "They may give family caregivers a break",
+    "They may help with household chores"
+   ]
+  },
+  "why": "Meals, spiritual care, and respite lines were not highlighted"
+ },
+ {
+  "id": "m30-sc-017",
+  "set": {
+   "hl": [
+    "Adolescents may stay in their parents’ faith",
+    "Others question it to build their own identity",
+    "Some choose personal practices such as mindfulness",
+    "Some make faith-based choices instead of following"
+   ]
+  },
+  "why": "Each expected finding now has its own line"
+ },
+ {
+  "id": "m30-sc-018",
+  "set": {
+   "guide": [
+    "spiritual-care|Spiritual needs across the lifespan",
+    "spiritual-care|Assessment in practice: preferences and spiritual decline"
+   ],
+   "hl": [
+    "faith gives social ties and health benefits",
+    "Cues include fear of dying, withdrawal",
+    "Recognize the decline and explore it"
+   ]
+  },
+  "why": "The explore-first line was not shown"
+ },
+ {
+  "lesson": "m30/spiritual-care",
+  "find": "Listen for “God is punishing me.”",
+  "replace": "Affirm faith that gives strength and help the client stay connected to it. Listen for “God is punishing me.”",
+  "why": "Guide taught the action for negative coping only"
+ },
+ {
+  "id": "m30-sc-042",
+  "set": {
+   "hl": [
+    "People use faith in",
+    "Affirm faith that gives strength"
+   ]
+  },
+  "why": "Points to the positive coping lines"
+ }
+]

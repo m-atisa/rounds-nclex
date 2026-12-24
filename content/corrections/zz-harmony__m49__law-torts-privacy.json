@@ -1,0 +1,213 @@
+[
+ {
+  "lesson": "m49/law-torts-privacy",
+  "find": "after less restrictive steps fail,",
+  "replace": "after less restrictive steps (distraction, covering tubes, a sitter) fail,",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m49/law-torts-privacy",
+  "find": "They are time-limited and closely monitored.",
+  "replace": "They are time-limited. Circulation, skin, and continued need are checked and charted per policy.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m49/law-torts-privacy",
+  "find": "and never discuss clients in public or online.",
+  "replace": "and never discuss clients in public or online. A curtain blocks sight, not sound, so move sensitive talks to a private room.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m49/law-torts-privacy",
+  "find": "If a coworker posts client details, report it to your manager.",
+  "replace": "If you posted it yourself, delete it now, then report it. If a coworker posts client details, report it to your manager.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m49/law-torts-privacy",
+  "find": "Never threaten or force.",
+  "replace": "Never threaten, force, or hold back other care to get a yes.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m49-pro-003",
+  "set": {
+   "hl": [
+    "confining a client to a room, restraining",
+    "Hiding clothes or threatening security",
+    "Restraints are legal only with an order"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-pro-008",
+  "set": {
+   "hl": [
+    "If the client refuses, stop. Ask why"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-pro-009",
+  "set": {
+   "hl": [
+    "Searching a room, touching belongings",
+    "That includes the client’s name, photos, and video",
+    "never discuss clients in public or online"
+   ],
+   "guide": [
+    "law-torts-privacy|Defamation and invasion of privacy",
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-pro-010",
+  "set": {
+   "hl": [
+    "Libel is written",
+    "may be libel",
+    "Chart facts, not labels"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-pro-013",
+  "set": {
+   "hl": [
+    "Restraints are legal only with an order",
+    "Circulation, skin, and continued need"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-008",
+  "set": {
+   "hl": [
+    "A curtain blocks sight, not sound"
+   ],
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-009",
+  "set": {
+   "hl": [
+    "If you posted it yourself, delete it now",
+    "Leaving out a name is not enough"
+   ],
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-010",
+  "set": {
+   "hl": [
+    "If the client refuses, stop. Ask why",
+    "Any procedure done without consent is battery",
+    "Notify the provider and document the refusal"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-019",
+  "set": {
+   "hl": [
+    "may be libel",
+    "Chart facts instead"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-026",
+  "set": {
+   "hl": [
+    "Need to know: only the care team looks",
+    "Legal exceptions: suspected abuse",
+    "Sharing labs at handoff"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-027",
+  "set": {
+   "hl": [
+    "Ask calmly why the client wants to leave",
+    "Notify the provider",
+    "Explain risks and offer the AMA form",
+    "Document the talk, risks explained"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-028",
+  "set": {
+   "hl": [
+    "Restraints are legal only with an order",
+    "They are time-limited",
+    "Circulation, skin, and continued need"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-030",
+  "set": {
+   "hl": [
+    "That includes the client’s name, photos, and video",
+    "The tattoo can still identify the client",
+    "Leaving out a name is not enough"
+   ],
+   "guide": [
+    "law-torts-privacy|Defamation and invasion of privacy",
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-x1-031",
+  "set": {
+   "hl": [
+    "Assault is a threat or action",
+    "Any procedure done without consent is battery",
+    "may be libel"
+   ],
+   "guide": [
+    "law-torts-privacy|What makes a tort “intentional”?",
+    "law-torts-privacy|Defamation and invasion of privacy"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-u7-005",
+  "set": {
+   "hl": [
+    "Opening a chart you don’t need",
+    "Looking up a neighbor or relative is a breach",
+    "The client decides who else knows"
+   ],
+   "guide": [
+    "law-torts-privacy|Defamation and invasion of privacy",
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

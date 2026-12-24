@@ -63,7 +63,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "recheck it with the right cuff",
+    "Then look for acute target-organ damage",
+    "If there is none, it is severe hypertension"
+   ]
   },
   {
    "id": "vs-bp-003",
@@ -132,7 +138,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Assess the client, not just the cuff",
+    "Organ-damage cues: severe headache"
+   ]
   },
   {
    "id": "vs-bp-005",
@@ -283,11 +294,12 @@
     "vs-blood-pressure-map|Cuff size, position, and the right limb"
    ],
    "hl": [
+    "Children’s BP rises with age",
     "low BP is the late, dangerous sign",
-    "From age 13, the adult categories apply.",
-    "record phase V as the diastolic, as in adults.",
-    "the bladder should wrap 80–100% of the way around."
-   ]
+    "From age 13, the adult categories",
+    "In a child, the bladder should wrap"
+   ],
+   "hlChecked": true
   },
   {
    "id": "vs-bp-009",
@@ -970,7 +982,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Check by hand when a reading does not fit",
+    "Check by hand with an irregular rhythm",
+    "Check by hand when the client is moving"
+   ]
   },
   {
    "id": "vs-bp-028",
@@ -1190,7 +1208,17 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "the starting target is a MAP of 65 or more",
+    "Urine drops, the client grows confused",
+    "MAP at or above 65, urine at least 0.5"
+   ],
+   "guide": [
+    "vs-blood-pressure-map|MAP: a measure of organ perfusion",
+    "vs-blood-pressure-map|Worked case: putting a full vital sign set together"
+   ]
   },
   {
    "id": "vs-bp-035",
@@ -1484,7 +1512,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 1,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Exercise, stress, pain: raise BP",
+    "These raise the reading: talking"
+   ],
+   "guide": [
+    "vs-blood-pressure-map|What sets blood pressure, and what changes it",
+    "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+   ]
   }
  ]
 }

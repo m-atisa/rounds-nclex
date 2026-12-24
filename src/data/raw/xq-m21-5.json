@@ -69,9 +69,10 @@
     "pressure-injuries-nursing-process|How do you measure and describe a wound?"
    ],
    "hl": [
-    "Removal also hurts.",
-    "use a pain scale, including during dressing changes."
-   ]
+    "Removal also hurts",
+    "Soaking the gauze first defeats"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21-x5-003",
@@ -102,7 +103,12 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Watch for infection and report changes",
+    "New slough or eschar in a red wound means"
+   ]
   },
   {
    "id": "m21-x5-004",
@@ -839,7 +845,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "In a mixed wound, treat the least healthy tissue first",
+    "PROTECT: keep moist, prevent trauma",
+    "Turning, support surfaces, moisture control"
+   ],
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Black wounds: debride",
+    "pressure-injuries-wound-care-debridement|The nurse's role and watching for infection"
+   ]
   },
   {
    "id": "m21-x5-023",
@@ -1196,7 +1212,12 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "It bleeds easily when touched",
+    "If it oozes a little"
+   ]
   },
   {
    "id": "m21-x5-031",
@@ -1679,7 +1700,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "It fills in from the bottom and sides",
+    "The edges cannot be brought together",
+    "A pressure injury is the classic example",
+    "Leaving it open lets it fill in from the bottom"
+   ]
   },
   {
    "id": "m21-x5-045",
@@ -1757,7 +1785,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "New confusion or agitation",
+    "A small temperature rise above",
+    "Loss of appetite",
+    "Refusing therapy",
+    "Lift fragile skin with a draw sheet"
+   ]
   },
   {
    "id": "m21-x5-047",
@@ -1834,7 +1870,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Mild redness, swelling, warmth on POD 1",
+    "Firm healing ridge by about",
+    "Beefy red, moist granulation that bleeds a little"
+   ],
+   "guide": [
+    "wound-healing-intention-phases|Is this wound on track?"
+   ]
   },
   {
    "id": "m21-x5-049",
@@ -2514,7 +2559,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "use beans, lentils, and dairy for protein",
+    "Sources: citrus, strawberries, peppers"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|How do you teach with cultural respect?",
+    "wound-healing-factors-exudate|Which nutrients build new tissue?"
+   ]
   },
   {
    "id": "m21-x5-069",
@@ -2663,7 +2717,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Unplanned weight loss",
+    "Eating 50% or less of meals",
+    "Low albumin (below 3.5 g/dL"
+   ]
   },
   {
    "id": "m21-x5-073",
@@ -3450,7 +3510,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Risk is higher with obesity, malnutrition, infection, diabetes, long-term steroids, and straining",
+    "Straining includes chronic cough"
+   ]
   },
   {
    "id": "m21-x5-092",

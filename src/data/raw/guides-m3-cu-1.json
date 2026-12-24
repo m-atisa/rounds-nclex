@@ -215,7 +215,8 @@
       "<b>Location:</b> ask the client to point. Does it stay put or spread?",
       "<b>Intensity:</b> mild, moderate, or severe, or a 0–10 rating. Picture scales help young children.",
       "<b>Quality:</b> sharp, dull, burning, cramping, or throbbing.",
-      "<b>Duration:</b> when it started, how long it lasts, and whether it comes and goes."
+      "<b>Duration:</b> when it started, how long it lasts, and whether it comes and goes.",
+      "<b>Possible heart pain:</b> a new jaw, arm, or back ache with pale, sweaty skin is an emergency. Stay, check vital signs and oxygen, and call for help."
      ]
     },
     {
@@ -326,7 +327,7 @@
        [
         "Incident",
         "Known trigger: walking, coughing, dressing change",
-        "Give the PRN before the activity"
+        "Give the PRN before the activity, about 30–60 minutes ahead for an oral dose"
        ],
        [
         "Idiopathic (spontaneous)",
@@ -377,7 +378,10 @@
      "check": {
       "q": "A client refuses her PRN opioid after surgery: “I don’t want to get hooked.” What do you do?",
       "a": "Explore the fear and teach that short-term use for acute pain, as prescribed, rarely leads to addiction. Offer nondrug measures too."
-     }
+     },
+     "bullets": [
+      "<b>Fear of addiction:</b> name the fear, then teach that short-term opioid use for acute pain, taken as prescribed, seldom leads to addiction. Do not promise zero risk."
+     ]
     },
     {
      "heading": "Meaning, culture, and the harm of uncontrolled pain",
@@ -441,7 +445,7 @@
        [
         "Nerve block",
         "Local anesthetic numbs one area",
-        "Protect the numb limb; report numb lips, metallic taste, or ringing ears"
+        "Protect the numb limb; for numb lips, metallic taste, or ringing ears, stop the infusion and call for help"
        ],
        [
         "Radiofrequency ablation",

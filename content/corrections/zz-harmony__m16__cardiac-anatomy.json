@@ -1,0 +1,46 @@
+[
+ {
+  "lesson": "m16/cardiac-anatomy",
+  "find": "A fast heart rate also shortens diastole.",
+  "replace": "Fever, pain, anxiety, and activity all speed the heart. A fast heart rate also shortens diastole.",
+  "why": "Names the common causes of a fast rate."
+ },
+ {
+  "lesson": "m16/cardiac-anatomy",
+  "find": "Most of the pumping muscle. Damaged in a heart attack.",
+  "replace": "Most of the pumping muscle. Damaged in a heart attack, when a blocked coronary artery cuts off its oxygen.",
+  "why": "Gives the cause of the damage."
+ },
+ {
+  "id": "m16-x1-004",
+  "set": {
+   "hl": [
+    "Fever, pain, anxiety, and activity all speed the heart",
+    "A fast heart rate also shortens diastole"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m16-x1-023",
+  "set": {
+   "hl": [
+    "A client with a large pericardial effusion",
+    "BP is falling, heart rate is rising, and the neck veins are distended",
+    "The fluid is squeezing the heart"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m16-x1-016",
+  "set": {
+   "hl": [
+    "A UAP can do routine tasks for stable clients",
+    "The nurse keeps judgment: new symptoms, evaluation",
+    "Same scale, same time (before breakfast)"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

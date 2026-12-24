@@ -502,7 +502,12 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "brings data to the practice council and asks that support staff restock",
+    "RN-only work gets skipped"
+   ]
   },
   {
    "id": "m42-pro-003",
@@ -743,7 +748,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Accountability means you answer for your judgments, actions, and omissions",
+    "the RN still gives clear directions and acts on the results",
+    "You cannot answer for a decision you cannot explain"
+   ],
+   "guide": [
+    "accountability-foundations|What is accountability?",
+    "accountability-foundations|Why habit is not a defense"
+   ]
   },
   {
    "id": "m42-pro-010",
@@ -888,7 +903,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "That includes assessment, teaching, care coordination, and evaluation",
+    "helping clients make safe transitions, such as handoffs"
+   ]
   },
   {
    "id": "m42-pro-014",
@@ -1280,7 +1300,13 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Burns in a pattern",
+    "Document objective findings and the client’s own words",
+    "You need no proof"
+   ]
   },
   {
    "id": "m42-pro-025",
@@ -1443,7 +1469,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Human error (a slip)",
+    "At-risk behavior (a drift)",
+    "Knowingly ignoring a big risk"
+   ]
   },
   {
    "id": "m42-pro-029",
@@ -1669,7 +1701,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Name the feeling, pause, and get data",
+    "are influencing a decision"
+   ]
   },
   {
    "id": "m42-pro-036",
@@ -1772,7 +1809,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "always ask for help whenever you are uncertain",
+    "Will you help me and check my settings",
+    "Once you accept clients, never leave"
+   ]
   },
   {
    "id": "m42-pro-039",
@@ -1841,7 +1884,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Recognize your own values",
+    "Develop strong listening skills",
+    "Advocate for the client’s wishes",
+    "Identify community resources"
+   ]
   },
   {
    "id": "m42-pro-041",
@@ -1988,7 +2038,12 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "When an expert says something is not right",
+    "uses skilled intuitive and analytic ability"
+   ]
   },
   {
    "id": "m42-pro-044",

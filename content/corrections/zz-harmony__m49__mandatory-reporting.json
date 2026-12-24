@@ -1,0 +1,70 @@
+[
+ {
+  "lesson": "m49/mandatory-reporting",
+  "find": "A toddler who swallowed pills may also raise questions about supervision.",
+  "replace": "Red flags in a child: a caregiver gave the drug on purpose, repeat ingestions, or a caregiver too impaired to watch the child.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m49/mandatory-reporting",
+  "find": "Share only what the agency needs for the report.",
+  "replace": "Share only what the agency needs for the report: who the client is, objective findings, exact words, and the caregiver’s name. Leave out opinions and unrelated history.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m49-mr-032",
+  "set": {
+   "hl": [
+    "Child abuse or neglect · Child Protective",
+    "Gunshot wound or violent crime injury",
+    "Reportable infectious disease",
+    "Impaired or unsafe nurse"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-mr-033",
+  "set": {
+   "hl": [
+    "Interview the client alone when possible",
+    "Document objective facts",
+    "Report to the right agency promptly"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-mr-037",
+  "set": {
+   "hl": [
+    "In practice, a poisoning that may come from",
+    "Red flags in a child: a caregiver gave"
+   ],
+   "guide": [
+    "mandatory-reporting|Poisonings and infectious diseases"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-mr-041",
+  "set": {
+   "hl": [
+    "Share only what the agency needs for the report"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m49-mr-042",
+  "set": {
+   "hl": [
+    "Child abuse or neglect · Child Protective",
+    "Reportable infectious disease",
+    "Impaired or unsafe nurse"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

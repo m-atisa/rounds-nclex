@@ -1,0 +1,14 @@
+[
+ {"lesson":"m38/therapeutic-communication","find":"so also use the approved secure system.","replace":"so also use the approved secure system. Check that it is going to the right person.","why":"Verifying the recipient was not stated"},
+ {"lesson":"m38/therapeutic-communication","find":"clients should agree to email contact.","replace":"clients should agree to email contact. Ask whether they can open and use it.","why":"Checking access was not stated"},
+ {"lesson":"m38/therapeutic-communication","find":"quiet presence gives the client time to feel and think.","replace":"quiet presence gives the client time to feel and think. Then offer to call someone they trust.","why":"Offering support after bad news was not stated"},
+ {"id":"m38-u6-003","set":{"hl":["calmly restate one clear message: the finding and what you need","Open to other points of view","stay calm, use “I” statements"]},"why":"Finding and openness lines were not highlighted"},
+ {"id":"m38-u6-005","set":{"hl":["Check that it is going to the right person","Ask whether they can open and use it","information is urgent, diagnostic findings are abnormal"]},"why":"Urgency, access and recipient lines were not highlighted"},
+ {"id":"m38-x1-014","set":{"hl":["Never guess an answer to sound credible","Say you will check, and then follow up","be honest, consistent, and dependable"],"guide":["therapeutic-communication|What makes a message clear?"]},"why":"The part that teaches this was not opened"},
+ {"id":"m38-x1-017","set":{"hl":["acknowledge the feeling and explore it","Both judge the client’s view"],"guide":["therapeutic-communication|Which replies block communication?"]},"why":"Off-topic lines were highlighted"},
+ {"id":"m38-x1-018","set":{"hl":["Names the feeling and invites detail"]},"why":"Off-topic lines were highlighted"},
+ {"id":"m38-x1-022","set":{"hl":["use commonly understood words","choose a moment when the client can listen, and keep to what matters now","adjust to the client’s behavior"]},"why":"Timing and adapting lines were not highlighted"},
+ {"id":"m38-x1-024","set":{"hl":["Chart the behavior you saw, not a label","Can be affected by money or by illness","ask instead of assuming"]},"why":"The grooming row was not highlighted"},
+ {"id":"m38-x1-025","set":{"hl":["Sit with the client quietly and stay attentive","Then offer to call someone they trust","Open questions let the client describe a concern"]},"why":"Support and open question lines were not highlighted"},
+ {"id":"m38-x1-026","set":{"hl":["Open question. Explores the concern","Names the feeling and invites detail","Clarification. Checks a vague word"],"guide":["therapeutic-communication|Which replies are therapeutic?","therapeutic-communication|Which replies block communication?"]},"why":"Opened the barriers part, not the techniques"}
+]

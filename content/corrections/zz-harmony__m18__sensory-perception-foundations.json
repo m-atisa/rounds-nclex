@@ -1,0 +1,54 @@
+[
+ {
+  "lesson": "m18/sensory-perception-foundations",
+  "find": "A client in isolation for weeks; an older adult living alone",
+  "replace": "A client in isolation for weeks; an older adult living alone with few visitors, broken hearing aids, or no way to get out",
+  "why": "Risk item keys lost driving, visitors, and aids"
+ },
+ {
+  "id": "m18-sp-038",
+  "set": {
+   "hl": [
+    "broken hearing aids, or no way to get out",
+    "A client with a deficit is at higher risk for both"
+   ]
+  },
+  "why": "Risk factors now in one row"
+ },
+ {
+  "id": "m18-sp-019",
+  "set": {
+   "hl": [
+    "Deprivation, orientation: clocks",
+    "Deprivation, people: regular social contact",
+    "Deprivation, touch and smell",
+    "Deprivation, sight and sound"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m18-sp-020",
+  "set": {
+   "hl": [
+    "Music, chiming clocks",
+    "Varied flavors",
+    "Flowers, brewed coffee",
+    "Massage, grooming"
+   ]
+  },
+  "why": "Smell row was not highlighted"
+ },
+ {
+  "id": "m18-sp-037",
+  "set": {
+   "hl": [
+    "Opioids and sedatives dull awareness",
+    "Lowers tolerance for stimuli",
+    "Missing, broken, or dead-battery aids",
+    "or too much (ICU noise"
+   ]
+  },
+  "why": "Medicine and environment rows"
+ }
+]

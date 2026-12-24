@@ -1,0 +1,71 @@
+[
+ {
+  "lesson": "m39/case-management",
+  "find": "the system (no PT on weekends)",
+  "replace": "the system (staffing, equipment, or scheduling, such as no PT on weekends)",
+  "why": "Item keys staffing, a broken scanner, and a late delivery"
+ },
+ {
+  "lesson": "m39/case-management",
+  "find": "and better overall population health.",
+  "replace": "and better overall population health. Signs it works: fewer ED visits and admissions, better self-care at home, and a reliable way to reach services.",
+  "why": "Item keys these; no line taught how to evaluate the program"
+ },
+ {
+  "lesson": "m39/case-management",
+  "find": "show suctioning and alarm steps, and set up home nursing.",
+  "replace": "show suctioning and alarm steps, and set up home nursing and respiratory therapy visits.",
+  "why": "Item keys respiratory therapy too"
+ },
+ {
+  "id": "m39-pro-028",
+  "set": {
+   "hl": [
+    "Qualified case manager, involved from admission",
+    "Organizational support at every level",
+    "Quality management system",
+    "Critical pathways for client care"
+   ]
+  },
+  "why": "One element per answer"
+ },
+ {
+  "id": "m39-x1-034",
+  "set": {
+   "hl": [
+    "Multiple comorbidities, or an acute stay",
+    "Need for ventilator support",
+    "Functional decline during the stay"
+   ]
+  },
+  "why": "Trigger lines were not highlighted"
+ },
+ {
+  "id": "m39-x1-035",
+  "set": {
+   "hl": [
+    "A change in clinical condition or in discharge or transfer plans"
+   ]
+  },
+  "why": "Two highlights had nothing to do with the question"
+ },
+ {
+  "id": "m39-x1-044",
+  "set": {
+   "hl": [
+    "ask the provider about diuretic timing",
+    "Find the practical barriers behind readmissions"
+   ]
+  },
+  "why": "Timing line was not highlighted"
+ },
+ {
+  "id": "m39-x1-045",
+  "set": {
+   "hl": [
+    "Signs it works: fewer ED visits"
+   ]
+  },
+  "why": "Evaluation line added"
+ }
+]

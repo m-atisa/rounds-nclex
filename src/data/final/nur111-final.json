@@ -24,7 +24,12 @@
    "focus": "Delegation & Safety",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Your first action is to assess it yourself",
+    "Red area that stays red when pressed"
+   ]
   },
   {
    "id": "nur111-final-002",
@@ -926,7 +931,14 @@
    "focus": "Prioritization",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Make a quick safety round of every client",
+    "List routine tasks with time limits",
+    "Learn how many staff you have",
+    "Check that key supplies and equipment"
+   ]
   },
   {
    "id": "nur111-final-035",
@@ -1411,7 +1423,17 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Their skin and lung surface is large",
+    "Their kidneys are immature",
+    "Newborn · 75%"
+   ],
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?",
+    "fe-body-fluids|How does body water change with age?"
+   ]
   },
   {
    "id": "nur111-final-052",
@@ -1941,8 +1963,9 @@
     "prioritizing-care|The urgency factor: four levels"
    ],
    "hl": [
-    "Medium-high urgency; could become life threatening if delayed"
-   ]
+    "such as suicidal statements, that could become life threatening"
+   ],
+   "hlChecked": true
   },
   {
    "id": "nur111-final-070",
@@ -2540,7 +2563,14 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "darker, taut, shiny, or hard (indurated)",
+    "It may look purplish or bluish",
+    "it may feel warmer, cooler, firmer",
+    "The client may say it is sore"
+   ]
   },
   {
    "id": "nur111-final-091",
@@ -2602,7 +2632,14 @@
    "focus": "Lifespan & Diversity",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Pulse 10–15 bpm above prepregnancy",
+    "BP lowest in 2nd trimester",
+    "Slightly lower Hct",
+    "Higher WBC and clotting factors"
+   ]
   },
   {
    "id": "nur111-final-093",
@@ -2730,10 +2767,12 @@
     "hemostasis|How does the body dissolve a clot?"
    ],
    "hl": [
-    "The extrinsic path starts with tissue factor and factor VII from damaged tissue.",
-    "The intrinsic path starts when blood touches exposed collagen inside the vessel.",
-    "Then thrombin turns fibrinogen into fibrin."
-   ]
+    "The extrinsic path starts",
+    "The intrinsic path starts",
+    "Both meet at factor X",
+    "turns fibrinogen into fibrin"
+   ],
+   "hlChecked": true
   },
   {
    "id": "nur111-final-097",
@@ -2781,7 +2820,13 @@
    "focus": "Pathophysiology",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "It is a buffer that regulates acid–base balance",
+    "not taken from food",
+    "The kidneys make it and reabsorb it as needed"
+   ]
   },
   {
    "id": "nur111-final-099",
@@ -2959,7 +3004,12 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Lungs: crackles, faster breathing",
+    "Edema and weight: feet"
+   ]
   },
   {
    "id": "nur111-final-105",
@@ -3614,12 +3664,15 @@
    "difficulty": 1,
    "fixedOrder": true,
    "guide": [
-    "fitness-exercise|How much activity is recommended?"
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How hard is the client working?"
    ],
    "hl": [
-    "Adults (18–64) aim for 150–300 minutes a week of moderate activity, or 75–150 minutes of vigorous activity.",
-    "Add muscle strengthening on 2 or more days."
-   ]
+    "Adults (18–64) aim for",
+    "Add muscle strengthening on 2 or more days",
+    "as in brisk walking"
+   ],
+   "hlChecked": true
   },
   {
    "id": "nur111-final-128",
@@ -4009,14 +4062,15 @@
    "guide": [
     "injury-prevention-adults-home|In the hospital: older adults and SPEAK UP",
     "injury-prevention-adults-home|Home care and a safer home",
-    "injury-prevention-adults-home|Common traps on adult and home safety questions"
+    "safety-systems|Preventing falls, and responding to one"
    ],
    "hl": [
-    "Call light used to get up, walk, or go to the bathroom.",
-    "Bed low and locked with the two upper side rails up.",
+    "Bed low and locked with the two upper side rails up",
+    "Call light used to get up, walk, or go to the bathroom",
     "Good lighting, including night-lights",
-    "Four can be a restraint and invite climbing."
-   ]
+    "hourly rounds (pain, potty, position, possessions) and a toileting schedule"
+   ],
+   "hlChecked": true
   },
   {
    "id": "nur111-final-142",
@@ -4108,7 +4162,17 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Hypoventilation: opioids, tiring asthma client, COPD",
+    "Under 7.35 = acidosis",
+    "hypercapnia (acid kept"
+   ],
+   "guide": [
+    "diagnostics-abg|What is compensation?",
+    "diagnostics-abg|What does an ABG measure?"
+   ]
   },
   {
    "id": "nur111-final-145",
@@ -5106,7 +5170,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Cool, mottled (blotchy purple) hands, feet, and knees",
+    "Irregular breaths with pauses",
+    "Noisy, gurgling breathing",
+    "More sleep, confusion, or restlessness"
+   ]
   },
   {
    "id": "nur111-final-181",
@@ -5219,7 +5290,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Health Promotion and Maintenance",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Consider the author’s credentials",
+    "Look for citations or references",
+    "View sites of private companies promoting medical products with caution",
+    "It should be current"
+   ]
   },
   {
    "id": "nur111-final-185",
@@ -5635,7 +5713,11 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "In consumerism, the provider gives the facts"
+   ]
   },
   {
    "id": "nur111-final-200",
@@ -5841,7 +5923,13 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Hyperoxygenate, for example with 100% oxygen",
+    "insert the catheter with no suction",
+    "Reoxygenate. Check SpO₂, heart rate"
+   ]
   },
   {
    "id": "nur111-final-208",
@@ -5965,13 +6053,16 @@
    "guide": [
     "pressure-injuries-prevention|How often should you reposition?",
     "pressure-injuries-prevention|How do you prevent friction and shear?",
-    "pressure-injuries-prevention|What should never go on the skin?"
+    "pressure-injuries-prevention|How does food protect the skin?"
    ],
    "hl": [
     "Bed every 2 hours, chair every 1 hour",
-    "Keep the HOB at 30° or lower when possible, keep surfaces smooth, and always lift instead of drag.",
-    "can break fragile vessels and make deep damage worse."
-   ]
+    "HOB 30° or lower when possible",
+    "Draw sheets or lifts, never dragging",
+    "the building block of new tissue",
+    "keep skin supple"
+   ],
+   "hlChecked": true
   },
   {
    "id": "nur111-final-212",
@@ -6344,7 +6435,18 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "pink, frothy sputum with crackles everywhere",
+    "severely short of breath, anxious",
+    "Dyspnea, orthopnea",
+    "S3, fast heart rate"
+   ],
+   "guide": [
+    "perfusion-emergencies|What are pulmonary edema and hypertensive emergency?",
+    "perfusion-emergencies|What happens in heart failure?"
+   ]
   },
   {
    "id": "nur111-final-225",
@@ -6895,7 +6997,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Bradycardia (slow heart rate)",
+    "Hypotension (low blood pressure)",
+    "Central cyanosis",
+    "Confusion worsening to stupor"
+   ]
   },
   {
    "id": "nur111-final-243",
@@ -6925,7 +7034,14 @@
    "focus": "Assessment Findings",
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "immobility can cause atelectasis",
+    "VTE: one calf swollen",
+    "Constipation and ileus: no stool",
+    "Atrophy, contractures, footdrop"
+   ]
   },
   {
    "id": "nur111-final-244",
@@ -7526,7 +7642,12 @@
    "focus": "Nursing Interventions",
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "difficulty": 2,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "such as assessing, teaching, turning, and comfort measures",
+    "Raising the head of the bed, pacing activity with rest, and offering fluids"
+   ]
   },
   {
    "id": "nur111-final-265",
@@ -7688,11 +7809,13 @@
     "respiratory-medications|What about ipratropium?"
    ],
    "hl": [
-    "Tremor, nervousness, and a \"jittery\" feeling.",
-    "especially with systemic steroids, which also lower K⁺.",
+    "Tremor, nervousness",
+    "Low potassium with frequent or high doses",
+    "The high glucose is a steroid effect",
     "Theophylline has a narrow safe range",
-    "Blurred vision and urinary retention can occur."
-   ]
+    "Blurred vision and urinary retention can occur"
+   ],
+   "hlChecked": true
   },
   {
    "id": "nur111-final-271",
@@ -8350,7 +8473,14 @@
    "focus": "Client Teaching",
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "difficulty": 1,
-   "fixedOrder": true
+   "fixedOrder": true,
+   "hlChecked": true,
+   "hl": [
+    "Teach the client to rise slowly",
+    "first dose is often taken at bedtime",
+    "it causes a dry, hacking cough",
+    "Bradykinin also drives angioedema"
+   ]
   },
   {
    "id": "nur111-final-294",

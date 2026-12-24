@@ -251,7 +251,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "check lying and standing blood pressure before the first walk",
+    "keep older clients moving and doing their own ADLs"
+   ]
   },
   {
    "id": "m51-ipa-008",
@@ -470,7 +475,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Family brings all prescription and OTC drugs",
+    "Allergies to drugs, latex, foods",
+    "Call light used to get up",
+    "ID band worn and checked before each medicine"
+   ]
   },
   {
    "id": "m51-ipa-014",
@@ -1264,7 +1276,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Several procedures on several body parts in one operation",
+    "Client and family left out of naming the site",
+    "Weak safety culture and communication failure"
+   ]
   },
   {
    "id": "m51-ipa-037",

@@ -335,7 +335,8 @@
      },
      "bullets": [
       "<b>Other risk factors:</b> age 65 or older, dizziness, confusion, urgency or incontinence, poor vision, and drugs such as sedatives, opioids, and diuretics.",
-      "<b>Orthostatic hypotension:</b> a drop of 20 mm Hg or more systolic, or 10 mm Hg or more diastolic, within 3 minutes of standing."
+      "<b>Orthostatic hypotension:</b> a drop of 20 mm Hg or more systolic, or 10 mm Hg or more diastolic, within 3 minutes of standing.",
+      "<b>Client wants to stay independent?</b> Respect that. Explain the risk, then plan bathroom trips together."
      ],
      "check": {
       "q": "A 78-year-old says she has not fallen but feels “wobbly” when she stands. Is she at risk?",
@@ -443,12 +444,10 @@
       "Other triggers ignored: review the whole history.",
       "Staff exposures missed: screen staff and visitors for irritants.",
       "15-minute call-light delay: answer breathing calls at once.",
-      [
-       "<b>Breathing distress, in order:</b> sit the child up and give the prescribed rescue inhaler. Stay and call for help. Then remove the trigger and report with SBAR.",
-       "<b>Getting worse:</b> faster breathing, falling SpO2, nasal flaring, pulling in at the ribs, or only a few words at a time. A quiet chest in a sleepy child is a danger sign.",
-       "<b>Getting better:</b> relaxed, full sentences, slower breathing, and rising SpO2.",
-       "<b>Teach families:</b> keep the home and car smoke-free. Smokers change outer clothes and wash their hands before close contact."
-      ]
+      "<b>Breathing distress, in order:</b> sit the child up and give the prescribed rescue inhaler. Stay and call for help. Then remove the trigger and report with SBAR.",
+      "<b>Getting worse:</b> faster breathing, falling SpO2, nasal flaring, pulling in at the ribs, or only a few words at a time. A quiet chest in a sleepy child is a danger sign.",
+      "<b>Getting better:</b> relaxed, full sentences, slower breathing, and rising SpO2.",
+      "<b>Teach families:</b> keep the home and car smoke-free. Smokers change outer clothes and wash their hands before close contact."
      ],
      "example": "<p><b>North Carolina practice note:</b> In NC, nurse aides (Nurse Aide I and II) work as UAP. The RN delegates tasks to them, supervises their work, and stays accountable for assessment and evaluation (21 NCAC 36 .0224 and .0401). Vital signs are on the Board’s Nurse Aide I task list; interpreting them is not. Assessment cannot be handed to a UAP or a parent. Moving a UAP to protect a client is part of that supervision.</p>",
      "check": {

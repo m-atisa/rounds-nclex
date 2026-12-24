@@ -1,0 +1,9 @@
+[
+ {"lesson":"m6/fe-iv-tonicity-safety","find":"Ask any aide to report pain, swelling, or redness at once.","replace":"Any aide can record intake and output. Ask any aide to report pain, swelling, or redness at once.","why":"Recording intake was not listed as a task for an aide"},
+ {"lesson":"m6/fe-iv-tonicity-safety","find":"Still hypertonic: no sugar to use up","replace":"Still hypertonic: no sugar to use up. The same is true of 5% NaCl","why":"5% NaCl was not mentioned"},
+ {"lesson":"m6/fe-iv-tonicity-safety","find":"follow policy for an independent double-check.","replace":"follow policy for an independent double-check. Before starting, confirm the reason and the newest sodium, and get baseline neuro and lung findings.","why":"Checks before starting 3% saline were not stated"},
+ {"id":"m6-ivt-005","set":{"hl":["For new crackles or dyspnea, stop the infusion","A strong fluid that leaks out of the vein can damage tissue","providers usually cap the rise at about 8 to 10 mEq/L in 24 hours"]},"why":"The lung line was not highlighted"},
+ {"id":"m6-ivt-009","set":{"hl":["urine output, heart rate, and daily weight return to normal limits","serum sodium falling slowly toward 135–145 mEq/L","Providers usually limit the drop to about 10 mEq/L in 24 hours"]},"why":"The sodium line was not highlighted"},
+ {"id":"m6-ivt-012","set":{"hl":["Cool, pale, swollen, painful; may be taut","Cool, pale, and puffy means fluid in the tissue"]},"why":"The taut skin cue was not highlighted"},
+ {"id":"m6-ivt-036","set":{"hl":["Before starting, confirm the reason and the newest sodium","Use a smart pump, never gravity","often every 2 to 4 hours, or as ordered","providers usually cap the rise at about 8 to 10 mEq/L in 24 hours"]},"why":"Points to the added line"}
+]

@@ -100,7 +100,8 @@
       "Clients with limited mobility: constant pressure on the same spots cuts off blood flow.",
       "Clients with chronic illness, such as diabetes: poor circulation and poor healing.",
       "Trauma: injuries break the skin directly.",
-      "Invasive procedures: surgery, IV lines, and catheters all open the barrier. That is why you scrub the site first."
+      "Invasive procedures: surgery, IV lines, and catheters all open the barrier. That is why you scrub the site first.",
+      "<b>Risks add up.</b> A client with chronic illness, limited movement, and an invasive device is at higher risk than a mobile client with one risk factor."
      ],
      "check": {
       "q": "A mechanic with diabetes cleans engine parts with a strong solvent and no gloves. His hands are cracked. Which factor is external and easiest to change?",
@@ -219,13 +220,14 @@
      },
      "source": "Tissue Integrity slide 4",
      "bullets": [
-      "<b>To help the skin cool a client with a fever who is not shivering:</b> remove extra blankets, use light cotton clothing, and keep the room cool. Do not cover the skin with plastic."
+      "<b>To help the skin cool a client with a fever who is not shivering:</b> remove extra blankets, use light cotton clothing, and keep the room cool. Do not cover the skin with plastic.",
+      "<b>After large skin loss, replace all three lost barriers:</b> aseptic wound care, intake and output with heart rate and BP checks, and a warm room with little exposure."
      ]
     },
     {
      "heading": "How do you turn layers into actions?",
      "keyIdea": "Find the damaged layer, name the job it lost, then protect or replace that job.",
-     "body": "<p>Many test questions describe a skin problem and ask what matters most. Use the same four steps every time. They work for burns, neuropathy, aging skin, and fever.</p><p>When feeling is lost, the client must replace feeling with looking. That means daily skin checks, a mirror for the feet, and a bath thermometer. Never put a heat source, such as a heating pad, on skin that cannot feel. Use warm layers instead. After a stroke, place hot drinks on the side that can feel.</p><p>Pain can fool you. In a deep burn, a white, leathery area may not hurt at all. That means the nerve endings are destroyed. No pain can mean a deeper wound, not a milder one.</p>",
+     "body": "<p>Many test questions describe a skin problem and ask what matters most. Use the same four steps every time. They work for burns, neuropathy, aging skin, and fever.</p><p>When feeling is lost, the client must replace feeling with looking. That means daily skin checks, a mirror for the feet, and a bath thermometer. Shift weight on a schedule, even without discomfort. Keep hot drinks and warm devices off numb skin. Never put a heat source, such as a heating pad, on skin that cannot feel. Use warm layers instead. After a stroke, place hot drinks on the side that can feel.</p><p>Pain can fool you. In a deep burn, a white, leathery area may not hurt at all. That means the nerve endings are destroyed. No pain can mean a deeper wound, not a milder one.</p>",
      "steps": [
       "Which layer is damaged or changed: epidermis, dermis, or fat layer?",
       "Which job does that layer do: barrier, feeling, temperature, vitamin D, or cushion?",
@@ -1063,7 +1065,7 @@
      "keyIdea": "Chickenpox shows lesions in different stages at once and needs airborne plus contact precautions until every lesion is crusted.",
      "body": "<p>Chickenpox is caused by the varicella-zoster virus. It starts with a mild fever and tiredness. Then an itchy rash comes in crops. Each lesion moves through stages: red spot, raised bump, clear blister, then crust.</p><p>New crops keep coming. So you see lesions in different stages at the same time. That is the classic clue.</p><p>Chickenpox is highly contagious. It spreads through the air and by touching blister fluid. The client is contagious until all lesions are crusted. Gowns and masks do not replace immunity. After an exposure at school, the first family to call is one with an immunocompromised child.</p>",
      "bullets": [
-      "Isolation: airborne plus contact precautions in a negative-pressure room until all lesions crust.",
+      "Isolation: airborne plus contact precautions in a negative-pressure room, with an N95 respirator, gown, and gloves, until all lesions crust.",
       "Staff: only staff with documented immunity (had chickenpox or were vaccinated). Never a pregnant or non-immune nurse.",
       "Itching: cool baths, loose cotton clothes, and short nails. Scratching causes scars and bacterial infection.",
       "Fever: acetaminophen, never aspirin, because aspirin is linked to Reye syndrome. Vomiting, confusion, or unusual sleepiness needs urgent care now.",
@@ -1078,7 +1080,7 @@
     {
      "heading": "What are shingles, herpes, and warts?",
      "keyIdea": "Shingles is the chickenpox virus waking up; its blister fluid can give chickenpox to anyone who is not immune.",
-     "body": "<p>Shingles (herpes zoster) happens when the chickenpox virus wakes up in a nerve. It causes a painful band of blisters on one side of the body. The band follows one nerve path.</p><p>A healthy client with shingles in one area needs standard precautions with the lesions covered. A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff. Shingles fluid can give chickenpox to someone not immune, such as an unvaccinated baby.</p><p>Herpes simplex causes painful clusters of vesicles, often on the lips. The virus stays in the body. It can flare with stress, illness, or sun. A Tzanck test, a scraping from a blister base, can support a herpes-family virus.</p><p>Warts are rough, raised papules caused by HPV. They spread by touch, including picking and biting. Some other HPV types, not the ones that cause common hand warts, are linked to cancers, such as cervical cancer.</p>",
+     "body": "<p>Shingles (herpes zoster) happens when the chickenpox virus wakes up in a nerve. It causes a painful band of blisters on one side of the body. The band follows one nerve path.</p><p>A healthy client with shingles in one area needs standard precautions with the lesions covered. A client with disseminated shingles, or an immunocompromised client with shingles, needs airborne plus contact precautions, like chickenpox. Assign only immune staff. Shingles fluid can give chickenpox to someone not immune, such as an unvaccinated baby.</p><p>Herpes simplex causes painful clusters of vesicles, often on the lips. The virus stays in the body. It can flare with stress, illness, or sun. Avoid touching the sores, and wash your hands if you do, because the fluid spreads the virus. A Tzanck test, a scraping from a blister base, can support a herpes-family virus.</p><p>Warts are rough, raised papules caused by HPV. They spread by touch, including picking and biting. Some other HPV types, not the ones that cause common hand warts, are linked to cancers, such as cervical cancer.</p>",
      "analogy": "The chickenpox virus is like a houseguest who never leaves. After the illness, it sleeps in a nerve's guest room. Years later, when defenses are down, it comes out as shingles.",
      "source": "Tissue Integrity slides 11, 19, 25, 33; details added for the NCLEX"
     },
@@ -1097,7 +1099,7 @@
       "Wear shower shoes in locker rooms and public showers.",
       "Let shoes air out and switch pairs.",
       "Use the antifungal exactly as prescribed. Finish the full course, even after itching stops.",
-      "Do not share towels, socks, shoes, combs, brushes, or hats."
+      "Wash your hands after touching the area. Do not share towels, socks, shoes, combs, brushes, or hats."
      ],
      "example": "A runner treated for athlete's foot 6 weeks ago is back with the same itching and cracks. He says, \"I stopped the cream when it quit itching.\" That explains it. Stopping early lets the fungus come back.",
      "source": "Tissue Integrity slides 11, 21, 25, 33; care steps added for the NCLEX"
@@ -1417,7 +1419,7 @@
       "Remove and avoid it: wash the skin with mild soap and cool water.",
       "Soothe: cool compresses and moisturizers to repair the barrier.",
       "Medicate as prescribed: topical steroids reduce inflammation; antihistamines can ease itch.",
-      "Document allergies, such as latex, so all staff avoid them.",
+      "Document allergies, such as latex, so all staff avoid them. For a latex allergy, use nonlatex gloves and supplies.",
       "Evaluate: less itch and redness, no new lesions, no infection from scratching."
      ],
      "example": "A dental assistant has itchy red skin with small vesicles on both hands. It stops in a sharp line where her gloves end. It began 2 days after she switched to new latex gloves. Shape plus delay means allergic dermatitis. The nurse documents a possible latex allergy and suggests nitrile gloves. She is referred to employee health for a patch test.<br><br>Compare a new nurse aide who washes her hands 40 to 50 times a shift. The backs of her hands are dry, red, cracked, and burning. There is no shape and no delay. This is irritant dermatitis. She keeps doing hand hygiene. She uses alcohol-based hand rub when hands are not visibly soiled, lukewarm water, and frequent moisturizer.",
@@ -1785,16 +1787,14 @@
      "example": "The nurse checks four infants. A white cheesy coating in the groin folds is vernix: expected. Tiny white bumps on the nose are milia: expected. Red blotches with pale centers on a 2-day-old who feeds well are erythema toxicum: expected. Clear blisters and crusts on a 10-day-old who feeds poorly are not expected. The nurse reports that infant right away.",
      "source": "Tissue Integrity slide 33; finding descriptions added",
      "bullets": [
-      [
-       "<b>Sleep safety:</b> dress the baby in layers or a sleep sack. Keep loose blankets out of the crib.",
-       "<b>Fever in a baby under 3 months:</b> 38.0 °C (100.4 °F) or higher needs medical care right away, even without a rash."
-      ]
+      "<b>Sleep safety:</b> dress the baby in layers or a sleep sack. Keep loose blankets out of the crib.",
+      "<b>Fever in a baby under 3 months:</b> 38.0 °C (100.4 °F) or higher needs medical care right away, even without a rash."
      ]
     },
     {
      "heading": "What skin problems are common in children?",
      "keyIdea": "Children lose fluid and heat faster, get many skin infections, and have a few classic rash patterns to know.",
-     "body": "<p>For their weight, children have a larger body surface area. More skin per pound means faster loss of fluid and heat, especially with fever, burns, or large rashes.</p><p>Common childhood skin infections include tinea, warts, chickenpox, lice, and scabies. See the infectious disorders lesson for care.</p><p>Diaper rash is irritant dermatitis. Urine and stool sitting on the skin, especially with diarrhea, cause red, shiny skin where the diaper touches. The deep skin folds are usually spared. Change diapers often, clean gently, let skin air-dry, and use barrier cream if ordered. A beefy red rash in the folds with small red satellite spots suggests yeast (Candida). Report it, because it needs an antifungal.</p>",
+     "body": "<p>For their weight, children have a larger body surface area. More skin per pound means faster loss of fluid and heat, especially with fever, burns, or large rashes. So check hydration first: urine output, moist mouth, and fluid intake.</p><p>Common childhood skin infections include tinea, warts, chickenpox, lice, and scabies. See the infectious disorders lesson for care.</p><p>Diaper rash is irritant dermatitis. Urine and stool sitting on the skin, especially with diarrhea, cause red, shiny skin where the diaper touches. The deep skin folds are usually spared. Change diapers often, clean gently, let skin air-dry, and use barrier cream if ordered. A beefy red rash in the folds with small red satellite spots suggests yeast (Candida). Report it, because it needs an antifungal.</p>",
      "table": {
       "caption": "Childhood rash patterns",
       "headers": [
@@ -1908,7 +1908,7 @@
       "Bathe every other day in lukewarm water with a mild, fragrance-free cleanser. Avoid alcohol-based or scented products.",
       "Pat dry. Do not rub.",
       "Moisturize right after bathing while skin is still damp.",
-      "Lift, don't drag. Use a lift or draw sheet to prevent friction and skin tears.",
+      "Lift, don't drag. Use a lift or draw sheet to prevent friction and skin tears. Never pull a client up by the arms.",
       "Pad bed rails, wheelchair arms, and leg rests. Long sleeves protect the forearms.",
       "No adhesive tape on fragile skin. Use gauze wraps or tape-free options.",
       "Keep nails short. Encourage fluids, protein, calories, and vitamins A and C for healing.",

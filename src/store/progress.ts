@@ -56,6 +56,8 @@ interface DayStat {
 
 interface ProgressState {
   attempts: Record<string, Attempt[]>;
+  /** When each question was last on screen, answered or not. New sets start with questions missing from here. */
+  seen: Record<string, number>;
   read: Record<string, number>;
   cards: Record<string, { known: number; seen: number; last: number }>;
   vocab: Record<string, { right: number; wrong: number; streak: number; last: number }>;
@@ -66,6 +68,7 @@ interface ProgressState {
   lastTopic: string | null;
   setLastTopic: (key: string) => void;
   recordAttempt: (qid: string, a: Attempt) => void;
+  markSeen: (qid: string) => void;
   markRead: (key: string) => void;
   rateCard: (key: string, known: boolean) => void;
   rateVocab: (key: string, correct: boolean) => void;
@@ -76,6 +79,17 @@ interface ProgressState {
   reset: () => void;
 }
 
+/** Progress saved before `seen` existed: every question reached in a kept session counts as seen. */
+function seenFromSessions(sessions: Session[]) {
+  const seen: Record<string, number> = {};
+  for (const s of sessions)
+    for (const id of s.qids) {
+      const it = s.items[id];
+      if (it && (it.locked || it.ms > 0)) seen[id] = Math.max(seen[id] ?? 0, s.finishedAt ?? s.created);
+    }
+  return seen;
+}
+
 const MAX_ATTEMPTS = 12;
 const MAX_SESSIONS = 30;
 
@@ -83,6 +97,7 @@ export const useProgress = create<ProgressState>()(
   persist(
     (set, get) => ({
       attempts: {},
+      seen: {},
       read: {},
       cards: {},
       vocab: {},
@@ -101,6 +116,8 @@ export const useProgress = create<ProgressState>()(
             days: { ...s.days, [d]: { q: prev.q + 1, ms: prev.ms + a.ms } },
           };
         }),
+
+      markSeen: (qid) => set((s) => ({ seen: { ...s.seen, [qid]: Date.now() } })),
 
       markRead: (key) => set((s) => (s.read[key] ? s : { read: { ...s.read, [key]: Date.now() } })),
 
@@ -135,7 +152,7 @@ export const useProgress = create<ProgressState>()(
 
       discardActive: () => set({ active: null }),
 
-      reset: () => set({ attempts: {}, read: {}, cards: {}, vocab: {}, sessions: [], days: {}, active: null, lastTopic: null }),
+      reset: () => set({ attempts: {}, seen: {}, read: {}, cards: {}, vocab: {}, sessions: [], days: {}, active: null, lastTopic: null }),
     }),
     {
       name: 'rounds.progress.v1',
@@ -154,7 +171,11 @@ export const useProgress = create<ProgressState>()(
           };
         }
       }),
-      partialize: ({ attempts, read, cards, vocab, sessions, days, active, lastTopic }) => ({ attempts, read, cards, vocab, sessions, days, active, lastTopic }),
+      merge: (saved, current) => {
+        const s = (saved ?? {}) as Partial<ProgressState>;
+        return { ...current, ...s, seen: s.seen ?? seenFromSessions([...(s.sessions ?? []), ...(s.active ? [s.active] : [])]) };
+      },
+      partialize: ({ attempts, seen, read, cards, vocab, sessions, days, active, lastTopic }) => ({ attempts, seen, read, cards, vocab, sessions, days, active, lastTopic }),
     },
   ),
 );

@@ -1,0 +1,112 @@
+[
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "draining GI fistula,",
+  "replace": "draining GI fistula, high ileostomy output,",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m6/fe-volume-deficit",
+  "find": "even though the client is dehydrated.",
+  "replace": "even though the client is dehydrated. Serum sodium climbs. Report this promptly, especially after a head injury.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m6-fvd-001",
+  "set": {
+   "hl": [
+    "The one big exception is the heart rate",
+    "These clues often show up before the blood pressure",
+    "Speeds the heart and narrows"
+   ],
+   "guide": [
+    "fe-volume-deficit|Labs go up, assessments go down",
+    "fe-volume-deficit|How the body fights back"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-002",
+  "set": {
+   "hl": [
+    "BP, especially on standing",
+    "Urine specific gravity: above 1.030",
+    "The one big exception is the heart rate"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-006",
+  "set": {
+   "hl": [
+    "GI tract · Vomiting",
+    "Blood and plasma · Hemorrhage",
+    "Vomiting, diarrhea, bleeding, and drains cause it"
+   ],
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out",
+    "fe-volume-deficit|Two kinds of fluid volume deficit"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-009",
+  "set": {
+   "hl": [
+    "by mouth if the client can swallow safely",
+    "measure all of it, including vomitus",
+    "weigh daily at the same time",
+    "Use fall precautions"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-015",
+  "set": {
+   "hl": [
+    "Thirst · Brain senses",
+    "ADH (antidiuretic hormone) · Kidneys",
+    "Sympathetic response · Speeds"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-016",
+  "set": {
+   "hl": [
+    "the kidneys cannot keep water",
+    "Report this promptly, especially after a head injury"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-018",
+  "set": {
+   "hl": [
+    "oung infant in diapers",
+    "ot able to get fluid without help",
+    "ighly concentrated tube feedings",
+    "levated temperature",
+    "ncrease in serum glucose",
+    "iarrhea that is watery"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fvd-029",
+  "set": {
+   "hl": [
+    "Weight: sudden loss",
+    "Neck veins: flat when lying down"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

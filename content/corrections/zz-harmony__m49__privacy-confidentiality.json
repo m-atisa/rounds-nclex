@@ -1,0 +1,216 @@
+[
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "Close the curtain. Lower your voice. Remind a coworker to log off.",
+  "replace": "Lower your voice. Remind a coworker to log off. Fix sign-in sheets that ask the reason for the visit. A curtain does not block sound, so move private talks where no one can hear.",
+  "why": "Old wording matched the wrong option of m49-pc-020 (curtain and low voice)"
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "do not confirm or deny that the person is there.",
+  "replace": "do not confirm or deny that the person is there. If a possible abuser shows up, call security too.",
+  "why": "Item keys security"
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "A transport aide needs the client’s name, room, and fall risk.",
+  "replace": "A transport aide needs the client’s name, room, fall risk, and oxygen needs.",
+  "why": "Item keys oxygen"
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "Each role sees only what it needs.",
+  "replace": "Each role sees only what it needs. A board in public view never shows a diagnosis or test.",
+  "why": "Item keys this board error"
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "The oncoming nurse may get the full picture needed to give safe care.",
+  "replace": "The oncoming nurse may get the full picture needed to give safe care. At bedside report, ask the client who may stay, and share sensitive details elsewhere.",
+  "why": "Item keys both actions"
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "Your own login, strong passwords",
+  "replace": "Your own login (never shared; if locked out, get an urgent reset), strong passwords",
+  "why": "Item keys the reset"
+ },
+ {
+  "lesson": "m49/privacy-confidentiality",
+  "find": "and not outside the care unit.",
+  "replace": "and not outside the care unit. Take no names or record numbers home.",
+  "why": "Item keys this student error"
+ },
+ {
+  "id": "m49-pc-002",
+  "set": {
+   "hl": [
+    "Past, present, or future physical or mental health",
+    "Care provided. Example",
+    "Payment for health care. Example",
+    "PHI can be spoken, written"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ },
+ {
+  "id": "m49-pc-004",
+  "set": {
+   "hl": [
+    "If a possible abuser shows up",
+    "A client asks that her ex-husband"
+   ],
+   "guide": [
+    "privacy-confidentiality|When may PHI be shared?",
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?"
+   ]
+  },
+  "why": "Security now taught"
+ },
+ {
+  "id": "m49-pc-005",
+  "set": {
+   "hl": [
+    "Privacy is the client’s right to choose who knows",
+    "The client decides what to tell you",
+    "such as only by cell phone"
+   ],
+   "guide": [
+    "privacy-confidentiality|Privacy vs. confidentiality: what’s the difference?",
+    "privacy-confidentiality|The Privacy Rule and Security Rule"
+   ]
+  },
+  "why": "Opened part did not teach the privacy right"
+ },
+ {
+  "id": "m49-pc-008",
+  "set": {
+   "hl": [
+    "always, about their own health",
+    "asks about today’s pain level",
+    "to approve an MRI"
+   ]
+  },
+  "why": "Client line was not highlighted"
+ },
+ {
+  "id": "m49-pc-011",
+  "set": {
+   "hl": [
+    "fall risk, and oxygen needs",
+    "so they do not need to know who has HIV"
+   ]
+  },
+  "why": "Oxygen now taught"
+ },
+ {
+  "id": "m49-pc-014",
+  "set": {
+   "hl": [
+    "screens turned away from the hall",
+    "automatic logoff, encryption"
+   ]
+  },
+  "why": "Encryption row was not highlighted"
+ },
+ {
+  "id": "m49-pc-016",
+  "set": {
+   "hl": [
+    "A board in public view never shows"
+   ]
+  },
+  "why": "Rule now taught"
+ },
+ {
+  "id": "m49-pc-020",
+  "set": {
+   "hl": [
+    "A curtain does not block sound",
+    "moving the talk to a private space"
+   ]
+  },
+  "why": "Line rewritten to match"
+ },
+ {
+  "id": "m49-pc-021",
+  "set": {
+   "hl": [
+    "Report it right away to your supervisor",
+    "The nurse can face firing, Board discipline",
+    "Confidentiality breaches are conduct issues"
+   ],
+   "guide": [
+    "privacy-confidentiality|What is a breach? What do I do?",
+    "privacy-confidentiality|North Carolina practice note"
+   ]
+  },
+  "why": "Board report was not highlighted"
+ },
+ {
+  "id": "m49-pc-023",
+  "set": {
+   "hl": [
+    "if locked out, get an urgent reset"
+   ]
+  },
+  "why": "Reset now taught"
+ },
+ {
+  "id": "m49-pc-024",
+  "set": {
+   "hl": [
+    "Read your client’s chart, not the chart",
+    "not outside the care unit",
+    "Take no names or record numbers home"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m49-pc-028",
+  "set": {
+   "hl": [
+    "Fix sign-in sheets that ask",
+    "Remind a coworker to log off",
+    "how to limit visitors or calls"
+   ]
+  },
+  "why": "Dropped an unrelated consent line"
+ },
+ {
+  "id": "m49-pc-031",
+  "set": {
+   "hl": [
+    "Protect that care’s privacy, but be honest",
+    "Serious risk of harm, such as thoughts of suicide"
+   ],
+   "guide": [
+    "privacy-confidentiality|North Carolina practice note",
+    "privacy-confidentiality|When may PHI be shared?"
+   ]
+  },
+  "why": "Harm limit was not highlighted"
+ },
+ {
+  "id": "m49-pc-034",
+  "set": {
+   "hl": [
+    "At bedside report, ask the client who may stay",
+    "the full picture needed to give safe care"
+   ]
+  },
+  "why": "Both actions now taught"
+ },
+ {
+  "id": "m49-pc-038",
+  "set": {
+   "hl": [
+    "Deleting a post does not erase it",
+    "Details can identify them",
+    "or message current clients on personal accounts"
+   ]
+  },
+  "why": "Deleting line was not highlighted"
+ }
+]

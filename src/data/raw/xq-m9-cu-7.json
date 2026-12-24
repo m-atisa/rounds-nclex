@@ -182,7 +182,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Infant under 6 months",
+    "Pregnant person",
+    "Person with a severely weak immune system"
+   ]
   },
   {
    "id": "m9-ped1-006",
@@ -350,7 +356,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "keep the child home for 7 days after the rash appears",
+    "Notify the school",
+    "Keep the child away from anyone pregnant",
+    "nonaspirin pain and fever medicine, fluids, foods"
+   ]
   },
   {
    "id": "m9-ped1-011",

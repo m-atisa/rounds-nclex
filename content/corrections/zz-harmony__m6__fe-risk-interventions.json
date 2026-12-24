@@ -1,0 +1,88 @@
+[
+ {
+  "id": "m6r-037",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Why are infants and older adults at risk?",
+    "fe-risk-interventions|What should clients learn to prevent imbalance?"
+   ],
+   "hl": [
+    "They may be dehydrated without feeling thirsty",
+    "She offers a full glass at each medication pass",
+    "drink on a schedule instead of waiting for thirst"
+   ]
+  },
+  "why": "Scheduled fluids lines were not highlighted"
+ },
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "find": "Watch older adults and clients with heart or kidney disease closely.",
+  "replace": "Watch older adults and clients with heart or kidney disease closely. Check lung sounds, daily weight, and intake against output.",
+  "why": "Guide did not say what to check for overload"
+ },
+ {
+  "id": "m6r-041",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|How do you give IV fluids safely?"
+   ],
+   "hl": [
+    "Check lung sounds, daily weight, and intake against output"
+   ]
+  },
+  "why": "Opened a part that covered only reweighing"
+ },
+ {
+  "lesson": "m6/fe-assessment-diagnostics",
+  "find": "if fluid used to flush a catheter drains back out,",
+  "replace": "record fluid used to irrigate a tube, such as a nasogastric tube, as intake. If fluid used to flush a urinary catheter drains back out,",
+  "why": "m6r-045 keys tube irrigation as intake and the guide covered only catheters"
+ },
+ {
+  "id": "m6r-045",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "foods liquid at room temperature",
+    "water flushes given with feedings",
+    "IV piggyback medications",
+    "record fluid used to irrigate a tube"
+   ]
+  },
+  "why": "Irrigation line was not highlighted"
+ },
+ {
+  "lesson": "m6/fe-risk-interventions",
+  "find": "Watch for weight gain and swelling.",
+  "replace": "Watch for weight gain and swelling. Teach daily weights and to report a fast gain.",
+  "why": "Row did not give the teaching"
+ },
+ {
+  "id": "m6-x3-006",
+  "set": {
+   "hl": [
+    "Teach daily weights and to report a fast gain"
+   ]
+  },
+  "why": "Points to the extended row"
+ },
+ {
+  "id": "m6-x3-019",
+  "set": {
+   "guide": [
+    "fe-risk-interventions|Who is at risk?",
+    "fe-risk-interventions|Why are infants and older adults at risk?"
+   ],
+   "hl": [
+    "More water is lost through skin and lungs",
+    "High blood glucose pulls extra water",
+    "losses from vomiting or laxative misuse",
+    "higher risk for fluid loss",
+    "They have less thirst, less muscle"
+   ]
+  },
+  "why": "Infant and fever lines were not highlighted, and a steroid row was"
+ }
+]

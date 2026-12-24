@@ -255,13 +255,13 @@
      "heading": "LAMA cautions: dry, blocked, and blurry",
      "keyIdea": "LAMAs can trigger urinary retention and acute narrow-angle glaucoma, so screen for BPH and glaucoma, keep the drug out of the eyes, and report symptoms.",
      "source": "Unit 4 respiratory medications study sheet (LAMA watch-outs); FDA labeling for tiotropium and other LAMAs (added for the NCLEX)",
-     "body": "<p>Your study sheet lists chest pain and an irregular heartbeat as the LAMA watch-outs. A fast heart rate and rhythm changes can happen, but they are not the main concern. The key effects are anticholinergic, and they are the same across the class.</p><p>Inhaled doses are small, so most clients feel only a dry mouth. Serious effects are more likely in older adults and in men with an enlarged prostate (BPH). Risk also rises when the client takes other anticholinergic drugs, such as diphenhydramine. Before the first dose, ask about glaucoma, prostate or bladder problems, and other medicines.</p>",
+     "body": "<p>Your study sheet lists chest pain and an irregular heartbeat as the LAMA watch-outs. A fast heart rate and rhythm changes can happen, but they are not the main concern. The key effects are anticholinergic, and they are the same across the class.</p><p>Inhaled doses are small, so most clients feel only a dry mouth. Serious effects are more likely in older adults and in men with an enlarged prostate (BPH). Risk also rises when the client takes other anticholinergic drugs, such as diphenhydramine, oxybutynin, or ipratropium. Before the first dose, ask about glaucoma, prostate or bladder problems, and other medicines.</p>",
      "bullets": [
       "<b>Dry mouth:</b> expected. Offer sips of water, sugar-free gum or candy, and mouth care.",
       "<b>Urinary retention:</b> trouble starting a stream, a weak stream, dribbling, or a full bladder. Assess the bladder and report before the next dose.",
       "<b>Narrow-angle glaucoma:</b> eye pain, blurred vision, halos around lights, or a red eye. This is an emergency. Hold the drug and report at once.",
       "<b>Eyes:</b> keep powder or mist out of the eyes. With a nebulized LAMA, a mouthpiece keeps mist away from the eyes better than a mask.",
-      "<b>Other effects:</b> constipation, and paradoxical bronchospasm. Wheezing right after a dose means stop the drug, use the rescue inhaler, and report."
+      "<b>Other effects:</b> constipation, and paradoxical bronchospasm. Wheezing right after a dose means stop the drug, use the rescue inhaler, and report. Lip swelling or a rash after a dose is an allergic reaction. Report it now."
      ],
      "check": {
       "q": "A client on umeclidinium says she sees halos around lights and one eye aches. What do you do?",
@@ -375,7 +375,7 @@
         "Dupilumab (Dupixent)",
         "IL-4 receptor alpha (blocks IL-4 and IL-13)",
         "SC every 2–4 weeks",
-        "Eye redness (conjunctivitis); eosinophil rise"
+        "Eye redness (conjunctivitis), so report new eye symptoms; eosinophil rise"
        ],
        [
         "Tezepelumab (Tezspire)",
@@ -397,7 +397,7 @@
      "heading": "Stepwise care today: GINA, NAEPP, and GOLD",
      "keyIdea": "Asthma care now pairs reliever doses with a steroid, while COPD care starts most clients on LAMA plus LABA and adds an ICS only for select clients.",
      "source": "Module 15 slide 23 (LABA plus ICS for chronic problems); GINA 2025 report, NAEPP 2020 focused update, and GOLD 2025 report (added for the NCLEX)",
-     "body": "<p>Asthma is driven by inflammation. A SABA opens the airway but does not treat the inflammation. SABA-only care raises the risk of severe attacks. So <b>GINA 2025</b> does not recommend SABA-only treatment for adults and teens. Its preferred reliever is <b>as-needed low-dose ICS-formoterol</b>. Each puff for symptoms also delivers a steroid. Using one ICS-formoterol inhaler daily and as needed is called <b>MART</b>. In the US, this reliever use is off-label, but national guidelines endorse it.</p><p>The US <b>NAEPP 2020</b> update calls this <b>SMART</b>. It prefers SMART with budesonide-formoterol at steps 3 and 4 for ages 4 and up. The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11.</p><p>COPD is different. The <b>GOLD</b> report starts most clients who have symptoms on <b>LAMA plus LABA</b>. An ICS is added mainly for repeated flare-ups with high blood eosinophils (about 300 cells/µL or more). An ICS raises pneumonia risk in COPD, so it is not routine.</p>",
+     "body": "<p>Asthma is driven by inflammation. A SABA opens the airway but does not treat the inflammation. SABA-only care raises the risk of severe attacks. So <b>GINA 2025</b> does not recommend SABA-only treatment for adults and teens. Its preferred reliever is <b>as-needed low-dose ICS-formoterol</b>. Each puff for symptoms also delivers a steroid. Using one ICS-formoterol inhaler daily and as needed is called <b>MART</b>. In the US, this reliever use is off-label, but national guidelines endorse it.</p><p>The US <b>NAEPP 2020</b> update calls this <b>SMART</b>. It prefers SMART with budesonide-formoterol at steps 3 and 4 for ages 4 and up. The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11. Going over it means a flare: assess breathing now and arrange same-day care.</p><p>COPD is different. The <b>GOLD</b> report starts most clients who have symptoms on <b>LAMA plus LABA</b>. An ICS is added mainly for repeated flare-ups with high blood eosinophils (about 300 cells/µL or more). An ICS raises pneumonia risk in COPD, so it is not routine.</p>",
      "table": {
       "headers": [
        "Situation",
@@ -413,7 +413,7 @@
        [
         "Moderate asthma",
         "Daily plus as-needed ICS-formoterol (MART or SMART)",
-        "One inhaler for both; respect the daily puff limit"
+        "One inhaler for both. Take daily puffs even when well. Respect the daily limit and report rising use"
        ],
        [
         "Asthma with a SABA reliever (GINA Track 2)",
@@ -478,7 +478,7 @@
       ]
      },
      "bullets": [
-      "A DPI is a poor choice for a client too weak or breathless to pull in a fast breath.",
+      "A DPI is a poor choice for a client too weak or breathless to pull in a fast breath, a young child, or a client too confused to follow the steps.",
       "Some breath-actuated MDIs, such as beclomethasone (QVAR RediHaler), are not used with a spacer. Follow each device’s instructions."
      ],
      "check": {

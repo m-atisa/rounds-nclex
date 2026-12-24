@@ -110,7 +110,7 @@
       "Blood flow through the squeezed capillaries drops (outside pressure above about 32 mm Hg).",
       "The tissue becomes ischemic. It is starved of oxygen and nutrients.",
       "The starved cells die (necrosis).",
-      "The dead tissue breaks down and forms an open ulcer."
+      "The dead tissue breaks down and forms an open ulcer. This can show up days later, even after the pressure is relieved."
      ],
      "check": {
       "q": "A client was found on the floor after lying on the right side for 10 hours. The right hip is red and does not blanch. In one sentence, what happened to the tissue?",
@@ -156,7 +156,7 @@
      "heading": "What are friction and shear?",
      "keyIdea": "Friction scrapes the top of the skin; shear tears deep vessels when the body slides but the skin stays stuck.",
      "source": "Tissue Integrity slides 39, 44",
-     "body": "<p>Pressure injuries can also come from friction or shear. These often add to damage that pressure started.</p><p><b>Friction</b> is rubbing. When a client is dragged up in bed, the sheet scrapes the skin like sandpaper. It leaves a raw area that breaks down more easily.</p><p><b>Shear</b> is deeper and harder to see. Picture a client with the head of the bed (HOB) raised high. Gravity pulls the body toward the foot of the bed. The skin over the sacrum sticks to the sheet, but the skeleton keeps sliding.</p><p>The layers between skin and bone stretch in opposite directions. This kinks and tears small blood vessels deep inside. The skin may look fine at first while deep tissue is badly hurt.</p><p>That is why you keep the HOB at 30° or lower when you can. It is also why you lift with a draw sheet or lift device instead of dragging.</p>",
+     "body": "<p>Pressure injuries can also come from friction or shear. These often add to damage that pressure started.</p><p><b>Friction</b> is rubbing. When a client is dragged up in bed, the sheet scrapes the skin like sandpaper. It leaves a raw area that breaks down more easily. Smooth linens and heel and elbow protectors cut down the rubbing.</p><p><b>Shear</b> is deeper and harder to see. Picture a client with the head of the bed (HOB) raised high. Gravity pulls the body toward the foot of the bed. The skin over the sacrum sticks to the sheet, but the skeleton keeps sliding.</p><p>The layers between skin and bone stretch in opposite directions. This kinks and tears small blood vessels deep inside. The skin may look fine at first while deep tissue is badly hurt.</p><p>That is why you keep the HOB at 30° or lower when you can. It is also why you lift with a draw sheet or lift device instead of dragging.</p>",
      "example": "Mrs. L has heart failure and likes the HOB at 60°. Every hour she slides toward the foot of the bed. What worries you most? Shear over the sacrum. Lift her back up with a draw sheet and a second person. Do not drag her. Keep the HOB as low as her breathing allows, ideally 30° or less."
     },
     {
@@ -165,7 +165,7 @@
      "source": "Tissue Integrity slide 40",
      "body": "<p>Anyone can get a pressure injury. Some factors make it much more likely. For each one, ask why it raises risk. Exams often test the reason, not just the list.</p>",
      "bullets": [
-      "<b>Immobility</b> from paralysis, weakness, pain, or sedation. A client who cannot move cannot relieve pressure. Pain makes clients avoid moving. Sedation removes the urge to move.",
+      "<b>Immobility</b> from paralysis, weakness, pain, or sedation. A client who cannot move cannot relieve pressure. Pain makes clients avoid moving, so treat the pain and then turn them. Sedation removes the urge to move.",
       "<b>Poor nutrition</b>: too little protein, calories, zinc, and vitamin C. Weight loss and muscle atrophy remove padding. Edema makes tissue fragile and poorly oxygenated. Poorly fed tissue also cannot repair itself.",
       "<b>Incontinence</b>: urine and stool bring moisture, enzymes, and urea to the skin. Wet skin softens (maceration). Stool enzymes digest the skin. Breakdown and infection follow.",
       "<b>Low mental status</b>: a confused, sedated, or unconscious client is less able to sense pain or pressure, or to respond to it. They may not move or ask for help.",
@@ -456,7 +456,7 @@
      "heading": "How should you care for at-risk skin?",
      "keyIdea": "Keep the skin clean, dry, moisturized, and protected, and check it on a schedule.",
      "source": "Tissue Integrity slides 43, 55",
-     "body": "<p>Start with a baseline risk check, such as the Braden scale. It tells you how hard to push prevention. Then inspect the skin, focusing on the bony spots. In the hospital, check twice daily. In home care, check weekly.</p><p>Cleanse gently with a mild cleanser and warm water. Pat dry; do not rub. Rubbing is friction.</p><p>“Clean, dry, and moisturized” sounds like a contradiction, but it is not. Dry means no pooled urine, stool, sweat, or drainage. Moisturized means not cracked or flaky. Put lotion on dry skin. Put a barrier cream or film where wetness is a problem. Your slides name dimethicone and alcohol-free barrier sprays.</p>",
+     "body": "<p>Start with a baseline risk check, such as the Braden scale. It tells you how hard to push prevention. Then inspect the skin, focusing on the bony spots. In the hospital, check twice daily. In home care, check weekly.</p><p>Cleanse gently with a mild cleanser and warm water. Pat dry; do not rub. Rubbing is friction.</p><p>“Clean, dry, and moisturized” sounds like a contradiction, but it is not. Dry means no pooled urine, stool, sweat, or drainage. Change damp linens and gowns first, then pat dry, then add a barrier. Moisturized means not cracked or flaky. Put lotion on dry skin. Put a barrier cream or film where wetness is a problem. Your slides name dimethicone and alcohol-free barrier sprays.</p>",
      "steps": [
       "Do hand hygiene, put on clean gloves, and remove the soiled pad right away.",
       "Cleanse the skin gently with a mild cleanser and warm (not hot) water.",
@@ -898,10 +898,8 @@
       "Redness that blanches and fades is not a pressure injury.",
       "<b>Unstageable</b> (current standard; your slides teach only four stages): slough or eschar covers the base so you cannot see the deepest tissue. Do not guess a stage until the base shows.",
       "<b>Deep tissue pressure injury</b> (also current standard): intact skin with lasting deep red, maroon, or purple color, or a blood-filled blister. Damage starts near the bone. It is not Stage 1 or 2. Report both of these.",
-      [
-       "<b>Getting worse means a new stage.</b> If a Stage 2 wound now shows fat, chart Stage 3, tell the provider, and change the plan.",
-       "<b>Getting better does not lower the stage.</b> A Stage 4 wound that is filling in is charted as a healing Stage 4, not Stage 3."
-      ]
+      "<b>Getting worse means a new stage.</b> If a Stage 2 wound now shows fat, chart Stage 3, tell the provider, and change the plan.",
+      "<b>Getting better does not lower the stage.</b> A Stage 4 wound that is filling in is charted as a healing Stage 4, not Stage 3."
      ]
     },
     {
@@ -1111,7 +1109,7 @@
        ],
        [
         "Red area that stays red when pressed",
-        "Tissue damage: Stage 1"
+        "Tissue damage: Stage 1. Keep pressure off it"
        ],
        [
         "Warmer than nearby skin",
@@ -1146,10 +1144,8 @@
       "<b>Margins and surrounding skin</b>: intact, red, or macerated?",
       "<b>Drainage</b>: amount, type (such as serous, serosanguineous, or purulent), and any odor after cleansing.",
       "<b>Signs of infection and pain</b>: use a pain scale, including during dressing changes.",
-      [
-       "<b>Plan for pain.</b> If dressing changes hurt, give the ordered pain medicine ahead of time so it is working when you start. For many oral medicines that is about 30 minutes before.",
-       "<b>Breathing beats the wound.</b> After an opioid, a client who is hard to wake with slow breaths is in danger. Stop the dressing change, stimulate the client, check breathing, and call for help. The protocol may include naloxone."
-      ]
+      "<b>Plan for pain.</b> If dressing changes hurt, give the ordered pain medicine ahead of time so it is working when you start. For many oral medicines that is about 30 minutes before.",
+      "<b>Breathing beats the wound.</b> After an opioid, a client who is hard to wake with slow breaths is in danger. Stop the dressing change, stimulate the client, check breathing, and call for help. The protocol may include naloxone."
      ],
      "steps": [
       "Do hand hygiene, put on clean gloves, and remove the old dressing.",
@@ -1170,7 +1166,7 @@
       "<b>Impaired skin integrity</b>: a pressure injury exists.",
       "<b>Risk for infection</b>: the skin barrier is open, so germs can get in.",
       "<b>Underweight</b>: poor intake and weight loss that hurt skin health and healing. Check BMI before choosing it.",
-      "<b>Compromised dignity</b>: wounds, odor, incontinence, and exposure during care can make a client feel embarrassed.",
+      "<b>Compromised dignity</b>: wounds, odor, incontinence, and exposure during care can make a client feel embarrassed. Name the feeling first. Then plan with the client: control odor, keep them covered, and pause when asked.",
       "<b>Situational low self-esteem</b>: the client's view of self drops because of the wound, such as avoiding visitors."
      ],
      "example": "A 75-year-old on bed rest has a Braden score of 12. Her BMI is 23. Her skin is intact, and all red areas blanch and fade after turning. The best diagnosis is potential for impaired skin integrity. She is high risk, with no damage yet. Her BMI is normal, so underweight does not fit.",
@@ -1252,10 +1248,8 @@
       "More drainage, or purulent (pus-like) drainage, with odor.",
       "Necrosis (dead tissue) in the wound.",
       "Fever and a rising white blood cell (WBC) count.",
-      [
-       "<b>Change a soiled, wet, or loose dressing now.</b> Do not wait for the next scheduled change.",
-       "<b>Sudden drop in eating?</b> Ask why first. Nausea, pain, trouble swallowing, or low mood each need a different fix."
-      ]
+      "<b>Change a soiled, wet, or loose dressing now.</b> Do not wait for the next scheduled change.",
+      "<b>Sudden drop in eating?</b> Ask why first. Nausea, pain, trouble swallowing, or low mood each need a different fix."
      ]
     },
     {
@@ -1279,7 +1273,7 @@
        ],
        [
         "UAP",
-        "Turn and reposition, bathe, give incontinence care, help with meals, report redness or changes"
+        "Turn and reposition, bathe, give incontinence care with barrier cream, help with meals and record intake, report redness or changes"
        ]
       ]
      },
@@ -1294,7 +1288,7 @@
      "heading": "Is the plan working?",
      "keyIdea": "Reassess daily, compare with past numbers, and revise the plan when the wound or skin gets worse.",
      "source": "Tissue Integrity slide 57",
-     "body": "<p>Evaluation closes the loop. Reassess skin daily, or more often if high risk. Ask four questions. Is the skin healing, with smaller, shallower wounds and new pink edges? Is pain controlled? Is turning actually happening? Is the client eating, taking supplements, and keeping weight?</p><p>If goals are not met, change the plan. A wound with no progress over about 2 weeks also needs a fresh look. Teach mobile clients to report new pressure areas themselves.</p>",
+     "body": "<p>Evaluation closes the loop. Reassess skin daily, or more often if high risk. Ask four questions. Is the skin healing, with smaller, shallower wounds and new pink edges? Is pain controlled? Is turning actually happening? Is the client eating, taking supplements, and keeping weight?</p><p>If goals are not met, change the plan. A bigger wound or a new odor needs a nurse to assess it that day and report it to the provider. A wound with no progress over about 2 weeks also needs a fresh look. Teach mobile clients to report new pressure areas themselves.</p>",
      "table": {
       "caption": "Healing vs. worsening",
       "headers": [
@@ -1635,17 +1629,15 @@
       "a": "Mechanical; sharp; autolytic."
      },
      "bullets": [
-      [
-       "<b>Who may cut?</b> On exams, sharp debridement belongs to the surgeon. In some places a specially trained wound nurse may do limited sharp debridement under state rules and facility policy. A staff nurse does not.",
-       "<b>Wet-to-dry is used less today</b> because it hurts and pulls off healthy tissue. You will still see it on exams, so know when to question it."
-      ]
+      "<b>Who may cut?</b> On exams, sharp debridement belongs to the surgeon. In some places a specially trained wound nurse may do limited sharp debridement under state rules and facility policy. A staff nurse does not.",
+      "<b>Wet-to-dry is used less today</b> because it hurts and pulls off healthy tissue. You will still see it on exams, so know when to question it."
      ]
     },
     {
      "heading": "Why question a wet-to-dry order?",
      "keyIdea": "Wet-to-dry pulls off everything it sticks to, so it only belongs in wounds that contain dead tissue.",
      "source": "Tissue Integrity slide 58 (nonselective detail added)",
-     "body": "<p>A wet-to-dry dressing is gauze moistened, usually with saline, and placed in the wound. As it dries, it grabs any tissue it touches. When you remove it, that tissue comes off too.</p><p>The gauze can't tell dead tissue from healthy tissue. That makes it <b>nonselective</b>. It pulls off slough and eschar, but also healthy red granulation. Removal also hurts. So it only belongs in wounds that have dead tissue to remove.</p>",
+     "body": "<p>A wet-to-dry dressing is gauze moistened, usually with saline, and placed in the wound. As it dries, it grabs any tissue it touches. When you remove it, that tissue comes off too.</p><p>The gauze can't tell dead tissue from healthy tissue. That makes it <b>nonselective</b>. It pulls off slough and eschar, but also healthy red granulation. Removal also hurts, so give prescribed pain medicine early enough to work during the change, often 30 to 60 minutes before for an oral dose. Soaking the gauze first defeats its purpose. So it only belongs in wounds that have dead tissue to remove.</p>",
      "example": "The provider orders wet-to-dry dressings every 6 hours for a Stage 3 wound. You find the bed is 100% red granulation with scant clear drainage. Clarify the order before doing it. Wet-to-dry would strip the healthy tissue the RYB guide says to protect.",
      "analogy": "Wet-to-dry is like pulling off a bandage that dried into a scraped knee. It takes the scab, but it also rips away the fresh skin underneath."
     },
@@ -1673,7 +1665,7 @@
       "Match the prescribed method to the goal. Clarify any order that would harm healthy tissue.",
       "Do nurse-level care (mechanical, chemical, autolytic, as prescribed). Sharp debridement goes to the surgeon.",
       "Watch for infection and report changes. Keep up pressure relief and nutrition.",
-      "Re-evaluate: is the black and yellow shrinking and the red growing?"
+      "Re-evaluate: is the black and yellow shrinking and the red growing? New slough or eschar in a red wound means it is getting worse. Measure, document, report, and ask for a revised plan."
      ]
     },
     {

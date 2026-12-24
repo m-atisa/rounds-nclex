@@ -1,0 +1,128 @@
+[
+ {
+  "lesson": "m36/critical-thinking",
+  "find": "Helping a dehydrated client drink more: favorite drinks, ice pops, or gelatin on a schedule.",
+  "replace": "Helping a dehydrated client drink more: ask what the client likes and when. Then offer favorite drinks, ice pops, or gelatin on a schedule, small sips at each visit, or a tea-time visit with others.",
+  "why": "Two items key asking first and these methods"
+ },
+ {
+  "lesson": "m36/critical-thinking",
+  "find": "Only the method changes.",
+  "replace": "Only the method changes. Judge success by the original goal, not by how much the client enjoys it.",
+  "why": "An item keys this; no line taught it"
+ },
+ {
+  "lesson": "m36/critical-thinking",
+  "find": "equipment, smells, sounds, and what is going on.",
+  "replace": "equipment, smells, sounds, and what is going on. Fix a breathing problem first, then the room hazards.",
+  "why": "Item keys the order; no line in this part taught it"
+ },
+ {
+  "id": "m36-ct-011",
+  "set": {
+   "hl": [
+    "Independence: does own thinking",
+    "Fair-mindedness: judges without bias",
+    "Aware of self-limits",
+    "Integrity: checks own practice",
+    "Perseverance: sticks"
+   ]
+  },
+  "why": "One attitude per answer"
+ },
+ {
+  "id": "m36-ct-012",
+  "set": {
+   "hl": [
+    "ask what the client likes and when",
+    "One size does not fit all"
+   ]
+  },
+  "why": "Assess-first now taught"
+ },
+ {
+  "id": "m36-ct-028",
+  "set": {
+   "hl": [
+    "small sips at each visit",
+    "One size does not fit all"
+   ]
+  },
+  "why": "Methods now taught"
+ },
+ {
+  "id": "m36-ct-014",
+  "set": {
+   "hl": [
+    "What happened, and what did you feel",
+    "What did you notice at first",
+    "What else did you need to know",
+    "What will you do differently"
+   ]
+  },
+  "why": "Highlights missed the reflection steps"
+ },
+ {
+  "id": "m36-ct-019",
+  "set": {
+   "hl": [
+    "not knowing or understanding EBP",
+    "believing EBP takes too much time",
+    "way it’s always been done"
+   ]
+  },
+  "why": "One barrier per answer"
+ },
+ {
+  "id": "m36-ct-022",
+  "set": {
+   "hl": [
+    "Do a quick safety scan as you enter",
+    "Recognize common cues and cluster them"
+   ]
+  },
+  "why": "Scan step was not highlighted"
+ },
+ {
+  "id": "m36-ct-025",
+  "set": {
+   "hl": [
+    "Bandwagon",
+    "Overgeneralization",
+    "Emotions instead of facts"
+   ]
+  },
+  "why": "Bandwagon row was not highlighted"
+ },
+ {
+  "id": "m36-ct-036",
+  "set": {
+   "hl": [
+    "Treat it as a cue",
+    "Do a focused assessment, check trends",
+    "call the rapid response team when worried"
+   ]
+  },
+  "why": "Action line was not highlighted"
+ },
+ {
+  "id": "m36-ct-039",
+  "set": {
+   "hl": [
+    "Ask for salient cues at handoff",
+    "Do not rank these by label alone"
+   ]
+  },
+  "why": "The rule line was not highlighted"
+ },
+ {
+  "id": "m36-ct-042",
+  "set": {
+   "hl": [
+    "Judge success by the original goal",
+    "moves her arm naturally"
+   ]
+  },
+  "why": "Evaluation rule now taught"
+ }
+]

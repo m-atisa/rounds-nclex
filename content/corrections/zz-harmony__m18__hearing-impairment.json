@@ -1,0 +1,43 @@
+[
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "any hearing change, and vertigo</b>",
+  "replace": "any hearing change, and vertigo or unsteadiness</b>",
+  "why": "Balance damage also shows as unsteadiness."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "speech or language delay, trouble hearing the TV, and poor attention.",
+  "replace": "speech or language delay, not answering when called, trouble hearing the TV, and poor attention.",
+  "why": "Adds a common sign."
+ },
+ {
+  "lesson": "m18/hearing-impairment",
+  "find": "Flag the hearing loss per policy and show how the call light works.",
+  "replace": "Flag the hearing loss per policy and show how the call light works. Keep working aids and a spare battery in reach. Face the client to teach, and write down key safety points.",
+  "why": "Hospital safety steps were spread out or missing."
+ },
+ {
+  "id": "m18-hi-016",
+  "set": {
+   "hl": [
+    "Gentamicin, tobramycin, amikacin",
+    "Furosemide, bumetanide",
+    "Aspirin, especially high doses",
+    "Cisplatin, carboplatin"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-hi-027",
+  "set": {
+   "hl": [
+    "Flag the hearing loss per policy",
+    "Keep working aids and a spare battery in reach",
+    "Face the client to teach, and write down key safety points"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

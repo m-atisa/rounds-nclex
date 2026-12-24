@@ -1,0 +1,6 @@
+[
+ {"lesson":"m16/heart-sounds","find":"a new loud murmur with dizziness, chest pain, or shortness of breath.","replace":"a new loud murmur with dizziness, fainting, chest pain, or shortness of breath.","why":"Syncope with a new murmur is the deciding cue in one answer"},
+ {"id":"m16-003","set":{"hl":["In an adult with heart failure, it means too much volume","comes right after S2","Rapid filling into a full ventricle"]},"why":"The heart failure meaning was not highlighted"},
+ {"id":"m16-x1-045","set":{"hl":["a new S3 with crackles, orthopnea, weight gain, or JVD"],"guide":["heart-sounds|When is an extra sound expected?"]},"why":"The worked case opened instead of the part that lists the supporting signs"},
+ {"id":"m16-x1-047","set":{"hl":["The mitral and tricuspid valves slam shut","almost the same time as the carotid pulse","It is loudest at the base"]},"why":"Carotid pulse line was not highlighted"}
+]

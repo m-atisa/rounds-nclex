@@ -283,7 +283,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "words for body parts, pain, and illness",
+    "tools, foods, remedies, and religious items",
+    "prayers, birth and death rites",
+    "stories, and images that carry values"
+   ]
   },
   {
    "id": "m24-cf-009",
@@ -510,7 +517,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Allow safe rituals; offer the chaplain",
+    "Ask how faith and treatment can work together"
+   ],
+   "guide": [
+    "culture-foundations|Health belief systems: what causes illness?",
+    "cultural-variations|Environmental control: who controls health?"
+   ]
   },
   {
    "id": "m24-cf-015",
@@ -876,7 +892,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Good intent does not prevent implicit bias",
+    "Give every client the same full assessment"
+   ]
   },
   {
    "id": "m24-cf-025",
@@ -946,7 +967,11 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Also ask how much they want to know and who should hear test results"
+   ]
   },
   {
    "id": "m24-cf-027",
@@ -977,7 +1002,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A subculture can form around ethnicity, a job",
+    "group membership tells you which questions to ask, never the answers"
+   ]
   },
   {
    "id": "m24-cf-028",
@@ -1047,7 +1077,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "They are passed on from generation to generation",
+    "They may be rooted in religious faith or practices",
+    "They can create barriers to necessary care"
+   ],
+   "guide": [
+    "culture-foundations|Health belief systems: what causes illness?",
+    "culture-foundations|When belief systems clash with the care plan"
+   ]
   },
   {
    "id": "m24-cf-030",

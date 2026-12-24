@@ -613,7 +613,12 @@
    "rationale": "Aspirin reduces inflammation, pain, and fever, but it also makes platelets less sticky and blocks prostaglandins that protect the stomach lining. That makes it unsafe with anticoagulants and with an active ulcer. In children and teens with a viral illness such as chickenpox, aspirin is linked to Reye syndrome. The healthy adults with a headache or sprain have no contraindications. The sprained wrist is tempting to select because the nurse may think another drug is \"better,\" but it is an appropriate use in a client without risk factors.",
    "takeaway": "Withhold aspirin for children with viral illness, clients on anticoagulants, and clients with active ulcers.",
    "hintContent": "Think of the three dangers of aspirin: Reye syndrome, bleeding, and the stomach.",
-   "hintStrategy": "For each client, look for a specific risk factor in the stem; a client with no risk factor is not a \"question it\" client."
+   "hintStrategy": "For each client, look for a specific risk factor in the stem; a client with no risk factor is not a \"question it\" client.",
+   "hlChecked": true,
+   "hl": [
+    "never give aspirin to children or teens with a viral illness",
+    "Hold it and check with the provider for clients on anticoagulants or with active ulcers"
+   ]
   },
   {
    "id": "m10-x3-016",
@@ -780,7 +785,14 @@
    "rationale": "Because NSAIDs block prostaglandins throughout the body, they increase bleeding, reduce kidney blood flow, worsen ulcers, and cause fluid retention with cardiovascular risk. Older adults often have several of these conditions at once, so the nurse reviews the medication history and problem list before the first dose. Hearing aids are tempting to select because tinnitus is an anti-inflammatory side effect, but that is a sign of aspirin toxicity, and stable age-related hearing loss is not a contraindication.",
    "takeaway": "Before an NSAID, screen for anticoagulants, kidney disease, ulcers or GI bleeding, and heart disease.",
    "hintContent": "List the body systems that lose protection when prostaglandins are blocked.",
-   "hintStrategy": "Link each history item to a specific harm the drug can cause; if you cannot name the harm, do not select it."
+   "hintStrategy": "Link each history item to a specific harm the drug can cause; if you cannot name the harm, do not select it.",
+   "hlChecked": true,
+   "hl": [
+    "Takes warfarin (an anticoagulant)",
+    "Advanced chronic kidney disease",
+    "Bleeding stomach or duodenal ulcer",
+    "Heart disease, or an older dehydrated client"
+   ]
   },
   {
    "id": "m10-x3-020",
@@ -1237,12 +1249,13 @@
     "nursing-interventions|Ice or heat: which one, when?"
    ],
    "hl": [
-    "Elevate the part above the heart.",
-    "Compress with a snug, not tight, elastic wrap.",
-    "Always put a cloth barrier between the ice and the skin",
+    "Elevate the part above the heart",
+    "cloth barrier between the ice",
     "15–20 minutes at a time",
-    "On a fresh, swollen injury or a suspected inflamed appendix"
-   ]
+    "snug, not tight, elastic wrap",
+    "Position and rest the part"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m10-x3-032",
@@ -1325,7 +1338,16 @@
    "rationale": "The anti-inflammatory diet emphasizes fruits, vegetables, fish, whole grains, olive oil, and omega-3 fats, and the dietitian may add probiotics and antioxidants. It limits saturated fat, cholesterol, and high-glycemic foods such as white bread and sweets. Pastries can be tempting to include because they may be labeled \"low fat,\" but they are high-glycemic foods that spike blood sugar.",
    "takeaway": "Anti-inflammatory eating: more omega-3s, produce, whole grains, and probiotics; less sugar, saturated fat, and processed food.",
    "hintContent": "Sort each item into the anti-inflammatory pattern or the Western pattern.",
-   "hintStrategy": "Judge each food on its own; do not assume an equal split between right and wrong options."
+   "hintStrategy": "Judge each food on its own; do not assume an equal split between right and wrong options.",
+   "hlChecked": true,
+   "hl": [
+    "more omega-3s, antioxidants, and probiotics",
+    "fruits, vegetables, fish, whole grains"
+   ],
+   "guide": [
+    "nursing-interventions|Who else helps with chronic inflammation?",
+    "nursing-interventions|How do you help prevent inflammation?"
+   ]
   },
   {
    "id": "m10-x3-034",
@@ -2037,7 +2059,14 @@
    "rationale": "The best bedside checks of a young child's fluid status are mental status, capillary refill, and wet diapers. Lethargy, a capillary refill of 4 seconds, and no urine for 9 hours show that the brain, skin, and kidneys are not receiving enough blood, so the nurse acts and reports immediately. The normal BP is tempting to select because it is a vital sign, but children compensate so well that hypotension appears late.",
    "takeaway": "In infants, lethargy, slow capillary refill, and no wet diapers signal poor perfusion even with a normal BP.",
    "hintContent": "Which findings tell you about blood flow to the brain, skin, and kidneys?",
-   "hintStrategy": "Compare each value with age-appropriate norms rather than adult norms before selecting it."
+   "hintStrategy": "Compare each value with age-appropriate norms rather than adult norms before selecting it.",
+   "hlChecked": true,
+   "hl": [
+    "Check mental status",
+    "Count wet diapers",
+    "Check capillary refill",
+    "Children keep BP normal until they are close to collapse"
+   ]
   },
   {
    "id": "m10-x3-051",
@@ -2113,7 +2142,12 @@
    "rationale": "Older adults often show infection through new confusion, falls, weakness, refusing to get out of bed, or loss of appetite rather than a high fever. The RN teaches the UAP to report these new changes right away so the RN can assess and look for a source. Findings that match the resident's baseline do not need urgent reporting. The temperature option is tempting to select because any temperature seems important, but a 0.1 °C difference from baseline is insignificant.",
    "takeaway": "Teach UAP to report any new confusion, fall, weakness, or poor appetite in an older adult right away.",
    "hintContent": "Ask whether each finding is new for that resident or part of the baseline.",
-   "hintStrategy": "In delegation SATA, the UAP reports changes; the RN interprets them, so select every new change."
+   "hintStrategy": "In delegation SATA, the UAP reports changes; the RN interprets them, so select every new change.",
+   "hlChecked": true,
+   "hl": [
+    "report new confusion, falls, weakness, or poor appetite right away",
+    "Instead, early signs are often subtle"
+   ]
   },
   {
    "id": "m10-x3-053",
@@ -2198,7 +2232,12 @@
    "rationale": "Young children lose fluid quickly through fever and fast breathing because their total fluid volume is small. Parents should give weight-based doses of an antipyretic, offer small, frequent fluids, and track urine output. Aspirin is avoided during a viral illness because of the risk of Reye syndrome. Children's aspirin is tempting because the product is labeled for children, but the Reye syndrome risk applies to any aspirin product.",
    "takeaway": "Feverish child with a viral illness: weight-based acetaminophen, small frequent fluids, track output, and no aspirin.",
    "hintContent": "Think about dosing, fluids, and the drug that is dangerous with viral illness in children.",
-   "hintStrategy": "Eliminate any home-remedy option that increases fluid loss or uses a drug with a known pediatric risk."
+   "hintStrategy": "Eliminate any home-remedy option that increases fluid loss or uses a drug with a known pediatric risk.",
+   "hlChecked": true,
+   "hl": [
+    "use weight-based acetaminophen, small frequent fluids, and output tracking",
+    "Calculate every drug dose by weight in kilograms"
+   ]
   },
   {
    "id": "m10-x3-055",
@@ -2237,7 +2276,13 @@
    "rationale": "A young child's large tongue, narrow trachea, and prominent lymph tissue mean that swelling that would only make an adult hoarse can close a toddler's airway. A hoarse cry, stridor, or drooling after an allergen exposure signals upper airway involvement, and epinephrine is given now. Local welts and itching are expected local reactions. Crying is tempting to select because it is distressing, but a strong cry actually shows the child is moving air.",
    "takeaway": "In a young child, a hoarse cry, stridor, or drooling after an allergen means airway swelling; give epinephrine now.",
    "hintContent": "Which findings reflect swelling of the upper airway rather than a local skin reaction?",
-   "hintStrategy": "Sort each finding as local versus airway; only airway findings answer this stem."
+   "hintStrategy": "Sort each finding as local versus airway; only airway findings answer this stem.",
+   "hlChecked": true,
+   "hl": [
+    "Drooling, a muffled voice, or stridor = airway threat",
+    "a hoarse cry or stridor is an emergency",
+    "gives epinephrine now"
+   ]
   },
   {
    "id": "m10-x3-056",

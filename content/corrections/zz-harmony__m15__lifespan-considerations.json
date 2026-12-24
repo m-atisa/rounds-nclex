@@ -1,0 +1,76 @@
+[
+ {
+  "id": "m15c-040",
+  "set": {
+   "hl": [
+    "Fever, fast breathing (such as RR 28)",
+    "SpO₂ below 95%",
+    "Fetal tachycardia"
+   ]
+  },
+  "why": "Follow-up column rows were not all highlighted"
+ },
+ {
+  "id": "m15c-042",
+  "set": {
+   "hl": [
+    "above the sternum, between ribs",
+    "Grunting, nasal flaring, head bobbing, stridor at rest"
+   ]
+  },
+  "why": "Retractions row was not highlighted"
+ },
+ {
+  "id": "m15c-045",
+  "set": {
+   "hl": [
+    "New confusion, below baseline",
+    "Faster heart rate and breathing rate",
+    "Crackles in one area",
+    "Sudden confusion is a hypoxia clue"
+   ]
+  },
+  "why": "Confusion and fast-rate rows were not highlighted"
+ },
+ {
+  "id": "m15-x2-026",
+  "set": {
+   "hl": [
+    "Rate in range: infant 30–60",
+    "irregular breathing, pauses under about 20 seconds",
+    "blue hands and feet, pink trunk",
+    "Front-to-back and side-to-side widths"
+   ]
+  },
+  "why": "Normal infant rate row was not highlighted"
+ },
+ {
+  "lesson": "m15/lifespan-considerations",
+  "find": "Monitor oxygenation during labor to protect the baby's oxygen.",
+  "replace": "Monitor the mother's oxygenation and the fetal heart rate, as prescribed, during illness and labor. The baby depends on her oxygen.",
+  "why": "Guide limited monitoring to labor and left out the fetal heart rate"
+ },
+ {
+  "id": "m15-x2-030",
+  "set": {
+   "hl": [
+    "Monitor the mother's oxygenation and the fetal heart rate",
+    "Side-lying helps",
+    "Involve both the pulmonologist",
+    "Check every medicine before giving it"
+   ]
+  },
+  "why": "Points to the monitoring line"
+ },
+ {
+  "id": "m15-x2-037",
+  "set": {
+   "hl": [
+    "Shorter, narrower airway",
+    "Lung tissue is not fully developed",
+    "Children under 6 breathe mainly with the diaphragm"
+   ]
+  },
+  "why": "Diaphragm line was not highlighted"
+ }
+]

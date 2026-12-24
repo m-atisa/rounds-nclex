@@ -1,0 +1,94 @@
+[
+ {
+  "lesson": "m29/self-development",
+  "find": "Break a skill into small steps. Praise a specific effort",
+  "replace": "Break a skill into small steps, and allow time to practice with help. Praise a specific effort",
+  "why": "Adds practice."
+ },
+ {
+  "id": "m29-u6-003",
+  "set": {
+   "hl": [
+    "Break a skill into small steps, and allow time to practice",
+    "Praise a specific effort"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-u6-005",
+  "set": {
+   "hl": [
+    "Ask what a change means",
+    "Ask about valued roles, mood, coping",
+    "Look for strengths too, such as past coping",
+    "Ask who the client wants involved"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-u6-022",
+  "set": {
+   "hl": [
+    "Ask what roles and contributions matter most",
+    "Explore adapted ways to keep mentoring",
+    "Work with rehab and social work",
+    "Involve him in choosing goals"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-009",
+  "set": {
+   "hl": [
+    "Reflect on your reactions",
+    "Ask for supervision when your feelings get in the way",
+    "The client should never have to manage your feelings"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-021",
+  "set": {
+   "hl": [
+    "Assign the same caregivers when you can",
+    "Offer safe, limited choices",
+    "let them touch safe supplies"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-022",
+  "set": {
+   "hl": [
+    "The task is to develop skills and competence. Success brings pride and confidence"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-024",
+  "set": {
+   "hl": [
+    "Encourage play, imagination, and questions. Give simple explanations",
+    "Doing every task for a child blocks mastery"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m29-x1-025",
+  "set": {
+   "hl": [
+    "Reflect on your reactions",
+    "Ask for supervision when your feelings get in the way",
+    "Check your own beliefs before you label"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

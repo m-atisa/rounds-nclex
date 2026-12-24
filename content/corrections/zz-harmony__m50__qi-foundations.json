@@ -1,0 +1,129 @@
+[
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "asks whether quality differs between groups.",
+  "replace": "asks whether quality differs between groups. Close a gap by standardizing care, teaching staff about bias, and tracking results by group.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "So your discharge teaching matters.",
+  "replace": "So your discharge teaching matters. Have the client show skills such as inhaler use, confirm they can get the medicines, and set early follow-up.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "Report suspicion without waiting for proof.",
+  "replace": "Report suspicion without waiting for proof. Chart the injuries objectively with exact quotes, and tell the provider.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m50/qi-foundations",
+  "find": "corrupts these data and can hide decline.",
+  "replace": "corrupts these data and can hide decline. Chart at the time of care, and never leave out an event such as a fall.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m50-pro-009",
+  "set": {
+   "hl": [
+    "You interview the client privately, chart",
+    "You also ask about advance directives",
+    "Legal issues · Following federal"
+   ],
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-pro-010",
+  "set": {
+   "hl": [
+    "Quality dashboards are built",
+    "Copy-forward or late charting",
+    "Chart at the time of care"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-006",
+  "set": {
+   "hl": [
+    "Close a gap by standardizing care",
+    "Equitable · Care that does not vary"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-010",
+  "set": {
+   "hl": [
+    "Have the client show skills such as inhaler",
+    "confirm the client can get the medicines, and book follow-up",
+    "Cannot afford a discharge medicine"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-019",
+  "set": {
+   "hl": [
+    "Child abuse: universal reporting",
+    "Report suspicion without waiting for proof",
+    "Chart the injuries objectively"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-025",
+  "set": {
+   "hl": [
+    "Quality dashboards are built",
+    "Copy-forward or late charting",
+    "Chart at the time of care"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-029",
+  "set": {
+   "hl": [
+    "Give high-quality care regardless of race",
+    "Cannot afford a discharge medicine"
+   ],
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?",
+    "qi-foundations|How do laws and payment push quality?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-031",
+  "set": {
+   "hl": [
+    "If staff fear punishment",
+    "Talk with that manager first about how blame",
+    "is used to see whether staff feel comfortable"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m50-x1-097",
+  "set": {
+   "hl": [
+    "Give high-quality care regardless of race",
+    "Legal issues · Following federal"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

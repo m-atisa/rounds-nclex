@@ -63,7 +63,12 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Breathing comes before pain",
+    "Sit upright; oxygen and inhalers"
+   ]
   },
   {
    "id": "m3-ca-003",
@@ -194,7 +199,15 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A CPOT score above 2 suggests pain",
+    "Rescore with the same tool"
+   ],
+   "guide": [
+    "comfort-alterations|When the client cannot self-report"
+   ]
   },
   {
    "id": "m3-ca-007",
@@ -234,7 +247,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Try self-report: yes/no",
+    "Search for causes: surgery",
+    "Observe behavior with a fitting tool",
+    "Ask a proxy"
+   ]
   },
   {
    "id": "m3-ca-008",
@@ -265,7 +285,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Watch for referred pain",
+    "A heart attack may show only as",
+    "Get vital signs, oxygen saturation, and an ECG"
+   ]
   },
   {
    "id": "m3-ca-009",
@@ -334,7 +360,18 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Children may fear the exam",
+    "Children and clients with mental impairments may cry",
+    "Client points to one of six faces"
+   ],
+   "guide": [
+    "comfort-alterations|Exam, diagnostic tests, and lifespan considerations",
+    "comfort-alterations|When the client cannot self-report",
+    "comfort-alterations|Pain scales for clients who can self-report"
+   ]
   },
   {
    "id": "m3-ca-011",
@@ -435,7 +472,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "It is subjective, so ask the client",
+    "Audible, labored breathing; stridor"
+   ]
   },
   {
    "id": "m3-ca-014",
@@ -646,7 +688,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Vomiting for days",
+    "track intake, output, and weight"
+   ]
   },
   {
    "id": "m3-ca-020",
@@ -778,7 +825,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "A caregiver may feel torn",
+    "Watch for isolation, guilt"
+   ]
   },
   {
    "id": "m3-ca-024",
@@ -1289,7 +1341,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Her right knee and hips hurt too",
+    "the core triad of chronic pain",
+    "Widespread burning pain suggests more"
+   ]
   },
   {
    "id": "m3-ca-039",

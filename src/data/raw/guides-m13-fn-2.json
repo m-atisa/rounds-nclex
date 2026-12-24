@@ -147,10 +147,10 @@
      "source": "Module 13 study guide §3, Alterations and Therapies table, p. 926, and narrative p. 928; complications added for the NCLEX",
      "body": "<p>A <b>fracture</b> is a break in a bone. Cues are pain, limited movement, and a break seen on x-ray. In an <b>open fracture</b>, bone pokes through the skin. Severity depends on the force, such as a fall, and on how strong the bone is.</p><p>A <b>hip fracture</b> breaks the upper femur at the head, neck, or trochanters. Look for a leg that is shorter and turned outward, with groin or hip pain. Sports and crashes cause them in young people. In older adults, a hip fracture lowers quality of life and raises the risk of death.</p><p>Therapies from your course: ice to limit swelling, medicines for pain and swelling and to prevent infection, and immobilization with a splint, brace, cast, or traction. Surgery may stabilize or replace the bone.</p>",
      "bullets": [
-      "<b>Cast care:</b> elevate and ice early. Keep it dry. Never push objects inside. Report a hot spot, foul smell, or drainage.",
+      "<b>Cast care:</b> elevate and ice early. Keep it dry. Never push objects inside. Report a hot spot, foul smell, drainage, numbness, or toes or fingers that will not move.",
       "<b>Compartment syndrome:</b> pain out of proportion, worse with passive stretch, and not relieved by opioids. Lost pulses come late. Keep the limb at heart level and call the provider now.",
       "<b>Fat embolism:</b> after long-bone or pelvic fractures, often within 72 hours. Watch for low oxygen, confusion, and petechiae on the chest.",
-      "<b>Open fracture:</b> cover with a sterile dressing. Expect antibiotics and a tetanus check.",
+      "<b>Open fracture:</b> cover with a sterile dressing and splint the limb. Expect antibiotics and a tetanus check.",
       "Fat embolism or lung clot with low oxygen: raise the head of the bed, give oxygen, and stay with the client while you call for rapid response."
      ],
      "check": {
@@ -162,7 +162,7 @@
      "heading": "Back problems, herniated disk, and scoliosis",
      "keyIdea": "Disk pain spreads along the nerve; treat with brief rest, medicines, and therapy, and treat new bowel or bladder loss as an emergency.",
      "source": "Module 13 study guide §3, Alterations and Therapies table, p. 927, and narrative p. 928; cauda equina warning added for the NCLEX",
-     "body": "<p><b>Back problems</b> come from trauma, worn disks, muscle irritation, and pregnancy. Poor posture, poor lifting, extra weight, and low fitness add strain over time.</p><p>In a <b>herniated disk</b>, a disk slips out of place or ruptures. A low back disk sends pain into the buttocks and legs. A disk in the neck sends pain into the shoulders and arms. Tingling, numbness, spasms, and weakness follow the nerve. Therapies are rest, pain and muscle-spasm medicines, physical therapy, complementary approaches, and surgery. Keep rest short. Clients heal faster when they stay as active as pain allows.</p><p><b>Red flag:</b> new loss of bowel or bladder control, numbness in the groin, or worsening leg weakness. This may be cauda equina syndrome, a surgical emergency.</p><p><b>Scoliosis</b> is a sideways S- or C-shaped curve. Look for uneven shoulders or hips and leaning to one side. Severe curves can make breathing hard. Care includes regular checkups, back-strengthening exercise, a brace to stop the curve from worsening, surgery, and emotional support.</p>",
+     "body": "<p><b>Back problems</b> come from trauma, worn disks, muscle irritation, and pregnancy. Poor posture, poor lifting, extra weight, and low fitness add strain over time.</p><p>In a <b>herniated disk</b>, a disk slips out of place or ruptures. A low back disk sends pain into the buttocks and legs. A disk in the neck sends pain into the shoulders and arms. Tingling, numbness, spasms, and weakness follow the nerve. Therapies are rest, pain and muscle-spasm medicines, physical therapy, complementary approaches, and surgery. Keep rest short. Clients heal faster when they stay as active as pain allows.</p><p><b>Red flag:</b> new loss of bowel or bladder control, trouble starting urine, numbness in the groin, or worsening leg weakness. This may be cauda equina syndrome, a surgical emergency.</p><p><b>Scoliosis</b> is a sideways S- or C-shaped curve. Look for uneven shoulders or hips and leaning to one side. Severe curves can make breathing hard. Care includes regular checkups, back-strengthening exercise, a brace to stop the curve from worsening, surgery, and emotional support.</p>",
      "check": {
       "q": "A client with a herniated lumbar disk says, “Since this morning I can’t tell when I need to pee.” What is your priority?",
       "a": "Report it to the provider at once. New bladder changes suggest cauda equina syndrome, which needs urgent imaging and surgery."
@@ -172,7 +172,7 @@
      "heading": "Spinal cord injury: protect the airway and spine",
      "keyIdea": "An SCI is an emergency; keep the spine aligned, watch breathing after neck injuries, and know autonomic dysreflexia.",
      "source": "Module 13 study guide §3, Alterations and Therapies table, p. 927, and narrative p. 928; autonomic dysreflexia added for the NCLEX",
-     "body": "<p>A <b>spinal cord injury</b> often causes lasting paralysis. Causes include crashes, assaults, gunshots, sports, and falls. Below the injury, expect weakness or numbness, spasticity, pain, and loss of bowel and bladder control.</p><p>The level matters. A <b>cervical</b> injury affects arms, legs, and trunk. Its most serious effect is paralysis of the breathing muscles, so watch breathing first. Thoracic and lumbosacral injuries affect the legs and may cause bowel and bladder loss.</p><p>Therapies include spine immobilization, bed rest, and spinal traction. Medicines reduce pain and swelling. Surgery removes tissue, fluid, or objects pressing on the cord. Physical and occupational therapy come next. Logroll the client and keep the spine aligned.</p>",
+     "body": "<p>A <b>spinal cord injury</b> often causes lasting paralysis. Causes include crashes, assaults, gunshots, sports, and falls. Below the injury, expect weakness or numbness, spasticity, pain, and loss of bowel and bladder control.</p><p>The level matters. A <b>cervical</b> injury affects arms, legs, and trunk. Its most serious effect is paralysis of the breathing muscles, so watch breathing first. For shallow breaths or falling oxygen, give oxygen and call the rapid response team. Thoracic and lumbosacral injuries affect the legs and may cause bowel and bladder loss.</p><p>Therapies include spine immobilization, bed rest, and spinal traction. Medicines reduce pain and swelling. Surgery removes tissue, fluid, or objects pressing on the cord. Physical and occupational therapy come next. Logroll the client and keep the spine aligned.</p>",
      "bullets": [
       "<b>Autonomic dysreflexia</b> (injury at T6 or above): sudden very high blood pressure, pounding headache, and flushing above the injury.",
       "<b>First action:</b> sit the client upright with legs down. Then find the trigger, most often a full bladder or kinked catheter. Check for stool and skin pressure next. Notify the provider."
@@ -207,7 +207,7 @@
        [
         "Nursing tips",
         "Plan rest to save energy. Avoid hot baths, since heat can worsen symptoms.",
-        "Give medicines on time. Teach a wide stance and slow position changes. Check swallowing to prevent aspiration."
+        "Give medicines on time. Teach a wide stance, lifting the toes with each step, and slow position changes. If the feet freeze, rock side to side to restart. Check swallowing to prevent aspiration."
        ]
       ]
      },
@@ -256,7 +256,7 @@
        [
         "Foot",
         "Gout",
-        "Sudden red, hot, swollen big toe"
+        "Sudden red, hot, swollen big toe. To prevent flares: fluids, less alcohol, and fewer purine foods such as liver, sardines, and shellfish"
        ],
        [
         "Foot",
@@ -309,10 +309,11 @@
      "body": "<p>An <b>amputation</b> removes part or all of a limb. Causes include trauma, diabetes, and peripheral vascular disease. About 2 million people in the U.S. live with limb loss.</p><p>Amputation rates are about 4 times higher in Black Americans than in white Americans, a gap tied to diabetes, vascular disease, and unequal access to care. Long-term survival after an amputation for vascular disease is often poor. A client with diabetes who loses one leg is also at risk of losing the other, so teach daily checks of the remaining foot.</p><p>After surgery, a <b>compression dressing</b> promotes healing and limits edema. Watch for bleeding, infection (high after traumatic amputation), delayed healing, and pain in the residual limb. <b>Phantom limb pain</b> is real. Never dismiss it. Assess and treat it.</p><p>Your course lists the priorities: rehab, pain, infection, skin, psychosocial needs, mobility, teaching, and the home setting before discharge.</p>",
      "steps": [
       "Elevate the residual limb only as ordered, usually for the first day. Then keep it flat.",
-      "Do not place a pillow under a thigh or knee, and limit long sitting with hips bent.",
+      "Do not place a pillow under a thigh or knee, and limit long sitting with hips bent. Do the prescribed exercises that keep the knee and hip straight.",
       "If ordered and tolerated, position prone for short periods to stretch the hip.",
       "Wrap or apply a shrinker from far to near to shape the limb for a prosthesis.",
-      "Assess grief and body image; refer to peer support."
+      "Assess grief and body image; refer to peer support.",
+      "Teach daily checks of the residual limb with a mirror. Report redness, warmth, drainage, or skin breakdown."
      ],
      "check": {
       "q": "On day 3 after an above-knee amputation, a client rests with a pillow under the residual limb for comfort. What do you do?",
@@ -379,7 +380,7 @@
       "Possible leg clot: keep the client in bed, do not massage, and do not put a compression device on that leg. To prevent clots, keep pillows out from under the knees.",
       "Enoxaparin: inject into the belly at least 2 inches from the navel. Leave the air bubble in the prefilled syringe. Do not pull back or rub.",
       "Distended belly with no bowel sounds: hold food, drink, and oral medicines, and notify the provider.",
-      "Braden score of 18 or less means risk. Keep the head of the bed as low as the client's condition allows, and float the heels. Never rub red skin or use a donut cushion.",
+      "Braden score of 18 or less means risk. Keep the head of the bed at or below 30 degrees if the client's condition allows, and float the heels. Never rub red skin or use a donut cushion.",
       "Bone without weight bearing loses calcium into the urine. Stones can form and cause sudden flank pain that spreads to the groin."
      ]
     },

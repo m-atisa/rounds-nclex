@@ -1,0 +1,12 @@
+[
+ {"lesson":"m31/stress-response","find":"ask how the client handles stress.","replace":"ask how the client handles stress. Also ask about sleep and what has changed in life lately.","why":"Asking about life changes was not stated"},
+ {"lesson":"m31/stress-response","append":{"section":"Allostasis and allostatic load: the price of adapting","field":"bullets","value":"<b>To lower the load:</b> arrange breaks such as respite care, set a bedtime routine, and check blood pressure regularly."},"why":"Respite and monitoring were not taught"},
+ {"lesson":"m31/stress-response","find":"harder to control in diabetes.","replace":"harder to control in diabetes. Teach clients with diabetes to check it more often and call if it stays high.","why":"Monitoring advice was not stated"},
+ {"lesson":"m31/stress-response","find":"Low SpO₂ needs oxygen first.","replace":"Low SpO₂ needs oxygen first. Raise the head of the bed too.","why":"Positioning was not stated"},
+ {"id":"m31-sr-006","set":{"hl":["Blood pressure stays high, which strains the heart","Cortisol keeps glucose high and weakens immune defenses","Sleep suffers, so the body never fully recovers","so the client can look fine"],"guide":["stress-response|Why chronic stress raises illness risk","stress-response|Resistance, exhaustion, and diseases of adaptation"]},"why":"BP, infection and feeling fine were not highlighted"},
+ {"id":"m31-sr-007","set":{"hl":["the wear and tear is allostatic load","It is the total physical and psychologic cost","Healthy ones, like yoga and exercise, lower the load","Unhealthy ones, like smoking"]},"why":"The habits half of the answer was not highlighted"},
+ {"id":"m31-sr-013","set":{"hl":["trouble falling or staying asleep","tension headaches, neck and back pain","frequent colds or infections","temperature may dip during the shock phase"]},"why":"Infection and BP lines were not highlighted"},
+ {"id":"m31-sr-022","set":{"hl":["Also ask about sleep and what has changed in life lately","frequent colds or infections"]},"why":"Points to the added line"},
+ {"id":"m31-sr-025","set":{"hl":["check it more often and call if it stays high","A high glucose in a client with diabetes during a family crisis"]},"why":"Points to the added line; the type 1 line did not fit"},
+ {"id":"m31-sr-037","set":{"hl":["arrange breaks such as respite care","exercise, yoga, sleep, healthy eating, social support"]},"why":"Points to the added line"}
+]

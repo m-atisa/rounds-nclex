@@ -1070,7 +1070,12 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "You may delegate routine data collection",
+    "Assessment, teaching, and deciding what findings mean stay with you"
+   ]
   },
   {
    "id": "m10-x1-028",
@@ -1839,9 +1844,12 @@
     "classic-signs|Why is it red and warm?"
    ],
    "hl": [
-    "Always compare with the same spot on the other side. Asking the client or using a thermometer on the skin is not accurate.",
-    "Outline redness with a skin marker and note the date and time."
-   ]
+    "check warmth with the back of your hand",
+    "Always compare with the same spot on the other side",
+    "Inspect in good light",
+    "Outline redness with a skin marker"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m10-x1-049",
@@ -2798,7 +2806,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "make the vessels widen",
+    "make capillary walls leaky",
+    "drift to the vessel edges"
+   ]
   },
   {
    "id": "m10-x1-072",

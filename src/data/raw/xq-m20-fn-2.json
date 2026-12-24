@@ -295,7 +295,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Later come high potassium, dysrhythmias",
+    "Treat high potassium and dysrhythmias"
+   ]
   },
   {
    "id": "m20-ta-010",
@@ -326,7 +331,17 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "For frostbite, treat hypothermia first",
+    "Remove wet clothing to stop evaporation",
+    "So warm the trunk first"
+   ],
+   "guide": [
+    "thermo-alterations|Frostbite, chilblains, and rewarming that fails",
+    "thermo-alterations|Rewarming safely: trunk first, handle gently"
+   ]
   },
   {
    "id": "m20-ta-011",
@@ -654,7 +669,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Mental status is the deciding cue",
+    "Look for confusion, slurred speech",
+    "exertional heat stroke often sweats"
+   ]
   },
   {
    "id": "m20-ta-021",
@@ -918,7 +939,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Adults over 75 sense temperature poorly",
+    "people without cooling or heat",
+    "Medicines that impair cooling"
+   ]
   },
   {
    "id": "m20-ta-029",
@@ -1036,7 +1063,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Fever care (Part 1)"
+   ],
+   "guide": [
+    "thermo-alterations|Worked case: Mr. Kierstein's fever after travel",
+    "thermo-alterations|Teaching at home and across care settings"
+   ]
   },
   {
    "id": "m20-ta-032",
@@ -1148,7 +1183,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Give pain medicine as prescribed",
+    "Then rewarm the part in water",
+    "Give tetanus prophylaxis",
+    "Pad and raise it afterward"
+   ]
   },
   {
    "id": "m20-ta-035",
@@ -1454,7 +1496,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Infants have a large head",
+    "Adults over 75 sense temperature poorly"
+   ]
   }
  ]
 }

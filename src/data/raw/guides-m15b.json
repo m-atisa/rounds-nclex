@@ -152,7 +152,7 @@
        [
         "Pursed-lip breathing",
         "In through the nose for about 2 counts. Out through pursed lips for 4 or more counts.",
-        "Keeps small airways open and lets trapped air out. For COPD and asthma."
+        "Keeps small airways open and lets trapped air out. For COPD and asthma, above all with activity such as climbing stairs."
        ],
        [
         "Diaphragmatic breathing",
@@ -948,7 +948,8 @@
       "Do not strip or milk the tubing routinely. Gently squeeze only per policy to move clots.",
       "Mark new crepitus. Report it if it spreads.",
       "Give pain medicine so the client can cough, deep breathe, use the IS, and walk. These help the lung re-expand.",
-      "Keep a sterile occlusive (petroleum) dressing and a bottle of sterile water at the bedside."
+      "Keep a sterile occlusive (petroleum) dressing and a bottle of sterile water at the bedside.",
+      "<b>Delegate:</b> UAP can take vital signs, and walk or turn a stable client with the unit low and the tubing free of kinks. The RN assesses, teaches, and judges drainage."
      ],
      "example": "Two days after a chest tube for a spontaneous pneumothorax, the water seal bubbled on breath out last shift. Now it bubbles continuously. The client is calm, RR 18, SpO₂ 96%. First, check the dressing and every connection, starting at the client. Do not clamp for an hour, turn up the suction, or chart it as expected."
     },
@@ -1005,17 +1006,17 @@
      "heading": "How is a chest tube removed?",
      "keyIdea": "Treat pain first, have the client hold a breath or bear down, seal the site, then watch for the lung to collapse again.",
      "source": "Added for the NCLEX — not in course materials",
-     "body": "<p>The tube is ready to come out when the lung has re-expanded on x-ray, there is no air leak, and drainage is minimal. The provider removes it.</p>",
+     "body": "<p>The tube is ready to come out when the lung has re-expanded on x-ray, breath sounds are equal on both sides, there is no air leak, and drainage is minimal. The provider removes it.</p>",
      "steps": [
       "Give the prescribed pain medicine about 30 minutes before.",
       "Have an airtight petrolatum gauze dressing ready.",
       "Teach the client to take a deep breath and hold it, or bear down (Valsalva), as the tube is pulled. Breathing in could pull air into the chest.",
       "Cover the site right away.",
-      "Watch for shortness of breath, falling SpO₂, decreased breath sounds, or crepitus. These can mean the pneumothorax came back. A follow-up x-ray is usually done."
+      "Watch for shortness of breath, falling SpO₂, decreased breath sounds, or crepitus. These can mean the pneumothorax came back. Sit the client up and give oxygen first, keep the dressing on, and call the provider. A follow-up x-ray is usually done."
      ],
      "bullets": [
       "After a spontaneous pneumothorax, teach smoking cessation.",
-      "Teach that a pneumothorax can come back. Seek care at once for sudden chest pain or shortness of breath. Do not fly until the provider clears it. Scuba diving is usually ruled out after a spontaneous pneumothorax."
+      "Teach that a pneumothorax can come back. Seek care at once for sudden chest pain or shortness of breath. Keep the visit for a repeat chest x-ray. Do not fly until the provider clears it. Scuba diving is usually ruled out after a spontaneous pneumothorax."
      ]
     },
     {
@@ -1620,7 +1621,7 @@
        [
         "Respiratory infections",
         "Inflammation and mucus block airways. Infection can reach alveoli (pneumonia).",
-        "Hand hygiene. Vaccines to reduce spread of preventable disease."
+        "Hand hygiene. Avoid close contact with sick people. Vaccines to reduce spread of preventable disease."
        ],
        [
         "Hemoglobin disorders",

@@ -307,7 +307,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "healthcare-financing|How do people get private coverage?"
+   ],
+   "hl": [
+    "the RN goes and assesses the client first",
+    "first ask which medicines changed"
+   ]
   },
   {
    "id": "m47-x2-008",
@@ -944,7 +952,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "COBRA usually lets",
+    "The client pays the full premium",
+    "Job loss also opens a",
+    "Lower income may also mean Medicaid"
+   ]
   },
   {
    "id": "m47-x2-026",
@@ -1018,7 +1033,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Part A covers only short-term skilled nursing facility care",
+    "Skilled care needs a nurse or therapist"
+   ]
   },
   {
    "id": "m47-x2-028",
@@ -1141,7 +1161,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "No denial or higher price for preexisting conditions",
+    "Evidence-based preventive services with no cost-sharing",
+    "No annual dollar limits",
+    "Dependents may stay on a parent’s plan"
+   ]
   },
   {
    "id": "m47-x2-030",
@@ -1258,7 +1285,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "A PCP acts as",
+    "covers only network providers, except emergencies",
+    "Even the HMO covers emergencies out of network"
+   ]
   },
   {
    "id": "m47-x2-033",
@@ -1333,7 +1366,12 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "It can pay for prescriptions and visits",
+    "Ask the prescriber about a lower-cost option"
+   ]
   },
   {
    "id": "m47-x2-035",

@@ -44,7 +44,14 @@
     "Correct. Dependent pitting edema shows fluid backing up into the body's veins (right-sided failure), made worse by the missed diuretic and high sodium intake."
    ],
    "rationale": "Without the diuretic and after a salty meal, this client's weak heart is overloaded with volume. Left-sided failure backs fluid into the lungs (crackles, orthopnea) and an overstretched ventricle produces an S3. Right-sided failure — most often caused by left-sided failure — backs fluid into the systemic veins (JVD, dependent edema). Equal 2+ pulses and an inspiratory split S2 are normal findings.",
-   "takeaway": "Left = Lungs (crackles, orthopnea, S3); Right = Rest of the body (JVD, edema). An S3 in an adult with HF means volume overload."
+   "takeaway": "Left = Lungs (crackles, orthopnea, S3); Right = Rest of the body (JVD, edema). An S3 in an adult with HF means volume overload.",
+   "hlChecked": true,
+   "hl": [
+    "The client may sleep propped up or in a recliner",
+    "a new S3 means volume overload",
+    "Jugular vein distention",
+    "Dependent pitting edema"
+   ]
   },
   {
    "id": "m16d-002",
@@ -386,7 +393,13 @@
     "Correct. Tremors make the radial pulse hard to count in older adults, and age-related heart changes make the apical pulse more accurate."
    ],
    "rationale": "Use the apical pulse when the peripheral pulse is irregular or unreliable, for clients with cardiac, pulmonary, or renal disease, for infants and children up to about 2–3 years, and before heart-rate medications. In older adults with tremors, the apical pulse is more accurate.",
-   "takeaway": "Apical pulse: young children, irregular rhythms, heart-rate medications, and older adults whose radial pulse is hard to count."
+   "takeaway": "Apical pulse: young children, irregular rhythms, heart-rate medications, and older adults whose radial pulse is hard to count.",
+   "hlChecked": true,
+   "hl": [
+    "When the peripheral pulse is irregular or unavailable",
+    "For newborns, infants, and children up to age 2–3 years",
+    "Before giving medicines that could affect heart rate"
+   ]
   },
   {
    "id": "m16d-012",

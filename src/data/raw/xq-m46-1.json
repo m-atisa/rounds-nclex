@@ -361,7 +361,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "When a plan fails, look for a life barrier",
+    "Skips doses to stretch pills",
+    "Lives alone; no ride after a procedure"
+   ]
   },
   {
    "id": "m46-x1-011",
@@ -966,10 +972,12 @@
     "prevention-settings|What is health literacy?"
    ],
    "hl": [
-    "You cannot judge it by looks or schooling.",
-    "Teach 2–3 key points, safety first.",
-    "Written sheets back up, never replace, teaching."
-   ]
+    "Use plain words: “high blood pressure,”",
+    "Teach 2–3 key points, safety first",
+    "Demonstrate. Check numeracy",
+    "Tell me how you will take this tomorrow morning"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m46-x1-027",
@@ -1616,11 +1624,14 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "guide": [
-    "care-models-access|Who is uninsured, underinsured, or covered?"
+    "care-models-access|Who is uninsured, underinsured, or covered?",
+    "care-models-access|Worked case: uninsured client with chest pain"
    ],
    "hl": [
-    "sliding fee scale"
-   ]
+    "Anyone; sliding fee scale",
+    "social work for Medicaid or marketplace options"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m46-x1-045",
@@ -2376,7 +2387,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "LPNs collect data, give many medicines"
+   ]
   },
   {
    "id": "m46-x1-065",
@@ -2563,8 +2578,10 @@
     "delivery-models-resources|How do I delegate safely?"
    ],
    "hl": [
-    "check in at a set time, read each result, and reassess any abnormal one."
-   ]
+    "check in at a set time, read each result",
+    "train and watch the aide first"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m46-x1-070",
@@ -2712,7 +2729,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Allocate by clinical need and risk of harm",
+    "need, acuity, and likely benefit",
+    "ability to pay and status do not count"
+   ]
   },
   {
    "id": "m46-x1-074",
@@ -2811,7 +2834,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Good cost control removes waste and prevents harm",
+    "remove urinary catheters and IVs as soon as they are not needed"
+   ]
   },
   {
    "id": "m46-x1-077",
@@ -2886,7 +2914,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Take handoff and find unstable",
+    "Match clients to staff by acuity",
+    "Give specific directions: what, when",
+    "Check in at set times"
+   ]
   },
   {
    "id": "m46-x1-079",
@@ -3069,7 +3104,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "The RN keeps unstable, new, complex",
+    "LPNs take stable clients",
+    "they help with activities of daily living"
+   ]
   },
   {
    "id": "m46-x1-083",
@@ -3249,9 +3290,10 @@
     "delivery-models-resources|What are the nursing care delivery models?"
    ],
    "hl": [
-    "High continuity; strong nurse-client relationship",
-    "Needs more RNs"
-   ]
+    "It gives the most continuity but needs more RNs",
+    "High continuity; strong nurse-client relationship"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m46-x1-088",
@@ -3410,10 +3452,13 @@
     "delivery-models-resources|How do systems link to other nursing concepts?"
    ],
    "hl": [
-    "EMTALA, scope of practice, delegation rules",
     "Pushing for an interpreter",
-    "Giving a scarce bed by need, not insurance"
-   ]
+    "Giving a scarce bed by need",
+    "EHRs, barcoding, telehealth",
+    "EMTALA, scope of practice, delegation rules",
+    "tagging, removing, and reporting broken equipment"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m46-x1-092",

@@ -1,0 +1,233 @@
+[
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "find": "It is a quality tool, not part of the chart.",
+  "replace": "It is a quality tool, not part of the chart. Report near misses too, so the system gets fixed.",
+  "why": "Adds near-miss reporting."
+ },
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "find": "Supervise: not monitoring supervised staff closely enough.",
+  "replace": "Supervise: not monitoring supervised staff closely enough. Check the results of delegated tasks, and assess an unstable client yourself first.",
+  "why": "Adds follow-up on delegated results."
+ },
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "find": "Standards: not notifying the provider of changes in condition.",
+  "replace": "Standards: not notifying the provider of changes in condition. Hear about a change at handoff? Assess the client now, then call with current data.",
+  "why": "Adds what the next nurse does."
+ },
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "find": "Carefully assess fall risk and document all measures taken.",
+  "replace": "Carefully assess fall risk and document all measures taken. For a high-risk client, keep the bed low and locked, the alarm on, and the call light in reach. Offer toileting on a schedule. Check fall risk again when the condition or medicines change.",
+  "why": "Adds the basic fall precautions."
+ },
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "find": "The RN may delegate tasks, but not the nursing process or nursing judgment.",
+  "replace": "The RN may delegate tasks, but not the nursing process or nursing judgment. Vital signs, walking a stable client, and intake and output are tasks. Assessment, teaching, and evaluation are not.",
+  "why": "Adds examples of tasks."
+ },
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "find": "a retained sponge or a burn under anesthesia",
+  "replace": "a retained sponge, a burn under anesthesia, or surgery on the wrong site",
+  "why": "Adds wrong-site surgery."
+ },
+ {
+  "lesson": "m49/malpractice-standard-care",
+  "append": {
+   "section": "Preventing errors and responding to them",
+   "field": "bullets",
+   "value": "<b>Wrong drug or strength from the pharmacy?</b> Set it aside and call the pharmacy. Do not recalculate to make it work."
+  },
+  "why": "Adds the action for a product mismatch."
+ },
+ {
+  "id": "m49-pro-018",
+  "set": {
+   "hl": [
+    "Show assessments, actions, the client’s response, and provider notice",
+    "Quote the client when it helps",
+    "When you call a provider, record who, when"
+   ],
+   "guide": [
+    "malpractice-standard-care|Documentation and liability insurance",
+    "malpractice-standard-care|Worked case: the fall at 0300"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-pro-022",
+  "set": {
+   "hl": [
+    "not questioning orders when the client’s condition calls for it",
+    "not questioning incomplete or unreadable orders",
+    "not reporting unsafe practice to the proper people"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-pro-027",
+  "set": {
+   "hl": [
+    "Use clear orders, barcode scanning, double checks, and two identifiers",
+    "Report near misses too, so the system gets fixed",
+    "before giving any drug, know why the client is receiving it"
+   ],
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them",
+    "malpractice-standard-care|Box 49.1: four ways nurses are negligent"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-pro-031",
+  "set": {
+   "hl": [
+    "Malpractice needs all six elements",
+    "by commission (doing) or omission (not doing)",
+    "The injury resulted directly from the breach",
+    "a retained sponge"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-035",
+  "set": {
+   "hl": [
+    "don’t move him until assessed"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-037",
+  "set": {
+   "hl": [
+    "Check the results of delegated tasks, and assess an unstable client yourself first"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-042",
+  "set": {
+   "hl": [
+    "Set it aside and call the pharmacy"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-043",
+  "set": {
+   "hl": [
+    "Assess the client now, then call with current data"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-053",
+  "set": {
+   "hl": [
+    "Report near misses too, so the system gets fixed",
+    "Console; fix the system"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-055",
+  "set": {
+   "hl": [
+    "Chart promptly and objectively",
+    "Chart objective facts, with no blame and no mention of the incident report"
+   ],
+   "guide": [
+    "malpractice-standard-care|Documentation and liability insurance",
+    "malpractice-standard-care|Preventing errors and responding to them"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-056",
+  "set": {
+   "hl": [
+    "not charting or reporting findings, lab values, or status changes",
+    "Charts a potassium of 6.2 but never calls"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-057",
+  "set": {
+   "hl": [
+    "keep the bed low and locked, the alarm on",
+    "Offer toileting on a schedule",
+    "Carefully assess fall risk and document all measures taken"
+   ],
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them",
+    "malpractice-standard-care|Worked case: the fall at 0300"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-058",
+  "set": {
+   "hl": [
+    "Vital signs, walking a stable client, and intake and output are tasks",
+    "The RN may delegate tasks, but not the nursing process"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-059",
+  "set": {
+   "hl": [
+    "Assess the client first",
+    "Act to limit harm and notify the provider",
+    "Chart objective facts, with no blame",
+    "File an incident report"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-x1-098",
+  "set": {
+   "hl": [
+    "They find and correct noncompliance",
+    "They make sure tasks go to the right licensed and unlicensed staff"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m49-u7-007",
+  "set": {
+   "hl": [
+    "start safety measures at admission and keep them going",
+    "respond promptly to prevent harm",
+    "keep the bed low and locked",
+    "Check fall risk again when the condition or medicines change"
+   ],
+   "guide": [
+    "malpractice-standard-care|Four strategies to prevent negligence",
+    "malpractice-standard-care|Preventing errors and responding to them"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

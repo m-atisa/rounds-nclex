@@ -1,0 +1,76 @@
+[
+ {
+  "lesson": "m27/grief-lifespan",
+  "find": "Then guilt follows the relief.",
+  "replace": "Then guilt follows the relief. Tell the child that many kids feel both, and that it does not make them bad.",
+  "why": "No line taught what to say"
+ },
+ {
+  "lesson": "m27/grief-lifespan",
+  "find": "These call for support right away.",
+  "replace": "These call for support right away. Giving away valued things can be a warning sign of suicide.",
+  "why": "Two items use this cue; no line taught it"
+ },
+ {
+  "lesson": "m27/grief-lifespan",
+  "find": "and hospice for a client who is dying.",
+  "replace": "and hospice for a client who is dying. Hospice also supports the family for up to a year after the death.",
+  "why": "An item keys this; no line taught it"
+ },
+ {
+  "id": "m27-gl-007",
+  "set": {
+   "hl": [
+    "keep routines, invite questions",
+    "Use the real words: died and dead",
+    "Nothing you thought or did made this happen"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m27-gl-011",
+  "set": {
+   "hl": [
+    "Tell the child that many kids feel both",
+    "a child may feel grief mixed with relief"
+   ]
+  },
+  "why": "Response now taught"
+ },
+ {
+  "id": "m27-gl-012",
+  "set": {
+   "hl": [
+    "The child links every memory of the person",
+    "So the child avoids reminders",
+    "Nightmares, intrusive memories, and trouble learning"
+   ]
+  },
+  "why": "Avoidance lines were not highlighted"
+ },
+ {
+  "id": "m27-gl-015",
+  "set": {
+   "hl": [
+    "Healthy outlets include drawing",
+    "A child life specialist, school counselor"
+   ]
+  },
+  "why": "Child life line was not highlighted"
+ },
+ {
+  "id": "m27-gl-027",
+  "set": {
+   "hl": [
+    "Watch for changes in eating, hygiene, and taking medicines",
+    "Giving away valued things",
+    "Those who live alone often grieve through self-neglect"
+   ],
+   "guide": [
+    "grief-lifespan|Older adults: layered and symbolic losses"
+   ]
+  },
+  "why": "Open the part that teaches the cues"
+ }
+]

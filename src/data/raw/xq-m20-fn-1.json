@@ -77,7 +77,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Newborn placed on a cold metal scale",
+    "close incubator portholes",
+    "Keep cribs away from cold outside walls",
+    "delay the first bath"
+   ]
   },
   {
    "id": "m20-tp-003",
@@ -1008,7 +1015,12 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Then assess the client yourself",
+    "The RN can assign this task but keeps the judgment"
+   ]
   },
   {
    "id": "m20-tp-030",
@@ -1080,7 +1092,20 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "guide": [
+    "thermo-physiology|Focused assessment: look beyond the number",
+    "thermo-physiology|Choosing a site and delegating the task"
+   ],
+   "hl": [
+    "blisters, frostbite on nose",
+    "Lethargy and poor judgment as the core cools",
+    "detect acidosis and dangerous rhythms",
+    "Does the client have safe drinking water",
+    "Does alcohol or drug use play a part",
+    "Need a core value fast"
+   ]
   },
   {
    "id": "m20-tp-032",
@@ -1188,7 +1213,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Does the client have safe drinking water",
+    "Does alcohol or drug use play a part"
+   ]
   },
   {
    "id": "m20-tp-035",

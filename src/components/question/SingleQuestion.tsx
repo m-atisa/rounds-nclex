@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MODULE_BY_ID } from '../../data';
 import type { Question, Response } from '../../data/types';
 import { guideFitsBeside, useGuidePanel } from '../../lib/guide';
@@ -14,6 +14,8 @@ import { Feedback, Hints } from './Support';
 export function SingleQuestion({ q, inLesson }: { q: Question; inLesson?: boolean }) {
   const [item, setItem] = useState<SessionItem>(() => newItem(q));
   const recordAttempt = useProgress((s) => s.recordAttempt);
+  const markSeen = useProgress((s) => s.markSeen);
+  useEffect(() => markSeen(q.id), [q.id, markSeen]);
   const { open: openGuide, close: closeGuide } = useGuidePanel();
   const shownAt = useRef(performance.now());
   const answered = isAnswered(item.response);

@@ -141,7 +141,7 @@
        [
         "Myocardium",
         "Middle layer of cardiac muscle cells (myofibrils).",
-        "Most of the pumping muscle. Damaged in a heart attack."
+        "Most of the pumping muscle. Damaged in a heart attack, when a blocked coronary artery cuts off its oxygen."
        ],
        [
         "Endocardium",
@@ -219,7 +219,7 @@
      "heading": "How does the heart feed itself?",
      "keyIdea": "The coronary arteries feed the heart muscle, and they fill mainly during diastole, between beats.",
      "source": "Perfusion slides 7, 11; diastolic filling added for the NCLEX",
-     "body": "<p>The heart is full of blood, but the thick muscle cannot soak oxygen from its own chambers. It needs its own supply line, the <b>coronary arteries</b>.</p><p>These arteries fill mostly during <b>diastole</b>, when the muscle relaxes. As the heart works harder, it uses more oxygen. A fast heart rate also shortens diastole. With narrowed arteries, the muscle then gets too little oxygen and hurts.</p>",
+     "body": "<p>The heart is full of blood, but the thick muscle cannot soak oxygen from its own chambers. It needs its own supply line, the <b>coronary arteries</b>.</p><p>These arteries fill mostly during <b>diastole</b>, when the muscle relaxes. As the heart works harder, it uses more oxygen. Fever, pain, anxiety, and activity all speed the heart. A fast heart rate also shortens diastole. With narrowed arteries, the muscle then gets too little oxygen and hurts.</p>",
      "bullets": [
       "The <b>left main coronary artery</b> splits into the <b>left anterior descending (LAD)</b> and the <b>circumflex</b>. Together they feed much of the left ventricle, so a left main blockage is very dangerous.",
       "The <b>right coronary artery</b> gives off the <b>posterior descending artery</b>. It feeds the right ventricle, the bottom (inferior) wall of the left ventricle, and the back of the septum. In most people it also feeds the SA node, the heart’s pacemaker.",
@@ -590,7 +590,7 @@
      "bullets": [
       "<b>Expected:</b> a soft murmur in a newborn who is pink, feeding well, and has a normal SpO₂. Document and monitor.",
       "<b>Follow-up in an infant:</b> poor feeding, sweating or tiring during feeds, cyanosis (blue color), or low SpO₂.",
-      "<b>Follow-up in an adult:</b> a new loud murmur with dizziness, chest pain, or shortness of breath."
+      "<b>Follow-up in an adult:</b> a new loud murmur with dizziness, fainting, chest pain, or shortness of breath."
      ],
      "analogy": "A murmur is like a river. It is calm where the channel is wide and smooth. It rushes and roars where it squeezes through rocks or swirls backward.",
      "check": {
@@ -838,7 +838,8 @@
       "<b>Too slow:</b> fewer beats means CO falls directly. Check the <b>apical pulse before giving drugs that slow the heart</b>.",
       "<b>Too fast:</b> diastole gets so short the ventricles cannot fill. SV falls, so CO and BP drop even though the heart is racing. Example: atrial fibrillation at 156/min can drop BP from 128/76 to 88/54 with lightheadedness.",
       "<b>Too fast also</b> shortens coronary filling and raises the heart's oxygen demand. Chest pain can follow.",
-      "<b>Pulse deficit:</b> with a very fast irregular rate, some beats are too weak to reach the wrist. The apical rate is higher than the radial rate."
+      "<b>Pulse deficit:</b> with a very fast irregular rate, some beats are too weak to reach the wrist. The apical rate is higher than the radial rate.",
+      "<b>Teach for rate-slowing drugs:</b> check your pulse for a full minute before each dose, rise slowly, report dizziness, and never double or stop doses yourself."
      ],
      "example": "<b>At the bedside:</b> Mr. S is due for a heart-rate-slowing drug. Apical pulse is 46/min, BP 84/52 (usual 130/78), and he is dizzy sitting up. His low CO comes from a <b>slow rate</b>. <b>Hold the dose and notify the provider.</b> Follow any hold parameters on the order. If the rate and BP are above the limits and the client feels well, give the dose. Do not change the dose on your own."
     },
@@ -1320,7 +1321,7 @@
      "source": "Added for the NCLEX — not in course materials",
      "body": "<p>Rhythms matter because of their effect on perfusion. When an alarm sounds, look at the <b>client first</b>.</p><p>Loose electrodes, movement, shivering, and brushing teeth can make the monitor look chaotic. This is <b>artifact</b>. A person in true ventricular fibrillation has no pulse and is unresponsive.</p>",
      "bullets": [
-      "<b>Rhythm is hurting perfusion if you see:</b> dizziness, low BP, chest pain, shortness of breath, or confusion.",
+      "<b>Rhythm is hurting perfusion if you see:</b> dizziness, low BP, chest pain, shortness of breath, or confusion. A new rhythm with these signs comes before any stable or chronic rhythm.",
       "<b>Alarm shows chaos, client is talking:</b> assess the client, then check electrodes and leads.",
       "<b>Alarm shows chaos, client is unresponsive with no pulse:</b> call for help and start CPR per protocol.",
       "<b>Slow rhythm and the client feels faint while standing:</b> get the client safely down first.",
@@ -1661,7 +1662,8 @@
       "<b>Stockings:</b> smooth, with no wrinkles. <b>Never roll the top down.</b> A rolled band acts like a tourniquet.",
       "<b>Remove devices on schedule</b> per policy to check skin, pulses, color, and warmth.",
       "<b>Do not compress</b> a leg with signs of a clot. Hold the device, limit movement of that leg, and notify the provider.",
-      "Encourage early walking, ankle pumps, and fluids as allowed. Avoid pillows under the knees and crossed legs."
+      "Encourage early walking, ankle pumps, and fluids as allowed. Avoid pillows under the knees and crossed legs.",
+      "<b>Delegate:</b> after the RN checks the legs, a UAP can apply SCDs and must report calf pain, swelling, or numbness at once. The RN decides if compression is safe."
      ]
     },
     {

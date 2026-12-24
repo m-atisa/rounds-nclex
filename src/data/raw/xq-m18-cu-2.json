@@ -237,7 +237,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "prevent ophthalmia neonatorum",
+    "Wash only the outer ear with a cloth",
+    "keep sharp objects away from children"
+   ]
   },
   {
    "id": "m18-sa-008",
@@ -312,10 +318,11 @@
     "sensory-assessment-screening|Lifespan screening: newborns to older adults"
    ],
    "hl": [
-    "An eye that still turns in or out after about 4 months needs follow-up.",
-    "A white pupil or a missing red reflex needs prompt referral.",
-    "The cover test and corneal light reflex check eye alignment."
-   ]
+    "An eye that still turns in or out after about 4 months",
+    "A white pupil or a missing red reflex",
+    "An eye that shifts to focus during the cover test"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m18-sa-010",

@@ -1,0 +1,41 @@
+[
+ {
+  "lesson": "m16/promotion-interventions",
+  "find": "vital signs, weights, I&O. The nurse keeps",
+  "replace": "vital signs, weights, I&O, and help with walking. The nurse keeps",
+  "why": "Two delegation items key assisted walking"
+ },
+ {
+  "id": "m16-036",
+  "set": {
+   "hl": [
+    "Focus teaching on risks that are both abnormal and changeable",
+    "Quit smoking",
+    "Lower high blood cholesterol"
+   ]
+  },
+  "why": "Cholesterol row was not highlighted"
+ },
+ {
+  "id": "m16-050",
+  "set": {
+   "hl": [
+    "offers supervised exercise, education, and counseling",
+    "always ask about supplements",
+    "You ask the client to review any herbal",
+    "If used, watch for low calcium"
+   ]
+  },
+  "why": "Supplement lines were not highlighted"
+ },
+ {
+  "id": "m16-x3-009",
+  "set": {
+   "hl": [
+    "Weight gain of about 1 kg",
+    "waking up short of breath"
+   ]
+  },
+  "why": "Night breathlessness line was not highlighted"
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "Check every pediatric dose against a reference.",
+  "replace": "Weigh the child in kilograms first. Pounds entered as kilograms more than double the dose. Check every pediatric dose against a reference.",
+  "why": "Guide did not say to verify the weight"
+ },
+ {
+  "id": "m51-mb-008",
+  "set": {
+   "hl": [
+    "Doses for children are based on weight in kilograms",
+    "Weigh the child in kilograms first",
+    "Pounds entered as kilograms"
+   ]
+  },
+  "why": "Points to the added lines"
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "Assess sedation before each dose; naloxone if breathing is depressed",
+  "replace": "Assess sedation before each dose. Drowsy but wakes: hold the opioid, coach deep breaths, stay, and call the provider. Cannot be roused, or breathing worsens: naloxone as ordered",
+  "why": "Row pointed straight to naloxone, but m51-mb-012 correctly keys stimulating the client and holding the opioid first"
+ },
+ {
+  "id": "m51-mb-012",
+  "set": {
+   "guide": [
+    "med-safety-basics|Tolerance, cumulative effects, and toxicity",
+    "med-safety-basics|Liver or kidney disease: when clearance fails"
+   ],
+   "hl": [
+    "Drowsy but wakes: hold the opioid",
+    "Sedatives and opioids can push a client"
+   ]
+  },
+  "why": "Points to the corrected row"
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "The provider sets a lower daily limit for acetaminophen.",
+  "replace": "The provider sets a lower daily limit for acetaminophen. Teach the client to avoid alcohol and to report new sleepiness or confusion. They should tell every provider and pharmacist about the liver disease.",
+  "why": "Guide had no home teaching for liver disease"
+ },
+ {
+  "id": "m51-mb-014",
+  "set": {
+   "hl": [
+    "The provider sets a lower daily limit",
+    "Teach the client to avoid alcohol",
+    "They should tell every provider and pharmacist"
+   ]
+  },
+  "why": "Points to the added lines"
+ },
+ {
+  "id": "m51-mb-027",
+  "set": {
+   "hl": [
+    "It includes errors, adverse reactions",
+    "Harm at a correct, normal dose",
+    "Harm caused by an error",
+    "Harm that earlier action could"
+   ]
+  },
+  "why": "Overdose line was not highlighted"
+ },
+ {
+  "lesson": "m51/med-safety-basics",
+  "find": "This is <b>polypharmacy</b>.",
+  "replace": "This is <b>polypharmacy</b>. Have the client bring in every bottle, and ask the provider whether each drug is still needed.",
+  "why": "Guide did not say how to review many drugs"
+ },
+ {
+  "id": "m51-mb-030",
+  "set": {
+   "guide": [
+    "med-safety-basics|Older adults: start low, go slow",
+    "med-safety-admin|Lifespan and home safety"
+   ],
+   "hl": [
+    "Have the client bring in every bottle",
+    "A new fall, confusion, or loss of appetite",
+    "Use one pharmacy. Keep a current list"
+   ]
+  },
+  "why": "Points to the added line"
+ }
+]

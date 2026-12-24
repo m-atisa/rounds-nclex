@@ -1,0 +1,76 @@
+[
+ {
+  "lesson": "m21/dressings-drains-npwt",
+  "find": "an air leak or a dislodged tube. Report it.",
+  "replace": "an air leak or a dislodged tube. Check the plug, tubing, and site first. Report it if you cannot fix it.",
+  "why": "Guide said report; item keys checking the system first"
+ },
+ {
+  "lesson": "m21/dressings-drains-npwt",
+  "find": "pressure, mode, seal, drainage, and foam pieces removed.",
+  "replace": "pressure, mode, seal, drainage, wound and skin, the client’s pain, and foam pieces removed and placed.",
+  "why": "Documentation item keys these"
+ },
+ {
+  "id": "m21-ddn-012",
+  "set": {
+   "hl": [
+    "delegate sterile dressing changes and cleansing irrigations",
+    "This applies only to stable wounds over 48 hours old",
+    "Delegating debridement by mechanical"
+   ]
+  },
+  "why": "Show the delegation rule itself"
+ },
+ {
+  "id": "m21-ddn-023",
+  "set": {
+   "hl": [
+    "Bulb will not stay compressed"
+   ]
+  },
+  "why": "Line now teaches the first action"
+ },
+ {
+  "id": "m21-ddn-026",
+  "set": {
+   "hl": [
+    "After surgery, output usually moves from",
+    "The amount goes down day by day"
+   ]
+  },
+  "why": "Show color and amount"
+ },
+ {
+  "id": "m21-ddn-027",
+  "set": {
+   "hl": [
+    "Sudden increase in output, or bright red drainage",
+    "Bulb will not stay compressed"
+   ]
+  },
+  "why": "Bleeding line was not highlighted"
+ },
+ {
+  "id": "m21-ddn-029",
+  "set": {
+   "hl": [
+    "change the outer dressing as often as needed",
+    "protect the skin around the site with a barrier",
+    "safety pin or clip is often placed",
+    "Place a precut drain sponge"
+   ]
+  },
+  "why": "Dressing-change line was not highlighted"
+ },
+ {
+  "id": "m21-ddn-036",
+  "set": {
+   "hl": [
+    "wound and skin, the client’s pain",
+    "compare the pump’s pressure and mode"
+   ]
+  },
+  "why": "Extended line covers every answer"
+ }
+]

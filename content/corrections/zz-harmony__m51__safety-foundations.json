@@ -1,0 +1,100 @@
+[
+ {
+  "lesson": "m51/safety-foundations",
+  "append": {
+   "section": "Fall-risk assessment",
+   "field": "bullets",
+   "value": "<b>Client wants to stay independent?</b> Respect that. Explain the risk, then plan bathroom trips together."
+  },
+  "why": "Adds how to respond to a client who resists help."
+ },
+ {
+  "id": "m51-sf-008",
+  "set": {
+   "hl": [
+    "Ask “what” and “why” about every medicine",
+    "Bring someone who can watch and speak up",
+    "report mistakes right away",
+    "Remind staff, family, and visitors to clean their hands"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-009",
+  "set": {
+   "hl": [
+    "Remind staff, family, and visitors to clean their hands",
+    "Report signs of infection, such as fever or redness",
+    "Tell your provider about any recent infections"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-019",
+  "set": {
+   "hl": [
+    "Stable now is not safe later: reassess often",
+    "the nurse keeps that duty",
+    "the nurse calls, using SBAR",
+    "screen staff and visitors for irritants"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-021",
+  "set": {
+   "hl": [
+    "faster breathing, falling SpO2, nasal flaring",
+    "SpO2 fell from 95% to 92%, RR rose to 34"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-027",
+  "set": {
+   "hl": [
+    "Tubes and openings: urinary catheter",
+    "Cognitive, memory, or sensory deficits",
+    "Bowel and bladder control",
+    "Mobility problems and assistive devices",
+    "Nutrition status"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-032",
+  "set": {
+   "hl": [
+    "new sweating (diaphoresis)",
+    "arm or leg weakness or numbness",
+    "new disorientation to time or place, hallucinations"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-037",
+  "set": {
+   "hl": [
+    "Respect that. Explain the risk, then plan bathroom trips together",
+    "age 65 or older, dizziness"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m51-sf-039",
+  "set": {
+   "hl": [
+    "keep the home and car smoke-free",
+    "Smokers change outer clothes and wash their hands"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

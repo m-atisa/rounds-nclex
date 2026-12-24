@@ -1,0 +1,132 @@
+[
+ {
+  "lesson": "m15/oxygen-therapy",
+  "find": "A cannula tops out at about 6 L/min.",
+  "replace": "If a titration order is in place, raise the head of the bed and turn the flow up within that range first. A cannula tops out at about 6 L/min.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/oxygen-therapy",
+  "find": "Good for COPD with CO₂ retention. Keep side ports open.",
+  "replace": "Good for COPD with CO₂ retention. The adapter must match the ordered percent. Keep side ports open.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/oxygen-therapy",
+  "find": "No smoking by anyone in the room or home.",
+  "replace": "No smoking or vaping by anyone in the room or home.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m15-021",
+  "set": {
+   "hl": [
+    "by anyone in the room or home",
+    "Keep oxygen away from open flames",
+    "Use water-based lubricant for dry lips"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-002",
+  "set": {
+   "hl": [
+    "If a titration order is in place",
+    "if they don't, escalate"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-003",
+  "set": {
+   "hl": [
+    "The adapter must match the ordered percent",
+    "Skin: behind the ears, over the nose"
+   ],
+   "guide": [
+    "oxygen-therapy|Meet the devices",
+    "oxygen-therapy|What do you check on every round?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-006",
+  "set": {
+   "hl": [
+    "Store cylinders upright",
+    "Use only the prescribed flow",
+    "Keep oxygen away from open flames"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-007",
+  "set": {
+   "hl": [
+    "Any heat or spark source near oxygen",
+    "Keep oxygen away from open flames"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-012",
+  "set": {
+   "hl": [
+    "Skin: behind the ears, over the nose",
+    "Add humidity above 4 L/min",
+    "Use water-based lubricant for dry lips"
+   ],
+   "guide": [
+    "oxygen-therapy|What do you check on every round?",
+    "oxygen-therapy|Meet the devices",
+    "oxygen-therapy|How do you keep oxygen fire-safe?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-018",
+  "set": {
+   "hl": [
+    "Any heat or spark source near oxygen",
+    "by anyone in the room or home",
+    "Store cylinders upright",
+    "Keep tubing from being crushed"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-019",
+  "set": {
+   "hl": [
+    "Act first: rouse the client",
+    "Hold further opioid doses",
+    "A normal SpO₂ on oxygen doesn't prove"
+   ],
+   "guide": [
+    "breathing-patterns|Worked case: opioid and a quiet night",
+    "oxygen-therapy|Common traps"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-020",
+  "set": {
+   "hl": [
+    "At the bedside, that means a low SpO₂",
+    "Look for restlessness, confusion, fast heart rate"
+   ],
+   "guide": [
+    "oxygen-therapy|When does a client need oxygen?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

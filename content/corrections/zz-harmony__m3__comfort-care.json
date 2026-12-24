@@ -1,0 +1,12 @@
+[
+ {"lesson":"m3/comfort-care","find":"Check skin, sensation, and circulation before you start.","replace":"Check skin, sensation, and circulation before you start. Put a cloth layer between the pack and the skin.","why":"Cloth layer for heat was only in the traps table"},
+ {"lesson":"m3/comfort-care","find":"Stop for blisters, numbness, mottling, or more pain.","replace":"Stop for blisters, numbness, mottling, or more pain, and tell the provider.","why":"Reporting is part of the answer but was not stated"},
+ {"lesson":"m3/comfort-care","find":"Avoid caffeine, alcohol, and heavy meals late in the evening.","replace":"Avoid caffeine, alcohol, and heavy meals late in the evening. Alcohol may bring sleep on, but it breaks up sleep later.","why":"The reason to avoid alcohol was only in the source notes"},
+ {"lesson":"m3/comfort-care","find":"Record them, because some interact with prescribed drugs.","replace":"Record them and tell the provider, because some interact with prescribed drugs.","why":"Telling the provider was not stated"},
+ {"id":"m3-cc-002","set":{"hl":["Check skin, sensation, and circulation before you start. Put a cloth layer","Recheck the skin every 5 to 10 minutes. Stop for blisters"]},"why":"First check and barrier line was not highlighted"},
+ {"id":"m3-cc-006","set":{"hl":["Keep regular bed and wake times","Use a calm ritual: reading","Exercise in the morning or afternoon"]},"why":"Routine and exercise rows were not highlighted"},
+ {"id":"m3-cc-012","set":{"hl":["Keep regular bed and wake times","Watching TV or scrolling in bed teaches the brain","Use a calm ritual: reading"]},"why":"Schedule row was not highlighted"},
+ {"id":"m3-cc-028","set":{"hl":["Record them and tell the provider","St. John’s wort adds a risk of serotonin syndrome"]},"why":"Points to the added action"},
+ {"id":"m3-cc-030","set":{"hl":["Check BP and pulse at baseline and over time","Record them and tell the provider"]},"why":"Supplement line was not highlighted, and an off-topic line was"},
+ {"lesson":"m3/comfort-care","find":"Use it first for a new injury, usually for the first 24 to 48 hours.","replace":"Use it first for a new injury, usually for the first 24 to 48 hours. Raise the injured part too, so swelling drains.","why":"Elevation was not taught and backs m3-cf-027"}
+]

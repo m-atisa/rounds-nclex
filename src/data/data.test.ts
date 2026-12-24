@@ -76,6 +76,15 @@ describe('content integrity', () => {
     }
   });
 
+  it('keeps every bullet, step and table cell a separate line of text', () => {
+    const bad = MODULES.flatMap((m) =>
+      m.topics.flatMap((t) =>
+        (t.sections ?? []).filter((s) => [...(s.bullets ?? []), ...(s.steps ?? []), ...(s.table?.rows.flat() ?? [])].some((x) => typeof x !== 'string')).map((s) => `${m.id}/${t.id}: ${s.heading}`),
+      ),
+    );
+    expect(bad).toEqual([]);
+  });
+
   it('has full lessons for every topic', () => {
     for (const m of MODULES)
       for (const t of m.topics) {

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "m9-hai-002",
+  "set": {
+   "guide": [
+    "infection-control-hai|HAIs: when, where, and from whom",
+    "infection-control-hai|Devices and procedures: the four big HAIs"
+   ],
+   "hl": [
+    "chronic disease, pressure injuries, transplants",
+    "they kill normal flora",
+    "Invasive devices and procedures are the main doorways"
+   ]
+  },
+  "why": "Device, steroid, and pressure injury lines were not highlighted"
+ },
+ {
+  "id": "m9-hai-004",
+  "set": {
+   "hl": [
+    "Hand hygiene comes first in every bundle",
+    "Review every central line daily",
+    "scrub the hub before each access"
+   ]
+  },
+  "why": "Hand hygiene line was not highlighted"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "find": "Clip hair, do not shave;",
+  "replace": "Clip hair, do not shave (razor nicks let germs in, so report them to the surgical team);",
+  "why": "Guide did not say why, or what to do about nicks"
+ },
+ {
+  "id": "m9-hai-006",
+  "set": {
+   "hl": [
+    "Clip hair, do not shave"
+   ]
+  },
+  "why": "Points to the extended row"
+ },
+ {
+  "id": "m9-hai-008",
+  "set": {
+   "hl": [
+    "Gut and genital flora",
+    "resist third-generation cephalosporins",
+    "Resist carbapenems"
+   ]
+  },
+  "why": "VRE row was not highlighted"
+ },
+ {
+  "id": "m9-hai-013",
+  "set": {
+   "hl": [
+    "at least 20 seconds when hands are visibly soiled",
+    "Otherwise, alcohol-based rub",
+    "skip artificial nails"
+   ]
+  },
+  "why": "Nail line was not highlighted"
+ },
+ {
+  "lesson": "m9/infection-control-hai",
+  "find": "and tell the receiving area first.",
+  "replace": "and tell the receiving area first. Wait in the room until they are ready, and disinfect the stretcher or wheelchair after the trip.",
+  "why": "Guide did not cover hallway waits or cleaning the stretcher"
+ },
+ {
+  "id": "m9-hai-025",
+  "set": {
+   "hl": [
+    "Wait in the room until they are ready"
+   ]
+  },
+  "why": "Points to the extended line"
+ }
+]

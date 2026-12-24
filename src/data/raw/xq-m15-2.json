@@ -67,7 +67,12 @@
    "focus": "Prioritization",
    "hintContent": "Look at what the titration prescription already allows the nurse to do.",
    "hintStrategy": "Before choosing \"call for help,\" check whether an option lets you act safely within your current orders; the least delay to effective treatment wins.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If a titration order is in place",
+    "if they don't, escalate"
+   ]
   },
   {
    "id": "m15-x2-003",
@@ -104,7 +109,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Consider what makes a Venturi mask precise and what the target SpO₂ is for this client.",
-   "hintStrategy": "In a \"requires action\" SATA, judge each finding against this client's prescribed targets, not the general normal range."
+   "hintStrategy": "In a \"requires action\" SATA, judge each finding against this client's prescribed targets, not the general normal range.",
+   "hlChecked": true,
+   "hl": [
+    "The adapter must match the ordered percent",
+    "Skin: behind the ears, over the nose"
+   ],
+   "guide": [
+    "oxygen-therapy|Meet the devices",
+    "oxygen-therapy|What do you check on every round?"
+   ]
   },
   {
    "id": "m15-x2-004",
@@ -249,7 +263,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Review the fire, cylinder, and dosing rules for home oxygen.",
-   "hintStrategy": "In \"needs further teaching\" items, mark each statement as safe or unsafe; statements that sound careful can still be unsafe."
+   "hintStrategy": "In \"needs further teaching\" items, mark each statement as safe or unsafe; statements that sound careful can still be unsafe.",
+   "hlChecked": true,
+   "hl": [
+    "Store cylinders upright",
+    "Use only the prescribed flow",
+    "Keep oxygen away from open flames"
+   ]
   },
   {
    "id": "m15-x2-007",
@@ -280,7 +300,12 @@
    "focus": "Delegation & Safety",
    "hintContent": "Look for the situation where harm could happen in the next few seconds.",
    "hintStrategy": "When all clients are physiologically stable, apply safety first: the most immediate environmental danger outranks comfort needs.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Any heat or spark source near oxygen",
+    "Keep oxygen away from open flames"
+   ]
   },
   {
    "id": "m15-x2-008",
@@ -454,7 +479,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Think about where the tubing presses and what oxygen does to the mucosa.",
-   "hintStrategy": "For prevention SATA, include every option that reduces pressure or dryness safely, and reject any that adds pressure or a fire risk."
+   "hintStrategy": "For prevention SATA, include every option that reduces pressure or dryness safely, and reject any that adds pressure or a fire risk.",
+   "hlChecked": true,
+   "hl": [
+    "Skin: behind the ears, over the nose",
+    "Add humidity above 4 L/min",
+    "Use water-based lubricant for dry lips"
+   ],
+   "guide": [
+    "oxygen-therapy|What do you check on every round?",
+    "oxygen-therapy|Meet the devices",
+    "oxygen-therapy|How do you keep oxygen fire-safe?"
+   ]
   },
   {
    "id": "m15-x2-013",
@@ -749,7 +785,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "hintContent": "Check each item for fire risk, cylinder safety, and uninterrupted flow.",
-   "hintStrategy": "For safety-rounds SATA, picture the item in an oxygen-rich room and ask, \"Could this ignite, fall, or stop the flow?\""
+   "hintStrategy": "For safety-rounds SATA, picture the item in an oxygen-rich room and ask, \"Could this ignite, fall, or stop the flow?\"",
+   "hlChecked": true,
+   "hl": [
+    "Any heat or spark source near oxygen",
+    "by anyone in the room or home",
+    "Store cylinders upright",
+    "Keep tubing from being crushed"
+   ]
   },
   {
    "id": "m15-x2-019",
@@ -788,9 +831,11 @@
     "oxygen-therapy|Common traps"
    ],
    "hl": [
-    "Act first: rouse the client and support the airway.",
-    "A normal SpO₂ on oxygen doesn't prove ventilation is enough. Check rate and alertness."
-   ]
+    "Act first: rouse the client",
+    "Hold further opioid doses",
+    "A normal SpO₂ on oxygen doesn't prove"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m15-x2-020",
@@ -830,7 +875,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Separate signs of the infection itself from signs that tissues are short of oxygen.",
-   "hintStrategy": "For SATA findings, ask whether each finding answers the stem's exact question rather than whether it is simply abnormal."
+   "hintStrategy": "For SATA findings, ask whether each finding answers the stem's exact question rather than whether it is simply abnormal.",
+   "hlChecked": true,
+   "hl": [
+    "At the bedside, that means a low SpO₂",
+    "Look for restlessness, confusion, fast heart rate"
+   ],
+   "guide": [
+    "oxygen-therapy|When does a client need oxygen?"
+   ]
   },
   {
    "id": "m15-x2-021",
@@ -1074,7 +1127,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall the newborn rate range, the cutoff for apnea, and where cyanosis is located.",
-   "hintStrategy": "For \"expected\" SATA, decide where the line is for each finding (how long, where, how fast) and apply it."
+   "hintStrategy": "For \"expected\" SATA, decide where the line is for each finding (how long, where, how fast) and apply it.",
+   "hlChecked": true,
+   "hl": [
+    "Rate in range: infant 30–60",
+    "irregular breathing, pauses under about 20 seconds",
+    "blue hands and feet, pink trunk",
+    "Front-to-back and side-to-side widths"
+   ]
   },
   {
    "id": "m15-x2-027",
@@ -1218,7 +1278,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "hintContent": "Think about how the mother's oxygen level affects the fetus.",
-   "hintStrategy": "In pregnancy items, ask what protects both clients; delaying needed treatment rarely protects the fetus."
+   "hintStrategy": "In pregnancy items, ask what protects both clients; delaying needed treatment rarely protects the fetus.",
+   "hlChecked": true,
+   "hl": [
+    "Monitor the mother's oxygenation and the fetal heart rate",
+    "Side-lying helps",
+    "Involve both the pulmonologist",
+    "Check every medicine before giving it"
+   ]
   },
   {
    "id": "m15-x2-031",
@@ -1462,7 +1529,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "Recall the anatomic differences between a child's and an adult's respiratory system.",
-   "hintStrategy": "In explanation SATA, check each statement for a reversed detail (higher versus lower, stronger versus weaker)."
+   "hintStrategy": "In explanation SATA, check each statement for a reversed detail (higher versus lower, stronger versus weaker).",
+   "hlChecked": true,
+   "hl": [
+    "Shorter, narrower airway",
+    "Lung tissue is not fully developed",
+    "Children under 6 breathe mainly with the diaphragm"
+   ]
   },
   {
    "id": "m15-x2-038",
@@ -1763,7 +1836,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Recall the steps and frequency of incentive spirometry.",
-   "hintStrategy": "For teaching SATA, check each statement for direction (in versus out) and frequency."
+   "hintStrategy": "For teaching SATA, check each statement for direction (in versus out) and frequency.",
+   "hlChecked": true,
+   "hl": [
+    "Sit upright, in high Fowler",
+    "Breathe in slowly and deeply",
+    "Hold the breath 3–5 seconds",
+    "Cough afterward and record the best volume"
+   ]
   },
   {
    "id": "m15-x2-046",
@@ -2050,7 +2130,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "hintContent": "Recall the time, pressure, and timing limits for tracheal suctioning.",
-   "hintStrategy": "For procedure SATA, compare each action to the standard limits (time, pressure, sequence) and flag any that exceed them."
+   "hintStrategy": "For procedure SATA, compare each action to the standard limits (time, pressure, sequence) and flag any that exceed them.",
+   "hlChecked": true,
+   "hl": [
+    "insert the catheter with no suction until you meet resistance",
+    "Limit it to 10–15 seconds. Adult wall pressure"
+   ]
   },
   {
    "id": "m15-x2-054",
@@ -2541,7 +2626,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Match each contributing factor in the notes to an intervention that corrects it.",
-   "hintStrategy": "In exhibit SATA, list the problems in the chart first; then choose options that fix those problems."
+   "hintStrategy": "In exhibit SATA, list the problems in the chart first; then choose options that fix those problems.",
+   "hlChecked": true,
+   "hl": [
+    "Treat pain first",
+    "Sit upright, in high Fowler",
+    "Repeat about 10 times an hour",
+    "Encourage about 2–3 L a day"
+   ],
+   "guide": [
+    "airway-clearance|How do you teach incentive spirometry?",
+    "airway-clearance|Which breathing and coughing skills do you teach?"
+   ]
   },
   {
    "id": "m15-x2-066",
@@ -2644,7 +2740,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "hintContent": "Recall the whole-body effects of systemic corticosteroids.",
-   "hintStrategy": "For medication-teaching SATA, check each option for timing errors and for stopping a drug without a prescription."
+   "hintStrategy": "For medication-teaching SATA, check each option for timing errors and for stopping a drug without a prescription.",
+   "hlChecked": true,
+   "hl": [
+    "Take oral doses with food in the morning",
+    "Never stop suddenly",
+    "more infections"
+   ]
   },
   {
    "id": "m15-x2-069",
@@ -3082,7 +3184,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "hintContent": "Recall the order of theophylline toxicity signs and the drug's expected effects on the heart and kidneys.",
-   "hintStrategy": "For \"possible toxicity\" SATA, separate expected drug effects from signs of excess; direction (fast versus slow) matters."
+   "hintStrategy": "For \"possible toxicity\" SATA, separate expected drug effects from signs of excess; direction (fast versus slow) matters.",
+   "hlChecked": true,
+   "hl": [
+    "Early: nausea, vomiting, restlessness",
+    "Next: fast heart rate, then an irregular rhythm"
+   ]
   },
   {
    "id": "m15-x2-080",
@@ -3247,7 +3354,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Sort each statement by whether it treats the controller and rescue inhaler correctly.",
-   "hintStrategy": "In two-drug teaching SATA, check that each statement assigns the right job to the right inhaler."
+   "hintStrategy": "In two-drug teaching SATA, check that each statement assigns the right job to the right inhaler.",
+   "hlChecked": true,
+   "hl": [
+    "Steroids, salmeterol, and theophylline are taken on a schedule",
+    "Clients should carry the rescue inhaler at all times",
+    "Rinse and spit after each dose"
+   ],
+   "guide": [
+    "respiratory-medications|Rescue or controller?",
+    "respiratory-medications|Inhaled vs. systemic steroids"
+   ]
   }
  ]
 }

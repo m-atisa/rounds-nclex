@@ -411,9 +411,12 @@
    ],
    "hl": [
     "switches on the sodium–potassium pump",
-    "The kidneys make it and reabsorb it as needed.",
+    "The kidneys make it and reabsorb it as needed",
+    "works with phosphate to build bones and teeth",
+    "Phosphate also makes energy (ATP)",
     "helps keep osmotic (water-pulling) pressure"
-   ]
+   ],
+   "hlChecked": true
   },
   {
    "id": "m6r-012",
@@ -711,7 +714,12 @@
    "rationale": "A rapid change in daily weight reflects fluid, not body fat or muscle. Each kilogram gained or lost overnight is about 1 L of fluid. Weighing under the same conditions (same scale, same time, same clothing) makes the comparison valid. A 1.7-kg overnight gain means about 1.7 L of fluid retained.",
    "takeaway": "1 kg ≈ 1 L. A daily weight change in kilograms gives the fluid change in liters.",
    "hintContent": "Recall the relationship between a change in body weight and fluid volume.",
-   "hintStrategy": "Subtract the two weights, check the units, then convert kilograms to liters."
+   "hintStrategy": "Subtract the two weights, check the units, then convert kilograms to liters.",
+   "hlChecked": true,
+   "hl": [
+    "1 kg (2.2 lb) = 1,000 mL",
+    "A rapid weight change over a day or two"
+   ]
   },
   {
    "id": "m6r-021",
@@ -783,7 +791,14 @@
    "rationale": "Daily weight is one of the best measures of fluid change because 1 kg ≈ 1 L. It is only useful if each weight is taken under the same conditions: same scale, same time (morning, after voiding, before breakfast), and same clothing. Weighing is within the AP's role. Interpreting the trend stays with the nurse.",
    "takeaway": "Same scale, same time, same clothing. The AP weighs, and the nurse interprets.",
    "hintContent": "Recall what makes daily weights accurate and which part of the task belongs to the nurse.",
-   "hintStrategy": "For each instruction, ask whether it keeps the conditions the same from day to day and whether it keeps interpretation with the nurse."
+   "hintStrategy": "For each instruction, ask whether it keeps the conditions the same from day to day and whether it keeps interpretation with the nurse.",
+   "hlChecked": true,
+   "hl": [
+    "usually early morning",
+    "Use the same scale",
+    "such as a gown only",
+    "compare it with yesterday"
+   ]
   },
   {
    "id": "m6r-023",
@@ -973,12 +988,17 @@
    "hintStrategy": "Keep options that give objective, measurable data, and reject options that rely on cues infants cannot give or on estimates.",
    "guide": [
     "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
-    "fe-assessment-diagnostics|How do you count intake and output?"
+    "fe-assessment-diagnostics|How do you count intake and output?",
+    "fe-assessment-diagnostics|Why are daily weights so important?"
    ],
    "hl": [
-    "Infant fontanels: soft and flat is normal. Sunken suggests dehydration.",
-    "Infants: weigh diapers to measure output. Each gram of added weight is about 1 mL."
-   ]
+    "soft and flat is normal",
+    "moist and pink is normal",
+    "weigh diapers to measure output",
+    "Weigh infants without clothes",
+    "Use the same scale"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m6r-028",
@@ -1359,7 +1379,17 @@
    "takeaway": "Older adults may not feel thirsty. Schedule fluids instead of waiting for thirst.",
    "hintContent": "Recall the age-related changes that put older adults at risk for dehydration.",
    "hintStrategy": "Eliminate options that rely on thirst or that put the day's intake in one large amount.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "fe-risk-interventions|Why are infants and older adults at risk?",
+    "fe-risk-interventions|What should clients learn to prevent imbalance?"
+   ],
+   "hl": [
+    "They may be dehydrated without feeling thirsty",
+    "She offers a full glass at each medication pass",
+    "drink on a schedule instead of waiting for thirst"
+   ]
   },
   {
    "id": "m6r-038",
@@ -1505,7 +1535,14 @@
    "rationale": "Normal saline expands vascular and extracellular volume. In an older adult with heart failure, the main complication is fluid overload. Monitoring includes daily weights under consistent conditions, recording all I&O (including IV fluids), comparing totals, and assessing the cardiovascular and respiratory systems. Isotonic fluids are also expected to dilute the hematocrit.",
    "takeaway": "With isotonic fluids, watch for overload: daily weights, complete I&O, lung sounds, and no catch-up boluses.",
    "hintContent": "Recall what isotonic fluids do to vascular volume and hematocrit, and which monitoring detects fluid overload.",
-   "hintStrategy": "Judge each option separately. Keep actions that detect fluid buildup accurately, and reject ones that add fluid or hide it from the record."
+   "hintStrategy": "Judge each option separately. Keep actions that detect fluid buildup accurately, and reject ones that add fluid or hide it from the record.",
+   "hlChecked": true,
+   "guide": [
+    "fe-risk-interventions|How do you give IV fluids safely?"
+   ],
+   "hl": [
+    "Check lung sounds, daily weight, and intake against output"
+   ]
   },
   {
    "id": "m6r-042",
@@ -1662,7 +1699,17 @@
    "rationale": "Monitoring fluid balance means recording all measurable intake and output. Intake includes oral fluids (including foods that are liquid at room temperature), tube feedings and flushes, IV fluids and IV medications, and irrigation fluids. Insensible losses through the skin and lungs are not included in I&O totals, and the water in solid foods is not measured.",
    "takeaway": "Record every measurable fluid in: oral liquids, feedings, flushes, IV fluids and meds, and irrigations.",
    "hintContent": "Recall the categories of intake listed for I&O and the difference between measurable and insensible fluid.",
-   "hintStrategy": "For each item, ask whether it is fluid going in and whether it can be measured. Both must be true."
+   "hintStrategy": "For each item, ask whether it is fluid going in and whether it can be measured. Both must be true.",
+   "hlChecked": true,
+   "guide": [
+    "fe-assessment-diagnostics|How do you count intake and output?"
+   ],
+   "hl": [
+    "foods liquid at room temperature",
+    "water flushes given with feedings",
+    "IV piggyback medications",
+    "record fluid used to irrigate a tube"
+   ]
   }
  ]
 }

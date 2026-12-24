@@ -115,7 +115,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Name the values in conflict, confirm the client understands",
+    "call the ethics committee when conflict persists"
+   ]
   },
   {
    "id": "m44-ed-004",
@@ -517,7 +522,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "do not outrank the client’s needs and wishes",
+    "go up the chain of command if needed",
+    "Ask the charge nurse or manager about an exception"
+   ]
   },
   {
    "id": "m44-ed-014",
@@ -588,7 +599,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "guard privacy, and never let results lead to unequal care",
+    "HIV is reportable to public health in every state",
+    "Standard precautions protect you",
+    "encourage the client to tell partners"
+   ]
   },
   {
    "id": "m44-ed-016",
@@ -722,7 +740,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "genetic counseling before and after testing",
+    "stay neutral on decisions about pregnancy"
+   ]
   },
   {
    "id": "m44-ed-020",
@@ -855,7 +878,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Often breathes without a ventilator",
+    "Eyes open, sleep-wake cycles, but no awareness"
+   ]
   },
   {
    "id": "m44-ed-023",
@@ -1015,7 +1043,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "A capable client may refuse or stop any treatment",
+    "Stopping a treatment and never starting it are ethically the same",
+    "The ANA supports giving enough to relieve suffering",
+    "Lowering awareness to relieve suffering"
+   ]
   },
   {
    "id": "m44-ed-027",
@@ -1305,7 +1340,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "See the teen alone for part of every visit",
+    "Tell them the limits at the start"
+   ]
   },
   {
    "id": "m44-ed-035",
@@ -1343,8 +1383,10 @@
     "ethical-dilemmas|Teens and pregnant clients: whose rights?"
    ],
    "hl": [
-    "must be shared. If a teen mentions suicide, stay, and ask directly about a plan and means."
-   ]
+    "Abuse, or a risk of suicide or of harming others, must be shared",
+    "stay, and ask directly about a plan and means"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-ed-036",
@@ -1443,7 +1485,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Respond without judgment, offer treatment, and be honest about any reporting",
+    "Promise only the privacy you can keep"
+   ]
   },
   {
    "id": "m44-ed-039",

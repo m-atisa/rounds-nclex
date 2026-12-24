@@ -66,7 +66,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "hlChecked": true,
+   "hl": [
+    "Valuing diversity",
+    "Capacity for cultural self-assessment",
+    "Knowledge about different cultures"
+   ]
   },
   {
    "id": "m24-cc-003",
@@ -300,7 +306,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "hlChecked": true,
+   "hl": [
+    "Listen with empathy",
+    "Explain your view of the problem",
+    "Negotiate a plan the client accepts"
+   ]
   },
   {
    "id": "m24-cc-010",
@@ -406,7 +418,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "hlChecked": true,
+   "hl": [
+    "He won’t understand anyway",
+    "Such thoughts can change how fast we answer"
+   ]
   },
   {
    "id": "m24-cc-013",
@@ -507,7 +524,16 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "hlChecked": true,
+   "hl": [
+    "Brief the interpreter first",
+    "Set up for eye contact",
+    "Speak slowly and clearly, but not loudly",
+    "Plan what you will say",
+    "Avoid jargon, metaphors",
+    "Use teach-back. Ask the client"
+   ]
   },
   {
    "id": "m24-cc-016",
@@ -788,7 +814,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "topic": "cultural-competence",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Brief the interpreter first"
+   ]
   },
   {
    "id": "m24-cc-024",
@@ -827,8 +857,11 @@
     "cultural-competence|Language access: federal law and North Carolina"
    ],
    "hl": [
-    "One is to protect the client’s privacy. The other is to guard against errors and misunderstanding."
-   ]
+    "One is to protect the client’s privacy",
+    "Relatives may soften or leave out",
+    "Clients may hold back private concerns"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m24-cc-025",
@@ -1347,7 +1380,14 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "hlChecked": true,
+   "hl": [
+    "The client says cultural needs were met",
+    "The client explains the diagnosis and treatment plan",
+    "The client works with the team when using",
+    "The client meets nutritional needs"
+   ]
   },
   {
    "id": "m24-cc-040",
@@ -1425,7 +1465,17 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "topic": "cultural-competence"
+   "topic": "cultural-competence",
+   "hlChecked": true,
+   "hl": [
+    "Ask about all of them without judgment",
+    "Then check for herb-drug interactions",
+    "The practice helps or does no harm"
+   ],
+   "guide": [
+    "cultural-competence|Assessment: ask, don’t assume",
+    "cultural-competence|Leininger’s theory and the Purnell model"
+   ]
   },
   {
    "id": "m24-cc-042",

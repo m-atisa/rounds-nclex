@@ -1,0 +1,7 @@
+[
+ {"lesson":"m21/wound-types-classification","find":"This is tertiary (delayed primary) intention.","replace":"Leaving it open lets infected drainage escape instead of being trapped. This is tertiary (delayed primary) intention.","why":"The reason a dirty wound is left open is the answer but was only hinted at in the worked case"},
+ {"id":"m21d-020","set":{"hl":["Fast pulse, cool clammy skin, low blood pressure, and restlessness after a wound","A bruise that becomes tense, hard, and keeps growing","most likely in a client who takes a"],"guide":["wound-types-classification|How do you recognize shock?","wound-types-classification|Open or closed?"]},"why":"Hidden bleeding in a bruise is taught in another part"},
+ {"id":"m21-x3-008","set":{"hl":["Leaving it open lets infected drainage escape","Ruptured appendix with pus"],"guide":["wound-types-classification|How do you check a treated wound?","wound-types-classification|How dirty is the wound?"]},"why":"The reason for leaving the wound open is in another part"},
+ {"id":"m21-x3-016","set":{"hl":["Improvement shows as a slower pulse, rising BP, more urine, and a clearer mind"]},"why":"The line that lists improving trends was not highlighted"},
+ {"id":"m21-x3-017","set":{"hl":["Thick, cloudy, yellow-green drainage (pus) or a foul odor suggests infection","Pain that increases after the first few days","Signs of infection: spreading redness"]},"why":"Fever line was not highlighted"}
+]

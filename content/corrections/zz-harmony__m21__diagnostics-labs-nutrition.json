@@ -1,0 +1,45 @@
+[
+ {
+  "lesson": "m21/diagnostics-labs-nutrition",
+  "append": {
+   "section": "How do you prevent wound infection?",
+   "field": "bullets",
+   "value": "<b>Infection is spreading when</b> redness extends, chills or fever appear, the pulse rises, BP falls, or the WBC climbs above normal. Report it now."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m21d-001",
+  "set": {
+   "hl": [
+    "Infection is spreading when",
+    "high blood glucose matters too"
+   ],
+   "guide": [
+    "diagnostics-labs-nutrition|How do you prevent wound infection?",
+    "diagnostics-labs-nutrition|Which labs predict wound healing?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x3-039",
+  "set": {
+   "hl": [
+    "A working plan shows rising albumin"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x3-040",
+  "set": {
+   "hl": [
+    "Hand hygiene before AND after",
+    "Discard soiled dressings right away",
+    "Teach the signs of infection"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

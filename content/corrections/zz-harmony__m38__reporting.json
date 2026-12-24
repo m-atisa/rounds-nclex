@@ -1,0 +1,181 @@
+[
+ {
+  "lesson": "m38/reporting",
+  "find": "Background is information relevant to the situation, not the full history.",
+  "replace": "Situation names you, the client, and why you are calling now. Background is information relevant to the situation, not the full history. Include related conditions, procedures, and medicines.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/reporting",
+  "find": "Assessment is your analysis and the options you see, within your role.",
+  "replace": "Assessment is your current findings and trends, such as vital signs, plus your analysis. State a concern, not a medical diagnosis.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/reporting",
+  "find": "Make the urgency clear.",
+  "replace": "Make the urgency clear by giving a time, such as “within 30 minutes.”",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/reporting",
+  "find": "ongoing needs, medicines and treatments, restrictions, and teaching.",
+  "replace": "ongoing needs, medicines with last dose times, treatments, restrictions, and teaching.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m38-u6-018",
+  "set": {
+   "hl": [
+    "Write down or enter the complete order",
+    "Read it back to the HCP",
+    "that does not seem appropriate for the client",
+    "Transcribe the order with the date and time"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-u6-048",
+  "set": {
+   "hl": [
+    "Assessment is your current findings and trends",
+    "State a concern, not a medical diagnosis"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-u6-050",
+  "set": {
+   "hl": [
+    "Identify the client with the required identifiers",
+    "Every handoff includes a chance to ask",
+    "What needs reassessment, when, and who",
+    "Also cover safety needs, assistance, communication methods"
+   ],
+   "guide": [
+    "reporting|What makes a handoff useful?",
+    "reporting|What goes in shift and transfer reports?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-u6-051",
+  "set": {
+   "hl": [
+    "It does not prove the order is safe",
+    "Ask the HCP to spell any medication",
+    "is not a read-back"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-003",
+  "set": {
+   "hl": [
+    "Background is information relevant to the situation",
+    "Include related conditions, procedures, and medicines"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-006",
+  "set": {
+   "hl": [
+    "medicines with last dose times",
+    "Also cover safety needs, assistance"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-010",
+  "set": {
+   "hl": [
+    "Names, numbers, units, and frequencies are easy to mishear",
+    "that does not seem right for the client",
+    "A complete medicine order has"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-013",
+  "set": {
+   "hl": [
+    "Protect privacy at the bedside",
+    "Verify key details rather than trusting",
+    "Identify the client with the required identifiers"
+   ],
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "reporting|What makes a handoff useful?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-018",
+  "set": {
+   "hl": [
+    "Situation names you, the client"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-019",
+  "set": {
+   "hl": [
+    "Also cover safety needs, assistance, communication methods",
+    "American Sign Language is its own language",
+    "They should not replace qualified interpretation"
+   ],
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "communication-adaptations|How do I use interpreters and aids?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-021",
+  "set": {
+   "hl": [
+    "Assessment is your current findings and trends"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-022",
+  "set": {
+   "hl": [
+    "Repeat the information back to the caller",
+    "Every handoff includes a chance to ask"
+   ],
+   "guide": [
+    "reporting|How do I receive a phone result?",
+    "reporting|What makes a handoff useful?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x2-024",
+  "set": {
+   "hl": [
+    "Assessment is your current findings and trends",
+    "State a concern, not a medical diagnosis"
+   ],
+   "guide": [
+    "reporting|What are the four parts of SBAR?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

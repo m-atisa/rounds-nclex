@@ -659,7 +659,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "List alternatives",
+    "Examine consequences",
+    "Affirm the choice",
+    "Act with a pattern"
+   ]
   },
   {
    "id": "m44-pro-008",
@@ -796,7 +803,17 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "keeps you from projecting your biases onto clients",
+    "Talk strong feelings over with a mentor",
+    "Values and attitudes leak into care"
+   ],
+   "guide": [
+    "values-codes|What is values clarification?",
+    "values-codes|Values, beliefs, and attitudes"
+   ]
   },
   {
    "id": "m44-pro-012",
@@ -834,7 +851,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Being accountable for your personal and professional behavior",
+    "Professional communication with clients",
+    "Giving care free of bias",
+    "Lifelong learning"
+   ]
   },
   {
    "id": "m44-pro-013",
@@ -1012,7 +1036,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "and what she already does on her own"
+   ]
   },
   {
    "id": "m44-pro-018",
@@ -1215,7 +1243,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Checking a neighbor’s lab results",
+    "Posting a wound photo with the face cropped",
+    "Talking about a client in the elevator",
+    "Log off workstations"
+   ]
   },
   {
    "id": "m44-pro-024",
@@ -1513,7 +1548,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "rate his pain, and ask what he understands",
+    "explain the prescribed opioid",
+    "review his pain management plan together",
+    "report the medication error or miscommunication"
+   ]
   },
   {
    "id": "m44-pro-033",
@@ -1752,7 +1794,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Use interdisciplinary ethics committees, even for routine",
+    "Pursue ethics education, and practice",
+    "Make sure nursing has a voice"
+   ]
   },
   {
    "id": "m44-pro-040",

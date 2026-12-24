@@ -1,0 +1,134 @@
+[
+ {
+  "lesson": "m7/fitness-exercise",
+  "find": "The RN can delegate routine walks for stable clients to assistive personnel (UAP).",
+  "replace": "The RN can delegate routine walks for stable clients to assistive personnel (UAP). The UAP records the distance, stops for symptoms, and reports them.",
+  "why": "Item keys recording and stopping"
+ },
+ {
+  "lesson": "m7/fitness-exercise",
+  "find": "Can talk but cannot sing comfortably",
+  "replace": "Can talk but cannot sing comfortably, as in brisk walking",
+  "why": "Course test keys brisk walking as moderate"
+ },
+ {
+  "id": "m7-u6-013",
+  "set": {
+   "hl": [
+    "Build up slowly",
+    "add balance training to prevent falls",
+    "no safe place to walk",
+    "Track endurance, recovery, function"
+   ],
+   "guide": [
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How do I assess and support activity?",
+    "fitness-exercise|Common traps"
+   ]
+  },
+  "why": "Progress line was not highlighted"
+ },
+ {
+  "id": "m7-u6-040",
+  "set": {
+   "hl": [
+    "Teach clients to keep breathing",
+    "Isometric effort can raise blood pressure sharply"
+   ]
+  },
+  "why": "Teaching line was not highlighted"
+ },
+ {
+  "id": "m7-x1-066",
+  "set": {
+   "hl": [
+    "bone density, joint stability",
+    "heart strength, circulation",
+    "insulin sensitivity and glucose control",
+    "activity can help mood, stress, and sleep",
+    "It raises endurance, strength, mobility, balance"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m7-x1-068",
+  "set": {
+   "hl": [
+    "Ask about usual activity, symptoms, falls",
+    "Review diagnoses, restrictions, and medicines",
+    "no safe place to walk",
+    "afraid of falling"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ },
+ {
+  "id": "m7-x1-069",
+  "set": {
+   "hl": [
+    "The RN can delegate routine walks",
+    "The UAP records the distance"
+   ]
+  },
+  "why": "Recording now taught"
+ },
+ {
+  "id": "m7-x1-070",
+  "set": {
+   "hl": [
+    "Older adults (65+) follow the adult guidelines",
+    "Add muscle strengthening on 2 or more days",
+    "practice standing up from a chair"
+   ],
+   "guide": [
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How do I assess and support activity?"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ },
+ {
+  "id": "m7-x1-071",
+  "set": {
+   "hl": [
+    "Track endurance, recovery, function, and confidence"
+   ],
+   "guide": [
+    "fitness-exercise|Common traps"
+   ]
+  },
+  "why": "Opened part did not teach progress"
+ },
+ {
+  "id": "m7-x1-072",
+  "set": {
+   "hl": [
+    "Teach a warm-up first",
+    "Use safe footwear",
+    "Progress slowly from the starting point",
+    "New chest discomfort, severe breathlessness"
+   ],
+   "guide": [
+    "fitness-exercise|How hard is the client working?",
+    "fitness-exercise|When must activity stop?"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ },
+ {
+  "id": "nur111-final-127",
+  "set": {
+   "hl": [
+    "Adults (18–64) aim for",
+    "Add muscle strengthening on 2 or more days",
+    "as in brisk walking"
+   ],
+   "guide": [
+    "fitness-exercise|How much activity is recommended?",
+    "fitness-exercise|How hard is the client working?"
+   ]
+  },
+  "why": "Brisk walking now taught"
+ }
+]

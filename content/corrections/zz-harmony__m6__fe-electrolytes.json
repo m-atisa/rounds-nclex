@@ -1,0 +1,8 @@
+[
+ {"lesson":"m6/fe-electrolytes","find":"Lose water and the number rises, even if the client ate little salt.","replace":"Lose water and the number rises, even if the client ate little salt. A fast change can harm the brain, so report it promptly.","why":"Why a fast sodium change is reported was not stated"},
+ {"id":"m6-x2-034","set":{"hl":["Add a lot of plain water and the number drops","A fast change can harm the brain, so report it promptly"]},"why":"Points to the dilution line and the added line"},
+ {"id":"m6-x2-048","set":{"hl":["Magnesium switches on the Na⁺/K⁺ pump","If magnesium stays low, potassium keeps leaking away","It helps keep nerves and muscles steady"]},"why":"The nerve and muscle line was not highlighted"},
+ {"id":"nur111-final-098","set":{"hl":["It is a buffer that regulates acid–base balance","not taken from food","The kidneys make it and reabsorb it as needed"]},"why":"The kidney and diet lines were not highlighted"},
+ {"lesson":"m6/fe-electrolytes","find":"works with phosphate to build bones and teeth.","replace":"works with phosphate to build bones and teeth. Phosphate also makes energy (ATP).","why":"Puts the phosphate job beside the calcium and bicarbonate jobs"},
+ {"id":"m6r-011","set":{"hl":["switches on the sodium–potassium pump","The kidneys make it and reabsorb it as needed","works with phosphate to build bones and teeth","Phosphate also makes energy (ATP)","helps keep osmotic (water-pulling) pressure"]},"why":"The phosphate job was not highlighted"}
+]

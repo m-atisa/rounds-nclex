@@ -256,7 +256,7 @@
         "Full vital signs; notify the provider"
        ],
        [
-        "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher",
+        "Fast heart rate or breathing, low blood pressure, new restlessness or confusion, lactate 2 mmol/L or higher",
         "Sepsis",
         "Rapid response or provider now; cultures, fluids, and IV antibiotics per orders"
        ],
@@ -303,7 +303,7 @@
       "<b>Before the first dose:</b> ask about allergies and the reaction. A client with a sulfa allergy should not get trimethoprim-sulfamethoxazole. With a penicillin allergy, clarify before any beta-lactam.",
       "<b>Give doses on time,</b> around the clock, including at night.",
       "<b>Watch for</b> rash, hives, or wheezing, and for frequent watery diarrhea (possible <i>C. difficile</i>).",
-      "<b>After elevating a leg,</b> check pulses, color, warmth, and refill. Report a cold, pale foot.",
+      "<b>After elevating a leg,</b> check pulses, color, warmth, and refill. If the foot is cold or pale, lower the leg to heart level, recheck it, and report.",
       "<b>Never massage</b> the infected area. It can spread pain and germs.",
       "<b>Support healing</b> with fluids, nutrition, and antipyretics as prescribed."
      ],
@@ -492,7 +492,7 @@
       "<b>Prioritize:</b> stop spread and prevent sepsis. Also treat pain, ease anxiety, and give her a voice through an interpreter.",
       "<b>Act:</b> use a medical interpreter, not her son. Confirm her allergies and reactions before the first dose. Draw blood cultures before antibiotics. Give IV antibiotics on time.",
       "<b>Act:</b> trace the border with a marker and recheck every 2 hours. Keep her right leg elevated and check foot pulses and color. She stays in bed for now.",
-      "<b>Teach in Spanish, aloud and in writing:</b> take every antibiotic dose, even at night; use pain medicine and acetaminophen for fever as directed; wash hands before warm, moist compresses; watch the wound size; and call for growth or fever.",
+      "<b>Teach in Spanish, aloud and in large print for her cataracts:</b> take every antibiotic dose, even at night; use pain medicine and acetaminophen for fever as directed; wash hands before warm, moist compresses; watch the wound size; and call for growth or fever.",
       "<b>Evaluate:</b> the wound shrank over 48 hours and fever resolved within 36 hours. She went home on oral antibiotics with follow-up, and she can say when to call."
      ],
      "check": {

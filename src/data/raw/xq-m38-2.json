@@ -111,7 +111,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Background is information relevant to the situation",
+    "Include related conditions, procedures, and medicines"
+   ]
   },
   {
    "id": "m38-x2-004",
@@ -226,7 +231,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "medicines with last dose times",
+    "Also cover safety needs, assistance"
+   ]
   },
   {
    "id": "m38-x2-007",
@@ -365,9 +375,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "hl": [
-    "A complete medicine order has the drug, dose with unit, route, and how often. A PRN order also needs a reason.",
-    "Question any drug, dose, or change that does not seem right for the client."
-   ]
+    "Names, numbers, units, and frequencies are easy to mishear",
+    "that does not seem right for the client",
+    "A complete medicine order has"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m38-x2-011",
@@ -508,7 +520,17 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Protect privacy at the bedside",
+    "Verify key details rather than trusting",
+    "Identify the client with the required identifiers"
+   ],
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "reporting|What makes a handoff useful?"
+   ]
   },
   {
    "id": "m38-x2-014",
@@ -694,8 +716,9 @@
     "reporting|What are the four parts of SBAR?"
    ],
    "hl": [
-    "A concise statement of the problem."
-   ]
+    "Situation names you, the client"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m38-x2-019",
@@ -735,7 +758,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Also cover safety needs, assistance, communication methods",
+    "American Sign Language is its own language",
+    "They should not replace qualified interpretation"
+   ],
+   "guide": [
+    "reporting|What goes in shift and transfer reports?",
+    "communication-adaptations|How do I use interpreters and aids?"
+   ]
   },
   {
    "id": "m38-x2-020",
@@ -812,9 +845,9 @@
     "reporting|What are the four parts of SBAR?"
    ],
    "hl": [
-    "Assessment is your analysis and the options you see, within your role.",
-    "Background is information relevant to the situation, not the full history."
-   ]
+    "Assessment is your current findings and trends"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m38-x2-022",
@@ -845,7 +878,16 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Repeat the information back to the caller",
+    "Every handoff includes a chance to ask"
+   ],
+   "guide": [
+    "reporting|How do I receive a phone result?",
+    "reporting|What makes a handoff useful?"
+   ]
   },
   {
    "id": "m38-x2-023",
@@ -939,7 +981,15 @@
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Assessment is your current findings and trends",
+    "State a concern, not a medical diagnosis"
+   ],
+   "guide": [
+    "reporting|What are the four parts of SBAR?"
+   ]
   },
   {
    "id": "m38-x2-025",

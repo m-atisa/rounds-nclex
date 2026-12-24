@@ -361,7 +361,13 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Reflect on your reactions",
+    "Ask for supervision when your feelings get in the way",
+    "The client should never have to manage your feelings"
+   ]
   },
   {
    "id": "m29-x1-010",
@@ -798,7 +804,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Assign the same caregivers when you can",
+    "Offer safe, limited choices",
+    "let them touch safe supplies"
+   ]
   },
   {
    "id": "m29-x1-022",
@@ -833,7 +845,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "The task is to develop skills and competence. Success brings pride and confidence"
+   ]
   },
   {
    "id": "m29-x1-023",
@@ -914,7 +930,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Encourage play, imagination, and questions. Give simple explanations",
+    "Doing every task for a child blocks mastery"
+   ]
   },
   {
    "id": "m29-x1-025",
@@ -953,7 +974,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Reflect on your reactions",
+    "Ask for supervision when your feelings get in the way",
+    "Check your own beliefs before you label"
+   ]
   },
   {
    "id": "m29-x1-026",
@@ -1057,7 +1084,12 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "start heart monitoring and call the provider right away",
+    "Low potassium can cause dangerous heart rhythms"
+   ]
   },
   {
    "id": "m29-x1-027",
@@ -1740,7 +1772,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "weight loss, lanugo, fatigue, and electrolyte imbalance",
+    "can cause slow heart rate (bradycardia), low blood pressure"
+   ]
   },
   {
    "id": "m29-x1-044",
@@ -1775,7 +1812,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Ask about behavior, frequency, dizziness, fainting, palpitations, and intake",
+    "Vomiting or laxative misuse"
+   ],
+   "guide": [
+    "self-alterations|Worked case: looks are not a safety screen",
+    "self-alterations|Why are the body risks urgent?"
+   ]
   },
   {
    "id": "m29-x1-045",
@@ -1810,7 +1856,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Praise effort and skills, not looks",
+    "Prohibit appearance-related teasing and cyberbullying",
+    "Provide noncompetitive, fun physical activity"
+   ]
   },
   {
    "id": "m29-x1-046",
@@ -2022,7 +2074,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Collaborate with mental health, nutrition, and therapy teams",
+    "Coordinate medical, nutrition, and mental-health care"
+   ],
+   "guide": [
+    "self-alterations|Nursing care for alterations in self",
+    "self-alterations|Worked case: looks are not a safety screen"
+   ]
   },
   {
    "id": "m29-x1-050",
@@ -2864,7 +2925,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Your course says to promote small, achievable goals and affirm strengths",
+    "Then praise the actual effort or skill"
+   ]
   },
   {
    "id": "m29-x1-071",
@@ -2977,7 +3043,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Routine vital signs and reporting what the client says",
+    "with morning hygiene while protecting privacy",
+    "AP reports hopeless words"
+   ]
   },
   {
    "id": "m29-x1-074",
@@ -3056,7 +3128,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Ask what the change means to the client",
+    "at the client’s pace with a changed body",
+    "Explore privacy needs, wanted support people"
+   ]
   },
   {
    "id": "m29-x1-076",
@@ -3093,7 +3171,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "help them rebuild roles they value",
+    "Role loss can be eased by finding tasks",
+    "Rehab and social work can help with equipment"
+   ]
   }
  ]
 }

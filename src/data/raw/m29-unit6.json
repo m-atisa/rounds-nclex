@@ -230,7 +230,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Break a skill into small steps, and allow time to practice",
+    "Praise a specific effort"
+   ]
   },
   {
    "id": "m29-u6-004",
@@ -314,10 +319,12 @@
     "self-development|How do you assess and support self?"
    ],
    "hl": [
-    "Ask how the client describes themselves.",
-    "Ask about valued roles, mood, coping, and recent changes.",
-    "Ask who the client wants involved, how decisions are made, and what may be shared."
-   ]
+    "Ask what a change means",
+    "Ask about valued roles, mood, coping",
+    "Look for strengths too, such as past coping",
+    "Ask who the client wants involved"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m29-u6-006",
@@ -355,9 +362,11 @@
     "self-alterations|Why are the body risks urgent?"
    ],
    "hl": [
-    "Do not blame dizziness, weakness, palpitations, or fainting on anxiety.",
-    "Risk can be high even when body size looks typical."
-   ]
+    "physical warning signs come before counseling",
+    "Do not blame dizziness, weakness, palpitations, or fainting on anxiety",
+    "Risk can be high even when body size looks typical"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m29-u6-007",
@@ -430,15 +439,14 @@
    "clientNeed": "Psychosocial Integrity",
    "guide": [
     "self-alterations|Which eating pattern is it?",
-    "self-alterations|Alterations in self: can you see them?",
-    "self-alterations|How do you use the SCOFF screen?"
+    "self-alterations|Alterations in self: can you see them?"
    ],
    "hl": [
-    "eating nonfood items, such as chalk, paper, or dirt.",
-    "Current criteria also count fasting or excess exercise as ways to “undo” a binge in bulimia.",
-    "Body-image concerns happen at any size, age, gender, or health status.",
-    "A negative screen does not erase worrying symptoms."
-   ]
+    "Full criteria belong to a professional evaluation",
+    "Pica; assess hazards like lead",
+    "may not look underweight"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m29-u6-009",
@@ -510,7 +518,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Prohibit appearance-related teasing and cyberbullying",
+    "Provide noncompetitive, fun physical activity",
+    "Promote inclusive media and posters",
+    "Praise effort and skills, not looks"
+   ]
   },
   {
    "id": "m29-u6-011",
@@ -933,7 +948,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Ask what roles and contributions matter most",
+    "Explore adapted ways to keep mentoring",
+    "Work with rehab and social work",
+    "Involve him in choosing goals"
+   ]
   },
   {
    "id": "m29-u6-023",
@@ -1238,7 +1260,14 @@
    "cjmm": "Take Action",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Ask the questions as written, in a private place",
+    "two or more “yes” answers mean a likely eating disorder",
+    "Explain that the goal is to understand",
+    "Chart the tool, result, setting, and follow-up"
+   ]
   },
   {
    "id": "m29-u6-032",
@@ -1450,7 +1479,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Say your role and when you will return, then come back on time",
+    "Explain each procedure before you start, and tell the client promptly"
+   ]
   },
   {
    "id": "m29-u6-038",

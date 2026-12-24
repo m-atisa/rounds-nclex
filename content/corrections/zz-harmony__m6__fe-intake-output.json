@@ -1,0 +1,67 @@
+[
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "ADH rises too.",
+  "replace": "ADH rises too. Fluid also moves from the tissues into the vessels.",
+  "why": "Adds the fluid shift that helps refill the vessels."
+ },
+ {
+  "lesson": "m6/fe-intake-output",
+  "find": "give more fluids earlier in the day instead of cutting the total.",
+  "replace": "give more fluids earlier in the day instead of cutting the total. Have them empty the bladder at bedtime and report dark urine or dizziness.",
+  "why": "Adds bedtime voiding and warning signs."
+ },
+ {
+  "id": "m6-x1-077",
+  "set": {
+   "hl": [
+    "count every source: oral fluids, tube feedings and water flushes"
+   ],
+   "guide": [
+    "fe-intake-output|How does fluid get in?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m6-x1-078",
+  "set": {
+   "hl": [
+    "In bleeding, low blood flow to the kidneys triggers renin, then aldosterone",
+    "Fluid also moves from the tissues into the vessels",
+    "Other dehydration signals in the body, such as low blood volume"
+   ],
+   "guide": [
+    "fe-intake-output|Which hormones control urine?",
+    "fe-intake-output|What makes a person thirsty?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m6-x1-079",
+  "set": {
+   "hl": [
+    "give more fluids earlier in the day instead of cutting the total",
+    "Have them empty the bladder at bedtime and report dark urine or dizziness"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m6-x1-084",
+  "set": {
+   "hl": [
+    "Measure; do not estimate",
+    "Read the container at eye level, and record the IV volume",
+    "can be measured: urine, stool, vomit",
+    "skin and lung losses are real but never added"
+   ],
+   "guide": [
+    "fe-intake-output|How does fluid get in?",
+    "fe-intake-output|Sensible vs insensible: which losses count?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

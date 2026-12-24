@@ -1,0 +1,71 @@
+[
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "antihypertensives, diuretics, and some analgesics lower it.",
+  "replace": "antihypertensives, diuretics, and some analgesics lower it. Ask older adults which blood pressure medicines they take.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "append": {
+   "section": "How do you avoid the auscultatory gap?",
+   "field": "bullets",
+   "value": "<b>At home:</b> clients use the same position, stay silent, and write down every reading, high or low, so the provider sees the true pattern."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m16/blood-pressure",
+  "find": "Nurse records the expected value, not the real one",
+  "replace": "Nurse records the expected value, not the real one. If readings are all identical, watch the technique and compare with your own reading first.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m16-030",
+  "set": {
+   "hl": [
+    "Feel for the systolic first",
+    "An AV fistula for dialysis",
+    "Ask older adults which blood pressure medicines"
+   ],
+   "guide": [
+    "blood-pressure|How do you avoid the auscultatory gap?",
+    "blood-pressure|Which limb should you use?",
+    "blood-pressure|What else nudges the BP?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m16-x2-056",
+  "set": {
+   "hl": [
+    "Have the client lie supine",
+    "Stay at the bedside the whole time",
+    "Measure BP and pulse after 1 and 3 minutes",
+    "Document the numbers and any symptoms"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m16-x2-059",
+  "set": {
+   "hl": [
+    "Client rests about 5 minutes",
+    "Put the correct-size cuff on the bare upper arm",
+    "write down every reading, high or low"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m16-x2-063",
+  "set": {
+   "hl": [
+    "If readings are all identical"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

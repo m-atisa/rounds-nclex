@@ -1,0 +1,143 @@
+[
+ {
+  "lesson": "m15/breathing-patterns",
+  "append": {
+   "section": "Kussmaul, Cheyne-Stokes, and Biot",
+   "field": "bullets",
+   "value": "<b>Weigh what is new.</b> A new pattern with a pupil change or falling alertness after a head injury is an emergency. A long-standing pattern at end of life is expected."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "Either way, it is subjective data.",
+  "replace": "Either way, it is subjective data. A normal SpO₂ does not rule out a problem, so assess breath sounds and effort too.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "Rule out low oxygen first.",
+  "replace": "Rule out low oxygen first. If SpO₂ is low with wheezes, give oxygen and the rescue inhaler as ordered.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "Falls (blown off) → respiratory alkalosis",
+  "replace": "Falls (blown off) → respiratory alkalosis: tingling around the mouth and fingers, lightheadedness",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/breathing-patterns",
+  "find": "Rises (kept in) → respiratory acidosis",
+  "replace": "Rises (kept in) → respiratory acidosis: drowsiness, headache",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m15c-017",
+  "set": {
+   "hl": [
+    "Check rate and sedation before every dose",
+    "Keep the head of the bed up, use continuous monitoring",
+    "If the rate falls below 10 with heavy sedation"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15c-044",
+  "set": {
+   "hl": [
+    "Positioning: high Fowler's",
+    "Pursed-lip breathing: in for 2",
+    "Pace activities and help with ADLs"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-048",
+  "set": {
+   "hl": [
+    "Weigh what is new",
+    "Breaths grow deeper and faster"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-052",
+  "set": {
+   "hl": [
+    "Either way, it is subjective data",
+    "A normal SpO₂ does not rule out a problem",
+    "Ask the client to rate it"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-053",
+  "set": {
+   "hl": [
+    "Never assume fast breathing is just anxiety",
+    "If SpO₂ is low with wheezes",
+    "Do not use a paper bag"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-063",
+  "set": {
+   "hl": [
+    "Hyperventilation blows off CO₂",
+    "tingling around the mouth and fingers"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-064",
+  "set": {
+   "hl": [
+    "Breathing too slowly or too shallowly",
+    "Opioids slow breathing, and sleep apnea",
+    "avoid other sedating drugs"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-066",
+  "set": {
+   "hl": [
+    "This is Kussmaul. The provider treats the cause",
+    "This is Biot. Call the provider now",
+    "Breaths grow deeper and faster"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-067",
+  "set": {
+   "hl": [
+    "Mucus, foreign objects, and swelling can all close the tube",
+    "Thick sputum can block",
+    "Inflammation from infection swells"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-068",
+  "set": {
+   "hl": [
+    "Either way, it is subjective data",
+    "Ask the client to rate it",
+    "Orthopnea is trouble breathing when lying flat"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

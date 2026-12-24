@@ -1,0 +1,98 @@
+[
+ {
+  "id": "m7-u6-018",
+  "set": {
+   "guide": [
+    "oral-health|What changes in pregnancy and older age?",
+    "oral-health|What should the oral assessment include?"
+   ],
+   "hl": [
+    "Use adaptive or electric brushes",
+    "With a fluid restriction",
+    "if swallowing is safe",
+    "Report it and the start date to the provider"
+   ]
+  },
+  "why": "Adapted brush and medicine review lines were not highlighted"
+ },
+ {
+  "id": "m7-u6-049",
+  "set": {
+   "hl": [
+    "Hormone changes raise the risk of gingivitis",
+    "Routine dental care is safe during pregnancy",
+    "Teach a soft-bristled brush"
+   ]
+  },
+  "why": "Hormone line was not highlighted"
+ },
+ {
+  "id": "m7-x2-002",
+  "set": {
+   "hl": [
+    "starts gurgling and the oxygen level drops",
+    "Clear the airway first"
+   ]
+  },
+  "why": "The matching example was not highlighted"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "find": "so fluid drains out of the mouth.",
+  "replace": "so fluid drains out of the mouth. If the client is awake and can spit, seat the client upright and use a barely damp brush.",
+  "why": "Guide gave only the side-lying position; upright is right for an alert client with dysphagia"
+ },
+ {
+  "id": "m7-x2-015",
+  "set": {
+   "guide": [
+    "oral-health|How do I give oral care safely?",
+    "oral-health|Who does oral care, and did it work?"
+   ],
+   "hl": [
+    "If the client is awake and can spit",
+    "watch a safe return demonstration"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "id": "m7-x2-019",
+  "set": {
+   "hl": [
+    "Keep baby teeth healthy",
+    "Do not bottle-feed during sleep",
+    "rice-sized smear under age 3"
+   ]
+  },
+  "why": "Baby teeth and bottle lines were not highlighted"
+ },
+ {
+  "id": "m7-x2-021",
+  "set": {
+   "hl": [
+    "Use a soft toothbrush",
+    "often side-lying with the head turned",
+    "controlling fluid and secretions with suction",
+    "Record findings, help given"
+   ]
+  },
+  "why": "Record step was not highlighted"
+ },
+ {
+  "lesson": "m7/oral-health",
+  "find": "chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders.",
+  "replace": "chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders, and drugs that weaken immunity.",
+  "why": "List left out immunosuppressants"
+ },
+ {
+  "id": "m7-x2-022",
+  "set": {
+   "hl": [
+    "drugs that weaken immunity",
+    "after oral surgery or radiation therapy"
+   ]
+  },
+  "why": "Points to the extended line"
+ }
+]

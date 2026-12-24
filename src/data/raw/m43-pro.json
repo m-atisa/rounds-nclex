@@ -253,7 +253,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Respect the client’s choice, and show no approval or disapproval",
+    "Then stay involved: ask what matters most"
+   ]
   },
   {
    "id": "m43-pro-002",
@@ -452,7 +457,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "At the system level, report patterns to public health",
+    "Push for lead pipe replacement"
+   ]
   },
   {
    "id": "m43-pro-008",
@@ -487,7 +497,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Ask about fuel-burning heat, a detector, and whether other people or pets feel sick"
+   ]
   },
   {
    "id": "m43-pro-009",
@@ -594,7 +608,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "When a request cannot be met, explain why in plain language",
+    "show no approval or disapproval",
+    "It often starts with a bedside pattern"
+   ],
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|What are the three jobs of an advocate?"
+   ]
   },
   {
    "id": "m43-pro-012",
@@ -699,7 +723,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Speak in public or write for newspapers",
+    "Work through groups like the ANA",
+    "Lobby lawmakers or run for political office"
+   ]
   },
   {
    "id": "m43-pro-015",
@@ -775,7 +805,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Stop if the client cannot explain the plan, has questions, is sedated, is pressured",
+    "Consent counts only if the client has capacity"
+   ]
   },
   {
    "id": "m43-pro-017",
@@ -871,7 +906,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Empowerment is working when the client spots a problem",
+    "Real-time chronic disease self-monitoring"
+   ]
   },
   {
    "id": "m43-pro-020",
@@ -1046,7 +1086,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "like voting, free speech",
+    "Staff using a client’s money or taking his cigarettes",
+    "Seclusion as punishment for cursing"
+   ]
   },
   {
    "id": "m43-pro-025",
@@ -1316,7 +1362,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "asking for clients on opioids",
+    "pinpoint or dilated pupils, drowsiness",
+    "Wastes without a witness, count errors"
+   ]
   },
   {
    "id": "m43-pro-033",

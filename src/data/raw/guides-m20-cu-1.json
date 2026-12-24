@@ -177,11 +177,9 @@
       "<b>No aspirin</b> for children or teens: risk of Reye syndrome.",
       "<b>No cold baths or alcohol rubs.</b> Cold causes shivering, which makes heat. Alcohol is absorbed or inhaled and is toxic.",
       "Dress lightly and offer fluids often. Breastfed babies keep breastfeeding.",
-      [
-       "<b>Never give a dose early,</b> even if the fever is still there. Let a sleeping, comfortable child rest.",
-       "<b>No cough and cold products</b> for young children.",
-       "<b>No bundling.</b> Extra blankets trap heat."
-      ],
+      "<b>Never give a dose early,</b> even if the fever is still there. Let a sleeping, comfortable child rest.",
+      "<b>No cough and cold products</b> for young children.",
+      "<b>No bundling.</b> Extra blankets trap heat.",
       "<b>Dose limits for children:</b> acetaminophen every 4 hours if needed, no more than 5 doses in 24 hours. Ibuprofen every 6 to 8 hours. Under age 2, call the provider before giving acetaminophen."
      ],
      "check": {
@@ -235,11 +233,9 @@
       "a": "No. Fever medicine makes a child comfortable but does not prevent febrile seizures. He did nothing wrong. Then teach what to do if it happens again."
      },
      "bullets": [
-      [
-       "<b>Seizure precautions in the hospital:</b> suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
-       "<b>Epilepsy risk</b> rises only slightly after a simple febrile seizure. Daily seizure medicine is not advised.",
-       "<b>Who needs the seizure plan:</b> parents, the school nurse, the teacher or child care staff, and the provider."
-      ]
+      "<b>Seizure precautions in the hospital:</b> suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
+      "<b>Epilepsy risk</b> rises only slightly after a simple febrile seizure. Daily seizure medicine is not advised.",
+      "<b>Who needs the seizure plan:</b> parents, the school nurse, the teacher or child care staff, and the provider."
      ]
     },
     {
@@ -348,7 +344,7 @@
      "heading": "Hypothermia rescue: stages, labs, and CPR",
      "keyIdea": "Stage hypothermia by consciousness and vital signs, rewarm the core first, check labs and ECG, and keep resuscitating until the client is warm.",
      "source": "Unit 3 slides, Module 20 Thermoregulation, slides 45, 49–51, and 58",
-     "body": "<p>Your course stages accidental hypothermia by what you see, not only by a number. A client who stops shivering and becomes drowsy is getting worse.</p><p>Handle the client gently. A cold heart is irritable, and rough movement can trigger ventricular fibrillation. Support the airway, give oxygen, and intubate if needed. Treat dysrhythmias by AHA guidelines. Start CPR for cardiac arrest, including pulseless electrical activity (PEA). <b>Do not declare death until the client is rewarmed</b> and resuscitation still fails.</p><p>For hypothermic cardiac arrest, the preferred rewarming is <b>extracorporeal life support (ECLS)</b>, such as ECMO. Your course lists hemodialysis, peritoneal dialysis, and colonic irrigation. Peritoneal dialysis and colonic irrigation are largely replaced by ECLS.</p>",
+     "body": "<p>Your course stages accidental hypothermia by what you see, not only by a number. A client who stops shivering and becomes drowsy is getting worse.</p><p>Handle the client gently and keep them lying flat. A cold heart is irritable, and rough movement can trigger ventricular fibrillation. Support the airway, give oxygen, and intubate if needed. Treat dysrhythmias by AHA guidelines. Start CPR for cardiac arrest, including pulseless electrical activity (PEA). <b>Do not declare death until the client is rewarmed</b> and resuscitation still fails.</p><p>For hypothermic cardiac arrest, the preferred rewarming is <b>extracorporeal life support (ECLS)</b>, such as ECMO. Your course lists hemodialysis, peritoneal dialysis, and colonic irrigation. Peritoneal dialysis and colonic irrigation are largely replaced by ECLS.</p>",
      "table": {
       "headers": [
        "Test",

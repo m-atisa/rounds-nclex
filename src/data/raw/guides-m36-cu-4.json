@@ -207,7 +207,7 @@
      "heading": "The urgency factor: four levels",
      "keyIdea": "The urgency factor asks how long you can safely wait before harm, ranging from nonacute to acute, critical, and imminent death.",
      "source": "Unit 1 slides, Exemplar 36.C Prioritizing Care, slides 10, 12–14",
-     "body": "<p><b>Urgency</b> is the need to act. A <b>time priority</b> means a time limit exists for finishing an action. The <b>urgency factor</b> joins them. It asks one question: how much time can safely pass before this client is harmed?</p><p>Urgency is not fixed. It rises when the client’s condition changes, when health declines, and when the problem is complex. A nonacute client can become critical in an hour. That is why you reassess.</p>",
+     "body": "<p><b>Urgency</b> is the need to act. A <b>time priority</b> means a time limit exists for finishing an action. The <b>urgency factor</b> joins them. It asks one question: how much time can safely pass before this client is harmed?</p><p>Urgency is not fixed. It rises when the client’s condition changes, when health declines, and when the problem is complex. A nonacute client can become critical in an hour. A glucose of 200 mg/dL can wait without symptoms. With new thirst, vomiting, drowsiness, or deep, fast breathing, reassess now. That is why you reassess.</p>",
      "table": {
       "headers": [
        "Urgency level",
@@ -227,7 +227,7 @@
        ],
        [
         "Critical",
-        "Medium-high urgency; could become life threatening if delayed",
+        "Medium-high urgency; a physical or psychological problem, such as suicidal statements, that could become life threatening if delayed",
         "Recognize fast and respond quickly"
        ],
        [
@@ -377,7 +377,7 @@
        [
         "No periodic reassessment",
         "You miss changes and misjudge your time",
-        "Reassess on a schedule and after every intervention"
+        "Reassess on a schedule, after every intervention (about 15 to 30 minutes after an IV opioid), and at once if a change is reported"
        ],
        [
         "Poor time management",

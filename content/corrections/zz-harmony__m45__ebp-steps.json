@@ -1,0 +1,50 @@
+[
+ {
+  "lesson": "m45/ebp-steps",
+  "find": "such as a Nurse Aide I recording urine output, but not judgment",
+  "replace": "such as a Nurse Aide I recording urine output, walking a stable client, or reporting dizziness, but not judgment",
+  "why": "Adds the walking and reporting tasks an aide may do."
+ },
+ {
+  "id": "m45-pro-041",
+  "set": {
+   "hl": [
+    "Check accurate replication",
+    "Measure intended outcomes and watch for unexpected ones",
+    "Decide: accept, reject, or modify, based on the data"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-084",
+  "set": {
+   "hl": [
+    "Shared traits of the client group",
+    "The control or main alternative",
+    "How long the study runs"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-086",
+  "set": {
+   "hl": [
+    "recording urine output, walking a stable client, or reporting dizziness"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m45-x1-092",
+  "set": {
+   "hl": [
+    "only means the result is unlikely to be chance",
+    "A real but tiny benefit may not justify more cost or nursing time",
+    "is the difference big enough to change nursing practice"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

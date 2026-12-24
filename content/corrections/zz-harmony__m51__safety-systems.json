@@ -1,0 +1,96 @@
+[
+ {
+  "lesson": "m51/safety-systems",
+  "find": "A client who turns up the flow risks rising CO2.",
+  "replace": "A client who turns up the flow risks rising CO2. If the client is drowsy on too much oxygen, return to the ordered flow and check breathing first.",
+  "why": "Item keys this first action"
+ },
+ {
+  "lesson": "m51/safety-systems",
+  "find": "SBAR or I-PASS keeps it complete.",
+  "replace": "SBAR or I-PASS keeps it complete. Include recent changes, pending tests, and tasks due soon.",
+  "why": "Item keys this content"
+ },
+ {
+  "lesson": "m51/safety-systems",
+  "find": "time-out before the incision",
+  "replace": "time-out before the incision to confirm the right client, site, and procedure",
+  "why": "Item keys the three checks"
+ },
+ {
+  "lesson": "m51/safety-systems",
+  "find": "Validated screening; remove risky objects",
+  "replace": "Validated screening; ask directly about a plan; remove risky objects",
+  "why": "Item keys asking about a plan"
+ },
+ {
+  "id": "m51-ss-014",
+  "set": {
+   "hl": [
+    "Clients who climb over rails fall farther",
+    "two upper rails, low bed, and alarms"
+   ],
+   "guide": [
+    "safety-systems|Preventing falls, and responding to one",
+    "safety-systems|Common traps on safety questions"
+   ]
+  },
+  "why": "Safer steps were not highlighted"
+ },
+ {
+  "id": "m51-ss-019",
+  "set": {
+   "hl": [
+    "return to the ordered flow and check breathing first"
+   ]
+  },
+  "why": "Action now taught"
+ },
+ {
+  "id": "m51-ss-021",
+  "set": {
+   "hl": [
+    "lets giver and receiver talk",
+    "Do it face to face, at the bedside when you can",
+    "Include recent changes, pending tests"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ },
+ {
+  "id": "m51-ss-027",
+  "set": {
+   "hl": [
+    "to confirm the right client, site, and procedure"
+   ]
+  },
+  "why": "Three checks now taught"
+ },
+ {
+  "id": "m51-ss-031",
+  "set": {
+   "hl": [
+    "ask directly about a plan",
+    "Stay with the client, keep the setting safe"
+   ],
+   "guide": [
+    "safety-systems|Joint Commission goals: NPSGs become NPGs",
+    "safety-foundations|Assessment step 1: interview and observation"
+   ]
+  },
+  "why": "Asking about a plan now taught"
+ },
+ {
+  "id": "m51-ss-039",
+  "set": {
+   "hl": [
+    "smoking, alcohol, and teratogenic drugs",
+    "Folic acid should start before conception"
+   ],
+   "guide": [
+    "safety-systems|Safety links and lifespan injury preview"
+   ]
+  },
+  "why": "Opened part did not teach drug review"
+ }
+]

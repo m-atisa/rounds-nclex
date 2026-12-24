@@ -1,0 +1,80 @@
+[
+ {
+  "lesson": "m42/accountability-foundations",
+  "find": "Fix a wrong-chart entry through the facility’s correction process.",
+  "replace": "Fix a wrong-chart entry through the facility’s correction process, then make sure neither client missed a dose.",
+  "why": "Adds the client check."
+ },
+ {
+  "lesson": "m42/accountability-foundations",
+  "find": "Errors, near misses, and results are shared openly.",
+  "replace": "Errors, near misses, and results are shared openly. If you catch a wrong drug, take it out of use, call the pharmacy, then report it.",
+  "why": "Adds the action for a near miss."
+ },
+ {
+  "id": "m42-pro-002",
+  "set": {
+   "hl": [
+    "brings data to the practice council and asks that support staff restock",
+    "RN-only work gets skipped"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m42-pro-009",
+  "set": {
+   "hl": [
+    "Accountability means you answer for your judgments, actions, and omissions",
+    "the RN still gives clear directions and acts on the results",
+    "You cannot answer for a decision you cannot explain"
+   ],
+   "guide": [
+    "accountability-foundations|What is accountability?",
+    "accountability-foundations|Why habit is not a defense"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m42-pro-013",
+  "set": {
+   "hl": [
+    "That includes assessment, teaching, care coordination, and evaluation",
+    "helping clients make safe transitions, such as handoffs"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m42-x1-009",
+  "set": {
+   "hl": [
+    "governance works at state, national, and facility levels",
+    "councils let bedside nurses help shape policy"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m42-x1-011",
+  "set": {
+   "hl": [
+    "If you catch a wrong drug, take it out of use, call the pharmacy"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m42-u7-002",
+  "set": {
+   "hl": [
+    "Errors, near misses, and results are shared openly",
+    "so the team can fix the system",
+    "Care follows current evidence, not habit",
+    "Frontline nurses help shape how the unit works"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

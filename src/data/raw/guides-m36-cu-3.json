@@ -106,7 +106,7 @@
      "body": "<p>Implementation is the <b>action phase</b> of the nursing process. You use what you learned in assessment, diagnosis, and planning to decide what to do. Your course calls it a two-step process. First, <b>identify the best priority intervention</b>. Second, <b>carry it out</b>.</p><p>A <b>nursing intervention</b> is any action that helps the client reach a goal tied to a nursing diagnosis. It includes care you give, tasks you delegate, and the documentation you complete. The short version: perform interventions, delegate appropriately, and document.</p><p>Interventions target the <b>etiology</b>, the “related to” part of the diagnosis. If you named the cause correctly, the right actions are easier to pick. Pain from a tight dressing needs a different fix than pain from fear of moving.</p><p>Keep <b>reassessing at every contact</b>. Routine care often brings new data, such as a red heel found during a bath. If the client suddenly looks worse, stop the activity, assess, and act on the new data.</p>",
      "bullets": [
       "<b>Assess</b> to watch for change: rate pain 30 to 60 minutes after an oral analgesic.",
-      "<b>Prevent</b> complications: turn a client on bed rest at least every 2 hours.",
+      "<b>Prevent</b> complications: turn a client on bed rest at least every 2 hours. To prevent pneumonia, use the incentive spirometer, early walking, and a raised head of the bed.",
       "<b>Reduce risk factors</b>: keep the bed low and the call light in reach.",
       "<b>Treat</b> through teaching and physical care: teach splinting; change a dressing.",
       "<b>Promote health</b> and higher wellness: plan a walking program with the client."
@@ -214,7 +214,7 @@
       "a": "Collaborative. The nurse carries it out together with another member of the health care team."
      },
      "bullets": [
-      "<b>Independent</b>: actions a nurse is licensed to start on their own judgment, such as assessing, teaching, turning, and comfort measures.",
+      "<b>Independent</b>: actions a nurse is licensed to start on their own judgment, such as assessing, teaching, turning, and comfort measures. Raising the head of the bed, pacing activity with rest, and offering fluids (unless restricted) count too.",
       "<b>Dependent</b>: actions done under a prescriber’s order, under supervision, or by a routine or protocol, such as giving a medication.",
       "<b>Collaborative</b>: dependent actions plus actions done together with other team members, such as physical therapy or the dietitian."
      ]
@@ -270,7 +270,7 @@
       "<b>Reassess (preassess) the client.</b> Is the action still needed and still safe? If the client refuses, find out why first, such as pain or fear. A client whose respiratory rate fell to 8 after an opioid needs help, not another dose.",
       "<b>Decide whether you need help.</b> Do you need another person, a lift, or more knowledge? Get it before you start.",
       "<b>Implement the intervention.</b> Explain what you will do, protect privacy and safety, and watch the client’s response.",
-      "<b>Delegate</b> suitable tasks to the right person with clear directions: what to do, what to report, and when. Follow up.",
+      "<b>Delegate</b> suitable tasks to the right person with clear directions: what to do, what to report, and when. Follow up and get the actual numbers. If a result is abnormal, assess the client yourself.",
       "<b>Document</b> what you did and how the client responded. Chart after you give care, never before."
      ],
      "check": {
@@ -297,7 +297,7 @@
      "heading": "Evaluation: planned, continuous reassessment",
      "keyIdea": "Evaluation is a planned, deliberate reassessment of cues that measures the client’s progress toward goals and whether your actions worked.",
      "source": "Unit 1 slides, Exemplar 36.A The Nursing Process, slides 33 and 38; Unit 1 Module 36 condensed slides, slide 10",
-     "body": "<p>Your course defines it as the <b>planned, continuous, intentional reassessment of cues</b>. It answers two questions. Is the client moving toward the goal? Did the action work?</p><p>Evaluation happens <b>during</b> an intervention, <b>right after</b> it, and at set <b>intervals</b> later. Recheck pain after an analgesic has had time to work. Look at a wound at each dressing change. At discharge, evaluate goal status and the client’s self-care ability for follow-up care.</p><p>The client and support people are key sources. Their feedback and participation show whether care is working. Evaluation goes on until the goals are met or the client reaches the best possible state.</p><p>Evaluation includes assessment. You collect new data and compare them with the goal from planning. That shows how well the care worked. Careful evaluation shows <b>accountability</b>: you own the results of your care.</p>",
+     "body": "<p>Your course defines it as the <b>planned, continuous, intentional reassessment of cues</b>. It answers two questions. Is the client moving toward the goal? Did the action work?</p><p>Evaluation happens <b>during</b> an intervention, <b>right after</b> it, and at set <b>intervals</b> later. Recheck pain after an analgesic has had time to work. Look at a wound at each dressing change. Compare daily weights to judge fluid balance. At discharge, evaluate goal status and the client’s self-care ability for follow-up care. Reteach any safety gap before the client leaves.</p><p>The client and support people are key sources. Their feedback and participation show whether care is working. Evaluation goes on until the goals are met or the client reaches the best possible state.</p><p>Evaluation includes assessment. You collect new data and compare them with the goal from planning. That shows how well the care worked. Careful evaluation shows <b>accountability</b>: you own the results of your care.</p>",
      "check": {
       "q": "A nurse gives IV morphine at 1000 for pain 8/10. When should she first evaluate the response?",
       "a": "Within about 15 to 30 minutes, as IV morphine nears its peak. Check pain, sedation, and breathing."

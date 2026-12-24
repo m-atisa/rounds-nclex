@@ -449,7 +449,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "hintContent": "Recall how Stage 1 appears in people of color and what palpation adds to inspection over a bony prominence.",
-   "hintStrategy": "Focus on findings located over the bony prominence and compared with the surrounding skin. General skin findings elsewhere do not help stage this area."
+   "hintStrategy": "Focus on findings located over the bony prominence and compared with the surrounding skin. General skin findings elsewhere do not help stage this area.",
+   "hlChecked": true,
+   "hl": [
+    "darker, taut, shiny, or hard (indurated)",
+    "It may look purplish or bluish",
+    "it may feel warmer, cooler, firmer",
+    "The client may say it is sore"
+   ]
   },
   {
    "id": "m21e-010",
@@ -490,7 +497,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "hintContent": "Recall why diminished sensation raises risk and the prevention practices the slides say to avoid.",
-   "hintStrategy": "This item is negatively worded: you are selecting the statements that are WRONG. Judge each statement on its own as safe or unsafe."
+   "hintStrategy": "This item is negatively worded: you are selecting the statements that are WRONG. Judge each statement on its own as safe or unsafe.",
+   "hlChecked": true,
+   "hl": [
+    "Never use a doughnut pillow, massage red areas, or use powder",
+    "He cannot feel the warning",
+    "He must shift on a schedule"
+   ]
   },
   {
    "id": "m21e-011",
@@ -1279,7 +1292,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Recall the parts of a well-written outcome: client as subject, observable verb, measurable criterion, and time frame.",
-   "hintStrategy": "Check every statement for all four parts. A statement missing any one part is not correctly written."
+   "hintStrategy": "Check every statement for all four parts. A statement missing any one part is not correctly written.",
+   "hlChecked": true,
+   "hl": [
+    "A good expected outcome is client-centered",
+    "The client will state three ways to protect the skin",
+    "The client reports changes in skin"
+   ]
   },
   {
    "id": "m21e-036",
@@ -1310,7 +1329,12 @@
    "hintContent": "Recall the psychosocial nursing diagnoses associated with pressure injuries and the features of therapeutic responses.",
    "hintStrategy": "Eliminate responses that give false reassurance, change the subject, or promote isolation.",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Name the feeling first. Then plan with the client",
+    "the client's view of self drops because of the wound"
+   ]
   },
   {
    "id": "m21e-037",

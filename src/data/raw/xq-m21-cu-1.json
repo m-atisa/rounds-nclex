@@ -1008,7 +1008,12 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Cleanse with normal saline, not an antiseptic",
+    "rotate the swab over a 1 cm² area of clean, viable tissue"
+   ]
   },
   {
    "id": "m21-stc-030",

@@ -1,0 +1,94 @@
+[
+ {
+  "lesson": "m21/wound-healing-factors-exudate",
+  "find": "Then find protein, vitamin C, and zinc sources that fit those values.",
+  "replace": "Then find protein, vitamin C, and zinc sources that fit those values. With no meat, fish, or eggs, use beans, lentils, and dairy for protein.",
+  "why": "Gives protein sources for a vegetarian diet."
+ },
+ {
+  "id": "m21b-039",
+  "set": {
+   "hl": [
+    "Block the inflammation a wound needs",
+    "Interferes with platelets (clotting)",
+    "Kills fast-dividing cells"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21f-002",
+  "set": {
+   "hl": [
+    "Low albumin (below 3.5 g/dL",
+    "Fat tissue has a poor blood supply",
+    "nicotine causes vasoconstriction",
+    "High blood glucose weakens WBCs"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?",
+    "wound-healing-factors-exudate|How do diabetes and stacked risks matter?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21f-009",
+  "set": {
+   "hl": [
+    "Block the inflammation a wound needs",
+    "Kills fast-dividing cells",
+    "means the body lacks building blocks",
+    "nicotine causes vasoconstriction"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|Which medicines slow healing?",
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21f-037",
+  "set": {
+   "hl": [
+    "Unplanned weight loss",
+    "Low albumin (below 3.5 g/dL",
+    "Fat tissue has a poor blood supply",
+    "nicotine causes vasoconstriction"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|Why do thin and heavy clients both heal slowly?",
+    "wound-healing-factors-exudate|How do exercise and smoking affect healing?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x5-068",
+  "set": {
+   "hl": [
+    "use beans, lentils, and dairy for protein",
+    "Sources: citrus, strawberries, peppers"
+   ],
+   "guide": [
+    "wound-healing-factors-exudate|How do you teach with cultural respect?",
+    "wound-healing-factors-exudate|Which nutrients build new tissue?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x5-072",
+  "set": {
+   "hl": [
+    "Unplanned weight loss",
+    "Eating 50% or less of meals",
+    "Low albumin (below 3.5 g/dL"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

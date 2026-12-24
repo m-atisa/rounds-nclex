@@ -1,0 +1,14 @@
+[
+ {
+  "id": "m10-028",
+  "set": {
+   "hl": [
+    "Above 38.5 °C (101.3 °F) or below 36 °C",
+    "Above 90 beats/min",
+    "Above 12,000/mm³ or increased bands",
+    "A value exactly at the cutoff"
+   ]
+  },
+  "why": "Temperature and WBC rows were not highlighted"
+ }
+]

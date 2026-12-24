@@ -289,7 +289,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Ask “what” and “why” about every medicine",
+    "Bring someone who can watch and speak up",
+    "report mistakes right away",
+    "Remind staff, family, and visitors to clean their hands"
+   ]
   },
   {
    "id": "m51-sf-009",
@@ -328,7 +335,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Remind staff, family, and visitors to clean their hands",
+    "Report signs of infection, such as fever or redness",
+    "Tell your provider about any recent infections"
+   ]
   },
   {
    "id": "m51-sf-010",
@@ -692,7 +705,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Stable now is not safe later: reassess often",
+    "the nurse keeps that duty",
+    "the nurse calls, using SBAR",
+    "screen staff and visitors for irritants"
+   ]
   },
   {
    "id": "m51-sf-020",
@@ -773,9 +793,10 @@
     "safety-foundations|Figure 51.1: three nurses, one client"
    ],
    "hl": [
-    "Getting worse: faster breathing, falling SpO2, nasal flaring, pulling in at the ribs",
-    "P 112, RR 26, BP 118/82, SpO2 95% on room air."
-   ]
+    "faster breathing, falling SpO2, nasal flaring",
+    "SpO2 fell from 95% to 92%, RR rose to 34"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-sf-022",
@@ -989,7 +1010,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Tubes and openings: urinary catheter",
+    "Cognitive, memory, or sensory deficits",
+    "Bowel and bladder control",
+    "Mobility problems and assistive devices",
+    "Nutrition status"
+   ]
   },
   {
    "id": "m51-sf-028",
@@ -1163,7 +1192,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "new sweating (diaphoresis)",
+    "arm or leg weakness or numbness",
+    "new disorientation to time or place, hallucinations"
+   ]
   },
   {
    "id": "m51-sf-033",
@@ -1333,9 +1368,10 @@
     "safety-foundations|Environmental assessment: hospital room and home"
    ],
    "hl": [
-    "Other risk factors: age 65 or older, dizziness",
-    "Many hospital falls happen when a client gets up alone to use the bathroom."
-   ]
+    "Respect that. Explain the risk, then plan bathroom trips together",
+    "age 65 or older, dizziness"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-sf-038",
@@ -1408,9 +1444,10 @@
     "safety-foundations|Common traps: look-alikes and shortcuts"
    ],
    "hl": [
-    "keep the home and car smoke-free. Smokers change outer clothes and wash their hands before close contact.",
-    "Thirdhand: residue on clothes, hair, and surfaces"
-   ]
+    "keep the home and car smoke-free",
+    "Smokers change outer clothes and wash their hands"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-sf-040",

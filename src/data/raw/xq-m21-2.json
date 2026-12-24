@@ -256,7 +256,13 @@
     "Incorrect. Fragrance is a common eczema trigger."
    ],
    "rationale": "In eczema, itch leads to scratching, scratching damages the barrier, and the damaged barrier itches more. Breaking the cycle means reducing itch (moisturize, avoid triggers such as fragrance, heat, and sweating) and reducing the damage scratching causes (short nails, cotton gloves at night, soft cotton fabrics). A warm wool blanket sounds comforting but adds two triggers at once. Broken skin from scratching can also become infected, so preventing it matters.",
-   "takeaway": "Break the itch–scratch cycle: moisturize, avoid fragrance, heat, and wool, keep nails short, and use cotton gloves at night."
+   "takeaway": "Break the itch–scratch cycle: moisturize, avoid fragrance, heat, and wool, keep nails short, and use cotton gloves at night.",
+   "hlChecked": true,
+   "hl": [
+    "Apply a thick, fragrance-free moisturizer within a few minutes",
+    "Dress the child in soft cotton",
+    "Keep nails short. Cotton gloves at night"
+   ]
   },
   {
    "id": "m21-x2-007",
@@ -320,7 +326,12 @@
    ],
    "rationale": "Psoriasis plaques are visible and can hurt self-esteem, so the nurse should ask how the client feels about their skin. A therapeutic response acknowledges the emotion and invites the client to say more. The most tempting wrong answer is the accurate statement that psoriasis is not contagious; teaching can come later, but leading with facts dismisses the feeling the client just shared. Suggesting a support group or a swim shirt is supportive, but offering solutions before exploring the feeling closes the conversation too early.",
    "takeaway": "When a client shares feelings about a visible skin condition, acknowledge and explore the feeling before teaching facts.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Plaques are visible and can hurt self-esteem",
+    "Ask how the client feels about their skin"
+   ]
   },
   {
    "id": "m21-x2-009",
@@ -939,7 +950,13 @@
     "Incorrect. A positive patch test confirms an allergy."
    ],
    "rationale": "Irritant contact dermatitis is direct damage to the skin barrier from chemicals, soaps, or detergents. It needs no prior sensitization, can occur on the first exposure, affects anyone with enough exposure, and causes red, dry, cracked, burning skin. Allergic contact dermatitis requires sensitization, appears 1 to 3 days after re-exposure, is shaped like the allergen, and is confirmed with a patch test. The glove-line vesicles are tempting because the housekeeper works with chemicals, but that pattern points to an allergic reaction to the gloves.",
-   "takeaway": "Irritant = first exposure, many people affected, dry cracked burning skin; allergic = prior sensitization, delayed, shaped like the item, positive patch test."
+   "takeaway": "Irritant = first exposure, many people affected, dry cracked burning skin; allergic = prior sensitization, delayed, shaped like the item, positive patch test.",
+   "hlChecked": true,
+   "hl": [
+    "irritant dermatitis is direct damage that can happen to anyone",
+    "It can happen on the first exposure",
+    "The skin is red, dry, cracked, and burning"
+   ]
   },
   {
    "id": "m21-x2-027",
@@ -1318,7 +1335,12 @@
    ],
    "rationale": "Compared with their body weight, children have more skin surface, so they lose fluid and heat faster than adults, especially with fever, burns, or large rashes. This child has fever, widespread lesions, and poor intake, which together create a high risk of dehydration. Assessing urine output, mucous membranes, and intake addresses the most immediate physiological threat. Counting vesicles is tempting because the rash is the most visible problem, but the hidden fluid loss is more dangerous.",
    "takeaway": "Larger body surface area means children dehydrate faster with fever or widespread rashes; assess hydration first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "More skin per pound means faster loss",
+    "So check hydration first"
+   ]
   },
   {
    "id": "m21-x2-036",
@@ -2395,7 +2417,14 @@
    ],
    "rationale": "A skin assessment during routine care is a chance to find skin cancer early. This mole shows an irregular Border, varied Color, and a Diameter over 6 mm, so it meets several ABCDE criteria and needs provider evaluation and possible biopsy. Melanoma can spread early, so the finding should be reported during this admission even though the client came in for another reason. Waiting until the pneumonia resolves is tempting because the acute illness feels like the focus, but documenting and reporting do not interfere with that care.",
    "takeaway": "A mole meeting ABCDE criteria is documented and reported when found, even if the client was admitted for something else.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "edges are uneven, ragged",
+    "more than one color",
+    "larger than about 6 mm",
+    "Nurse action: assess the mole"
+   ]
   },
   {
    "id": "m21-x2-063",
@@ -2464,7 +2493,12 @@
    ],
    "rationale": "A mole that bleeds is a possible evolving lesion and needs evaluation. UAPs can report what they observe, but assessment belongs to the RN, so the RN first assesses the mole personally using the ABCDE features. That assessment provides the information the provider needs. Notifying the provider immediately is tempting because the finding is concerning, but the call is more useful once the RN has assessed the lesion.",
    "takeaway": "When a UAP reports an abnormal finding, the RN assesses it personally before notifying the provider.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Nurse action: assess the mole",
+    "Evolving: any change in size"
+   ]
   },
   {
    "id": "m21-x2-065",

@@ -280,7 +280,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Clients are often tall and thin",
+    "Joints are loose",
+    "Scoliosis and a sunken or jutting chest",
+    "the lens may slip out of place",
+    "Mitral valve prolapse is also common"
+   ]
   },
   {
    "id": "m13-mr-009",
@@ -830,7 +838,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Teach red flags: new bladder",
+    "stay active instead of bed rest",
+    "bend at the knees, keep the back straight",
+    "weight loss with a dietitian"
+   ]
   },
   {
    "id": "m13-mr-025",
@@ -976,7 +991,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Assess mood and affect at every visit",
+    "Look for a flat affect",
+    "Tell the provider and make referrals"
+   ]
   },
   {
    "id": "m13-mr-029",

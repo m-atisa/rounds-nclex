@@ -381,7 +381,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "hintContent": "Link expected respiratory rates by age, the usual oxygen target for COPD, and the early signs of hypoxia.",
-   "hintStrategy": "For each report, ask: is this new or worsening, or is it expected for this client? Select only the new or worsening ones."
+   "hintStrategy": "For each report, ask: is this new or worsening, or is it expected for this client? Select only the new or worsening ones.",
+   "hlChecked": true,
+   "hl": [
+    "New restlessness, short phrases, and low oxygen that won't improve are all signs of hypoxia",
+    "Judge each number against the client"
+   ]
   },
   {
    "id": "m15c-015",
@@ -489,7 +494,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Connect the aging-related risk of sleep apnea, the respiratory effect of opioids, and what pulse oximetry can detect.",
-   "hintStrategy": "Keep each option that reduces or detects respiratory depression; reject any that adds to it."
+   "hintStrategy": "Keep each option that reduces or detects respiratory depression; reject any that adds to it.",
+   "hlChecked": true,
+   "hl": [
+    "Check rate and sedation before every dose",
+    "Keep the head of the bed up, use continuous monitoring",
+    "If the rate falls below 10 with heavy sedation"
+   ]
   },
   {
    "id": "m15c-018",
@@ -703,7 +714,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Link the procedure’s main complication to the loss of negative pleural pressure and the chest findings it causes.",
-   "hintStrategy": "Separate findings that show the fluid was successfully removed from findings that show a new problem."
+   "hintStrategy": "Separate findings that show the fluid was successfully removed from findings that show a new problem.",
+   "hlChecked": true,
+   "hl": [
+    "Sudden, sharp pain, worse with breathing",
+    "No air moves in the collapsed lung",
+    "Low blood oxygen",
+    "expands less than the healthy side"
+   ]
   },
   {
    "id": "m15c-027",
@@ -740,7 +758,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "Apply the ROME relationship and connect each breathing pattern to whether it raises or lowers CO₂.",
-   "hintStrategy": "Check pH first, then find which value — PaCO₂ or HCO₃⁻ — matches its direction."
+   "hintStrategy": "Check pH first, then find which value — PaCO₂ or HCO₃⁻ — matches its direction.",
+   "hlChecked": true,
+   "hl": [
+    "move in opposite directions",
+    "Hypoventilation: opioids, tiring asthma client, COPD"
+   ]
   },
   {
    "id": "m15c-029",
@@ -984,7 +1007,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "hintContent": "Connect the normal respiratory changes of pregnancy with the signs of hypoxia and the fetus’s dependence on maternal oxygen.",
-   "hintStrategy": "Label each finding as an expected pregnancy change or a sign of illness, and select the signs of illness."
+   "hintStrategy": "Label each finding as an expected pregnancy change or a sign of illness, and select the signs of illness.",
+   "hlChecked": true,
+   "hl": [
+    "Fever, fast breathing (such as RR 28)",
+    "SpO₂ below 95%",
+    "Fetal tachycardia"
+   ]
   },
   {
    "id": "m15c-041",
@@ -1058,7 +1087,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "hintContent": "Connect normal respiratory rates and breathing mechanics by age with the signs of increased work of breathing.",
-   "hintStrategy": "Compare each finding with what is expected for a 2-year-old before deciding it is abnormal."
+   "hintStrategy": "Compare each finding with what is expected for a 2-year-old before deciding it is abnormal.",
+   "hlChecked": true,
+   "hl": [
+    "above the sternum, between ribs",
+    "Grunting, nasal flaring, head bobbing, stridor at rest"
+   ]
   },
   {
    "id": "m15c-043",
@@ -1129,7 +1163,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Link the client’s SpO₂ to the prescribed COPD target, and distinguish independent from collaborative interventions.",
-   "hintStrategy": "Ask for each option: can the nurse do this without an order, and does the client’s current SpO₂ call for it?"
+   "hintStrategy": "Ask for each option: can the nurse do this without an order, and does the client’s current SpO₂ call for it?",
+   "hlChecked": true,
+   "hl": [
+    "Positioning: high Fowler's",
+    "Pursed-lip breathing: in for 2",
+    "Pace activities and help with ADLs"
+   ]
   },
   {
    "id": "m15c-045",
@@ -1170,7 +1210,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "hintContent": "Connect expected aging changes in the lungs with the atypical presentation of pneumonia in older adults and the localized findings of consolidation.",
-   "hintStrategy": "Compare each finding with the client’s baseline and with normal aging; select only what is new, localized, or abnormal."
+   "hintStrategy": "Compare each finding with the client’s baseline and with normal aging; select only what is new, localized, or abnormal.",
+   "hlChecked": true,
+   "hl": [
+    "New confusion, below baseline",
+    "Faster heart rate and breathing rate",
+    "Crackles in one area",
+    "Sudden confusion is a hypoxia clue"
+   ]
   },
   {
    "id": "m15c-046",

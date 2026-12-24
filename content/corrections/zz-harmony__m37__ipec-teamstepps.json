@@ -1,0 +1,70 @@
+[
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "find": "At bedside handoff, compare each high-alert drip with the order together.",
+  "replace": "Give handoff at the bedside and verify the client’s identity together. Let the oncoming nurse ask questions and repeat key items. Compare each high-alert drip with the order.",
+  "why": "Item keys these handoff habits"
+ },
+ {
+  "lesson": "m37/ipec-teamstepps",
+  "find": "Standard tools: SBAR, checkback, I PASS THE BATON",
+  "replace": "Standard tools: SBAR, checkback, and I PASS THE BATON, with a named owner for each task",
+  "why": "Item keys naming the owner"
+ },
+ {
+  "id": "m37-pro-023",
+  "set": {
+   "hl": [
+    "Interprofessional education (IPE)",
+    "Interdisciplinary rounding",
+    "Shared mental models",
+    "Administrative support"
+   ]
+  },
+  "why": "Rounding row was not highlighted"
+ },
+ {
+  "id": "m37-x1-043",
+  "set": {
+   "hl": [
+    "Give handoff at the bedside and verify",
+    "Ownership: assign responsibility",
+    "Safety issues: critical lab values"
+   ]
+  },
+  "why": "Handoff habits now taught"
+ },
+ {
+  "id": "m37-x1-046",
+  "set": {
+   "hl": [
+    "Interdisciplinary rounds where each role is clear",
+    "Interprofessional education and joint simulation",
+    "with a named owner for each task"
+   ]
+  },
+  "why": "Owner row added"
+ },
+ {
+  "id": "m37-x1-052",
+  "set": {
+   "hl": [
+    "voice a safety concern at least twice",
+    "use CUS: “I am concerned",
+    "Notify the charge nurse or supervisor per",
+    "Monitor, hold the drug"
+   ]
+  },
+  "why": "Hold-the-drug step was not highlighted"
+ },
+ {
+  "id": "m37-x1-056",
+  "set": {
+   "hl": [
+    "Respect the diversity, values, and preferences",
+    "thanking people for good catches, and admitting limits"
+   ]
+  },
+  "why": "Trust line was not highlighted"
+ }
+]

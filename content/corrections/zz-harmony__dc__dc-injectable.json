@@ -1,0 +1,15 @@
+[
+ {
+  "lesson": "dc/dc-injectable",
+  "append": {
+   "section": "Common traps",
+   "field": "rows",
+   "value": [
+    "Potassium by IV push",
+    "Potassium chloride drawn up for a push",
+    "Never push it; it can stop the heart. Hold and call to clarify"
+   ]
+  },
+  "why": "IV push potassium was only in the red flags, not in a part that can open."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "lesson": "m13/mobility-related",
+  "find": "Push up from the chair arms, never pull on the walker.",
+  "replace": "Stand inside the frame. Push up from the chair arms, never pull on the walker.",
+  "why": "Walker item needs the stand-inside rule"
+ },
+ {
+  "id": "m13-mr-008",
+  "set": {
+   "hl": [
+    "Clients are often tall and thin",
+    "Joints are loose",
+    "Scoliosis and a sunken or jutting chest",
+    "the lens may slip out of place",
+    "Mitral valve prolapse is also common"
+   ]
+  },
+  "why": "Loose joints line was not highlighted"
+ },
+ {
+  "id": "m13-mr-024",
+  "set": {
+   "hl": [
+    "Teach red flags: new bladder",
+    "stay active instead of bed rest",
+    "bend at the knees, keep the back straight",
+    "weight loss with a dietitian"
+   ]
+  },
+  "why": "Activity and weight-loss lines were not highlighted"
+ },
+ {
+  "id": "m13-mr-028",
+  "set": {
+   "hl": [
+    "Assess mood and affect at every visit",
+    "Look for a flat affect",
+    "Tell the provider and make referrals"
+   ]
+  },
+  "why": "Referral line was not highlighted"
+ }
+]

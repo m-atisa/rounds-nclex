@@ -1,0 +1,12 @@
+[
+ {"id":"m47-pro-003","set":{"hl":["Public policy is law or regulation written by government","Nurse practice act; board of nursing rules; Medicare law"]},"why":"The examples row was not highlighted"},
+ {"id":"m47-pro-008","set":{"hl":["Every regulation must point back to the law that allows it","Regulations have the force of law but cannot go beyond the law"]},"why":"The force of law line was not highlighted"},
+ {"id":"m47-pro-012","set":{"hl":["Contact legislators with data and a client story without identifiers","Testify at hearings","Comment on proposed regulations","Join an association that lobbies"]},"why":"Two of the actions were not highlighted"},
+ {"id":"m47-pro-014","set":{"hl":["The executive branch carries them out","the CDC writes rules to control communicable disease","A state board of nursing enforces the nurse practice act","Boards and health departments are executive"],"guide":["policy-process|Law, regulation, policy: which rule wins?","policy-process|How the NCLEX tests this"]},"why":"Boards and health departments were not highlighted"},
+ {"id":"m47-x1-010","set":{"hl":["Is the group large or small?","What will it cost to put in place?","Do they support it?","Is there a body of evidence that the policy works?"]},"why":"The four questions were not highlighted"},
+ {"id":"m47-x1-012","set":{"hl":["Contact legislators with data and a client story without identifiers"]},"why":"Removes off-topic lines about identifiers and suicide risk"},
+ {"id":"m47-x1-020","set":{"hl":["Private policy comes from private agencies","Restraint policy; Joint Commission standards; ANA Code of Ethics","Guides practice; not legally binding"]},"why":"The private examples were not highlighted"},
+ {"id":"m47-x1-028","set":{"hl":["the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise"]},"why":"Removes off-topic lines on aide lists and assignment"},
+ {"id":"m47-x1-031","set":{"hl":["a manager’s order is no defense","The nurse is accountable for scope"],"guide":["policy-process|How does policy shape your daily practice?","policy-process|Law, regulation, policy: which rule wins?"]},"why":"The line on a manager’s order is in another part"},
+ {"id":"m47-x1-071","set":{"hl":["Nurses join QI projects, such as a PDSA test of a fall bundle","Take part in unit and organization QI projects"]},"why":"Nurse involvement lines were not highlighted"}
+]

@@ -109,7 +109,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Strained relationship with in-laws; shared caregiving for an older parent",
+    "Plan for flare-ups; caregiver respite"
+   ]
   },
   {
    "id": "m31-sc-004",
@@ -1066,7 +1071,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Positive events count too, like marriage, a new job",
+    "It lists 43 life events, each with a point value"
+   ]
   },
   {
    "id": "m31-sc-030",
@@ -1194,7 +1204,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Introduce yourself, show respect",
+    "The nurse starts as a stranger"
+   ]
   },
   {
    "id": "m31-sc-034",
@@ -1230,7 +1245,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Teach coping skills, care steps, or what to expect",
+    "Listen and help the client explore feelings"
+   ]
   },
   {
    "id": "m31-sc-035",

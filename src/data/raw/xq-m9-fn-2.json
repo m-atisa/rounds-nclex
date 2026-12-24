@@ -34,7 +34,13 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Instead, you may see new confusion",
+    "Treat a sudden change from baseline",
+    "Systolic BP 100 or less"
+   ]
   },
   {
    "id": "m9-cs-002",
@@ -398,7 +404,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Respiratory rate 22 or more",
+    "New confusion, agitation, or sleepiness",
+    "Temperature above 38°C",
+    "Urine output below 0.5"
+   ]
   },
   {
    "id": "m9-cs-013",
@@ -914,7 +927,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Burning on urination (dysuria)",
+    "take exactly as prescribed"
+   ],
+   "guide": [
+    "infection-course|Cues of infection: local versus systemic",
+    "infection-course|Complications, resistance, and prevention across the lifespan"
+   ]
   },
   {
    "id": "m9-cs-027",
@@ -1222,7 +1244,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Daily habits for high-risk adults",
+    "check the record at every visit"
+   ]
   },
   {
    "id": "m9-cs-036",
@@ -1291,7 +1318,13 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "may have fatigue, weakness, poor sleep",
+    "They also face a higher risk",
+    "Teach them to seek care early"
+   ]
   },
   {
    "id": "m9-cs-038",
@@ -1430,7 +1463,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Offer a light blanket",
+    "Do not start cooling yet",
+    "Recheck the temperature after they take effect"
+   ]
   },
   {
    "id": "m9-cs-042",
@@ -1467,8 +1506,9 @@
     "infection-course|First-hour sepsis care: what the nurse does"
    ],
    "hl": [
-    "Urine output below 0.5 mL/kg/hr, mottled skin, or capillary refill over 3 seconds"
-   ]
+    "Urine output below 0.5"
+   ],
+   "hlChecked": true
   }
  ]
 }

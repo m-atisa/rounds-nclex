@@ -136,7 +136,16 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "med-safety-admin|Order types and unclear orders",
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "within the ordered limits",
+    "If pain returns before the next dose is allowed"
+   ]
   },
   {
    "id": "m51-ma-005",
@@ -167,7 +176,17 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "med-safety-admin|Before you give: focus, policy, and the MAR",
+    "med-safety-admin|Order types and unclear orders"
+   ],
+   "hl": [
+    "Verify it against the original order",
+    "If they differ, hold the drug",
+    "may list a set number of days"
+   ]
   },
   {
    "id": "m51-ma-006",
@@ -528,7 +547,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Insulin, most anticoagulants, and opioids are high-alert",
+    "IV magnesium sulfate, chemotherapy",
+    "two clinicians check the order, drug, dose"
+   ]
   },
   {
    "id": "m51-ma-016",
@@ -780,7 +805,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "hydrOXYzine and hydrALAZINE",
+    "keep look-alikes apart",
+    "on the order help catch a mix-up"
+   ]
   },
   {
    "id": "m51-ma-023",
@@ -852,7 +883,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "right away: vital signs and signs of harm",
+    "the prescriber and the charge nurse",
+    "such as an antidote",
+    "the provider often leads disclosure",
+    "for risk management"
+   ]
   },
   {
    "id": "m51-ma-025",
@@ -918,7 +957,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "too, even when no harm occurred",
+    "Remove the hazard, such as a vial"
+   ]
   },
   {
    "id": "m51-ma-027",
@@ -1121,10 +1165,11 @@
     "med-safety-admin|Teaching clients to manage their own medicines"
    ],
    "hl": [
-    "Never share prescriptions or take someone else’s. Never stop a drug without the prescriber.",
-    "storage in a cool, dry place away from food.",
-    "starting, taking, adding, reviewing, and stopping a medicine."
-   ]
+    "Keep a current list and bring it",
+    "Ask the pharmacist before adding any OTC drug",
+    "Never stop a drug without the prescriber"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-ma-033",
@@ -1162,7 +1207,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Lock up prescription drugs and count pills"
+   ]
   },
   {
    "id": "m51-ma-034",
@@ -1236,7 +1285,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "list drugs often unsafe in older adults",
+    "check orthostatic blood pressure and help with walking",
+    "After a fall, review the MAR"
+   ]
   },
   {
    "id": "m51-ma-036",

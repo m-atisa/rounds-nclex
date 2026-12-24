@@ -1,0 +1,75 @@
+[
+ {
+  "id": "m10-027",
+  "set": {
+   "hl": [
+    "Low BP, fast or abnormal heart rhythm, dizziness, shock",
+    "hoarse voice; stridor; wheezing; hard to breathe",
+    "Hives, itching, flushing"
+   ]
+  },
+  "why": "Low BP and fast HR had no highlighted line"
+ },
+ {
+  "id": "m10d-009",
+  "set": {
+   "hl": [
+    "two or more body systems react suddenly",
+    "Hives, itching, flushing",
+    "Nausea, vomiting, diarrhea",
+    "hoarse voice; stridor; wheezing"
+   ]
+  },
+  "why": "Hives had no highlighted line"
+ },
+ {
+  "id": "m10-x2-073",
+  "set": {
+   "hl": [
+    "Penicillin (and related antibiotics), NSAIDs, anesthetics",
+    "some catheters and medical equipment",
+    "write down the type of reaction"
+   ]
+  },
+  "why": "Latex trigger had no highlighted line"
+ },
+ {
+  "lesson": "m10/anaphylaxis",
+  "find": "Rubber gloves, some catheters and medical equipment",
+  "replace": "Rubber gloves, balloons, some catheters and medical equipment",
+  "why": "Balloons are a common latex exposure asked about in m10-x2-073"
+ },
+ {
+  "lesson": "m10/anaphylaxis",
+  "find": "Low BP, fast or abnormal heart rhythm, dizziness, shock",
+  "replace": "Low BP (such as below 90 mm Hg systolic), fast or irregular heart rhythm, dizziness or lightheadedness, shock",
+  "why": "Teaches what low BP looks like as a number"
+ },
+ {
+  "id": "m10-x2-074",
+  "set": {
+   "hl": [
+    "fast or irregular heart rhythm"
+   ]
+  },
+  "why": "All three circulation signs sit in this row"
+ },
+ {
+  "lesson": "m10/anaphylaxis",
+  "find": "for a stable client after treatment, the UAP takes vital signs. The RN assesses",
+  "replace": "for a stable client after treatment, the UAP takes vital signs, helps with a bedpan, and reports new itching, voice change, or trouble breathing right away. The RN assesses",
+  "why": "Guide did not say what the UAP reports or that toileting help can be delegated"
+ },
+ {
+  "id": "m10-x2-075",
+  "set": {
+   "guide": [
+    "anaphylaxis|How the NCLEX tests this"
+   ],
+   "hl": [
+    "for a stable client after treatment, the UAP takes vital signs"
+   ]
+  },
+  "why": "Opens the anaphylaxis delegation line"
+ }
+]

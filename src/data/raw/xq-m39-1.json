@@ -105,7 +105,12 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "But a client who newly coughs with liquids",
+    "If a task needs judgment"
+   ]
   },
   {
    "id": "m39-x1-003",
@@ -371,7 +376,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Background: history, allergies, code status",
+    "Assessment: vital signs, pain, mobility",
+    "Recommendation: what to do and watch next"
+   ]
   },
   {
    "id": "m39-x1-011",
@@ -506,7 +517,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "NA II tasks include some sterile",
+    "AND right for this client now",
+    "Right person: is this person trained"
+   ],
+   "guide": [
+    "managing-care|North Carolina practice note",
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ]
   },
   {
    "id": "m39-x1-015",
@@ -1108,7 +1129,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Eliminate redundancy",
+    "Promote consistency",
+    "Improve outcomes, for example by starting"
+   ]
   },
   {
    "id": "m39-x1-030",
@@ -1308,7 +1335,13 @@
       }
      }
     ]
-   }
+   },
+   "hlChecked": true,
+   "hl": [
+    "Multiple comorbidities, or an acute stay",
+    "Need for ventilator support",
+    "Functional decline during the stay"
+   ]
   },
   {
    "id": "m39-x1-035",
@@ -1339,7 +1372,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A change in clinical condition or in discharge or transfer plans"
+   ]
   },
   {
    "id": "m39-x1-036",
@@ -1638,7 +1675,12 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "ask the provider about diuretic timing",
+    "Find the practical barriers behind readmissions"
+   ]
   },
   {
    "id": "m39-x1-045",
@@ -1673,7 +1715,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Signs it works: fewer ED visits"
+   ]
   },
   {
    "id": "m39-x1-046",
@@ -2725,7 +2771,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Every month, used or not",
+    "For selected services or prescriptions",
+    "After the deductible is met"
+   ]
   },
   {
    "id": "m39-x1-071",
@@ -2828,7 +2880,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "When a client cannot afford care, assess the barrier",
+    "a community health center with sliding-scale fees"
+   ]
   },
   {
    "id": "m39-x1-074",
@@ -2940,9 +2997,11 @@
     "cost-effective-care|What can the bedside nurse do?"
    ],
    "hl": [
-    "Examples are stage 3 or 4 pressure injuries, falls with injury, catheter urinary infections (CAUTI), and central line bloodstream infections (CLABSI).",
-    "Turning every 2 hours, a skin check each shift, and nutrition support would have cost far less."
-   ]
+    "Examples are stage 3 or 4 pressure injuries",
+    "Turning every 2 hours, a skin check each shift",
+    "Keep fall precautions in place"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m39-x1-077",
@@ -3154,7 +3213,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "results or images from another facility"
+   ]
   },
   {
    "id": "m39-x1-083",
@@ -3377,7 +3440,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Protect client rights and defend vulnerable",
+    "Client-centered care based on veracity"
+   ]
   },
   {
    "id": "m39-x1-089",

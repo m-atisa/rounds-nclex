@@ -1,0 +1,38 @@
+[
+ {
+  "lesson": "m9/antimicrobials-nonbacterial",
+  "find": "or severe hemolysis can occur.",
+  "replace": "or severe hemolysis can occur. Dark urine, fatigue, or a falling hemoglobin: hold the dose and call the provider.",
+  "why": "Item keys this action"
+ },
+ {
+  "id": "m9-amx-002",
+  "set": {
+   "hl": [
+    "Teach condom use and no sex",
+    "Daily suppressive therapy cuts outbreaks",
+    "Keep the client well hydrated"
+   ]
+  },
+  "why": "Fluids line was not highlighted"
+ },
+ {
+  "id": "m9-amx-023",
+  "set": {
+   "hl": [
+    "its oral and IV doses are the same",
+    "so many other drugs build up"
+   ]
+  },
+  "why": "Interaction line was not highlighted"
+ },
+ {
+  "id": "m9-amx-039",
+  "set": {
+   "hl": [
+    "Dark urine, fatigue, or a falling hemoglobin"
+   ]
+  },
+  "why": "Action now taught"
+ }
+]

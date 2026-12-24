@@ -280,7 +280,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Early cues: a rising voice",
+    "Threats, shouting, pacing, slamming doors"
+   ]
   },
   {
    "id": "m31-dm-009",
@@ -319,7 +324,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Keep more than an arm’s length away",
+    "Speak slowly in a calm, low voice",
+    "Name the feeling",
+    "Offer choices to give back"
+   ]
   },
   {
    "id": "m31-dm-010",
@@ -467,7 +479,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "It brings emptiness, hopelessness",
+    "Watch for pulling away from others"
+   ]
   },
   {
    "id": "m31-dm-014",
@@ -1342,7 +1359,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Stay nonjudgmental",
+    "Use open questions, reflection",
+    "Allow adaptive defenses for now",
+    "Set limits and protect safety"
+   ]
   },
   {
    "id": "m31-dm-038",
@@ -1530,7 +1554,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Assess the anxiety level",
+    "Use open questions, reflection",
+    "offer reality in small, honest steps",
+    "ask for a bedside rehab visit"
+   ],
+   "guide": [
+    "anxiety-defenses|Responding therapeutically to a defense",
+    "anxiety-defenses|Worked case: Mr. Daniels after his heart attack"
+   ]
   }
  ]
 }

@@ -1,0 +1,31 @@
+[
+ {
+  "id": "m21e-010",
+  "set": {
+   "hl": [
+    "Never use a doughnut pillow, massage red areas, or use powder",
+    "He cannot feel the warning",
+    "He must shift on a schedule"
+   ]
+  },
+  "why": "The line on lost sensation was not highlighted"
+ },
+ {
+  "id": "nur111-final-211",
+  "set": {
+   "guide": [
+    "pressure-injuries-prevention|How often should you reposition?",
+    "pressure-injuries-prevention|How do you prevent friction and shear?",
+    "pressure-injuries-prevention|How does food protect the skin?"
+   ],
+   "hl": [
+    "Bed every 2 hours, chair every 1 hour",
+    "HOB 30° or lower when possible",
+    "Draw sheets or lifts, never dragging",
+    "the building block of new tissue",
+    "keep skin supple"
+   ]
+  },
+  "why": "Protein and fluid lines were not shown"
+ }
+]

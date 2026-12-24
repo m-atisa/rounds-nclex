@@ -209,7 +209,16 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "When a client refuses, first ask what they understand",
+    "Explore beliefs first"
+   ],
+   "guide": [
+    "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Who makes the decision in other cultures?"
+   ]
   },
   {
    "id": "m43-x1-006",
@@ -415,7 +424,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Lead in old paint or pipes",
+    "lead dust carried home on work clothes",
+    "like carbon monoxide detectors"
+   ]
   },
   {
    "id": "m43-x1-011",
@@ -518,7 +533,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "At the system level, report patterns to public health",
+    "clean air rules",
+    "Speak in public or write for newspapers",
+    "Work through groups like the ANA"
+   ],
+   "guide": [
+    "advocate-role|Exemplar 43.A: Why does the environment matter?",
+    "advocate-role|What are the three jobs of an advocate?"
+   ]
   },
   {
    "id": "m43-x1-014",
@@ -722,7 +748,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "At the system level, report patterns to public health",
+    "Teaching one family cannot fix"
+   ]
   },
   {
    "id": "m43-x1-019",
@@ -821,7 +852,11 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Report unsafe work conditions to occupational safety officials"
+   ]
   },
   {
    "id": "m43-x1-022",
@@ -971,7 +1006,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Explore beliefs first",
+    "Teach in plain, culturally tailored language",
+    "Lower travel and cost barriers to care"
+   ]
   },
   {
    "id": "m43-x1-026",
@@ -1006,7 +1047,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "You watch care for safety and quality",
+    "You speak up if a treatment goes against",
+    "Tell the team those wishes, especially during anesthesia"
+   ]
   },
   {
    "id": "m43-x1-027",
@@ -1043,7 +1090,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Mediate further discussion between the client and provider",
+    "show no approval or disapproval",
+    "Then stay involved: ask what matters most"
+   ]
   },
   {
    "id": "m43-x1-028",
@@ -1083,12 +1136,15 @@
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "guide": [
     "advocate-role|How do you protect a capable client’s choice?",
+    "advocate-role|Speaking for a client who cannot decide",
     "advocate-role|Who makes the decision in other cultures?"
    ],
    "hl": [
-    "Objectivity keeps you from paternalism (deciding for the client) or coercion (pressuring the client until they agree).",
-    "Never assume the family speaks for the client."
-   ]
+    "coercion (pressuring the client until they agree)",
+    "You speak up if a treatment goes against",
+    "Never assume the family speaks for the client"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m43-x1-029",
@@ -2024,8 +2080,12 @@
     "advocacy-interventions|How do you empower a client?"
    ],
    "hl": [
-    "when the client spots a problem, acts on the plan, and calls when needed. Letting someone else handle it all is not enough."
-   ]
+    "Self-efficacy: “I believe I can do this.”",
+    "Self-awareness: knowing my body",
+    "Health literacy: finding, understanding",
+    "Empowerment is working when the client spots a problem"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m43-x1-053",
@@ -2065,7 +2125,12 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Also meet urgent needs, chart facts and the client’s own words, and tell your supervisor",
+    "must report to the county DSS director"
+   ]
   },
   {
    "id": "m43-x1-054",
@@ -2142,7 +2207,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "The cause is a lack of resources, risk factors, or both",
+    "younger people with physical or mental health disabilities",
+    "clients have both Medicare and Medicaid"
+   ]
   },
   {
    "id": "m43-x1-056",
@@ -2936,9 +3007,11 @@
     "reporting-unprofessional|Why report, and who do you tell first?"
    ],
    "hl": [
-    "His diagnosis does not make the report less believable.",
-    "Report to your supervisor or facility administration right away."
-   ]
+    "His diagnosis does not make the report less believable",
+    "Document his words objectively, with date and time",
+    "Report to your supervisor or facility administration right away"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m43-x1-077",
@@ -3131,7 +3204,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Nurses must monitor colleagues and report breaches right away",
+    "Do not friend clients",
+    "Sharing a public health vaccine post"
+   ]
   },
   {
    "id": "m43-x1-082",
@@ -3167,7 +3246,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Anyone who suspects abuse, neglect, or dependency of a child",
+    "anyone with reasonable cause to believe one needs protective services"
+   ]
   },
   {
    "id": "m43-x1-083",
@@ -3316,8 +3400,10 @@
     "reporting-unprofessional|How do you spot an impaired coworker?"
    ],
    "hl": [
-    "Refuse to cosign wastes you did not see. Reassess clients in pain."
-   ]
+    "Refuse to cosign wastes you did not see",
+    "facts are documented"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m43-x1-087",

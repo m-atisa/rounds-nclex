@@ -157,7 +157,7 @@
       "rows": [
        [
         "GI tract",
-        "Vomiting, diarrhea, NG suction or intestinal decompression, draining GI fistula, laxative overuse"
+        "Vomiting, diarrhea, NG suction or intestinal decompression, draining GI fistula, high ileostomy output, laxative overuse"
        ],
        [
         "Blood and plasma",
@@ -288,7 +288,7 @@
      "bullets": [
       "<b>Other signs in Kaplan’s table:</b> thirst (early), mild temperature rise, fast and weak pulse, faster breathing, dry eyes and mouth, sunken eyes, anxiety, headache, fatigue, lethargy, and confusion.",
       "<b>Exception, bleeding:</b> in a fresh hemorrhage, the hematocrit may look normal at first. Whole blood is lost, so it falls later as fluid shifts in or IV fluid is given.",
-      "<b>Exception, diabetes insipidus:</b> the kidneys cannot keep water. Urine stays dilute with a low SG, even though the client is dehydrated.",
+      "<b>Exception, diabetes insipidus:</b> the kidneys cannot keep water. Urine stays dilute with a low SG, even though the client is dehydrated. Serum sodium climbs. Report this promptly, especially after a head injury.",
       "<b>Exception, isotonic loss:</b> sodium and osmolality may stay normal. Hematocrit, BUN, and SG still rise."
      ],
      "check": {

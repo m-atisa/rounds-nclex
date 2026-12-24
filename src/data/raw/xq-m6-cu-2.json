@@ -102,7 +102,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Hematocrit and hemoglobin · Hct",
+    "Serum osmolality · 285",
+    "Urine specific gravity · Below 1.010"
+   ]
   },
   {
    "id": "m6-fve-004",
@@ -169,9 +175,10 @@
     "fe-volume-excess|Weight math: 1 kg equals 1 liter"
    ],
    "hl": [
-    "Daily weight is the best fluid measure.",
-    "So a fast change in weight is a change in fluid."
-   ]
+    "Daily weight is the best fluid measure",
+    "After a diuretic, success shows as falling weight"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m6-fve-006",
@@ -476,7 +483,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Burns: leaky capillaries",
+    "Bowel obstruction: fluid pools",
+    "Low albumin and liver failure"
+   ]
   },
   {
    "id": "m6-fve-015",
@@ -619,7 +632,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "ntake and output and daily weight",
+    "emi-Fowler’s or high-Fowler’s position",
+    "educe fluid and sodium intake",
+    "urn and reposition at least every 2 hours"
+   ]
   },
   {
    "id": "m6-fve-019",
@@ -722,7 +742,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Teach the client to read labels and avoid",
+    "Fresh meats, potatoes, and vegetables cooked"
+   ]
   },
   {
    "id": "m6-fve-022",
@@ -1058,7 +1083,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Watch for fast, shallow breathing",
+    "Mind and skin: confusion"
+   ]
   },
   {
    "id": "m6-fve-031",
@@ -1097,7 +1127,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "it feels bounding",
+    "BP and CVP: up",
+    "Lungs: crackles, faster breathing",
+    "Edema and weight: feet"
+   ]
   },
   {
    "id": "m6-fve-032",
@@ -1133,7 +1170,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Weigh at the same time each day",
+    "A gain of more than 2 lb (about 1 kg) in 24 hours"
+   ]
   },
   {
    "id": "m6-fve-033",
@@ -1279,7 +1321,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Breathing comes first, because fluid in the lungs"
+   ]
   },
   {
    "id": "m6-fve-037",

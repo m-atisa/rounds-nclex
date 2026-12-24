@@ -1,0 +1,54 @@
+[
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "find": "Patching is not routine, and never for contact lens wearers.",
+  "replace": "Patching is not routine, and never for contact lens wearers, who keep lenses out until cleared.",
+  "why": "Item keys leaving lenses out"
+ },
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "find": "Caution with asthma, COPD, heart block, or heart failure.",
+  "replace": "Caution with a slow pulse, asthma, COPD, heart block, or heart failure.",
+  "why": "Item keys a resting pulse of 50"
+ },
+ {
+  "lesson": "m18/eye-disorders-injuries",
+  "find": "Stress that the drops are for life.",
+  "replace": "Stress that the drops are for life. If side effects bother the client, ask the provider about a different drop.",
+  "why": "Item keys involving the provider"
+ },
+ {
+  "id": "m18-ey-002",
+  "set": {
+   "hl": [
+    "Wear the eye shield at night",
+    "Do not bend at the waist",
+    "Avoid heavy lifting and straining",
+    "Report right away: sudden or worsening pain"
+   ]
+  },
+  "why": "Report line was not highlighted"
+ },
+ {
+  "id": "m18-ey-022",
+  "set": {
+   "hl": [
+    "Keep the room uncluttered and well lit",
+    "Keep the call light, glasses",
+    "Describe food by clock position",
+    "Screen for depression and isolation"
+   ]
+  },
+  "why": "Depression line was not highlighted"
+ },
+ {
+  "id": "m18-ey-030",
+  "set": {
+   "hl": [
+    "so many clients stop their drops when they feel fine",
+    "If side effects bother the client"
+   ]
+  },
+  "why": "New provider line"
+ }
+]

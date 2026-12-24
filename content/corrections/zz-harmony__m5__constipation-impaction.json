@@ -1,0 +1,7 @@
+[
+ {"lesson":"m5/constipation-impaction","find":"Opioids, iron, antihistamines, antacids, antidepressants","replace":"Opioids (such as oxycodone), iron, antihistamines (such as diphenhydramine), antacids, antidepressants","why":"Drug examples help students match a medication list to the classes"},
+ {"id":"m5x-040","set":{"hl":["normal ranges from 3 times a day to 3 times a week","may overuse laxatives and create real dependence","Toilet after meals, especially breakfast","Encourage regular activity, such as walking"],"guide":["constipation-impaction|Pregnancy and older adults","constipation-impaction|How do fiber, fluid, and routine help?"]},"why":"The lines on normal range, laxatives, and walking are in this lesson"},
+ {"id":"m5-x3-021","set":{"hl":["Take a baseline pulse","check the pulse throughout","gently break the impaction into smaller pieces","Stop at once if the heart rate drops","Follow with an enema or suppository"]},"why":"The pulse lines were not highlighted"},
+ {"id":"m5-x3-030","set":{"hl":["Movement stirs peristalsis","Delaying the urge (busy day, shared room, bedpan)","Iron and some antacids harden stool"]},"why":"The medicines row was not highlighted"},
+ {"id":"m5-x3-031","set":{"hl":["Fewer than 2 stools per week","Excessive stool withholding","Painful, hard BMs","Very large stools that clog the toilet"]},"why":"The withholding line was not highlighted"}
+]

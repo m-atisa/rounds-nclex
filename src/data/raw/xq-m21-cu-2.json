@@ -424,7 +424,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "delegate sterile dressing changes and cleansing irrigations",
+    "This applies only to stable wounds over 48 hours old",
+    "Delegating debridement by mechanical"
+   ]
   },
   {
    "id": "m21-ddn-013",
@@ -798,7 +804,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Bulb will not stay compressed"
+   ]
   },
   {
    "id": "m21-ddn-024",
@@ -893,7 +903,12 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "After surgery, output usually moves from",
+    "The amount goes down day by day"
+   ]
   },
   {
    "id": "m21-ddn-027",
@@ -931,7 +946,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Sudden increase in output, or bright red drainage",
+    "Bulb will not stay compressed"
+   ]
   },
   {
    "id": "m21-ddn-028",
@@ -1000,7 +1020,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "change the outer dressing as often as needed",
+    "protect the skin around the site with a barrier",
+    "safety pin or clip is often placed",
+    "Place a precut drain sponge"
+   ]
   },
   {
    "id": "m21-ddn-030",
@@ -1247,7 +1274,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "wound and skin, the client’s pain",
+    "compare the pump’s pressure and mode"
+   ]
   },
   {
    "id": "m21-ddn-037",

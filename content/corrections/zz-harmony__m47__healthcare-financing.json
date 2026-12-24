@@ -1,0 +1,122 @@
+[
+ {
+  "id": "m47-pro-046",
+  "set": {
+   "guide": [
+    "healthcare-financing|How do people get private coverage?",
+    "healthcare-financing|Worked case: Mrs. Greene goes home"
+   ],
+   "hl": [
+    "Ask what coverage the client has",
+    "refer to case management or social work today",
+    "ask the prescriber about a lower-cost option"
+   ]
+  },
+  "why": "Only the referral line was highlighted"
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "find": "Ask if the client can afford new drugs and visits.",
+  "replace": "Ask if the client can afford new drugs and visits. If an aide reports a cost worry, the RN goes and assesses the client first.",
+  "why": "Guide did not say the RN assesses before referring"
+ },
+ {
+  "id": "m47-x2-007",
+  "set": {
+   "guide": [
+    "healthcare-financing|How do people get private coverage?"
+   ],
+   "hl": [
+    "the RN goes and assesses the client first",
+    "first ask which medicines changed"
+   ]
+  },
+  "why": "Opened a part that did not teach assessing first"
+ },
+ {
+  "id": "m47-x2-025",
+  "set": {
+   "hl": [
+    "COBRA usually lets",
+    "The client pays the full premium",
+    "Job loss also opens a",
+    "Lower income may also mean Medicaid"
+   ]
+  },
+  "why": "Medicaid line was not highlighted"
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "find": "Part A covers only short-term <em>skilled</em> nursing facility care after a qualifying hospital stay.",
+  "replace": "Part A covers only short-term <em>skilled</em> nursing facility care after a qualifying hospital stay. Skilled care needs a nurse or therapist, such as wound care, physical therapy, or occupational therapy.",
+  "why": "Guide did not say what counts as skilled care"
+ },
+ {
+  "id": "m47-x2-027",
+  "set": {
+   "hl": [
+    "Part A covers only short-term skilled nursing facility care",
+    "Skilled care needs a nurse or therapist"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "id": "m47-x2-029",
+  "set": {
+   "hl": [
+    "No denial or higher price for preexisting conditions",
+    "Evidence-based preventive services with no cost-sharing",
+    "No annual dollar limits",
+    "Dependents may stay on a parent’s plan"
+   ]
+  },
+  "why": "Two protections were not highlighted"
+ },
+ {
+  "id": "m47-x2-032",
+  "set": {
+   "hl": [
+    "A PCP acts as",
+    "covers only network providers, except emergencies",
+    "Even the HMO covers emergencies out of network"
+   ]
+  },
+  "why": "Emergency lines were not highlighted"
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "find": "owned by the employee and portable; employee or employer may add money",
+  "replace": "owned by the employee and portable; employee or employer may add money. It can pay for prescriptions and visits",
+  "why": "Guide did not say an HSA can pay for medicines"
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "find": "Risk: clients may skip care before meeting the deductible",
+  "replace": "Risk: clients may skip care or medicines before meeting the deductible. Ask the prescriber about a lower-cost option, and refer for help with costs",
+  "why": "Guide named the risk without the nursing action"
+ },
+ {
+  "id": "m47-x2-034",
+  "set": {
+   "hl": [
+    "It can pay for prescriptions and visits",
+    "Ask the prescriber about a lower-cost option"
+   ]
+  },
+  "why": "Points to the extended lines"
+ },
+ {
+  "lesson": "m47/healthcare-financing",
+  "append": {
+   "section": "Who do Medicaid, CHIP, and other programs cover?",
+   "field": "rows",
+   "value": [
+    "Indian Health Service",
+    "Members of federally recognized tribes",
+    "Federal (Department of Health and Human Services)"
+   ]
+  },
+  "why": "m47-x2-028 keys this program and the table left it out"
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "lesson": "m31/stress-nursing-care",
+  "find": "Allow time, protect the skin, and limit rituals gradually by agreement.",
+  "replace": "Allow time, protect the skin, and limit rituals gradually by agreement. Praise each delay or shorter ritual.",
+  "why": "Adds the reinforcement step."
+ },
+ {
+  "id": "m31-nc-017",
+  "set": {
+   "hl": [
+    "What is going on in your life right now",
+    "What usually helps",
+    "Who can you count on",
+    "Check vital signs, sleep, appetite",
+    "Ask about coping that harms"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m31-nc-024",
+  "set": {
+   "hl": [
+    "Give anticipatory guidance before a known stressor",
+    "Knowing what is coming lowers fear"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m31-nc-033",
+  "set": {
+   "hl": [
+    "is short-term and directive",
+    "ask about suicide and harm to others",
+    "Then focus on the current problem",
+    "Mobilize supports and set small, concrete steps"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m31-nc-036",
+  "set": {
+   "hl": [
+    "Allow time, protect the skin, and limit rituals gradually by agreement",
+    "Praise each delay or shorter ritual",
+    "CBT with exposure and response prevention"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

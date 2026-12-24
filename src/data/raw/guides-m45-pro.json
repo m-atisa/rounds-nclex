@@ -171,10 +171,10 @@
      "heading": "Why does new evidence take 17 years?",
      "keyIdea": "Translational research moves findings from bench to bedside, but the average lag is 17 years.",
      "source": "Module 45 study guide, pp. 1, 3 (translational research, text p. 2760; barriers)",
-     "body": "<p><b>Translational research</b> is a systematic way to turn research knowledge into health care that improves patient outcomes: “bench to bedside.” The National Institutes of Health (NIH) supports it through the Clinical and Translational Science Awards (CTSA) Consortium.</p><p>New evidence takes about <b>17 years</b>, on average, to become routine care. During that wait, clients get less effective care. The barrier your course names is tradition: “We’ve always done it that way.” Lack of time, skill, or resources also slows change.</p><p>Any change must improve care <em>without weakening safety or quality</em>. So it is piloted and measured, not forced overnight.</p>",
+     "body": "<p><b>Translational research</b> is a systematic way to turn research knowledge into health care that improves patient outcomes: “bench to bedside.” The National Institutes of Health (NIH) supports it through the Clinical and Translational Science Awards (CTSA) Consortium.</p><p>New evidence takes about <b>17 years</b>, on average, to become routine care. During that wait, clients get less effective care. The barrier your course names is tradition: “We’ve always done it that way.” Lack of time, skill, or resources slows change too. So does a policy or training plan that has not been updated.</p><p>Any change must improve care <em>without weakening safety or quality</em>. So it is piloted and measured, not forced overnight.</p>",
      "bullets": [
       "<b>Teamwork:</b> share the evidence and plan the change together.",
-      "<b>Change agents and patient-care champions:</b> respected peers model the new practice.",
+      "<b>Change agents and patient-care champions:</b> respected peers who understand the evidence model the new practice and coach others.",
       "<b>Staff education:</b> teach the evidence and the new steps. Journal clubs and early leader support also help.",
       "<b>Patient education:</b> teach clients what to expect and why.",
       "<b>Protect safety:</b> pilot on one unit and track outcomes, so safety and quality do not slip.",
@@ -268,7 +268,7 @@
        ],
        [
         "Cannot afford the evidence-based option",
-        "Asks the case manager and provider about a covered option with similar evidence"
+        "Asks the case manager and provider about a covered option with similar evidence, refers for cost help, and checks how the client uses the treatment now"
        ]
       ]
      },
@@ -337,7 +337,7 @@
        ],
        [
         "Evidence vs experience",
-        "“Studies show…” is evidence. “In my 15 years…” is experience."
+        "“Studies show…” or “An expert panel recommends…” is evidence. “In my 15 years…” is experience."
        ],
        [
         "EBP vs tradition",
@@ -643,15 +643,15 @@
      "heading": "Who can be in a study?",
      "keyIdea": "Participants must meet the criteria, be fully informed, and consent; vulnerable groups get extra protection.",
      "source": "Module 45 study guide, pp. 2, 5 (research participants, text p. 2762; inclusion/exclusion; vulnerable populations)",
-     "body": "<p><b>Research participants</b> are volunteers who meet all three conditions: they fit the inclusion criteria, they know every part of the study, and they gave informed consent.</p><p><b>Inclusion criteria</b> say who belongs, such as adults 18–65 with type 2 diabetes. <b>Exclusion criteria</b> rule people out, such as pregnancy or a drug that interacts. Common criteria include age, gender, history, disease stage, and medicines. Criteria pick participants who represent the target population. They also protect participants’ physical and psychosocial safety.</p><p>If a participant develops an exclusion condition, like a new pregnancy, hold the study dose and tell the investigator and provider. When you read a study, check if your client resembles the sample.</p><p>Your course lists the <b>vulnerable populations</b> below. They get strict legal and ethical protections. Pregnant women are added from federal rules.</p>",
+     "body": "<p><b>Research participants</b> are volunteers who meet all three conditions: they fit the inclusion criteria, they know every part of the study, and they gave informed consent.</p><p><b>Inclusion criteria</b> say who belongs, such as adults 18–65 with type 2 diabetes. <b>Exclusion criteria</b> rule people out, such as pregnancy or a drug that interacts. Common criteria include age, gender, history, disease stage, and medicines. Criteria pick participants who represent the target population. They also protect participants’ physical and psychosocial safety.</p><p>If a participant develops an exclusion condition, like a new pregnancy, an interacting drug, or bleeding, hold the study dose and tell the investigator and provider. When you read a study, check if your client resembles the sample.</p><p>Your course lists the <b>vulnerable populations</b> below. They get strict legal and ethical protections. Pregnant women are added from federal rules.</p>",
      "bullets": [
       "Human fetuses and neonates",
-      "Children (need parent permission plus the child’s assent when able)",
+      "Children (need parent permission plus the child’s assent when able). Explain the study in words the child knows.",
       "Prisoners (restricted liberty makes pressure easy)",
       "Educationally disadvantaged people",
       "Cognitively impaired people (need a legal representative’s permission plus assent when able)",
       "Pregnant women (added: special protection under federal rules)",
-      "<b>A participant says no or pulls away?</b> Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
+      "<b>A participant says no or pulls away?</b> Stop the research-only step, even if a parent or daughter signed. Ask what is bothering them. Then notify the research team and document their words.",
       "<b>Pressure on a prisoner to join?</b> Report it to the IRB. Prisoners who understand a study still consent for themselves."
      ],
      "check": {
@@ -663,7 +663,7 @@
      "heading": "Research consent: what does the nurse do?",
      "keyIdea": "The investigator explains and obtains consent; the nurse checks understanding, protects the right to withdraw, and speaks up.",
      "source": "Module 45 study guide, pp. 2, 5 (informed consent, text p. 2763; IRBs); consent roles added from standard practice",
-     "body": "<p>Research consent is both legal and ethical. Before agreeing, volunteers must learn the study’s purpose, procedures, length, expectations, benefits, and risks. Consent is usually written and comes before the study starts.</p><p>Consent is also ongoing. A participant may ask questions or withdraw at any time. There is no penalty, and usual care continues.</p><p>The <b>principal investigator</b> or trained research staff explain the study and obtain consent. The bedside nurse is the advocate. The <b>institutional review board (IRB)</b> reviews research protocols before and during a study to ensure they are ethical. No study with human participants should start without IRB approval.</p>",
+     "body": "<p>Research consent is both legal and ethical. Before agreeing, volunteers must learn the study’s purpose, procedures, length, expectations, benefits, and risks. Consent is usually written and comes before the study starts.</p><p>Consent is also ongoing. A participant may ask questions or withdraw at any time. There is no penalty, and usual care continues.</p><p>The <b>principal investigator</b> or trained research staff explain the study and obtain consent. The bedside nurse is the advocate. The <b>institutional review board (IRB)</b> reviews research protocols, including the consent form, before and during a study to ensure they are ethical. No study with human participants should start without IRB approval.</p>",
      "steps": [
       "Ask the client to explain the study in their own words.",
       "Listen for confusion (“They said I’d be cured”), pressure (“My doctor said I had to”), or wanting out.",
@@ -713,7 +713,7 @@
      "heading": "Belmont principles and privacy",
      "keyIdea": "Respect for persons protects choice, beneficence protects from harm, justice protects fairness, and HIPAA protects health information.",
      "source": "Module 45 study guide, p. 5 (Belmont Report, HIPAA Privacy Rule)",
-     "body": "<p>The <b>Belmont Report</b> (1979) came after research abuses such as the Tuskegee syphilis study. The NCLEX will describe a situation and expect you to name the right at risk. The table shows the three principles.</p><p>Respect for persons gives extra protection to people with limited (diminished) autonomy. Autonomy can be limited by disability, illness, restricted liberty (such as prison), or immaturity (such as childhood).</p><p>Your course guide places strict confidentiality and anonymity under <b>justice</b>. In the original report, justice means fair selection and fair sharing of risks and benefits. Privacy is protected by respect for persons and by federal rules like HIPAA. On a course exam, expect privacy under justice. On the NCLEX, justice items test fair selection.</p><p>The <b>HIPAA Privacy Rule</b> sets national standards that protect private health information in research too. Use only the information needed, and store it securely.</p><p>Two privacy words get confused. <b>Confidentiality</b> means researchers know who you are but will not tell. <b>Anonymity</b> means no one can tell who you are, like an unsigned survey with no codes. A study that collects names can promise confidentiality, but not anonymity.</p>",
+     "body": "<p>The <b>Belmont Report</b> (1979) came after research abuses such as the Tuskegee syphilis study. The NCLEX will describe a situation and expect you to name the right at risk. The table shows the three principles.</p><p>Respect for persons gives extra protection to people with limited (diminished) autonomy. Autonomy can be limited by disability, illness, restricted liberty (such as prison), or immaturity (such as childhood).</p><p>Your course guide places strict confidentiality and anonymity under <b>justice</b>. In the original report, justice means fair selection and fair sharing of risks and benefits. Privacy is protected by respect for persons and by federal rules like HIPAA. On a course exam, expect privacy under justice. On the NCLEX, justice items test fair selection.</p><p>The <b>HIPAA Privacy Rule</b> sets national standards that protect private health information in research too. Use only the information needed. Use code numbers instead of names, and lock data away.</p><p>Two privacy words get confused. <b>Confidentiality</b> means researchers know who you are but will not tell. <b>Anonymity</b> means no one can tell who you are, like an unsigned survey with no codes. A study that collects names can promise confidentiality, but not anonymity.</p>",
      "table": {
       "headers": [
        "Principle",
@@ -1399,7 +1399,7 @@
      "bullets": [
       "Under the NC Nursing Practice Act (N.C. Gen. Stat. Chapter 90, Article 9A) and 21 NCAC 36 .0224, the RN is accountable for assessment, planning, evaluation, delegation, and assignment.",
       "With a new protocol, the RN still assesses and evaluates each client.",
-      "The RN may delegate protocol tasks, such as a Nurse Aide I recording urine output, but not judgment, such as deciding a catheter meets removal criteria.",
+      "The RN may delegate protocol tasks, such as a Nurse Aide I recording urine output, walking a stable client, or reporting dizziness, but not judgment, such as deciding a catheter meets removal criteria.",
       "The task must be on the aide’s approved list, and the RN must judge it right for this client. NA I registry: NC DHHS Division of Health Service Regulation. NA II registry: NCBON.",
       "NCBON publishes a Decision Tree for Delegation to UAP and a scope-of-practice decision tree."
      ]

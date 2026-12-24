@@ -1,0 +1,74 @@
+[
+ {
+  "lesson": "m31/anxiety-defenses",
+  "find": "Name the feeling: “You’re angry about the wait.”",
+  "replace": "Name the feeling: “You’re angry about the wait.” Say when the real need will be met, and keep that promise. Do not touch the client.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m31/anxiety-defenses",
+  "find": "Very narrow focus on details; cannot learn; trembling, racing heart",
+  "replace": "Very narrow focus on details; cannot learn, solve simple problems, or follow repeated directions; trembling, racing heart",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m31-dm-008",
+  "set": {
+   "hl": [
+    "Early cues: a rising voice",
+    "Threats, shouting, pacing, slamming doors"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m31-dm-009",
+  "set": {
+   "hl": [
+    "Keep more than an arm’s length away",
+    "Speak slowly in a calm, low voice",
+    "Name the feeling",
+    "Offer choices to give back"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m31-dm-013",
+  "set": {
+   "hl": [
+    "It brings emptiness, hopelessness",
+    "Watch for pulling away from others"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m31-dm-037",
+  "set": {
+   "hl": [
+    "Stay nonjudgmental",
+    "Use open questions, reflection",
+    "Allow adaptive defenses for now",
+    "Set limits and protect safety"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m31-dm-042",
+  "set": {
+   "hl": [
+    "Assess the anxiety level",
+    "Use open questions, reflection",
+    "offer reality in small, honest steps",
+    "ask for a bedside rehab visit"
+   ],
+   "guide": [
+    "anxiety-defenses|Responding therapeutically to a defense",
+    "anxiety-defenses|Worked case: Mr. Daniels after his heart attack"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

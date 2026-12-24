@@ -438,7 +438,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "id": "m49-pro-003"
+   "id": "m49-pro-003",
+   "hlChecked": true,
+   "hl": [
+    "confining a client to a room, restraining",
+    "Hiding clothes or threatening security",
+    "Restraints are legal only with an order"
+   ]
   },
   {
    "topic": "law-torts-privacy",
@@ -597,7 +603,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "id": "m49-pro-008",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If the client refuses, stop. Ask why"
+   ]
   },
   {
    "topic": "law-torts-privacy",
@@ -635,7 +645,17 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "id": "m49-pro-009"
+   "id": "m49-pro-009",
+   "hlChecked": true,
+   "hl": [
+    "Searching a room, touching belongings",
+    "That includes the client’s name, photos, and video",
+    "never discuss clients in public or online"
+   ],
+   "guide": [
+    "law-torts-privacy|Defamation and invasion of privacy",
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
   },
   {
    "topic": "law-torts-privacy",
@@ -667,7 +687,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "id": "m49-pro-010"
+   "id": "m49-pro-010",
+   "hlChecked": true,
+   "hl": [
+    "Libel is written",
+    "may be libel",
+    "Chart facts, not labels"
+   ]
   },
   {
    "topic": "law-torts-privacy",
@@ -772,7 +798,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "id": "m49-pro-013"
+   "id": "m49-pro-013",
+   "hlChecked": true,
+   "hl": [
+    "Restraints are legal only with an order",
+    "Circulation, skin, and continued need"
+   ]
   },
   {
    "topic": "law-torts-privacy",
@@ -941,7 +972,17 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "id": "m49-pro-018"
+   "id": "m49-pro-018",
+   "hlChecked": true,
+   "hl": [
+    "Show assessments, actions, the client’s response, and provider notice",
+    "Quote the client when it helps",
+    "When you call a provider, record who, when"
+   ],
+   "guide": [
+    "malpractice-standard-care|Documentation and liability insurance",
+    "malpractice-standard-care|Worked case: the fall at 0300"
+   ]
   },
   {
    "topic": "malpractice-standard-care",
@@ -1068,7 +1109,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "id": "m49-pro-022"
+   "id": "m49-pro-022",
+   "hlChecked": true,
+   "hl": [
+    "not questioning orders when the client’s condition calls for it",
+    "not questioning incomplete or unreadable orders",
+    "not reporting unsafe practice to the proper people"
+   ]
   },
   {
    "topic": "malpractice-standard-care",
@@ -1267,7 +1314,17 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "id": "m49-pro-027"
+   "id": "m49-pro-027",
+   "hlChecked": true,
+   "hl": [
+    "Use clear orders, barcode scanning, double checks, and two identifiers",
+    "Report near misses too, so the system gets fixed",
+    "before giving any drug, know why the client is receiving it"
+   ],
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them",
+    "malpractice-standard-care|Box 49.1: four ways nurses are negligent"
+   ]
   },
   {
    "topic": "malpractice-standard-care",
@@ -1397,7 +1454,14 @@
    "focus": "Assessment Findings",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "id": "m49-pro-031"
+   "id": "m49-pro-031",
+   "hlChecked": true,
+   "hl": [
+    "Malpractice needs all six elements",
+    "by commission (doing) or omission (not doing)",
+    "The injury resulted directly from the breach",
+    "a retained sponge"
+   ]
   },
   {
    "topic": "consent-laws-lifespan",
@@ -1466,7 +1530,14 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "id": "m49-pro-033"
+   "id": "m49-pro-033",
+   "hlChecked": true,
+   "hl": [
+    "Check that the client can see, hear, and read",
+    "Arrange an official medical interpreter",
+    "Then witness the signature",
+    "call the provider back"
+   ]
   },
   {
    "topic": "consent-laws-lifespan",
@@ -1600,7 +1671,13 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "id": "m49-pro-037"
+   "id": "m49-pro-037",
+   "hlChecked": true,
+   "hl": [
+    "Report promptly; don’t wait for proof",
+    "Document facts and exact words",
+    "Make the child safe and treat injuries"
+   ]
   },
   {
    "topic": "consent-laws-lifespan",
@@ -1670,7 +1747,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "id": "m49-pro-039"
+   "id": "m49-pro-039",
+   "hlChecked": true,
+   "hl": [
+    "Give care that meets the nursing standard for your training",
+    "safely hand the victim to someone qualified"
+   ]
   },
   {
    "topic": "consent-laws-lifespan",
@@ -1772,7 +1854,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "id": "m49-pro-042"
+   "id": "m49-pro-042",
+   "hlChecked": true,
+   "hl": [
+    "frequent wastes with no witness",
+    "pain stays uncontrolled after large doses",
+    "offering to give others’ opioids"
+   ]
   },
   {
    "topic": "consent-laws-lifespan",

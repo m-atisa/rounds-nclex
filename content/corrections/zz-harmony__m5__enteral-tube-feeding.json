@@ -1,0 +1,101 @@
+[
+ {
+  "id": "m5-et-003",
+  "set": {
+   "hl": [
+    "Mark moved?",
+    "A pH of 5 or lower suggests the stomach",
+    "New coughing, trouble breathing, or vomiting are warning signs"
+   ]
+  },
+  "why": "Moved mark and pH lines were not highlighted"
+ },
+ {
+  "lesson": "m5/enteral-tube-feeding",
+  "find": "The nurse keeps the assessment of tolerance.",
+  "replace": "The nurse keeps the assessment of tolerance. Any aide can keep the head of the bed up and report coughing or vomiting.",
+  "why": "Guide did not say which feeding tasks any aide can do"
+ },
+ {
+  "id": "m5-et-024",
+  "set": {
+   "hl": [
+    "Any aide can keep the head of the bed up",
+    "The nurse keeps the assessment of tolerance"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "lesson": "m5/enteral-tube-feeding",
+  "find": "For a <b>bolus</b>, pour formula",
+  "replace": "For a <b>bolus</b>, check the external mark first. Then pour formula",
+  "why": "Bolus steps left out the placement check"
+ },
+ {
+  "id": "m5-et-028",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Bolus, intermittent, or continuous feeding",
+    "enteral-tube-feeding|Flushes, free water, and intake and output",
+    "enteral-tube-feeding|Head of bed and tolerance checks"
+   ],
+   "hl": [
+    "check the external mark first",
+    "let gravity do the work",
+    "30 mL of water before and after each feeding",
+    "Keep it up for 30–60 minutes after a bolus"
+   ]
+  },
+  "why": "Mark check was not highlighted"
+ },
+ {
+  "id": "m5-et-031",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Head of bed and tolerance checks",
+    "enteral-tube-feeding|Checking placement: X-ray first, then every use",
+    "enteral-tube-feeding|Aspiration and tube displacement"
+   ],
+   "hl": [
+    "Raise the head of the bed to 30–45 degrees during",
+    "pause the pump first",
+    "Frequent oral care also lowers pneumonia risk",
+    "about every 4 hours during continuous feeds",
+    "Aspiration can be silent, so watch the numbers"
+   ]
+  },
+  "why": "Only the head-of-bed line was highlighted"
+ },
+ {
+  "id": "m5-et-034",
+  "set": {
+   "guide": [
+    "enteral-tube-feeding|Bolus, intermittent, or continuous feeding",
+    "enteral-tube-feeding|Tube types: which tube, where, and how long"
+   ],
+   "hl": [
+    "Bolus syringe feeds go only into the stomach",
+    "Pump or gravity bag over a set time",
+    "Pump at a steady hourly rate",
+    "One tube with a gastric port"
+   ]
+  },
+  "why": "Intermittent feeding row was not highlighted"
+ },
+ {
+  "lesson": "m5/enteral-tube-feeding",
+  "find": "Watch for rising sodium, dry mouth, dark urine, and weight loss.",
+  "replace": "Watch for rising sodium, dry mouth, dark urine, and weight loss. When the water is enough, sodium returns to normal and urine turns pale.",
+  "why": "Guide did not say how to tell the flushes are working"
+ },
+ {
+  "id": "m5-et-039",
+  "set": {
+   "hl": [
+    "When the water is enough, sodium returns to normal"
+   ]
+  },
+  "why": "Points to the added line"
+ }
+]

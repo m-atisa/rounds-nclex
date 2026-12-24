@@ -1,0 +1,139 @@
+[
+ {
+  "id": "m30-rp-009",
+  "set": {
+   "hl": [
+    "Avoid unsolicited discussion",
+    "Even then, the focus stays on the client"
+   ]
+  },
+  "why": "The line on keeping focus on the client was not highlighted"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "A ritual that is unsafe, such as a candle near oxygen, needs a safe substitute, like a battery candle.",
+  "replace": "Stop an unsafe ritual first, such as a flame near oxygen, because oxygen feeds fire. Then offer a safe substitute, like a battery candle.",
+  "why": "Guide did not say to stop the hazard first or why"
+ },
+ {
+  "id": "m30-rp-011",
+  "set": {
+   "hl": [
+    "Stop an unsafe ritual first",
+    "Then offer a safe substitute"
+   ]
+  },
+  "why": "Points to the reworded lines"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "Ask before removing any head covering.",
+  "replace": "Ask before removing any head covering. For surgery, ask what covering the client needs and whether policy allows a clean surgical hood.",
+  "why": "Guide did not cover head coverings in surgery"
+ },
+ {
+  "id": "m30-rp-014",
+  "set": {
+   "hl": [
+    "Ask before removing any head covering",
+    "whether policy allows a clean surgical hood"
+   ]
+  },
+  "why": "Points to the surgery line"
+ },
+ {
+  "id": "m30-rp-017",
+  "set": {
+   "hl": [
+    "Some prefer not to use medicines made from animals",
+    "Hindus generally value cleanliness",
+    "Herbs and remedies"
+   ]
+  },
+  "why": "Animal medicine and herb lines were not highlighted"
+ },
+ {
+  "id": "m30-rp-018",
+  "set": {
+   "hl": [
+    "holy water or a tulsi leaf in the mouth",
+    "Give the grieving family a quiet, peaceful space"
+   ]
+  },
+  "why": "The Buddhism row was highlighted instead of the Hinduism row"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "Discuss costs openly.",
+  "replace": "Discuss costs openly, and ask the provider about lower-cost options.",
+  "why": "Guide did not say to look for other options"
+ },
+ {
+  "id": "m30-rp-023",
+  "set": {
+   "hl": [
+    "Some refuse expensive care because of beliefs about",
+    "Discuss costs openly, and ask the provider"
+   ]
+  },
+  "why": "Points to the nursing action"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "Tell the provider early so blood-saving plans can start.",
+  "replace": "Tell the provider early so blood-saving plans can start. Watch vital signs, urine output, and bleeding closely.",
+  "why": "Guide did not teach monitoring"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "informed refusal must be honored, even if death may result.",
+  "replace": "informed refusal must be honored, even if death may result or the client becomes unconscious.",
+  "why": "This lesson did not say the refusal still stands when the client is unconscious"
+ },
+ {
+  "id": "m30-rp-027",
+  "set": {
+   "hl": [
+    "Tell the provider early so blood-saving plans",
+    "Watch vital signs, urine output, and bleeding",
+    "Most accept non-blood volume expanders",
+    "or the client becomes unconscious"
+   ]
+  },
+  "why": "Notify, monitor, and refusal lines were not highlighted"
+ },
+ {
+  "lesson": "m30/religious-practices",
+  "find": "Plan care around prayer times.",
+  "replace": "Plan care around prayer times, and give privacy without interruptions.",
+  "why": "Privacy during prayer was not in this part"
+ },
+ {
+  "id": "m30-rp-030",
+  "set": {
+   "hl": [
+    "Prayer occurs five times a day, facing Mecca",
+    "give privacy without interruptions",
+    "Bring water and a basin",
+    "may pray sitting or lying down"
+   ]
+  },
+  "why": "Points to the privacy line"
+ },
+ {
+  "id": "m30-rp-039",
+  "set": {
+   "guide": [
+    "religious-practices|Scriptures, symbols, prayer, and meditation",
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "Never throw away or move an amulet",
+    "Hospitalized clients may want icons or objects nearby",
+    "Handle a client’s holy book with respect",
+    "may wear sacred temple garments"
+   ]
+  },
+  "why": "Amulet and keep-nearby lines were not highlighted"
+ }
+]

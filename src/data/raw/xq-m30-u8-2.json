@@ -296,7 +296,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Avoid unsolicited discussion",
+    "Even then, the focus stays on the client"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -358,7 +363,12 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Stop an unsafe ritual first",
+    "Then offer a safe substitute"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -483,9 +493,10 @@
     "religious-practices|Clothing, modesty, diet, and medicines"
    ],
    "hl": [
-    "Ask before removing any head covering.",
-    "A hospital gown can cause real distress."
-   ]
+    "Ask before removing any head covering",
+    "whether policy allows a clean surgical hood"
+   ],
+   "hlChecked": true
   },
   {
    "topic": "religious-practices",
@@ -591,7 +602,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Some prefer not to use medicines made from animals",
+    "Hindus generally value cleanliness",
+    "Herbs and remedies"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -629,7 +646,12 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "holy water or a tulsi leaf in the mouth",
+    "Give the grieving family a quiet, peaceful space"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -810,7 +832,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Some refuse expensive care because of beliefs about",
+    "Discuss costs openly, and ask the provider"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -949,7 +976,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Tell the provider early so blood-saving plans",
+    "Watch vital signs, urine output, and bleeding",
+    "Most accept non-blood volume expanders",
+    "or the client becomes unconscious"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -1050,7 +1084,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Prayer occurs five times a day, facing Mecca",
+    "give privacy without interruptions",
+    "Bring water and a basin",
+    "may pray sitting or lying down"
+   ]
   },
   {
    "topic": "religious-practices",
@@ -1380,7 +1421,18 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "guide": [
+    "religious-practices|Scriptures, symbols, prayer, and meditation",
+    "religious-practices|Clothing, modesty, diet, and medicines"
+   ],
+   "hl": [
+    "Never throw away or move an amulet",
+    "Hospitalized clients may want icons or objects nearby",
+    "Handle a client’s holy book with respect",
+    "may wear sacred temple garments"
+   ]
   },
   {
    "topic": "religious-practices",

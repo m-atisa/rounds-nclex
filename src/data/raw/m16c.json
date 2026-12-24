@@ -44,7 +44,14 @@
     "Incorrect. Anticoagulants prevent new clots and stop clots from growing but do not dissolve an existing clot, and bleeding must first be ruled out by CT."
    ],
    "rationale": "Sudden one-sided face droop, arm numbness, and slurred speech are BE-FAST signs; in a client with atrial fibrillation, an embolic ischemic stroke is likely. Early care is time-driven: establish the time last known well, activate the stroke alert, apply the cardiac monitor, check glucose (148 mg/dL rules out hypoglycemia as a mimic), prepare for an emergency CT to tell clot from bleeding, and keep the client NPO until a swallow screen is passed. Hemostasis explains why anticoagulants are the wrong \"clot treatment\" here: they slow the coagulation cascade to prevent new clots but do not dissolve an existing one — only a thrombolytic (tPA) activates plasmin to break down fibrin, and only after CT excludes bleeding.",
-   "takeaway": "Suspected stroke: time last known well, CT first, monitor, NPO until swallow screen — anticoagulants never \"dissolve\" a clot."
+   "takeaway": "Suspected stroke: time last known well, CT first, monitor, NPO until swallow screen — anticoagulants never \"dissolve\" a clot.",
+   "hlChecked": true,
+   "hl": [
+    "When was he last known to be normal",
+    "Apply a cardiac monitor",
+    "Prepare for an emergency CT",
+    "NPO until he passes"
+   ]
   },
   {
    "id": "m16c-002",
@@ -125,7 +132,18 @@
     "Correct. Cueing the client to scan to the left helps him attend to the neglected side."
    ],
    "rationale": "A right-hemisphere stroke causes left-sided weakness, left neglect, and impulsive behavior with overestimation of ability, so fall prevention (low bed, alarm, frequent checks, items on the right) and scanning cues are priorities. At the same time, bed rest and a weak leg cause venous stasis, raising the risk of venous thrombosis. Nurses promote venous return and assess compression devices: correct fit, periodic removal for skin checks, and avoidance of knee pillows and leg massage.",
-   "takeaway": "Right-brain stroke: prevent falls and cue left scanning; on bed rest, protect venous flow — no knee pillows, no calf massage."
+   "takeaway": "Right-brain stroke: prevent falls and cue left scanning; on bed rest, protect venous flow — no knee pillows, no calf massage.",
+   "hlChecked": true,
+   "hl": [
+    "Bed low, bed alarm on",
+    "Call light and personal items on his right side",
+    "Cue him to turn his head",
+    "Remove devices on schedule"
+   ],
+   "guide": [
+    "perfusion-emergencies|B.E., Part 2: ICU safety",
+    "hemostasis|How do nurses keep leg blood moving?"
+   ]
   },
   {
    "id": "m16c-004",
@@ -834,7 +852,13 @@
     "Incorrect. A falling BP suggests worsening perfusion."
    ],
    "rationale": "At the bedside, cardiac output is judged through end-organ perfusion: kidneys (urine output about 30 mL/h or more), brain (mental status), and skin (temperature, color, capillary refill under 2–3 seconds), along with BP near baseline. A climbing heart rate, a falling BP, or new crackles suggest deterioration rather than improvement.",
-   "takeaway": "Judge cardiac output by the organs: pee, brain, skin."
+   "takeaway": "Judge cardiac output by the organs: pee, brain, skin.",
+   "hlChecked": true,
+   "hl": [
+    "Brain: alert and oriented",
+    "Kidneys: urine output",
+    "Skin: warm, dry"
+   ]
   },
   {
    "id": "m16c-029",
@@ -1226,7 +1250,12 @@
     "Incorrect. Medications should not be stopped without consulting the provider; the provider may adjust the regimen."
    ],
    "rationale": "A systolic drop ≥ 20 mm Hg on standing indicates orthostatic hypotension. Older adults have slower baroreceptor responses, reduced thirst, and often take antihypertensives and diuretics, all increasing risk. Teaching focuses on slow, staged position changes, adequate hydration, leg exercises, avoiding vasodilating heat, and reporting symptoms rather than self-adjusting medications.",
-   "takeaway": "Orthostatic hypotension: sit, dangle, pump, then stand — and stay hydrated."
+   "takeaway": "Orthostatic hypotension: sit, dangle, pump, then stand — and stay hydrated.",
+   "hlChecked": true,
+   "hl": [
+    "sit on the bed edge a few minutes",
+    "Encourage fluids unless restricted"
+   ]
   },
   {
    "id": "m16c-050",

@@ -650,7 +650,14 @@
    "rationale": "Albumin (normal 3.5–5.0 g/dL) is made by the liver and holds fluid in the vessels through oncotic pressure. When it is low, fluid escapes into the tissues and third spaces, causing edema, ascites, and hypotension, and the swollen, protein-poor tissue heals slowly. Distended neck veins and a bounding pulse are tempting because edema makes the client \"look overloaded,\" but the vascular space is actually depleted.",
    "takeaway": "Low albumin: edema, ascites, hypotension, and delayed wound healing.",
    "hintContent": "Think about where fluid goes when the \"magnet\" in the blood is weak.",
-   "hintStrategy": "Judge each option separately: does it match fluid leaving the vessels?"
+   "hintStrategy": "Judge each option separately: does it match fluid leaving the vessels?",
+   "hlChecked": true,
+   "hl": [
+    "Edema: swelling from fluid",
+    "Ascites: fluid in the abdomen",
+    "Low blood pressure: less fluid",
+    "Slow wound healing"
+   ]
   },
   {
    "id": "m6-x2-021",
@@ -801,7 +808,11 @@
    "rationale": "For a stable client, AP can perform standard, measurable tasks such as I&O and weights and report what they observe. Assessment, teaching, interpretation, and evaluation remain with the RN. In a client on isotonic fluid, the nurse uses the AP's data to watch for fluid overload. Checking the ankles for edema is tempting because it seems like a simple look, but deciding whether edema increased is an assessment judgment.",
    "takeaway": "AP measure, record, and report; the nurse assesses, teaches, and interprets.",
    "hintContent": "Separate tasks that collect data from tasks that judge it.",
-   "hintStrategy": "In delegation SATA, eliminate any option with the words assess, teach, evaluate, or interpret."
+   "hintStrategy": "In delegation SATA, eliminate any option with the words assess, teach, evaluate, or interpret.",
+   "hlChecked": true,
+   "hl": [
+    "and weights, and report numbers"
+   ]
   },
   {
    "id": "m6-x2-025",
@@ -875,7 +886,12 @@
    "rationale": "D5½NS is 5% dextrose in 0.45% sodium chloride and provides hydration plus some energy support for a client who cannot eat. Because it contains sugar, the nurse monitors blood glucose, particularly in clients with diabetes. Like every IV fluid it counts as intake, and the nurse watches for fluid overload. Telling the client it provides full nutrition is tempting because it contains calories, but the amount is far too small.",
    "takeaway": "With dextrose fluids, watch glucose, count the volume as intake, and monitor for overload.",
    "hintContent": "Translate D5½NS into its ingredients and ask what each means for monitoring.",
-   "hintStrategy": "Use the client's history in the stem (diabetes) to spot the monitoring the question is pointing to."
+   "hintStrategy": "Use the client's history in the stem (diabetes) to spot the monitoring the question is pointing to.",
+   "hlChecked": true,
+   "hl": [
+    "You watch his blood glucose",
+    "You count the volume as intake and watch for overload"
+   ]
   },
   {
    "id": "m6-x2-027",
@@ -1211,7 +1227,12 @@
    "takeaway": "A falling sodium after large water intake is dilution; report it and stop adding water.",
    "hintContent": "Think of sodium as a concentration that depends on how much water is in the body.",
    "hintStrategy": "For a rapid lab change with a clear cause, the first action is to report both; eliminate options that add more of the cause.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Add a lot of plain water and the number drops",
+    "A fast change can harm the brain, so report it promptly"
+   ]
   },
   {
    "id": "m6-x2-035",
@@ -1717,7 +1738,13 @@
    "rationale": "Magnesium, the stabilizer electrolyte, lives mainly inside cells. It activates the sodium–potassium pump, regulates neuromuscular activity, and is needed for normal calcium regulation. When magnesium is low, potassium keeps leaking away and calcium stays hard to raise no matter how much is given, so magnesium is replaced first and the other replacements can then work. A magnesium of 1.2 mEq/L is hypomagnesemia (below 1.5), which explains why this client's potassium has not responded. The statement that potassium is no longer needed is tempting because magnesium \"fixes\" the potassium problem, but magnesium only lets the potassium replacement stay; it does not supply potassium.",
    "takeaway": "Low potassium that will not correct? Check magnesium; replace it first so potassium (and calcium) replacement can work.",
    "hintContent": "Recall magnesium's nickname and why it is replaced before potassium and calcium.",
-   "hintStrategy": "For each statement, ask whether it explains why magnesium comes first or confuses magnesium with another electrolyte."
+   "hintStrategy": "For each statement, ask whether it explains why magnesium comes first or confuses magnesium with another electrolyte.",
+   "hlChecked": true,
+   "hl": [
+    "Magnesium switches on the Na⁺/K⁺ pump",
+    "If magnesium stays low, potassium keeps leaking away",
+    "It helps keep nerves and muscles steady"
+   ]
   },
   {
    "id": "m6-x2-049",
@@ -2184,7 +2211,12 @@
    "takeaway": "A rapid weight gain with new swelling is fluid until proven otherwise; report it the same day.",
    "hintContent": "Convert pounds to kilograms to liters, and recall what a rapid daily change represents.",
    "hintStrategy": "For home calls, choose the response that gets the client timely professional follow-up rather than watchful waiting.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Report sudden gains or losses",
+    "A rapid weight change over a day or two"
+   ]
   },
   {
    "id": "m6-x2-060",
@@ -2530,7 +2562,17 @@
    "rationale": "Fluid excess shows as rapid weight gain (1 kg ≈ 1 L), crackles in the lungs, distended neck veins, and edema in the tissues. The nurse puts these clues together and notifies the provider of a sudden gain with new edema or crackles. Highly concentrated urine is tempting to select because it is abnormal, but it signals the kidneys conserving water, which fits a deficit.",
    "takeaway": "Fluid excess: rapid weight gain, crackles, distended neck veins, and edema.",
    "hintContent": "Ask which findings show fluid accumulating in the vessels, lungs, or tissues.",
-   "hintStrategy": "In SATA, an abnormal finding is only correct if it matches the specific problem in the stem."
+   "hintStrategy": "In SATA, an abnormal finding is only correct if it matches the specific problem in the stem.",
+   "hlChecked": true,
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|Why are daily weights so important?"
+   ],
+   "hl": [
+    "means extra fluid in the tissues",
+    "Crackles or swollen neck veins can mean too much fluid",
+    "A rapid weight change over a day or two"
+   ]
   },
   {
    "id": "m6-x2-070",

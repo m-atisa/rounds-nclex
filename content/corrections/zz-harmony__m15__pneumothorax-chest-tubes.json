@@ -1,0 +1,86 @@
+[
+ {
+  "lesson": "m15/pneumothorax-chest-tubes",
+  "append": {
+   "section": "What does routine chest tube care include?",
+   "field": "bullets",
+   "value": "<b>Delegate:</b> UAP can take vital signs, and walk or turn a stable client with the unit low and the tubing free of kinks. The RN assesses, teaches, and judges drainage."
+  },
+  "why": "Delegation item had no teaching line"
+ },
+ {
+  "lesson": "m15/pneumothorax-chest-tubes",
+  "find": "when the lung has re-expanded on x-ray, there is no air leak",
+  "replace": "when the lung has re-expanded on x-ray, breath sounds are equal on both sides, there is no air leak",
+  "why": "Readiness item keys equal breath sounds"
+ },
+ {
+  "lesson": "m15/pneumothorax-chest-tubes",
+  "find": "A follow-up x-ray is usually done.",
+  "replace": "Sit the client up and give oxygen first, keep the dressing on, and call the provider. A follow-up x-ray is usually done.",
+  "why": "First action for recurrence was not taught in this part"
+ },
+ {
+  "lesson": "m15/pneumothorax-chest-tubes",
+  "find": "Do not fly until the provider clears it.",
+  "replace": "Keep the visit for a repeat chest x-ray. Do not fly until the provider clears it.",
+  "why": "Discharge item keys follow-up imaging"
+ },
+ {
+  "id": "m15d-031",
+  "set": {
+   "hl": [
+    "Give the prescribed pain medicine about 30 minutes before",
+    "Have an airtight petrolatum gauze",
+    "Teach the client to take a deep breath and hold it",
+    "Watch for shortness of breath, falling SpO₂"
+   ]
+  },
+  "why": "Pain medicine step was not highlighted"
+ },
+ {
+  "id": "m15-x3-004",
+  "set": {
+   "hl": [
+    "UAP can take vital signs",
+    "Keep the unit upright and below chest level"
+   ]
+  },
+  "why": "New delegation line"
+ },
+ {
+  "id": "m15-x3-009",
+  "set": {
+   "hl": [
+    "Trachea shifted toward the healthy side",
+    "Jugular vein distention (JVD)",
+    "Fast heart rate and low BP"
+   ]
+  },
+  "why": "Low BP line was not highlighted"
+ },
+ {
+  "id": "m15-x3-014",
+  "set": {
+   "hl": [
+    "Relieve the kink or remove the clamp first"
+   ],
+   "guide": [
+    "pneumothorax-chest-tubes|What if something goes wrong?",
+    "pneumothorax-chest-tubes|What is a tension pneumothorax?"
+   ]
+  },
+  "why": "Row that states the first action"
+ },
+ {
+  "id": "m15-x3-019",
+  "set": {
+   "hl": [
+    "Keep the unit upright and below chest level",
+    "Do not clamp routinely",
+    "Do not strip or milk"
+   ]
+  },
+  "why": "Unit position line was not highlighted"
+ }
+]

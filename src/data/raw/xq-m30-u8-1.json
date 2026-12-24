@@ -38,7 +38,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "such as “Why did this happen to me?”",
+    "Changes in eating and sleeping",
+    "Ineffective or impaired decision making"
+   ]
   },
   {
    "id": "m30-sh-002",
@@ -138,7 +144,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "What would you like me to call you",
+    "Let the client wash their own face",
+    "along with ordered pain medicine",
+    "Are there spiritual practices you would like to keep up"
+   ]
   },
   {
    "id": "m30-sh-005",
@@ -237,7 +250,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Engage in spiritual practices regularly",
+    "take three slow breaths",
+    "Seek help early"
+   ],
+   "guide": [
+    "spiritual-health|Spiritual self-care for nurses",
+    "spiritual-health|Mindfulness and resilience: tools that protect you"
+   ]
   },
   {
    "id": "m30-sh-008",
@@ -375,7 +398,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "A meaningful loss, such as the death of a family member",
+    "Life-threatening or life-altering illness",
+    "Deteriorating mental or cognitive health",
+    "Separation from the spiritual community"
+   ]
   },
   {
    "id": "m30-sh-012",
@@ -408,7 +438,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Giving away belongings is a warning sign too",
+    "Ask directly about thoughts of self-harm",
+    "always screen a hopeless client for suicide risk"
+   ]
   },
   {
    "id": "m30-sh-013",
@@ -684,7 +720,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "The client says they feel hope and purpose",
+    "Look for the client’s own words and actions",
+    "Compare what the client says and does with each outcome"
+   ]
   },
   {
    "id": "m30-sh-021",
@@ -715,7 +757,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 1,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "is within the scope of practice of every nurse",
+    "It is not only the chaplain’s job"
+   ]
   },
   {
    "id": "m30-sh-022",
@@ -1010,7 +1057,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "shaped by beliefs, coping, life events, support, and social determinants",
+    "Journaling or talking with a friend",
+    "Sudden death of a spouse"
+   ]
   },
   {
    "id": "m30-sh-030",
@@ -1249,7 +1302,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "depression, self-doubt, anxiety, irritability",
+    "empathy runs dry",
+    "Chronic work stress: exhaustion"
+   ]
   },
   {
    "id": "m30-sh-037",
@@ -1464,7 +1523,19 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Spiritual distress can lengthen physical and mental healing",
+    "Separation from the spiritual community",
+    "Changes in eating and sleeping",
+    "does not mean no spiritual needs"
+   ],
+   "guide": [
+    "spiritual-health|Spiritual distress: what causes it?",
+    "spiritual-health|Recognizing spiritual distress: the cues",
+    "spiritual-health|Common traps: look-alikes to tell apart"
+   ]
   }
  ]
 }

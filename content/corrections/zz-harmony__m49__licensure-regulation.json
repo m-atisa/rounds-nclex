@@ -1,0 +1,138 @@
+[
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "let the staff nurse perform it. You may watch.",
+  "replace": "let the staff nurse perform it. You may watch. If the client is in trouble, call for help at once and stay with the client.",
+  "why": "Guide did not cover an unlearned skill in an emergency"
+ },
+ {
+  "id": "m49-lr-008",
+  "set": {
+   "hl": [
+    "If the client is in trouble, call for help at once",
+    "When a skill is new or unclear, stop and get help first"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "Know facility and program policies before your assignment.",
+  "replace": "Know facility and program policies before your assignment. Many do not let students take verbal or telephone orders or witness consents. Hand these to a licensed nurse.",
+  "why": "m49-lr-011 and m49-lr-012 key this and the guide had only the general rule"
+ },
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "but under conditions, such as supervision or drug screens.",
+  "replace": "but under conditions, such as supervision, drug screens, or no access to opioids. Assignments must fit the conditions.",
+  "why": "Guide did not say assignments must honor the conditions"
+ },
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "Policy can narrow scope, never widen it past the NPA.",
+  "replace": "Policy can narrow scope, never widen it past the NPA. Follow the stricter rule.",
+  "why": "Says what to do when policy is stricter than the law"
+ },
+ {
+  "lesson": "m49/licensure-regulation",
+  "find": "It sorts human error, at-risk behavior, and reckless behavior.",
+  "replace": "It sorts human error (console), at-risk behavior (coach), and reckless behavior (discipline).",
+  "why": "m49-lr-027 keys coaching and the guide did not give the responses"
+ },
+ {
+  "id": "m49-lr-031",
+  "set": {
+   "hl": [
+    "even if no client was hurt",
+    "Practicing beyond your scope, or without a valid license",
+    "falsifying records",
+    "Breaking client confidentiality"
+   ]
+  },
+  "why": "Falsified records line was not highlighted"
+ },
+ {
+  "id": "m49-lr-032",
+  "set": {
+   "hl": [
+    "Be prepared: understand the client",
+    "Know facility and program policies",
+    "Perform only skills you have learned"
+   ]
+  },
+  "why": "Preparation and policy lines were not highlighted"
+ },
+ {
+  "id": "m49-lr-035",
+  "set": {
+   "guide": [
+    "licensure-regulation|What does the NCSBN do?",
+    "licensure-regulation|North Carolina practice note"
+   ],
+   "hl": [
+    "Disciplines nurses?",
+    "Administers the exam, per your slides",
+    "Board rules on RN and LPN scope"
+   ]
+  },
+  "why": "Discipline row was not highlighted"
+ },
+ {
+  "id": "m49-lr-037",
+  "set": {
+   "hl": [
+    "Perform only skills you have learned",
+    "Seek help BEFORE you try",
+    "let the staff nurse do the procedure"
+   ]
+  },
+  "why": "Lines on speaking up and getting help were not highlighted"
+ },
+ {
+  "id": "m49-lr-039",
+  "set": {
+   "hl": [
+    "Signs out more opioids than peers",
+    "Clients say pain is not relieved",
+    "Frequent breaks, late arrivals"
+   ]
+  },
+  "why": "Pain and break lines were not highlighted"
+ },
+ {
+  "id": "m49-lr-040",
+  "set": {
+   "hl": [
+    "Be prepared: understand the client",
+    "Perform only skills you have learned",
+    "Seek help BEFORE you try"
+   ]
+  },
+  "why": "Preparation line was not highlighted"
+ },
+ {
+  "id": "m49-lr-041",
+  "set": {
+   "hl": [
+    "Be prepared: understand the client",
+    "Perform only skills you have learned",
+    "Know facility and program policies"
+   ]
+  },
+  "why": "Policy line was not highlighted"
+ },
+ {
+  "id": "m49-lr-042",
+  "set": {
+   "guide": [
+    "licensure-regulation|What does the Board of Nursing do?",
+    "licensure-regulation|What is a nolo contendere plea?"
+   ],
+   "hl": [
+    "approves who may test and grants the license after passing",
+    "always disclose it"
+   ]
+  },
+  "why": "Honest disclosure line was not shown"
+ }
+]

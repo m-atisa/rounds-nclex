@@ -232,12 +232,12 @@
      "heading": "Insomnia: types, risks, and CBT-I first",
      "keyIdea": "Insomnia is the most common sleep disorder; find any cause, then use CBT-I as first-line care for chronic insomnia before sleep medicine.",
      "source": "Unit 3 slides, Comfort, slides 39, 41, and 44; insomnia time frames and CBT-I first-line: added for the NCLEX (AASM 2021; ACP 2016)",
-     "body": "<p><b>Insomnia</b> is trouble falling asleep or staying asleep. It is the most common sleep disorder. It causes daytime drowsiness, irritability, and fatigue. Severe insomnia can cause problems with thinking and more accidents.</p><p>Your course sorts insomnia two ways. <b>Primary</b> insomnia has no other cause. <b>Secondary</b> insomnia comes from another condition or a medicine. Pain, depression, reflux, heart failure, and steroids are common causes. <b>Acute</b> insomnia is short term, often after a stressor. <b>Chronic</b> insomnia lasts at least 3 nights a week for 3 months or more.</p><p>Risk is higher in females, adults over 60, and people with a mental health disorder. Always review the medicine list. Steroids, decongestants, some antidepressants, and diuretics at night can all keep a client awake.</p><p><b>CBT-I</b> is first-line for chronic insomnia. It works as well as pills in the short term and lasts longer. Two parts carry most of the effect.</p>",
+     "body": "<p><b>Insomnia</b> is trouble falling asleep or staying asleep. It is the most common sleep disorder. It causes daytime drowsiness, irritability, and fatigue. Severe insomnia can cause problems with thinking and more accidents.</p><p>Your course sorts insomnia two ways. <b>Primary</b> insomnia has no other cause. <b>Secondary</b> insomnia comes from another condition or a medicine. Pain, depression, reflux, heart failure, and steroids are common causes. <b>Acute</b> insomnia is short term, often after a stressor. <b>Chronic</b> insomnia lasts at least 3 nights a week for 3 months or more.</p><p>Risk is higher in females, adults over 60, and people with a mental health disorder. Always review the medicine list, and ask what time each dose is taken. Steroids, decongestants, some antidepressants, and diuretics at night can all keep a client awake.</p><p><b>CBT-I</b> is first-line for chronic insomnia. It works as well as pills in the short term and lasts longer. Two parts carry most of the effect.</p>",
      "steps": [
       "<b>Stimulus control:</b> go to bed only when sleepy. Use the bed only for sleep and sex.",
       "If not asleep in about 20 minutes, get up, do something calm in dim light, and return when sleepy.",
       "Keep the same wake time every day, even after a bad night. Avoid naps.",
-      "<b>Sleep restriction:</b> limit time in bed to the hours actually slept, usually not below 5 hours. Add time as sleep firms up. <b>Sleep compression</b> trims time more slowly.",
+      "<b>Sleep restriction:</b> limit time in bed to the hours actually slept, usually not below 5 hours. Add time as sleep firms up. Do not drive if very sleepy in the first weeks. <b>Sleep compression</b> trims time more slowly.",
       "Add relaxation, and replace worried thoughts such as “Tomorrow is ruined if I don’t sleep 8 hours.”"
      ],
      "check": {
@@ -395,7 +395,7 @@
      "bullets": [
       "<b>Teach:</b> no alcohol or other sedatives with these drugs.",
       "<b>Teach:</b> no driving, machinery, or risky tasks until you know how you react, and not the next morning if drowsy.",
-      "<b>Older adults:</b> the Beers Criteria advise avoiding benzodiazepines, Z-drugs, and diphenhydramine. They cause falls, fractures, confusion, and crashes. Rise slowly, keep a light on, and call for help at night."
+      "<b>Older adults:</b> the Beers Criteria advise avoiding benzodiazepines, Z-drugs, and diphenhydramine. They cause falls, fractures, confusion, and crashes. Rise slowly, keep a light on, and call for help at night. If a client is dizzy, sit them down and stay before checking BP."
      ],
      "check": {
       "q": "A client’s wife says he cooked eggs at 0300 after taking zolpidem and does not remember it. What do you do?",
@@ -458,7 +458,8 @@
       "a": "The spouse reports no breathing pauses, and the client wakes rested with no morning headache. Machine data showing nightly use support it."
      },
      "bullets": [
-      "Delegation: assistive personnel can watch for and report snoring with pauses or an oxygen alarm. The RN assesses sedation, teaches CPAP care, and decides about medicines."
+      "Delegation: assistive personnel can watch for and report snoring with pauses or an oxygen alarm. The RN assesses sedation, teaches CPAP care, and decides about medicines.",
+      "<b>Good goals</b> name a client action, a number, and a deadline. “Understands sleep hygiene” cannot be measured."
      ]
     },
     {

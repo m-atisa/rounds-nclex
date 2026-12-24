@@ -169,7 +169,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 1,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Opening a chart you don’t need",
+    "Looking up a neighbor or relative is a breach",
+    "The client decides who else knows"
+   ],
+   "guide": [
+    "law-torts-privacy|Defamation and invasion of privacy",
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
   },
   {
    "id": "m49-u7-006",
@@ -248,7 +258,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "start safety measures at admission and keep them going",
+    "respond promptly to prevent harm",
+    "keep the bed low and locked",
+    "Check fall risk again when the condition or medicines change"
+   ],
+   "guide": [
+    "malpractice-standard-care|Four strategies to prevent negligence",
+    "malpractice-standard-care|Preventing errors and responding to them"
+   ]
   }
  ]
 }

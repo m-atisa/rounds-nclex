@@ -1,0 +1,44 @@
+[
+ {
+  "lesson": "m16/peripheral-assessment",
+  "find": "Pressing both can cut blood flow to the brain and slow the heart.",
+  "replace": "Pressing both can cut blood flow to the brain and slow the heart. If both are pressed, release at once, then reassess.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m16d-011",
+  "set": {
+   "hl": [
+    "When the peripheral pulse is irregular or unavailable",
+    "For newborns, infants, and children up to age 2–3 years",
+    "Before giving medicines that could affect heart rate"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m16-x2-064",
+  "set": {
+   "hl": [
+    "one side at a time",
+    "Pressing both can cut blood flow",
+    "If both are pressed, release at once"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m16-x2-082",
+  "set": {
+   "hl": [
+    "Observe while you talk: dyspnea and edema, cyanosis",
+    "Bluish lips"
+   ],
+   "guide": [
+    "peripheral-assessment|What do you ask before you touch?",
+    "peripheral-assessment|What does a normal inspection look like?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

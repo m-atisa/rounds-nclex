@@ -1272,7 +1272,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Child abuse or neglect · Child Protective",
+    "Gunshot wound or violent crime injury",
+    "Reportable infectious disease",
+    "Impaired or unsafe nurse"
+   ]
   },
   {
    "id": "m49-mr-033",
@@ -1309,7 +1316,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Interview the client alone when possible",
+    "Document objective facts",
+    "Report to the right agency promptly"
+   ]
   },
   {
    "id": "m49-mr-034",
@@ -1459,13 +1472,13 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "guide": [
-    "mandatory-reporting|Child abuse and neglect: what do I report?",
     "mandatory-reporting|Poisonings and infectious diseases"
    ],
    "hl": [
-    "Neglect means a caregiver fails to give needed food, shelter, care, or supervision.",
-    "a poisoning that may come from a crime, abuse, or neglect is reported as state law and policy require"
-   ]
+    "In practice, a poisoning that may come from",
+    "Red flags in a child: a caregiver gave"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m49-mr-038",
@@ -1640,9 +1653,9 @@
     "mandatory-reporting|Your reporting steps at the bedside"
    ],
    "hl": [
-    "Share only what the agency needs for the report.",
-    "Document objective facts: size, color, and location of injuries, and exact quotes."
-   ]
+    "Share only what the agency needs for the report"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m49-mr-042",
@@ -1679,7 +1692,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Child abuse or neglect · Child Protective",
+    "Reportable infectious disease",
+    "Impaired or unsafe nurse"
+   ]
   }
  ]
 }

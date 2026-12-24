@@ -257,7 +257,16 @@
    ],
    "rationale": "Surgery for a ruptured appendix with pus is a dirty/infected wound, the highest-risk contamination class. The provider may leave such a wound open so infected drainage can escape and dead tissue can be removed, rather than sealing germs inside. The tempting answer about scarring is wrong because open wounds heal with more scar, not less. The accurate explanation connects the open wound to the infection already present.",
    "takeaway": "Dirty/infected wounds may be left open so drainage can escape instead of being trapped.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Leaving it open lets infected drainage escape",
+    "Ruptured appendix with pus"
+   ],
+   "guide": [
+    "wound-types-classification|How do you check a treated wound?",
+    "wound-types-classification|How dirty is the wound?"
+   ]
   },
   {
    "id": "m21-x3-009",
@@ -574,7 +583,11 @@
     "Incorrect. The dressing now has fresh bright red blood soaking through, which suggests renewed bleeding."
    ],
    "rationale": "After treatment for shock, the nurse trends pulse, blood pressure, skin, mental status, and urine output. A falling pulse, rising blood pressure, improving urine output, and a calmer, oriented client all show that perfusion is returning. The respiratory rate has stayed high, so it has not improved. The new bright red blood on the dressing is a warning sign of renewed bleeding that needs action even while other trends look better.",
-   "takeaway": "Evaluate shock treatment by trends: pulse down, BP up, urine output up, mental status clearer."
+   "takeaway": "Evaluate shock treatment by trends: pulse down, BP up, urine output up, mental status clearer.",
+   "hlChecked": true,
+   "hl": [
+    "Improvement shows as a slower pulse, rising BP, more urine, and a clearer mind"
+   ]
   },
   {
    "id": "m21-x3-017",
@@ -614,7 +627,13 @@
     "Incorrect. Gradually decreasing pain is the expected course."
    ],
    "rationale": "Discharge teaching includes signs of infection to report: increasing pain after the first few days, thick or cloudy yellow-green drainage, foul odor, spreading redness, warmth, swelling, dead tissue, and fever. Thin pink drainage early and pain that slowly decreases are signs of normal healing. Teaching both the expected and the unexpected helps the client avoid unnecessary worry while recognizing real problems.",
-   "takeaway": "Teach clients to report rising pain, pus, odor, spreading redness, and fever; early thin pink drainage is expected."
+   "takeaway": "Teach clients to report rising pain, pus, odor, spreading redness, and fever; early thin pink drainage is expected.",
+   "hlChecked": true,
+   "hl": [
+    "Thick, cloudy, yellow-green drainage (pus) or a foul odor suggests infection",
+    "Pain that increases after the first few days",
+    "Signs of infection: spreading redness"
+   ]
   },
   {
    "id": "m21-x3-018",
@@ -1489,7 +1508,11 @@
     "Incorrect. Hemoglobin is unchanged at 13.2 g/dL, so it does not show a change from the plan."
    ],
    "rationale": "Healing requires calories, protein, and vitamins. Albumin below 3.5 g/dL reflects poor nutrition, so a rise into the normal range, better meal intake, weight gain, and a shrinking wound all show the plan is working. The hemoglobin was normal before and is unchanged, so it does not reflect the effect of the nutrition plan. Evaluating outcomes means looking for change in the problems the plan targeted.",
-   "takeaway": "A working nutrition plan shows rising albumin, better intake, weight gain, and a shrinking wound."
+   "takeaway": "A working nutrition plan shows rising albumin, better intake, weight gain, and a shrinking wound.",
+   "hlChecked": true,
+   "hl": [
+    "A working plan shows rising albumin"
+   ]
   },
   {
    "id": "m21-x3-040",
@@ -1529,7 +1552,13 @@
     "Incorrect. Soiled dressings should not be left at the bedside because they spread germs."
    ],
    "rationale": "Every wound is an open door for germs, so infection prevention is part of every step. Hand hygiene before wound care protects the client, and after wound care it protects the caregiver and others. Soiled dressings go straight into the correct waste container, not left at the bedside. Caregivers also learn the signs of infection to report: redness, swelling, pus, dead tissue, warmth, odor, increasing pain, and fever.",
-   "takeaway": "Hand hygiene before and after, safe disposal, and knowing infection signs prevent wound infection at home."
+   "takeaway": "Hand hygiene before and after, safe disposal, and knowing infection signs prevent wound infection at home.",
+   "hlChecked": true,
+   "hl": [
+    "Hand hygiene before AND after",
+    "Discard soiled dressings right away",
+    "Teach the signs of infection"
+   ]
   },
   {
    "id": "m21-x3-041",

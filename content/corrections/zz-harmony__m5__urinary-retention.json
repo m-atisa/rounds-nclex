@@ -1,0 +1,61 @@
+[
+ {
+  "lesson": "m5/urinary-retention",
+  "find": "It develops slowly and is often painless.",
+  "replace": "It develops slowly and is often painless. The stream is weak or hard to start, and the urge returns soon after voiding.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m5x-025",
+  "set": {
+   "hl": [
+    "Chronic retention means the client can urinate",
+    "The stream is weak or hard to start"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5x-029",
+  "set": {
+   "hl": [
+    "Position: help the client into",
+    "Relaxation: give privacy",
+    "Sensory cues: run water",
+    "It is for a weak bladder with an open outlet",
+    "Use it only when it is in the care plan"
+   ],
+   "guide": [
+    "urinary-retention|How do you help a client void naturally?",
+    "urinary-retention|Credé, catheters, skin, and UTI prevention"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-x3-007",
+  "set": {
+   "hl": [
+    "keep the bag below the bladder",
+    "Wash hands before handling it",
+    "Report fever, cloudy or foul urine"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m5-x3-010",
+  "set": {
+   "hl": [
+    "An empty bladder sits low",
+    "Post-void residual (PVR)",
+    "The concept slides give expected output"
+   ],
+   "guide": [
+    "urinary-retention|How do you assess the bladder?",
+    "urinary-retention|Output, I&O, and the 24-hour urine"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

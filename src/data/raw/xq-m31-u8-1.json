@@ -231,7 +231,18 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Blood pressure stays high, which strains the heart",
+    "Cortisol keeps glucose high and weakens immune defenses",
+    "Sleep suffers, so the body never fully recovers",
+    "so the client can look fine"
+   ],
+   "guide": [
+    "stress-response|Why chronic stress raises illness risk",
+    "stress-response|Resistance, exhaustion, and diseases of adaptation"
+   ]
   },
   {
    "id": "m31-sr-007",
@@ -262,7 +273,14 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "the wear and tear is allostatic load",
+    "It is the total physical and psychologic cost",
+    "Healthy ones, like yoga and exercise, lower the load",
+    "Unhealthy ones, like smoking"
+   ]
   },
   {
    "id": "m31-sr-008",
@@ -473,7 +491,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "trouble falling or staying asleep",
+    "tension headaches, neck and back pain",
+    "frequent colds or infections",
+    "temperature may dip during the shock phase"
+   ]
   },
   {
    "id": "m31-sr-014",
@@ -816,10 +841,10 @@
     "stress-response|Physiologic indicators: reading the client’s data"
    ],
    "hl": [
-    "ask how the client handles stress.",
-    "Sleep: trouble falling or staying asleep, waking unrested.",
-    "Immune: frequent colds or infections, slow wound healing."
-   ]
+    "Also ask about sleep and what has changed in life lately",
+    "frequent colds or infections"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m31-sr-023",
@@ -920,7 +945,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "check it more often and call if it stays high",
+    "A high glucose in a client with diabetes during a family crisis"
+   ]
   },
   {
    "id": "m31-sr-026",
@@ -1363,7 +1393,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "arrange breaks such as respite care",
+    "exercise, yoga, sleep, healthy eating, social support"
+   ]
   },
   {
    "id": "m31-sr-038",

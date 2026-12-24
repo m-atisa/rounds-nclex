@@ -1,0 +1,134 @@
+[
+ {
+  "lesson": "vs/vs-basics-temperature",
+  "find": "The swing is about 0.5 °C (0.9 °F).",
+  "replace": "The swing is about 0.5 °C (0.9 °F). A well adult may reach about 37.7 °C (99.9 °F) in the late afternoon.",
+  "why": "Range topped at 37.5 °C but vs-bt-034 keys 37.7 °C in the evening as normal rhythm"
+ },
+ {
+  "lesson": "vs/vs-basics-temperature",
+  "find": "Newborns cannot shiver well.",
+  "replace": "Newborns cannot shiver well, so they burn brown fat for heat.",
+  "why": "vs-bt-036 keys brown fat; no line taught it"
+ },
+ {
+  "id": "vs-bt-004",
+  "set": {
+   "hl": [
+    "the client looks, acts, or says they feel different",
+    "surgery, invasive procedures, and medicines that affect",
+    "such as the first walk after surgery"
+   ]
+  },
+  "why": "New-symptom line was not highlighted"
+ },
+ {
+  "id": "vs-bt-008",
+  "set": {
+   "hl": [
+    "multiply the °C value by 9/5 (1.8), then add 32",
+    "or higher a fever, unless the item"
+   ],
+   "guide": [
+    "vs-basics-temperature|Celsius to Fahrenheit, step by step",
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones"
+   ]
+  },
+  "why": "Formula and fever line were not highlighted"
+ },
+ {
+  "id": "vs-bt-011",
+  "set": {
+   "hl": [
+    "Watch for new confusion, falls",
+    "or a rise of more than 1.1 °C"
+   ]
+  },
+  "why": "Falls line was not highlighted"
+ },
+ {
+  "id": "vs-bt-014",
+  "set": {
+   "hl": [
+    "Name the clients, the vital signs, and the time",
+    "Name the values to report right away",
+    "use the same site for a trend"
+   ],
+   "guide": [
+    "vs-basics-temperature|Who measures, who decides, who reports",
+    "vs-basics-temperature|Core vs surface temperature: a quick review"
+   ]
+  },
+  "why": "Time and site lines were not highlighted"
+ },
+ {
+  "id": "vs-bt-015",
+  "set": {
+   "hl": [
+    "multiply the °C value by 9/5 (1.8), then add 32",
+    "subtract 32 from the °F value first"
+   ],
+   "guide": [
+    "vs-basics-temperature|Celsius to Fahrenheit, step by step",
+    "vs-basics-temperature|Fahrenheit to Celsius, step by step"
+   ]
+  },
+  "why": "Opened the wrong direction first"
+ },
+ {
+  "id": "vs-bt-031",
+  "set": {
+   "hl": [
+    "multiply the °C value by 9/5 (1.8), then add 32"
+   ]
+  },
+  "why": "Formula was not highlighted"
+ },
+ {
+  "id": "vs-bt-035",
+  "set": {
+   "hl": [
+    "Recheck the value with correct technique",
+    "take the full set, and ask how they feel",
+    "such as a PRN antipyretic for fever",
+    "Notify the provider with SBAR",
+    "Document the value, your actions"
+   ]
+  },
+  "why": "Assess step was not highlighted"
+ },
+ {
+  "id": "vs-bt-040",
+  "set": {
+   "hl": [
+    "often have a lower baseline",
+    "Watch for new confusion, falls",
+    "or a rise of more than 1.1 °C",
+    "use the same site for a trend"
+   ],
+   "guide": [
+    "vs-basics-temperature|Infants and older adults need closer watching",
+    "vs-basics-temperature|Core vs surface temperature: a quick review"
+   ]
+  },
+  "why": "Baseline and same-site lines were not highlighted"
+ },
+ {
+  "id": "vs-bt-041",
+  "set": {
+   "hl": [
+    "An infant younger than 3 months",
+    "new confusion in an older adult can signal infection",
+    "Warm the client, monitor heart rhythm, and report",
+    "Find the cause, follow parameters, and report",
+    "Notification parameters tell you when you must call"
+   ],
+   "guide": [
+    "vs-basics-temperature|Infants and older adults need closer watching",
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones",
+    "vs-basics-temperature|“Call if” orders: notification parameters"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ }
+]

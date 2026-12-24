@@ -1,0 +1,64 @@
+[
+ {
+  "lesson": "m20/thermo-physiology",
+  "find": "Dry a newborn right away; change damp linens.",
+  "replace": "Dry a newborn right away; delay the first bath until temperature is stable; change damp linens.",
+  "why": "Delayed first bath was not taught"
+ },
+ {
+  "id": "m20-tp-002",
+  "set": {
+   "hl": [
+    "Newborn placed on a cold metal scale",
+    "close incubator portholes",
+    "Keep cribs away from cold outside walls",
+    "delay the first bath"
+   ]
+  },
+  "why": "Points to the bath line"
+ },
+ {
+  "lesson": "m20/thermo-physiology",
+  "find": "Then interpret the result with the full picture.",
+  "replace": "Then assess the client yourself and interpret the result with the full picture before you treat or call.",
+  "why": "Guide did not say the RN assesses first after an aide reports a fever"
+ },
+ {
+  "id": "m20-tp-029",
+  "set": {
+   "hl": [
+    "Then assess the client yourself",
+    "The RN can assign this task but keeps the judgment"
+   ]
+  },
+  "why": "Points to the RN assessment line"
+ },
+ {
+  "id": "m20-tp-031",
+  "set": {
+   "guide": [
+    "thermo-physiology|Focused assessment: look beyond the number",
+    "thermo-physiology|Choosing a site and delegating the task"
+   ],
+   "hl": [
+    "blisters, frostbite on nose",
+    "Lethargy and poor judgment as the core cools",
+    "detect acidosis and dangerous rhythms",
+    "Does the client have safe drinking water",
+    "Does alcohol or drug use play a part",
+    "Need a core value fast"
+   ]
+  },
+  "why": "Core site and mental status lines were not highlighted"
+ },
+ {
+  "id": "m20-tp-034",
+  "set": {
+   "hl": [
+    "Does the client have safe drinking water",
+    "Does alcohol or drug use play a part"
+   ]
+  },
+  "why": "Alcohol line was not highlighted"
+ }
+]

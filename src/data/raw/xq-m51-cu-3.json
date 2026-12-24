@@ -101,7 +101,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "wash a puncture or cut with soap and water",
+    "tell the charge nurse and employee health, then go",
+    "The source client is tested",
+    "the nurse is tested for hepatitis B immunity"
+   ]
   },
   {
    "id": "m51-ns-004",
@@ -197,7 +204,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "such as a cut, chapped hands",
+    "of the eyes, nose, or mouth, as from a splash",
+    "Blood on intact skin is not an exposure incident"
+   ]
   },
   {
    "id": "m51-ns-007",
@@ -1130,7 +1143,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Find your stressors, keep healthy habits",
+    "debriefing teams, and employee assistance programs"
+   ]
   },
   {
    "id": "m51-ns-034",
@@ -1161,7 +1179,12 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "ask in private how they are coping",
+    "Numbness, dread, less empathy"
+   ]
   },
   {
    "id": "m51-ns-035",
@@ -1201,7 +1224,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "offering to give other nurses’ opioids, many wasted doses"
+   ]
   },
   {
    "id": "m51-ns-036",

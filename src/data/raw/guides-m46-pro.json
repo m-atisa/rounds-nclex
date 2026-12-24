@@ -104,7 +104,7 @@
      "keyIdea": "Name the target condition, then ask one question: does the client already have it?",
      "body": "<p>The <b>levels of prevention</b> describe the goal of a nursing action. The goal depends on the client’s disease status right now. It never depends on the building.</p><p>Name the <b>target condition</b> first. Then ask if the client has it yet. A flu shot for a client with COPD is still primary. The target is the flu, and the client does not have it.</p><p>One shortcut always works. A screening test or self-exam is secondary. Its job is to find disease, not stop it.</p>",
      "bullets": [
-      "<b>Primary — prevent it.</b> The client is healthy. Vaccines, healthy-habit teaching, quit-smoking help, prenatal care, job safety, sanitation, lead removal, food access.",
+      "<b>Primary — prevent it.</b> The client is healthy. Vaccines, healthy-habit teaching, quit-smoking help, prenatal care, safety teaching (helmets, seat belts, job safety), handwashing, sanitation, lead removal, food access.",
       "<b>Secondary — find it early.</b> Disease may be silent. Catch it early so it can be cured or controlled. Risk checks, BP and vision screenings, teaching self-exams.",
       "<b>Secondary — limit an acute problem (course rule).</b> Carry out the acute care plan. Prevent hospital complications like pressure ulcers and DVT.",
       "<b>Tertiary — restore and protect.</b> The condition is treated, stable, or incurable. If function cannot be restored, focus on symptom control and the highest quality of life. Ostomy nurse, dietitian for complications, pain specialist, PT, rehab, palliative care."
@@ -280,7 +280,7 @@
       "Check for current danger. Suspected abuse is reported to the child protective agency—no investigating, no waiting for proof.",
       "Build protective factors: home visits and parenting help, a steady adult mentor, food aid, child care.",
       "Refer early. Never tell a child to keep family problems secret.",
-      "Use trauma-informed care: explain, offer choices, protect privacy."
+      "Use trauma-informed care: explain each step first, offer choices such as a support person, stop when asked, and protect privacy. Do not press for details of the trauma."
      ],
      "example": "A 15-year-old has frequent headaches. Her father was just jailed, and she cares for her brothers at night. The nurse screens for depression and safety and links her to the school counselor.",
      "source": "Module 46 study guide, pp. 2, 5 (ACEs, resiliency); screening steps added for the NCLEX",
@@ -305,7 +305,7 @@
       "Use plain words: “high blood pressure,” not “hypertension.”",
       "Teach 2–3 key points, safety first.",
       "Demonstrate. Check numeracy with a real task, like showing the dose on a syringe.",
-      "Ask: “Tell me how you will take this tomorrow morning.” Re-teach a new way if needed.",
+      "Ask: “Tell me how you will take this tomorrow morning.” Re-teach a new way if needed. A “yes” or a word-for-word repeat does not prove understanding.",
       "Use a professional interpreter, not family. Written sheets back up, never replace, teaching."
      ],
      "check": {
@@ -696,7 +696,7 @@
      ],
      "bullets": [
       "<b>COVID-19 showed disparities.</b> The Navajo Nation had the highest per-capita COVID-19 rates in the U.S.",
-      "Causes: no running water, high diabetes and hypertension rates, food deserts, and no internet for telehealth.",
+      "Causes: no running water, high diabetes and hypertension rates, food deserts (no grocery store nearby), and no internet for telehealth.",
       "Also high risk: essential workers, crowded homes, transit riders, nursing home and prison residents."
      ],
      "source": "Module 46 study guide, pp. 5–6 (IOM steps, barriers)"
@@ -1114,7 +1114,7 @@
     {
      "heading": "How do I delegate safely?",
      "keyIdea": "The RN can hand off a task but never the accountability or the nursing judgment.",
-     "body": "<p><b>Delegation</b> gives a competent person authority to do a task. The RN keeps <b>accountability</b> for the choice and for follow-up. <b>Assignment</b> gives work already within the person’s scope, such as a stable client to an LPN.</p><p>The RN never delegates initial assessment, judgment, care planning, initial or new teaching, evaluation, or care of unstable clients. LPNs collect data, reinforce teaching, and care for stable clients under RN or provider supervision. Test every choice with the five rights. If one fails, do not delegate.</p><p>Your course guide says the team leader “delegates” tasks to RNs, LPNs, and UAP. Current standard (NCSBN/ANA): giving licensed staff work within their scope is <b>assignment</b>; delegation is handing a specific task. On a course exam, expect “delegates”; on the NCLEX, use the assignment versus delegation terms. The RN stays accountable either way.</p>",
+     "body": "<p><b>Delegation</b> gives a competent person authority to do a task. The RN keeps <b>accountability</b> for the choice and for follow-up. <b>Assignment</b> gives work already within the person’s scope, such as a stable client to an LPN.</p><p>The RN never delegates initial assessment, judgment, care planning, initial or new teaching, evaluation, or care of unstable clients. LPNs collect data, give many medicines, reinforce teaching, and care for stable clients under RN or provider supervision. Test every choice with the five rights. If one fails, do not delegate.</p><p>Your course guide says the team leader “delegates” tasks to RNs, LPNs, and UAP. Current standard (NCSBN/ANA): giving licensed staff work within their scope is <b>assignment</b>; delegation is handing a specific task. On a course exam, expect “delegates”; on the NCLEX, use the assignment versus delegation terms. The RN stays accountable either way.</p>",
      "table": {
       "headers": [
        "Right",
@@ -1203,7 +1203,7 @@
        ],
        [
         "Safety",
-        "Reporting unsafe staffing through the chain of command"
+        "Reporting unsafe staffing through the chain of command; tagging, removing, and reporting broken equipment"
        ]
       ]
      },

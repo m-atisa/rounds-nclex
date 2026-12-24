@@ -99,6 +99,8 @@ interface QuestionBase {
   guide?: string[];
   /** Exact lesson text to highlight for this question, when the automatic highlight isn't the right one. */
   hl?: string[];
+  /** `hl` was reviewed against every correct answer, so no other parts are added automatically. */
+  hlChecked?: boolean;
   /** Shown with the rationale when a course test's printed key needs a clinical clarification. */
   note?: string;
   /** Question number in the source test. */

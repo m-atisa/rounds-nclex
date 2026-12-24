@@ -1013,7 +1013,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "you check the femoral site and the pulses below it",
+    "Look for bleeding or swelling at the site, and check the foot’s color, warmth, and sensation"
+   ]
   },
   {
    "id": "vs-pr-031",
@@ -1207,7 +1212,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "For stable adults: pulse under 60, over 100, or irregular; respirations under 10 or over 24; any labored breathing"
+   ]
   },
   {
    "id": "vs-pr-036",
@@ -1245,7 +1254,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Higher metabolic rate",
+    "Stress, fear, pain",
+    "The heart speeds up to keep output up"
+   ]
   },
   {
    "id": "vs-pr-037",
@@ -1284,7 +1299,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Exercise, pain, stress, and fever raise the rate",
+    "means less oxygen is carried, so breathing speeds up",
+    "Pain makes the client guard the chest"
+   ]
   },
   {
    "id": "vs-pr-038",
@@ -1449,15 +1470,17 @@
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
    "guide": [
     "vs-pulse-respirations-spo2|Worked case: cool feet and weak pedal pulses",
-    "vs-pulse-respirations-spo2|What changes breathing: predict the rate",
-    "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number"
+    "vs-pulse-respirations-spo2|Rhythm, quality, and equality: more than the number",
+    "vs-pulse-respirations-spo2|What changes breathing: predict the rate"
    ],
    "hl": [
     "A new absent pulse",
-    "Hard to wake or barely breathing",
-    "Report it if it is new.",
-    "Thready beats are weak and fade with light pressure, as in blood loss"
-   ]
+    "Report it if it is new",
+    "beats are weak and fade with light pressure",
+    "After an opioid, slow but easy to wake",
+    "the brain may lack oxygen"
+   ],
+   "hlChecked": true
   },
   {
    "id": "vs-pr-042",
@@ -1495,7 +1518,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "is breathlessness when lying flat",
+    "Respiratory arrest",
+    "Abnormally slow rate",
+    "Abnormally fast rate"
+   ]
   }
  ]
 }

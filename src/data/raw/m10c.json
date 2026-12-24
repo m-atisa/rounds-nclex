@@ -90,7 +90,13 @@
    "rationale": "For an internal organ, the classic signs show up as tenderness, guarding, and swelling of that organ. Each has a mechanism: permeability causes the edematous wall, and mediators plus pressure cause pain and loss of function. Fever, chills, a high WBC with bands, fatigue, and poor appetite are systemic because mediators have spread into the bloodstream. Sorting local from systemic findings tells the nurse whether the response is still contained.",
    "takeaway": "Local = cardinal signs at the organ (tenderness, guarding, edema); systemic = fever, WBC/bands, fatigue, anorexia.",
    "hintContent": "Connect the five cardinal signs and their causes to how they appear in an internal organ, and recall the list of systemic findings.",
-   "hintStrategy": "For each option ask: is this happening at the gallbladder itself, or is the whole body reacting?"
+   "hintStrategy": "For each option ask: is this happening at the gallbladder itself, or is the whole body reacting?",
+   "hlChecked": true,
+   "hl": [
+    "For an inside organ, local signs are tenderness, guarding",
+    "Swelling (edema)",
+    "Pain, tenderness, guarding over an organ"
+   ]
   },
   {
    "id": "m10c-003",

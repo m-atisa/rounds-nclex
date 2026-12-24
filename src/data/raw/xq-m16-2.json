@@ -245,7 +245,12 @@
     "Correct. Giving the UAP specific findings to report keeps assessment with the nurse while catching a possible clot early."
    ],
    "rationale": "Applying SCDs to a stable client whose legs the nurse has already assessed is a routine task that can be delegated, along with specific checks the UAP reports back. The UAP can confirm the two-finger fit, check that the tubing isn't kinked and the pump cycles, and report new complaints such as calf pain. Deciding whether compression is safe on a swollen leg is assessment and judgment, which remain with the RN. Teaching the purpose of the device is also an RN responsibility, and massaging calves is never appropriate because it could dislodge an unrecognized clot.",
-   "takeaway": "UAP may apply SCDs and report problems; assessing whether compression is safe and teaching stay with the RN."
+   "takeaway": "UAP may apply SCDs and report problems; assessing whether compression is safe and teaching stay with the RN.",
+   "hlChecked": true,
+   "hl": [
+    "after the RN checks the legs",
+    "should fit between sleeve and leg"
+   ]
   },
   {
    "id": "m16-x2-007",
@@ -589,7 +594,18 @@
     "Correct. These are signs of a possible venous clot that need prompt evaluation."
    ],
    "rationale": "Venous blood in the legs depends on moving muscles to return to the heart, so ankle pumps and frequent short walks prevent pooling, and adequate fluids keep the blood from becoming concentrated. The client also needs to know the warning signs — new swelling, warmth, or pain in one calf — so a clot is caught early. Rubbing a sore calf is tempting folk advice, but it could dislodge a clot. Folding down a stocking top creates a tight band that works like a tourniquet.",
-   "takeaway": "Clot prevention at home: move often, do ankle pumps, stay hydrated, report one-sided calf changes — never rub a sore calf."
+   "takeaway": "Clot prevention at home: move often, do ankle pumps, stay hydrated, report one-sided calf changes — never rub a sore calf.",
+   "hlChecked": true,
+   "hl": [
+    "Ankle pumps and leg exercises",
+    "Early walking as soon as allowed",
+    "Enough fluids (unless restricted)",
+    "Signs of a leg clot"
+   ],
+   "guide": [
+    "promotion-interventions|How do you keep blood moving in bed?",
+    "hemostasis|Why do clots form in the legs?"
+   ]
   },
   {
    "id": "m16-x2-017",
@@ -2123,7 +2139,14 @@
     "Correct. Resting supine produces the baseline needed for comparison."
    ],
    "rationale": "Orthostatic testing starts with a baseline: the client lies supine for about 5 minutes, then BP and pulse are measured. The client is then helped to stand while the nurse stays at the bedside, and readings are taken after 1 and 3 minutes; symptoms are documented with the numbers because they are part of the finding. Leaving a dizzy older adult standing alone is unsafe, even briefly. Taking the standing reading first is tempting for convenience, but without a supine baseline the drop cannot be measured.",
-   "takeaway": "Orthostatic VS: supine 5 minutes → baseline → stand with the nurse at the bedside → readings at 1 and 3 minutes → document symptoms."
+   "takeaway": "Orthostatic VS: supine 5 minutes → baseline → stand with the nurse at the bedside → readings at 1 and 3 minutes → document symptoms.",
+   "hlChecked": true,
+   "hl": [
+    "Have the client lie supine",
+    "Stay at the bedside the whole time",
+    "Measure BP and pulse after 1 and 3 minutes",
+    "Document the numbers and any symptoms"
+   ]
   },
   {
    "id": "m16-x2-057",
@@ -2227,7 +2250,13 @@
     "Correct. Recording all readings shows the provider the true pattern."
    ],
    "rationale": "Accurate home readings require the same technique used in the clinic. The client rests quietly for about 5 minutes with the back supported, feet flat, and legs uncrossed, with the arm supported so the cuff is at heart level, and records every reading so the provider sees the true pattern. Measuring right after exercise and talking during the reading both raise the BP falsely. Chatting to 'stay relaxed' is tempting because relaxation sounds helpful, but talking itself raises the reading.",
-   "takeaway": "Home BP: rest 5 minutes, back supported, feet flat, arm at heart level, silent, and record every reading."
+   "takeaway": "Home BP: rest 5 minutes, back supported, feet flat, arm at heart level, silent, and record every reading.",
+   "hlChecked": true,
+   "hl": [
+    "Client rests about 5 minutes",
+    "Put the correct-size cuff on the bare upper arm",
+    "write down every reading, high or low"
+   ]
   },
   {
    "id": "m16-x2-060",
@@ -2367,7 +2396,11 @@
    ],
    "rationale": "Identical readings for every client suggest haste or subconscious bias — recording the expected value instead of the real one. The first step is to gather data by observing the UAP measure a client's BP and comparing it with the charge nurse's own reading, which shows whether technique or documentation is the problem. Reporting to the nurse manager is the tempting step, but it escalates before the charge nurse has the facts. Group teaching and an incident report may follow, but neither checks the readings now.",
    "takeaway": "Identical 'perfect' readings suggest bias or haste; observe the technique and verify before acting further.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If readings are all identical"
+   ]
   },
   {
    "id": "m16-x2-064",
@@ -2403,9 +2436,11 @@
     "peripheral-assessment|What do you feel, tap, and hear?"
    ],
    "hl": [
-    "Feel the carotid pulses one side at a time.",
-    "Pressing both can cut blood flow to the brain and slow the heart."
-   ]
+    "one side at a time",
+    "Pressing both can cut blood flow",
+    "If both are pressed, release at once"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m16-x2-065",
@@ -3077,7 +3112,16 @@
     "Correct. JVD suggests increased pressure on the right side of the heart."
    ],
    "rationale": "The assessment begins while the nurse is talking with the client. Pausing to catch a breath between sentences shows dyspnea, bluish lips show cyanosis, swollen ankles show edema, and distended neck veins while sitting upright suggest fluid backing up from the right side of the heart. Together with fatigue, these point toward a perfusion problem that needs a full exam and reporting. An alert, oriented client with even skin color and pink nail beds shows normal mental status and perfusion. The alert client is tempting because mental status is listed among observations, but these findings are normal.",
-   "takeaway": "Observe during the history: dyspnea, cyanosis, edema, and JVD are perfusion cues; normal mental status and color are expected."
+   "takeaway": "Observe during the history: dyspnea, cyanosis, edema, and JVD are perfusion cues; normal mental status and color are expected.",
+   "hlChecked": true,
+   "hl": [
+    "Observe while you talk: dyspnea and edema, cyanosis",
+    "Bluish lips"
+   ],
+   "guide": [
+    "peripheral-assessment|What do you ask before you touch?",
+    "peripheral-assessment|What does a normal inspection look like?"
+   ]
   },
   {
    "id": "m16-x2-083",

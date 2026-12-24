@@ -44,7 +44,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Early signs of hypoxia, what few-word speech and accessory muscle use mean, and how bronchospasm plus consolidation affect SpO₂.",
-   "hintStrategy": "Compare each finding with the client's previous data and with what is expected for her known diagnoses; select only what is new or worsening."
+   "hintStrategy": "Compare each finding with the client's previous data and with what is expected for her known diagnoses; select only what is new or worsening.",
+   "hlChecked": true,
+   "guide": [
+    "asthma-copd-pneumonia|What happens in an asthma attack?"
+   ],
+   "hl": [
+    "Worsening: speaking only a few words",
+    "neck muscle use, retractions"
+   ]
   },
   {
    "id": "m15d-002",
@@ -112,7 +120,12 @@
    "focus": "Prioritization",
    "hintContent": "What happens to CO₂ when a client breathes fast, and what it means when that expected change reverses.",
    "hintStrategy": "Look for the trend that signals the client is losing the ability to breathe effectively; that threatens breathing (the B in ABC).",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "in a client breathing 30 times a minute",
+    "Early, fast breathing blows off CO₂"
+   ]
   },
   {
    "id": "m15d-004",
@@ -153,7 +166,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "hintContent": "The acute asthma action order, rescue versus controller drugs, oxygen targets, and what restlessness means in a hypoxemic client.",
-   "hintStrategy": "Choose actions that open the airway, raise oxygen to the target, and escalate; reject anything that could depress breathing or remove needed therapy."
+   "hintStrategy": "Choose actions that open the airway, raise oxygen to the target, and escalate; reject anything that could depress breathing or remove needed therapy.",
+   "hlChecked": true,
+   "hl": [
+    "Position the client upright",
+    "Apply oxygen and adjust it",
+    "Give the SABA",
+    "Escalate if the client is tiring",
+    "Never sedate"
+   ]
   },
   {
    "id": "m15d-005",
@@ -407,7 +428,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Interpreting an ABG with a high PaCO₂ and high HCO₃⁻, the oxygen target for CO₂ retainers, and drugs that depress breathing.",
-   "hintStrategy": "Interpret the ABG first, then choose actions that improve oxygenation and airflow without raising the CO₂ further."
+   "hintStrategy": "Interpret the ABG first, then choose actions that improve oxygenation and airflow without raising the CO₂ further.",
+   "hlChecked": true,
+   "hl": [
+    "adjusted to a prescribed target of",
+    "Care: albuterol and ipratropium",
+    "Trend his alertness and repeat ABGs"
+   ]
   },
   {
    "id": "m15d-009",
@@ -487,7 +514,19 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "How pain, shallow breathing, and thick secretions lead to atelectasis, and what atelectasis looks like on assessment.",
-   "hintStrategy": "Trace each finding back to the lungs; keep only findings that reflect airflow, secretions, or gas exchange."
+   "hintStrategy": "Trace each finding back to the lungs; keep only findings that reflect airflow, secretions, or gas exchange.",
+   "hlChecked": true,
+   "hl": [
+    "He has had only 240 mL to drink",
+    "Post-op atelectasis clues: low IS volumes",
+    "He has fine crackles in both bases",
+    "T 38.1 °C, RR 24",
+    "Dehydration makes mucus sticky"
+   ],
+   "guide": [
+    "airway-clearance|How do you spot poor airway clearance?",
+    "airway-clearance|Why is trapped mucus dangerous?"
+   ]
   },
   {
    "id": "m15d-011",
@@ -595,7 +634,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "What makes secretions thick, what thins and mobilizes them, and why retained secretions worsen pneumonia.",
-   "hintStrategy": "Ask of each option: does it thin, move, or trap the mucus?"
+   "hintStrategy": "Ask of each option: does it thin, move, or trap the mucus?",
+   "hlChecked": true,
+   "hl": [
+    "Encourage about 2–3 L a day",
+    "when prescribed, also helps",
+    "Fluids, humidity, walking, and coughing move it"
+   ],
+   "guide": [
+    "airway-clearance|Which breathing and coughing skills do you teach?",
+    "airway-clearance|Common traps"
+   ]
   },
   {
    "id": "m15d-015",
@@ -761,7 +810,13 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "hintContent": "Peak flow zones and the difference between rescue and controller medications.",
-   "hintStrategy": "Calculate the percent of personal best, then ask of each drug, \"Does it open the airway within minutes?\""
+   "hintStrategy": "Calculate the percent of personal best, then ask of each drug, \"Does it open the airway within minutes?\"",
+   "hlChecked": true,
+   "hl": [
+    "It is the rescue drug as an inhaler or a nebulizer",
+    "Albuterol MDI",
+    "Albuterol nebulizer solution"
+   ]
   },
   {
    "id": "m15d-027",
@@ -863,7 +918,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Negative pleural pressure and what could let air back into the pleural space during removal.",
-   "hintStrategy": "Choose actions that control pain, prevent air entry, and detect a recurrent pneumothorax."
+   "hintStrategy": "Choose actions that control pain, prevent air entry, and detect a recurrent pneumothorax.",
+   "hlChecked": true,
+   "hl": [
+    "Give the prescribed pain medicine about 30 minutes before",
+    "Have an airtight petrolatum gauze",
+    "Teach the client to take a deep breath and hold it",
+    "Watch for shortness of breath, falling SpO₂"
+   ]
   },
   {
    "id": "m15d-034",
@@ -938,7 +1000,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "Why older adults and clients with dysphagia aspirate, and how aspiration leads to pneumonia.",
-   "hintStrategy": "Ask whether each action protects the airway during and after eating or lowers the bacterial load that could be aspirated."
+   "hintStrategy": "Ask whether each action protects the airway during and after eating or lowers the bacterial load that could be aspirated.",
+   "hlChecked": true,
+   "hl": [
+    "swallow screen before anything by mouth",
+    "head of bed at 30° or higher",
+    "Sit upright with the chin tucked"
+   ]
   },
   {
    "id": "m15d-038",
@@ -1265,7 +1333,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "hintContent": "How infections trigger COPD exacerbations and which vaccines and habits prevent them.",
-   "hintStrategy": "Keep statements that reduce infection risk and are accurate about how vaccines work."
+   "hintStrategy": "Keep statements that reduce infection risk and are accurate about how vaccines work.",
+   "hlChecked": true,
+   "hl": [
+    "Influenza vaccine every year",
+    "Pneumococcal vaccine: ask the provider",
+    "Household members need yearly flu shots",
+    "Avoid close contact with sick people"
+   ],
+   "guide": [
+    "health-promotion-smoking|Why do vaccines matter so much?",
+    "health-promotion-smoking|What harms healthy lungs?"
+   ]
   },
   {
    "id": "m15d-047",

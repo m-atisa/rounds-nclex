@@ -1,0 +1,148 @@
+[
+ {
+  "id": "m36-pc-015",
+  "set": {
+   "guide": [
+    "prioritizing-care|Weighing ethics, safety, and resources",
+    "prioritizing-care|Seven pitfalls of prioritization"
+   ],
+   "hl": [
+    "What should differ is the urgency of their needs",
+    "Reassess on a schedule"
+   ]
+  },
+  "why": "The urgency rule was not highlighted"
+ },
+ {
+  "id": "m36-pc-017",
+  "set": {
+   "guide": [
+    "prioritizing-care|Weighing ethics, safety, and resources",
+    "prioritizing-care|Start of shift: assess before you rank",
+    "prioritizing-care|Seven pitfalls of prioritization"
+   ],
+   "hl": [
+    "group tasks can help",
+    "Always make the nurse manager aware",
+    "Make a quick safety round of every client",
+    "Delegate within scope; the RN stays accountable"
+   ]
+  },
+  "why": "Grouping care was not highlighted"
+ },
+ {
+  "id": "m36-pc-019",
+  "set": {
+   "hl": [
+    "Aim for a win-win",
+    "do not assume based on a client’s background",
+    "Share your schedule so clients can plan"
+   ]
+  },
+  "why": "Ask-first and win-win lines were not highlighted"
+ },
+ {
+  "id": "m36-pc-024",
+  "set": {
+   "hl": [
+    "Giving tasks to LPNs and UAP saves time",
+    "The task must be within the worker’s scope",
+    "You must check the task when it is done"
+   ]
+  },
+  "why": "Time-saving line was not highlighted"
+ },
+ {
+  "id": "m36-pc-028",
+  "set": {
+   "hl": [
+    "Do your own quick round first",
+    "Verify report findings yourself",
+    "Delegate within scope; the RN stays accountable"
+   ]
+  },
+  "why": "Rows on report-only planning were not highlighted"
+ },
+ {
+  "lesson": "m36/prioritizing-care",
+  "find": "Reassess on a schedule and after every intervention",
+  "replace": "Reassess on a schedule, after every intervention (about 15 to 30 minutes after an IV opioid), and at once if a change is reported",
+  "why": "Guide did not give the reassessment timing"
+ },
+ {
+  "id": "m36-pc-030",
+  "set": {
+   "guide": [
+    "prioritizing-care|Seven pitfalls of prioritization",
+    "prioritizing-care|Change, pop-ups, self-care, and delegation"
+   ],
+   "hl": [
+    "about 15 to 30 minutes after an IV opioid",
+    "The sooner you catch a change"
+   ]
+  },
+  "why": "Points to the timing line"
+ },
+ {
+  "id": "m36-pc-039",
+  "set": {
+   "guide": [
+    "prioritizing-care|Change, pop-ups, self-care, and delegation",
+    "prioritizing-care|Must do, should do, nice to do",
+    "prioritizing-care|Seven pitfalls of prioritization"
+   ],
+   "hl": [
+    "The sooner you catch a change",
+    "You must check the task when it is done",
+    "Short breaks are a priority, not a reward",
+    "give real deadlines such as time-critical medicines",
+    "Reassess on a schedule"
+   ]
+  },
+  "why": "Each sign of a good shift now has a line"
+ },
+ {
+  "lesson": "m36/prioritizing-care",
+  "find": "A nonacute client can become critical in an hour.",
+  "replace": "A nonacute client can become critical in an hour. A glucose of 200 mg/dL can wait without symptoms. With new thirst, vomiting, drowsiness, or deep, fast breathing, reassess now.",
+  "why": "Guide did not show how symptoms raise the urgency of a high glucose"
+ },
+ {
+  "id": "m36-pc-040",
+  "set": {
+   "hl": [
+    "It rises when the client’s condition changes",
+    "A nonacute client can become critical in an hour",
+    "With new thirst, vomiting, drowsiness"
+   ]
+  },
+  "why": "Points to the glucose example"
+ },
+ {
+  "id": "nur111-final-034",
+  "set": {
+   "hl": [
+    "Make a quick safety round of every client",
+    "List routine tasks with time limits",
+    "Learn how many staff you have",
+    "Check that key supplies and equipment"
+   ]
+  },
+  "why": "Timed tasks and staffing steps were not highlighted"
+ },
+ {
+  "lesson": "m36/prioritizing-care",
+  "find": "Medium-high urgency; could become life threatening if delayed",
+  "replace": "Medium-high urgency; a physical or psychological problem, such as suicidal statements, that could become life threatening if delayed",
+  "why": "Guide did not say psychological crises count as critical"
+ },
+ {
+  "id": "nur111-final-069",
+  "set": {
+   "hl": [
+    "such as suicidal statements, that could become life threatening"
+   ]
+  },
+  "why": "Points to the extended row"
+ }
+]

@@ -1,0 +1,143 @@
+[
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "Assess before you give a PRN and reassess after.",
+  "replace": "Assess before you give a PRN and reassess after. If pain returns before the next dose is allowed, use non-drug comfort and call the prescriber.",
+  "why": "Guide did not say what to do when a PRN is not yet due"
+ },
+ {
+  "id": "m51-ma-004",
+  "set": {
+   "guide": [
+    "med-safety-admin|Order types and unclear orders",
+    "med-safety-admin|Timing, crushing, PRN follow-up, and refusals"
+   ],
+   "hl": [
+    "within the ordered limits",
+    "If pain returns before the next dose is allowed"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "Verify it against the original order, especially for new or changed orders.",
+  "replace": "Verify it against the original order, especially for new or changed orders. If they differ, hold the drug and get the MAR corrected.",
+  "why": "Guide did not say what to do when the MAR and order differ"
+ },
+ {
+  "id": "m51-ma-005",
+  "set": {
+   "guide": [
+    "med-safety-admin|Before you give: focus, policy, and the MAR",
+    "med-safety-admin|Order types and unclear orders"
+   ],
+   "hl": [
+    "Verify it against the original order",
+    "If they differ, hold the drug",
+    "may list a set number of days"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "id": "m51-ma-015",
+  "set": {
+   "hl": [
+    "Insulin, most anticoagulants, and opioids are high-alert",
+    "IV magnesium sulfate, chemotherapy",
+    "two clinicians check the order, drug, dose"
+   ]
+  },
+  "why": "Chemotherapy line was not highlighted"
+ },
+ {
+  "id": "m51-ma-022",
+  "set": {
+   "hl": [
+    "hydrOXYzine and hydrALAZINE",
+    "keep look-alikes apart",
+    "on the order help catch a mix-up"
+   ]
+  },
+  "why": "Storage and reason lines were not highlighted"
+ },
+ {
+  "id": "m51-ma-024",
+  "set": {
+   "hl": [
+    "right away: vital signs and signs of harm",
+    "the prescriber and the charge nurse",
+    "such as an antidote",
+    "the provider often leads disclosure",
+    "for risk management"
+   ]
+  },
+  "why": "Assess and monitor steps were not highlighted"
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "too, even when no harm occurred.",
+  "replace": "too, even when no harm occurred. Remove the hazard, such as a vial in the wrong bin, and tell pharmacy.",
+  "why": "Guide did not say to remove the hazard"
+ },
+ {
+  "id": "m51-ma-026",
+  "set": {
+   "hl": [
+    "too, even when no harm occurred",
+    "Remove the hazard, such as a vial"
+   ]
+  },
+  "why": "Points to the added line"
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "Never stop a drug without the prescriber.",
+  "replace": "Never stop a drug without the prescriber. Keep a current list and bring it to every visit. Ask the pharmacist before adding any OTC drug.",
+  "why": "Teaching list left out the medicine list and asking before OTC drugs"
+ },
+ {
+  "id": "m51-ma-032",
+  "set": {
+   "hl": [
+    "Keep a current list and bring it",
+    "Ask the pharmacist before adding any OTC drug",
+    "Never stop a drug without the prescriber"
+   ]
+  },
+  "why": "Points to the added lines"
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "Count pills in home bottles.",
+  "replace": "Lock up prescription drugs and count pills in home bottles.",
+  "why": "Row did not say to lock drugs up"
+ },
+ {
+  "id": "m51-ma-033",
+  "set": {
+   "hl": [
+    "Lock up prescription drugs and count pills"
+   ]
+  },
+  "why": "Points to the extended row"
+ },
+ {
+  "lesson": "m51/med-safety-admin",
+  "find": "check orthostatic blood pressure and help with walking.",
+  "replace": "check orthostatic blood pressure and help with walking. After a fall, review the MAR for these drugs and ask about safer ones.",
+  "why": "Guide did not say to review the MAR after a fall"
+ },
+ {
+  "id": "m51-ma-035",
+  "set": {
+   "hl": [
+    "list drugs often unsafe in older adults",
+    "check orthostatic blood pressure and help with walking",
+    "After a fall, review the MAR"
+   ]
+  },
+  "why": "Points to the added line"
+ }
+]

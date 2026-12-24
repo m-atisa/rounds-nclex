@@ -127,7 +127,13 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Physiologic needs come first",
+    "These include oxygen, fluids, nutrition, temperature, elimination, and pain",
+    "Then come love and belonging"
+   ]
   },
   {
    "id": "m36-dm-005",
@@ -781,7 +787,11 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "new confusion may be the first sign of infection"
+   ]
   },
   {
    "id": "m36-dm-024",
@@ -1207,7 +1217,11 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Potential can win"
+   ]
   },
   {
    "id": "m36-dm-036",
@@ -1273,7 +1287,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "decision-making|Common traps on priority questions"
+   ],
+   "hl": [
+    "A stable baseline is not urgent",
+    "UAP cannot assess, teach, or evaluate",
+    "CAB is for cardiac arrest"
+   ]
   },
   {
    "id": "m36-dm-038",
@@ -1454,7 +1477,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "difficulty": 1,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Is anyone in immediate danger?",
+    "Which change is new, unexpected, or worsening?",
+    "Which client is unstable or just back from a procedure?",
+    "Which tasks are time-critical"
+   ]
   }
  ]
 }

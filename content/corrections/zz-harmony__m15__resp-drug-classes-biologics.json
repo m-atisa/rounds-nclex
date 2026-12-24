@@ -1,0 +1,113 @@
+[
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "such as diphenhydramine.",
+  "replace": "such as diphenhydramine, oxybutynin, or ipratropium.",
+  "why": "LAMA screening item keys these drugs"
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "8 puffs for ages 4 to 11.",
+  "replace": "8 puffs for ages 4 to 11. Going over it means a flare: assess breathing now and arrange same-day care.",
+  "why": "Item keys the action when the limit is passed"
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "One inhaler for both; respect the daily puff limit",
+  "replace": "One inhaler for both. Take daily puffs even when well. Respect the daily limit and report rising use",
+  "why": "SMART teaching item keys these points"
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "too weak or breathless to pull in a fast breath.",
+  "replace": "too weak or breathless to pull in a fast breath, a young child, or a client too confused to follow the steps.",
+  "why": "DPI item keys age and dementia"
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "Wheezing right after a dose means stop the drug, use the rescue inhaler, and report.",
+  "replace": "Wheezing right after a dose means stop the drug, use the rescue inhaler, and report. Lip swelling or a rash after a dose is an allergic reaction. Report it now.",
+  "why": "Item keys hypersensitivity"
+ },
+ {
+  "lesson": "m15/resp-drug-classes-biologics",
+  "find": "Eye redness (conjunctivitis); eosinophil rise",
+  "replace": "Eye redness (conjunctivitis), so report new eye symptoms; eosinophil rise",
+  "why": "Item keys reporting"
+ },
+ {
+  "id": "m15-rdc-002",
+  "set": {
+   "hl": [
+    "screen for BPH and glaucoma",
+    "Risk also rises when the client takes other anticholinergic drugs",
+    "ask about glaucoma, prostate or bladder problems"
+   ]
+  },
+  "why": "Other anticholinergic drugs line"
+ },
+ {
+  "id": "m15-rdc-008",
+  "set": {
+   "hl": [
+    "Levalbuterol is the active half",
+    "All of them can speed the heart, cause tremor"
+   ]
+  },
+  "why": "Show the shared side effects"
+ },
+ {
+  "id": "m15-rdc-010",
+  "set": {
+   "hl": [
+    "Always use your lab’s range",
+    "toxicity can happen inside the old range",
+    "First signs of toxicity"
+   ]
+  },
+  "why": "Show the symptom line"
+ },
+ {
+  "id": "m15-rdc-014",
+  "set": {
+   "hl": [
+    "The daily limit is 12 puffs",
+    "Take daily puffs even when well"
+   ]
+  },
+  "why": "New SMART teaching points"
+ },
+ {
+  "id": "m15-rdc-034",
+  "set": {
+   "hl": [
+    "Going over it means a flare",
+    "The daily limit is 12 puffs"
+   ]
+  },
+  "why": "New action line"
+ },
+ {
+  "id": "m15-rdc-024",
+  "set": {
+   "hl": [
+    "A DPI is a poor choice",
+    "Fast, deep, forceful breath"
+   ]
+  },
+  "why": "Line now covers age and confusion"
+ },
+ {
+  "id": "m15-rdc-026",
+  "set": {
+   "hl": [
+    "Urinary retention: trouble starting",
+    "Narrow-angle glaucoma: eye pain",
+    "Wheezing right after a dose",
+    "Lip swelling or a rash",
+    "Risk also rises when the client takes other anticholinergic drugs"
+   ]
+  },
+  "why": "One line per answer"
+ }
+]

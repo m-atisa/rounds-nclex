@@ -1,0 +1,10 @@
+[
+ {"lesson":"m27/end-of-life-care","find":"so start a scheduled laxative with the opioid.","replace":"so start a scheduled laxative with the opioid and track bowel movements daily.","why":"Daily bowel tracking is an answer but was not stated"},
+ {"lesson":"m27/end-of-life-care","find":"Believe the client’s report, and use a nonverbal scale","replace":"Believe the client’s report, recheck pain with a scale after each dose, and use a nonverbal scale","why":"Rechecking relief with a scale is an answer but was not stated"},
+ {"id":"m27-eol-002","set":{"hl":["Hypotension is common as the body nears death","Cool, mottled (blotchy purple) hands, feet, and knees","Irregular breaths with pauses","Noisy, gurgling breathing"]},"why":"Falling blood pressure line was not highlighted"},
+ {"id":"m27-eol-008","set":{"hl":["recheck pain with a scale after each dose","track bowel movements daily","Watch sedation after each dose change"]},"why":"Points to the added lines"},
+ {"id":"m27-eol-019","set":{"hl":["It means no CPR","Pain relief, oxygen, and nursing care all continue","Stopping pain medicine or antibiotics","It allows a natural death without chest compressions"],"guide":["end-of-life-care|Advance directives, DNR orders, and CPR","end-of-life-care|Common traps: look-alikes to tell apart"]},"why":"Pain relief line was not highlighted"},
+ {"id":"m27-eol-026","set":{"hl":["In euthanasia, the provider does","Giving a lethal dose of medication"]},"why":"Who performs the final act was not highlighted"},
+ {"id":"m27-eol-042","set":{"hl":["Ask what the client finds soothing","Examples are massage, music, guided imagery"]},"why":"Asking about preferences was not highlighted"},
+ {"id":"nur111-final-180","set":{"hl":["Cool, mottled (blotchy purple) hands, feet, and knees","Irregular breaths with pauses","Noisy, gurgling breathing","More sleep, confusion, or restlessness"]},"why":"Circulation row was not highlighted"}
+]

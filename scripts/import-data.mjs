@@ -39,6 +39,8 @@ for (const { f, data } of readJsonDir('content/corrections'))
     if (c.id) {
       const q = qById.get(c.id);
       const fq = finalById.get(c.id);
+      // Highlights a reviewer checked against every correct answer: the site doesn't add parts of its own.
+      if (f.startsWith('zz-harmony__') && c.set?.hl && (q ?? fq)) (q ?? fq).hlChecked = true;
       if (q) e.push(...applyQuestion(q, c));
       else if (fq) e.push(...applyQuestion(fq, c, true));
       else e.push(`no question ${c.id}`);

@@ -361,7 +361,7 @@
        [
         "Epinephrine",
         "Faster, stronger heart (beta); tighter vessels (alpha); opens airways",
-        "Cardiac arrest; anaphylaxis (IM); added pressor in shock"
+        "Cardiac arrest; anaphylaxis (first dose IM, mid-outer thigh); added pressor in shock"
        ],
        [
         "Dopamine",
@@ -382,7 +382,7 @@
      "heading": "Antidysrhythmics: amiodarone and rate control",
      "keyIdea": "Amiodarone treats many dysrhythmias but can slow the heart, prolong the QT, and harm lungs, thyroid, liver, and eyes, so baseline and follow-up tests matter.",
      "source": "Unit 4 cardiovascular medications study sheet (antidysrhythmic drugs row); Module 16 slides 12–13; FDA amiodarone label",
-     "body": "<p>Dysrhythmias start when the conduction system misfires. Sodium, potassium, and calcium moving across cell membranes create each impulse, so electrolytes matter. A cell <b>depolarizes</b> to contract and <b>repolarizes</b> to reset. During the <b>refractory period</b>, the cell resists a new impulse. In the <b>supernormal period</b>, even a mild stimulus can fire it, and many dysrhythmias start there. Antidysrhythmics change this timing. Most slow conduction or lengthen the refractory period.</p><p><b>Amiodarone</b> treats atrial fibrillation and life-threatening ventricular dysrhythmias. Get a <b>baseline ECG</b>, chest x-ray, lung function, and thyroid and liver tests before long-term use. It raises digoxin and warfarin levels, so expect lower doses and closer checks. Avoid grapefruit juice. Effects can last weeks to months after it stops, because the drug is stored in fat.</p><p><b>Propranolol</b>, a beta blocker, and <b>diltiazem</b>, a calcium channel blocker, slow the rate in atrial fibrillation. Check apical pulse and BP before each dose. Hold and report a systolic BP below about 90, or the ordered limit. Their full care is in the Blood Pressure Drugs lesson.</p>",
+     "body": "<p>Dysrhythmias start when the conduction system misfires. Sodium, potassium, and calcium moving across cell membranes create each impulse, so electrolytes matter. A cell <b>depolarizes</b> to contract and <b>repolarizes</b> to reset. During the <b>refractory period</b>, the cell resists a new impulse. In the <b>supernormal period</b>, even a mild stimulus can fire it, and many dysrhythmias start there. Antidysrhythmics change this timing. Most slow conduction or lengthen the refractory period.</p><p><b>Amiodarone</b> treats atrial fibrillation and life-threatening ventricular dysrhythmias. Get a <b>baseline ECG</b>, chest x-ray, lung function tests, eye exam, and thyroid and liver tests before long-term use. It raises digoxin and warfarin levels, so expect lower doses and closer checks. Avoid grapefruit juice. Effects can last weeks to months after it stops, because the drug is stored in fat.</p><p><b>Propranolol</b>, a beta blocker, and <b>diltiazem</b>, a calcium channel blocker, slow the rate in atrial fibrillation. Check apical pulse and BP before each dose. Hold and report a systolic BP below about 90, or the ordered limit. Their full care is in the Blood Pressure Drugs lesson.</p>",
      "table": {
       "headers": [
        "Watch for",

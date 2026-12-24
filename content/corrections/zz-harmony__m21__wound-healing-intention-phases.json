@@ -1,0 +1,79 @@
+[
+ {
+  "lesson": "m21/wound-healing-intention-phases",
+  "find": "Keep it moist and handle it gently.",
+  "replace": "Keep it moist and handle it gently. If it oozes a little, press gently, finish the change, and chart it.",
+  "why": "Item keys this action"
+ },
+ {
+  "id": "m21-x5-044",
+  "set": {
+   "hl": [
+    "It fills in from the bottom and sides",
+    "The edges cannot be brought together",
+    "A pressure injury is the classic example",
+    "Leaving it open lets it fill in from the bottom"
+   ]
+  },
+  "why": "Show the fill-in rule"
+ },
+ {
+  "id": "m21f-011",
+  "set": {
+   "hl": [
+    "Wound bigger or deeper",
+    "Thick, cloudy, colored",
+    "A wound going backward needs follow-up"
+   ]
+  },
+  "why": "Slough and size row was not highlighted"
+ },
+ {
+  "id": "m21f-014",
+  "set": {
+   "hl": [
+    "No ridge by about POD 9",
+    "Collagen is not building well",
+    "so she is at risk for dehiscence"
+   ]
+  },
+  "why": "Highlights lacked the risk"
+ },
+ {
+  "id": "m21-x5-030",
+  "set": {
+   "hl": [
+    "It bleeds easily when touched",
+    "If it oozes a little"
+   ]
+  },
+  "why": "Action now taught"
+ },
+ {
+  "id": "m21-x5-046",
+  "set": {
+   "hl": [
+    "New confusion or agitation",
+    "A small temperature rise above",
+    "Loss of appetite",
+    "Refusing therapy",
+    "Lift fragile skin with a draw sheet"
+   ]
+  },
+  "why": "Appetite and therapy lines were not highlighted"
+ },
+ {
+  "id": "m21-x5-048",
+  "set": {
+   "hl": [
+    "Mild redness, swelling, warmth on POD 1",
+    "Firm healing ridge by about",
+    "Beefy red, moist granulation that bleeds a little"
+   ],
+   "guide": [
+    "wound-healing-intention-phases|Is this wound on track?"
+   ]
+  },
+  "why": "Timeline table holds all three"
+ }
+]

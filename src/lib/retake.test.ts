@@ -79,14 +79,14 @@ describe('pickRetake', () => {
     expect(new Set(out.map((q) => q.id)).size).toBe(6);
   });
 
-  it('prefers questions missed before, then unseen, over mastered ones', () => {
+  it('prefers unseen questions, then ones missed before, over mastered ones', () => {
     const history: Record<string, HistoryStatus> = { a2: 'mastered', a3: 'mastered', a4: 'fragile', a5: 'missed' };
     const records = [rec(Q.a1, 'missed')];
     for (let i = 0; i < 20; i++) {
       const out = pickRetake({ records, bank, size: 3, status: (id) => history[id] ?? 'new' });
       expect(out.map((q) => q.id).sort()).toEqual(['a4', 'a5', 'a6']);
-      expect(out[0].id).toBe('a5');
-      expect(out[1].id).toBe('a6');
+      expect(out[0].id).toBe('a6');
+      expect(out[1].id).toBe('a5');
     }
   });
 

@@ -392,7 +392,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Public policy is law or regulation written by government",
+    "Nurse practice act; board of nursing rules; Medicare law"
+   ]
   },
   {
    "id": "m47-pro-004",
@@ -553,7 +558,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Every regulation must point back to the law that allows it",
+    "Regulations have the force of law but cannot go beyond the law"
+   ]
   },
   {
    "id": "m47-pro-009",
@@ -685,7 +695,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Contact legislators with data and a client story without identifiers",
+    "Testify at hearings",
+    "Comment on proposed regulations",
+    "Join an association that lobbies"
+   ]
   },
   {
    "id": "m47-pro-013",
@@ -755,7 +772,18 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "The executive branch carries them out",
+    "the CDC writes rules to control communicable disease",
+    "A state board of nursing enforces the nurse practice act",
+    "Boards and health departments are executive"
+   ],
+   "guide": [
+    "policy-process|Law, regulation, policy: which rule wins?",
+    "policy-process|How the NCLEX tests this"
+   ]
   },
   {
    "id": "m47-pro-015",
@@ -1254,7 +1282,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Disease control and prevention",
+    "Runs Medicare, Medicaid, CHIP",
+    "Safety of drugs, devices, food"
+   ]
   },
   {
    "id": "m47-pro-030",
@@ -1364,7 +1398,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Help write and revise evidence-based policies",
+    "such as mock surveys and audits",
+    "Talk with surveyors at the point of care"
+   ]
   },
   {
    "id": "m47-pro-033",
@@ -1880,7 +1920,17 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "healthcare-financing|How do people get private coverage?",
+    "healthcare-financing|Worked case: Mrs. Greene goes home"
+   ],
+   "hl": [
+    "Ask what coverage the client has",
+    "refer to case management or social work today",
+    "ask the prescriber about a lower-cost option"
+   ]
   },
   {
    "id": "m47-pro-047",

@@ -1,0 +1,25 @@
+[
+ {
+  "id": "m9-ped1-005",
+  "set": {
+   "hl": [
+    "Infant under 6 months",
+    "Pregnant person",
+    "Person with a severely weak immune system"
+   ]
+  },
+  "why": "Weak immune system row was not highlighted"
+ },
+ {
+  "id": "m9-ped1-010",
+  "set": {
+   "hl": [
+    "keep the child home for 7 days after the rash appears",
+    "Notify the school",
+    "Keep the child away from anyone pregnant",
+    "nonaspirin pain and fever medicine, fluids, foods"
+   ]
+  },
+  "why": "School and fever medicine lines were not highlighted"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "lesson": "m5/urinary-incontinence-types",
+  "find": "Overflow is really retention in disguise.",
+  "replace": "Overflow is really retention in disguise. Little urine plus belly fullness or restlessness can be acute retention, an emergency, so check this client first.",
+  "why": "Item keys this priority"
+ },
+ {
+  "id": "m5x-001",
+  "set": {
+   "hl": [
+    "Diuretics make more urine",
+    "Extra belly weight presses",
+    "High glucose pulls extra water",
+    "A rectum full of hard stool"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m5x-005",
+  "set": {
+   "hl": [
+    "when staff walk her to the toilet every 2 hours",
+    "a raised toilet seat, grab bars",
+    "functional incontinence means the response"
+   ]
+  },
+  "why": "Scheduled toileting was not highlighted"
+ },
+ {
+  "id": "m5x-007",
+  "set": {
+   "hl": [
+    "can be acute retention, an emergency",
+    "The bladder overfills and urine dribbles out"
+   ]
+  },
+  "why": "Priority now taught"
+ },
+ {
+  "id": "m5x-008",
+  "set": {
+   "hl": [
+    "Reach a healthy weight, exercise, and stop smoking",
+    "spaced throughout the day",
+    "Limit fluids at night",
+    "Avoid bladder irritants"
+   ]
+  },
+  "why": "All three answers had no highlight"
+ },
+ {
+  "id": "m5-x2-069",
+  "set": {
+   "hl": [
+    "the usual fix is a morning dose",
+    "Sedatives dull the feeling of a full bladder"
+   ]
+  },
+  "why": "Morning-dose tip was not highlighted"
+ },
+ {
+  "id": "m5-x2-079",
+  "set": {
+   "hl": [
+    "expect a bladder scan and catheterization",
+    "Stagnant urine grows bacteria",
+    "The bladder overfills and urine dribbles out"
+   ]
+  },
+  "why": "Bladder scan was not highlighted"
+ }
+]

@@ -100,7 +100,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Mark moved?",
+    "A pH of 5 or lower suggests the stomach",
+    "New coughing, trouble breathing, or vomiting are warning signs"
+   ]
   },
   {
    "id": "m5-et-004",
@@ -811,7 +817,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Any aide can keep the head of the bed up",
+    "The nurse keeps the assessment of tolerance"
+   ]
   },
   {
    "id": "m5-et-025",
@@ -953,7 +964,19 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "guide": [
+    "enteral-tube-feeding|Bolus, intermittent, or continuous feeding",
+    "enteral-tube-feeding|Flushes, free water, and intake and output",
+    "enteral-tube-feeding|Head of bed and tolerance checks"
+   ],
+   "hl": [
+    "check the external mark first",
+    "let gravity do the work",
+    "30 mL of water before and after each feeding",
+    "Keep it up for 30–60 minutes after a bolus"
+   ]
   },
   {
    "id": "m5-et-029",
@@ -1056,7 +1079,20 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "guide": [
+    "enteral-tube-feeding|Head of bed and tolerance checks",
+    "enteral-tube-feeding|Checking placement: X-ray first, then every use",
+    "enteral-tube-feeding|Aspiration and tube displacement"
+   ],
+   "hl": [
+    "Raise the head of the bed to 30–45 degrees during",
+    "pause the pump first",
+    "Frequent oral care also lowers pneumonia risk",
+    "about every 4 hours during continuous feeds",
+    "Aspiration can be silent, so watch the numbers"
+   ]
   },
   {
    "id": "m5-et-032",
@@ -1156,7 +1192,18 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "guide": [
+    "enteral-tube-feeding|Bolus, intermittent, or continuous feeding",
+    "enteral-tube-feeding|Tube types: which tube, where, and how long"
+   ],
+   "hl": [
+    "Bolus syringe feeds go only into the stomach",
+    "Pump or gravity bag over a set time",
+    "Pump at a steady hourly rate",
+    "One tube with a gastric port"
+   ]
   },
   {
    "id": "m5-et-035",
@@ -1319,7 +1366,11 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "When the water is enough, sodium returns to normal"
+   ]
   },
   {
    "id": "m5-et-040",

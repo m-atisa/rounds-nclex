@@ -1,0 +1,46 @@
+[
+ {
+  "lesson": "m5/urinary-assessment-diagnostics",
+  "find": "Measure right after voiding, by bladder scan or straight catheter.",
+  "replace": "Measure right after voiding, by bladder scan or straight catheter. Record the voided amount too.",
+  "why": "Item keys recording both volumes"
+ },
+ {
+  "id": "m5q-012",
+  "set": {
+   "hl": [
+    "Up in kidney disease. Also up with dehydration",
+    "The more specific kidney marker",
+    "Up with dehydration (concentrated urine)"
+   ]
+  },
+  "why": "BUN row was not highlighted"
+ },
+ {
+  "id": "m5q-015",
+  "set": {
+   "hl": [
+    "a rounded swelling above the pubic bone",
+    "redness, rash, skin breakdown from urine",
+    "redness, discharge, or swelling",
+    "How often do you void by day",
+    "fluids (including caffeine and alcohol), medicines"
+   ],
+   "guide": [
+    "urinary-assessment-diagnostics|What do you check in the exam?",
+    "urinary-assessment-diagnostics|How do you start a urinary assessment?"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m5-x1-036",
+  "set": {
+   "hl": [
+    "Record the voided amount too",
+    "Painless and noninvasive"
+   ]
+  },
+  "why": "Voided amount now taught"
+ }
+]

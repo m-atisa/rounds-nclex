@@ -1,0 +1,8 @@
+[
+ {"lesson":"m3/comfort-foundations","find":"Inspect skin daily and teach safety","replace":"Inspect skin daily, test bath water, and watch for a limp or swelling. Check for fever if the client seems unwell","why":"Specific safety checks were not stated"},
+ {"id":"m3-cf-005","set":{"hl":["guarding a body part, a rigid posture","grimacing, frowning, a clenched jaw","refusing to move or eat","Expect a faster heart rate and breathing"]},"why":"Guarding, refusing to move and heart rate were not highlighted"},
+ {"id":"m3-cf-009","set":{"hl":["Inspect skin daily, test bath water","Injuries, burns, and infections go unnoticed"]},"why":"A row about a different disorder was highlighted"},
+ {"id":"m3-cf-012","set":{"hl":["Try self-report","Behavior clues include grimacing, moaning, guarding","Ask family which behaviors mean pain"],"guide":["comfort-alterations|When the client cannot self-report","comfort-foundations|Concepts linked to comfort"]},"why":"The family line was not opened"},
+ {"id":"m3-cf-027","set":{"hl":["Use it first for a new injury","Raise the injured part too","New sprain or swelling"]},"why":"Points to cold first and elevation"},
+ {"id":"m3-cf-042","set":{"hl":["When needs compete, start at the base","Physical pain belongs here too","Plan for higher needs once lower ones are met"]},"why":"Priority lines were not highlighted"}
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "lesson": "m23/cognition-assessment",
+  "find": "Attention and executive function",
+  "replace": "Attention and executive function, such as planning and stopping unsafe actions",
+  "why": "Says what executive function does for safety."
+ },
+ {
+  "id": "m23-u6-005",
+  "set": {
+   "hl": [
+    "Daughter reports client normally makes meals",
+    "Spoke clearly at 0900",
+    "Have any medicines been started, stopped, or changed",
+    "Hearing aids at home"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m23-x1-016",
+  "set": {
+   "hl": [
+    "planning and stopping unsafe actions"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m23-x1-018",
+  "set": {
+   "hl": [
+    "Test understanding apart from speech",
+    "may still follow directions and point to a picture board",
+    "Cannot name a cup but points to it when asked"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m23-x1-019",
+  "set": {
+   "hl": [
+    "Cut down noise and distractions",
+    "Give one task at a time and allow time",
+    "Make sure glasses and hearing aids are on",
+    "Can the client recall your teaching after a short break"
+   ],
+   "guide": [
+    "cognition-assessment|How do you support strengths?",
+    "cognition-assessment|How does memory work?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m23-x1-021",
+  "set": {
+   "hl": [
+    "Assess airway, breathing, and circulation",
+    "Check vital signs, oxygen level, and a focused neuro exam"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m23-x1-024",
+  "set": {
+   "hl": [
+    "A screening score flags a concern",
+    "A normal score does not prove the client can drive",
+    "Hearing aids or glasses missing",
+    "Pain, fatigue, or medication effects"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

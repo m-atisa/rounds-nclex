@@ -132,7 +132,7 @@
      "heading": "Which replies are therapeutic?",
      "keyIdea": "Therapeutic replies invite the client to share meaning. Pick the technique that fits your purpose right now.",
      "source": "Added for the NCLEX — not in course materials (Communication slide 14 names therapeutic techniques but does not list them)",
-     "body": "<p>Your slides point to videos on therapeutic techniques but do not list them. This table gives the standard techniques the NCLEX expects. Each technique has a job. No single technique is always correct. Choose the one that fits what you need in this moment.</p><p>Open questions let the client describe a concern in their own words. A focused closed question gets one fact fast.</p><p>If you need the time chest pain started, ask, “What time did the pain start?” That focused question is the right tool there.</p><p>Silence is a technique, too. After hard news, quiet presence gives the client time to feel and think. Listening means following the client’s meaning, not waiting for your turn to talk.</p>",
+     "body": "<p>Your slides point to videos on therapeutic techniques but do not list them. This table gives the standard techniques the NCLEX expects. Each technique has a job. No single technique is always correct. Choose the one that fits what you need in this moment.</p><p>Open questions let the client describe a concern in their own words. A focused closed question gets one fact fast.</p><p>If you need the time chest pain started, ask, “What time did the pain start?” That focused question is the right tool there.</p><p>Silence is a technique, too. After hard news, quiet presence gives the client time to feel and think. Then offer to call someone they trust. Listening means following the client’s meaning, not waiting for your turn to talk.</p>",
      "table": {
       "headers": [
        "Client cue",
@@ -273,8 +273,8 @@
      "example": "A clinic nurse reads a portal message sent 10 minutes ago. Since starting a new blood pressure pill, the client’s lips and tongue are swelling, and swallowing is getting hard. This is time-sensitive. The nurse contacts the client directly right away and follows the emergency protocol. A routine portal reply is not enough.",
      "bullets": [
       "<b>Do not use electronic channels when:</b> information is urgent, diagnostic findings are abnormal, or the information is highly confidential.",
-      "<b>Get consent:</b> clients should agree to email contact.",
-      "<b>Label it:</b> state in the subject line that the email is confidential. The label alone does not secure it, so also use the approved secure system.",
+      "<b>Get consent:</b> clients should agree to email contact. Ask whether they can open and use it.",
+      "<b>Label it:</b> state in the subject line that the email is confidential. The label alone does not secure it, so also use the approved secure system. Check that it is going to the right person.",
       "<b>Remember:</b> email can be used in court.",
       "<b>Do not replace talk:</b> electronic messages are not a substitute for effective in-person communication. Use professional judgment.",
       "Messages that need a phone call now: lip or tongue swelling, thoughts of self-harm, or fever and chills after chemotherapy."
@@ -647,7 +647,7 @@
       "Keep environmental distractions to a minimum.",
       "Speak in short, simple sentences.",
       "Avoid elderspeak.",
-      "Always face the client when speaking.",
+      "Always face the client when speaking, and allow extra time for an answer.",
       "Include family and friends in the conversation.",
       "Believe the nonverbal message when it conflicts with the words.",
       "Pay careful attention to the client’s feelings.",
@@ -766,7 +766,7 @@
       "Verify that yes and no and other choices are reliable.",
       "Speak directly to the client. Kindly explain to the spouse why waiting for an answer matters.",
       "Set a functional goal, such as reporting pain and position needs with the board.",
-      "Document the method and help needed, and name it in handoff.",
+      "Document the method, where the aid is kept, how the client signals yes and no, and the help needed. Pass it on in handoff.",
       "Because this aphasia is long-standing, adapt. If it were new, get urgent evaluation first."
      ],
      "check": {
@@ -954,7 +954,7 @@
      "heading": "How do I fix errors and late entries?",
      "keyIdea": "Never chart in advance or alter a record. Correct errors by following agency policy.",
      "source": "Ex C slides 5, 16; late-entry details added from current practice",
-     "body": "<p>Never document in advance of an event. A planned medicine or assessment may be delayed, refused, or changed. Charting early creates a false record. Be timely: chart as soon as you can after care, while keeping safety first.</p><p>Never alter a record. Know your agency’s policy for correcting an entry error, and follow it. Keep the original entry and the audit trail visible. Do not erase, hide, backdate, or quietly overwrite.</p><p>Late entries are not on the slides. In current practice, a late entry shows both when it was written and when the event happened, per policy.</p>",
+     "body": "<p>Never document in advance of an event. A planned medicine or assessment may be delayed, refused, or changed. Charting early creates a false record. The next nurse may skip a dose or repeat one because of it. Be timely: chart as soon as you can after care, while keeping safety first.</p><p>Never alter a record. Know your agency’s policy for correcting an entry error, and follow it. Keep the original entry and the audit trail visible. Do not erase, hide, backdate, or quietly overwrite.</p><p>Late entries are not on the slides. In current practice, a late entry shows both when it was written and when the event happened, per policy.</p>",
      "example": "At 1030, a student’s note says, “1200 medication given, tolerated well.” The nurse must intervene. That medication has not been given yet.",
      "bullets": [
       "On paper, draw one line through the error so it stays readable. Then label, date, time, and initial it per policy."
@@ -997,7 +997,7 @@
        ],
        [
         "Focus charting",
-        "Centers on a client concern. A common format is Data, Action, Response (not on the slides)."
+        "Centers on a client concern. A common format is Data (findings), Action (care given), Response (how the client did after). It is not on the slides."
        ],
        [
         "Charting by exception",
@@ -1053,10 +1053,10 @@
      "heading": "What about teaching, discharge, and transfer?",
      "keyIdea": "Document all teaching. Discharge and transfer records must show current status and every ongoing need.",
      "source": "Ex C slides 14, 16",
-     "body": "<p>Document all teaching. Name the learner, content, method, and response. Include teach-back or demonstration results, barriers, and next steps. A printed packet does not prove understanding.</p><p>Discharge instructions given to the client or family must be in understandable terms.</p><p>If the client transfers within the facility or to a long-term care facility, a report goes with the client for continuity of care. It includes all parts of the discharge instructions. It also describes the client’s condition before transfer and any teaching done.</p><p>A referral should include the items below.</p>",
+     "body": "<p>Document all teaching. Name the learner, content, method, and response. Include any interpreter used, teach-back or demonstration results, barriers, and next steps. A printed packet does not prove understanding.</p><p>Discharge instructions given to the client or family must be in understandable terms.</p><p>If the client transfers within the facility or to a long-term care facility, a report goes with the client for continuity of care. It includes all parts of the discharge instructions. It also describes the client’s condition before transfer and any teaching done.</p><p>A referral should include the items below.</p>",
      "bullets": [
       "Physical, cognitive, and mental health status at discharge.",
-      "Continuing health problems and current care needs.",
+      "Continuing health problems, current care needs, and follow-up visits.",
       "Treatments to be continued.",
       "Current medication list.",
       "Restrictions on moving, diet, and bathing.",
@@ -1265,7 +1265,7 @@
      "heading": "What are the four parts of SBAR?",
      "keyIdea": "SBAR moves from what is happening now to exactly what you need next.",
      "source": "Ex D slide 5",
-     "body": "<p>SBAR was developed by the U.S. Navy as a framework for safe, efficient communication between team members. It reduces miscommunication during handoffs, transfers, and shift changes. It helps improve client safety and team satisfaction.</p><p>Background is information relevant to the situation, not the full history. Assessment is your analysis and the options you see, within your role.</p><p>Never leave the Recommendation blank. You may not write medical orders, but you can recommend a bedside assessment, a clarification, a treatment review, or help. Make the urgency clear.</p>",
+     "body": "<p>SBAR was developed by the U.S. Navy as a framework for safe, efficient communication between team members. It reduces miscommunication during handoffs, transfers, and shift changes. It helps improve client safety and team satisfaction.</p><p>Situation names you, the client, and why you are calling now. Background is information relevant to the situation, not the full history. Include related conditions, procedures, and medicines. Assessment is your current findings and trends, such as vital signs, plus your analysis. State a concern, not a medical diagnosis.</p><p>Never leave the Recommendation blank. You may not write medical orders, but you can recommend a bedside assessment, a clarification, a treatment review, or help. Make the urgency clear by giving a time, such as “within 30 minutes.”</p>",
      "table": {
       "headers": [
        "Part",
@@ -1321,7 +1321,7 @@
      "heading": "What goes in shift and transfer reports?",
      "keyIdea": "Report what changed, what works, and what is still pending, not every unchanged detail.",
      "source": "Ex D slide 4; Ex C slide 14",
-     "body": "<p>A change-of-shift report follows a specific order and is concise. Your course lists what it covers (below).</p><p>Also cover safety needs, assistance, communication methods, monitoring, and pending follow-up. For a client with delirium, report the baseline, the change, how it fluctuates, and what calms the client. Protect privacy at the bedside, involve the client when appropriate, and invite questions.</p><p>Transfer reports go with the client. They include current condition, ongoing needs, medicines and treatments, restrictions, and teaching. Verify key details rather than trusting the old record.</p>",
+     "body": "<p>A change-of-shift report follows a specific order and is concise. Your course lists what it covers (below).</p><p>Also cover safety needs, assistance, communication methods, monitoring, and pending follow-up. For a client with delirium, report the baseline, the change, how it fluctuates, and what calms the client. Protect privacy at the bedside, involve the client when appropriate, and invite questions.</p><p>Transfer reports go with the client. They include current condition, ongoing needs, medicines with last dose times, treatments, restrictions, and teaching. Verify key details rather than trusting the old record.</p>",
      "bullets": [
       "Essential identifying information.",
       "Reason for admission and current status.",

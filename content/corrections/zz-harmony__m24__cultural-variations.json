@@ -1,0 +1,115 @@
+[
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Watch for cues such as stiffening, backing away, or covering up.",
+  "replace": "Watch for cues such as stiffening, backing away, crossed arms, covering up, or shorter answers.",
+  "why": "More cues of discomfort."
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Tie doses to daily events: “Take it",
+  "replace": "Ask about the client’s usual day, then tie doses to daily events: “Take it",
+  "why": "Adds the first step."
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "reminder calls, and texts",
+  "replace": "reminder calls, texts, or a phone alarm",
+  "why": "Adds an optional reminder."
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Some clients are stoic. In your",
+  "replace": "Some clients are stoic, and others cry out. In your",
+  "why": "Covers open pain expression."
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "Use a pain scale and the client’s own words every time.",
+  "replace": "Use a pain scale and the client’s own words every time. Ask what the pain means and what helps, and watch for guarding or restlessness.",
+  "why": "Completes the pain assessment."
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "support religious practices without judgment; do not",
+  "replace": "support religious practices without judgment; plan nonurgent care around prayer; do not",
+  "why": "Adds a concrete action."
+ },
+ {
+  "lesson": "m24/cultural-variations",
+  "find": "social work, mental health, and nonprofits",
+  "replace": "social work, mental health, and nonprofits; ask about mail-order pharmacies and covered lower-cost drugs",
+  "why": "Adds access options."
+ },
+ {
+  "id": "m24-cv-003",
+  "set": {
+   "hl": [
+    "Avoids eye contact",
+    "Long silence",
+    "Pulls back from touch"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cv-009",
+  "set": {
+   "hl": [
+    "involve the trusted person, such as the provider",
+    "What do you think caused this illness"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cv-014",
+  "set": {
+   "hl": [
+    "crossed arms, covering up, or shorter answers"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cv-018",
+  "set": {
+   "hl": [
+    "Explain which times truly matter",
+    "Ask about the client’s usual day",
+    "texts, or a phone alarm"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cv-019",
+  "set": {
+   "hl": [
+    "Treat that as a reason to plan, not a label"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cv-038",
+  "set": {
+   "hl": [
+    "Pain is what the client says it is",
+    "Some clients are stoic, and others cry out",
+    "Do a full pain assessment for everyone"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cv-041",
+  "set": {
+   "hl": [
+    "Do a full pain assessment for everyone",
+    "Ask what the pain means and what helps, and watch for guarding"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

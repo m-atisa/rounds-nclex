@@ -1,0 +1,10 @@
+[
+ {"lesson":"m15/health-promotion-smoking","find":"Hand hygiene. Vaccines to reduce","replace":"Hand hygiene. Avoid close contact with sick people. Vaccines to reduce","why":"Avoiding sick contacts is in the answer key but was not taught"},
+ {"id":"m15-025","set":{"hl":["Modifiable: hypertension, obesity, smoking, diabetes, stress","modifiable risk factors that affect"]},"why":"Hypertension and smoking were not highlighted; an off-topic row was"},
+ {"id":"m15d-046","set":{"hl":["Influenza vaccine every year","Pneumococcal vaccine: ask the provider","Household members need yearly flu shots","Avoid close contact with sick people"],"guide":["health-promotion-smoking|Why do vaccines matter so much?","health-promotion-smoking|What harms healthy lungs?"]},"why":"Hand hygiene is taught in another part"},
+ {"id":"m15-x3-046","set":{"hl":["Avoid \"why\" questions","Avoid threats","Respects the right to choose"]},"why":"\"Why\" question line was not highlighted"},
+ {"id":"m15-x3-047","set":{"hl":["Let it dissolve slowly","Rotate sites","Too much nicotine causes nausea, dizziness, palpitations, and headache","Report them"]},"why":"Nicotine excess line was not highlighted"},
+ {"id":"m15-x3-048","set":{"hl":["Modifiable: hypertension, obesity, smoking, diabetes, stress","His age and family history are real risks","modifiable risk factors that affect"]},"why":"Weight, glucose and stress were not highlighted"},
+ {"id":"m15-x3-049","set":{"hl":["Smoke residue clings","fully smoke-free home and car","household need yearly flu shots","Stay inside on poor AQI days"],"guide":["health-promotion-smoking|Smoke around children and home oxygen","health-promotion-smoking|What harms healthy lungs?"]},"why":"Air quality advice is in another part"},
+ {"id":"m15-x3-050","set":{"hl":["Less working hemoglobin carries less oxygen","Opioids and sedatives slow breathing","Avoid wood smoke and aerosol sprays"]},"why":"Hemoglobin row was not highlighted"}
+]

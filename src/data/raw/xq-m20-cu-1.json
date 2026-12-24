@@ -278,7 +278,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "no urine in 8 hours, no tears",
+    "a child who is hard to wake, limp"
+   ]
   },
   {
    "id": "m20-tl-009",
@@ -503,7 +508,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "turn onto one side",
+    "note the start time",
+    "Call 911 if it lasts 5 minutes"
+   ]
   },
   {
    "id": "m20-tl-015",
@@ -616,9 +627,11 @@
     "thermo-lifespan|Fever teaching: treat comfort, not the number"
    ],
    "hl": [
-    "suction and oxygen at the bedside, a low bed, and padded rails. No restraints and no tongue blade.",
-    "weight-based medicines"
-   ]
+    "weight-based medicines",
+    "suction and oxygen at the bedside, a low bed",
+    "note the start time"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m20-tl-018",
@@ -889,7 +902,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "They have less fat under the skin",
+    "Low activity, poor diet, chronic illness, medicines"
+   ]
   },
   {
    "id": "m20-tl-026",
@@ -1242,7 +1260,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "shelter, remove wet clothing",
+    "Rewarm the trunk first",
+    "Give a warm, high-calorie drink only if alert"
+   ]
   },
   {
    "id": "m20-tl-036",

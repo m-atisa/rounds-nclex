@@ -160,7 +160,16 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A person may explain a technique but lack the dexterity to do it",
+    "Do not treat one success as proof of the others",
+    "Observed return demonstration"
+   ],
+   "guide": [
+    "learning-theories|What are the three learning domains?"
+   ]
   },
   {
    "id": "m41-u6-002",
@@ -301,7 +310,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Use them as supports, not limits",
+    "Match methods to the task, too, and check the results",
+    "A demonstration shows the movement",
+    "A picture preference adds pictures"
+   ],
+   "guide": [
+    "learning-theories|Do intelligence types and learning styles matter?",
+    "learning-theories|Common traps"
+   ]
   },
   {
    "id": "m41-u6-006",
@@ -407,7 +427,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Frame it as a check on yourself",
+    "Ask for their own words",
+    "Reteach the gap with different words",
+    "Check again, and plan reinforcement"
+   ]
   },
   {
    "id": "m41-u6-009",
@@ -704,7 +731,13 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Not every teen has a private, reliable device, so ask first",
+    "give the teen some time alone with you",
+    "Allow time for questions and practice, and give feedback, praise"
+   ]
   },
   {
    "id": "m41-u6-016",
@@ -1169,7 +1202,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "names an observable action and when you will check it",
+    "gives you nothing to check",
+    "name one barrier with a practical response"
+   ]
   },
   {
    "id": "m41-u6-029",
@@ -1341,7 +1380,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "warning signs include guaranteed cures, pressure to buy",
+    "Consider the author’s credentials"
+   ]
   },
   {
    "id": "m41-u6-034",

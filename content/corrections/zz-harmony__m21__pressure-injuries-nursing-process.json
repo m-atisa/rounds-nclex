@@ -1,0 +1,133 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "exposure during care can make a client feel embarrassed.",
+  "replace": "exposure during care can make a client feel embarrassed. Name the feeling first. Then plan with the client: control odor, keep them covered, and pause when asked.",
+  "why": "Adds what the nurse does about it."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "If goals are not met, change the plan.",
+  "replace": "If goals are not met, change the plan. A bigger wound or a new odor needs a nurse to assess it that day and report it to the provider.",
+  "why": "Adds the action for a worsening wound."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "bathe, give incontinence care, help with meals, report redness or changes",
+  "replace": "bathe, give incontinence care with barrier cream, help with meals and record intake, report redness or changes",
+  "why": "Names two routine tasks a UAP may do."
+ },
+ {
+  "lesson": "m21/pressure-injuries-nursing-process",
+  "find": "Tissue damage: Stage 1",
+  "replace": "Tissue damage: Stage 1. Keep pressure off it",
+  "why": "Adds the action."
+ },
+ {
+  "id": "m21b-004",
+  "set": {
+   "hl": [
+    "Red area that stays red when pressed",
+    "Warmer than nearby skin",
+    "Spongy, boggy tissue"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21b-024",
+  "set": {
+   "hl": [
+    "Location and stage",
+    "length runs head to toe",
+    "how far and where",
+    "Wound bed color by percent",
+    "intact, red, or macerated",
+    "use a pain scale, including"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21e-034",
+  "set": {
+   "hl": [
+    "A good expected outcome is client-centered",
+    "The client will state three ways to protect the skin",
+    "The client reports changes in skin"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21e-036",
+  "set": {
+   "hl": [
+    "Name the feeling first. Then plan with the client",
+    "the client's view of self drops because of the wound"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-078",
+  "set": {
+   "hl": [
+    "Name the feeling first. Then plan with the client"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-072",
+  "set": {
+   "hl": [
+    "A bigger wound or a new odor needs a nurse to assess it that day",
+    "Bigger or deeper; more undermining"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-085",
+  "set": {
+   "hl": [
+    "give incontinence care with barrier cream, help with meals and record intake"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-086",
+  "set": {
+   "hl": [
+    "Length, width, or depth getting smaller",
+    "More beefy red granulation",
+    "New pink tissue at the edges"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-091",
+  "set": {
+   "hl": [
+    "Is the skin healing, with smaller",
+    "Is pain controlled",
+    "Is turning actually happening",
+    "Is the client eating, taking supplements"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "nur111-final-001",
+  "set": {
+   "hl": [
+    "Your first action is to assess it yourself",
+    "Red area that stays red when pressed"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

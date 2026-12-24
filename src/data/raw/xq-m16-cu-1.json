@@ -70,7 +70,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Teach the client to rise slowly",
+    "potassium and creatinine at baseline",
+    "it causes a dry, hacking cough",
+    "Bradykinin also drives angioedema"
+   ]
   },
   {
    "id": "m16-bpm-003",
@@ -166,7 +173,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Potassium near 6.0 with weak legs",
+    "Bradykinin also drives angioedema"
+   ]
   },
   {
    "id": "m16-bpm-006",
@@ -338,7 +350,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "count the apical pulse for a full minute",
+    "Ask about dizziness",
+    "Compare them with the hold parameters"
+   ]
   },
   {
    "id": "m16-bpm-011",
@@ -646,7 +664,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "A clonidine patch is changed every 7 days",
+    "Teach never to skip doses or run out",
+    "Common effects come from a quieter nervous system"
+   ]
   },
   {
    "id": "m16-bpm-020",
@@ -684,7 +708,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Side effects follow",
+    "A quick BP drop can trigger reflex tachycardia",
+    "The edema comes from widened arterioles"
+   ]
   },
   {
    "id": "m16-bpm-021",
@@ -753,7 +783,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Hold per the order for a slow pulse or heart block",
+    "They slow the heart rate and AV conduction"
+   ]
   },
   {
    "id": "m16-bpm-023",
@@ -1014,7 +1049,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "New chest pain means get an ECG",
+    "Watch for reflex tachycardia"
+   ]
   },
   {
    "id": "m16-bpm-031",
@@ -1247,7 +1287,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "High BP is silent",
+    "Ask about each reason without judging",
+    "Take the drug every day, even when you feel well"
+   ]
   },
   {
    "id": "m16-bpm-038",
@@ -1365,7 +1411,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Rise in stages",
+    "Avoid hot showers",
+    "Report side effects such as dizziness"
+   ]
   },
   {
    "id": "m16-bpm-041",
@@ -1404,7 +1456,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pathophysiology",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "systolic near 195 at 1 hour",
+    "the drop should be no more than about 25%"
+   ]
   },
   {
    "id": "m16-bpm-042",

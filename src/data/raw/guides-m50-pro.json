@@ -121,7 +121,7 @@
     {
      "heading": "What are the Six Aims?",
      "keyIdea": "Match each action to the problem it prevents: injury, non-evidence care, ignored values, delay, waste, or unequal care.",
-     "body": "<p>The NCLEX may describe an action and ask which aim it shows. The trick is to ask what problem the action prevents.</p><p>Injury points to safe. Care that ignores evidence points to effective. Care that ignores the person points to patient-centered. Delay points to timely. Waste points to efficient. Unequal quality between groups points to equitable.</p><p>Two pairs cause most mistakes. <b>Effective</b> is about evidence and benefit. <b>Efficient</b> is about wasted supplies, time, and energy. <b>Patient-centered</b> asks what this one person values. <b>Equitable</b> asks whether quality differs between groups.</p>",
+     "body": "<p>The NCLEX may describe an action and ask which aim it shows. The trick is to ask what problem the action prevents.</p><p>Injury points to safe. Care that ignores evidence points to effective. Care that ignores the person points to patient-centered. Delay points to timely. Waste points to efficient. Unequal quality between groups points to equitable.</p><p>Two pairs cause most mistakes. <b>Effective</b> is about evidence and benefit. <b>Efficient</b> is about wasted supplies, time, and energy. <b>Patient-centered</b> asks what this one person values. <b>Equitable</b> asks whether quality differs between groups. Close a gap by standardizing care, teaching staff about bias, and tracking results by group.</p>",
      "table": {
       "headers": [
        "Aim",
@@ -230,7 +230,7 @@
     {
      "heading": "How do laws and payment push quality?",
      "keyIdea": "The ACA ties money to outcomes, so discharge teaching and care coordination are now quality measures.",
-     "body": "<p>The <b>Affordable Care Act</b> (ACA, 2010) expanded and reformed Medicaid and Medicare. It created incentives to reduce 30-day readmission rates. It also set incentives to reduce wasteful health care spending. In practice, hospitals with too many readmissions, such as for heart failure, pneumonia, or MI, lose part of their Medicare payment.</p><p>After the ACA, Medicare 30-day readmissions fell by more than 1%, and health care-associated complications declined. So your discharge teaching matters.</p><p>A <b>bundled payment</b> is one payment for a whole episode, such as a knee replacement and recovery. If the client gets an infection or returns, the hospital absorbs the cost.</p>",
+     "body": "<p>The <b>Affordable Care Act</b> (ACA, 2010) expanded and reformed Medicaid and Medicare. It created incentives to reduce 30-day readmission rates. It also set incentives to reduce wasteful health care spending. In practice, hospitals with too many readmissions, such as for heart failure, pneumonia, or MI, lose part of their Medicare payment.</p><p>After the ACA, Medicare 30-day readmissions fell by more than 1%, and health care-associated complications declined. So your discharge teaching matters. Have the client show skills such as inhaler use, confirm they can get the medicines, and set early follow-up.</p><p>A <b>bundled payment</b> is one payment for a whole episode, such as a knee replacement and recovery. If the client gets an infection or returns, the hospital absorbs the cost.</p>",
      "bullets": [
       "Bundled payments reward pre-op teaching, early mobility, complication prevention, early discharge planning, and clean handoffs. Many organizations use bundled payments. They are proven to cut costs, especially for orthopedic procedures such as joint replacement.",
       "States are partly responsible for health insurance programs for low-income individuals and families, such as Medicaid.",
@@ -292,7 +292,7 @@
     {
      "heading": "How do ethics, informatics, and law protect quality?",
      "keyIdea": "Equal care, accurate records, and following the law are all parts of quality care.",
-     "body": "<p>The table gives the course’s three concepts. A few points need extra care.</p><p><b>Ethics.</b> Patient-centered care does not mean doing everything a person asks. Some preferences are not ethical to honor, such as refusing lifesaving blood for a child. An adult with capacity may refuse blood for themselves.</p><p><b>Informatics.</b> Quality dashboards are built from your charting. Copy-forward or late charting corrupts these data and can hide decline. Protect your login and client privacy (HIPAA).</p><p><b>Legal issues.</b> After an inadvertent (unintended) mistake, debrief and educate instead of blaming.</p>",
+     "body": "<p>The table gives the course’s three concepts. A few points need extra care.</p><p><b>Ethics.</b> Patient-centered care does not mean doing everything a person asks. Some preferences are not ethical to honor, such as refusing lifesaving blood for a child. An adult with capacity may refuse blood for themselves.</p><p><b>Informatics.</b> Quality dashboards are built from your charting. Copy-forward or late charting corrupts these data and can hide decline. Chart at the time of care, and never leave out an event such as a fall. Protect your login and client privacy (HIPAA).</p><p><b>Legal issues.</b> After an inadvertent (unintended) mistake, debrief and educate instead of blaming.</p>",
      "example": "An 80-year-old client’s daughter answers every question. You see bruises in different stages of healing. You interview the client privately, chart the bruises objectively, and report per facility policy and law. You also ask about advance directives.",
      "table": {
       "headers": [
@@ -333,7 +333,7 @@
      "bullets": [
       "<b>Advance directives:</b> Health Care Power of Attorney (G.S. Chapter 32A, Article 3) and Declaration of a Desire for a Natural Death (living will, G.S. 90-321). The portable medical order form is the <b>MOST</b> (Medical Orders for Scope of Treatment). Put a copy in the record and tell the provider so the orders match.",
       "<b>Child abuse:</b> universal reporting (G.S. 7B-301). Anyone who suspects a juvenile (under 18) is abused, neglected, or dependent reports to the county DSS director.",
-      "Report suspicion without waiting for proof. Knowingly failing to report is a crime. Good-faith reporters are immune.",
+      "Report suspicion without waiting for proof. Chart the injuries objectively with exact quotes, and tell the provider. Knowingly failing to report is a crime. Good-faith reporters are immune.",
       "<b>Disabled adults:</b> anyone with reasonable cause to believe a disabled adult needs protective services reports to the county DSS director (G.S. 108A-102).",
       "<b>NCBON</b> regulates nursing (G.S. 90-171.19 et seq.) and uses a Just Culture approach to practice events."
      ],
@@ -658,7 +658,7 @@
      "keyIdea": "Utilization review asks whether resources are overused, underused, or misused, and many such findings are also safety problems.",
      "body": "<p><b>Interprofessional</b> (also called interdisciplinary) assessment involves collaboration among providers in several disciplines, such as a surgeon, physician, nurse, dietitian, and physical therapist. For example, such a team might review why post-op clients have slow bowels (ileus). No single discipline can fix the whole process.</p><p><b>Utilization review</b> analyzes the use of resources to find three problems (see the list). Your course guide says it is required by Medicaid and The Joint Commission. Federal CMS rules require it for all hospitals in Medicare and Medicaid, and Joint Commission standards include it. On a course exam, answer “Medicaid and The Joint Commission.”</p><p>The nursing response is often a protocol change. For extra catheters, a nurse-driven protocol reviews the need daily and removes catheters that no longer meet criteria.</p>",
      "bullets": [
-      "<b>Overuse:</b> a service given when it will not help, such as urinary catheters in incontinent clients who can walk. This also raises the risk of CAUTI (catheter-associated urinary tract infection). An expensive scan when a simpler test would answer the question is also overuse.",
+      "<b>Overuse:</b> a service given when it will not help, such as urinary catheters in incontinent clients who can walk. This also raises the risk of CAUTI (catheter-associated urinary tract infection). An expensive scan when a simpler test would answer the question is also overuse. So are routine daily tests for a stable client.",
       "<b>Underuse:</b> a helpful service not given, such as missed VTE (clot) prevention or inadequate staffing (the course’s underuse example).",
       "<b>Misuse</b> (example added): a right service done wrong, causing a preventable problem, such as an indicated anticoagulant at the wrong dose.",
       "<b>You find missed clot prevention?</b> Call the surgeon to clarify. Do not start the drug without an order."
@@ -1247,7 +1247,7 @@
     {
      "heading": "Medication errors: what are they, and what next?",
      "keyIdea": "A medication error is a preventable event; an ADE is harm from a drug. After any error, assess the client before anything else.",
-     "body": "<p>A <b>medication error</b> (NCC MERP) is any preventable event that may cause or lead to inappropriate medication use or client harm. The drug may be in the control of a health care professional, the client, or a consumer. An <b>adverse drug event (ADE)</b> is harm a client has from exposure to a drug. Not all ADEs are errors, but many are preventable.</p><p>They overlap only in part. A wrong dose causing low blood sugar is an error with harm. An allergic reaction to a correctly given first dose is an ADE with no error. A late dose with no effect is an error with no harm.</p><p><b>High-risk medications</b> in the course are IV unfractionated heparin, ISMP look-alike/sound-alike (LASA) drugs, and Beers Criteria drugs, such as benzodiazepines, in adults 65 and older. Question a Beers drug for an older adult at fall risk. Use independent double checks for high-risk infusions per policy. (ISMP calls these “high-alert” drugs.)</p>",
+     "body": "<p>A <b>medication error</b> (NCC MERP) is any preventable event that may cause or lead to inappropriate medication use or client harm. The drug may be in the control of a health care professional, the client, or a consumer. An <b>adverse drug event (ADE)</b> is harm a client has from exposure to a drug. Not all ADEs are errors, but many are preventable.</p><p>They overlap only in part. A wrong dose causing low blood sugar is an error with harm. An allergic reaction to a correctly given first dose is an ADE with no error. A late dose with no effect is an error with no harm.</p><p><b>High-risk medications</b> in the course are IV unfractionated heparin, ISMP look-alike/sound-alike (LASA) drugs, and Beers Criteria drugs, such as benzodiazepines, zolpidem, and diphenhydramine, in adults 65 and older. Question a Beers drug for an older adult at fall risk. Use independent double checks for high-risk infusions per policy. (ISMP calls these “high-alert” drugs.)</p>",
      "table": {
       "headers": [
        "Safeguard",
@@ -1272,7 +1272,7 @@
        ],
        [
         "CPOE",
-        "Illegible or miscopied orders",
+        "Illegible or miscopied orders; missed drug interactions",
         "Clarify unclear orders; read back verbal orders"
        ]
       ]
@@ -1375,7 +1375,7 @@
        ],
        [
         "At-risk",
-        "Skipping scanning because it is slow; pre-pouring meds",
+        "Skipping scanning because it is slow; scanning a copied barcode; borrowing another client’s dose; pre-pouring meds",
         "Coach; remove the reason for the shortcut"
        ],
        [

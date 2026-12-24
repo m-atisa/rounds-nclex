@@ -1,0 +1,79 @@
+[
+ {
+  "lesson": "m21/skin-cancer-sun-protection",
+  "append": {
+   "section": "How do you spot melanoma early?",
+   "field": "bullets",
+   "value": "<b>Nurse action:</b> assess the mole yourself, even if other staff noticed it first. Chart its size, shape, border, and color. Then report it to the provider."
+  },
+  "why": "Two items key assess, document, report; no line taught who does it"
+ },
+ {
+  "id": "m21a-011",
+  "set": {
+   "hl": [
+    "Keep skin clean, dry, and moisturized",
+    "Moisturize regularly",
+    "Cover and care for wounds",
+    "Cover any cut and watch it",
+    "Choose fragrance-free"
+   ]
+  },
+  "why": "Wound line was not highlighted"
+ },
+ {
+  "id": "m21d-007",
+  "set": {
+   "hl": [
+    "Pearly or waxy bump",
+    "Rough, scaly, crusted bump",
+    "A mole or dark spot that is uneven",
+    "sores that don't heal"
+   ]
+  },
+  "why": "Melanoma row was not highlighted"
+ },
+ {
+  "id": "m21d-012",
+  "set": {
+   "hl": [
+    "blistering sunburns as a teen",
+    "Which findings raise melanoma risk",
+    "a parent with melanoma raises"
+   ]
+  },
+  "why": "Example teaches the list"
+ },
+ {
+  "id": "m21d-013",
+  "set": {
+   "hl": [
+    "If blood soaks the bandage",
+    "Bleeding that won't stop after a biopsy"
+   ]
+  },
+  "why": "Highlights missed the reason"
+ },
+ {
+  "id": "m21-x2-062",
+  "set": {
+   "hl": [
+    "edges are uneven, ragged",
+    "more than one color",
+    "larger than about 6 mm",
+    "Nurse action: assess the mole"
+   ]
+  },
+  "why": "Show the matching letters and action"
+ },
+ {
+  "id": "m21-x2-064",
+  "set": {
+   "hl": [
+    "Nurse action: assess the mole",
+    "Evolving: any change in size"
+   ]
+  },
+  "why": "Shows who assesses first"
+ }
+]

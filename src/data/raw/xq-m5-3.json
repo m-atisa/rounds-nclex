@@ -289,7 +289,13 @@
    "rationale": "Home catheter teaching aims to keep urine flowing and keep bacteria out. The client should keep the bag below the bladder, keep the tubing free of kinks, secure the catheter to the thigh, clean around the catheter daily, wash hands before handling it, and drink enough fluid. He should report fever, cloudy or foul urine, or no drainage. Drinking less can sound sensible to a client who dislikes emptying the bag, but it concentrates urine and raises infection risk. Letting the tubing hang loose may seem more comfortable, but it lets the catheter pull on the urethra.",
    "takeaway": "Home catheter care: bag below the bladder, catheter secured, clean hands, plenty of fluids, and report fever, cloudy urine, or no drainage.",
    "hintContent": "Each correct statement either keeps urine flowing downhill or keeps bacteria out.",
-   "hintStrategy": "For teaching-evaluation SATA, picture the client doing exactly what each statement says and ask whether it is safe."
+   "hintStrategy": "For teaching-evaluation SATA, picture the client doing exactly what each statement says and ask whether it is safe.",
+   "hlChecked": true,
+   "hl": [
+    "keep the bag below the bladder",
+    "Wash hands before handling it",
+    "Report fever, cloudy or foul urine"
+   ]
   },
   {
    "id": "m5-x3-008",
@@ -399,14 +405,14 @@
    "hintStrategy": "In evaluation SATA, choose only findings that show the goal was met, not findings that merely show some urine is passing.",
    "guide": [
     "urinary-retention|How do you assess the bladder?",
-    "urinary-retention|Output, I&O, and the 24-hour urine",
-    "urinary-retention|Acute vs. chronic: which kind is it?"
+    "urinary-retention|Output, I&O, and the 24-hour urine"
    ],
    "hl": [
-    "A healthy bladder leaves very little, often under about 50 mL.",
-    "The concept slides give expected output as 0.5 mL/kg/hr",
-    "Frequency (small amounts often) and urgency after voiding"
-   ]
+    "An empty bladder sits low",
+    "Post-void residual (PVR)",
+    "The concept slides give expected output"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m5-x3-011",
@@ -842,7 +848,15 @@
    "rationale": "Manual removal is used when an impaction will not pass. The nurse gently breaks the hard stool into smaller pieces with a lubricated, gloved finger, then follows with an enema or suppository as ordered. Stimulating the rectum can trigger the vagus nerve, causing bradycardia, hypotension, sweating, dizziness, or fainting, so the nurse checks the pulse before and during and stops if the rate drops or the client feels faint. Removing the mass in one piece can sound more efficient, but it risks injuring the rectal wall. Many facilities require a provider order for this procedure.",
    "takeaway": "During manual disimpaction, break stool up gently, monitor the pulse throughout, and stop for any sign of a vasovagal response.",
    "hintContent": "Recall which nerve rectal stimulation can trigger and how it affects heart rate.",
-   "hintStrategy": "For procedure SATA, include steps that prevent injury and steps that monitor for the procedure's main complication."
+   "hintStrategy": "For procedure SATA, include steps that prevent injury and steps that monitor for the procedure's main complication.",
+   "hlChecked": true,
+   "hl": [
+    "Take a baseline pulse",
+    "check the pulse throughout",
+    "gently break the impaction into smaller pieces",
+    "Stop at once if the heart rate drops",
+    "Follow with an enema or suppository"
+   ]
   },
   {
    "id": "m5-x3-022",
@@ -1194,7 +1208,13 @@
    "rationale": "Constipation risk factors either slow the gut or make the client delay going. This client has several: opioids slow peristalsis, iron hardens stool, bed rest removes the stimulus of movement, and a shared room reduces privacy, so he may ignore the urge. His age adds risk as well. Fluid and fiber intake are protective, not risks, even though the client is still constipated. Recognizing every risk lets the nurse anticipate a bowel regimen, encourage walking as allowed, and offer private, unhurried toileting.",
    "takeaway": "Opioids, iron, immobility, and lack of privacy each raise constipation risk; fluid and fiber protect against it.",
    "hintContent": "Decide whether each factor slows the gut, hardens stool, or makes him delay the urge.",
-   "hintStrategy": "In risk-factor SATA, exclude protective factors even if the client still has the problem."
+   "hintStrategy": "In risk-factor SATA, exclude protective factors even if the client still has the problem.",
+   "hlChecked": true,
+   "hl": [
+    "Movement stirs peristalsis",
+    "Delaying the urge (busy day, shared room, bedpan)",
+    "Iron and some antacids harden stool"
+   ]
   },
   {
    "id": "m5-x3-031",
@@ -1233,7 +1253,14 @@
    "rationale": "Constipation is diagnosed in a child over 4 who has had symptoms for 1 month after toilet training, with at least 2 of the following: 2 or fewer stools per week, at least 1 episode of fecal incontinence per week, excessive withholding, painful hard bowel movements, a large rectal mass, or large stools that clog the toilet. This child's infrequent painful stools, withholding, and very large stools meet the criteria. Withholding often starts a cycle in which one painful stool leads to holding, which makes the next stool larger and more painful. A stool color change after beets can look abnormal to a parent, but it is a food effect.",
    "takeaway": "In children over 4, infrequent hard painful stools, withholding, and very large stools support a diagnosis of constipation.",
    "hintContent": "Recall the age, duration, and the list of pediatric findings that count.",
-   "hintStrategy": "In criteria-based SATA, pick only findings that are on the criteria list and ignore findings that are simply unusual."
+   "hintStrategy": "In criteria-based SATA, pick only findings that are on the criteria list and ignore findings that are simply unusual.",
+   "hlChecked": true,
+   "hl": [
+    "Fewer than 2 stools per week",
+    "Excessive stool withholding",
+    "Painful, hard BMs",
+    "Very large stools that clog the toilet"
+   ]
   },
   {
    "id": "m5-x3-032",
@@ -1418,7 +1445,13 @@
    "rationale": "A focused assessment for fecal incontinence covers the extent, onset, and duration of the problem; medical and family history such as births, surgeries, and neurologic or bowel disease; and lifestyle factors such as exercise, nutrition, hydration, cognitive function, BMI, and smoking. The physical exam includes palpating for a firm, tender abdomen, auscultating bowel sounds, and inspecting for hemorrhoids, fissures, and skin breakdown. Palpating first is tempting because it seems quicker, but bowel sounds are auscultated before palpation. Gas counts, because fecal incontinence is loss of control of fecal or gaseous matter.",
    "takeaway": "Assess fecal incontinence by its extent, onset, and duration, the history and lifestyle behind it, and a perianal and abdominal exam with auscultation before palpation.",
    "hintContent": "Consider both what causes fecal incontinence and how the abdominal exam is sequenced.",
-   "hintStrategy": "For assessment SATA, include questions that reveal causes and exclude steps done out of order."
+   "hintStrategy": "For assessment SATA, include questions that reveal causes and exclude steps done out of order.",
+   "hlChecked": true,
+   "hl": [
+    "Interview: the extent, onset, and duration",
+    "History and lifestyle: births",
+    "Perianal exam: look for"
+   ]
   },
   {
    "id": "m5-x3-037",
@@ -1648,7 +1681,14 @@
    "rationale": "Planning uses a patient-centered approach, and goals are set with the client and written so they can be measured. A correct goal names the client as the subject, a specific behavior or result, and a number or time frame, such as a soft, formed stool within 4 hours of a laxative. Goals can address the physical problem, the skin, and the social impact. A nursing action such as offering the bedpan is tempting because it is specific and timed, but it describes what the nurse does, not an outcome for the client. Words like better and understand cannot be measured.",
    "takeaway": "Correct goals are client-centered and measurable, naming a specific result and a number or time frame.",
    "hintContent": "Check each statement for who the subject is and whether the result can be counted or observed.",
-   "hintStrategy": "Eliminate goals written about the nurse and goals that use vague words such as better or understand."
+   "hintStrategy": "Eliminate goals written about the nurse and goals that use vague words such as better or understand.",
+   "hlChecked": true,
+   "hl": [
+    "Client will have a soft, formed BM within 4 hours",
+    "Client will maintain perineal hygiene",
+    "Client will identify strategies to maintain social",
+    "Each names the client, an observable result"
+   ]
   },
   {
    "id": "m5-x3-043",
@@ -1718,7 +1758,14 @@
    "rationale": "Before labeling a client incontinent of liquid stool, the nurse rules out impaction. Liquid stool from higher in the colon can seep around a hard mass, so the client leaks liquid even though he has not passed formed stool in days. Constipating medications, distention, and rectal pain strengthen the suspicion. Weak sphincter tone is tempting because it is a real cause of fecal incontinence, but it points to a motor problem rather than impaction. Treating seepage as diarrhea with an antidiarrheal would worsen the impaction.",
    "takeaway": "Liquid stool leakage with no formed stool for days, constipating drugs, and rectal pain points to impaction, not true incontinence.",
    "hintContent": "Ask when he last passed formed stool and what could be blocking it.",
-   "hintStrategy": "When two conditions look alike, pick the findings that point to one specific cause and exclude those that point to a different one."
+   "hintStrategy": "When two conditions look alike, pick the findings that point to one specific cause and exclude those that point to a different one.",
+   "hlChecked": true,
+   "hl": [
+    "True incontinence vs. impaction seepage"
+   ],
+   "guide": [
+    "fecal-incontinence|Common traps"
+   ]
   },
   {
    "id": "m5-x3-045",
@@ -1782,7 +1829,12 @@
    "takeaway": "In a client with diarrhea and incontinence, signs of fluid volume deficit take priority over skin and psychosocial needs.",
    "hintContent": "Apply ABCs to the data in the exhibit.",
    "hintStrategy": "When a stem lists a cause and its effects, act on the effect that threatens life.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "signs of fluid loss (low BP",
+    "Open skin comes before psychosocial"
+   ]
   },
   {
    "id": "m5-x3-046",

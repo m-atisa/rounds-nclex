@@ -1,0 +1,107 @@
+[
+ {
+  "id": "m36-pl-006",
+  "set": {
+   "hl": [
+    "A good goal is about the client, not nurse activities",
+    "Use verbs you can see or count"
+   ]
+  },
+  "why": "Client-as-subject rule was not highlighted"
+ },
+ {
+  "id": "m36-pl-015",
+  "set": {
+   "hl": [
+    "Date and sign the plan",
+    "approved abbreviations, and key words, not full sentences",
+    "Refer to the procedure manual",
+    "Include discharge planning and health teaching needs"
+   ]
+  },
+  "why": "Teaching line was not highlighted"
+ },
+ {
+  "lesson": "m36/np-planning-care-plans",
+  "find": "<b>assigning staff</b> to care for the client.",
+  "replace": "<b>assigning staff</b>. The interventions show how unstable a client is, so the most unstable client goes to the most skilled nurse.",
+  "why": "Guide did not say how the plan guides assignment"
+ },
+ {
+  "id": "m36-pl-017",
+  "set": {
+   "guide": [
+    "np-planning-care-plans|The nursing plan of care: what and why"
+   ],
+   "hl": [
+    "The interventions show how unstable a client is"
+   ]
+  },
+  "why": "A part on column formats was shown instead"
+ },
+ {
+  "lesson": "m36/np-planning-care-plans",
+  "find": "What the client will do vs what the nurse will do",
+  "replace": "What the client will do vs what the nurse will do, such as assess, teach, comfort, or give a prescribed medicine",
+  "why": "Guide did not list what counts as an intervention here"
+ },
+ {
+  "id": "m36-pl-020",
+  "set": {
+   "guide": [
+    "np-planning-care-plans|Common traps: planning look-alikes",
+    "np-planning-care-plans|Column plans: three, four, or five columns"
+   ],
+   "hl": [
+    "such as assess, teach, comfort, or give a prescribed medicine",
+    "the four-column plan lists diagnosis"
+   ]
+  },
+  "why": "Only a repositioning example was shown"
+ },
+ {
+  "id": "m36-pl-023",
+  "set": {
+   "hl": [
+    "Follow the order of the nursing process",
+    "Keep it simple, and use creativity to individualize it",
+    "Do not get caught up in artistic expression"
+   ]
+  },
+  "why": "The order rule was not highlighted"
+ },
+ {
+  "id": "m36-pl-030",
+  "set": {
+   "hl": [
+    "Treatments by different disciplines appear",
+    "usually one column per day",
+    "becomes part of the permanent record"
+   ]
+  },
+  "why": "Disciplines line was not highlighted"
+ },
+ {
+  "id": "m36-pl-034",
+  "set": {
+   "hl": [
+    "Offer only real choices",
+    "let them handle equipment; let them help"
+   ]
+  },
+  "why": "The real-choices line was not highlighted"
+ },
+ {
+  "id": "m36-pl-040",
+  "set": {
+   "hl": [
+    "Use simple, direct, easy-to-understand talk",
+    "Give one step at a time",
+    "Repeat instructions calmly",
+    "Make sure glasses and hearing aids are in place",
+    "find assistive methods instead of taking over"
+   ]
+  },
+  "why": "One-step and assistive method lines were not highlighted"
+ }
+]

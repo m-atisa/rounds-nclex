@@ -1,0 +1,12 @@
+[
+ {"lesson":"m7/promotion-change","find":"Compare results with the goal and revise together.","replace":"Compare results with the goal. Ask what got in the way and what worked, praise progress, and revise together.","why":"How to follow up an unmet goal was not stated"},
+ {"lesson":"m7/promotion-change","find":"Ask about every product without judgment.","replace":"Ask about every product without judgment. Record its name, dose, and how often it is used.","why":"Recording product details was not stated"},
+ {"id":"m7-u6-008","set":{"hl":["Ask the client to choose the behavior and say why it matters","Assess ability, safety, readiness, and access","Agree on an action, amount, frequency, and review date","Plan support and a response to likely barriers"]},"why":"The personal reason and tolerance steps were not highlighted"},
+ {"id":"m7-u6-010","set":{"hl":["Ask about every product without judgment","needs pharmacist or prescriber review","Complementary care blends with conventional care, alternative care replaces it"]},"why":"The three matching lines were not highlighted"},
+ {"id":"m7-x1-042","set":{"hl":["Screening is the key word","A blood pressure check for an adult with no known diagnosis is secondary"]},"why":"The screening rule was not highlighted"},
+ {"id":"m7-x1-043","set":{"hl":["restores health and reduces the impact of chronic disease","Rehab after a stroke is tertiary","daily foot checks for a client who already has diabetes are tertiary"]},"why":"The tertiary rule and stroke example were not highlighted"},
+ {"id":"m7-x1-045","set":{"hl":["Open-ended questions explore thoughts and feelings","Reflection repeats and validates","May I share some options?"]},"why":"Asking permission was not highlighted"},
+ {"id":"m7-x1-046","set":{"hl":["Assess habits, beliefs, readiness, resources, and support"]},"why":"Removes an off-topic stage of change row"},
+ {"id":"m7-x1-047","set":{"hl":["Ask what got in the way and what worked, praise progress, and revise together"]},"why":"Points to the added line"},
+ {"id":"m7-x1-048","set":{"hl":["Ask about every product without judgment","Record its name, dose, and how often it is used","needs pharmacist or prescriber review"]},"why":"Points to the added line"}
+]

@@ -7,8 +7,8 @@ import { shuffle } from './util';
  * Pure functions (no store, no content import) so they are easy to test.
  */
 
-/** Status of a question from the student's history ("new" = never attempted). */
-export type HistoryStatus = 'new' | Mastery;
+/** Status of a question from the student's history ("new" = never shown, "seen" = shown but not answered). */
+export type HistoryStatus = 'new' | 'seen' | Mastery;
 
 export interface ResultRecord {
   q: Question;
@@ -54,8 +54,8 @@ export function retakeSize(topicCount: number, max = 20) {
   return Math.min(max, Math.max(10, topicCount * 4));
 }
 
-/** Lower tier is picked first: missed before, then never seen, then shaky, then already mastered. */
-const TIER: Record<HistoryStatus, number> = { missed: 0, skipped: 0, new: 1, fragile: 2, mastered: 3 };
+/** Lower tier is picked first: never seen, then missed before, then shaky, then already mastered. */
+const TIER: Record<HistoryStatus, number> = { new: 0, seen: 1, missed: 1, skipped: 1, fragile: 2, mastered: 3 };
 
 export interface RetakeOptions {
   /** Questions answered in the finished session. */
@@ -74,7 +74,7 @@ export interface RetakeOptions {
  * A fresh set from the topics the student missed.
  * - Topics come from the missed/unanswered questions, worst first.
  * - Each topic's candidates are its questions that were NOT in the finished session, ordered
- *   missed-before → unseen → shaky → mastered (random within a tier).
+ *   unseen → missed-before → shaky → mastered (random within a tier).
  * - A topic with no other questions falls back to the session questions the student missed.
  * - Questions are taken round-robin across topics so the set is spread evenly.
  */

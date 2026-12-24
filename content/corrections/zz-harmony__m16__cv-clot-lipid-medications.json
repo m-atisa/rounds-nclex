@@ -1,0 +1,9 @@
+[
+ {"lesson":"m16/cv-clot-lipid-medications","find":"naproxen unless the prescriber approves.","replace":"naproxen unless the prescriber approves. Acetaminophen, within the label dose, is usually the safer choice for minor pain.","why":"Three answers use acetaminophen; the lesson never named a safer choice"},
+ {"id":"m16-ccl-009","set":{"hl":["Many antibiotics, amiodarone","Aspirin and NSAIDs add bleeding risk","ginkgo, garlic, and ginger"]},"why":"Ginkgo row was not highlighted"},
+ {"id":"m16-ccl-029","set":{"hl":["they take weeks to show their full effect","Fibrates mainly lower triglycerides and add muscle risk with statins"]},"why":"Weeks-to-effect line was not highlighted"},
+ {"id":"m16-ccl-032","set":{"hl":["soft toothbrush, electric razor","Acetaminophen, within the label dose","dentists and surgeons must know","Report at once: black"]},"why":"New acetaminophen line"},
+ {"id":"m16-ccl-036","set":{"hl":["Apixaban is taken twice a day","Teach clients not to stop without talking to the prescriber","no routine INR","Acetaminophen, within the label dose","a sudden severe headache"],"guide":["cv-clot-lipid-medications|Factor Xa inhibitors: apixaban and rivaroxaban","cv-clot-lipid-medications|Bleeding precautions for every blood thinner"]},"why":"Pain relief and warning signs are in the bleeding precautions part"},
+ {"id":"m16-ccl-041","set":{"hl":["Statins lower LDL; teach clients","They block HMG-CoA reductase"]},"why":"The line stating the main effect was not highlighted"},
+ {"id":"m16-ccl-042","set":{"hl":["Acetaminophen, within the label dose","a sudden severe headache"],"guide":["cv-clot-lipid-medications|Bleeding precautions for every blood thinner"]},"why":"New acetaminophen line"}
+]

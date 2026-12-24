@@ -1,0 +1,112 @@
+[
+ {
+  "id": "m46-pro-037",
+  "set": {
+   "hl": [
+    "remove urinary catheters and IVs as soon as they are not needed",
+    "Start discharge planning on admission",
+    "Use teach-back to prevent readmissions",
+    "Open supply kits only when needed"
+   ]
+  },
+  "why": "The example lines for each action were not highlighted"
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "find": "LPNs collect data, reinforce teaching,",
+  "replace": "LPNs collect data, give many medicines, reinforce teaching,",
+  "why": "Medicines were not listed in LPN work"
+ },
+ {
+  "id": "m46-x1-064",
+  "set": {
+   "hl": [
+    "LPNs collect data, give many medicines"
+   ]
+  },
+  "why": "Points to the extended line"
+ },
+ {
+  "id": "m46-x1-069",
+  "set": {
+   "hl": [
+    "check in at a set time, read each result",
+    "train and watch the aide first"
+   ]
+  },
+  "why": "Line on new equipment was not highlighted"
+ },
+ {
+  "id": "m46-x1-073",
+  "set": {
+   "hl": [
+    "Allocate by clinical need and risk of harm",
+    "need, acuity, and likely benefit",
+    "ability to pay and status do not count"
+   ]
+  },
+  "why": "Risk of harm was not highlighted"
+ },
+ {
+  "id": "m46-x1-076",
+  "set": {
+   "hl": [
+    "Good cost control removes waste and prevents harm",
+    "remove urinary catheters and IVs as soon as they are not needed"
+   ]
+  },
+  "why": "Catheter line was not highlighted"
+ },
+ {
+  "id": "m46-x1-078",
+  "set": {
+   "hl": [
+    "Take handoff and find unstable",
+    "Match clients to staff by acuity",
+    "Give specific directions: what, when",
+    "Check in at set times"
+   ]
+  },
+  "why": "Directions step was not highlighted"
+ },
+ {
+  "id": "m46-x1-082",
+  "set": {
+   "hl": [
+    "The RN keeps unstable, new, complex",
+    "LPNs take stable clients",
+    "they help with activities of daily living"
+   ]
+  },
+  "why": "UAP line was not highlighted"
+ },
+ {
+  "id": "m46-x1-087",
+  "set": {
+   "hl": [
+    "It gives the most continuity but needs more RNs",
+    "High continuity; strong nurse-client relationship"
+   ]
+  },
+  "why": "A line on functional nursing was also highlighted"
+ },
+ {
+  "lesson": "m46/delivery-models-resources",
+  "find": "Reporting unsafe staffing through the chain of command",
+  "replace": "Reporting unsafe staffing through the chain of command; tagging, removing, and reporting broken equipment",
+  "why": "Guide did not cover broken equipment"
+ },
+ {
+  "id": "m46-x1-091",
+  "set": {
+   "hl": [
+    "Pushing for an interpreter",
+    "Giving a scarce bed by need",
+    "EHRs, barcoding, telehealth",
+    "EMTALA, scope of practice, delegation rules",
+    "tagging, removing, and reporting broken equipment"
+   ]
+  },
+  "why": "Informatics and safety rows were not highlighted"
+ }
+]

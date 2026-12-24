@@ -216,7 +216,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Sips of water or sugar-free candy ease a dry mouth",
+    "Trouble starting urine on meclizine",
+    "no alcohol or sedatives"
+   ]
   },
   {
    "id": "m18-bn-007",
@@ -315,7 +321,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Dim the lights and cut noise",
+    "Move the client’s head slowly",
+    "Give prescribed antiemetics"
+   ]
   },
   {
    "id": "m18-bn-010",
@@ -387,7 +399,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "about 1,500 to 2,000 mg a day",
+    "Caffeine and alcohol: limit or avoid",
+    "tracks triggers such as stress"
+   ]
   },
   {
    "id": "m18-bn-012",
@@ -652,7 +670,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Inspect both feet every day; use a mirror",
+    "Test bath water with a bath thermometer",
+    "Wear well-fitting shoes and clean socks"
+   ]
   },
   {
    "id": "m18-bn-019",
@@ -1073,7 +1097,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Blood pressure drugs, such as a diuretic or lisinopril",
+    "Gabapentin and meclizine add sedation"
+   ]
   },
   {
    "id": "m18-bn-031",
@@ -1145,7 +1174,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "About half of clients report an upper respiratory infection",
+    "Vertigo starts suddenly and lasts for days"
+   ]
   },
   {
    "id": "m18-bn-033",

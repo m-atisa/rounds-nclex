@@ -175,7 +175,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "guarding a body part, a rigid posture",
+    "grimacing, frowning, a clenched jaw",
+    "refusing to move or eat",
+    "Expect a faster heart rate and breathing"
+   ]
   },
   {
    "id": "m3-cf-006",
@@ -314,7 +321,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Inspect skin daily, test bath water",
+    "Injuries, burns, and infections go unnoticed"
+   ]
   },
   {
    "id": "m3-cf-010",
@@ -415,7 +427,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Try self-report",
+    "Behavior clues include grimacing, moaning, guarding",
+    "Ask family which behaviors mean pain"
+   ],
+   "guide": [
+    "comfort-alterations|When the client cannot self-report",
+    "comfort-foundations|Concepts linked to comfort"
+   ]
   },
   {
    "id": "m3-cf-013",
@@ -939,7 +961,13 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Use it first for a new injury",
+    "Raise the injured part too",
+    "New sprain or swelling"
+   ]
   },
   {
    "id": "m3-cf-028",
@@ -1451,9 +1479,11 @@
    "clientNeed": "Basic Care and Comfort",
    "bestAnswer": true,
    "hl": [
-    "meet physiologic and safety needs before love, esteem, and self-actualization",
-    "Physical pain belongs here too."
-   ]
+    "When needs compete, start at the base",
+    "Physical pain belongs here too",
+    "Plan for higher needs once lower ones are met"
+   ],
+   "hlChecked": true
   }
  ]
 }

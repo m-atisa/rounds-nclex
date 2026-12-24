@@ -1,0 +1,13 @@
+[
+ {
+  "id": "m10-x1-071",
+  "set": {
+   "hl": [
+    "make the vessels widen",
+    "make capillary walls leaky",
+    "drift to the vessel edges"
+   ]
+  },
+  "why": "Dilation and leak lines were not highlighted"
+ }
+]

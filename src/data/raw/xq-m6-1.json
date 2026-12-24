@@ -922,7 +922,13 @@
    "rationale": "Nurses support fluid and electrolyte balance by monitoring three areas: volume (I&O and physical assessment), concentration (the type of IV fluid ordered), and electrolytes (laboratory values). Covering all three gives a full picture of whether the client is in balance. Relying on thirst is tempting because it seems client-centered, but older adults have a decreased thirst sensation. Tubing labels matter for safety but do not measure fluid status.",
    "takeaway": "Monitor volume with I&O and assessment, concentration with the IV fluid type, and electrolytes with labs.",
    "hintContent": "Recall the three monitoring areas and the tool linked to each.",
-   "hintStrategy": "Ask of each option: does it measure volume, concentration, or electrolytes? If not, leave it out."
+   "hintStrategy": "Ask of each option: does it measure volume, concentration, or electrolytes? If not, leave it out.",
+   "hlChecked": true,
+   "hl": [
+    "Volume · Intake and output",
+    "Concentration (osmolality) · The type",
+    "Electrolytes · Laboratory values"
+   ]
   },
   {
    "id": "m6-x1-026",
@@ -960,7 +966,16 @@
    "rationale": "Both ends of the lifespan carry higher fluid risk, but for different reasons. Infants have a high body water percentage, a large surface area, immature kidneys, and total dependence on caregivers, so they lose fluid fast. Older adults have less body water, a decreased thirst sensation, and reduced renal reserve, so they dehydrate easily and may not notice. The body water option is tempting if you think “older means more reserve,” but the older adult has the lower percentage.",
    "takeaway": "Infants lose fluid fast; older adults dehydrate quietly; both have limited kidney reserve.",
    "hintContent": "List the risk factors for each age group, then look for overlap.",
-   "hintStrategy": "For comparison items, check each statement against both clients, not just one."
+   "hintStrategy": "For comparison items, check each statement against both clients, not just one.",
+   "hlChecked": true,
+   "hl": [
+    "Infants are at higher risk for fluid loss",
+    "Their skin and lung surface is large",
+    "Their kidneys are immature",
+    "Older adults are at higher risk for dehydration",
+    "Their kidneys have less reserve",
+    "Dehydration can happen with no thirst"
+   ]
   },
   {
    "id": "m6-x1-027",
@@ -1000,7 +1015,13 @@
    "rationale": "Older adults have less total body water, a decreased thirst sensation, and reduced renal reserve, so hot weather can dehydrate them quickly without warning. Good teaching makes fluids visible, schedules drinking, uses water-rich foods, and teaches the client to watch urine color and amount. The “drink less” statement is tempting because it sounds logical, but less body water means a smaller reserve that needs steady replacement. Thirst-guided drinking is unsafe at this age.",
    "takeaway": "Older adults should drink on a schedule, keep fluids in sight, and watch their urine rather than wait for thirst.",
    "hintContent": "Recall why thirst is unreliable in older adults and what food contributes to intake.",
-   "hintStrategy": "In “indicates understanding” items, select only statements that match the teaching; reject those that rely on thirst."
+   "hintStrategy": "In “indicates understanding” items, select only statements that match the teaching; reject those that rely on thirst.",
+   "hlChecked": true,
+   "hl": [
+    "Offer fluids on a schedule",
+    "Keep fluids within reach",
+    "Trust intake, urine amount and color"
+   ]
   },
   {
    "id": "m6-x1-028",
@@ -1035,7 +1056,13 @@
    "rationale": "Thirst only protects fluid balance if the person can feel it and act on it. Clients with a weak thirst sense (older adults), cognitive impairment, or physical barriers to drinking cannot rely on thirst, so the nurse offers fluids on a schedule. The alert 82-year-old is the tempting one to skip because she seems independent, but her decreased thirst sensation means she may become dehydrated without feeling it. Alert, mobile adults who are drinking well can manage their own intake.",
    "takeaway": "Schedule fluids for anyone who cannot feel thirst, recognize it, or act on it.",
    "hintContent": "Ask of each client: can this person feel thirst, and can they get a drink without help?",
-   "hintStrategy": "Look for the common thread among clients who depend on others for intake."
+   "hintStrategy": "Look for the common thread among clients who depend on others for intake.",
+   "hlChecked": true,
+   "hl": [
+    "Their thirst sense is weaker",
+    "Offer fluids on a schedule",
+    "Include clients with dementia"
+   ]
   },
   {
    "id": "m6-x1-029",
@@ -1362,7 +1389,15 @@
    "takeaway": "Low albumin means weak oncotic pull; protein intake addresses the cause of the edema.",
    "hintContent": "Recall what albumin is and how it keeps fluid inside the vessels.",
    "hintStrategy": "Choose the teaching that treats the cause rather than the visible symptom.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Albumin goes down",
+    "More protein in her diet treats the cause"
+   ],
+   "guide": [
+    "fe-fluid-movement|Why does edema form?"
+   ]
   },
   {
    "id": "m6-x1-036",
@@ -1853,7 +1888,17 @@
    "rationale": "Albumin acts like a magnet that holds water inside the vessels by creating oncotic pressure. When it falls well below 3.5–5.0 g/dL, fluid that filtration pushes out at the arterial end does not return, so it collects in the tissues as edema and in the abdomen as ascites. Less fluid in the vessels lowers blood pressure, and swollen, protein-poor tissue heals slowly. Bounding pulses are tempting because the client looks “full of fluid,” but that fluid is outside the vessels, not inside them.",
    "takeaway": "Low albumin → edema, ascites, hypotension, and poor wound healing.",
    "hintContent": "Picture where fluid goes when the vessels lose their oncotic pull.",
-   "hintStrategy": "Separate where the fluid is (tissues) from where it is missing (vessels)."
+   "hintStrategy": "Separate where the fluid is (tissues) from where it is missing (vessels).",
+   "hlChecked": true,
+   "hl": [
+    "Edema: swelling from fluid",
+    "Ascites: fluid in the abdomen",
+    "Low blood pressure: less fluid stays",
+    "Slow wound healing"
+   ],
+   "guide": [
+    "fe-iv-solutions|Why does albumin matter so much?"
+   ]
   },
   {
    "id": "m6-x1-051",
@@ -1888,7 +1933,13 @@
    "rationale": "Three of the four ways fluid and particles move are passive: filtration (pressure pushes fluid), osmosis (water moves toward more solute), and diffusion (particles move from high to low). Only active transport requires ATP, because it moves particles uphill against their gradient. The Na⁺/K⁺ pump is the classic example, moving sodium out and potassium in. When cells lack energy, the pump falters, which is why potassium can leak out of energy-starved cells. Filtration is tempting to mark as energy-dependent because the heart works, but it is driven by pressure, not by the cells’ ATP.",
    "takeaway": "Only active transport needs ATP; filtration, osmosis, and diffusion are passive.",
    "hintContent": "Ask whether each movement goes downhill (passive) or uphill (active).",
-   "hintStrategy": "Sort each option into one of the four processes, then apply the energy rule."
+   "hintStrategy": "Sort each option into one of the four processes, then apply the energy rule.",
+   "hlChecked": true,
+   "hl": [
+    "Filtration · Fluid",
+    "Osmosis · Water only",
+    "Diffusion · Particles"
+   ]
   },
   {
    "id": "m6-x1-052",
@@ -1964,7 +2015,13 @@
    "rationale": "Fluid balance at the capillary depends on three things: hydrostatic pressure pushing fluid out at the arterial end, albumin’s oncotic pull bringing it back at the venous end, and lymph vessels carrying away the small amount left over. Edema develops when any of these fails: pressure rises (heart failure), albumin falls (malnutrition), or lymph drainage is lost (node removal). The active-transport option is tempting because it sounds like a mechanism, but active transport moves particles, not water.",
    "takeaway": "Edema forms when capillary pressure rises, albumin falls, or lymph drainage is lost.",
    "hintContent": "Recall the forces that push fluid out of and pull fluid back into the capillary.",
-   "hintStrategy": "Match each client to one mechanism, then check the remaining options for reversed directions."
+   "hintStrategy": "Match each client to one mechanism, then check the remaining options for reversed directions.",
+   "hlChecked": true,
+   "hl": [
+    "Pressure goes up: more push",
+    "Albumin goes down",
+    "Lymph drainage is lost"
+   ]
   },
   {
    "id": "m6-x1-054",
@@ -2077,7 +2134,17 @@
    "rationale": "Water moves by osmosis toward the side with more solute. Whenever the ECF becomes more concentrated than the cells (a salty meal, a water deficit with osmolality above 300 mOsm/kg, or a hypertonic fluid), water leaves the cells and they shrink. When the ECF becomes more dilute (a large volume of plain water or a hypotonic fluid), water moves into the cells and they swell. Isotonic saline is tempting because it contains sodium, but its concentration matches the cells, so there is no major shift.",
    "takeaway": "Concentrated ECF pulls water out of cells; dilute ECF pushes water in; isotonic causes no major shift.",
    "hintContent": "For each situation, decide whether the ECF is more concentrated, more dilute, or the same as the cells.",
-   "hintStrategy": "Apply one rule, water moves toward more solute, to every option."
+   "hintStrategy": "Apply one rule, water moves toward more solute, to every option.",
+   "hlChecked": true,
+   "hl": [
+    "If the ECF gets more concentrated, water leaves",
+    "Hypertonic (more concentrated)",
+    "When osmolality rises, water leaves"
+   ],
+   "guide": [
+    "fe-fluid-movement|What do isotonic, hypotonic, and hypertonic mean?",
+    "fe-fluid-movement|Osmosis: why does water follow sodium?"
+   ]
   },
   {
    "id": "m6-x1-057",
@@ -2115,7 +2182,14 @@
    "rationale": "Gas exchange at the tissues is diffusion. Oxygen is high in arriving blood and low inside working cells, so it diffuses in; carbon dioxide is high inside cells and lower in the blood, so it diffuses out to be carried to the lungs. Both gases move in opposite directions because each follows its own gradient, and no ATP is required. The active-transport option is tempting because carbon dioxide must be removed, but moving downhill needs no energy.",
    "takeaway": "Oxygen and carbon dioxide each diffuse down their own gradient, in opposite directions, without ATP.",
    "hintContent": "Track where each gas is more concentrated: in the blood or in the cells.",
-   "hintStrategy": "Check each statement for the correct process and the correct direction."
+   "hintStrategy": "Check each statement for the correct process and the correct direction.",
+   "hlChecked": true,
+   "hl": [
+    "Diffusion is particles moving across",
+    "No energy is needed",
+    "In the tissues, oxygen is high",
+    "Carbon dioxide moves the opposite way"
+   ]
   },
   {
    "id": "m6-x1-058",
@@ -2860,7 +2934,14 @@
    "rationale": "Accurate I&O records all intake: oral fluids, tube feedings and water flushes, IV fluids, IV medications, and irrigations. Small volumes add up over a shift, and leaving them out underestimates intake. Emesis is a measurable output, and water vapor from the lungs is an insensible loss that is not recorded on I&O, although it still affects hydration. Flushes and irrigations are the items most often missed because they seem too small to matter.",
    "takeaway": "Record ALL intake: oral, tube feedings and flushes, IV fluids and medications, and irrigations.",
    "hintContent": "Ask of each item: did this fluid enter the client’s body?",
-   "hintStrategy": "Sort each option into intake, measurable output, or insensible loss."
+   "hintStrategy": "Sort each option into intake, measurable output, or insensible loss.",
+   "hlChecked": true,
+   "hl": [
+    "count every source: oral fluids, tube feedings and water flushes"
+   ],
+   "guide": [
+    "fe-intake-output|How does fluid get in?"
+   ]
   },
   {
    "id": "m6-x1-078",
@@ -2900,7 +2981,17 @@
    "rationale": "When blood volume falls, the body works to rebuild it from several directions. Aldosterone tells the kidneys to keep sodium and water, so urine output falls. A drop in blood volume triggers thirst, which increases intake. Lower pressure inside the capillaries means less fluid is pushed out and more returns from the interstitial space. ANF is tempting because it is a volume hormone, but it is released when the atria are overstretched and would cause more sodium and water loss.",
    "takeaway": "Low blood volume → aldosterone, thirst, less urine, and fluid drawn in from the tissues.",
    "hintContent": "Recall which hormone is released when blood volume is low and which one when it is high.",
-   "hintStrategy": "Predict the body’s goal (restore volume) and select only responses that move toward it."
+   "hintStrategy": "Predict the body’s goal (restore volume) and select only responses that move toward it.",
+   "hlChecked": true,
+   "hl": [
+    "In bleeding, low blood flow to the kidneys triggers renin, then aldosterone",
+    "Fluid also moves from the tissues into the vessels",
+    "Other dehydration signals in the body, such as low blood volume"
+   ],
+   "guide": [
+    "fe-intake-output|Which hormones control urine?",
+    "fe-intake-output|What makes a person thirsty?"
+   ]
   },
   {
    "id": "m6-x1-079",
@@ -2940,7 +3031,12 @@
    "rationale": "Older adults are at higher risk for dehydration because of decreased thirst sensation, less body water, and reduced renal reserve, so cutting back fluids to avoid nighttime urination is risky. The nurse helps the client keep the same daily total by shifting most intake earlier in the day, voiding at bedtime, and watching for warning signs. Reducing total intake is tempting because it addresses the client’s concern directly, but it trades sleep for dehydration. Waiting for thirst is unreliable at this age.",
    "takeaway": "Shift fluids earlier in the day rather than cutting total intake in older adults.",
    "hintContent": "Think about how to solve the client’s problem without lowering total intake.",
-   "hintStrategy": "Choose options that respect the client’s concern while protecting fluid balance."
+   "hintStrategy": "Choose options that respect the client’s concern while protecting fluid balance.",
+   "hlChecked": true,
+   "hl": [
+    "give more fluids earlier in the day instead of cutting the total",
+    "Have them empty the bladder at bedtime and report dark urine or dizziness"
+   ]
   },
   {
    "id": "m6-x1-080",
@@ -3169,9 +3265,12 @@
     "fe-intake-output|Sensible vs insensible: which losses count?"
    ],
    "hl": [
-    "Read the container at eye level, and record the IV volume that actually went in.",
-    "count every source"
-   ]
+    "Measure; do not estimate",
+    "Read the container at eye level, and record the IV volume",
+    "can be measured: urine, stool, vomit",
+    "skin and lung losses are real but never added"
+   ],
+   "hlChecked": true
   }
  ]
 }

@@ -1,0 +1,103 @@
+[
+ {
+  "lesson": "m21/skin-structure-function",
+  "append": {
+   "section": "What is tissue integrity?",
+   "field": "bullets",
+   "value": "<b>Risks add up.</b> A client with chronic illness, limited movement, and an invasive device is at higher risk than a mobile client with one risk factor."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m21/skin-structure-function",
+  "find": "That means daily skin checks, a mirror for the feet, and a bath thermometer.",
+  "replace": "That means daily skin checks, a mirror for the feet, and a bath thermometer. Shift weight on a schedule, even without discomfort. Keep hot drinks and warm devices off numb skin.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m21/skin-structure-function",
+  "append": {
+   "section": "What are the skin's five jobs?",
+   "field": "bullets",
+   "value": "<b>After large skin loss, replace all three lost barriers:</b> aseptic wound care, intake and output with heart rate and BP checks, and a warm room with little exposure."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m21a-003",
+  "set": {
+   "hl": [
+    "They have less padding over the hips",
+    "They also have trouble staying warm",
+    "Fat loss in face and hands"
+   ],
+   "guide": [
+    "skin-structure-function|What does the fat layer do?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x1-004",
+  "set": {
+   "hl": [
+    "Risks add up",
+    "Clients with chronic illness, such as diabetes",
+    "Invasive procedures: surgery"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x1-022",
+  "set": {
+   "hl": [
+    "Lift, don't drag",
+    "Pad bed rails",
+    "Ask them to report any new bruise"
+   ],
+   "guide": [
+    "lifespan-skin|How do you protect fragile older skin?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x1-024",
+  "set": {
+   "hl": [
+    "When feeling is lost, the client must replace feeling",
+    "That means daily skin checks",
+    "Shift weight on a schedule",
+    "Keep hot drinks and warm devices"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x1-025",
+  "set": {
+   "hl": [
+    "After large skin loss, replace all three",
+    "Infection; fluid loss after a large burn"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x1-030",
+  "set": {
+   "hl": [
+    "Bleeding and pain mean the dermis has been reached",
+    "Pain nerve endings live in the dermis",
+    "Visible fat means the dermis is gone"
+   ],
+   "guide": [
+    "skin-structure-function|What does the epidermis do?",
+    "skin-structure-function|Common traps"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

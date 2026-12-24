@@ -1,0 +1,9 @@
+[
+ {"lesson":"m43/advocacy-interventions","find":"Good-faith reporters are immune.","replace":"Good-faith reporters are immune. Also meet urgent needs, chart facts and the client’s own words, and tell your supervisor.","why":"The other steps in suspected neglect were not stated"},
+ {"id":"m43-pro-016","set":{"hl":["Stop if the client cannot explain the plan, has questions, is sedated, is pressured","Consent counts only if the client has capacity"]},"why":"The sentence listing the stop signs was not highlighted"},
+ {"id":"m43-pro-019","set":{"hl":["Empowerment is working when the client spots a problem","Real-time chronic disease self-monitoring"]},"why":"Calling when needed was not highlighted"},
+ {"id":"m43-pro-024","set":{"hl":["like voting, free speech","Staff using a client’s money or taking his cigarettes","Seclusion as punishment for cursing"]},"why":"Voting rights sentence was not highlighted"},
+ {"id":"m43-x1-052","set":{"hl":["Self-efficacy: “I believe I can do this.”","Self-awareness: knowing my body","Health literacy: finding, understanding","Empowerment is working when the client spots a problem"]},"why":"The framework bullets were not highlighted"},
+ {"id":"m43-x1-053","set":{"hl":["Also meet urgent needs, chart facts and the client’s own words, and tell your supervisor","must report to the county DSS director"]},"why":"Points to the added line"},
+ {"id":"m43-x1-055","set":{"hl":["The cause is a lack of resources, risk factors, or both","younger people with physical or mental health disabilities","clients have both Medicare and Medicaid"]},"why":"Definition and disability lines were not highlighted"}
+]

@@ -131,7 +131,16 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Viral infection, chronic bacterial infection, pertussis",
+    "antibiotics do not treat viruses"
+   ],
+   "guide": [
+    "infection-assessment-lifespan|Reading the WBC count and differential",
+    "infection-assessment-lifespan|Independent care: supportive measures, isolation needs, other therapies"
+   ]
   },
   {
    "id": "m9-dx-005",
@@ -1173,7 +1182,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 1,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "so too few WBCs",
+    "Block inflammation and hide its signs",
+    "High glucose and poor circulation",
+    "Weak cilia and mucous barrier",
+    "Less blood flow",
+    "Broken skin"
+   ]
   },
   {
    "id": "m9-dx-035",
@@ -1281,7 +1299,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Urine flow flushes germs",
+    "Antibodies are proteins",
+    "every year for everyone 6 months and older"
+   ]
   },
   {
    "id": "m9-dx-038",

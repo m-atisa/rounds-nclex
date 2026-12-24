@@ -1,0 +1,165 @@
+[
+ {
+  "lesson": "m44/patient-rights",
+  "find": "the client is treated as a person and makes their own decisions.",
+  "replace": "the client is treated as a person and makes their own decisions. Knock, keep the body covered, use the preferred name, and ask about cultural needs.",
+  "why": "Item keys these actions; lesson had no line"
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "The client can explain it back in their own words",
+  "replace": "The client can explain it back in their own words; use a qualified interpreter if language is a barrier",
+  "why": "Item keys an unread form in another language"
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "or retaliation; only for immediate safety",
+  "replace": "or retaliation; only for immediate safety, after a low bed, bed alarm, toileting rounds, and a sitter fail",
+  "why": "Item keys less restrictive steps"
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "the right to see, copy, and ask to correct one’s records",
+  "replace": "the right to see, copy, and ask to correct one’s records; staff open a record only when their work requires it",
+  "why": "Item keys snooping as a breach"
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "Freedom from physical or chemical restraints used for discipline or staff convenience.",
+  "replace": "Freedom from physical or chemical restraints used for discipline or staff convenience. Look for the cause of the behavior first, such as pain, hunger, or toileting.",
+  "why": "Item keys looking for the cause"
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "ask for assent (the child’s agreement).",
+  "replace": "ask for assent (the child’s agreement). Offer real choices, such as which arm.",
+  "why": "Item keys offering a choice"
+ },
+ {
+  "lesson": "m44/patient-rights",
+  "find": "Promise only the privacy you can keep.",
+  "replace": "Promise only the privacy you can keep. If a teen plans suicide, stay and tell the provider at once.",
+  "why": "Item keys staying and notifying"
+ },
+ {
+  "id": "m44-pr-002",
+  "set": {
+   "hl": [
+    "after a low bed, bed alarm, toileting rounds",
+    "No restraint or seclusion for coercion"
+   ]
+  },
+  "why": "Less restrictive steps now taught"
+ },
+ {
+  "id": "m44-pr-003",
+  "set": {
+   "hl": [
+    "Purpose, risks, benefits, alternatives",
+    "No threats, rushing, or pressure",
+    "use a qualified interpreter if language",
+    "If not, stop and call the provider"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m44-pr-018",
+  "set": {
+   "hl": [
+    "Give complete, accurate health information",
+    "Ask questions and say when they do not understand",
+    "Accept the results of refusing treatment"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m44-pr-022",
+  "set": {
+   "hl": [
+    "Parents are partners, not visitors",
+    "Share complete, honest information",
+    "Let parents stay with the child"
+   ]
+  },
+  "why": "Partner line was not highlighted"
+ },
+ {
+  "id": "m44-pr-024",
+  "set": {
+   "hl": [
+    "See teens alone for part of the visit",
+    "Teens should hear the limits of privacy up front",
+    "also values supportive parents"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m44-pr-025",
+  "set": {
+   "hl": [
+    "If a teen plans suicide, stay and tell"
+   ],
+   "guide": [
+    "patient-rights|Children and teens: family and privacy"
+   ]
+  },
+  "why": "Action now taught"
+ },
+ {
+  "id": "m44-pr-031",
+  "set": {
+   "hl": [
+    "Privacy, including mail and phone calls",
+    "Freedom from physical or chemical restraints",
+    "choosing their own schedule"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m44-pr-035",
+  "set": {
+   "hl": [
+    "should start early in pregnancy",
+    "includes an obstetrician",
+    "may be a hospital, a birth center",
+    "free, qualified interpreters"
+   ],
+   "guide": [
+    "patient-rights|Pregnant clients: choices in birth",
+    "patient-rights|Which laws and policies protect clients?"
+   ]
+  },
+  "why": "Prenatal care line was not highlighted"
+ },
+ {
+  "id": "m44-pr-039",
+  "set": {
+   "hl": [
+    "staff open a record only when their work requires it",
+    "confidentiality breaches are conduct issues"
+   ],
+   "guide": [
+    "patient-rights|Which laws and policies protect clients?",
+    "patient-rights|North Carolina practice note"
+   ]
+  },
+  "why": "Access rule now taught"
+ },
+ {
+  "id": "m44-pr-040",
+  "set": {
+   "hl": [
+    "Knock, keep the body covered",
+    "Respect, dignity, and autonomy"
+   ],
+   "guide": [
+    "patient-rights|What are patient rights?"
+   ]
+  },
+  "why": "Actions now taught"
+ }
+]

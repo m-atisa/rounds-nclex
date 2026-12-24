@@ -404,9 +404,10 @@
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "hl": [
     "Delegate tasks, never the nursing process",
-    "Right circumstance: the client is stable and predictable.",
-    "The first 15 minutes of a blood transfusion stay with the RN."
-   ]
+    "UAP do tasks the RN delegates",
+    "the client is stable and predictable"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m37-pro-004",
@@ -540,7 +541,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "you should see fewer repeat tests, better staff retention",
+    "Becomes an informed consumer and active partner"
+   ]
   },
   {
    "id": "m37-pro-008",
@@ -1166,7 +1172,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Interprofessional education (IPE)",
+    "Interdisciplinary rounding",
+    "Shared mental models",
+    "Administrative support"
+   ]
   },
   {
    "id": "m37-pro-024",
@@ -1715,7 +1728,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 1,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "priority": false
+   "priority": false,
+   "hlChecked": true,
+   "hl": [
+    "It can never be fully removed",
+    "Conflict is normal; naming its level"
+   ]
   },
   {
    "id": "m37-pro-040",
@@ -1791,7 +1809,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Ensure safety and privacy",
+    "Let each person speak without interruption. Summarize",
+    "Use “we” to find solutions"
+   ]
   },
   {
    "id": "m37-pro-042",

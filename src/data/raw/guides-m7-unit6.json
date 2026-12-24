@@ -243,6 +243,11 @@
         "Lives alone with no visitors",
         "Social and community context",
         "Ask about support and connect to community resources"
+       ],
+       [
+        "No internet at home",
+        "Education (technology access)",
+        "Follow up by phone and give printed steps in plain words"
        ]
       ]
      }
@@ -251,7 +256,7 @@
      "heading": "What are health disparities?",
      "keyIdea": "Health disparities are gaps in illness, injury, disability, or death rates between groups. They come from barriers and unequal access, not from the group itself.",
      "source": "Module 7 slides 16–17",
-     "body": "<p>Health disparities are gaps in illness, injury, disability, or mortality rates among groups. They are caused by barriers to meeting wellness needs. They result from limited access to resources and care, which are the social determinants.</p><p>Preventing them requires fair access to education, food, housing, health care, and clean environments. At the bedside, assess each client’s conditions and access. Do not use stereotypes about a group.</p>",
+     "body": "<p>Health disparities are gaps in illness, injury, disability, or mortality rates among groups. They are caused by barriers to meeting wellness needs. They result from limited access to resources and care, which are the social determinants.</p><p>Preventing them requires fair access to education, food, housing, health care, and clean environments. At the bedside, assess each client’s conditions and access, such as housing, clinics, and pharmacies. In a community, work with local leaders to set priorities. Do not use stereotypes about a group.</p>",
      "bullets": [
       "Race or ethnicity",
       "Sex or gender identity",
@@ -288,7 +293,7 @@
      "heading": "How does illness affect the family?",
      "keyIdea": "Illness affects the whole family, so assess coping and roles, and check what helpers can truly do.",
      "source": "Module 7 slides 15; caregiver and privacy points added for the NCLEX",
-     "body": "<p>Illness can affect daily life: work, rest, self-care, and relationships. <b>Illness behavior</b> is how a person identifies, interprets, and responds to symptoms. Chronic illness may bring grief, fear, anxiety, or loss of control. Disability requires adaptation and emotional adjustment.</p><p>Family dynamics often shift. A person who cared for everyone may now need help bathing. A teen may take over housework. The nurse assesses coping, supports adaptation, and strengthens family function.</p><p>Ask the client who they consider family and who they want involved. An alert client decides who receives their health information.</p><p>Willingness does not prove ability. A spouse who says, “I’ll do everything,” may have back pain or work nights. Watch them practice. Support the client’s own roles, because doing everything for them can increase feelings of uselessness.</p>",
+     "body": "<p>Illness can affect daily life: work, rest, self-care, and relationships. <b>Illness behavior</b> is how a person identifies, interprets, and responds to symptoms. Chronic illness may bring grief, fear, anxiety, or loss of control. Disability requires adaptation and emotional adjustment.</p><p>Family dynamics often shift. A person who cared for everyone may now need help bathing. A teen may take over housework. The nurse assesses coping, supports adaptation, and strengthens family function.</p><p>Ask the client who they consider family and who they want involved. An alert client decides who receives their health information.</p><p>Willingness does not prove ability. A spouse who says, “I’ll do everything,” may have back pain, be worn out, or work nights. Watch them practice. Support the client’s own roles, because doing everything for them can increase feelings of uselessness.</p>",
      "bullets": [
       "Ask, “What has changed at home?”",
       "Ask, “Who can help, and what can they actually do?”",
@@ -731,7 +736,7 @@
       "Assess ability, safety, readiness, and access.",
       "Agree on an action, amount, frequency, and review date.",
       "Plan support and a response to likely barriers.",
-      "Compare results with the goal and revise together."
+      "Compare results with the goal. Ask what got in the way and what worked, praise progress, and revise together."
      ],
      "bullets": [
       "<b>Safety before goals:</b> new chest tightness or shortness of breath with activity needs a prompt provider visit before any exercise plan, even a walking plan."
@@ -741,7 +746,7 @@
      "heading": "What about integrative care and social support?",
      "keyIdea": "Complementary care blends with conventional care, alternative care replaces it, and social support makes change last.",
      "source": "Module 7 slides 30–31; supplement safety added for the NCLEX",
-     "body": "<p>U.S. health care has focused on “sick care.” Rising costs and client demand are shifting it toward wellness and prevention.</p><p><b>Alternative care</b> replaces conventional medicine. It is rare, such as special diets instead of chemotherapy. <b>Complementary care</b> blends nontraditional and conventional treatments, such as yoga, massage, acupuncture, or supplements. <b>Integrative health care</b> combines evidence-based medicine and wellness practices. It focuses on mind, body, and spirit through partnership.</p><p>Ask about every product without judgment. “Natural” does not mean safe. A client on warfarin who starts ginkgo needs pharmacist or prescriber review. If a client replaced a prescribed drug, check their status and coordinate with the provider.</p><p>Supportive environments make change last. Isolation is a major health risk, comparable to smoking and obesity. Nurses foster connection.</p>",
+     "body": "<p>U.S. health care has focused on “sick care.” Rising costs and client demand are shifting it toward wellness and prevention.</p><p><b>Alternative care</b> replaces conventional medicine. It is rare, such as special diets instead of chemotherapy. <b>Complementary care</b> blends nontraditional and conventional treatments, such as yoga, massage, acupuncture, or supplements. <b>Integrative health care</b> combines evidence-based medicine and wellness practices. It focuses on mind, body, and spirit through partnership.</p><p>Ask about every product without judgment. Record its name, dose, and how often it is used. “Natural” does not mean safe. A client on warfarin who starts ginkgo needs pharmacist or prescriber review. If a client replaced a prescribed drug, check their status and coordinate with the provider.</p><p>Supportive environments make change last. Isolation is a major health risk, comparable to smoking and obesity. Nurses foster connection.</p>",
      "bullets": [
       "Groups at risk for isolation: older adults, low-income families, immigrants, LGBTQ+ individuals, and people with chronic illness.",
       "COVID-19 isolation increased depression, anxiety, and stress."
@@ -1061,7 +1066,7 @@
       ],
       "rows": [
        [
-        "Can talk but cannot sing comfortably",
+        "Can talk but cannot sing comfortably, as in brisk walking",
         "Moderate"
        ],
        [
@@ -1134,7 +1139,7 @@
      "heading": "When must activity stop?",
      "keyIdea": "New chest discomfort, severe breathlessness, dizziness, or near-fainting means stop now and assess.",
      "source": "Added for the NCLEX — not in course materials (builds on the slide 44 safety rule)",
-     "body": "<p>Pain is not proof that exercise is working. Sharp pain during exercise means stop and assess.</p><p>If a client feels faint while walking, stop and get them safely seated first. Then assess.</p><p>Review unstable illness with the provider before starting or advancing exercise. A client with very high blood pressure should not start a high-intensity class tomorrow. In pregnancy, a warning sign means stop and get prompt obstetric evaluation.</p><p>The RN can delegate routine walks for stable clients to assistive personnel (UAP). The RN keeps assessment, teaching, evaluation, and decisions to progress. If a UAP reports chest symptoms after a walk, the RN assesses the client personally and promptly.</p>",
+     "body": "<p>Pain is not proof that exercise is working. Sharp pain during exercise means stop and assess.</p><p>If a client feels faint while walking, stop and get them safely seated first. Then assess.</p><p>Review unstable illness with the provider before starting or advancing exercise. A client with very high blood pressure should not start a high-intensity class tomorrow. In pregnancy, a warning sign means stop and get prompt obstetric evaluation.</p><p>The RN can delegate routine walks for stable clients to assistive personnel (UAP). The UAP records the distance, stops for symptoms, and reports them. The RN keeps assessment, teaching, evaluation, and decisions to progress. If a UAP reports chest symptoms after a walk, the RN assesses the client personally and promptly.</p>",
      "bullets": [
       "New chest discomfort or pressure",
       "Severe or new shortness of breath",
@@ -1435,7 +1440,7 @@
      "bullets": [
       "<b>Ask adults:</b> daily oral care routine and products, dental visits and pain history, bleeding, swelling, dryness, or ulcers, and tobacco use or exposure.",
       "<b>Ask about children:</b> diet, fluoride intake, bottle use, bedtime habits, and smoke exposure.",
-      "<b>At risk:</b> chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders.",
+      "<b>At risk:</b> chronic illness such as diabetes, HIV/AIDS, or autoimmune disorders, and drugs that weaken immunity.",
       "<b>At risk:</b> poor nutrition or hydration.",
       "<b>At risk:</b> after oral surgery or radiation therapy.",
       "<b>At risk:</b> medicine side effects (diuretics, antihistamines, anticonvulsants).",
@@ -1489,7 +1494,7 @@
      "heading": "How do I give oral care safely?",
      "keyIdea": "Assist or perform oral care for dependent clients; if they cannot protect the airway, position side-lying, use little fluid, and suction.",
      "source": "Module 7 slides 58; airway positioning added for the NCLEX",
-     "body": "<p>Daily hygiene means brushing and flossing, stimulating the gums, and rinsing the mouth. Assist or perform care for dependent or unconscious clients. Explain the care and let the client help as able.</p><p>Use a soft toothbrush or saline-soaked gauze if the mucosa is fragile. Provide special oral care every 2–8 hours as needed. Follow the care plan for how often.</p><p>Clients with low alertness, swallowing problems, or poor secretion control are at risk of aspiration. Position them as allowed, often side-lying with the head turned, so fluid drains out of the mouth. Use suction as needed. Never pour fluid into the mouth. Clients who are NPO (nothing by mouth) or tube-fed still need oral care.</p>",
+     "body": "<p>Daily hygiene means brushing and flossing, stimulating the gums, and rinsing the mouth. Assist or perform care for dependent or unconscious clients. Explain the care and let the client help as able.</p><p>Use a soft toothbrush or saline-soaked gauze if the mucosa is fragile. Provide special oral care every 2–8 hours as needed. Follow the care plan for how often.</p><p>Clients with low alertness, swallowing problems, or poor secretion control are at risk of aspiration. Position them as allowed, often side-lying with the head turned, so fluid drains out of the mouth. If the client is awake and can spit, seat the client upright and use a barely damp brush. Use suction as needed. Never pour fluid into the mouth. Clients who are NPO (nothing by mouth) or tube-fed still need oral care.</p>",
      "steps": [
       "Assess alertness, swallowing, mouth findings, pain, and cooperation.",
       "Explain the care and position the client safely.",
@@ -1733,7 +1738,7 @@
      "keyIdea": "Sleep is a basic human need for health and healing; lost sleep harms attention, mood, and judgment and raises chronic disease risk.",
      "source": "Module 7 slides 61, 64–65",
      "body": "<p>Sleep is a basic human need, essential for health and healing. It restores mind and body. It improves daytime alertness, energy, and quality of life. Over 50 million Americans have sleep disorders.</p><p>Sleep restores balance in the brain and nervous system. It supports protein synthesis for tissue repair and healing. It boosts immune function and reduces inflammation. It improves mood, focus, memory, and creativity. It also helps with weight control and stress.</p><p>Sleep deprivation lowers concentration, memory, and alertness. It causes irritability and poor decision-making. A tired client may be too exhausted to learn.</p><p>Poor sleep can be a problem by itself. It can also be a clue to another problem, like pain or a medicine effect.</p>",
-     "example": "A client keeps dozing during insulin teaching after a night of pain. Treat the pain, reschedule key teaching, and check learning later. Do not chart “uninterested.”",
+     "example": "A client keeps dozing during insulin teaching after a night of pain. Ask about pain and sleep first. Then treat the pain, reschedule key teaching, and check learning later. Do not chart “uninterested.”",
      "bullets": [
       "Obesity and type 2 diabetes",
       "High blood pressure, stroke, and heart disease",

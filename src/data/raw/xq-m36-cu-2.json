@@ -212,7 +212,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "A good goal is about the client, not nurse activities",
+    "Use verbs you can see or count"
+   ]
   },
   {
    "id": "m36-pl-007",
@@ -532,10 +537,12 @@
     "np-planning-care-plans|Keeping the plan accessible and well written"
    ],
    "hl": [
-    "Date and sign the plan.",
-    "Use category headings, approved abbreviations, and key words, not full sentences. Never use banned ones: write “daily,” not “QD,”",
-    "Refer to the procedure manual instead of copying every step."
-   ]
+    "Date and sign the plan",
+    "approved abbreviations, and key words, not full sentences",
+    "Refer to the procedure manual",
+    "Include discharge planning and health teaching needs"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m36-pl-016",
@@ -601,7 +608,14 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "np-planning-care-plans|The nursing plan of care: what and why"
+   ],
+   "hl": [
+    "The interventions show how unstable a client is"
+   ]
   },
   {
    "id": "m36-pl-018",
@@ -705,7 +719,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "guide": [
+    "np-planning-care-plans|Common traps: planning look-alikes",
+    "np-planning-care-plans|Column plans: three, four, or five columns"
+   ],
+   "hl": [
+    "such as assess, teach, comfort, or give a prescribed medicine",
+    "the four-column plan lists diagnosis"
+   ]
   },
   {
    "id": "m36-pl-021",
@@ -802,7 +825,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Follow the order of the nursing process",
+    "Keep it simple, and use creativity to individualize it",
+    "Do not get caught up in artistic expression"
+   ]
   },
   {
    "id": "m36-pl-024",
@@ -1034,7 +1063,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Treatments by different disciplines appear",
+    "usually one column per day",
+    "becomes part of the permanent record"
+   ]
   },
   {
    "id": "m36-pl-031",
@@ -1165,7 +1200,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Offer only real choices",
+    "let them handle equipment; let them help"
+   ]
   },
   {
    "id": "m36-pl-035",
@@ -1362,7 +1402,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Use simple, direct, easy-to-understand talk",
+    "Give one step at a time",
+    "Repeat instructions calmly",
+    "Make sure glasses and hearing aids are in place",
+    "find assistive methods instead of taking over"
+   ]
   },
   {
    "id": "m36-pl-041",

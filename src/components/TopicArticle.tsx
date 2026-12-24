@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { CONCEPT_MAPS, readingMinutes } from '../data';
 import type { Question, Topic } from '../data/types';
-import { statusOf } from '../lib/analytics';
+import { freshFirst, isUnseen } from '../lib/fresh';
 import { questionsByPart } from '../lib/guide';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
@@ -195,17 +195,16 @@ export function TopicArticle({ moduleId, topic }: { moduleId: string; topic: Top
 /** One NCLEX question on the part just read, plus a short set of the rest. */
 function PartPractice({ qs, heading }: { qs: Question[]; heading: string }) {
   const [open, setOpen] = useState(false);
-  const attempts = useProgress((s) => s.attempts);
-  const { active, startSession } = useProgress();
+  const { active, startSession, attempts, seen } = useProgress();
   const navigate = useNavigate();
   // Picked once: unseen first, then a mid-difficulty single-answer item, so the first try is fair.
   const [q] = useState(() => {
-    const rank = (x: Question) => (statusOf(attempts, x.id) === 'new' ? 0 : 10) + (x.type === 'mcq' ? 0 : 2) + Math.abs(x.difficulty - 2) + (x.exhibit ? 1 : 0);
+    const rank = (x: Question) => (isUnseen({ attempts, seen }, x.id) ? 0 : 10) + (x.type === 'mcq' ? 0 : 2) + Math.abs(x.difficulty - 2) + (x.exhibit ? 1 : 0);
     return [...qs].sort((a, b) => rank(a) - rank(b))[0];
   });
   const start = () => {
     if (active && !window.confirm('You have a session in progress. Start this one instead?')) return;
-    startSession(createSession(qs, { mode: 'practice', title: heading.replace(/<[^>]+>/g, '') }));
+    startSession(createSession(freshFirst(qs, { attempts, seen }), { mode: 'practice', title: heading.replace(/<[^>]+>/g, '') }));
     navigate('/session');
   };
   return (

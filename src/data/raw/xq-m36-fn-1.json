@@ -381,7 +381,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Independence: does own thinking",
+    "Fair-mindedness: judges without bias",
+    "Aware of self-limits",
+    "Integrity: checks own practice",
+    "Perseverance: sticks"
+   ]
   },
   {
    "id": "m36-ct-012",
@@ -412,7 +420,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "ask what the client likes and when",
+    "One size does not fit all"
+   ]
   },
   {
    "id": "m36-ct-013",
@@ -481,7 +494,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "What happened, and what did you feel",
+    "What did you notice at first",
+    "What else did you need to know",
+    "What will you do differently"
+   ]
   },
   {
    "id": "m36-ct-015",
@@ -640,7 +660,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "not knowing or understanding EBP",
+    "believing EBP takes too much time",
+    "way it’s always been done"
+   ]
   },
   {
    "id": "m36-ct-020",
@@ -741,7 +767,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 1,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Do a quick safety scan as you enter",
+    "Recognize common cues and cluster them"
+   ]
   },
   {
    "id": "m36-ct-023",
@@ -842,7 +873,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Bandwagon",
+    "Overgeneralization",
+    "Emotions instead of facts"
+   ]
   },
   {
    "id": "m36-ct-026",
@@ -942,7 +979,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "small sips at each visit",
+    "One size does not fit all"
+   ]
   },
   {
    "id": "m36-ct-029",
@@ -1211,7 +1253,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Treat it as a cue",
+    "Do a focused assessment, check trends",
+    "call the rapid response team when worried"
+   ]
   },
   {
    "id": "m36-ct-037",
@@ -1319,7 +1367,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Prioritization",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Ask for salient cues at handoff",
+    "Do not rank these by label alone"
+   ]
   },
   {
    "id": "m36-ct-040",
@@ -1412,7 +1465,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Judge success by the original goal",
+    "moves her arm naturally"
+   ]
   }
  ]
 }

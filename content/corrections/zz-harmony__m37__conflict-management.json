@@ -1,0 +1,99 @@
+[
+ {
+  "lesson": "m37/conflict-management",
+  "find": "Address issues as they come up.",
+  "replace": "Address issues as they come up. If a client needs care, meet that need first, then talk with the coworker.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m37/conflict-management",
+  "find": "The fix is to bring it into the open in a safe, nonpunitive way.",
+  "replace": "The fix is to bring it into the open in a safe, nonpunitive way. It is working when absences and lateness fall and staff raise concerns openly.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m37-pro-039",
+  "set": {
+   "hl": [
+    "It can never be fully removed",
+    "Conflict is normal; naming its level"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-pro-041",
+  "set": {
+   "hl": [
+    "Ensure safety and privacy",
+    "Let each person speak without interruption. Summarize",
+    "Use “we” to find solutions"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-x1-059",
+  "set": {
+   "hl": [
+    "Anger is often fear in disguise",
+    "Involving them in decisions restores autonomy"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-x1-067",
+  "set": {
+   "hl": [
+    "Ensure safety and privacy",
+    "Let each person speak without interruption. Summarize",
+    "State the issue with facts, not personalities",
+    "Use “we” to find solutions"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-x1-073",
+  "set": {
+   "hl": [
+    "Targets stop asking questions, delay calling for help",
+    "Missing facts harm clients"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-x1-077",
+  "set": {
+   "hl": [
+    "If a client needs care, meet that need first",
+    "move the talk to a private place"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-x1-080",
+  "set": {
+   "hl": [
+    "You’re worried about your dad",
+    "step into the family room",
+    "admits the delay, and checks the client",
+    "We could do hourly rounds"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m37-x1-082",
+  "set": {
+   "hl": [
+    "It is working when absences and lateness fall",
+    "The fix is to bring it into the open"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "m21c-026",
+  "set": {
+   "guide": [
+    "infectious-skin-disorders|What is chickenpox?",
+    "infectious-skin-disorders|What are shingles, herpes, and warts?",
+    "infectious-skin-disorders|What is impetigo?"
+   ],
+   "hl": [
+    "return when all lesions are crusted",
+    "They spread by touch, including picking and biting",
+    "Prevent spread: short nails"
+   ]
+  },
+  "why": "Wart and impetigo lines were not shown"
+ },
+ {
+  "lesson": "m21/infectious-skin-disorders",
+  "find": "in a negative-pressure room until all lesions crust",
+  "replace": "in a negative-pressure room, with an N95 respirator, gown, and gloves, until all lesions crust",
+  "why": "Guide did not name the PPE for airborne plus contact care"
+ },
+ {
+  "id": "m21-x1-077",
+  "set": {
+   "guide": [
+    "infectious-skin-disorders|What are shingles, herpes, and warts?",
+    "infectious-skin-disorders|What is chickenpox?"
+   ],
+   "hl": [
+    "needs airborne plus contact precautions, like chickenpox",
+    "with an N95 respirator, gown, and gloves",
+    "only staff with documented immunity"
+   ]
+  },
+  "why": "Points to the PPE line"
+ },
+ {
+  "id": "m21-x1-078",
+  "set": {
+   "hl": [
+    "cool baths, loose cotton clothes, and short nails",
+    "acetaminophen, never aspirin"
+   ]
+  },
+  "why": "Fever line was not highlighted"
+ },
+ {
+  "id": "m21-x1-081",
+  "set": {
+   "hl": [
+    "gently wash off crusts with soap and water",
+    "short nails, no scratching"
+   ]
+  },
+  "why": "Nail and towel line was not highlighted"
+ },
+ {
+  "lesson": "m21/infectious-skin-disorders",
+  "find": "Do not share towels, socks, shoes, combs, brushes, or hats.",
+  "replace": "Wash your hands after touching the area. Do not share towels, socks, shoes, combs, brushes, or hats.",
+  "why": "Hand washing was not taught for tinea"
+ },
+ {
+  "id": "m21-x1-083",
+  "set": {
+   "hl": [
+    "Finish the full course, even after itching stops",
+    "Wash your hands after touching the area"
+   ]
+  },
+  "why": "Points to the hand washing line"
+ },
+ {
+  "lesson": "m21/infectious-skin-disorders",
+  "find": "It can flare with stress, illness, or sun.",
+  "replace": "It can flare with stress, illness, or sun. Avoid touching the sores, and wash your hands if you do, because the fluid spreads the virus.",
+  "why": "Guide did not teach how to limit spread of herpes simplex"
+ },
+ {
+  "id": "m21-x1-084",
+  "set": {
+   "hl": [
+    "The virus stays in the body",
+    "It can flare with stress, illness, or sun",
+    "Avoid touching the sores"
+   ]
+  },
+  "why": "Points to all three lines"
+ }
+]

@@ -297,7 +297,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "paralysis of the breathing muscles, so watch breathing first",
+    "give oxygen and call the rapid response team"
+   ]
   },
   {
    "id": "m13-ma-010",
@@ -716,7 +721,14 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "fluids, less alcohol, and fewer purine foods"
+   ],
+   "guide": [
+    "mobility-alterations|Osteoarthritis and other joint disorders"
+   ]
   },
   {
    "id": "m13-ma-022",
@@ -995,9 +1007,12 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "hl": [
-    "Do not place a pillow under a thigh or knee, and limit long sitting with hips bent.",
-    "Wrap or apply a shrinker from far to near to shape the limb for a prosthesis."
-   ]
+    "Teach daily checks of the residual limb with a mirror",
+    "Wrap or apply a shrinker from far to near",
+    "Do the prescribed exercises that keep the knee and hip straight",
+    "Report redness, warmth, drainage"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m13-ma-030",
@@ -1112,9 +1127,10 @@
     "mobility-alterations|Hazards of immobility, system by system"
    ],
    "hl": [
-    "Leg exercises, early walking, fluids, compression devices, anticoagulants as prescribed.",
-    "To prevent clots, keep pillows out from under the knees."
-   ]
+    "Leg exercises, early walking, fluids, compression devices",
+    "keep pillows out from under the knees"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m13-ma-033",

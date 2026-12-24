@@ -240,7 +240,7 @@
       "Explain what you will do and get consent. Holding out an arm is implied consent for routine care. Procedures need informed consent.",
       "If the client refuses, stop. Ask why and give information.",
       "Notify the provider and document the refusal and teaching.",
-      "Never threaten or force."
+      "Never threaten, force, or hold back other care to get a yes."
      ],
      "example": "A client refuses enoxaparin because the bruises hurt. The nurse says, “I’ll tell your doctor you’re being difficult.” That is coercion. Better: explain that it prevents clots, offer to rotate sites, and respect a final “no.” Notify the provider and document.",
      "check": {
@@ -252,7 +252,7 @@
      "heading": "What is false imprisonment?",
      "source": "Module 49 study guide, p. 2828 and Top 10 trap 3; Legal Issues slide 5 (restraint and AMA steps added for the NCLEX)",
      "keyIdea": "Holding a person without legal right is false imprisonment. A competent adult may leave against medical advice.",
-     "body": "<p>False imprisonment is “the unjustifiable detention of a person without legal warrant to confine the person.” Course examples: confining a client to a room, restraining a client to a bed to restrict freedom, or keeping a client who wants to leave against medical advice (AMA). Hiding clothes or threatening security counts too.</p><p>Restraints are legal only with an order (or emergency use per policy, then a prompt order), after less restrictive steps fail, when the client is at immediate risk of harming self or others. They are time-limited and closely monitored. Never use them for convenience or punishment. A court order or legal psychiatric hold is not false imprisonment. When a competent client wants to leave AMA:</p>",
+     "body": "<p>False imprisonment is “the unjustifiable detention of a person without legal warrant to confine the person.” Course examples: confining a client to a room, restraining a client to a bed to restrict freedom, or keeping a client who wants to leave against medical advice (AMA). Hiding clothes or threatening security counts too.</p><p>Restraints are legal only with an order (or emergency use per policy, then a prompt order), after less restrictive steps (distraction, covering tubes, a sitter) fail, when the client is at immediate risk of harming self or others. They are time-limited. Circulation, skin, and continued need are checked and charted per policy. Never use them for convenience or punishment. A court order or legal psychiatric hold is not false imprisonment. When a competent client wants to leave AMA:</p>",
      "steps": [
       "Ask calmly why the client wants to leave. The problem can often be fixed.",
       "Check capacity. Confusion, intoxication, or psychosis changes things; follow policy.",
@@ -281,13 +281,13 @@
      "heading": "HIPAA: who may know what?",
      "source": "Module 49 study guide, pp. 2829–2830; Legal Issues slides 23–24",
      "keyIdea": "See or share health information only when your job needs it, only the minimum needed, and only with permission or legal authority.",
-     "body": "<p>HIPAA protects PHI, any health or payment information that could identify a client. It is the federal minimum. A stricter state law or policy wins.</p><p>One leak can bring a privacy lawsuit, HIPAA fines or criminal penalties, and Board discipline. Leaving out a name is not enough: time, age, and injury can identify a client. If a coworker posts client details, report it to your manager. Don’t reply publicly.</p>",
+     "body": "<p>HIPAA protects PHI, any health or payment information that could identify a client. It is the federal minimum. A stricter state law or policy wins.</p><p>One leak can bring a privacy lawsuit, HIPAA fines or criminal penalties, and Board discipline. Leaving out a name is not enough: time, age, and injury can identify a client. If you posted it yourself, delete it now, then report it. If a coworker posts client details, report it to your manager. Don’t reply publicly.</p>",
      "bullets": [
       "PHI includes mental and physical conditions, care given, payment, name, address, birth date, and Social Security number.",
       "Need to know: only the care team looks, for treatment, payment, or operations. Looking up a neighbor or relative is a breach.",
       "The client decides who else knows. Verify callers with a passcode.",
       "Legal exceptions: suspected abuse and reportable diseases must be reported.",
-      "Lock screens, never share passwords, and never discuss clients in public or online.",
+      "Lock screens, never share passwords, and never discuss clients in public or online. A curtain blocks sight, not sound, so move sensitive talks to a private room.",
       "Clients may see and get copies of their own record. Help them start the agency's request process."
      ],
      "table": {
@@ -719,14 +719,14 @@
       "Standards: not following verbal or written orders.",
       "Standards: not providing a safe environment.",
       "Standards: not monitoring the client’s condition closely or not taking protective action.",
-      "Standards: not notifying the provider of changes in condition.",
+      "Standards: not notifying the provider of changes in condition. Hear about a change at handoff? Assess the client now, then call with current data.",
       "Communicate and document: not using informatics (the EHR and other systems) properly to share the client’s condition.",
       "Communicate and document: not charting or reporting findings, lab values, or status changes to the provider and team.",
       "Advocate: not questioning orders when the client’s condition calls for it.",
       "Advocate: not questioning incomplete or unreadable orders.",
       "Advocate: not reporting unsafe practice to the proper people.",
       "Supervise: not knowing the skill levels of the people you supervise.",
-      "Supervise: not monitoring supervised staff closely enough."
+      "Supervise: not monitoring supervised staff closely enough. Check the results of delegated tasks, and assess an unstable client yourself first."
      ],
      "check": {
       "q": "At 0310 a potassium is 6.4 mEq/L with peaked T waves. Two pages go unanswered. What next?",
@@ -810,7 +810,7 @@
      },
      "bullets": [
       "Respondeat superior (“let the master answer”): a suit naming a nurse usually names the employer too. The employer is liable if it fails to provide enough staff or supplies, fails to teach nurses new equipment or procedures, or fails to orient nurses. The nurse stays personally accountable.",
-      "Res ipsa loquitur (“the thing speaks for itself”): the harm can’t be traced to one person or standard, but it doesn’t happen without negligence. Course example: a surgical instrument left inside a client. Others: a retained sponge or a burn under anesthesia.",
+      "Res ipsa loquitur (“the thing speaks for itself”): the harm can’t be traced to one person or standard, but it doesn’t happen without negligence. Course example: a surgical instrument left inside a client. Others: a retained sponge, a burn under anesthesia, or surgery on the wrong site.",
       "Statute of limitations: the time limit between recognizing harm and filing suit. It varies by state and type of injury and is longer for minors.",
       "Your course materials say plaintiffs typically have 1 to 2 years. Current standard: the limit varies by state; in NC, malpractice is generally 3 years, with a 4-year statute of repose. On a course exam, expect 1 to 2 years; in NC practice, 3 years.",
       "Duty ends only when you hand off to another qualified nurse. Leaving before that is abandonment."
@@ -867,12 +867,12 @@
      "heading": "Preventing errors and responding to them",
      "source": "Module 49 study guide, pp. 2829–2830 (falls Safety Alert); error steps and Just Culture added for the NCLEX",
      "keyIdea": "Prevent errors with safety systems. When one happens, assess the client first, then report honestly.",
-     "body": "<p>Medication errors are a leading cause of claims. Use clear orders, barcode scanning, double checks, and two identifiers. Take every complaint seriously; a sudden severe headache could be a brain bleed. Falls are a common cause of injury. They can lead to legal action against the nurse, the facility, or both. Carefully assess fall risk and document all measures taken.</p><p>Just Culture judges the behavior, not the outcome. A risky shortcut is at-risk even if no one is hurt yet.</p><p>When an error happens, follow these steps in order:</p>",
+     "body": "<p>Medication errors are a leading cause of claims. Use clear orders, barcode scanning, double checks, and two identifiers. Take every complaint seriously; a sudden severe headache could be a brain bleed. Falls are a common cause of injury. They can lead to legal action against the nurse, the facility, or both. Carefully assess fall risk and document all measures taken. For a high-risk client, keep the bed low and locked, the alarm on, and the call light in reach. Offer toileting on a schedule. Check fall risk again when the condition or medicines change.</p><p>Just Culture judges the behavior, not the outcome. A risky shortcut is at-risk even if no one is hurt yet.</p><p>When an error happens, follow these steps in order:</p>",
      "steps": [
       "Assess the client first.",
       "Act to limit harm and notify the provider.",
       "Chart objective facts, with no blame and no mention of the incident report.",
-      "File an incident report. It is a quality tool, not part of the chart.",
+      "File an incident report. It is a quality tool, not part of the chart. Report near misses too, so the system gets fixed.",
       "Disclose to the client per policy."
      ],
      "table": {
@@ -907,7 +907,8 @@
      "bullets": [
       "If a drug or infusion is causing the harm, stop it first and keep the IV open. Then assess, call for help, and notify the provider.",
       "Telephone order: write it down, read it back, and get the prescriber to confirm. Do this before you act.",
-      "A nurse who seems impaired: remove the nurse from client care first. Then follow policy for reporting."
+      "A nurse who seems impaired: remove the nurse from client care first. Then follow policy for reporting.",
+      "<b>Wrong drug or strength from the pharmacy?</b> Set it aside and call the pharmacy. Do not recalculate to make it work."
      ]
     },
     {
@@ -1044,7 +1045,7 @@
      "bullets": [
       "The NC Nursing Practice Act (G.S. 90-171.19 et seq.) and NCBON rules, 21 NCAC 36 .0224 (RN) and .0225 (LPN), are the main basis of the standard.",
       "The RN is accountable for assessment, planning, evaluation, delegation, and assignment. The LPN works under RN or provider supervision.",
-      "The RN may delegate tasks, but not the nursing process or nursing judgment.",
+      "The RN may delegate tasks, but not the nursing process or nursing judgment. Vital signs, walking a stable client, and intake and output are tasks. Assessment, teaching, and evaluation are not.",
       "Nurse Aide I: registry kept by NC DHHS Division of Health Service Regulation.",
       "Nurse Aide II: registry kept by the NCBON; must also be on the NA I registry. Some advanced tasks, like sterile dressing changes and oxygen, per the NCBON list.",
       "A task must be on the aide’s list, and the RN must decide it fits that client. Use the NCBON “Decision Tree for Delegation to UAP.”",
@@ -1234,7 +1235,7 @@
      "heading": "What makes consent “informed”?",
      "source": "Module 49 study guide, pp. 2831–2832; Legal Issues slide 9",
      "keyIdea": "The provider explains and gets consent. The nurse confirms understanding, arranges an interpreter, and witnesses.",
-     "body": "<p>Informed consent is the client’s legal and ethical right to receive full information about any procedure or treatment and to give or refuse permission. It must be given freely, without pressure, fear, or undue influence. Consent is valid only when the client has capacity, gets enough information, and chooses freely.</p><p>It is needed for elective or therapeutic surgery, diagnostic procedures, and sedation or anesthesia. It is not needed for time-sensitive, lifesaving emergency care. <b>Expressed consent</b> is an oral or written agreement. <b>Implied consent</b> comes from actions: saying yes to taking part, or doing something that fits the care.</p><p>Getting consent is the job of the person doing the procedure, usually the provider. </p><p>The nurse’s role has four parts. Check that the client can see, hear, and read. Arrange an official medical interpreter if needed. Avoid family as interpreters, to protect privacy and accuracy. Consider cultural and spiritual preferences. Then witness the signature and verify understanding. Witnessing confirms the signer is the client, the choice is free, and the client seems to understand.</p><p>If the client is unsure, don’t witness; call the provider back. Consent can be withdrawn anytime. If it is, stop, notify the provider, and document. Get it before giving opioids or sedatives. The five required elements:</p>",
+     "body": "<p>Informed consent is the client’s legal and ethical right to receive full information about any procedure or treatment and to give or refuse permission. It must be given freely, without pressure, fear, or undue influence. If a relative seems to push, talk with the client alone. Consent is valid only when the client has capacity, gets enough information, and chooses freely.</p><p>It is needed for elective or therapeutic surgery, diagnostic procedures, and sedation or anesthesia. It is not needed for time-sensitive, lifesaving emergency care. <b>Expressed consent</b> is an oral or written agreement. <b>Implied consent</b> comes from actions: saying yes to taking part, or doing something that fits the care.</p><p>Getting consent is the job of the person doing the procedure, usually the provider. </p><p>The nurse’s role has four parts. Check that the client can see, hear, and read. Arrange an official medical interpreter if needed. Avoid family as interpreters, to protect privacy and accuracy. Consider cultural and spiritual preferences. Then witness the signature and verify understanding. Witnessing confirms the signer is the client, the choice is free, and the client seems to understand.</p><p>If the client is unsure, don’t witness; call the provider back. Consent can be withdrawn anytime. If it is, stop, notify the provider, and document. Get it before giving opioids or sedatives. The five required elements:</p>",
      "bullets": [
       "Reason: why the client needs treatment (the problem or diagnosis).",
       "Procedure: the specific procedure or treatment needed.",
@@ -1285,7 +1286,7 @@
      "steps": [
       "Presume the adult can decide.",
       "Watch for confusion, sedation, or trouble repeating information.",
-      "Tell the provider before consent is signed.",
+      "Tell the provider before consent is signed. If confusion comes and goes and care can wait, get consent when the client is clear.",
       "For a guardian, confirm the court order is on the chart.",
       "If capacity is lost with no guardian, find the surrogate per directive, law, and policy."
      ],

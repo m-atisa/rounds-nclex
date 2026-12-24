@@ -251,7 +251,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "keep routines, invite questions",
+    "Use the real words: died and dead",
+    "Nothing you thought or did made this happen"
+   ]
   },
   {
    "id": "m27-gl-008",
@@ -390,7 +396,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Tell the child that many kids feel both",
+    "a child may feel grief mixed with relief"
+   ]
   },
   {
    "id": "m27-gl-012",
@@ -428,7 +439,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "The child links every memory of the person",
+    "So the child avoids reminders",
+    "Nightmares, intrusive memories, and trouble learning"
+   ]
   },
   {
    "id": "m27-gl-013",
@@ -532,7 +549,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Healthy outlets include drawing",
+    "A child life specialist, school counselor"
+   ]
   },
   {
    "id": "m27-gl-016",
@@ -966,7 +988,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Watch for changes in eating, hygiene, and taking medicines",
+    "Giving away valued things",
+    "Those who live alone often grieve through self-neglect"
+   ],
+   "guide": [
+    "grief-lifespan|Older adults: layered and symbolic losses"
+   ]
   },
   {
    "id": "m27-gl-028",

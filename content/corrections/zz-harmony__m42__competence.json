@@ -1,0 +1,160 @@
+[
+ {
+  "lesson": "m42/competence",
+  "find": "when your emotions, not your knowledge, are influencing a decision.",
+  "replace": "when your emotions, not your knowledge, are influencing a decision. Name the feeling, pause, and get data, a second opinion, or support before you act.",
+  "why": "Two items key what EI looks like in action"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "An expert sees the whole picture and acts smoothly.",
+  "replace": "An expert sees the whole picture and acts smoothly. When an expert says something is not right, assess the client and look at trends now.",
+  "why": "Item keys this action"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "A novice needs rules because she can’t yet tell what matters.",
+  "replace": "A novice needs rules because she can’t yet tell what matters. If a finding does not fit the rule, she stops and asks.",
+  "why": "Item keys stopping to ask"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "Develop strong listening skills and understand cultural rites and traditions.",
+  "replace": "Develop strong listening skills and understand cultural rites and traditions. Ask about them, then fit safe foods and ceremonies into the plan.",
+  "why": "Two items key this"
+ },
+ {
+  "lesson": "m42/competence",
+  "find": "continuing education, workshops, peer-reviewed literature, mentorship",
+  "replace": "continuing education, specialty certification, workshops, peer-reviewed literature, mentorship",
+  "why": "Item keys certification"
+ },
+ {
+  "id": "m42-pro-035",
+  "set": {
+   "hl": [
+    "Name the feeling, pause, and get data",
+    "are influencing a decision"
+   ]
+  },
+  "why": "Action line added"
+ },
+ {
+  "id": "m42-x1-080",
+  "set": {
+   "hl": [
+    "Name the feeling, pause, and get data",
+    "are influencing a decision"
+   ]
+  },
+  "why": "Action line added"
+ },
+ {
+  "id": "m42-pro-038",
+  "set": {
+   "hl": [
+    "always ask for help whenever you are uncertain",
+    "Will you help me and check my settings",
+    "Once you accept clients, never leave"
+   ]
+  },
+  "why": "First rule was not highlighted"
+ },
+ {
+  "id": "m42-pro-040",
+  "set": {
+   "hl": [
+    "Recognize your own values",
+    "Develop strong listening skills",
+    "Advocate for the client’s wishes",
+    "Identify community resources"
+   ]
+  },
+  "why": "All four elements, one per answer"
+ },
+ {
+  "id": "m42-pro-043",
+  "set": {
+   "hl": [
+    "When an expert says something is not right",
+    "uses skilled intuitive and analytic ability"
+   ]
+  },
+  "why": "Action line added"
+ },
+ {
+  "id": "m42-x1-067",
+  "set": {
+   "hl": [
+    "If a finding does not fit the rule",
+    "governed by context-free rules"
+   ]
+  },
+  "why": "Action line added"
+ },
+ {
+  "id": "m42-x1-077",
+  "set": {
+   "hl": [
+    "Ask about them, then fit safe foods and ceremonies",
+    "What matters to you and your family"
+   ]
+  },
+  "why": "Accommodation now taught"
+ },
+ {
+  "id": "m42-x1-082",
+  "set": {
+   "hl": [
+    "Justice: be fair",
+    "Veracity: tell the truth",
+    "Autonomy: respect",
+    "Fidelity: keep promises"
+   ]
+  },
+  "why": "Justice line was not highlighted"
+ },
+ {
+  "id": "m42-x1-083",
+  "set": {
+   "hl": [
+    "Ways to keep learning",
+    "Ways to close a gap in one area"
+   ]
+  },
+  "why": "Certification and mentoring line was not highlighted"
+ },
+ {
+  "id": "m42-x1-084",
+  "set": {
+   "hl": [
+    "It is always more honorable and safe to say",
+    "always ask for help whenever you are uncertain",
+    "Even experts keep double-checking"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m42-x1-085",
+  "set": {
+   "hl": [
+    "Use a trained medical interpreter",
+    "Ask about them, then fit safe foods",
+    "Identify community resources"
+   ]
+  },
+  "why": "Food line added"
+ },
+ {
+  "id": "m42-x1-089",
+  "set": {
+   "hl": [
+    "None (for example, a nursing student)",
+    "Strong organizing and planning",
+    "Fluid, flexible, highly proficient"
+   ]
+  },
+  "why": "Expert row was not highlighted"
+ }
+]

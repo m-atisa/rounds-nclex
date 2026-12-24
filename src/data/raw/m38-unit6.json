@@ -278,7 +278,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "calmly restate one clear message: the finding and what you need",
+    "Open to other points of view",
+    "stay calm, use “I” statements"
+   ]
   },
   {
    "id": "m38-u6-004",
@@ -354,7 +360,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Check that it is going to the right person",
+    "Ask whether they can open and use it",
+    "information is urgent, diagnostic findings are abnormal"
+   ]
   },
   {
    "id": "m38-u6-006",
@@ -709,7 +721,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Use only your own login",
+    "Log off the computer when you are not",
+    "Use access only for those purposes",
+    "The nurse first verifies the caller"
+   ]
   },
   {
    "id": "m38-u6-016",
@@ -822,7 +841,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Write down or enter the complete order",
+    "Read it back to the HCP",
+    "that does not seem appropriate for the client",
+    "Transcribe the order with the date and time"
+   ]
   },
   {
    "id": "m38-u6-019",
@@ -1432,7 +1458,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Use large print, good lighting",
+    "Make sure glasses and hearing aids are in"
+   ],
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|How do I talk with older adults?"
+   ]
   },
   {
    "id": "m38-u6-036",
@@ -1713,7 +1748,18 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "“Provider aware” is incomplete",
+    "“Teaching done.”",
+    "“Noncompliant.”",
+    "Never document in advance of an event"
+   ],
+   "guide": [
+    "documentation|What goes into a good note?",
+    "documentation|How do I fix errors and late entries?"
+   ]
   },
   {
    "id": "m38-u6-044",
@@ -1891,9 +1937,10 @@
    "priority": false,
    "bestAnswer": true,
    "hl": [
-    "Your analysis and consideration of options.",
-    "Assessment is your analysis and the options you see, within your role."
-   ]
+    "Assessment is your current findings and trends",
+    "State a concern, not a medical diagnosis"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m38-u6-049",
@@ -1967,7 +2014,18 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Identify the client with the required identifiers",
+    "Every handoff includes a chance to ask",
+    "What needs reassessment, when, and who",
+    "Also cover safety needs, assistance, communication methods"
+   ],
+   "guide": [
+    "reporting|What makes a handoff useful?",
+    "reporting|What goes in shift and transfer reports?"
+   ]
   },
   {
    "id": "m38-u6-051",
@@ -2006,7 +2064,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "It does not prove the order is safe",
+    "Ask the HCP to spell any medication",
+    "is not a read-back"
+   ]
   },
   {
    "id": "m38-u6-052",

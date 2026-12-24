@@ -1,0 +1,86 @@
+[
+ {
+  "lesson": "m38/documentation",
+  "find": "Include teach-back or demonstration results, barriers, and next steps.",
+  "replace": "Include any interpreter used, teach-back or demonstration results, barriers, and next steps.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/documentation",
+  "find": "Continuing health problems and current care needs.",
+  "replace": "Continuing health problems, current care needs, and follow-up visits.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/documentation",
+  "find": "Charting early creates a false record.",
+  "replace": "Charting early creates a false record. The next nurse may skip a dose or repeat one because of it.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/documentation",
+  "find": "A common format is Data, Action, Response (not on the slides).",
+  "replace": "A common format is Data (findings), Action (care given), Response (how the client did after). It is not on the slides.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m38-u6-015",
+  "set": {
+   "hl": [
+    "Use only your own login",
+    "Log off the computer when you are not",
+    "Use access only for those purposes",
+    "The nurse first verifies the caller"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-u6-043",
+  "set": {
+   "hl": [
+    "“Provider aware” is incomplete",
+    "“Teaching done.”",
+    "“Noncompliant.”",
+    "Never document in advance of an event"
+   ],
+   "guide": [
+    "documentation|What goes into a good note?",
+    "documentation|How do I fix errors and late entries?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x1-053",
+  "set": {
+   "hl": [
+    "A planned medicine or assessment may be delayed",
+    "Know your agency’s policy for correcting",
+    "Keep the original entry and the audit trail"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x1-061",
+  "set": {
+   "hl": [
+    "Never document in advance of an event",
+    "The next nurse may skip a dose"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x1-072",
+  "set": {
+   "hl": [
+    "use objective, specific, factual descriptions",
+    "Client shouted, ‘Leave me alone",
+    "actual words in quotation marks"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

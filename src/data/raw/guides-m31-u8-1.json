@@ -190,7 +190,8 @@
      "bullets": [
       "<b>Favorable responses:</b> exercise, yoga, sleep, healthy eating, social support.",
       "<b>Unfavorable responses:</b> smoking, alcohol, overeating, staying inactive, skipping sleep.",
-      "<b>Nursing angle:</b> ask how the client handles stress. A client who says, “I smoke more when I’m stressed,” is adding to their allostatic load."
+      "<b>Nursing angle:</b> ask how the client handles stress. Also ask about sleep and what has changed in life lately. A client who says, “I smoke more when I’m stressed,” is adding to their allostatic load.",
+      "<b>To lower the load:</b> arrange breaks such as respite care, set a bedtime routine, and check blood pressure regularly."
      ],
      "check": {
       "q": "Two clients have the same high-stress job. One runs every morning; the other drinks four beers each night. Who likely has the higher allostatic load?",
@@ -349,13 +350,13 @@
      "body": "<p>Your course says physiologic signs of stress come from the SNS and the neuroendocrine system. Over time, chronic activation can cause disease or even death. This is the <b>mind-body connection</b>.</p><p>On the NCLEX, the data come first. Look for a pattern that matches a stressor. A heart rate that climbs before surgery fits fight-or-flight. A high glucose in a client with diabetes during a family crisis fits cortisol and epinephrine.</p><p>Be careful, though. Pain, bleeding, low oxygen, infection, and low glucose can cause the same signs. Rule out physical causes before you label a finding “just stress.”</p><p><b>North Carolina practice note:</b> NC rules (21 NCAC 36 .0224) make assessment part of RN practice. LPNs participate in assessment and report findings (21 NCAC 36 .0225). Assistive personnel may measure vital signs, but the RN interprets the trend.</p>",
      "bullets": [
       "<b>Vital signs:</b> ↑ HR, ↑ BP, ↑ RR; temperature may dip during the shock phase.",
-      "<b>Glucose:</b> rises with epinephrine and cortisol, even in clients without diabetes; harder to control in diabetes.",
+      "<b>Glucose:</b> rises with epinephrine and cortisol, even in clients without diabetes; harder to control in diabetes. Teach clients with diabetes to check it more often and call if it stays high.",
       "<b>Sleep:</b> trouble falling or staying asleep, waking unrested.",
       "<b>Immune:</b> frequent colds or infections, slow wound healing.",
       "<b>GI:</b> poor appetite, nausea, diarrhea or constipation.",
       "<b>Muscles:</b> tension headaches, neck and back pain, clenched jaw.",
       "<b>Energy:</b> fatigue that grows over time, a sign of a long-running response.",
-      "<b>Not just stress:</b> rising HR with falling BP after surgery suggests bleeding. Chest tightness in heart disease needs an ECG first. Low SpO₂ needs oxygen first.",
+      "<b>Not just stress:</b> rising HR with falling BP after surgery suggests bleeding. Chest tightness in heart disease needs an ECG first. Low SpO₂ needs oxygen first. Raise the head of the bed too.",
       "<b>After a house fire,</b> headache can mean carbon monoxide poisoning. SpO₂ can read falsely normal, so give 100% oxygen per protocol.",
       "<b>Type 1 diabetes with high glucose under stress:</b> check ketones and look for infection, then report.",
       "<b>Clear trigger and no danger signs?</b> Stay, name the fear, ask what worries the client, and coach slow breathing. Then recheck vital signs.",

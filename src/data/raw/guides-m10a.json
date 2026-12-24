@@ -281,7 +281,7 @@
      "heading": "Which inflamed client do I see first?",
      "keyIdea": "Airway threats first, then spreading or systemic inflammation, then stable chronic problems, then local comfort needs.",
      "source": "Added for the NCLEX — not in course materials",
-     "body": "<p>Inflammation is everywhere, so you need a fast way to rank clients. Use the ABCs, then \"systemic before local, unstable before stable.\" Voice changes or lip swelling after a sting, food, or drug outrank every other inflammation finding.</p><p>Spreading redness or red streaks need a prompt systemic check and a report, not watchful waiting. A child with spreading redness or fever after a minor skin injury needs same-day evaluation. If a provider's plan leaves a worsening systemic response unaddressed, use the chain of command.</p><p>You may delegate data collection, like vital signs, to assistive personnel. Assessment, teaching, and deciding what findings mean stay with you.</p>",
+     "body": "<p>Inflammation is everywhere, so you need a fast way to rank clients. Use the ABCs, then \"systemic before local, unstable before stable.\" Voice changes or lip swelling after a sting, food, or drug outrank every other inflammation finding.</p><p>Spreading redness or red streaks need a prompt systemic check and a report, not watchful waiting. A child with spreading redness or fever after a minor skin injury needs same-day evaluation. If a provider's plan leaves a worsening systemic response unaddressed, use the chain of command.</p><p>You may delegate routine data collection (vital signs, intake and output) and basic care like bathing to assistive personnel. Assessment, teaching, and deciding what findings mean stay with you.</p>",
      "steps": [
       "Airway or breathing threat from an overactive response, like throat tightness after IV penicillin: see first.",
       "Local inflammation spreading or turning systemic, like cellulitis with a new red streak and HR 112: see next.",
@@ -523,7 +523,7 @@
      "heading": "Why is it red and warm?",
      "keyIdea": "Chemicals widen the small vessels, so more warm blood flows in; check warmth with the back of your hand.",
      "source": "Inflammation slides 9, 12",
-     "body": "<p>Right after injury, the small vessels narrow briefly. Then histamine, bradykinin, and prostaglandins widen (dilate) them. More blood flows in. It shows as <b>redness</b> and feels <b>warm</b>, because blood comes from the warm core. The extra flow brings oxygen, nutrients, and white cells faster.</p><p>In darker skin, redness can be hard to see. The area may look darker, purplish, or shinier. Rely more on warmth, swelling, and tenderness.</p><p>Check warmth with the <b>back of your hand</b>. That skin is thinner and more sensitive to temperature. Always compare with the same spot on the other side. Asking the client or using a thermometer on the skin is not accurate. Outline redness with a skin marker and note the date and time. Then you can see if it shrinks or spreads.</p>",
+     "body": "<p>Right after injury, the small vessels narrow briefly. Then histamine, bradykinin, and prostaglandins widen (dilate) them. More blood flows in. It shows as <b>redness</b> and feels <b>warm</b>, because blood comes from the warm core. The extra flow brings oxygen, nutrients, and white cells faster.</p><p>In darker skin, redness can be hard to see. The area may look darker, purplish, or shinier. Rely more on warmth, swelling, and tenderness.</p><p>Check warmth with the <b>back of your hand</b>. That skin is thinner and more sensitive to temperature. Always compare with the same spot on the other side. Asking the client or using a thermometer on the skin is not accurate. Inspect in good light so color changes and swelling show. Outline redness with a skin marker and note the date and time. Then you can see if it shrinks or spreads.</p>",
      "example": "A client asks why a minor forearm burn is red and hot a day later. The nurse says, \"Your body widened the small blood vessels so more blood could bring healing cells. The extra blood looks red and feels warm.\" That is vasodilation, not leaking fluid (swelling) or nerve irritation (pain).",
      "check": {
       "q": "A client's left knee hurts after hours of kneeling. How do you check for warmth?",
@@ -1260,7 +1260,7 @@
        [
         "Corticosteroids",
         "Prescription; oral or parenteral",
-        "For severe cases"
+        "Lower prostaglandins too; for severe cases"
        ],
        [
         "Opioids",

@@ -1,0 +1,51 @@
+[
+ {
+  "lesson": "m5/bowel-lifespan",
+  "find": "Delay hardens stool and makes the next BM worse.",
+  "replace": "Delay hardens stool and makes the next BM worse. Give pain medicine and a stool softener as ordered, with fluids, fiber, and walking.",
+  "why": "Adds the care that breaks the cycle."
+ },
+ {
+  "id": "m5q-058",
+  "set": {
+   "hl": [
+    "relaxes smooth muscle, including the GI tract",
+    "Slower movement lets the colon absorb more water",
+    "a sore perineum, stitches, or hemorrhoids make her afraid to go",
+    "surgery and anesthesia slow peristalsis"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m5-x2-058",
+  "set": {
+   "hl": [
+    "Give pain medicine and a stool softener as ordered"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m5-x2-059",
+  "set": {
+   "hl": [
+    "Less movement slows peristalsis",
+    "dental problems, less fresh food",
+    "Many drugs, such as opioids and iron"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m5-x2-062",
+  "set": {
+   "hl": [
+    "should be referred to the primary care provider",
+    "thinner stools, or blood in the stool",
+    "is not a normal part of aging either"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

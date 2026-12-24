@@ -1,0 +1,8 @@
+[
+ {"lesson":"m36/np-assessment-diagnosis","find":"A client response nurses are licensed to treat","replace":"A client response nurses are licensed to treat; it changes as the client improves or declines","why":"The changing nature of a nursing diagnosis was not stated"},
+ {"id":"m36-ad-005","set":{"hl":["A low SpO2, fast breathing, and use of neck muscles","Getting oxygen into the blood"]},"why":"The row naming lung sounds was not highlighted"},
+ {"id":"m36-ad-025","set":{"hl":["never assume impairment, never rush","Give time, face the client, and make sure glasses","New confusion is a red flag","The client is the primary source whenever able"],"guide":["np-assessment-diagnosis|Assessment across the lifespan","np-assessment-diagnosis|Subjective and objective data and their sources"]},"why":"Client-first line was not opened"},
+ {"id":"m36-ad-026","set":{"hl":["Ask what is usual for this child and what has changed","Objective data come from your exam","Parents or guardians are the major source"]},"why":"The exam line was not highlighted"},
+ {"id":"m36-ad-032","set":{"hl":["Check each finding against normal ranges","Group related cues to see what is happening","Ask what is missing or does not fit"]},"why":"The gaps step was not highlighted"},
+ {"id":"m36-ad-042","set":{"hl":["it changes as the client improves or declines","A disease process; fairly uniform across clients"]},"why":"The nursing diagnosis row was not highlighted"}
+]

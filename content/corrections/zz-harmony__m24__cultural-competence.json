@@ -1,0 +1,119 @@
+[
+ {
+  "lesson": "m24/cultural-competence",
+  "find": "The other is to guard against errors and misunderstanding.",
+  "replace": "The other is to guard against errors and misunderstanding. Relatives may soften or leave out bad news. Clients may hold back private concerns in front of them.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "find": "Ask about all of them without judgment.",
+  "replace": "Ask about all of them without judgment, and chart each one.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "find": "No open flame near oxygen; offer battery LED candles",
+  "replace": "Put out any open flame near oxygen first. Then offer battery LED candles",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m24/cultural-competence",
+  "find": "Assess pain and nonverbal cues.",
+  "replace": "Assess pain and nonverbal cues, such as guarding. Offer ordered comfort measures, such as ice and elevation.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m24-cc-002",
+  "set": {
+   "hl": [
+    "Valuing diversity",
+    "Capacity for cultural self-assessment",
+    "Knowledge about different cultures"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-009",
+  "set": {
+   "hl": [
+    "Listen with empathy",
+    "Explain your view of the problem",
+    "Negotiate a plan the client accepts"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-012",
+  "set": {
+   "hl": [
+    "He won’t understand anyway",
+    "Such thoughts can change how fast we answer"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-015",
+  "set": {
+   "hl": [
+    "Brief the interpreter first",
+    "Set up for eye contact",
+    "Speak slowly and clearly, but not loudly",
+    "Plan what you will say",
+    "Avoid jargon, metaphors",
+    "Use teach-back. Ask the client"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-023",
+  "set": {
+   "hl": [
+    "Brief the interpreter first"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-024",
+  "set": {
+   "hl": [
+    "One is to protect the client’s privacy",
+    "Relatives may soften or leave out",
+    "Clients may hold back private concerns"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-039",
+  "set": {
+   "hl": [
+    "The client says cultural needs were met",
+    "The client explains the diagnosis and treatment plan",
+    "The client works with the team when using",
+    "The client meets nutritional needs"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m24-cc-041",
+  "set": {
+   "hl": [
+    "Ask about all of them without judgment",
+    "Then check for herb-drug interactions",
+    "The practice helps or does no harm"
+   ],
+   "guide": [
+    "cultural-competence|Assessment: ask, don’t assume",
+    "cultural-competence|Leininger’s theory and the Purnell model"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

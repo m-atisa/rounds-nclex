@@ -1,0 +1,49 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-wound-care-debridement",
+  "find": "Removal also hurts.",
+  "replace": "Removal also hurts, so give prescribed pain medicine early enough to work during the change, often 30 to 60 minutes before for an oral dose. Soaking the gauze first defeats its purpose.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m21/pressure-injuries-wound-care-debridement",
+  "find": "is the black and yellow shrinking and the red growing?",
+  "replace": "is the black and yellow shrinking and the red growing? New slough or eschar in a red wound means it is getting worse. Measure, document, report, and ask for a revised plan.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m21-x5-002",
+  "set": {
+   "hl": [
+    "Removal also hurts",
+    "Soaking the gauze first defeats"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x5-003",
+  "set": {
+   "hl": [
+    "Watch for infection and report changes",
+    "New slough or eschar in a red wound means"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m21-x5-022",
+  "set": {
+   "hl": [
+    "In a mixed wound, treat the least healthy tissue first",
+    "PROTECT: keep moist, prevent trauma",
+    "Turning, support surfaces, moisture control"
+   ],
+   "guide": [
+    "pressure-injuries-wound-care-debridement|Black wounds: debride",
+    "pressure-injuries-wound-care-debridement|The nurse's role and watching for infection"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

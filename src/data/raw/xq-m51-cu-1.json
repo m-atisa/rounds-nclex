@@ -287,7 +287,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "labored breathing, wheezing, or grunting",
+    "no wet diaper for 8 hours",
+    "Skin color change, petechiae, or rash",
+    "Any trauma; high-pitched cry"
+   ]
   },
   {
    "id": "m51-ipc-009",
@@ -318,7 +325,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "The AAP advises against baby walkers",
+    "They let babies reach stairs and hot things fast",
+    "A stationary play center is safer"
+   ]
   },
   {
    "id": "m51-ipc-010",
@@ -620,7 +633,13 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "explore by touch and move fast",
+    "Raise crib rails fully every time you step away",
+    "Answer parents honestly, in plain words"
+   ]
   },
   {
    "id": "m51-ipc-019",
@@ -656,7 +675,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Quarter grapes lengthwise",
+    "Cook hard vegetables until soft and cut them small"
+   ]
   },
   {
    "id": "m51-ipc-020",
@@ -862,7 +886,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "lock the door, open it to no one",
+    "Say your parent cannot come to the phone",
+    "Post emergency numbers and plan a check-in call"
+   ]
   },
   {
    "id": "m51-ipc-026",
@@ -1024,7 +1054,12 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Giving away belongings is a warning sign",
+    "Ask directly about suicide"
+   ]
   },
   {
    "id": "m51-ipc-031",
@@ -1126,7 +1161,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Teach safe driving: seat belts, no phone",
+    "Never ride with a driver who has been drinking"
+   ]
   },
   {
    "id": "m51-ipc-034",
@@ -1234,7 +1274,15 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Mother and baby wear matching ID bands",
+    "Never leave the baby alone in the room",
+    "Hand the baby only to staff",
+    "Move the baby in the crib, not carried in arms",
+    "Do not share personal details about yourself or the baby"
+   ]
   },
   {
    "id": "m51-ipc-037",
@@ -1301,8 +1349,10 @@
     "injury-prevention-children|Hospital safety: children, pregnant clients, and newborns"
    ],
    "hl": [
-    "After about 20 weeks, have her lie tilted to the left, not flat on her back."
-   ]
+    "Turn her to the left first",
+    "tilted to the left, not flat on her back"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-ipc-039",

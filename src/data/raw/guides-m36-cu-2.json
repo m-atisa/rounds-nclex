@@ -236,7 +236,7 @@
       "Supports <b>continuity of care</b> by communicating with every provider involved.",
       "Tells the nurse which <b>observations and actions to document</b> in progress notes.",
       "Provides <b>documentation for insurance companies</b>.",
-      "Guides the nurse when <b>assigning staff</b> to care for the client."
+      "Guides the nurse when <b>assigning staff</b>. The interventions show how unstable a client is, so the most unstable client goes to the most skilled nurse."
      ],
      "check": {
       "q": "A client has eight nursing diagnoses on admission. What goes on the plan?",
@@ -460,7 +460,7 @@
        ],
        [
         "Goal vs intervention",
-        "What the client will do vs what the nurse will do",
+        "What the client will do vs what the nurse will do, such as assess, teach, comfort, or give a prescribed medicine",
         "“The client will walk…” vs “Assist the client to walk…”"
        ],
        [

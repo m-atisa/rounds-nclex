@@ -205,7 +205,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Close a gap by standardizing care",
+    "Equitable · Care that does not vary"
+   ]
   },
   {
    "id": "m50-x1-007",
@@ -354,7 +359,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Have the client show skills such as inhaler",
+    "confirm the client can get the medicines, and book follow-up",
+    "Cannot afford a discharge medicine"
+   ]
   },
   {
    "id": "m50-x1-011",
@@ -743,7 +754,13 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Child abuse: universal reporting",
+    "Report suspicion without waiting for proof",
+    "Chart the injuries objectively"
+   ]
   },
   {
    "id": "m50-x1-020",
@@ -956,7 +973,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Quality dashboards are built",
+    "Copy-forward or late charting",
+    "Chart at the time of care"
+   ]
   },
   {
    "id": "m50-x1-026",
@@ -1103,7 +1126,16 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Give high-quality care regardless of race",
+    "Cannot afford a discharge medicine"
+   ],
+   "guide": [
+    "qi-foundations|How do ethics, informatics, and law protect quality?",
+    "qi-foundations|How do laws and payment push quality?"
+   ]
   },
   {
    "id": "m50-x1-030",
@@ -1179,7 +1211,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "If staff fear punishment",
+    "Talk with that manager first about how blame",
+    "is used to see whether staff feel comfortable"
+   ]
   },
   {
    "id": "m50-x1-032",
@@ -2087,7 +2125,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "a service given when it will not help",
+    "So are routine daily tests for a stable client"
+   ]
   },
   {
    "id": "m50-x1-054",
@@ -2247,7 +2290,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "audit happens during care, so harm can still be prevented",
+    "Daily check that each central line has a dated dressing"
+   ]
   },
   {
    "id": "m50-x1-058",
@@ -2319,7 +2367,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Nurses review nurses, or surgeons review surgeons",
+    "One discipline is intraprofessional; several is interprofessional",
+    "It includes peer review, audits, and outcomes management"
+   ]
   },
   {
    "id": "m50-x1-060",
@@ -2354,7 +2408,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "compares it with benchmark standards to see whether the standards are met",
+    "If the standard is not met, QI continues"
+   ]
   },
   {
    "id": "m50-x1-061",
@@ -2391,7 +2450,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "A good one is measurable, objective",
+    "events ÷ device days × 1,000",
+    "Do the required steps exist, and are they followed"
+   ]
   },
   {
    "id": "m50-x1-062",
@@ -3391,7 +3456,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Reviewing and trending incident reports",
+    "Root cause analysis after a sentinel event",
+    "Disclosure to the client and family per policy"
+   ]
   },
   {
    "id": "m50-x1-087",
@@ -3784,7 +3855,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Give high-quality care regardless of race",
+    "Legal issues · Following federal"
+   ]
   },
   {
    "id": "m50-x1-098",

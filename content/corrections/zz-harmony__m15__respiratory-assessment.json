@@ -1,0 +1,63 @@
+[
+ {
+  "id": "m15-005",
+  "set": {
+   "hl": [
+    "Restless, anxious, irritable",
+    "Tachycardia (fast heart rate)",
+    "Tachypnea (fast breathing)"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15c-014",
+  "set": {
+   "hl": [
+    "New restlessness, short phrases, and low oxygen that won't improve are all signs of hypoxia",
+    "Judge each number against the client"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15-x1-040",
+  "set": {
+   "hl": [
+    "Bradycardia (slow heart rate)",
+    "Hypotension (low blood pressure)",
+    "Central cyanosis",
+    "Confusion worsening to stupor"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15-x1-044",
+  "set": {
+   "hl": [
+    "Bronchial sounds belong over the trachea, not the lung base",
+    "Upper airway narrowing: swelling or an object",
+    "Wheezing that fades while the client gets drowsy"
+   ],
+   "guide": [
+    "respiratory-assessment|What do normal breath sounds sound like?",
+    "respiratory-assessment|Which abnormal sounds should worry you?",
+    "respiratory-assessment|Common traps"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "nur111-final-242",
+  "set": {
+   "hl": [
+    "Bradycardia (slow heart rate)",
+    "Hypotension (low blood pressure)",
+    "Central cyanosis",
+    "Confusion worsening to stupor"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

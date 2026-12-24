@@ -428,7 +428,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "respected peers who understand the evidence",
+    "teach the evidence and the new steps",
+    "teach clients what to expect and why",
+    "pilot on one unit and track outcomes"
+   ]
   },
   {
    "id": "m45-pro-006",
@@ -732,12 +739,15 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "guide": [
-    "ebp-foundations|Why does new evidence take 17 years?",
-    "ebp-foundations|What is evidence-based practice?"
+    "ebp-foundations|What is evidence-based practice?",
+    "ebp-foundations|Why does new evidence take 17 years?"
    ],
    "hl": [
-    "rubbing red skin"
-   ]
+    "What has been shown to work, for whom, and how well",
+    "What does this person value, believe, and choose",
+    "Habits evidence has retired"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m45-pro-014",
@@ -1294,9 +1304,11 @@
     "research-methods|Who can be in a study?"
    ],
    "hl": [
-    "Stop the research-only step, even if a parent or daughter signed. Then notify the research team.",
-    "Children (need parent permission"
-   ]
+    "Stop the research-only step",
+    "Ask what is bothering them",
+    "Then notify the research team and document their words"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m45-pro-030",
@@ -1704,7 +1716,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Check accurate replication",
+    "Measure intended outcomes and watch for unexpected ones",
+    "Decide: accept, reject, or modify, based on the data"
+   ]
   },
   {
    "id": "m45-pro-042",

@@ -73,7 +73,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "No time to prepare, no clear answers, or daily roles suddenly change",
+    "People who listen and help soften grief",
+    "Lost income, medical bills, and funeral costs",
+    "Unresolved losses and past depression raise the risk"
+   ]
   },
   {
    "id": "m27-gc-003",
@@ -172,7 +179,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "guide": [
+    "grief-nursing-care|Cumulative and less-recognized losses",
+    "grief-nursing-care|Independent interventions: presence, honesty, teaching"
+   ],
+   "hl": [
+    "Name the loss and validate the right",
+    "Refer to groups that recognize the loss",
+    "Offer a safe space to talk without giving advice"
+   ]
   },
   {
    "id": "m27-gc-006",
@@ -698,7 +715,13 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "returns in waves on special dates, and lets the person slowly rebuild daily life",
+    "on anniversaries, holidays, and other important dates",
+    "makes grief last longer and hit harder"
+   ]
   },
   {
    "id": "m27-gc-021",
@@ -930,7 +953,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Always ask the client and family about their wishes",
+    "some require ritual washing by attendants of the same gender"
+   ]
   },
   {
    "id": "m27-gc-028",
@@ -1066,7 +1094,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "warning signs that need help: severe depression"
+   ]
   },
   {
    "id": "m27-gc-032",
@@ -1202,7 +1234,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "grief-nursing-care|Collaborative therapies and medicines",
+    "grief-nursing-care|Age, sex, culture, and substance use"
+   ],
+   "hl": [
+    "The nurse arranges a visit with the chaplain",
+    "The nurse refers to the social worker",
+    "links the client to group therapy, bereavement groups",
+    "Refer for substance use treatment when use is risky"
+   ]
   },
   {
    "id": "m27-gc-036",
@@ -1315,7 +1358,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Evaluate: she sleeps longer, her weight is stable"
+   ]
   },
   {
    "id": "m27-gc-039",

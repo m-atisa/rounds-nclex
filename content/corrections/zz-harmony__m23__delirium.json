@@ -1,0 +1,69 @@
+[
+ {
+  "id": "m23-u6-013",
+  "set": {
+   "hl": [
+    "Physical care means giving oxygen",
+    "Glasses, hearing aids, and other assistive",
+    "Right levels of noise and light",
+    "familiar items without clutter",
+    "Good techniques to limit confusion"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m23-u6-014",
+  "set": {
+   "hl": [
+    "Treat the underlying cause when possible",
+    "Antipsychotics do not fix low oxygen",
+    "A prescriber uses them short-term only"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m23-u6-032",
+  "set": {
+   "hl": [
+    "Bedside examples: oxygen saturation",
+    "Also check: dehydration, poor food intake"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m23-x1-068",
+  "set": {
+   "hl": [
+    "Ask what changed: a new drug",
+    "Substance use or withdrawal",
+    "urinary retention, adverse drug events"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m23-x1-069",
+  "set": {
+   "hl": [
+    "Recovery means no injury",
+    "Perform ADLs",
+    "Sleep-wake pattern restored"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m23-x1-071",
+  "set": {
+   "hl": [
+    "Trained staff use it with its official steps",
+    "Chart the behaviors you saw",
+    "Include the change in handoff"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

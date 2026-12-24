@@ -1,0 +1,67 @@
+[
+ {
+  "id": "m15d-025",
+  "set": {
+   "hl": [
+    "It is the rescue drug as an inhaler or a nebulizer",
+    "Albuterol MDI",
+    "Albuterol nebulizer solution"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-068",
+  "set": {
+   "hl": [
+    "Take oral doses with food in the morning",
+    "Never stop suddenly",
+    "more infections"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-079",
+  "set": {
+   "hl": [
+    "Early: nausea, vomiting, restlessness",
+    "Next: fast heart rate, then an irregular rhythm"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x2-084",
+  "set": {
+   "hl": [
+    "Steroids, salmeterol, and theophylline are taken on a schedule",
+    "Clients should carry the rescue inhaler at all times",
+    "Rinse and spit after each dose"
+   ],
+   "guide": [
+    "respiratory-medications|Rescue or controller?",
+    "respiratory-medications|Inhaled vs. systemic steroids"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "nur111-final-270",
+  "set": {
+   "hl": [
+    "Tremor, nervousness",
+    "Low potassium with frequent or high doses",
+    "The high glucose is a steroid effect",
+    "Theophylline has a narrow safe range",
+    "Blurred vision and urinary retention can occur"
+   ],
+   "guide": [
+    "respiratory-medications|How do albuterol and salmeterol work?",
+    "respiratory-medications|Why is theophylline risky?",
+    "respiratory-medications|What about ipratropium?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

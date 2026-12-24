@@ -105,7 +105,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "diabetes, obesity, peripheral vascular disease",
+    "tinea pedis, lymphedema or lymphatic obstruction",
+    "untreated tooth decay"
+   ]
   },
   {
    "id": "m9-cel-004",
@@ -144,8 +150,9 @@
     "cellulitis|Recognize it: assessment and marking the border"
    ],
    "hl": [
-    "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher"
-   ]
+    "new restlessness or confusion"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m9-cel-005",
@@ -346,7 +353,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Red or dark streaks toward nearby nodes; tender nodes",
+    "Temperature over 38.3°C (101°F), chills",
+    "Teach the client to call for spread in the first 24 to 48 hours"
+   ]
   },
   {
    "id": "m9-cel-011",
@@ -650,7 +663,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "lower the leg to heart level, recheck it, and report"
+   ]
   },
   {
    "id": "m9-cel-020",
@@ -1016,8 +1033,10 @@
     "cellulitis|Recognize it: assessment and marking the border"
    ],
    "hl": [
-    "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher"
-   ]
+    "Fast heart rate or breathing, low blood pressure",
+    "Report any spread"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m9-cel-030",
@@ -1053,7 +1072,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Infants can become septic fast",
+    "higher risk of sepsis",
+    "Most common in children under 3 and adults over 50"
+   ]
   },
   {
    "id": "m9-cel-031",
@@ -1092,7 +1117,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "use a medical interpreter, not her son",
+    "recheck every 2 hours",
+    "check foot pulses and color",
+    "aloud and in large print for her cataracts",
+    "take every antibiotic dose, even at night"
+   ]
   },
   {
    "id": "m9-cel-032",
@@ -1164,7 +1197,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Fluctuant lump, pus or drainage",
+    "has pus, drainage, a boil (furuncle), or an abscess",
+    "are often mistaken for a"
+   ]
   },
   {
    "id": "m9-cel-034",

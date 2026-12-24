@@ -1,0 +1,170 @@
+[
+ {
+  "lesson": "m44/morality",
+  "find": "Staff and supplies go first to those who will benefit most.",
+  "replace": "Staff and supplies go first to those likely to live with care and likely to die without it.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m44/morality",
+  "find": "vital signs and symptoms.",
+  "replace": "vital signs and symptoms. Already home? Call the charge nurse now so someone can assess the client.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m44/morality",
+  "find": "or quitting without addressing the cause.",
+  "replace": "or quitting without addressing the cause. Coping is working when the nurse sees the family’s goals and can speak up.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m44/morality",
+  "find": "Report suspicion; do not wait for proof.",
+  "replace": "Report suspicion; do not wait for proof. Keep the child safe, chart what you see, and quote the caregiver’s story.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m44-pro-032",
+  "set": {
+   "hl": [
+    "rate his pain, and ask what he understands",
+    "explain the prescribed opioid",
+    "review his pain management plan together",
+    "report the medication error or miscommunication"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-pro-039",
+  "set": {
+   "hl": [
+    "Use interdisciplinary ethics committees, even for routine",
+    "Pursue ethics education, and practice",
+    "Make sure nursing has a voice"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-061",
+  "set": {
+   "hl": [
+    "Staff and supplies go first to those likely to live",
+    "A client who cannot survive gets comfort care"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-062",
+  "set": {
+   "hl": [
+    "Stay, ask what is driving the request",
+    "nurses must not give an aid-in-dying drug"
+   ],
+   "guide": [
+    "ethical-dilemmas|End-of-life choices: what is allowed?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-066",
+  "set": {
+   "hl": [
+    "Results are private, but HIV",
+    "Standard precautions protect you"
+   ],
+   "guide": [
+    "ethical-dilemmas|HIV and genetic testing: whose information?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-067",
+  "set": {
+   "hl": [
+    "Already home? Call the charge nurse now",
+    "Hiding an error is the opposite"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-073",
+  "set": {
+   "hl": [
+    "Coping is working when the nurse"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-076",
+  "set": {
+   "hl": [
+    "One ICU bed, two critically ill clients",
+    "A capable older adult who falls often",
+    "It is a dilemma about how to act"
+   ],
+   "guide": [
+    "morality|Is it a true moral dilemma?",
+    "morality|Worked case: the promise and the prognosis"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-078",
+  "set": {
+   "hl": [
+    "Human error (an accidental slip)",
+    "At-risk behavior (a drift",
+    "Reckless behavior (conscious disregard"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-080",
+  "set": {
+   "hl": [
+    "theories judge an act only by its outcome",
+    "the greatest good for the greatest number"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-081",
+  "set": {
+   "hl": [
+    "Fidelity is keeping promises and staying faithful",
+    "Small ones count",
+    "If an emergency delays you"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-082",
+  "set": {
+   "hl": [
+    "Feelings: guilt, hope, or shame",
+    "Words: ought, should"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m44-x1-083",
+  "set": {
+   "hl": [
+    "Child maltreatment: NC is a universal"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

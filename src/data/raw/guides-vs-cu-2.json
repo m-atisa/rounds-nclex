@@ -285,7 +285,7 @@
      "heading": "Pulse sites: pick the site that fits the question",
      "keyIdea": "Choose the site by why you are assessing and what you can reach; nurses do assess femoral pulses.",
      "source": "Unit 1 slides, Vital Signs, slide 11; uses and CPR sites added for the NCLEX",
-     "body": "<p>Choose the site by your question. Do you need a heart rate? Or do you need to know whether blood reaches a limb? Also think about which site you can reach safely.</p><p>Your slides say nurses do not typically assess the femoral pulse. In practice, nurses assess it often. After a heart catheterization through the groin, you check the femoral site and the pulses below it on a set schedule. The femoral is also a pulse-check site for a child during CPR. It may be the only pulse you can feel when blood pressure is very low.</p>",
+     "body": "<p>Choose the site by your question. Do you need a heart rate? Or do you need to know whether blood reaches a limb? Also think about which site you can reach safely.</p><p>Your slides say nurses do not typically assess the femoral pulse. In practice, nurses assess it often. After a heart catheterization through the groin, you check the femoral site and the pulses below it on a set schedule. Look for bleeding or swelling at the site, and check the foot’s color, warmth, and sensation. The femoral is also a pulse-check site for a child during CPR. It may be the only pulse you can feel when blood pressure is very low.</p>",
      "table": {
       "headers": [
        "Site",
@@ -601,12 +601,11 @@
       "a": "Give the prescribed pain medicine, then coach deep breathing and incentive spirometry. Recheck rate, depth, and SpO₂."
      },
      "bullets": [
-      [
-       "<b>After an opioid, slow but easy to wake:</b> stay, keep the client awake, and coach deep breaths. Hold more opioid, raise the head of the bed, and call the provider.",
-       "<b>Hard to wake or barely breathing:</b> support breathing, give prescribed naloxone, and call for help.",
-       "<b>Drowsy and vomiting:</b> turn the client on the side first, with suction close by.",
-       "<b>Rib pain plan is working:</b> slower, deeper breaths, spirometer goal met, and steady SpO₂."
-      ]
+      "<b>After an opioid, slow but easy to wake:</b> stay, keep the client awake, and coach deep breaths. Hold more opioid, raise the head of the bed, and call the provider.",
+      "<b>Hard to wake or barely breathing:</b> support breathing, give prescribed naloxone, and call for help.",
+      "<b>Drowsy and vomiting:</b> turn the client on the side first, with suction close by.",
+      "<b>Rib pain plan is working:</b> slower, deeper breaths, spirometer goal met, and steady SpO₂.",
+      "<b>Low SpO₂ with new confusion:</b> the brain may lack oxygen. Sit the client up, give prescribed oxygen, and call for help now."
      ]
     },
     {
@@ -628,17 +627,15 @@
       "a": "The reading is probably false; the sensor is missing beats. Warm the hand or change sites, and recheck before acting on 82%."
      },
      "bullets": [
-      [
-       "<b>Movement or shivering</b> also breaks the signal.",
-       "<b>Low hemoglobin:</b> SpO₂ can be normal while the tissues still lack oxygen. It shows the percent of hemoglobin that is full, not how much hemoglobin there is."
-      ]
+      "<b>Movement or shivering</b> also breaks the signal.",
+      "<b>Low hemoglobin:</b> SpO₂ can be normal while the tissues still lack oxygen. It shows the percent of hemoglobin that is full, not how much hemoglobin there is."
      ]
     },
     {
      "heading": "Common traps with pulse, breathing, and SpO₂",
      "keyIdea": "Most errors come from wrong timing, ignoring baseline, trusting a number that does not fit, or acting before gathering data.",
      "source": "Unit 1 slides, Vital Signs, slides 10–20; traps and NC note added for the NCLEX",
-     "body": "<p><b>North Carolina practice note:</b> the NC Board of Nursing’s Nurse Aide I task list includes measuring temperature, pulse, respirations, and blood pressure. The RN may delegate the measuring (21 NCAC 36 .0401 and .0403). Interpreting the values and deciding what to do stay with the nurse. Pulse oximetry is not on the Board’s core aide list, so agency policy and your check of the aide’s skill decide. Tell the aide exactly which values to report right away.</p>",
+     "body": "<p><b>North Carolina practice note:</b> the NC Board of Nursing’s Nurse Aide I task list includes measuring temperature, pulse, respirations, and blood pressure. The RN may delegate the measuring (21 NCAC 36 .0401 and .0403). Interpreting the values and deciding what to do stay with the nurse. Pulse oximetry is not on the Board’s core aide list, so agency policy and your check of the aide’s skill decide. Tell the aide exactly which values to report right away. For stable adults: pulse under 60, over 100, or irregular; respirations under 10 or over 24; any labored breathing.</p>",
      "bullets": [
       "<b>Trap:</b> counting an irregular pulse for 30 seconds and doubling it. <b>Better:</b> a full 60-second apical count.",
       "<b>Trap:</b> calling an older adult’s pulse of 90 “fast.” <b>Better:</b> 60–100 is normal at every adult age; compare with baseline.",

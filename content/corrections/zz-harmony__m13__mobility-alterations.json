@@ -1,0 +1,115 @@
+[
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "Report a hot spot, foul smell, or drainage.",
+  "replace": "Report a hot spot, foul smell, drainage, numbness, or toes or fingers that will not move.",
+  "why": "Cast teaching lacked the nerve and movement warning signs."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "cover with a sterile dressing. Expect",
+  "replace": "cover with a sterile dressing and splint the limb. Expect",
+  "why": "Splinting is part of first care."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "new loss of bowel or bladder control, numbness in the groin",
+  "replace": "new loss of bowel or bladder control, trouble starting urine, numbness in the groin",
+  "why": "Retention is a cauda equina sign."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "so watch breathing first.",
+  "replace": "so watch breathing first. For shallow breaths or falling oxygen, give oxygen and call the rapid response team.",
+  "why": "The action for failing breathing was missing."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "Teach a wide stance and slow position changes.",
+  "replace": "Teach a wide stance, lifting the toes with each step, and slow position changes. If the feet freeze, rock side to side to restart.",
+  "why": "Freezing strategy was missing."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "Sudden red, hot, swollen big toe",
+  "replace": "Sudden red, hot, swollen big toe. To prevent flares: fluids, less alcohol, and fewer purine foods such as liver, sardines, and shellfish",
+  "why": "Diet examples were missing."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "limit long sitting with hips bent.",
+  "replace": "limit long sitting with hips bent. Do the prescribed exercises that keep the knee and hip straight.",
+  "why": "Exercise prevents contracture."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "append": {
+   "section": "Amputation: residual limb care and complications",
+   "field": "steps",
+   "value": "Teach daily checks of the residual limb with a mirror. Report redness, warmth, drainage, or skin breakdown."
+  },
+  "why": "Home limb checks were missing."
+ },
+ {
+  "lesson": "m13/mobility-alterations",
+  "find": "Keep the head of the bed as low as the client's condition allows, and float the heels.",
+  "replace": "Keep the head of the bed at or below 30 degrees if the client's condition allows, and float the heels.",
+  "why": "Gives the usual limit."
+ },
+ {
+  "id": "m13-ma-009",
+  "set": {
+   "hl": [
+    "paralysis of the breathing muscles, so watch breathing first",
+    "give oxygen and call the rapid response team"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-ma-021",
+  "set": {
+   "hl": [
+    "fluids, less alcohol, and fewer purine foods"
+   ],
+   "guide": [
+    "mobility-alterations|Osteoarthritis and other joint disorders"
+   ]
+  },
+  "why": "Opens the row that names the foods."
+ },
+ {
+  "id": "m13-ma-029",
+  "set": {
+   "hl": [
+    "Teach daily checks of the residual limb with a mirror",
+    "Wrap or apply a shrinker from far to near",
+    "Do the prescribed exercises that keep the knee and hip straight",
+    "Report redness, warmth, drainage"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m13-ma-032",
+  "set": {
+   "hl": [
+    "Leg exercises, early walking, fluids, compression devices",
+    "keep pillows out from under the knees"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "nur111-final-243",
+  "set": {
+   "hl": [
+    "immobility can cause atelectasis",
+    "VTE: one calf swollen",
+    "Constipation and ileus: no stool",
+    "Atrophy, contractures, footdrop"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

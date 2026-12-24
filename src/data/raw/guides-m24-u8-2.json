@@ -169,7 +169,7 @@
      "heading": "Gender and sex: different risks, different symptoms",
      "keyIdea": "Sex is biology and gender is social role and identity; both shape health risks, access to care, and even how a disease presents.",
      "source": "Culture and Diversity slides 15–16; Module 24 study guide, p. 1809 and glossary",
-     "body": "<p><b>Sex</b> is biology: chromosomes, hormones, and anatomy. <b>Gender</b> is the roles, behaviors, and identity a society links with being a man, a woman, or neither. The traditional view has two boxes, male and female. Not everyone fits neatly into them. A <b>transgender</b> person has a gender identity that differs from the sex assigned at birth. Some people are nonbinary, and some are born with intersex traits.</p><p>How much men and women differ is often set by culture. Your slide says gender shapes four things: exposure to health risks, access to health information and services, health outcomes, and the social and economic effects of illness. Men and women also have different health promotion needs.</p><p><b>Bias</b> is favoring one group or person over another. Gender bias results in <b>sexism</b>. Gender norms vary, so what one culture calls sexism another may not. Learn the client's view before judging. Then make sure gender never limits the care they receive.</p>",
+     "body": "<p><b>Sex</b> is biology: chromosomes, hormones, and anatomy. <b>Gender</b> is the roles, behaviors, and identity a society links with being a man, a woman, or neither. The traditional view has two boxes, male and female. Not everyone fits neatly into them. A <b>transgender</b> person has a gender identity that differs from the sex assigned at birth. Some people are nonbinary, and some are born with intersex traits.</p><p>How much men and women differ is often set by culture. Your slide says gender shapes four things: exposure to health risks, access to health information and services, health outcomes, and the social and economic effects of illness. Men and women also have different health promotion needs. A woman caring for family may skip her own screenings. Some women need a partner’s permission or a ride to get care.</p><p><b>Bias</b> is favoring one group or person over another. Gender bias results in <b>sexism</b>. Gender norms vary, so what one culture calls sexism another may not. Learn the client's view before judging. Then make sure gender never limits the care they receive.</p>",
      "bullets": [
       "<b>Heart attack, the classic example:</b> chest pain or pressure is the most common symptom in women, just as in men (American Heart Association).",
       "Women are more likely than men to also have shortness of breath, nausea or vomiting, extreme fatigue, dizziness, and pain that radiates (spreads) to the back, jaw, or arms.",
@@ -183,7 +183,7 @@
      "source": "Culture and Diversity slide 17; Module 24 study guide, pp. 1809–1810, 1812–1814, 1819",
      "body": "<p>Your course calls the concept of race <b>complex</b>. Race was historically defined by physical features linked to geographic origin, such as skin color. Your study guide adds that race is a <b>social construct</b> with little biological basis. Genetic differences within a racial group are larger than the average differences between groups.</p><p><b>Racism</b> is the oppression of a group based on perceived race. It is not only rude words from one person. It also includes <b>policies, procedures, traditions, and rules</b> that benefit one group over another. This is called structural or institutional racism. A rule can be racist in effect even when no one means harm.</p><p>Racism changes health and care. Racial and ethnic minority groups have higher rates of chronic conditions such as hypertension, diabetes, and asthma. Your study guide notes that Black clients and other people of color often have their pain undertreated. Children in emergency departments are included. Causes include provider bias, poor pain assessment, and distrust that leads clients to hold back information.</p>",
      "bullets": [
-      "Assess pain with a standard scale for every client, and treat by the client's report and the protocol, not by appearance or calmness.",
+      "Assess pain with a standard scale for every client, and treat by the client's report and the protocol, not by appearance or calmness. Compare unit pain data by race and ethnicity to find gaps.",
       "Never assume a diagnosis or drug response from how someone looks.",
       "Notice your own <b>implicit bias</b>: automatic attitudes you did not choose but can correct.",
       "<b>Example of structural racism:</b> an older kidney function formula adjusted results by race. It made some Black clients look healthier than they were and delayed transplant listing. Race-free formulas are now the standard."
@@ -212,8 +212,8 @@
        ],
        [
         "Unhoused",
-        "Where will you sleep? Can you keep insulin cool? Where will you get meals?",
-        "Fit the plan to real life: simple schedules, shelter and clinic lists, skin and foot checks"
+        "Where will you sleep? Can you keep insulin cool? Where will you get meals? Do you have a phone and a ride?",
+        "Fit the plan to real life: simple schedules, clinic lists, skin and foot checks. Before discharge, confirm a safe, warm place to sleep with social work"
        ],
        [
         "Undocumented",
@@ -251,12 +251,13 @@
      "heading": "Disability and age: depending on others",
      "keyIdea": "Clients with disabilities, children, and older adults depend on others for basic needs, so their risks climb when support or respect fails.",
      "source": "Culture and Diversity slide 20; Module 24 study guide, pp. 1812–1814",
-     "body": "<p>People with <b>intellectual disabilities</b> get poorer health care than the general population. They often have several complex, chronic conditions at once. A common error is <b>diagnostic overshadowing</b>: blaming a new symptom on the disability. Agitation may really be pain or infection.</p><p>People with <b>physical disabilities</b> may have trouble taking part in health promotion and self-care. Think of an exam table they cannot climb onto or a scale that cannot hold a wheelchair. Unfair treatment of people with disabilities is called <b>ableism</b>.</p><p><b>Children and older adults</b> are vulnerable populations. They depend on others for nutrition, health care, transportation, and personal safety. Your course notes they are more likely to live in poverty. <b>Ageism</b> is discrimination against older adults. It shows up as speaking to the daughter instead of the client. It also shows up as calling new confusion \"just old age.\"</p>",
+     "body": "<p>People with <b>intellectual disabilities</b> get poorer health care than the general population. They often have several complex, chronic conditions at once. A common error is <b>diagnostic overshadowing</b>: blaming a new symptom on the disability. Agitation may really be pain or infection.</p><p>People with <b>physical disabilities</b> may have trouble taking part in health promotion and self-care. Think of an exam table they cannot climb onto or a scale that cannot hold a wheelchair. Unfair treatment of people with disabilities is called <b>ableism</b>.</p><p><b>Children and older adults</b> are vulnerable populations. They depend on others for nutrition, health care, transportation, and personal safety. Your course notes they are more likely to live in poverty. <b>Ageism</b> is discrimination against older adults. It shows up as speaking to the daughter instead of the client. It also shows up as skipping teaching because an older adult “cannot learn,” or as calling new confusion \"just old age.\"</p>",
      "bullets": [
-      "Speak directly to the client, not the caregiver, and ask how they communicate and what help they want.",
+      "Speak directly to the client, not the caregiver, and ask how they communicate and what help they want. Use short, simple sentences. Ask the caregiver about usual behavior and signs of pain.",
       "Treat new confusion in an older adult as a change to assess, such as delirium or infection, not normal aging.",
       "Plan who will provide food, rides, medicines, and safety after discharge, and watch for abuse or neglect.",
-      "Watch for sensory and mobility barriers, polypharmacy, social isolation, and caregiver strain."
+      "Watch for sensory and mobility barriers, polypharmacy, social isolation, and caregiver strain.",
+      "<b>Remove the barrier:</b> arrange a height-adjustable table, a wheelchair scale, and safe lift help so the client gets the full exam."
      ]
     },
     {

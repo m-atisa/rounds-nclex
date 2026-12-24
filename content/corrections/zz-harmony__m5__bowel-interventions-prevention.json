@@ -1,0 +1,7 @@
+[
+ {"lesson":"m5/bowel-interventions-prevention","find":"may have a fluid limit. Follow orders.","replace":"may have a fluid limit. Follow orders and spread the allowed fluid across the day.","why":"Spreading a restricted fluid allowance was not stated"},
+ {"lesson":"m5/bowel-interventions-prevention","find":"Fluid, fiber, training, Kegels, hygiene, and ostomy care are independent.","replace":"Fluid, fiber, diet teaching, training, Kegels, hygiene, and ostomy care are independent.","why":"Diet teaching was missing from the independent list"},
+ {"id":"m5q-050","set":{"hl":["Keep a healthy weight","Don't delay voiding or defecation","Don't smoke"]},"why":"The prompt toileting line was not highlighted"},
+ {"id":"m5-x2-037","set":{"hl":["Extra belly weight presses on the bladder","Anesthesia slows peristalsis","Opioids and iron constipate","Low fiber causes constipation"]},"why":"The obesity row was not highlighted"},
+ {"id":"m5-x2-042","set":{"hl":["Teach the client never to ignore the urge","Sit upright, feet supported, leaning slightly forward","Bowel training uses the same time each day","Give privacy and enough time"]},"why":"The urge line was not highlighted"}
+]

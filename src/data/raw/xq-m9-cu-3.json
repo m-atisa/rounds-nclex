@@ -70,7 +70,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "giving each dose over at least 60 minutes",
+    "such as NSAIDs. Ask the provider about a safer pain medicine",
+    "Monitor creatinine, BUN, urine output",
+    "Draw levels exactly when ordered"
+   ]
   },
   {
    "id": "m9-abx-003",
@@ -209,7 +216,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Check each allergy and the reaction it caused",
+    "Collect ordered cultures before the first dose",
+    "Check baseline creatinine, BUN, CBC",
+    "Ask about pregnancy and breastfeeding",
+    "Give the first dose where you can watch"
+   ]
   },
   {
    "id": "m9-abx-007",
@@ -311,7 +326,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Ask about ringing in the ears, hearing loss, dizziness",
+    "Watch creatinine, BUN, urine output",
+    "Report urine under 30 mL an hour"
+   ]
   },
   {
    "id": "m9-abx-010",
@@ -549,7 +570,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Long use can also damage nerves and vision",
+    "weekly CBC; limit aged cheese",
+    "With SSRIs or other serotonin drugs"
+   ]
   },
   {
    "id": "m9-abx-017",
@@ -970,7 +997,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Teach sun protection",
+    "Give doxycycline with a full glass of water",
+    "Space doses 2 to 3 hours from antacids"
+   ]
   },
   {
    "id": "m9-abx-029",
@@ -1305,13 +1338,17 @@
    "difficulty": 3,
    "clientNeed": "Safety and Infection Control",
    "guide": [
-    "antibiotics-pharmacology|Penicillins and beta-lactamase inhibitor combinations",
+    "antibiotics-pharmacology|Common traps: antibiotic look-alikes",
     "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys",
     "antibiotics-pharmacology|Cephalosporins: generations, cross-reactivity, and cefotetan"
    ],
    "hl": [
-    "long-acting form for deep IM injection only. Never give it IV."
-   ]
+    "deep IM only",
+    "Both bind calcium, iron, and antacids",
+    "giving each dose over at least 60 minutes",
+    "Ceftriaxone must not be given with IV calcium"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m9-abx-039",

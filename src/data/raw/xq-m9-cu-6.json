@@ -71,7 +71,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Look for high fever, chills, malaise, and vomiting",
+    "Tapping the costovertebral angle (CVA) hurts",
+    "fever, chills, flank pain, CVA tenderness, and vomiting point to the kidney"
+   ]
   },
   {
    "id": "m9-uti-003",
@@ -184,7 +190,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "hand hygiene, sterile equipment, aseptic technique",
+    "Secure to the thigh",
+    "Bag below the bladder, even in transport, and off the floor",
+    "review need daily; use nurse-driven removal protocols"
+   ]
   },
   {
    "id": "m9-uti-006",
@@ -312,7 +325,13 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "separate the labia and clean front to back",
+    "Keep the labia apart while voiding",
+    "Start voiding into the toilet, catch the midstream in the sterile cup"
+   ]
   },
   {
    "id": "m9-uti-010",
@@ -414,7 +433,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "every 3–4 hours, and before and after intercourse",
+    "front to back",
+    "2–2.5 L a day unless restricted"
+   ]
   },
   {
    "id": "m9-uti-013",
@@ -517,7 +542,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Look for new confusion, behavior change, incontinence, falls, poor appetite",
+    "or normal vital signs can occur"
+   ]
   },
   {
    "id": "m9-uti-016",
@@ -748,7 +778,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "is highest with UTI before age 1, delayed treatment, blockage, or repeat pyelonephritis",
+    "reflux and delayed treatment scar young kidneys"
+   ]
   },
   {
    "id": "m9-uti-023",
@@ -1305,7 +1340,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 1,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Aging; female anatomy and short urethra; neurogenic bladder",
+    "Wiping back to front; infrequent voiding; holding urine",
+    "Diabetes, constipation, bowel incontinence, catheters, cystoscopy"
+   ]
   },
   {
    "id": "m9-uti-039",

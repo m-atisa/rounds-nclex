@@ -1810,7 +1810,13 @@
    "rationale": "Anaphylaxis is the same set of inflammatory mediators released everywhere at once. Vasodilation and capillary leak cause hypotension, tachycardia, and airway swelling; bronchoconstriction causes wheezing; histamine causes hives and flushing. Two or more systems involved right after a new drug is enough to act.",
    "takeaway": "Anaphylaxis signs = mediator effects everywhere: airway swelling, wheeze, low BP with fast HR, hives.",
    "hintContent": "Predict what vasodilation, capillary leak, and bronchoconstriction would do throughout the body.",
-   "hintStrategy": "For each finding ask whether mediator release would push it in that direction; reject findings that go the opposite way."
+   "hintStrategy": "For each finding ask whether mediator release would push it in that direction; reject findings that go the opposite way.",
+   "hlChecked": true,
+   "hl": [
+    "Low BP, fast or abnormal heart rhythm, dizziness, shock",
+    "hoarse voice; stridor; wheezing; hard to breathe",
+    "Hives, itching, flushing"
+   ]
   },
   {
    "id": "m10-028",
@@ -1849,7 +1855,14 @@
    "rationale": "Local findings occur at the inflamed organ (crackles and pain over the affected lobe). Systemic findings show mediators have reached the whole body: T above 38.5 °C or below 36 °C, HR above 90, RR above 20, and WBC above 12,000/mm³ or increased bands. A total WBC just under the cutoff still counts when the bands are high, and a value sitting exactly at a 'more than' cutoff does not.",
    "takeaway": "Systemic = T >38.5 °C or <36 °C, HR >90, RR >20, WBC >12,000 OR ↑ bands; a value exactly at the cutoff does not count.",
    "hintContent": "Sort findings into local (at the lung) and systemic, using the exact course cutoffs and the WBC differential.",
-   "hintStrategy": "Compare each number to its cutoff, noting where the cutoff says 'more than'; for the WBC, check both the total and the bands."
+   "hintStrategy": "Compare each number to its cutoff, noting where the cutoff says 'more than'; for the WBC, check both the total and the bands.",
+   "hlChecked": true,
+   "hl": [
+    "Above 38.5 °C (101.3 °F) or below 36 °C",
+    "Above 90 beats/min",
+    "Above 12,000/mm³ or increased bands",
+    "A value exactly at the cutoff"
+   ]
   },
   {
    "id": "m10-029",
@@ -1982,7 +1995,14 @@
    "rationale": "In Stage 3, granulation tissue grows in and fibroblasts deposit collagen. The nurse supports this with protein (building blocks), vitamin C (collagen formation), carbohydrates and fluids, position changes for circulation, and gentle handling of fragile granulation tissue.",
    "takeaway": "Repair needs protein, vitamin C, fluids, and gentle protection of fragile granulation tissue.",
    "hintContent": "Connect what happens in the reparative phase (granulation, collagen) with the nutrients and care that support it.",
-   "hintStrategy": "Ask whether each action supplies building blocks or protects new tissue; reject any that deprive or damage it."
+   "hintStrategy": "Ask whether each action supplies building blocks or protects new tissue; reject any that deprive or damage it.",
+   "hlChecked": true,
+   "hl": [
+    "Protein builds new tissue",
+    "Vitamin C builds collagen",
+    "Fluids replace losses",
+    "Protect fragile granulation tissue"
+   ]
   },
   {
    "id": "m10-032",

@@ -1,0 +1,55 @@
+[
+ {
+  "lesson": "m6/fe-iv-solutions",
+  "find": "and report numbers.",
+  "replace": "and weights, and report numbers.",
+  "why": "Item keys weights as an AP task"
+ },
+ {
+  "id": "m6q-035",
+  "set": {
+   "hl": [
+    "Isotonic fluids have about the same concentration as blood",
+    "They raise vessel and ECF volume",
+    "It has sodium, potassium, calcium, and lactate",
+    "LR's lactate is turned into bicarbonate"
+   ],
+   "guide": [
+    "fe-iv-solutions|What do normal saline and LR do?",
+    "fe-iv-solutions|What makes lactated Ringer's special?"
+   ]
+  },
+  "why": "Concentration line was not highlighted"
+ },
+ {
+  "id": "m6-x2-020",
+  "set": {
+   "hl": [
+    "Edema: swelling from fluid",
+    "Ascites: fluid in the abdomen",
+    "Low blood pressure: less fluid",
+    "Slow wound healing"
+   ]
+  },
+  "why": "Ascites line was not highlighted"
+ },
+ {
+  "id": "m6-x2-024",
+  "set": {
+   "hl": [
+    "and weights, and report numbers"
+   ]
+  },
+  "why": "Weights now taught"
+ },
+ {
+  "id": "m6-x2-026",
+  "set": {
+   "hl": [
+    "You watch his blood glucose",
+    "You count the volume as intake and watch for overload"
+   ]
+  },
+  "why": "Glucose line was not highlighted"
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "id": "m16-hfr-003",
+  "set": {
+   "hl": [
+    "When potassium is low, more digoxin binds",
+    "So do kidney decline and older age",
+    "A small body size raises risk too",
+    "Amiodarone, verapamil, and some antibiotics"
+   ]
+  },
+  "why": "Potassium, kidney and body size lines were not highlighted"
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "chest x-ray, lung function, and thyroid and liver tests before long-term use",
+  "replace": "chest x-ray, lung function tests, eye exam, and thyroid and liver tests before long-term use",
+  "why": "Baseline list left out the eye exam"
+ },
+ {
+  "id": "m16-hfr-014",
+  "set": {
+   "hl": [
+    "eye exam, and thyroid and liver tests before long-term use"
+   ]
+  },
+  "why": "Points to the complete baseline list"
+ },
+ {
+  "id": "m16-hfr-018",
+  "set": {
+   "hl": [
+    "Use an infusion pump only",
+    "A central line is preferred",
+    "Check BP every few minutes",
+    "mottled fingers and toes"
+   ]
+  },
+  "why": "Pump and central line bullets were not highlighted"
+ },
+ {
+  "id": "m16-hfr-033",
+  "set": {
+   "hl": [
+    "Hypotension: watch BP closely",
+    "Report new ectopy or runs of VT"
+   ]
+  },
+  "why": "Hypotension line was not highlighted"
+ },
+ {
+  "id": "m16-hfr-034",
+  "set": {
+   "hl": [
+    "New cough, shortness of breath, crackles",
+    "Slow pulse, dizziness, long PR"
+   ]
+  },
+  "why": "Bradycardia row was not highlighted"
+ },
+ {
+  "lesson": "m16/cv-heart-rhythm-medications",
+  "find": "Cardiac arrest; anaphylaxis (IM); added pressor in shock",
+  "replace": "Cardiac arrest; anaphylaxis (first dose IM, mid-outer thigh); added pressor in shock",
+  "why": "Names the first route and site for anaphylaxis"
+ },
+ {
+  "id": "m16-hfr-042",
+  "set": {
+   "hl": [
+    "poor appetite, nausea, vomiting",
+    "yellow-green halos around lights",
+    "bradycardia, heart block, extra beats"
+   ]
+  },
+  "why": "GI and heart lines were not highlighted"
+ }
+]

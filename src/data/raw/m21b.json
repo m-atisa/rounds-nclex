@@ -827,7 +827,12 @@
    "hintContent": "Recall which direction the Braden scale runs, what blanching redness means, and the repositioning interval for a bedbound client.",
    "hintStrategy": "Decide first whether an injury exists or only risk; then pick the action that matches that conclusion and the size of the risk.",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A low score means high risk",
+    "starting with turning at least every 2 hours on a pressure-relief surface"
+   ]
   },
   {
    "id": "m21b-002",
@@ -951,7 +956,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall what the blanch test, temperature changes, and edema over a pressure point each tell you, and how Stage 1 looks in dark skin.",
-   "hintStrategy": "Judge each pairing on its own: is the finding described accurately, and is the meaning attached to it correct?"
+   "hintStrategy": "Judge each pairing on its own: is the finding described accurately, and is the meaning attached to it correct?",
+   "hlChecked": true,
+   "hl": [
+    "Red area that stays red when pressed",
+    "Warmer than nearby skin",
+    "Spongy, boggy tissue"
+   ]
   },
   {
    "id": "m21b-005",
@@ -1414,10 +1425,11 @@
     "pressure-injuries-staging|Stage 4: down to muscle, tendon, or bone"
    ],
    "hl": [
-    "goes through the whole skin into fat",
-    "Over the heel or ankle, there is little fat.",
-    "means you can see or feel muscle, tendon, bone, or other supporting structures."
-   ]
+    "Yellow, slightly lumpy fat may show",
+    "A Stage 3 wound there may look shallow even though it is full thickness",
+    "Stage 4 means you can see or feel muscle"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m21b-020",
@@ -1457,7 +1469,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Recall what the blanch test and palpation for temperature and firmness reveal, and how Stage 1 differs from Stage 2.",
-   "hintStrategy": "First sort by whether the skin is intact; then keep only intact-skin findings that signal damage rather than normal redness."
+   "hintStrategy": "First sort by whether the skin is intact; then keep only intact-skin findings that signal damage rather than normal redness.",
+   "hlChecked": true,
+   "hl": [
+    "look for darkening and confirm by touch",
+    "it may feel warmer, cooler, firmer",
+    "The client may say it is sore"
+   ]
   },
   {
    "id": "m21b-022",
@@ -1565,7 +1583,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "hintContent": "Recall the wound assessment elements on the slide, the RYB colors, and the names of the exudate types.",
-   "hintStrategy": "Ask of each entry: could another nurse measure or reproduce it next week? Subjective adjectives fail that test."
+   "hintStrategy": "Ask of each entry: could another nurse measure or reproduce it next week? Subjective adjectives fail that test.",
+   "hlChecked": true,
+   "hl": [
+    "Location and stage",
+    "length runs head to toe",
+    "how far and where",
+    "Wound bed color by percent",
+    "intact, red, or macerated",
+    "use a pain scale, including"
+   ]
   },
   {
    "id": "m21b-025",
@@ -2063,7 +2090,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "hintContent": "Recall the medications the slide lists as impairing healing and which healing phase each one disrupts.",
-   "hintStrategy": "Each option pairs a drug with a reason; select it only if the drug truly delays healing and the reason is accurate."
+   "hintStrategy": "Each option pairs a drug with a reason; select it only if the drug truly delays healing and the reason is accurate.",
+   "hlChecked": true,
+   "hl": [
+    "Block the inflammation a wound needs",
+    "Interferes with platelets (clotting)",
+    "Kills fast-dividing cells"
+   ]
   },
   {
    "id": "m21b-040",

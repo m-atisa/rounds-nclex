@@ -328,7 +328,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Is the group large or small?",
+    "What will it cost to put in place?",
+    "Do they support it?",
+    "Is there a body of evidence that the policy works?"
+   ]
   },
   {
    "id": "m47-x1-011",
@@ -390,7 +397,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Contact legislators with data and a client story without identifiers"
+   ]
   },
   {
    "id": "m47-x1-013",
@@ -707,7 +718,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Private policy comes from private agencies",
+    "Restraint policy; Joint Commission standards; ANA Code of Ethics",
+    "Guides practice; not legally binding"
+   ]
   },
   {
    "id": "m47-x1-021",
@@ -1043,9 +1060,9 @@
     "policy-process|North Carolina practice note"
    ],
    "hl": [
-    "the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise.",
-    "The RN may delegate tasks, not the nursing process or judgment."
-   ]
+    "the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m47-x1-029",
@@ -1177,7 +1194,16 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "a manager’s order is no defense",
+    "The nurse is accountable for scope"
+   ],
+   "guide": [
+    "policy-process|How does policy shape your daily practice?",
+    "policy-process|Law, regulation, policy: which rule wins?"
+   ]
   },
   {
    "id": "m47-x1-032",
@@ -1449,7 +1475,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "OSHA requires safer devices and respirator",
+    "Examples are emergency eyewash stations",
+    "OSHA protects workers"
+   ]
   },
   {
    "id": "m47-x1-039",
@@ -2120,7 +2152,12 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Explain how the unit tracks it",
+    "ask staff what they do and why"
+   ]
   },
   {
    "id": "m47-x1-057",
@@ -2466,7 +2503,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Specialty groups include the Academy",
+    "American Assembly for Men in Nursing",
+    "mentors students preparing"
+   ]
   },
   {
    "id": "m47-x1-066",
@@ -2702,7 +2745,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Nurses join QI projects, such as a PDSA test of a fall bundle",
+    "Take part in unit and organization QI projects"
+   ]
   },
   {
    "id": "m47-x1-072",

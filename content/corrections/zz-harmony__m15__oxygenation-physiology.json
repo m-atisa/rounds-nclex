@@ -1,0 +1,113 @@
+[
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "find": "So take small changes seriously.",
+  "replace": "So take small changes seriously: assess breath sounds and effort, and give oxygen per protocol.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "find": "This is true even when each hemoglobin is fully loaded.",
+  "replace": "This is true even when each hemoglobin is fully loaded. More oxygen flow cannot replace lost hemoglobin, so report signs of bleeding and prepare for blood replacement. After a transfusion, look for a slower heart rate and easier walking, not a higher SpO₂.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "append": {
+   "section": "What is a V/Q mismatch?",
+   "field": "bullets",
+   "value": "<b>Match the action to the problem:</b> sitting up, deep breathing, coughing, and incentive spirometry open alveoli (airflow). Anticoagulants treat clots (blood flow)."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m15/oxygenation-physiology",
+  "find": "a clot may be blocking the lung.",
+  "replace": "a clot may be blocking the lung. A swollen, tender calf makes a clot more likely.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m15-x1-001",
+  "set": {
+   "hl": [
+    "Mild oxygen problems cause vague signs",
+    "So take small changes seriously"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-004",
+  "set": {
+   "hl": [
+    "If hemoglobin is low, as in severe anemia",
+    "More oxygen flow cannot replace lost hemoglobin",
+    "SpO₂ only shows the percent"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-007",
+  "set": {
+   "hl": [
+    "If hemoglobin is low, as in severe anemia",
+    "This is true even when each hemoglobin",
+    "SpO₂ only shows the percent"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-010",
+  "set": {
+   "hl": [
+    "If hemoglobin is low, as in severe anemia",
+    "After a transfusion, look for a slower heart rate"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-018",
+  "set": {
+   "hl": [
+    "You see hypoxia in the client",
+    "Mild oxygen problems cause vague signs",
+    "Low oxygen clouds thinking"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-019",
+  "set": {
+   "hl": [
+    "Match the action to the problem"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-020",
+  "set": {
+   "hl": [
+    "CO₂ rises (exercise",
+    "The brain senses this and makes breathing faster and deeper"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m15-x1-022",
+  "set": {
+   "hl": [
+    "Lungs are clear, and the chest rises evenly",
+    "Air is moving fine, so think blood flow",
+    "A swollen, tender calf",
+    "Blood clots, plaque buildup"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

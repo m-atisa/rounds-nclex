@@ -1,0 +1,109 @@
+[
+ {
+  "lesson": "m9/cellulitis",
+  "find": "Fast heart rate or breathing, low blood pressure, confusion, lactate 2 mmol/L or higher",
+  "replace": "Fast heart rate or breathing, low blood pressure, new restlessness or confusion, lactate 2 mmol/L or higher",
+  "why": "Adds restlessness, an early mental status change."
+ },
+ {
+  "lesson": "m9/cellulitis",
+  "find": "Report a cold, pale foot.",
+  "replace": "If the foot is cold or pale, lower the leg to heart level, recheck it, and report.",
+  "why": "Adds the first action."
+ },
+ {
+  "lesson": "m9/cellulitis",
+  "find": "aloud and in writing",
+  "replace": "aloud and in large print for her cataracts",
+  "why": "Fits the written plan to her vision."
+ },
+ {
+  "id": "m9-cel-003",
+  "set": {
+   "hl": [
+    "diabetes, obesity, peripheral vascular disease",
+    "tinea pedis, lymphedema or lymphatic obstruction",
+    "untreated tooth decay"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-004",
+  "set": {
+   "hl": [
+    "new restlessness or confusion"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-010",
+  "set": {
+   "hl": [
+    "Red or dark streaks toward nearby nodes; tender nodes",
+    "Temperature over 38.3°C (101°F), chills",
+    "Teach the client to call for spread in the first 24 to 48 hours"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-019",
+  "set": {
+   "hl": [
+    "lower the leg to heart level, recheck it, and report"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-029",
+  "set": {
+   "hl": [
+    "Fast heart rate or breathing, low blood pressure",
+    "Report any spread"
+   ],
+   "guide": [
+    "cellulitis|Red flags: when cellulitis is spreading",
+    "cellulitis|Recognize it: assessment and marking the border"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-030",
+  "set": {
+   "hl": [
+    "Infants can become septic fast",
+    "higher risk of sepsis",
+    "Most common in children under 3 and adults over 50"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-031",
+  "set": {
+   "hl": [
+    "use a medical interpreter, not her son",
+    "recheck every 2 hours",
+    "check foot pulses and color",
+    "aloud and in large print for her cataracts",
+    "take every antibiotic dose, even at night"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-cel-033",
+  "set": {
+   "hl": [
+    "Fluctuant lump, pus or drainage",
+    "has pus, drainage, a boil (furuncle), or an abscess",
+    "are often mistaken for a"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

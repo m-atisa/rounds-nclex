@@ -174,11 +174,9 @@
      },
      "example": "A float nurse hears, “Our unit lets aides adjust oxygen.” Policy alone is not enough. The task must be on the aide’s approved list, competency must be documented, and the RN must judge it safe. Titrating oxygen to a goal takes nursing judgment, so the nurse does it and asks for a policy review.",
      "bullets": [
-      [
-       "<b>Before you delegate:</b> the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise. New confusion or falling oxygen means you assess the client yourself.",
-       "<b>Reportable disease, such as measles:</b> the law requires a report to the health department. The client’s consent is not needed. Share only what the law requires.",
-       "<b>“Give whatever dose you think”:</b> choosing a dose is prescribing. Get the drug, dose, route, and frequency, then read it back."
-      ]
+      "<b>Before you delegate:</b> the task is on the aide’s list, the aide is competent, the client is stable, and you can supervise. New confusion or falling oxygen means you assess the client yourself.",
+      "<b>Reportable disease, such as measles:</b> the law requires a report to the health department. The client’s consent is not needed. Share only what the law requires.",
+      "<b>“Give whatever dose you think”:</b> choosing a dose is prescribing. Get the drug, dose, route, and frequency, then read it back."
      ]
     },
     {
@@ -255,10 +253,8 @@
       "Staffing policies",
       "Public health policies (immunization, disease reporting, smoking bans)",
       "Access to care, plus nursing education, workforce development, and research",
-      [
-       "<b>After a PDSA test:</b> study why it worked or failed. If staff could not carry it out, adapt the process and test again.",
-       "<b>When a policy limits a client:</b> state the rule, then meet the need. Example: no smoking on campus, but ask about nicotine replacement."
-      ]
+      "<b>After a PDSA test:</b> study why it worked or failed. If staff could not carry it out, adapt the process and test again.",
+      "<b>When a policy limits a client:</b> state the rule, then meet the need. Example: no smoking on campus, but ask about nicotine replacement."
      ],
      "check": {
       "q": "An RN finds her license expired at midnight. She has five clients. What first?",
@@ -403,10 +399,8 @@
       "NC is a <b>Nurse Licensure Compact</b> state. A nurse with a multistate license must follow the practice laws of the state where the client is.",
       "Box 47.1’s naloxone standing order (2018) is an NC policy.",
       "<b>Good Samaritan law (G.S. 90-21.14)</b>: protects unpaid emergency care unless gross negligence, wanton conduct, or intentional wrongdoing. It does not cover paid employment.",
-      [
-       "<b>Nurse Aide I and Nurse Aide II</b> have separate task lists. Sterile dressing changes are on the Nurse Aide II list, not the Nurse Aide I list.",
-       "<b>LPN assignment:</b> stable clients with predictable outcomes. The LPN reinforces teaching the RN started. New admissions, first teaching, and unstable clients stay with the RN."
-      ]
+      "<b>Nurse Aide I and Nurse Aide II</b> have separate task lists. Sterile dressing changes are on the Nurse Aide II list, not the Nurse Aide I list.",
+      "<b>LPN assignment:</b> stable clients with predictable outcomes. The LPN reinforces teaching the RN started. New admissions, first teaching, and unstable clients stay with the RN."
      ]
     },
     {
@@ -632,16 +626,14 @@
        ]
       ]
      },
-     "example": "A nurse gets a needlestick from a syringe with no safety feature. First, she washes the site with soap and water. Then she reports to her supervisor and employee health for follow-up and files an incident report. OSHA requires safer devices, so she also reports the unsafe syringe.",
+     "example": "A nurse gets a needlestick from a syringe with no safety feature. First, she washes the site with soap and water. Then she reports to her supervisor and employee health for follow-up and files an incident report. OSHA requires safer devices and respirator fit testing, so she also reports the unsafe syringe.",
      "check": {
       "q": "A client asks where to report a serious reaction to a new drug. Which agency program applies?",
       "a": "The FDA’s MedWatch program. The nurse also follows facility reporting steps."
      },
      "bullets": [
-      [
-       "<b>Sick client first, agency second.</b> Treat low blood pressure or bleeding before you call any agency.",
-       "<b>“Everyone would be better off without me”:</b> ask directly about suicide and a plan. Then share 988."
-      ]
+      "<b>Sick client first, agency second.</b> Treat low blood pressure or bleeding before you call any agency.",
+      "<b>“Everyone would be better off without me”:</b> ask directly about suicide and a plan. Then share 988."
      ]
     },
     {
@@ -658,10 +650,8 @@
       "County: sanitation, retail food safety, waste disposal, child care sanitation",
       "County: injury and disease prevention, like smoke detectors, bike helmets, infant car seats, and lead poisoning prevention",
       "City: free clinics, sexual health and HIV/AIDS testing, TB clinics, dental clinics; enforce citywide health codes",
-      [
-       "<b>Minors and sexual health:</b> a minor can consent to testing and treatment for a sexually transmitted infection. City clinics offer confidential care.",
-       "<b>Emergency at a routine visit:</b> pregnancy with severe headache, seeing spots, and blood pressure of 160/110 or higher needs obstetric care now. The WIC visit waits."
-      ]
+      "<b>Minors and sexual health:</b> a minor can consent to testing and treatment for a sexually transmitted infection. City clinics offer confidential care.",
+      "<b>Emergency at a routine visit:</b> pregnancy with severe headache, seeing spots, and blood pressure of 160/110 or higher needs obstetric care now. The WIC visit waits."
      ],
      "table": {
       "caption": "Match the need to the level",
@@ -795,12 +785,10 @@
       "Prevent infection, including CAUTI",
       "Identify suicide risk",
       "Prevent surgical mistakes (Universal Protocol)",
-      [
-       "<b>Error in progress:</b> stop the drug or infusion, then assess the client. Reports to the facility, the FDA, or anyone else come later.",
-       "<b>Critical result by phone:</b> write it down, read it back with two identifiers, and call the provider.",
-       "<b>Two identifiers:</b> use name, birth date, or record number. Never use a room number or a yes-or-no question.",
-       "<b>Report near misses and falls now,</b> even with no harm and even before a survey. If told to wait, file the report and tell the manager."
-      ]
+      "<b>Error in progress:</b> stop the drug or infusion, then assess the client. Reports to the facility, the FDA, or anyone else come later.",
+      "<b>Critical result by phone:</b> write it down, read it back with two identifiers, and call the provider.",
+      "<b>Two identifiers:</b> use name, birth date, or record number. Never use a room number or a yes-or-no question.",
+      "<b>Report near misses and falls now,</b> even with no harm and even before a survey. If told to wait, file the report and tell the manager."
      ],
      "example": "Clinical Example B in brief: Darren Langdon, RN, updates his unit’s outdated CAUTI policy using current research. See the CAUTI worked case for the full reasoning.",
      "check": {
@@ -811,7 +799,7 @@
       "Know the safety goals for your unit.",
       "Know where policies are and find them fast.",
       "Explain how a policy was built: problem, evidence, change, results.",
-      "If you don’t know, say how you would find out."
+      "If you don’t know a number, say so. Explain how the unit tracks it and where the results are posted."
      ]
     },
     {
@@ -955,10 +943,8 @@
       "Conduct issues (diversion, impairment, fraud, boundary or sexual misconduct, confidentiality breaches) go to the Board, not just the employer. NCBON has alternative-to-discipline programs for substance use.",
       "<b>G.S. 7B-301:</b> NC is a universal reporting state. Anyone who suspects a juvenile (under 18) is abused, neglected, or dependent must report to county DSS. Report suspicion; do not wait for proof. Good-faith reporters are immune; knowingly failing to report is a crime.",
       "<b>G.S. 108A-102:</b> anyone with reasonable cause to believe a disabled adult needs protective services must report to county DSS.",
-      [
-       "<b>Impaired coworker:</b> stop them from giving care and tell the charge nurse at once. The Board report follows.",
-       "<b>Just Culture response:</b> console after human error and fix the system. Coach at-risk behavior. Discipline reckless behavior. Judge the behavior, not the outcome."
-      ]
+      "<b>Impaired coworker:</b> stop them from giving care and tell the charge nurse at once. The Board report follows.",
+      "<b>Just Culture response:</b> console after human error and fix the system. Coach at-risk behavior. Discipline reckless behavior. Judge the behavior, not the outcome."
      ]
     },
     {
@@ -1143,9 +1129,9 @@
      "body": "<p>“Restrictive” means how much the plan controls which providers you use and whether you need permission first.</p><p>An <b>HMO</b> covers only network providers, except emergencies. Members must live or work in its area. A PCP acts as <b>gatekeeper</b>, so specialists need a referral. HMOs focus on integrated care, prevention, and wellness, with low out-of-pocket costs.</p><p>A <b>POS</b> plan is a hybrid of an HMO and a PPO. Members choose each time they seek care: HMO-style in network, or PPO-style out of network. Out of network means higher co-pays, coinsurance, and deductibles. A <b>PPO</b> needs no PCP and has a bigger network. It gives financial incentives to stay in network, but co-pays are usually higher than an HMO’s.</p><p>A <b>CDHP</b> is employer-sponsored. It pairs a private plan with a higher deductible and lower premiums with an HSA or HRA. Employees save in the account to pay deductibles and noncovered care. A CDHP is defined by cost design, not network. An <b>indemnity</b> (“fee-for-service”) plan has no network, so the client picks any provider. It may still use some managed-care tools to control costs, such as preauthorization for an MRI.</p><p><b>Emergency care is protected.</b> Even the HMO covers emergencies out of network. The ACA bars prior approval for emergency care and limits cost-sharing to in-network levels (added).</p><p>Course vs. current: your course guide says employer and/or employee add money to the HSA or HRA. Current rule: only the employer funds an HRA.</p>",
      "bullets": [
       "CDHP: employer plan with lower premium, high deductible, and a paired tax-advantaged account",
-      "<b>HSA:</b> owned by the employee and portable; employee or employer may add money",
+      "<b>HSA:</b> owned by the employee and portable; employee or employer may add money. It can pay for prescriptions and visits",
       "<b>HRA:</b> funded and owned by the employer; usually not portable",
-      "Risk: clients may skip care before meeting the deductible",
+      "Risk: clients may skip care or medicines before meeting the deductible. Ask the prescriber about a lower-cost option, and refer for help with costs",
       "ACA preventive care is free in network, even before the deductible"
      ],
      "table": {
@@ -1202,7 +1188,7 @@
      "body": "<p><b>Employment-sponsored insurance (ESI)</b> comes through an employer or union. It covers employees, spouses, dependents, and often <b>domestic partners</b>. A domestic partner is an unmarried partner of the same or different sex. It has an out-of-pocket maximum. Once that is met in a 12-month period, the plan pays 100% of usual and customary fees.</p><p>Self-employed people may buy <b>direct-purchase individual plans</b>. These are generally more expensive, with narrower coverage. Before the ACA, insurers could deny people with <b>preexisting conditions</b>.</p><p>Added for discharge planning: when job coverage ends, <b>COBRA</b> usually lets a worker keep the same plan for up to 18 months. The client pays the full premium plus a small fee. Job loss also opens a <b>special enrollment period</b>, generally 60 days, for a Marketplace plan. Lower income may also mean Medicaid.</p>",
      "steps": [
       "Ask what coverage the client has and whether it will change soon (job, age 26 or 65, divorce, move).",
-      "Ask if the client can afford new drugs and visits.",
+      "Ask if the client can afford new drugs and visits. If an aide reports a cost worry, the RN goes and assesses the client first.",
       "If coverage is ending or unaffordable, refer to case management or social work today.",
       "Document the referral and the plan."
      ],
@@ -1211,17 +1197,15 @@
       "a": "Treat the lapse as a safety risk. Refer him today to review COBRA, a Marketplace special enrollment, or Medicaid, and confirm he can get the inhaler."
      },
      "bullets": [
-      [
-       "<b>Hidden cost signs:</b> leftover pills past the refill date, tablets cut to last longer, or choosing between food and medicine.",
-       "<b>“I make my pills last”:</b> first ask which medicines changed and how each one is taken. Then call the prescriber."
-      ]
+      "<b>Hidden cost signs:</b> leftover pills past the refill date, tablets cut to last longer, or choosing between food and medicine.",
+      "<b>“I make my pills last”:</b> first ask which medicines changed and how each one is taken. Then call the prescriber."
      ]
     },
     {
      "heading": "What does Medicare cover, and what not?",
      "keyIdea": "Medicare covers people 65+, certain disabled people, and those with ESRD or ALS, but not long-term custodial care.",
      "source": "Module 47 study guide, p. 2803 (Medicare; Medigap); Outcome 47.7 (Box 47.2). Disability, ALS, and ESRD timing added",
-     "body": "<p><b>Medicare</b> is federal insurance run by <b>CMS</b>. The course says it covers 17.9% of Americans. It covers people 65+ who worked in Medicare-covered jobs, younger people with disabilities, and people with ESRD or ALS (see bullets). Ten years of Medicare taxes, by the client or spouse, earns <b>premium-free Part A</b>.</p><p>Medicare does <b>not</b> cover long-term care (such as custodial nursing home care), routine dental or eye care, hearing aids, or cosmetic surgery. Part A covers only short-term <em>skilled</em> nursing facility care after a qualifying hospital stay.</p><p><b>Medigap</b>, also called Medicare Supplement Insurance, is private insurance that fills Original Medicare’s gaps. It pays co-pays, coinsurance, deductibles, and some noncovered costs. Medicare pays its share first, then Medigap pays its share.</p><p>Course vs. current: your course guide says Medigap letters are set by state laws. Current rule: federal law standardizes the lettered plans; only Massachusetts, Minnesota, and Wisconsin differ. Your course guide calls Part B’s 20% a “co-payment.” Current term: 20% <b>coinsurance</b>. On a course exam, expect the course wording. On the NCLEX, use the current terms.</p>",
+     "body": "<p><b>Medicare</b> is federal insurance run by <b>CMS</b>. The course says it covers 17.9% of Americans. It covers people 65+ who worked in Medicare-covered jobs, younger people with disabilities, and people with ESRD or ALS (see bullets). Ten years of Medicare taxes, by the client or spouse, earns <b>premium-free Part A</b>.</p><p>Medicare does <b>not</b> cover long-term care (such as custodial nursing home care), routine dental or eye care, hearing aids, or cosmetic surgery. Part A covers only short-term <em>skilled</em> nursing facility care after a qualifying hospital stay. Skilled care needs a nurse or therapist, such as wound care, physical therapy, or occupational therapy.</p><p><b>Medigap</b>, also called Medicare Supplement Insurance, is private insurance that fills Original Medicare’s gaps. It pays co-pays, coinsurance, deductibles, and some noncovered costs. Medicare pays its share first, then Medigap pays its share.</p><p>Course vs. current: your course guide says Medigap letters are set by state laws. Current rule: federal law standardizes the lettered plans; only Massachusetts, Minnesota, and Wisconsin differ. Your course guide calls Part B’s 20% a “co-payment.” Current term: 20% <b>coinsurance</b>. On a course exam, expect the course wording. On the NCLEX, use the current terms.</p>",
      "bullets": [
       "Age 65 or older",
       "Younger people after 24 months of Social Security disability benefits",
@@ -1311,6 +1295,11 @@
         "FEHB",
         "Federal employees",
         "Federal government"
+       ],
+       [
+        "Indian Health Service",
+        "Members of federally recognized tribes",
+        "Federal (Department of Health and Human Services)"
        ]
       ]
      },
@@ -1402,13 +1391,11 @@
       "Strategy: safety first, coverage questions later."
      ],
      "bullets": [
-      [
-       "<b>Treat first, money second.</b> Low glucose: 15 g of fast sugar if the client can swallow. Low oxygen: the ordered inhaled treatment.",
-       "<b>Fast, deep breathing with fruity breath after cutting insulin:</b> this is an emergency.",
-       "<b>Very high blood pressure:</b> check for headache, chest pain, vision change, or weakness. If any is present, tell the provider at once.",
-       "<b>Pregnant with high blood pressure and headache:</b> check for vision change, upper belly pain, and swelling. Notify the provider before any referral.",
-       "<b>Which client first?</b> The one who has no blood thinner comes before clients with paperwork questions."
-      ]
+      "<b>Treat first, money second.</b> Low glucose: 15 g of fast sugar if the client can swallow. Low oxygen: the ordered inhaled treatment.",
+      "<b>Fast, deep breathing with fruity breath after cutting insulin:</b> this is an emergency.",
+      "<b>Very high blood pressure:</b> check for headache, chest pain, vision change, or weakness. If any is present, tell the provider at once.",
+      "<b>Pregnant with high blood pressure and headache:</b> check for vision change, upper belly pain, and swelling. Notify the provider before any referral.",
+      "<b>Which client first?</b> The one who has no blood thinner comes before clients with paperwork questions."
      ]
     },
     {

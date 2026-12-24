@@ -1,0 +1,90 @@
+[
+ {
+  "id": "m27-gc-002",
+  "set": {
+   "hl": [
+    "No time to prepare, no clear answers, or daily roles suddenly change",
+    "People who listen and help soften grief",
+    "Lost income, medical bills, and funeral costs",
+    "Unresolved losses and past depression raise the risk"
+   ]
+  },
+  "why": "Only the depression row was highlighted"
+ },
+ {
+  "id": "m27-gc-005",
+  "set": {
+   "guide": [
+    "grief-nursing-care|Cumulative and less-recognized losses",
+    "grief-nursing-care|Independent interventions: presence, honesty, teaching"
+   ],
+   "hl": [
+    "Name the loss and validate the right",
+    "Refer to groups that recognize the loss",
+    "Offer a safe space to talk without giving advice"
+   ]
+  },
+  "why": "Support group line was not highlighted"
+ },
+ {
+  "id": "m27-gc-020",
+  "set": {
+   "hl": [
+    "returns in waves on special dates, and lets the person slowly rebuild daily life",
+    "on anniversaries, holidays, and other important dates",
+    "makes grief last longer and hit harder"
+   ]
+  },
+  "why": "Line on rebuilding daily life was not highlighted"
+ },
+ {
+  "id": "m27-gc-027",
+  "set": {
+   "hl": [
+    "Always ask the client and family about their wishes",
+    "some require ritual washing by attendants of the same gender"
+   ]
+  },
+  "why": "The ask-first rule was not highlighted"
+ },
+ {
+  "lesson": "m27/grief-nursing-care",
+  "find": "warning signs of severe depression or suicidal thoughts, and where to call (988).",
+  "replace": "warning signs that need help: severe depression or suicidal thoughts (call 988), drinking or drug use to sleep or numb pain, and grief that still blocks work or self-care after 6 months.",
+  "why": "Teaching list left out substance use and lasting loss of function"
+ },
+ {
+  "id": "m27-gc-031",
+  "set": {
+   "hl": [
+    "warning signs that need help: severe depression"
+   ]
+  },
+  "why": "Points to the full list of warning signs"
+ },
+ {
+  "id": "m27-gc-035",
+  "set": {
+   "guide": [
+    "grief-nursing-care|Collaborative therapies and medicines",
+    "grief-nursing-care|Age, sex, culture, and substance use"
+   ],
+   "hl": [
+    "The nurse arranges a visit with the chaplain",
+    "The nurse refers to the social worker",
+    "links the client to group therapy, bereavement groups",
+    "Refer for substance use treatment when use is risky"
+   ]
+  },
+  "why": "Chaplain and alcohol referral lines were not highlighted"
+ },
+ {
+  "id": "m27-gc-038",
+  "set": {
+   "hl": [
+    "Evaluate: she sleeps longer, her weight is stable"
+   ]
+  },
+  "why": "A line about a different client was also highlighted"
+ }
+]

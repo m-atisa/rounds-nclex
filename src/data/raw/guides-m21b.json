@@ -155,7 +155,8 @@
       "<b>B – Border:</b> edges are uneven, ragged, notched, or blurred.",
       "<b>C – Color:</b> more than one color, or uneven shades of brown, black, tan, red, white, or blue.",
       "<b>D – Diameter:</b> larger than about 6 mm (the size of a pencil eraser).",
-      "<b>E – Evolving:</b> any change in size, shape, color, or height. Or new itching, crusting, or bleeding."
+      "<b>E – Evolving:</b> any change in size, shape, color, or height. Or new itching, crusting, or bleeding.",
+      "<b>Nurse action:</b> assess the mole yourself, even if other staff noticed it first. Chart its size, shape, border, and color. Then report it to the provider."
      ],
      "check": {
       "q": "A client with many moles says, “I only need to worry about moles bigger than a pencil eraser.” Is this correct?",
@@ -546,7 +547,7 @@
      "heading": "How do you check a treated wound?",
      "keyIdea": "At every dressing change, compare to last time: better, the same, or worse?",
      "source": "Tissue Integrity slides 18, 26, 28, 63, 65, 67; delegation added for the NCLEX",
-     "body": "<p>After a wound is treated, such as a sutured cut or a new incision, the nurse checks healing at <b>every dressing change</b>. Each time, compare to the last look.</p><p>If a <b>culture and an antibiotic</b> are both ordered, collect the culture first. Then give the antibiotic without delay. A wound with infection, edema, or drainage may be <b>left open for 3–5 days</b>, then closed. This is tertiary (delayed primary) intention.</p>",
+     "body": "<p>After a wound is treated, such as a sutured cut or a new incision, the nurse checks healing at <b>every dressing change</b>. Each time, compare to the last look.</p><p>If a <b>culture and an antibiotic</b> are both ordered, collect the culture first. Then give the antibiotic without delay. A wound with infection, edema, or drainage may be <b>left open for 3–5 days</b>, then closed. Leaving it open lets infected drainage escape instead of being trapped. This is tertiary (delayed primary) intention.</p>",
      "bullets": [
       "<b>Drainage:</b> note amount, color, and odor. Thin, clear or pink drainage can be normal early. Thick, cloudy, yellow-green drainage (pus) or a foul odor suggests infection.",
       "<b>Pain:</b> should slowly decrease. Pain that increases after the first few days is a warning sign.",
@@ -919,7 +920,8 @@
       "<b>Hand hygiene before AND after</b> wound care. Before protects the client. After protects you and the next client.",
       "<b>Discard soiled dressings right away</b> in the correct container, never at the bedside. Then do hand hygiene and put on new gloves before cleaning the wound.",
       "<b>Teach the signs of infection:</b> redness, swelling, drainage (especially pus), and necrosis (dead tissue). Add warmth, odor, increasing pain, and fever.",
-      "<b>Infection is clearing when</b> temperature and pulse return to normal, redness shrinks, the WBC falls toward normal, and the bed is beefy red with little clear drainage."
+      "<b>Infection is clearing when</b> temperature and pulse return to normal, redness shrinks, the WBC falls toward normal, and the bed is beefy red with little clear drainage.",
+      "<b>Infection is spreading when</b> redness extends, chills or fever appear, the pulse rises, BP falls, or the WBC climbs above normal. Report it now."
      ],
      "analogy": "Exercise is like opening the roads to a building site. More blood flow means more trucks carrying oxygen and nutrients can reach the wound.",
      "example": "An older adult with a leg wound sits in a recliner most of the day. The nurse plans <b>assisted walks three times a day</b> plus seated ankle pumps."
@@ -1253,7 +1255,7 @@
      "source": "Tissue Integrity slide 31; NPWT details added for the NCLEX",
      "body": "<p>Not every skin treatment comes in a tube. <b>Proper wound care, dressing changes, and nutrition</b> are the base of all healing.</p><p>For <b>negative pressure wound therapy (NPWT)</b>, foam goes in the wound and is sealed with clear film. A tube connects it to a vacuum. Gentle suction <b>removes extra fluid, pulls the wound edges together, and boosts blood flow</b>. Collapsed foam and thin, clear drainage are expected. <b>Bright red blood filling the tubing or canister</b> is an emergency.</p>",
      "bullets": [
-      "<b>Burns → daily debridement and sterile dressings.</b> Burns leave dead tissue that germs love. Debridement removes it so healthy tissue can grow. Burned skin has lost its barrier, so dressings are <b>sterile</b>.",
+      "<b>Burns → daily debridement and sterile dressings.</b> Burns leave dead tissue that germs love. Debridement removes it so healthy tissue can grow. Burned skin has lost its barrier, so dressings are <b>sterile</b>. Check for infection at every change.",
       "<b>Debridement hurts.</b> Give the ordered pain medicine timed to work <b>during</b> the procedure.",
       "<b>Pressure injuries → care depends on the stage and facility protocol.</b> There is no one-size-fits-all treatment.",
       "<b>Severe wounds → NPWT.</b> It works when the wound gets smaller, drains less, and has healthier red tissue.",

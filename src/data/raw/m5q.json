@@ -73,7 +73,17 @@
    "rationale": "Accurate terms keep the care team working from the same picture. Anuria (<100 mL/day) and oliguria (<400 mL/day or <30 mL/hr) describe how much urine is produced. Nocturia, urgency, dysuria, and hesitancy describe problems with how urine is eliminated. Polyuria is excess urine and polydipsia is excess thirst. They often occur together, but they are not the same thing.",
    "takeaway": "Anuria <100 mL/day; oliguria <400 mL/day or <30 mL/hr; polyuria = too much urine, polydipsia = too much thirst.",
    "hintContent": "Recall the volume cutoffs for altered urine production and the definitions of each altered-elimination term.",
-   "hintStrategy": "Read each entry on its own. Ask whether the description matches the definition of the word in front of it."
+   "hintStrategy": "Read each entry on its own. Ask whether the description matches the definition of the word in front of it.",
+   "hlChecked": true,
+   "guide": [
+    "urinary-physiology-alterations|Too much urine or too little?",
+    "urinary-physiology-alterations|Is the bladder emptying normally?"
+   ],
+   "hl": [
+    "Scant urine: less than 400",
+    "The kidneys are making almost nothing",
+    "voiding at night, often waking"
+   ]
   },
   {
    "id": "m5q-003",
@@ -187,7 +197,18 @@
    "rationale": "Urinary elimination is affected by fluid and food intake, muscle tone, psychosocial factors, pathologic conditions, surgical and diagnostic procedures, and medications. Anesthesia, embarrassment about privacy, a diuretic, and Parkinson disease each fit one of these categories. Adequate fluids and regular activity are protective, not risks.",
    "takeaway": "Factors affecting urination: intake, muscle tone, psychosocial, pathology, procedures, medications.",
    "hintContent": "Recall the six categories of factors that affect urinary elimination and the nonmodifiable risks linked to aging and neurologic disease.",
-   "hintStrategy": "Sort each option into a risk category or into 'healthy habit.' Healthy habits are not risk factors."
+   "hintStrategy": "Sort each option into a risk category or into 'healthy habit.' Healthy habits are not risk factors.",
+   "hlChecked": true,
+   "guide": [
+    "urinary-physiology-alterations|What changes how a client voids?",
+    "urinary-physiology-alterations|Which risk factors can be changed?"
+   ],
+   "hl": [
+    "Anesthesia and pain drugs dull",
+    "Diuretics raise output",
+    "Anxiety, no privacy",
+    "diseases such as Parkinson"
+   ]
   },
   {
    "id": "m5q-006",
@@ -259,7 +280,14 @@
    "rationale": "Nonmodifiable factors are those the client cannot change: aging and its changes (prostate enlargement in men, weakened pelvic support in women, decreased bladder capacity in both), neurologic disease such as Parkinson or Alzheimer disease, disability, and family history. Weight and bladder irritants such as caffeine are modifiable, and these are where teaching can make a difference.",
    "takeaway": "Nonmodifiable: age-related changes, Parkinson/Alzheimer disease, disability, family history. Modifiable: weight, irritants, habits.",
    "hintContent": "Separate risk factors the client can change through lifestyle from those he cannot.",
-   "hintStrategy": "For each option ask: could teaching or behavior change remove this factor? If not, it is nonmodifiable."
+   "hintStrategy": "For each option ask: could teaching or behavior change remove this factor? If not, it is nonmodifiable.",
+   "hlChecked": true,
+   "hl": [
+    "Family history of incontinence",
+    "diseases such as Parkinson",
+    "an enlarged prostate that squeezes the urethra",
+    "smaller bladder capacity"
+   ]
   },
   {
    "id": "m5q-008",
@@ -299,7 +327,14 @@
    "rationale": "Elimination is shared between two systems. The kidneys remove solute waste and excess liquid from the blood, keep ion levels right for nerves, muscles, and bones, and help regulate blood pressure. The intestines remove the unused solid portion of food. A client with nonfunctioning kidneys loses the urinary functions but not the bowel ones.",
    "takeaway": "Kidneys: blood composition, fluid and electrolytes, ions, blood pressure. Intestines: solid waste.",
    "hintContent": "Distinguish what urinary elimination removes and regulates from what bowel elimination removes.",
-   "hintStrategy": "Ask for each option whether it involves the blood (kidneys) or digested food (intestines)."
+   "hintStrategy": "Ask for each option whether it involves the blood (kidneys) or digested food (intestines).",
+   "hlChecked": true,
+   "hl": [
+    "control the concentration and makeup of the blood",
+    "get rid of extra fluid and electrolytes",
+    "nerves and muscles, including the heart, need",
+    "by keeping or releasing water and sodium"
+   ]
   },
   {
    "id": "m5q-009",
@@ -441,7 +476,13 @@
    "rationale": "Normal values: BUN 8–20 mg/dL, creatinine 0.5–1.2 mg/dL, GFR 90–110 mL/min, and specific gravity 1.005–1.030. BUN and creatinine rise when the kidneys fail to clear waste, and a high specific gravity reflects dehydration. Comparing each value with its range, and with the client's other cues, identifies which results need reporting.",
    "takeaway": "BUN 8–20, creatinine 0.5–1.2, GFR 90–110, specific gravity 1.005–1.030 (high with dehydration).",
    "hintContent": "Recall the normal ranges for BUN, creatinine, GFR, and urine specific gravity, and what a high value of each means.",
-   "hintStrategy": "Check each number against its range. When a client has more than one cue, see whether they point to the same problem."
+   "hintStrategy": "Check each number against its range. When a client has more than one cue, see whether they point to the same problem.",
+   "hlChecked": true,
+   "hl": [
+    "Up in kidney disease. Also up with dehydration",
+    "The more specific kidney marker",
+    "Up with dehydration (concentrated urine)"
+   ]
   },
   {
    "id": "m5q-013",
@@ -552,7 +593,19 @@
    "rationale": "A focused urinary assessment combines an interview (voiding pattern, description of urine, problems, and influencing factors such as medications) with a physical exam of the abdomen, genital and perianal tissues, urethral meatus, urine, and fluid volume status. Bladder distention is especially important because a full bladder can overflow and leak. Carotid and arm reflex checks belong to other body systems.",
    "takeaway": "Urinary assessment: interview (pattern, urine, factors) plus exam (abdomen, genitalia and perianal skin, meatus, fluid status).",
    "hintContent": "Recall the interview and physical exam components the slides list for a urinary elimination assessment.",
-   "hintStrategy": "For each option, ask whether it gives information about how this client makes, stores, or releases urine."
+   "hintStrategy": "For each option, ask whether it gives information about how this client makes, stores, or releases urine.",
+   "hlChecked": true,
+   "hl": [
+    "a rounded swelling above the pubic bone",
+    "redness, rash, skin breakdown from urine",
+    "redness, discharge, or swelling",
+    "How often do you void by day",
+    "fluids (including caffeine and alcohol), medicines"
+   ],
+   "guide": [
+    "urinary-assessment-diagnostics|What do you check in the exam?",
+    "urinary-assessment-diagnostics|How do you start a urinary assessment?"
+   ]
   },
   {
    "id": "m5q-016",
@@ -1046,7 +1099,18 @@
    "rationale": "Normal urinary patterns change with age. Newborn urine may be cloudy, and in early infancy it is straw-colored. Toddlers and preschoolers gain daytime control before nighttime control. School-age children void six to eight times a day, and nocturnal enuresis is not a problem until after age 7. Diurnal enuresis in a school-age child, or dark urine in an infant, needs follow-up.",
    "takeaway": "Day control before night control. Bedwetting is OK until age 7, but daytime wetting in school-age children may be pathologic.",
    "hintContent": "Recall the urinary milestones and normal findings from newborn through school age.",
-   "hintStrategy": "Check each finding against the child's age. The same behavior can be normal at one age and a concern at another."
+   "hintStrategy": "Check each finding against the child's age. The same behavior can be normal at one age and a concern at another.",
+   "hlChecked": true,
+   "guide": [
+    "urinary-lifespan|When do children gain bladder control?",
+    "urinary-lifespan|When should a newborn first void?"
+   ],
+   "hl": [
+    "Daytime control comes before nighttime control",
+    "A school-age child voids",
+    "Nocturnal enuresis (bedwetting)",
+    "Urine may be cloudy in the newborn"
+   ]
   },
   {
    "id": "m5q-030",
@@ -1808,7 +1872,13 @@
    "rationale": "Prevention focuses on healthy lifestyle habits: a healthy weight, regular exercise, good toileting habits (not delaying voiding or defecation and not straining to force urine), adequate fluid and fiber, treating constipation or diarrhea as it occurs, not smoking, and avoiding bladder and bowel irritants. Nightly laxatives and fluid limits are common misconceptions that make problems worse.",
    "takeaway": "Prevention: healthy weight, exercise, respond to the urge, fluids and fiber, no smoking, avoid irritants.",
    "hintContent": "Recall the prevention habits listed for elimination and the misconceptions that work against them.",
-   "hintStrategy": "Ask whether each recommendation supports the body's natural elimination or works against it."
+   "hintStrategy": "Ask whether each recommendation supports the body's natural elimination or works against it.",
+   "hlChecked": true,
+   "hl": [
+    "Keep a healthy weight",
+    "Don't delay voiding or defecation",
+    "Don't smoke"
+   ]
   },
   {
    "id": "m5q-051",
@@ -2104,7 +2174,14 @@
    "rationale": "During pregnancy, elevated progesterone delays gastric emptying and slows peristalsis, causing bloating and constipation, and the enlarging uterus makes this worse. Hemorrhoids appear late in pregnancy. After birth, bowels are sluggish, fear of pain may cause the client to delay elimination, and flatulence is common after cesarean birth.",
    "takeaway": "Pregnancy: progesterone slows the bowel and hemorrhoids come late. Postpartum: sluggish bowels, pain-related delay, gas after cesarean.",
    "hintContent": "Recall how hormones and the enlarging uterus affect the bowel during pregnancy, and the bowel changes after birth.",
-   "hintStrategy": "Check the timing and direction of each change: early or late, faster or slower, better or worse."
+   "hintStrategy": "Check the timing and direction of each change: early or late, faster or slower, better or worse.",
+   "hlChecked": true,
+   "hl": [
+    "relaxes smooth muscle, including the GI tract",
+    "Slower movement lets the colon absorb more water",
+    "a sore perineum, stitches, or hemorrhoids make her afraid to go",
+    "surgery and anesthesia slow peristalsis"
+   ]
   },
   {
    "id": "m5q-059",

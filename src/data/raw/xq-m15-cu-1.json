@@ -70,7 +70,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "screen for BPH and glaucoma",
+    "Risk also rises when the client takes other anticholinergic drugs",
+    "ask about glaucoma, prostate or bladder problems"
+   ]
   },
   {
    "id": "m15-rdc-003",
@@ -269,7 +275,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Levalbuterol is the active half",
+    "All of them can speed the heart, cause tremor"
+   ]
   },
   {
    "id": "m15-rdc-009",
@@ -335,7 +346,13 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Always use your lab’s range",
+    "toxicity can happen inside the old range",
+    "First signs of toxicity"
+   ]
   },
   {
    "id": "m15-rdc-011",
@@ -478,9 +495,10 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
    "hl": [
-    "Using one ICS-formoterol inhaler daily and as needed is called MART.",
-    "The daily limit is 12 puffs for ages 12 and up and 8 puffs for ages 4 to 11."
-   ]
+    "The daily limit is 12 puffs",
+    "Take daily puffs even when well"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m15-rdc-015",
@@ -819,7 +837,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "A DPI is a poor choice",
+    "Fast, deep, forceful breath"
+   ]
   },
   {
    "id": "m15-rdc-025",
@@ -891,7 +914,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Urinary retention: trouble starting",
+    "Narrow-angle glaucoma: eye pain",
+    "Wheezing right after a dose",
+    "Lip swelling or a rash",
+    "Risk also rises when the client takes other anticholinergic drugs"
+   ]
   },
   {
    "id": "m15-rdc-027",
@@ -1159,7 +1190,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Going over it means a flare",
+    "The daily limit is 12 puffs"
+   ]
   },
   {
    "id": "m15-rdc-035",

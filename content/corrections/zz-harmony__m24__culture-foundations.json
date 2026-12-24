@@ -1,0 +1,90 @@
+[
+ {
+  "lesson": "m24/culture-foundations",
+  "find": "“Who would you like to help make decisions about your care?” A capable",
+  "replace": "“Who would you like to help make decisions about your care?” Also ask how much they want to know and who should hear test results. A capable",
+  "why": "Adds how to handle bad news requests."
+ },
+ {
+  "lesson": "m24/culture-foundations",
+  "find": "use words the client understands; teach what to do if pain worsens after discharge",
+  "replace": "use words the client understands; ask about worries over pain medicine; link relief to recovery goals; add nondrug options; teach what to do if pain worsens after discharge",
+  "why": "Adds how to respond to reluctance."
+ },
+ {
+  "lesson": "m24/culture-foundations",
+  "find": "Recognize unequal resources; advocate;",
+  "replace": "Ask what makes visits hard; recognize unequal resources; advocate;",
+  "why": "Assess before referring."
+ },
+ {
+  "id": "m24-cf-008",
+  "set": {
+   "hl": [
+    "words for body parts, pain, and illness",
+    "tools, foods, remedies, and religious items",
+    "prayers, birth and death rites",
+    "stories, and images that carry values"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cf-014",
+  "set": {
+   "hl": [
+    "Allow safe rituals; offer the chaplain",
+    "Ask how faith and treatment can work together"
+   ],
+   "guide": [
+    "culture-foundations|Health belief systems: what causes illness?",
+    "cultural-variations|Environmental control: who controls health?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cf-024",
+  "set": {
+   "hl": [
+    "Good intent does not prevent implicit bias",
+    "Give every client the same full assessment"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cf-026",
+  "set": {
+   "hl": [
+    "Also ask how much they want to know and who should hear test results"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cf-027",
+  "set": {
+   "hl": [
+    "A subculture can form around ethnicity, a job",
+    "group membership tells you which questions to ask, never the answers"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m24-cf-029",
+  "set": {
+   "hl": [
+    "They are passed on from generation to generation",
+    "They may be rooted in religious faith or practices",
+    "They can create barriers to necessary care"
+   ],
+   "guide": [
+    "culture-foundations|Health belief systems: what causes illness?",
+    "culture-foundations|When belief systems clash with the care plan"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

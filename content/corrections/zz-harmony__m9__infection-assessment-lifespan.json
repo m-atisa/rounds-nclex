@@ -1,0 +1,47 @@
+[
+ {
+  "lesson": "m9/infection-assessment-lifespan",
+  "find": "Viral infections often need only rest and fluids.",
+  "replace": "Viral infections often need only rest and fluids; antibiotics do not treat viruses.",
+  "why": "Item keys this"
+ },
+ {
+  "id": "m9-dx-004",
+  "set": {
+   "hl": [
+    "Viral infection, chronic bacterial infection, pertussis",
+    "antibiotics do not treat viruses"
+   ],
+   "guide": [
+    "infection-assessment-lifespan|Reading the WBC count and differential",
+    "infection-assessment-lifespan|Independent care: supportive measures, isolation needs, other therapies"
+   ]
+  },
+  "why": "Lymphocyte row was not highlighted"
+ },
+ {
+  "id": "m9-dx-034",
+  "set": {
+   "hl": [
+    "so too few WBCs",
+    "Block inflammation and hide its signs",
+    "High glucose and poor circulation",
+    "Weak cilia and mucous barrier",
+    "Less blood flow",
+    "Broken skin"
+   ]
+  },
+  "why": "Four answers had no highlight"
+ },
+ {
+  "id": "m9-dx-037",
+  "set": {
+   "hl": [
+    "Urine flow flushes germs",
+    "Antibodies are proteins",
+    "every year for everyone 6 months and older"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ }
+]

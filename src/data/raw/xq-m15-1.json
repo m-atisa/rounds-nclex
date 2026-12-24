@@ -34,7 +34,12 @@
    "focus": "Prioritization",
    "hintContent": "Compare today’s SpO₂ with the admission value, then recall which vague symptoms mild hypoxemia produces.",
    "hintStrategy": "When a family’s explanation competes with a physiologic cue, rule out the physiologic cause first.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Mild oxygen problems cause vague signs",
+    "So take small changes seriously"
+   ]
   },
   {
    "id": "m15-x1-002",
@@ -131,7 +136,13 @@
    "focus": "Pathophysiology",
    "hintContent": "Ask what a pulse oximeter actually measures and what it cannot measure.",
    "hintStrategy": "When the monitor and the client disagree, treat the client and the underlying cause.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If hemoglobin is low, as in severe anemia",
+    "More oxygen flow cannot replace lost hemoglobin",
+    "SpO₂ only shows the percent"
+   ]
   },
   {
    "id": "m15-x1-005",
@@ -282,7 +293,13 @@
    "focus": "Prioritization",
    "hintContent": "Look beyond the SpO₂ column: which client has too few oxygen carriers and signs of compensation?",
    "hintStrategy": "Compare each value with that client’s own expected range before calling it abnormal.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If hemoglobin is low, as in severe anemia",
+    "This is true even when each hemoglobin",
+    "SpO₂ only shows the percent"
+   ]
   },
   {
    "id": "m15-x1-008",
@@ -378,7 +395,12 @@
    "focus": "Assessment Findings",
    "hintContent": "Ask which of the client’s original findings were abnormal, then look for those to improve.",
    "hintStrategy": "For “evaluate outcomes” items, pick the change in the cue that originally revealed the problem.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If hemoglobin is low, as in severe anemia",
+    "After a transfusion, look for a slower heart rate"
+   ]
   },
   {
    "id": "m15-x1-011",
@@ -665,7 +687,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "hintContent": "Separate findings measured in the blood sample from findings you observe in the client.",
-   "hintStrategy": "When two terms look alike, define each one first, then sort the options by definition."
+   "hintStrategy": "When two terms look alike, define each one first, then sort the options by definition.",
+   "hlChecked": true,
+   "hl": [
+    "You see hypoxia in the client",
+    "Mild oxygen problems cause vague signs",
+    "Low oxygen clouds thinking"
+   ]
   },
   {
    "id": "m15-x1-019",
@@ -702,7 +730,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "For each intervention, ask whether it changes air reaching the alveoli or blood reaching them.",
-   "hintStrategy": "A correct intervention can still be the wrong answer if it does not match the specific goal in the stem."
+   "hintStrategy": "A correct intervention can still be the wrong answer if it does not match the specific goal in the stem.",
+   "hlChecked": true,
+   "hl": [
+    "Match the action to the problem"
+   ]
   },
   {
    "id": "m15-x1-020",
@@ -737,7 +769,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "hintContent": "Follow the chain: CO₂ to H⁺ to pH to the brain’s signal to breathe.",
-   "hintStrategy": "For cause-and-effect chains, check the direction of every arrow before selecting."
+   "hintStrategy": "For cause-and-effect chains, check the direction of every arrow before selecting.",
+   "hlChecked": true,
+   "hl": [
+    "CO₂ rises (exercise",
+    "The brain senses this and makes breathing faster and deeper"
+   ]
   },
   {
    "id": "m15-x1-021",
@@ -814,7 +851,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "hintContent": "Abnormal breath sounds mean air is having trouble; normal breath sounds shift suspicion to the blood side.",
-   "hintStrategy": "Sort each cue into one of two buckets before selecting — here, airflow versus blood flow."
+   "hintStrategy": "Sort each cue into one of two buckets before selecting — here, airflow versus blood flow.",
+   "hlChecked": true,
+   "hl": [
+    "Lungs are clear, and the chest rises evenly",
+    "Air is moving fine, so think blood flow",
+    "A swollen, tender calf",
+    "Blood clots, plaque buildup"
+   ]
   },
   {
    "id": "m15-x1-023",
@@ -1462,7 +1506,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Decide which findings show the body still fighting and which show it giving out.",
-   "hintStrategy": "Sort SATA options by a single principle — here, compensating versus decompensating."
+   "hintStrategy": "Sort SATA options by a single principle — here, compensating versus decompensating.",
+   "hlChecked": true,
+   "hl": [
+    "Bradycardia (slow heart rate)",
+    "Hypotension (low blood pressure)",
+    "Central cyanosis",
+    "Confusion worsening to stupor"
+   ]
   },
   {
    "id": "m15-x1-041",
@@ -1614,7 +1665,18 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "hintContent": "Ask whether each finding fits the client’s known condition or signals something new.",
-   "hintStrategy": "“Prompt follow-up” items reward separating expected abnormal findings from unexpected ones."
+   "hintStrategy": "“Prompt follow-up” items reward separating expected abnormal findings from unexpected ones.",
+   "hlChecked": true,
+   "hl": [
+    "Bronchial sounds belong over the trachea, not the lung base",
+    "Upper airway narrowing: swelling or an object",
+    "Wheezing that fades while the client gets drowsy"
+   ],
+   "guide": [
+    "respiratory-assessment|What do normal breath sounds sound like?",
+    "respiratory-assessment|Which abnormal sounds should worry you?",
+    "respiratory-assessment|Common traps"
+   ]
   },
   {
    "id": "m15-x1-045",
@@ -1754,7 +1816,12 @@
    "focus": "Prioritization",
    "hintContent": "Identify which client’s pattern is new and paired with another sign of decline.",
    "hintStrategy": "Acute change in an unstable condition beats a chronic or expected pattern.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Weigh what is new",
+    "Breaths grow deeper and faster"
+   ]
   },
   {
    "id": "m15-x1-049",
@@ -1884,7 +1951,13 @@
    "focus": "Assessment Findings",
    "hintContent": "Ask what kind of data the client’s statement is and how the nurse measures it.",
    "hintStrategy": "When a stable client reports a symptom, assess before you act or reassure.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Either way, it is subjective data",
+    "A normal SpO₂ does not rule out a problem",
+    "Ask the client to rate it"
+   ]
   },
   {
    "id": "m15-x1-053",
@@ -1919,9 +1992,11 @@
    "hintStrategy": "When a benign explanation competes with a dangerous one, treat the dangerous one first.",
    "bestAnswer": true,
    "hl": [
-    "Never assume fast breathing is just anxiety. Rule out low oxygen first.",
-    "Do not use a paper bag."
-   ]
+    "Never assume fast breathing is just anxiety",
+    "If SpO₂ is low with wheezes",
+    "Do not use a paper bag"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m15-x1-054",
@@ -2291,7 +2366,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "hintContent": "Decide whether CO₂ is rising or falling, then match the symptoms.",
-   "hintStrategy": "Look-alike items: pair each symptom with its direction of CO₂ change before selecting."
+   "hintStrategy": "Look-alike items: pair each symptom with its direction of CO₂ change before selecting.",
+   "hlChecked": true,
+   "hl": [
+    "Hyperventilation blows off CO₂",
+    "tingling around the mouth and fingers"
+   ]
   },
   {
    "id": "m15-x1-064",
@@ -2326,7 +2406,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pharmacology",
    "hintContent": "Look for anything that already slows breathing or narrows the airway before the opioid is added.",
-   "hintStrategy": "For “at increased risk” SATA items, select clients with stacked risk factors, not merely the drug."
+   "hintStrategy": "For “at increased risk” SATA items, select clients with stacked risk factors, not merely the drug.",
+   "hlChecked": true,
+   "hl": [
+    "Breathing too slowly or too shallowly",
+    "Opioids slow breathing, and sleep apnea",
+    "avoid other sedating drugs"
+   ]
   },
   {
    "id": "m15-x1-065",
@@ -2398,7 +2484,13 @@
    "cjmm": "Take Action",
    "focus": "Assessment Findings",
    "hintContent": "Name each pattern, then recall the condition it signals.",
-   "hintStrategy": "Separate abnormal patterns that signal disease from altered breathing that reflects a helpful technique."
+   "hintStrategy": "Separate abnormal patterns that signal disease from altered breathing that reflects a helpful technique.",
+   "hlChecked": true,
+   "hl": [
+    "This is Kussmaul. The provider treats the cause",
+    "This is Biot. Call the provider now",
+    "Breaths grow deeper and faster"
+   ]
   },
   {
    "id": "m15-x1-067",
@@ -2435,7 +2527,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "Picture the airway as a tube; ask whether anything is blocking or narrowing it.",
-   "hintStrategy": "Use the three-category framework to sort each client before selecting."
+   "hintStrategy": "Use the three-category framework to sort each client before selecting.",
+   "hlChecked": true,
+   "hl": [
+    "Mucus, foreign objects, and swelling can all close the tube",
+    "Thick sputum can block",
+    "Inflammation from infection swells"
+   ]
   },
   {
    "id": "m15-x1-068",
@@ -2474,7 +2572,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "hintContent": "Ask who generated each piece of data: the client or the nurse’s senses and devices.",
-   "hintStrategy": "A number does not make data objective; the source does."
+   "hintStrategy": "A number does not make data objective; the source does.",
+   "hlChecked": true,
+   "hl": [
+    "Either way, it is subjective data",
+    "Ask the client to rate it",
+    "Orthopnea is trouble breathing when lying flat"
+   ]
   },
   {
    "id": "m15-x1-069",
@@ -2790,7 +2894,12 @@
    "focus": "Prioritization",
    "hintContent": "Interpret each ABG fully, then ask which client is acute and symptomatic.",
    "hintStrategy": "Uncompensated and symptomatic beats compensated and baseline.",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Acute beats chronic",
+    "Hypoventilation: opioids, tiring asthma client, COPD"
+   ]
   },
   {
    "id": "m15-x1-076",
@@ -3094,7 +3203,16 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "hintContent": "For each ABG, name the primary problem first, then check the other value.",
-   "hintStrategy": "Apply the same step-by-step routine to every option rather than eyeballing the pH."
+   "hintStrategy": "Apply the same step-by-step routine to every option rather than eyeballing the pH.",
+   "hlChecked": true,
+   "hl": [
+    "other value normal = uncompensated",
+    "the other system shifts the opposite way"
+   ],
+   "guide": [
+    "diagnostics-abg|How do you read an ABG?",
+    "diagnostics-abg|What is compensation?"
+   ]
   },
   {
    "id": "m15-x1-083",
@@ -3171,7 +3289,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "hintContent": "List what interferes with the light signal the oximeter depends on.",
-   "hintStrategy": "When assessment and a device conflict, choose actions that verify the device and assess the client."
+   "hintStrategy": "When assessment and a device conflict, choose actions that verify the device and assess the client.",
+   "hlChecked": true,
+   "hl": [
+    "When the number doesn't match the client, fix the measurement",
+    "clips on a finger, toe, or earlobe",
+    "Poor circulation (cold hands",
+    "Dark nail polish or artificial nails"
+   ]
   },
   {
    "id": "m15-x1-085",

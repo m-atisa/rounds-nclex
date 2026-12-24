@@ -1,0 +1,113 @@
+[
+ {
+  "lesson": "m9/infection-course",
+  "find": "may measure vital signs (NCBON task list).",
+  "replace": "may measure vital signs and intake and output (NCBON task list).",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "Use an IV pump and check the site often for leaking.",
+  "replace": "Use an IV pump, check the site often for leaking, and titrate to the ordered MAP with close BP checks.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "They do not treat the cause.",
+  "replace": "They do not treat the cause. Recheck the temperature after they take effect.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "find": "They also face a higher risk of another infection.",
+  "replace": "They also face a higher risk of another infection. Teach them to seek care early for new signs and to keep follow-up visits.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/infection-course",
+  "append": {
+   "section": "Complications, resistance, and prevention across the lifespan",
+   "field": "bullets",
+   "value": "<b>Daily habits for high-risk adults:</b> wash hands before eating and after using the toilet, eat enough protein, and check feet and skin each day."
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m9-cs-001",
+  "set": {
+   "hl": [
+    "Instead, you may see new confusion",
+    "Treat a sudden change from baseline",
+    "Systolic BP 100 or less"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-cs-012",
+  "set": {
+   "hl": [
+    "Respiratory rate 22 or more",
+    "New confusion, agitation, or sleepiness",
+    "Temperature above 38°C",
+    "Urine output below 0.5"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-cs-026",
+  "set": {
+   "hl": [
+    "Burning on urination (dysuria)",
+    "take exactly as prescribed"
+   ],
+   "guide": [
+    "infection-course|Cues of infection: local versus systemic",
+    "infection-course|Complications, resistance, and prevention across the lifespan"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-cs-035",
+  "set": {
+   "hl": [
+    "Daily habits for high-risk adults",
+    "check the record at every visit"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-cs-037",
+  "set": {
+   "hl": [
+    "may have fatigue, weakness, poor sleep",
+    "They also face a higher risk",
+    "Teach them to seek care early"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-cs-041",
+  "set": {
+   "hl": [
+    "Offer a light blanket",
+    "Do not start cooling yet",
+    "Recheck the temperature after they take effect"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-cs-042",
+  "set": {
+   "hl": [
+    "Urine output below 0.5"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

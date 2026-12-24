@@ -280,7 +280,7 @@
      "heading": "Infants and children: immature systems, weight-based doses",
      "keyIdea": "Newborns clear many drugs slowly, while young children often clear them fast; dose by weight, double-check every calculation, and watch closely for effects.",
      "source": "Exemplar 51.D summary §2, Focus on Diversity and Culture: Age and Pharmacokinetics, p. 2894; infant ADME details added for the NCLEX",
-     "body": "<p>Your course says young children have faster metabolism and excretion. That is true for many drugs in toddlers and school-age children. It is not true for newborns and young infants.</p><p>A newborn’s liver enzymes and kidneys are immature. Many drugs stay in the body longer and can build up. Kidney function reaches adult levels by about age 1 to 2.</p><p>Doses for children are based on weight in kilograms, or on body surface area. A small math error can cause a large overdose. Check every pediatric dose against a reference. Follow your facility’s rule for a second nurse check on high-alert drugs.</p>",
+     "body": "<p>Your course says young children have faster metabolism and excretion. That is true for many drugs in toddlers and school-age children. It is not true for newborns and young infants.</p><p>A newborn’s liver enzymes and kidneys are immature. Many drugs stay in the body longer and can build up. Kidney function reaches adult levels by about age 1 to 2.</p><p>Doses for children are based on weight in kilograms, or on body surface area. A small math error can cause a large overdose. Weigh the child in kilograms first. Pounds entered as kilograms more than double the dose. Check every pediatric dose against a reference. Follow your facility’s rule for a second nurse check on high-alert drugs.</p>",
      "bullets": [
       "<b>Absorption:</b> thin skin with a large surface area takes in more of a topical drug. A tight cover, such as plastic pants, raises it more. IM absorption varies with small muscles.",
       "<b>Distribution:</b> more body water spreads water-soluble drugs through a larger volume. Less albumin leaves more free drug. A leaky blood-brain barrier lets more drug reach the brain.",
@@ -297,7 +297,7 @@
      "heading": "Older adults: start low, go slow",
      "keyIdea": "Aging slows metabolism and excretion and shifts body makeup, so drugs build up; use lower starting doses, slow increases, and close watching.",
      "source": "Exemplar 51.D summary §2, Age and Pharmacokinetics (age-related changes), p. 2894; §1 (polypharmacy), p. 2901",
-     "body": "<p>With age, the liver and kidneys clear drugs more slowly. A drug a client took safely for years can slowly build up and turn toxic. Your course calls this <b>delayed drug toxicity</b>. A new fall, confusion, or loss of appetite may be the first sign.</p><p>The rule is <b>start low, go slow</b>. Older adults often need lower starting doses and longer trials before a dose goes up. Many take five or more drugs from several prescribers. This is <b>polypharmacy</b>. The Beers Criteria list drugs to avoid in older adults. See the Orders, Rights &amp; Error Prevention lesson.</p><p>Kidney function drops with age, but serum creatinine may look normal. Creatinine comes from muscle, and older adults have less muscle. So use the <b>creatinine clearance</b> to guide doses of drugs the kidneys clear.</p>",
+     "body": "<p>With age, the liver and kidneys clear drugs more slowly. A drug a client took safely for years can slowly build up and turn toxic. Your course calls this <b>delayed drug toxicity</b>. A new fall, confusion, or loss of appetite may be the first sign.</p><p>The rule is <b>start low, go slow</b>. Older adults often need lower starting doses and longer trials before a dose goes up. Many take five or more drugs from several prescribers. This is <b>polypharmacy</b>. Have the client bring in every bottle, and ask the provider whether each drug is still needed. The Beers Criteria list drugs to avoid in older adults. See the Orders, Rights &amp; Error Prevention lesson.</p><p>Kidney function drops with age, but serum creatinine may look normal. Creatinine comes from muscle, and older adults have less muscle. So use the <b>creatinine clearance</b> to guide doses of drugs the kidneys clear.</p>",
      "table": {
       "headers": [
        "Phase",
@@ -341,7 +341,7 @@
      "heading": "Liver or kidney disease: when clearance fails",
      "keyIdea": "Liver disease slows metabolism and kidney disease slows excretion; either lets drugs build up, so doses change and the nurse watches labs and toxicity signs.",
      "source": "Learning outcome 51.D, ADME in liver and kidney disease (added for the NCLEX); Exemplar 51.D summary §2, p. 2894; §7, Box 51.2, p. 2901",
-     "body": "<p>The liver and kidneys are the body’s main exits for drugs. When either one fails, drugs stay longer and reach higher levels.</p><p><b>Liver disease</b>, such as cirrhosis or hepatitis, slows metabolism. Less of an oral dose is broken down on the first pass, so more reaches the blood. The sick liver also makes less albumin, so more drug is free. Sedatives and opioids can push a client into confusion and over-sedation. The provider sets a lower daily limit for acetaminophen.</p><p><b>Kidney disease</b> slows excretion. Drugs cleared by the kidneys build up. Question a routine dose when labs change. Hold the dose and call the provider if it looks unsafe for current function.</p>",
+     "body": "<p>The liver and kidneys are the body’s main exits for drugs. When either one fails, drugs stay longer and reach higher levels.</p><p><b>Liver disease</b>, such as cirrhosis or hepatitis, slows metabolism. Less of an oral dose is broken down on the first pass, so more reaches the blood. The sick liver also makes less albumin, so more drug is free. Sedatives and opioids can push a client into confusion and over-sedation. The provider sets a lower daily limit for acetaminophen. Teach the client to avoid alcohol and to report new sleepiness or confusion. They should tell every provider and pharmacist about the liver disease.</p><p><b>Kidney disease</b> slows excretion. Drugs cleared by the kidneys build up. Question a routine dose when labs change. Hold the dose and call the provider if it looks unsafe for current function.</p>",
      "bullets": [
       "<b>Liver labs:</b> liver enzymes, bilirubin, albumin, and INR. Watch for jaundice, new confusion, and bleeding.",
       "<b>Kidney labs:</b> creatinine, BUN, creatinine clearance or eGFR. Track intake and output and daily weight.",
@@ -434,7 +434,7 @@
        [
         "Opioids",
         "Rising sedation, then slow, shallow breathing",
-        "Assess sedation before each dose; naloxone if breathing is depressed"
+        "Assess sedation before each dose. Drowsy but wakes: hold the opioid, coach deep breaths, stay, and call the provider. Cannot be roused, or breathing worsens: naloxone as ordered"
        ],
        [
         "Acetaminophen",

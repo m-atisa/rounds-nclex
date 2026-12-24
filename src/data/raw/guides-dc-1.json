@@ -933,6 +933,11 @@
         "Lidocaine mix given IV",
         "IM ceftriaxone pushed into an IV line",
         "Lidocaine mixes are IM only"
+       ],
+       [
+        "Potassium by IV push",
+        "Potassium chloride drawn up for a push",
+        "Never push it; it can stop the heart. Hold and call to clarify"
        ]
       ]
      }

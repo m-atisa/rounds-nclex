@@ -72,7 +72,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "guide": [
+    "infection-control-hai|HAIs: when, where, and from whom",
+    "infection-control-hai|Devices and procedures: the four big HAIs"
+   ],
+   "hl": [
+    "chronic disease, pressure injuries, transplants",
+    "they kill normal flora",
+    "Invasive devices and procedures are the main doorways"
+   ]
   },
   {
    "id": "m9-hai-003",
@@ -143,7 +153,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Hand hygiene comes first in every bundle",
+    "Review every central line daily",
+    "scrub the hub before each access"
+   ]
   },
   {
    "id": "m9-hai-005",
@@ -209,7 +225,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Clip hair, do not shave"
+   ]
   },
   {
    "id": "m9-hai-007",
@@ -277,7 +297,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Gut and genital flora",
+    "resist third-generation cephalosporins",
+    "Resist carbapenems"
+   ]
   },
   {
    "id": "m9-hai-009",
@@ -443,7 +469,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "at least 20 seconds when hands are visibly soiled",
+    "Otherwise, alcohol-based rub",
+    "skip artificial nails"
+   ]
   },
   {
    "id": "m9-hai-014",
@@ -849,7 +881,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Wait in the room until they are ready"
+   ]
   },
   {
    "id": "m9-hai-026",

@@ -1,0 +1,39 @@
+[
+ {
+  "lesson": "m23/cognition-alterations",
+  "find": "Depression, anxiety, or infection can mimic decline.",
+  "replace": "Depression, anxiety, infection, medicines, or poor hearing or vision can mimic decline.",
+  "why": "Item keys hearing, vision, and medicines"
+ },
+ {
+  "id": "m23-u6-007",
+  "set": {
+   "hl": [
+    "Visual cues, schedules, and demonstrations help",
+    "Then check that the person can do the task"
+   ]
+  },
+  "why": "Key includes checking performance"
+ },
+ {
+  "id": "m23-u6-008",
+  "set": {
+   "hl": [
+    "slight decline in word retrieval",
+    "or poor hearing or vision can mimic decline",
+    "sudden decline is never normal"
+   ]
+  },
+  "why": "One line per answer"
+ },
+ {
+  "id": "m23-x1-042",
+  "set": {
+   "hl": [
+    "sudden decline is never normal",
+    "Not normal: getting lost on a known route"
+   ]
+  },
+  "why": "Sudden change line was not highlighted"
+ }
+]

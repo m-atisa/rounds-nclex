@@ -1,0 +1,77 @@
+[
+ {
+  "lesson": "m21/inflammatory-skin-disorders",
+  "find": "Document allergies, such as latex, so all staff avoid them.",
+  "replace": "Document allergies, such as latex, so all staff avoid them. For a latex allergy, use nonlatex gloves and supplies.",
+  "why": "Adds the action that follows the documentation."
+ },
+ {
+  "id": "m21a-018",
+  "set": {
+   "hl": [
+    "use nonlatex gloves and supplies",
+    "A patch test can confirm the allergen",
+    "Medicate as prescribed: topical steroids reduce inflammation",
+    "apply a thin layer only to the affected area"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21c-007",
+  "set": {
+   "hl": [
+    "Remove and avoid it",
+    "Document allergies, such as latex",
+    "Soothe: cool compresses",
+    "Medicate as prescribed: topical steroids",
+    "Evaluate: less itch and redness, no new lesions"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21c-028",
+  "set": {
+   "hl": [
+    "eczema and psoriasis run in families",
+    "older adults heal slowly",
+    "antifungals may thin skin",
+    "Poor nutrition: skin changes and slow healing"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x2-006",
+  "set": {
+   "hl": [
+    "Apply a thick, fragrance-free moisturizer within a few minutes",
+    "Dress the child in soft cotton",
+    "Keep nails short. Cotton gloves at night"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x2-008",
+  "set": {
+   "hl": [
+    "Plaques are visible and can hurt self-esteem",
+    "Ask how the client feels about their skin"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x2-026",
+  "set": {
+   "hl": [
+    "irritant dermatitis is direct damage that can happen to anyone",
+    "It can happen on the first exposure",
+    "The skin is red, dry, cracked, and burning"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

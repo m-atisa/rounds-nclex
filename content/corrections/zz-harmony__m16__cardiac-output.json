@@ -1,0 +1,63 @@
+[
+ {
+  "id": "m16c-028",
+  "set": {
+   "hl": [
+    "Brain: alert and oriented",
+    "Kidneys: urine output",
+    "Skin: warm, dry"
+   ]
+  },
+  "why": "Urine output line was not highlighted"
+ },
+ {
+  "id": "m16-x1-059",
+  "set": {
+   "hl": [
+    "If the rate and BP are above the limits and the client feels well, give the dose",
+    "Follow any hold parameters on the order",
+    "Do not change the dose on your own"
+   ]
+  },
+  "why": "The line that says to give the dose was not highlighted"
+ },
+ {
+  "id": "m16-x1-064",
+  "set": {
+   "hl": [
+    "Brain: alert and oriented",
+    "Kidneys: urine output",
+    "Skin: warm, dry"
+   ]
+  },
+  "why": "Mental status line was not highlighted"
+ },
+ {
+  "lesson": "m16/cardiac-output",
+  "append": {
+   "section": "How does heart rate change cardiac output?",
+   "field": "bullets",
+   "value": "<b>Teach for rate-slowing drugs:</b> check your pulse for a full minute before each dose, rise slowly, report dizziness, and never double or stop doses yourself."
+  },
+  "why": "No line taught home safety with rate-slowing drugs"
+ },
+ {
+  "id": "m16-x1-066",
+  "set": {
+   "hl": [
+    "Teach for rate-slowing drugs"
+   ]
+  },
+  "why": "Points to the new teaching line"
+ },
+ {
+  "id": "m16-x1-067",
+  "set": {
+   "hl": [
+    "the ventricles cannot fill. SV falls",
+    "shortens coronary filling"
+   ]
+  },
+  "why": "Falling stroke volume line was not highlighted"
+ }
+]

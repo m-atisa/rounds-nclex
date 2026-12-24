@@ -1,0 +1,7 @@
+[
+ {"lesson":"m31/stressors-coping","find":"Positive events count too, like marriage or a new job.","replace":"Positive events count too, like marriage, a new job, a move, a vacation, or a personal award.","why":"Several scored events were not named"},
+ {"id":"m31-sc-003","set":{"hl":["Strained relationship with in-laws; shared caregiving for an older parent","Plan for flare-ups; caregiver respite"]},"why":"Rows for other stressor types were highlighted"},
+ {"id":"m31-sc-029","set":{"hl":["Positive events count too, like marriage, a new job","It lists 43 life events, each with a point value"]},"why":"An off-topic medicine row was highlighted"},
+ {"id":"m31-sc-033","set":{"hl":["Introduce yourself, show respect","The nurse starts as a stranger"]},"why":"The introduction row was not highlighted"},
+ {"id":"m31-sc-034","set":{"hl":["Teach coping skills, care steps, or what to expect","Listen and help the client explore feelings"]},"why":"Teacher row was not highlighted"}
+]

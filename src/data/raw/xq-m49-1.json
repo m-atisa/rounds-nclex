@@ -262,13 +262,12 @@
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "bestAnswer": true,
    "guide": [
-    "law-torts-privacy|HIPAA: who may know what?",
-    "privacy-confidentiality|Confidentiality in three actions"
+    "law-torts-privacy|HIPAA: who may know what?"
    ],
    "hl": [
-    "never discuss clients in public or online",
-    "See or share health information only when your job needs it"
-   ]
+    "A curtain blocks sight, not sound"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m49-x1-009",
@@ -299,7 +298,15 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If you posted it yourself, delete it now",
+    "Leaving out a name is not enough"
+   ],
+   "guide": [
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
   },
   {
    "id": "m49-x1-010",
@@ -330,7 +337,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If the client refuses, stop. Ask why",
+    "Any procedure done without consent is battery",
+    "Notify the provider and document the refusal"
+   ]
   },
   {
    "id": "m49-x1-011",
@@ -646,7 +659,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "may be libel",
+    "Chart facts instead"
+   ]
   },
   {
    "id": "m49-x1-020",
@@ -885,7 +903,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Need to know: only the care team looks",
+    "Legal exceptions: suspected abuse",
+    "Sharing labs at handoff"
+   ]
   },
   {
    "id": "m49-x1-027",
@@ -923,7 +947,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Ask calmly why the client wants to leave",
+    "Notify the provider",
+    "Explain risks and offer the AMA form",
+    "Document the talk, risks explained"
+   ]
   },
   {
    "id": "m49-x1-028",
@@ -961,7 +992,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Restraints are legal only with an order",
+    "They are time-limited",
+    "Circulation, skin, and continued need"
+   ]
   },
   {
    "id": "m49-x1-029",
@@ -1084,7 +1121,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "That includes the client’s name, photos, and video",
+    "The tattoo can still identify the client",
+    "Leaving out a name is not enough"
+   ],
+   "guide": [
+    "law-torts-privacy|Defamation and invasion of privacy",
+    "law-torts-privacy|HIPAA: who may know what?"
+   ]
   },
   {
    "id": "m49-x1-031",
@@ -1119,7 +1166,17 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Assault is a threat or action",
+    "Any procedure done without consent is battery",
+    "may be libel"
+   ],
+   "guide": [
+    "law-torts-privacy|What makes a tort “intentional”?",
+    "law-torts-privacy|Defamation and invasion of privacy"
+   ]
   },
   {
    "id": "m49-x1-032",
@@ -1288,7 +1345,11 @@
    "focus": "Prioritization",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "don’t move him until assessed"
+   ]
   },
   {
    "id": "m49-x1-036",
@@ -1410,9 +1471,9 @@
     "malpractice-standard-care|Box 49.1: four ways nurses are negligent"
    ],
    "hl": [
-    "Supervise: not monitoring supervised staff closely enough.",
-    "Knows the aide’s skills and follows up"
-   ]
+    "Check the results of delegated tasks, and assess an unstable client yourself first"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m49-x1-038",
@@ -1585,7 +1646,11 @@
    "focus": "Pharmacology",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Set it aside and call the pharmacy"
+   ]
   },
   {
    "id": "m49-x1-043",
@@ -1616,7 +1681,11 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Assess the client now, then call with current data"
+   ]
   },
   {
    "id": "m49-x1-044",
@@ -1856,7 +1925,7 @@
    "topic": "malpractice-standard-care",
    "type": "mcq",
    "priority": false,
-   "stem": "A nurse finds that a unit policy requires a routine practice that current research shows can harm clients. Which action by the nurse is most appropriate?",
+   "stem": "A nurse finds that a unit policy requires a routine practice that current research no longer supports. The practice poses no immediate danger to clients. Which action by the nurse is most appropriate?",
    "options": [
     "Stop following the policy and use the evidence-based practice instead.",
     "Follow the policy and bring the evidence to the practice council.",
@@ -1867,7 +1936,7 @@
    "optionRationales": [
     "Incorrect. The evidence may support the change, but acting alone creates inconsistent care and personal liability; the policy must be changed through the proper process.",
     "Correct. The nurse follows the policy while bringing the evidence to the manager or practice council, the group that can update it for the whole unit.",
-    "Incorrect. Following the policy is reasonable for now, but it is incomplete; the nurse also has a duty to act on evidence that the practice can harm clients.",
+    "Incorrect. Following the policy is reasonable for now, but it is incomplete; the nurse also has a duty to act on evidence that the practice is outdated.",
     "Incorrect. Sharing research is reasonable, but coworkers cannot change policy. The evidence must go to the manager or practice council to update the practice."
    ],
    "rationale": "The Nurse Practice Act and Board rules are the main legal basis of the standard of care; agency policies and national standards add detail. When a policy conflicts with current evidence, the nurse does not simply ignore it but brings the evidence to the manager or practice council so the policy is updated. If following a policy would cause immediate harm to a specific client, the nurse would hold and notify. Ignoring the policy is tempting because the evidence supports it, but acting alone creates inconsistent care and personal liability.",
@@ -1942,7 +2011,12 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Report near misses too, so the system gets fixed",
+    "Console; fix the system"
+   ]
   },
   {
    "id": "m49-x1-054",
@@ -2043,7 +2117,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Chart promptly and objectively",
+    "Chart objective facts, with no blame and no mention of the incident report"
+   ],
+   "guide": [
+    "malpractice-standard-care|Documentation and liability insurance",
+    "malpractice-standard-care|Preventing errors and responding to them"
+   ]
   },
   {
    "id": "m49-x1-056",
@@ -2078,7 +2161,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "not charting or reporting findings, lab values, or status changes",
+    "Charts a potassium of 6.2 but never calls"
+   ]
   },
   {
    "id": "m49-x1-057",
@@ -2116,7 +2204,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "keep the bed low and locked, the alarm on",
+    "Offer toileting on a schedule",
+    "Carefully assess fall risk and document all measures taken"
+   ],
+   "guide": [
+    "malpractice-standard-care|Preventing errors and responding to them",
+    "malpractice-standard-care|Worked case: the fall at 0300"
+   ]
   },
   {
    "id": "m49-x1-058",
@@ -2153,7 +2251,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Vital signs, walking a stable client, and intake and output are tasks",
+    "The RN may delegate tasks, but not the nursing process"
+   ]
   },
   {
    "id": "m49-x1-059",
@@ -2191,7 +2294,14 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Assess the client first",
+    "Act to limit harm and notify the provider",
+    "Chart objective facts, with no blame",
+    "File an incident report"
+   ]
   },
   {
    "id": "m49-x1-060",
@@ -2741,7 +2851,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If confusion comes and goes",
+    "Watch for confusion, sedation"
+   ]
   },
   {
    "id": "m49-x1-074",
@@ -2772,7 +2887,12 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If a relative seems to push",
+    "It must be given freely"
+   ]
   },
   {
    "id": "m49-x1-075",
@@ -3205,7 +3325,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Document the problem factually",
+    "Report through the chain of command",
+    "Give written notice and time to fix it",
+    "If not fixed, report to the right agency"
+   ]
   },
   {
    "id": "m49-x1-088",
@@ -3318,7 +3445,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Tell them it will be kept when possible",
+    "Danger and abuse are other limits"
+   ]
   },
   {
    "id": "m49-x1-091",
@@ -3390,7 +3522,17 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Lifespan & Diversity",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Emancipation: no longer under",
+    "a minor parent consenting for their own child",
+    "Cognitive impairment alone doesn’t remove"
+   ],
+   "guide": [
+    "consent-laws-lifespan|When can a minor consent?",
+    "consent-laws-lifespan|What if the client can’t decide?"
+   ]
   },
   {
    "id": "m49-x1-093",
@@ -3426,7 +3568,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Give care that meets the nursing standard for your training",
+    "safely hand the victim to someone qualified",
+    "Paid care, gross negligence"
+   ]
   },
   {
    "id": "m49-x1-094",
@@ -3591,7 +3739,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "They find and correct noncompliance",
+    "They make sure tasks go to the right licensed and unlicensed staff"
+   ]
   },
   {
    "id": "m49-x1-099",
@@ -3665,7 +3818,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Bruising indicates physical abuse",
+    "untreated medical problems",
+    "Cultures may show STIs"
+   ]
   }
  ]
 }

@@ -952,7 +952,17 @@
     "Correct. Older adults lose fat from the face and hands (and gain it in the thighs and abdomen), which explains hollow cheeks and bony hands."
    ],
    "rationale": "The subcutaneous tissue stores about half of the body's fat, which insulates, cushions, and anchors the skin. In older adults this layer shrinks, especially in the face and hands, so the client feels cold, looks thinner in the face and hands, and has less padding over bony prominences, a key reason older adults are at higher risk for pressure injuries. Reduced sensation, dry skin, and pale skin are aging changes too, but they come from the nerves, oil glands, and melanocytes.",
-   "takeaway": "Less subcutaneous fat means less insulation and less padding over bony prominences."
+   "takeaway": "Less subcutaneous fat means less insulation and less padding over bony prominences.",
+   "hlChecked": true,
+   "hl": [
+    "They have less padding over the hips",
+    "They also have trouble staying warm",
+    "Fat loss in face and hands"
+   ],
+   "guide": [
+    "skin-structure-function|What does the fat layer do?",
+    "lifespan-skin|What is normal skin in older adults?"
+   ]
   },
   {
    "id": "m21a-004",
@@ -1237,7 +1247,15 @@
     "Incorrect. Sharing towels spreads fungi, bacteria, and lice, even within a household."
    ],
    "rationale": "Chronic illnesses such as diabetes and obesity are modifiable risk factors that weaken skin defenses: high glucose feeds bacteria, circulation is poorer, and skin folds trap moisture where fungi (tinea) thrive. Teaching focuses on keeping skin clean, dry, and moisturized, covering wounds, avoiding irritants, and not sharing personal items, while avoiding over-washing.",
-   "takeaway": "Clean, dry, moisturized, covered, and not shared; over-washing is the wrong answer."
+   "takeaway": "Clean, dry, moisturized, covered, and not shared; over-washing is the wrong answer.",
+   "hlChecked": true,
+   "hl": [
+    "Keep skin clean, dry, and moisturized",
+    "Moisturize regularly",
+    "Cover and care for wounds",
+    "Cover any cut and watch it",
+    "Choose fragrance-free"
+   ]
   },
   {
    "id": "m21a-012",
@@ -1484,7 +1502,14 @@
     "Incorrect. Allergic reactions tend to stay the same or worsen with repeated exposure."
    ],
    "rationale": "A rash shaped like the gloves that began 2 days after a new exposure is allergic contact dermatitis, a delayed immune reaction. Care connects three ideas: remove and document the allergen (latex), confirm it with a patch test, and calm the inflammation with a thin layer of prescribed topical corticosteroid. Harsh soap and continued exposure make it worse.",
-   "takeaway": "Allergic contact dermatitis: document, avoid the allergen, patch test, thin layer of steroid."
+   "takeaway": "Allergic contact dermatitis: document, avoid the allergen, patch test, thin layer of steroid.",
+   "hlChecked": true,
+   "hl": [
+    "use nonlatex gloves and supplies",
+    "A patch test can confirm the allergen",
+    "Medicate as prescribed: topical steroids reduce inflammation",
+    "apply a thin layer only to the affected area"
+   ]
   },
   {
    "id": "m21a-019",

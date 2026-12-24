@@ -1,0 +1,79 @@
+[
+ {
+  "id": "m6r-020",
+  "set": {
+   "hl": [
+    "1 kg (2.2 lb) = 1,000 mL",
+    "A rapid weight change over a day or two"
+   ]
+  },
+  "why": "The kilogram-to-liter line was not highlighted"
+ },
+ {
+  "id": "m6r-022",
+  "set": {
+   "hl": [
+    "usually early morning",
+    "Use the same scale",
+    "such as a gown only",
+    "compare it with yesterday"
+   ]
+  },
+  "why": "Clothing line was not highlighted"
+ },
+ {
+  "lesson": "m6/fe-assessment-diagnostics",
+  "find": "such as a gown only and no shoes.",
+  "replace": "such as a gown only and no shoes. Weigh infants without clothes.",
+  "why": "Guide did not say how to weigh an infant"
+ },
+ {
+  "id": "m6r-027",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|How do you count intake and output?",
+    "fe-assessment-diagnostics|Why are daily weights so important?"
+   ],
+   "hl": [
+    "soft and flat is normal",
+    "moist and pink is normal",
+    "weigh diapers to measure output",
+    "Weigh infants without clothes",
+    "Use the same scale"
+   ]
+  },
+  "why": "Daily weight line was not shown"
+ },
+ {
+  "lesson": "m6/fe-assessment-diagnostics",
+  "find": "Report sudden gains or losses per",
+  "replace": "Report sudden gains or losses (with heart failure, 2 to 3 lb in a day or 5 lb in a week) the same day, per",
+  "why": "Guide gave no number or time frame for calling"
+ },
+ {
+  "id": "m6-x2-059",
+  "set": {
+   "hl": [
+    "Report sudden gains or losses",
+    "A rapid weight change over a day or two"
+   ]
+  },
+  "why": "Report step was not highlighted"
+ },
+ {
+  "id": "m6-x2-069",
+  "set": {
+   "guide": [
+    "fe-assessment-diagnostics|How do you assess fluid at the bedside?",
+    "fe-assessment-diagnostics|Why are daily weights so important?"
+   ],
+   "hl": [
+    "means extra fluid in the tissues",
+    "Crackles or swollen neck veins can mean too much fluid",
+    "A rapid weight change over a day or two"
+   ]
+  },
+  "why": "Weight line was not shown"
+ }
+]

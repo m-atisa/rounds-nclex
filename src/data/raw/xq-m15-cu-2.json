@@ -82,7 +82,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Damages airways and cilia",
+    "Strains the heart and vessels",
+    "Less volume and kidney blood flow"
+   ],
+   "guide": [
+    "oxygenation-perfusion-judgment|Worked case, 0700: Bob Turner’s chart and report"
+   ]
   },
   {
    "id": "m15-opj-003",
@@ -189,7 +198,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "HR is 96, RR 24",
+    "Bases are diminished",
+    "Urine was 25 mL last hour",
+    "He is pale and his mouth is dry"
+   ]
   },
   {
    "id": "m15-opj-006",
@@ -258,7 +274,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Two cues sit on both lists",
+    "A restless, pale client needs a harder look"
+   ]
   },
   {
    "id": "m15-opj-008",
@@ -503,7 +524,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Your first move is to sit him upright",
+    "Then coach deep breathing",
+    "Upright position; turn and reposition",
+    "Monitor activity tolerance"
+   ]
   },
   {
    "id": "m15-opj-015",
@@ -571,7 +599,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Pace walks with rest",
+    "Stop if he becomes very short of breath"
+   ]
   },
   {
    "id": "m15-opj-017",
@@ -768,7 +801,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "The cluster that proves decline",
+    "HR climbed to 108",
+    "Increasing restlessness is an early sign",
+    "Speaking in short phrases"
+   ]
   },
   {
    "id": "m15-opj-023",
@@ -975,7 +1015,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Situation: “Bob Turner",
+    "Background: “He is 68",
+    "Assessment: “Bases are",
+    "Recommendation: “Please come"
+   ]
   },
   {
    "id": "m15-opj-029",
@@ -1041,7 +1088,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "At 0945 HR is 92",
+    "He is calmer, speaks in full sentences"
+   ]
   },
   {
    "id": "m15-opj-031",

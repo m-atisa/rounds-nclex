@@ -1,0 +1,29 @@
+[
+ {
+  "id": "m13-dx-006",
+  "set": {
+   "hl": [
+    "remodeled all through life",
+    "Walking, stair climbing, dancing, and lifting weights count",
+    "When blood calcium drops"
+   ]
+  },
+  "why": "Lifelong remodeling line was not highlighted"
+ },
+ {
+  "id": "m13-dx-009",
+  "set": {
+   "guide": [
+    "mobility-tests-meds|Aging, pregnancy, and patterns across the lifespan",
+    "mobility-foundations|Gait, balance, and fall-risk screening"
+   ],
+   "hl": [
+    "Muscles shrink with age",
+    "Height drops as the spinal discs",
+    "The result is stiffness and less range of motion",
+    "slightly slower gait, shorter steps"
+   ]
+  },
+  "why": "Muscle, height and stiffness lines were not highlighted"
+ }
+]

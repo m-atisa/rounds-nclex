@@ -569,7 +569,13 @@
    "rationale": "Modifiable risk factors are ones that can be changed or managed, such as obesity, medications taken for other conditions, procedures requiring anesthesia, pregnancy, poor hygiene, and social factors that limit access to care. Nonmodifiable factors include disability, family history of incontinence, genetic conditions such as spina bifida, aging, and diseases such as Parkinson and Alzheimer disease. Parkinson disease is tempting to call modifiable because it is treated, but the disease itself cannot be removed. Sorting the factors tells the nurse where teaching can make a difference.",
    "takeaway": "Target teaching at modifiable risks: weight, medications, hygiene, and access to care.",
    "hintContent": "Ask whether the client could change or manage each factor.",
-   "hintStrategy": "For modifiable vs nonmodifiable SATA, test each option with the question: could this be different next year if the client and team acted?"
+   "hintStrategy": "For modifiable vs nonmodifiable SATA, test each option with the question: could this be different next year if the client and team acted?",
+   "hlChecked": true,
+   "hl": [
+    "Obesity, which puts extra pressure",
+    "Medications taken for other conditions",
+    "Poor hygiene, which raises infection risk"
+   ]
   },
   {
    "id": "m5-x1-017",
@@ -609,7 +615,18 @@
    "rationale": "The minimum for 70 kg is 35 mL/hr, so 22 mL/hr for 3 hours is oliguria that may signal impending kidney failure or dehydration. The nurse checks the catheter and tubing, assesses fluid status, compares intake and output, and notifies the provider. Restricting fluids is tempting if you think of kidney failure, but it requires an order and could make dehydration worse. Clamping the catheter adds nothing and can harm the client.",
    "takeaway": "Low output: check the catheter, assess fluid status, review intake and output, and notify the provider.",
    "hintContent": "Calculate the expected hourly minimum and recall the steps the nurse takes when output falls below it.",
-   "hintStrategy": "Select actions that assess or report; reject actions that require an order or block the system."
+   "hintStrategy": "Select actions that assess or report; reject actions that require an order or block the system.",
+   "hlChecked": true,
+   "guide": [
+    "urinary-physiology-alterations|How much urine is enough?",
+    "urinary-physiology-alterations|Worked case: low output the day after surgery"
+   ],
+   "hl": [
+    "Output below the expected amount for 2 hours or more",
+    "check the tubing for kinks first",
+    "Then assess fluid status and notify the provider",
+    "Assess fluid status: intake, weight"
+   ]
   },
   {
    "id": "m5-x1-018",
@@ -1372,7 +1389,12 @@
    "rationale": "The post-void residual is the amount of urine left in the bladder right after voiding, so timing is everything. It can be measured by bladder scan or straight catheter, but the scan is painless and avoids infection risk. Recording the voided amount with the residual helps the team judge how well the bladder empties; a large residual means incomplete emptying. Waiting before scanning is tempting to let the client rest, but the bladder refills and the reading becomes inaccurate.",
    "takeaway": "Measure a PVR immediately after voiding, preferably with a bladder scan.",
    "hintContent": "Recall the definition of a post-void residual and which method avoids infection risk.",
-   "hintStrategy": "For procedure SATA, check each option for correct timing and for the least invasive method."
+   "hintStrategy": "For procedure SATA, check each option for correct timing and for the least invasive method.",
+   "hlChecked": true,
+   "hl": [
+    "Record the voided amount too",
+    "Painless and noninvasive"
+   ]
   },
   {
    "id": "m5-x1-037",
@@ -1929,7 +1951,13 @@
    "rationale": "Prevention teaching focuses on healthy weight and exercise, not delaying or straining to void, adequate fluids and fiber, avoiding bladder irritants such as caffeine, alcohol, and artificial sweeteners, and not smoking. Concentrated urine irritates the bladder wall, and urine that sits in the bladder gives bacteria time to grow. Drinking less to avoid trips to the bathroom is tempting for a busy worker, but it raises the very risk the client wants to lower. Straining is tempting because it seems to empty the bladder faster, but it stresses the pelvic floor.",
    "takeaway": "Prevent urinary problems: void when the urge comes, drink enough, avoid irritants, and do not strain.",
    "hintContent": "Recall the healthy toileting and intake habits that prevent urinary problems.",
-   "hintStrategy": "For teaching SATA, mark each statement as a healthy habit or a harmful one; do not let a convenient-sounding reason sway you."
+   "hintStrategy": "For teaching SATA, mark each statement as a healthy habit or a harmful one; do not let a convenient-sounding reason sway you.",
+   "hlChecked": true,
+   "hl": [
+    "Go when the urge comes",
+    "Drink more than 2,000 mL a day, spaced through the day",
+    "artificial sweeteners, and acidic or spicy foods"
+   ]
   },
   {
    "id": "m5-x1-051",
@@ -3219,7 +3247,13 @@
    "rationale": "Several factors affect how fast the bowel runs, including diet, fluid, activity, and medications. Opioids and iron constipate, immobility slows peristalsis, and low fluid intake makes stool harder and drier. This client has four risks at once, so a prevention plan is needed early. Antibiotics are tempting to select because they are a medication that affects the bowel, but they usually cause diarrhea rather than constipation.",
    "takeaway": "Opioids, iron, immobility, and low fluid intake all promote constipation.",
    "hintContent": "Sort each factor by whether it slows or speeds the bowel.",
-   "hintStrategy": "For risk-factor SATA, decide the direction of each factor's effect before selecting."
+   "hintStrategy": "For risk-factor SATA, decide the direction of each factor's effect before selecting.",
+   "hlChecked": true,
+   "hl": [
+    "Too little fluid makes stool harder and drier",
+    "Bed rest slows it",
+    "Opioids and iron constipate"
+   ]
   },
   {
    "id": "m5-x1-088",

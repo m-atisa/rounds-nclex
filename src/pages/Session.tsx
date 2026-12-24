@@ -38,7 +38,7 @@ export function SessionPage() {
 }
 
 function Runner({ session }: { session: Session }) {
-  const { updateActive, recordAttempt, finishActive, discardActive } = useProgress();
+  const { updateActive, recordAttempt, markSeen, finishActive, discardActive } = useProgress();
   const navigate = useNavigate();
   const isExam = session.mode === 'exam';
   const live = useLive(session.mode);
@@ -94,6 +94,9 @@ function Runner({ session }: { session: Session }) {
     shownAt.current = performance.now();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [session.idx]);
+  useEffect(() => {
+    if (qid) markSeen(qid);
+  }, [qid, markSeen]);
 
   /* ---------------- finishing ---------------- */
 

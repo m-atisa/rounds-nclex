@@ -298,7 +298,16 @@
    "rationale": "Fluid and electrolyte balance means the right amount of fluid (volume), the right concentration (osmolality), and the right electrolyte levels. Volume is reflected by intake ≈ output and a stable daily weight; concentration by serum osmolality (280–300 mOsm/kg) and urine specific gravity (1.005–1.030); electrolytes by serum values such as sodium (135–145 mEq/L). Urine output should be at least 0.5 mL/kg/hr.",
    "takeaway": "Balance looks like intake ≈ output, a stable weight, adequate urine output, and labs inside their normal ranges.",
    "hintContent": "Connect the three parts of balance (volume, concentration, electrolytes) with the measurements and normal ranges you are expected to know.",
-   "hintStrategy": "Check every number against its normal range; calculate this client’s minimum hourly urine output before judging that option."
+   "hintStrategy": "Check every number against its normal range; calculate this client’s minimum hourly urine output before judging that option.",
+   "hlChecked": true,
+   "hl": [
+    "A balanced client shows intake about equal",
+    "Serum osmolality"
+   ],
+   "guide": [
+    "fe-body-fluids|What does the nurse monitor?",
+    "fe-assessment-diagnostics|How concentrated are the body fluids?"
+   ]
   },
   {
    "id": "m6q-009",
@@ -481,7 +490,14 @@
    "rationale": "Sometimes the body must move particles against their concentration gradient, which requires energy (ATP). The Na⁺/K⁺ pump moves sodium out of the cell and potassium into the cell, maintaining normal cell function and the different electrolyte make-up of the ICF and ECF. Magnesium is needed to activate the pump.",
    "takeaway": "Na⁺ out, K⁺ in, ATP required — and magnesium switches the pump on.",
    "hintContent": "Recall the example of active transport in the module and the roles of sodium, potassium, and magnesium.",
-   "hintStrategy": "Picture where sodium and potassium mainly live, then decide which way the pump must move each one."
+   "hintStrategy": "Picture where sodium and potassium mainly live, then decide which way the pump must move each one.",
+   "hlChecked": true,
+   "hl": [
+    "It moves sodium out of the cell and potassium in",
+    "That means moving them uphill",
+    "This needs energy, called ATP",
+    "Magnesium helps switch the pump on"
+   ]
   },
   {
    "id": "m6q-014",
@@ -591,9 +607,11 @@
     "fe-fluid-movement|Osmosis: why does water follow sodium?"
    ],
    "hl": [
-    "Cutting sodium is how you cut retained fluid.",
-    "water follows sodium"
-   ]
+    "That is why we say water follows sodium",
+    "Cutting sodium is how you cut",
+    "Main sources are table salt"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m6q-017",
@@ -1274,9 +1292,12 @@
     "fe-iv-solutions|What makes lactated Ringer's special?"
    ],
    "hl": [
-    "They raise vessel and ECF volume, replace sodium, and support circulation.",
-    "It has sodium, potassium, calcium, and lactate in amounts close to plasma."
-   ]
+    "Isotonic fluids have about the same concentration as blood",
+    "They raise vessel and ECF volume",
+    "It has sodium, potassium, calcium, and lactate",
+    "LR's lactate is turned into bicarbonate"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m6q-036",

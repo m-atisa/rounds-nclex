@@ -32,7 +32,17 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "The one big exception is the heart rate",
+    "These clues often show up before the blood pressure",
+    "Speeds the heart and narrows"
+   ],
+   "guide": [
+    "fe-volume-deficit|Labs go up, assessments go down",
+    "fe-volume-deficit|How the body fights back"
+   ]
   },
   {
    "id": "m6-fvd-002",
@@ -70,7 +80,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "BP, especially on standing",
+    "Urine specific gravity: above 1.030",
+    "The one big exception is the heart rate"
+   ]
   },
   {
    "id": "m6-fvd-003",
@@ -201,7 +217,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "GI tract · Vomiting",
+    "Blood and plasma · Hemorrhage",
+    "Vomiting, diarrhea, bleeding, and drains cause it"
+   ],
+   "guide": [
+    "fe-volume-deficit|Causes: follow the fluid out",
+    "fe-volume-deficit|Two kinds of fluid volume deficit"
+   ]
   },
   {
    "id": "m6-fvd-007",
@@ -301,7 +327,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "by mouth if the client can swallow safely",
+    "measure all of it, including vomitus",
+    "weigh daily at the same time",
+    "Use fall precautions"
+   ]
   },
   {
    "id": "m6-fvd-010",
@@ -500,7 +533,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Thirst · Brain senses",
+    "ADH (antidiuretic hormone) · Kidneys",
+    "Sympathetic response · Speeds"
+   ]
   },
   {
    "id": "m6-fvd-016",
@@ -531,7 +570,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Integrity: Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "the kidneys cannot keep water",
+    "Report this promptly, especially after a head injury"
+   ]
   },
   {
    "id": "m6-fvd-017",
@@ -610,7 +654,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "oung infant in diapers",
+    "ot able to get fluid without help",
+    "ighly concentrated tube feedings",
+    "levated temperature",
+    "ncrease in serum glucose",
+    "iarrhea that is watery"
+   ]
   },
   {
    "id": "m6-fvd-019",
@@ -992,7 +1045,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Weight: sudden loss",
+    "Neck veins: flat when lying down"
+   ]
   },
   {
    "id": "m6-fvd-030",

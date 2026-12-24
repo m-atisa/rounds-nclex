@@ -259,7 +259,7 @@
       "Ask permission, drape well, and expose only what you must.",
       "Honor a request for a same-gender caregiver when possible.",
       "In some Southeast Asian cultures the head is sacred. Ask before touching it.",
-      "Watch for cues such as stiffening, backing away, or covering up. Then pause and ask."
+      "Watch for cues such as stiffening, backing away, crossed arms, covering up, or shorter answers. Then pause and ask."
      ],
      "check": {
       "q": "A client tenses and pulls the gown closed when the nurse begins a chest assessment. What should the nurse do?",
@@ -273,8 +273,8 @@
      "body": "<p>Cultures differ in their sense of time. This includes how long something takes and what counts as “on time.” Your slide names three patterns.</p><ul><li><b>Past-oriented</b> cultures value tradition. They may not be receptive to new procedures.</li><li><b>Present-oriented</b> cultures focus on the here and now. They may not be receptive to preventive care, which pays off later.</li><li><b>Future-oriented</b> cultures plan ahead and value prevention. The U.S. health care system runs on this view.</li></ul><p>Your study guide adds clock time. <b>Monochronic</b> time is linear and punctual, one task at a time. <b>Polychronic</b> time is flexible and puts relationships first. Arriving late is not meant as disrespect.</p><p>Your slide also says some cultures have no concept of linear time, so people may miss appointments or be late. Treat that as a reason to plan, not a label. Missed visits also come from work hours, childcare, and transportation problems. Assess the cause.</p>",
      "bullets": [
       "Explain which times truly matter, such as insulin with meals or antibiotics on schedule.",
-      "Tie doses to daily events: “Take it with breakfast and at bedtime.”",
-      "Offer flexible appointment windows, reminder calls, and texts.",
+      "Ask about the client’s usual day, then tie doses to daily events: “Take it with breakfast and at bedtime.”",
+      "Offer flexible appointment windows, reminder calls, texts, or a phone alarm.",
       "Frame prevention in present terms: “This keeps you strong to care for your grandchildren now.”"
      ],
      "check": {
@@ -466,7 +466,7 @@
      "heading": "Related concepts: where culture touches all care",
      "keyIdea": "Culture shapes comfort, communication, health systems, professional behaviors, sexuality, and spirituality, so cultural skill shows up in every nursing concept.",
      "source": "Culture and Diversity slides 35–36; Module 24 study guide, pp. 1819–1820, 1822 (Henry Lee example)",
-     "body": "<p>Your slide links culture to six other nursing concepts. Your study guide’s table gives the nursing actions for each. Here, focus on how culture changes them.</p><p><b>Comfort</b> is the one most often tested. Pain is what the client says it is. Some clients are stoic. In your study guide, Henry Lee, a 55-year-old professor born in South Korea, declines pain medicine after surgery on a broken arm. He is restless but says the pain is bearable. He does not want to impose. The nurse explains that pain control speeds healing and is an expected part of care, not a burden.</p><p>Studies show that pain in Black clients and other clients of color is often undertreated. Causes include bias and poor assessment. Use a pain scale and the client’s own words every time.</p>",
+     "body": "<p>Your slide links culture to six other nursing concepts. Your study guide’s table gives the nursing actions for each. Here, focus on how culture changes them.</p><p><b>Comfort</b> is the one most often tested. Pain is what the client says it is. Some clients are stoic, and others cry out. In your study guide, Henry Lee, a 55-year-old professor born in South Korea, declines pain medicine after surgery on a broken arm. He is restless but says the pain is bearable. He does not want to impose. The nurse explains that pain control speeds healing and is an expected part of care, not a burden.</p><p>Studies show that pain in Black clients and other clients of color is often undertreated. Causes include bias and poor assessment. Use a pain scale and the client’s own words every time. Ask what the pain means and what helps, and watch for guarding or restlessness.</p>",
      "table": {
       "headers": [
        "Concept",
@@ -487,7 +487,7 @@
        [
         "Health care systems",
         "Services may be scarce for vulnerable groups because of rural location, transportation, or insurance",
-        "Advocate; note that providers differ in culture too; refer to interpreters, social work, mental health, and nonprofits"
+        "Advocate; note that providers differ in culture too; refer to interpreters, social work, mental health, and nonprofits; ask about mail-order pharmacies and covered lower-cost drugs"
        ],
        [
         "Professional behaviors",
@@ -502,7 +502,7 @@
        [
         "Spirituality",
         "Tied to culture; shapes diet, fasting, worship, and family roles",
-        "Respect practices and leaders; support religious practices without judgment; do not assume your beliefs are shared"
+        "Respect practices and leaders; support religious practices without judgment; plan nonurgent care around prayer; do not assume your beliefs are shared"
        ]
       ]
      }

@@ -32,7 +32,16 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "spiritual-care|Spirituality links to six other concepts",
+    "spiritual-care|Evaluation: did spiritual care work?"
+   ],
+   "hl": [
+    "Offer complementary options, such as relaxation",
+    "Compare what the client says and does with each outcome"
+   ]
   },
   {
    "id": "m30-sc-002",
@@ -432,7 +441,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "may give spiritual care and bring meals",
+    "They may set up a visiting schedule",
+    "They may give family caregivers a break",
+    "They may help with household chores"
+   ]
   },
   {
    "id": "m30-sc-013",
@@ -623,7 +639,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Adolescents may stay in their parents’ faith",
+    "Others question it to build their own identity",
+    "Some choose personal practices such as mindfulness",
+    "Some make faith-based choices instead of following"
+   ]
   },
   {
    "id": "m30-sc-018",
@@ -656,7 +679,17 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "guide": [
+    "spiritual-care|Spiritual needs across the lifespan",
+    "spiritual-care|Assessment in practice: preferences and spiritual decline"
+   ],
+   "hl": [
+    "faith gives social ties and health benefits",
+    "Cues include fear of dying, withdrawal",
+    "Recognize the decline and explore it"
+   ]
   },
   {
    "id": "m30-sc-019",
@@ -1482,7 +1515,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 1,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "People use faith in",
+    "Affirm faith that gives strength"
+   ]
   }
  ]
 }

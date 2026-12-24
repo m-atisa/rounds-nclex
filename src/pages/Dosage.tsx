@@ -2,11 +2,10 @@ import { motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { DOSAGE_MODULE_ID, MODULE_BY_ID } from '../data';
-import type { Question } from '../data/types';
 import { Icon } from '../components/Icon';
-import { statusOf, type QStatus } from '../lib/analytics';
+import { statusOf } from '../lib/analytics';
 import { createSession } from '../lib/session';
-import { shuffle } from '../lib/util';
+import { pickEvenly } from '../lib/fresh';
 import { useProgress } from '../store/progress';
 
 const NON_IV = ['dc-basics', 'dc-oral', 'dc-injectable', 'dc-weight'];
@@ -39,20 +38,6 @@ const PRESETS: { label: string; ids: string[] }[] = [
 ];
 
 const same = (a: string[], b: string[]) => a.length === b.length && a.every((x) => b.includes(x));
-const TIER: Record<QStatus, number> = { missed: 0, skipped: 0, fragile: 1, new: 2, mastered: 3 };
-
-// Takes questions evenly from each chosen skill set. Practice puts missed and unseen items first.
-function spread(pool: Question[], ids: string[], n: number, rank?: (q: Question) => number) {
-  const lists = shuffle(ids)
-    .map((id) => {
-      const l = shuffle(pool.filter((q) => q.topic === id));
-      return rank ? l.sort((a, b) => rank(a) - rank(b)) : l;
-    })
-    .filter((l) => l.length);
-  const out: Question[] = [];
-  while (out.length < n && lists.some((l) => l.length)) for (const l of lists) if (l.length && out.length < n) out.push(l.shift()!);
-  return shuffle(out);
-}
 
 export function DosagePage() {
   const [params, setParams] = useSearchParams();
@@ -65,7 +50,7 @@ export function DosagePage() {
   const [count, setCount] = useState(10);
   const [timed, setTimed] = useState(true);
   const [perQ, setPerQ] = useState(2);
-  const { attempts, startSession } = useProgress();
+  const { attempts, seen, startSession } = useProgress();
   const navigate = useNavigate();
   const m = MODULE_BY_ID[DOSAGE_MODULE_ID];
 
@@ -98,7 +83,7 @@ export function DosagePage() {
 
   const start = () => {
     if (!n) return;
-    const qs = mode === 'practice' ? spread(pool, ids, n, (q) => TIER[statusOf(attempts, q.id)]) : spread(pool, ids, n);
+    const qs = pickEvenly(pool, (q) => q.topic, n, { attempts, seen });
     const title = `Dosage calc ${mode === 'exam' ? 'exam' : 'practice'} · ${label}`;
     startSession(createSession(qs, { mode, title, timeLimitSec: mode === 'exam' && timed ? n * perQ * 60 : null }));
     navigate('/session');
@@ -215,7 +200,7 @@ export function DosagePage() {
           )}
           <p className="small muted summary-note">
             {mode === 'practice'
-              ? 'Missed and unseen problems come first. Hints are available, and you see the worked solution after each answer.'
+              ? 'New problems come first, then ones you missed. Hints are available, and you see the worked solution after each answer.'
               : 'No hints or solutions until you submit. Your report shows which skill sets are solid and which need work.'}
           </p>
           <motion.button className="btn btn-primary btn-lg btn-block" onClick={start} disabled={!n} whileTap={{ scale: 0.97 }}>

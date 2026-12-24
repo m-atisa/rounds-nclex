@@ -1,0 +1,18 @@
+[
+ {
+  "id": "m5q-029",
+  "set": {
+   "guide": [
+    "urinary-lifespan|When do children gain bladder control?",
+    "urinary-lifespan|When should a newborn first void?"
+   ],
+   "hl": [
+    "Daytime control comes before nighttime control",
+    "A school-age child voids",
+    "Nocturnal enuresis (bedwetting)",
+    "Urine may be cloudy in the newborn"
+   ]
+  },
+  "why": "Day-before-night line was not highlighted"
+ }
+]

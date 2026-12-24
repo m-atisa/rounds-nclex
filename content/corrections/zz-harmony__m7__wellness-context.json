@@ -1,0 +1,173 @@
+[
+ {
+  "lesson": "m7/wellness-context",
+  "find": "may have back pain or work nights.",
+  "replace": "may have back pain, be worn out, or work nights.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m7/wellness-context",
+  "find": "assess each client’s conditions and access.",
+  "replace": "assess each client’s conditions and access, such as housing, clinics, and pharmacies. In a community, work with local leaders to set priorities.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m7/wellness-context",
+  "append": {
+   "section": "What are social determinants of health?",
+   "field": "rows",
+   "value": [
+    "No internet at home",
+    "Education (technology access)",
+    "Follow up by phone and give printed steps in plain words"
+   ]
+  },
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m7-u6-003",
+  "set": {
+   "hl": [
+    "A missed visit may mean no bus",
+    "Economic stability: employment",
+    "Cannot read the instructions",
+    "Avoids an unsafe park"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-u6-005",
+  "set": {
+   "hl": [
+    "Illness can affect daily life",
+    "The nurse assesses coping",
+    "Ask the client who they consider family",
+    "Who can help, and what can they actually do",
+    "Support the client’s own roles"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-u6-029",
+  "set": {
+   "hl": [
+    "Willingness does not prove ability",
+    "Support the client’s own roles"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-u6-032",
+  "set": {
+   "hl": [
+    "Remission: symptoms disappear",
+    "Relapse: the disease returns",
+    "Exacerbation: a sudden worsening"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-001",
+  "set": {
+   "hl": [
+    "A chronic illness can still change suddenly",
+    "Exacerbation: a sudden worsening",
+    "Look at current findings and the change"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-008",
+  "set": {
+   "hl": [
+    "Support the client’s own roles",
+    "What would you most like to be able to do"
+   ],
+   "guide": [
+    "wellness-context|How does illness affect the family?",
+    "wellness-context|What does being healthy mean?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-012",
+  "set": {
+   "hl": [
+    "Health is relative and always changing",
+    "People move back and forth along the line"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-013",
+  "set": {
+   "hl": [
+    "No internet at home",
+    "Cannot read the instructions"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-018",
+  "set": {
+   "hl": [
+    "A chronic illness can still change suddenly",
+    "Do not assume “chronic” means stable",
+    "Look at current findings and the change"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-019",
+  "set": {
+   "hl": [
+    "Look for strengths, not only problems",
+    "A reliable friend might drive",
+    "A creative hobby may help",
+    "Intellectual: lifelong learning"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-020",
+  "set": {
+   "hl": [
+    "Ask concrete, neutral questions",
+    "Explain why you ask"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-021",
+  "set": {
+   "hl": [
+    "such as housing, clinics, and pharmacies",
+    "In a community, work with local leaders",
+    "They come from barriers and unequal access"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m7-x1-023",
+  "set": {
+   "hl": [
+    "People may feel ill without disease",
+    "Illness · The person feels unwell",
+    "Injury · Damage or loss"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

@@ -340,7 +340,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Daughter reports client normally makes meals",
+    "Spoke clearly at 0900",
+    "Have any medicines been started, stopped, or changed",
+    "Hearing aids at home"
+   ]
   },
   {
    "id": "m23-u6-006",
@@ -443,7 +450,12 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Visual cues, schedules, and demonstrations help",
+    "Then check that the person can do the task"
+   ]
   },
   {
    "id": "m23-u6-008",
@@ -481,7 +493,13 @@
    "cjmm": "Take Action",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "slight decline in word retrieval",
+    "or poor hearing or vision can mimic decline",
+    "sudden decline is never normal"
+   ]
   },
   {
    "id": "m23-u6-009",
@@ -705,11 +723,13 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "hl": [
-    "Glasses, hearing aids, and other assistive devices available",
-    "support normal sleep-wake cycles",
-    "Adequate pain management",
-    "familiar items without clutter"
-   ]
+    "Physical care means giving oxygen",
+    "Glasses, hearing aids, and other assistive",
+    "Right levels of noise and light",
+    "familiar items without clutter",
+    "Good techniques to limit confusion"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-u6-014",
@@ -747,9 +767,11 @@
     "delirium|Can medicines help or harm?"
    ],
    "hl": [
-    "Nondrug calming and safety steps come first when they fit.",
-    "A prescriber uses them short-term only for severe distress or danger."
-   ]
+    "Treat the underlying cause when possible",
+    "Antipsychotics do not fix low oxygen",
+    "A prescriber uses them short-term only"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m23-u6-015",
@@ -1402,7 +1424,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Reduction of Risk Potential"
+   "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "Bedside examples: oxygen saturation",
+    "Also check: dehydration, poor food intake"
+   ]
   },
   {
    "id": "m23-u6-033",

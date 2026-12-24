@@ -314,7 +314,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "governance works at state, national, and facility levels",
+    "councils let bedside nurses help shape policy"
+   ]
   },
   {
    "id": "m42-x1-010",
@@ -375,7 +380,11 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If you catch a wrong drug, take it out of use, call the pharmacy"
+   ]
   },
   {
    "id": "m42-x1-012",
@@ -1319,7 +1328,12 @@
      }
     ]
    },
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Sedation rises before breathing slows",
+    "Stay, rouse the client"
+   ]
   },
   {
    "id": "m42-x1-034",
@@ -2017,7 +2031,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Then go up the chain of command right away",
+    "If it stays unsafe, hold it and tell the prescriber",
+    "Document who, when, what was said"
+   ]
   },
   {
    "id": "m42-x1-053",
@@ -2212,7 +2232,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "like an LPN giving scheduled medicines",
+    "Reinforces only",
+    "Is the client stable and predictable"
+   ]
   },
   {
    "id": "m42-x1-058",
@@ -2577,7 +2603,12 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If a finding does not fit the rule",
+    "governed by context-free rules"
+   ]
   },
   {
    "id": "m42-x1-068",
@@ -2966,9 +2997,10 @@
     "competence|What is cultural competence?"
    ],
    "hl": [
-    "in practice, ask “What matters to you and your family?”",
-    "Develop strong listening skills and understand cultural rites and traditions."
-   ]
+    "Ask about them, then fit safe foods and ceremonies",
+    "What matters to you and your family"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m42-x1-078",
@@ -3068,7 +3100,12 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Name the feeling, pause, and get data",
+    "are influencing a decision"
+   ]
   },
   {
    "id": "m42-x1-081",
@@ -3136,7 +3173,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Justice: be fair",
+    "Veracity: tell the truth",
+    "Autonomy: respect",
+    "Fidelity: keep promises"
+   ]
   },
   {
    "id": "m42-x1-083",
@@ -3174,7 +3218,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Ways to keep learning",
+    "Ways to close a gap in one area"
+   ]
   },
   {
    "id": "m42-x1-084",
@@ -3209,7 +3258,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "It is always more honorable and safe to say",
+    "always ask for help whenever you are uncertain",
+    "Even experts keep double-checking"
+   ]
   },
   {
    "id": "m42-x1-085",
@@ -3244,7 +3299,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Use a trained medical interpreter",
+    "Ask about them, then fit safe foods",
+    "Identify community resources"
+   ]
   },
   {
    "id": "m42-x1-086",
@@ -3387,7 +3448,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "None (for example, a nursing student)",
+    "Strong organizing and planning",
+    "Fluid, flexible, highly proficient"
+   ]
   },
   {
    "id": "m42-x1-090",

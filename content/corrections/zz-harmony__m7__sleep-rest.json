@@ -1,0 +1,89 @@
+[
+ {
+  "lesson": "m7/sleep-rest",
+  "find": "Treat the pain, reschedule key teaching",
+  "replace": "Ask about pain and sleep first. Then treat the pain, reschedule key teaching",
+  "why": "Item keys assessing first"
+ },
+ {
+  "id": "m7-u6-023",
+  "set": {
+   "hl": [
+    "Encourage a regular bedtime routine",
+    "Reduce nighttime disruptions and noise",
+    "Group nonurgent care together",
+    "Fewer awakenings and better alertness"
+   ]
+  },
+  "why": "Outcome line was not highlighted"
+ },
+ {
+  "id": "m7-u6-056",
+  "set": {
+   "hl": [
+    "Is it trouble falling asleep or staying asleep",
+    "Substances: caffeine, nicotine",
+    "Sleep quality is how rested",
+    "anxiety and pain reduce deep",
+    "awakenings and why"
+   ]
+  },
+  "why": "Three answers had no highlight"
+ },
+ {
+  "id": "m7-u6-060",
+  "set": {
+   "hl": [
+    "Ask about pain and sleep first"
+   ]
+  },
+  "why": "Action now taught"
+ },
+ {
+  "id": "m7-x2-027",
+  "set": {
+   "hl": [
+    "may be anxious",
+    "Ask about the cause first"
+   ]
+  },
+  "why": "Cause line was not highlighted"
+ },
+ {
+  "id": "m7-x2-032",
+  "set": {
+   "hl": [
+    "A client who cannot be awakened is not just in deep sleep",
+    "Assess right away for causes such as low blood sugar"
+   ]
+  },
+  "why": "Dropped unrelated diary lines"
+ },
+ {
+  "id": "m7-x2-044",
+  "set": {
+   "hl": [
+    "Older adults go to bed and wake earlier",
+    "Their sleep is more fragmented",
+    "Less of it with age",
+    "Earlier, lighter sleep is normal"
+   ],
+   "guide": [
+    "sleep-rest|How does sleep change with age?",
+    "sleep-rest|Common traps",
+    "sleep-rest|What are NREM and REM sleep?"
+   ]
+  },
+  "why": "Opened part did not teach awakenings"
+ },
+ {
+  "id": "m7-x2-047",
+  "set": {
+   "hl": [
+    "Substances: caffeine, nicotine",
+    "avoid work, screens, or caffeine before bed"
+   ]
+  },
+  "why": "Screen line was not highlighted"
+ }
+]

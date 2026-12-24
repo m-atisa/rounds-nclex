@@ -1,0 +1,75 @@
+[
+ {
+  "lesson": "m37/nurse-collaborator",
+  "find": "UAP do tasks the RN delegates, like hygiene, feeding, and walking.",
+  "replace": "UAP do tasks the RN delegates, like hygiene, feeding, walking, and measuring intake and output.",
+  "why": "Intake and output was not listed as a UAP task here"
+ },
+ {
+  "id": "m37-pro-003",
+  "set": {
+   "hl": [
+    "Delegate tasks, never the nursing process",
+    "UAP do tasks the RN delegates",
+    "the client is stable and predictable"
+   ]
+  },
+  "why": "The line listing UAP tasks was not highlighted"
+ },
+ {
+  "id": "m37-pro-007",
+  "set": {
+   "hl": [
+    "you should see fewer repeat tests, better staff retention",
+    "Becomes an informed consumer and active partner"
+   ]
+  },
+  "why": "Repeat tests and retention were not highlighted"
+ },
+ {
+  "lesson": "m37/nurse-collaborator",
+  "find": "The LPN works under supervision.",
+  "replace": "The LPN collects data under supervision; the RN completes the assessment and care plan.",
+  "why": "Guide did not say what the LPN may do on admission"
+ },
+ {
+  "id": "m37-x1-008",
+  "set": {
+   "hl": [
+    "The LPN collects data under supervision",
+    "The RN is accountable for assessment, planning"
+   ]
+  },
+  "why": "Points to the LPN line"
+ },
+ {
+  "id": "m37-x1-009",
+  "set": {
+   "guide": [
+    "nurse-collaborator|North Carolina practice note",
+    "nurse-collaborator|What can the RN hand off?"
+   ],
+   "hl": [
+    "A task must be on the aide’s list AND right for that client",
+    "Nurse Aide II registry: NCBON",
+    "the client is stable and predictable",
+    "what, when, and what to report"
+   ]
+  },
+  "why": "Task list and stable client lines were not highlighted"
+ },
+ {
+  "id": "m37-x1-012",
+  "set": {
+   "guide": [
+    "nurse-collaborator|What does the profession expect of you?",
+    "nurse-collaborator|Worked case: a client who refuses rehab"
+   ],
+   "hl": [
+    "support active client involvement in health decisions",
+    "Ask for a team conference with"
+   ]
+  },
+  "why": "The team conference step was not shown"
+ }
+]

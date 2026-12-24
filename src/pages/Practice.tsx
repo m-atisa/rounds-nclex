@@ -5,7 +5,8 @@ import { MODULES, MODULE_BY_ID, UNITS, isNewModule, topicKey, unitModules, modTa
 import { CJMM_STEPS, FOCUS_AREAS, FORMATS, FORMAT_HELP, FORMAT_LABEL } from '../data/types';
 import { Icon } from '../components/Icon';
 import { Chip, toggleIn } from '../components/ui';
-import { filtersFromParams, filtersToParams, matchQuestions, smartPick, type Filters, type Pool } from '../lib/analytics';
+import { filtersFromParams, filtersToParams, matchQuestions, type Filters, type Pool } from '../lib/analytics';
+import { freshFirst, isUnseen } from '../lib/fresh';
 import { createSession } from '../lib/session';
 import { useProgress } from '../store/progress';
 
@@ -19,11 +20,11 @@ export const CJMM_HELP: Record<string, string> = {
 };
 
 const POOLS: { v: Pool; label: string; sub: string }[] = [
-  { v: 'smart', label: 'Smart mix', sub: 'Missed & unseen first' },
-  { v: 'new', label: 'Unseen', sub: 'Never attempted' },
+  { v: 'smart', label: 'Smart mix', sub: 'New first, then missed' },
+  { v: 'new', label: 'New only', sub: 'Never shown to you' },
   { v: 'missed', label: 'Missed', sub: 'Got it wrong last time' },
   { v: 'weak', label: 'Shaky', sub: 'Missed + right-but-unsure' },
-  { v: 'all', label: 'Everything', sub: 'Random from all' },
+  { v: 'all', label: 'Everything', sub: 'New first, then the rest' },
 ];
 
 const DIFF = [
@@ -36,7 +37,8 @@ export function PracticeBuilder() {
   const [params, setParams] = useSearchParams();
   const [f, setF] = useState<Filters>(() => filtersFromParams(params));
   const [count, setCount] = useState(() => Number(params.get('n')) || 10);
-  const { attempts, startSession } = useProgress();
+  const { attempts, seen, startSession } = useProgress();
+  const history = useMemo(() => ({ attempts, seen }), [attempts, seen]);
   const navigate = useNavigate();
 
   const update = (patch: Partial<Filters>) => {
@@ -47,13 +49,14 @@ export function PracticeBuilder() {
     setParams(filtersToParams(next), { replace: true });
   };
 
-  const matches = useMemo(() => matchQuestions(f, attempts), [f, attempts]);
+  const matches = useMemo(() => matchQuestions(f, history), [f, history]);
+  const unseen = matches.filter((q) => isUnseen(history, q.id)).length;
   /** Count of matches if a single dimension value were chosen (with other filters applied). */
-  const countWith = (patch: Partial<Filters>) => matchQuestions({ ...f, ...patch }, attempts).length;
+  const countWith = (patch: Partial<Filters>) => matchQuestions({ ...f, ...patch }, history).length;
 
   const n = Math.min(count, matches.length);
   const start = () => {
-    const qs = smartPick(matches, attempts, n);
+    const qs = freshFirst(matches, history).slice(0, n);
     const mods = [...new Set(qs.map((q) => q.moduleId))];
     const title =
       mods.length === 1 ? `Practice · ${MODULE_BY_ID[mods[0]].title}` : f.focus.length === 1 ? `Practice · ${f.focus[0]}` : 'Custom practice';
@@ -246,7 +249,7 @@ export function PracticeBuilder() {
               </button>
             ))}
           </div>
-          <p className="faint small">{matches.length} question{matches.length === 1 ? '' : 's'} match your choices{matches.length && matches.length < count ? `, so you’ll get all ${matches.length}` : ''}.</p>
+          <p className="faint small">{matches.length} question{matches.length === 1 ? '' : 's'} match your choices{matches.length && matches.length < count ? `, so you’ll get all ${matches.length}` : ''}. {!matches.length ? '' : unseen === matches.length ? 'All are new to you.' : unseen ? `${unseen} ${unseen === 1 ? 'is' : 'are'} new to you and come${unseen === 1 ? 's' : ''} first.` : 'You’ve seen them all, so they’ll repeat, missed ones first.'}</p>
           {activeFilterCount > 0 && (
             <button
               className="btn btn-ghost btn-sm"

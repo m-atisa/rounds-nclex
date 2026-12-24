@@ -122,7 +122,7 @@
        ],
        [
         "Probation",
-        "The nurse may practice, but under conditions, such as supervision or drug screens."
+        "The nurse may practice, but under conditions, such as supervision, drug screens, or no access to opioids. Assignments must fit the conditions."
        ],
        [
         "Suspension",
@@ -294,7 +294,7 @@
      "body": "<p>As a student, you give real care to real clients. The law does not lower the bar for you. Your course study guide says students are held to the same standard as an experienced licensed nurse. The public relies on that skill. “I’m just a student” is never a defense.</p><p>You practice under your instructor’s supervision. But you are still accountable for your own actions. Your slides list what you are accountable for.</p>",
      "bullets": [
       "Provide safe nursing care.",
-      "Know facility and program policies before your assignment.",
+      "Know facility and program policies before your assignment. Many do not let students take verbal or telephone orders or witness consents. Hand these to a licensed nurse.",
       "Be prepared: understand the client’s condition, medications, and planned interventions.",
       "Perform only skills you have learned. Tell your instructor if you are unprepared.",
       "Seek help BEFORE you try an unfamiliar procedure.",
@@ -316,7 +316,7 @@
       "Ask yourself: Have I learned this skill? Does my program allow it? Am I prepared for this client?",
       "If any answer is no, tell your instructor before you begin.",
       "Do the skill only with your instructor’s guidance and as allowed.",
-      "If your instructor is not available, let the staff nurse perform it. You may watch.",
+      "If your instructor is not available, let the staff nurse perform it. You may watch. If the client is in trouble, call for help at once and stay with the client.",
       "Report findings and document only what you did."
      ],
      "analogy": "Think of a student pilot. They may fly the plane, but only with the instructor in the next seat. They never take off alone just because the tower is busy."
@@ -363,7 +363,7 @@
        ],
        [
         "My employer’s policy can expand my scope.",
-        "Policy can narrow scope, never widen it past the NPA."
+        "Policy can narrow scope, never widen it past the NPA. Follow the stricter rule."
        ]
       ]
      }
@@ -409,7 +409,7 @@
       "The RN is accountable for assessment, planning, evaluation, delegation, and assignment. The LPN participates under RN or provider supervision.",
       "The RN may delegate tasks, but not the nursing process or nursing judgment. The NCBON publishes a scope-of-practice decision tree and a “Decision Tree for Delegation to UAP.”",
       "NC is a Nurse Licensure Compact state. An NC resident may hold a multistate license and practice in other compact states, following the law where the client is.",
-      "For practice events, the NCBON uses a Just Culture–based Complaint Evaluation Tool. It sorts human error, at-risk behavior, and reckless behavior.",
+      "For practice events, the NCBON uses a Just Culture–based Complaint Evaluation Tool. It sorts human error (console), at-risk behavior (coach), and reckless behavior (discipline).",
       "Conduct issues, such as drug diversion, impairment on duty, fraud, boundary or sexual misconduct, and confidentiality breaches, are reported to the NCBON, not handled only by the employer.",
       "The NCBON offers alternative-to-discipline programs for nurses with substance use problems."
      ]
@@ -543,7 +543,7 @@
      "source": "Legal Issues slide 19; Module 49 study guide, p. 2829",
      "body": "<p>A <b>health care advance directive</b> is a legal document. It states a person’s wishes for medical treatment. It is used when they cannot communicate their own preferences.</p><p>Why does it matter? It protects <b>autonomy</b>, the client’s right to decide about their own care. It also gives peace of mind and eases family conflict during a health crisis. Families do not have to guess what their loved one wanted.</p><p>When does it apply? Only when the client lacks capacity to decide or cannot communicate. While the client can still make and voice a choice, you ask the client. The paper waits in the chart until it is needed.</p>",
      "bullets": [
-      "It is written ahead of time, while the person has capacity.",
+      "It is written ahead of time, while the person has capacity. Any adult can suddenly lose the ability to speak, so healthy adults should plan too.",
       "It guides care only when the person cannot decide or speak.",
       "The two main types are a living will and a durable power of attorney for health care.",
       "A person may have one type, both, or neither.",
@@ -627,7 +627,7 @@
       "Consent to or refuse treatments or procedures.",
       "Hire or discharge health care providers.",
       "Approve comfort measures and pain control.",
-      "Access medical records.",
+      "Access medical records, once the nurse checks the signed document that names them.",
       "Carry out other health care wishes expressed by the client.",
       "If the client’s capacity comes back, the client decides again. The proxy steps back."
      ],
@@ -655,7 +655,7 @@
      "heading": "Is a living will the same as a DNR?",
      "keyIdea": "An advance directive states the client’s wishes; a DNR or MOST form is a provider’s medical order that staff can follow.",
      "source": "Added for the NCLEX — not in course materials",
-     "body": "<p>No. This is a key difference. An advance directive is the client’s own statement of wishes. A <b>do-not-resuscitate (DNR) order</b> is a medical order written by a provider. It tells staff not to start CPR if the heart or breathing stops.</p><p>A living will refusing CPR does not, by itself, stop the code team. The provider must write the order, based on the client’s wishes. If you find a directive with no matching order, tell the provider.</p><p>A DNR is not “do not treat.” A client with a DNR still gets full nursing care, pain control, and other treatments they want. Many states also use a portable medical order form. In North Carolina, it is the MOST form.</p>",
+     "body": "<p>No. This is a key difference. An advance directive is the client’s own statement of wishes. A <b>do-not-resuscitate (DNR) order</b> is a medical order written by a provider. It tells staff not to start CPR if the heart or breathing stops.</p><p>A living will refusing CPR does not, by itself, stop the code team. The provider must write the order, based on the client’s wishes. If you find a directive with no matching order, tell the provider.</p><p>A DNR is not “do not treat.” A client with a DNR still gets full nursing care, pain control, and other treatments they want. Refusing a feeding tube does not stop safe sips or food by mouth. Many states also use a portable medical order form. In North Carolina, it is the MOST form.</p>",
      "table": {
       "caption": "Wishes vs. orders",
       "headers": [
@@ -828,7 +828,7 @@
      "bullets": [
       "Health Care Power of Attorney (HCPOA), under G.S. Chapter 32A, Article 3. This is NC’s version of the durable power of attorney for health care. The named person is the health care agent.",
       "Living will: NC calls it a “Declaration of a Desire for a Natural Death,” under G.S. 90-321.",
-      "MOST (Medical Orders for Scope of Treatment): NC’s portable medical order form. A provider signs it. It is an order, not an advance directive.",
+      "MOST (Medical Orders for Scope of Treatment): NC’s portable medical order form. A provider signs it. It is an order, not an advance directive. Keep the original where emergency responders can see it, and take it to the hospital.",
       "The age of majority in NC is 18. Adults with capacity may make advance directives.",
       "The federal PSDA applies in NC, so facilities that take Medicare or Medicaid must give written information at admission."
      ]

@@ -1,0 +1,61 @@
+[
+ {
+  "lesson": "m20/thermo-lifespan",
+  "find": "Handle the client gently.",
+  "replace": "Handle the client gently and keep them lying flat.",
+  "why": "Position was missing."
+ },
+ {
+  "id": "m20-tl-008",
+  "set": {
+   "hl": [
+    "no urine in 8 hours, no tears",
+    "a child who is hard to wake, limp"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m20-tl-014",
+  "set": {
+   "hl": [
+    "turn onto one side",
+    "note the start time",
+    "Call 911 if it lasts 5 minutes"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m20-tl-017",
+  "set": {
+   "hl": [
+    "weight-based medicines",
+    "suction and oxygen at the bedside, a low bed",
+    "note the start time"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m20-tl-025",
+  "set": {
+   "hl": [
+    "They have less fat under the skin",
+    "Low activity, poor diet, chronic illness, medicines"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m20-tl-035",
+  "set": {
+   "hl": [
+    "shelter, remove wet clothing",
+    "Rewarm the trunk first",
+    "Give a warm, high-calorie drink only if alert"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

@@ -250,7 +250,7 @@
         "Evaporation",
         "Water on the skin turns to vapor",
         "Sweat; damp clothing",
-        "Dry a newborn right away; change damp linens. Misting with a fan cools a hot client."
+        "Dry a newborn right away; delay the first bath until temperature is stable; change damp linens. Misting with a fan cools a hot client."
        ]
       ]
      },
@@ -378,10 +378,8 @@
       "a": "No. At 30 °C he has moderate hypothermia. Shivering fades as the body runs out of fuel and control. Expect a slow pulse and low blood pressure; handle him gently."
      },
      "bullets": [
-      [
-       "<b>Confusion during heat exhaustion care:</b> treat it as heatstroke now. Check a core temperature, cool faster, protect the airway, and call for help.",
-       "<b>Stopped shivering and drowsy:</b> worse, not better. Keep the client flat, handle gently, and start a heart monitor."
-      ]
+      "<b>Confusion during heat exhaustion care:</b> treat it as heatstroke now. Check a core temperature, cool faster, protect the airway, and call for help.",
+      "<b>Stopped shivering and drowsy:</b> worse, not better. Keep the client flat, handle gently, and start a heart monitor."
      ]
     },
     {
@@ -469,10 +467,8 @@
       "a": "Stop. Rectal readings are avoided in neutropenia because they can injure the lining and let gut bacteria into tissue. Use an oral or other noninvasive site."
      },
      "bullets": [
-      [
-       "<b>Fast cooling:</b> stop at the target using the esophageal reading. The rectal reading lags, so waiting for it can overcool the client.",
-       "<b>Infant rectal reading:</b> use a digital thermometer with water-soluble lubricant. Insert it only ½ to 1 inch, hold the baby still, and never force it. Keep that thermometer for rectal use only."
-      ]
+      "<b>Fast cooling:</b> stop at the target using the esophageal reading. The rectal reading lags, so waiting for it can overcool the client.",
+      "<b>Infant rectal reading:</b> use a digital thermometer with water-soluble lubricant. Insert it only ½ to 1 inch, hold the baby still, and never force it. Keep that thermometer for rectal use only."
      ]
     },
     {
@@ -521,7 +517,7 @@
      "heading": "Choosing a site and delegating the task",
      "keyIdea": "Match the site to the client and the decision, keep the same site for trends, and stay accountable when assistive personnel take temperatures.",
      "source": "Module 20 study guide §5, pp. 1587–1588, and §4, p. 1586 (accountability); North Carolina practice note: NCBON Nurse Aide I task list (added for the NCLEX)",
-     "body": "<p>Pick the site the way you pick any intervention. Start with safety, then accuracy, then comfort. A heatstroke decision needs a true core reading. Oral, axillary, and forehead readings can be falsely low in that setting. A routine check on a stable adult does not need a rectal probe.</p><p><b>North Carolina practice note:</b> The NC Board of Nursing lists taking temperatures (oral, rectal, and axillary) as a Nurse Aide I task. The state curriculum also teaches tympanic readings. The RN can assign this task but keeps the judgment. Tell the aide which site to use and which values to report right away. Then interpret the result with the full picture.</p>",
+     "body": "<p>Pick the site the way you pick any intervention. Start with safety, then accuracy, then comfort. A heatstroke decision needs a true core reading. Oral, axillary, and forehead readings can be falsely low in that setting. A routine check on a stable adult does not need a rectal probe.</p><p><b>North Carolina practice note:</b> The NC Board of Nursing lists taking temperatures (oral, rectal, and axillary) as a Nurse Aide I task. The state curriculum also teaches tympanic readings. The RN can assign this task but keeps the judgment. Tell the aide which site to use and which values to report right away. Then assess the client yourself and interpret the result with the full picture before you treat or call.</p>",
      "steps": [
       "Need a core value fast (heatstroke, severe hypothermia, ICU)? Use PA, esophageal, bladder, or rectal.",
       "Alert and able to close lips? Oral is fine. Check for recent food, drinks, or smoking.",

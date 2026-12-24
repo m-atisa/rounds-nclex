@@ -1,0 +1,44 @@
+[
+ {
+  "id": "m9-ch-023",
+  "set": {
+   "hl": [
+    "So assess vital signs, capillary refill",
+    "Check heart, lungs, brain, and kidneys",
+    "acute kidney injury, blood clots, and ARDS",
+    "Give psychosocial support",
+    "helps oxygenation in severe illness"
+   ]
+  },
+  "why": "Clot, kidney, and support lines were not highlighted"
+ },
+ {
+  "lesson": "m9/infection-chain",
+  "find": "Smoking damages the cilia that sweep germs from the airways.",
+  "replace": "Smoking damages the cilia that sweep germs from the airways. Fluids keep mucus thin enough to trap and clear germs. Clean hands keep germs away from the nose and mouth.",
+  "why": "Guide did not state how fluids and clean hands protect the airways"
+ },
+ {
+  "id": "m9-ch-028",
+  "set": {
+   "hl": [
+    "Smoking damages the cilia",
+    "Fluids keep mucus thin enough",
+    "Clean hands keep germs away from the nose"
+   ]
+  },
+  "why": "Points to the added lines"
+ },
+ {
+  "id": "m9-ch-032",
+  "set": {
+   "hl": [
+    "PPE for the exposure you expect",
+    "give a coughing client a mask",
+    "Never recap a used needle",
+    "Clean and disinfect shared equipment"
+   ]
+  },
+  "why": "PPE line was not highlighted"
+ }
+]

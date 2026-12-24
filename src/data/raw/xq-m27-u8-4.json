@@ -70,7 +70,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Hypotension is common as the body nears death",
+    "Cool, mottled (blotchy purple) hands, feet, and knees",
+    "Irregular breaths with pauses",
+    "Noisy, gurgling breathing"
+   ]
   },
   {
    "id": "m27-eol-003",
@@ -284,9 +291,11 @@
     "end-of-life-care|Easing dyspnea and pain"
    ],
    "hl": [
-    "A client who is asleep but easy to wake still needs the scheduled dose.",
-    "Opioid constipation does not fade, so start a scheduled laxative with the opioid."
-   ]
+    "recheck pain with a scale after each dose",
+    "track bowel movements daily",
+    "Watch sedation after each dose change"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m27-eol-009",
@@ -676,7 +685,18 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "It means no CPR",
+    "Pain relief, oxygen, and nursing care all continue",
+    "Stopping pain medicine or antibiotics",
+    "It allows a natural death without chest compressions"
+   ],
+   "guide": [
+    "end-of-life-care|Advance directives, DNR orders, and CPR",
+    "end-of-life-care|Common traps: look-alikes to tell apart"
+   ]
   },
   {
    "id": "m27-eol-020",
@@ -911,10 +931,10 @@
     "end-of-life-care|Euthanasia, aid in dying, and withdrawing treatment"
    ],
    "hl": [
-    "Giving a lethal dose of medication",
-    "Giving enough opioid to relieve suffering is not euthanasia either. The intent is comfort",
-    "Today it is called forgoing treatment or allowing natural death"
-   ]
+    "In euthanasia, the provider does",
+    "Giving a lethal dose of medication"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m27-eol-027",
@@ -1460,7 +1480,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 1,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Ask what the client finds soothing",
+    "Examples are massage, music, guided imagery"
+   ]
   }
  ]
 }

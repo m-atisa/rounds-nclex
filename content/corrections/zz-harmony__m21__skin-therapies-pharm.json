@@ -1,0 +1,8 @@
+[
+ {
+  "lesson": "m21/skin-therapies-pharm",
+  "find": "so dressings are <b>sterile</b>.",
+  "replace": "so dressings are <b>sterile</b>. Check for infection at every change.",
+  "why": "Adds the monitoring step."
+ }
+]

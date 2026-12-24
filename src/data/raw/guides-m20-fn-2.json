@@ -268,11 +268,9 @@
       "<b>Other cooling methods:</b> cooling blanket, ice water on a porous stretcher, cold lavage, and cooled oxygen.",
       "<b>Cooling blanket care:</b> put a sheet between skin and blanket. Check core temperature often and skin for cold injury. Ease off as the client nears the target.",
       "<b>Watch:</b> potassium, kidney and liver tests, CK, clotting tests, ABGs, and the ECG. Dark, tea-colored urine with low output suggests muscle breakdown and kidney injury.",
-      [
-       "<b>After cooling:</b> the temperature can rise again. New agitation or confusion means reassess now and restart cooling.",
-       "<b>Recovery looks like:</b> alert and oriented, core temperature near normal, and plenty of light yellow urine.",
-       "<b>If the client shivers:</b> report it and treat it. Shivering works against cooling."
-      ]
+      "<b>After cooling:</b> the temperature can rise again. New agitation or confusion means reassess now and restart cooling.",
+      "<b>Recovery looks like:</b> alert and oriented, core temperature near normal, and plenty of light yellow urine.",
+      "<b>If the client shivers:</b> report it and treat it. Shivering works against cooling."
      ],
      "check": {
       "q": "In an ice bath, your heat stroke client's rectal temperature reaches 38.9°C (102°F). What now?",
@@ -455,10 +453,8 @@
       "a": "The RN. Confirm a core reading, assess vital signs and mental status, start forced warm air, and recheck often."
      },
      "bullets": [
-      [
-       "<b>Highest risk of getting cold in surgery:</b> older age, low body weight, long operations, open belly or chest, and cold fluids.",
-       "<b>A Nurse Aide I may also</b> measure intake and output and offer fluids. Assessing, teaching, and deciding on PRN medicine stay with the nurse."
-      ]
+      "<b>Highest risk of getting cold in surgery:</b> older age, low body weight, long operations, open belly or chest, and cold fluids.",
+      "<b>A Nurse Aide I may also</b> measure intake and output and offer fluids. Assessing, teaching, and deciding on PRN medicine stay with the nurse."
      ]
     },
     {

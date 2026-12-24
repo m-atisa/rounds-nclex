@@ -1,0 +1,70 @@
+[
+ {
+  "id": "m3-pm-032",
+  "set": {
+   "hl": [
+    "Start at a lower dose, increase slowly, and reassess often",
+    "Scheduled acetaminophen is a good first choice",
+    "Never meperidine",
+    "every client on opioids needs a scheduled bowel regimen"
+   ]
+  },
+  "why": "Reassess line was not highlighted"
+ },
+ {
+  "id": "m3-pm-034",
+  "set": {
+   "hl": [
+    "teach to report black stools",
+    "Check creatinine and urine output",
+    "Monitor BP, weight, and edema"
+   ]
+  },
+  "why": "Fluid row was not highlighted"
+ },
+ {
+  "id": "m3-pm-035",
+  "set": {
+   "hl": [
+    "Unacceptable: stop the opioid, stimulate"
+   ]
+  },
+  "why": "The POSS 4 row holds every answer"
+ },
+ {
+  "id": "m3-pm-038",
+  "set": {
+   "hl": [
+    "read every label, add up all sources",
+    "no more than 4 g",
+    "or regular alcohol use"
+   ]
+  },
+  "why": "Alcohol line was not highlighted"
+ },
+ {
+  "id": "m3-pm-039",
+  "set": {
+   "hl": [
+    "Assess pain with a fitting scale",
+    "Check vital signs, sedation level",
+    "add comfort measures",
+    "Reassess at the peak",
+    "Watch for behavior signs of pain"
+   ]
+  },
+  "why": "One step per answer"
+ },
+ {
+  "id": "m3-pm-041",
+  "set": {
+   "hl": [
+    "limited to a 5-day supply",
+    "must check the Controlled Substances Reporting System",
+    "lets pharmacists dispense naloxone",
+    "take leftovers to a drug take-back site"
+   ]
+  },
+  "why": "Take-back line was not highlighted"
+ }
+]

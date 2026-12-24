@@ -226,7 +226,7 @@
      "heading": "Normal range, daily rhythm, and danger zones",
      "keyIdea": "Normal oral is 36.4–37.5 °C (97.5–99.5 °F); temperature runs lowest in the early morning and highest in the late afternoon or evening.",
      "source": "Unit 1 Vital Signs slide 7 (normal oral range, average, time of day, extremes); NCLEX fever threshold added",
-     "body": "<p>Your course gives the normal <b>oral</b> range as <b>36.4–37.5 °C (97.5–99.5 °F)</b>. The traditional average is <b>37 °C (98.6 °F)</b>. Many healthy adults run a bit cooler. That is one more reason to know each client’s baseline.</p><p>Temperature follows a daily rhythm. It is <b>lowest in the early morning</b>, during sleep. It is <b>highest in the late afternoon or early evening</b>. The swing is about 0.5 °C (0.9 °F). So the same value can mean different things at 0400 and at 1800. Exercise, heat, stress, and ovulation also raise it a little.</p><p>For the NCLEX, call <b>38.0 °C (100.4 °F) or higher</b> a fever, unless the item or order says otherwise. Below <b>35 °C (95 °F)</b> is hypothermia.</p>",
+     "body": "<p>Your course gives the normal <b>oral</b> range as <b>36.4–37.5 °C (97.5–99.5 °F)</b>. The traditional average is <b>37 °C (98.6 °F)</b>. Many healthy adults run a bit cooler. That is one more reason to know each client’s baseline.</p><p>Temperature follows a daily rhythm. It is <b>lowest in the early morning</b>, during sleep. It is <b>highest in the late afternoon or early evening</b>. The swing is about 0.5 °C (0.9 °F). A well adult may reach about 37.7 °C (99.9 °F) in the late afternoon. So the same value can mean different things at 0400 and at 1800. Exercise, heat, stress, and ovulation also raise it a little.</p><p>For the NCLEX, call <b>38.0 °C (100.4 °F) or higher</b> a fever, unless the item or order says otherwise. Below <b>35 °C (95 °F)</b> is hypothermia.</p>",
      "table": {
       "headers": [
        "Temperature",
@@ -261,17 +261,15 @@
       "a": "Not fully. Morning is normally the low point, so 37.4 °C at 0500 is high for that time. Watch the next readings and look for other cues."
      },
      "bullets": [
-      [
-       "<b>Hypothermia:</b> take off damp clothes first, then cover with warm blankets. Do not rub the arms or legs.",
-       "<b>Heatstroke:</b> very hot after heat exposure, with confusion. Start rapid cooling and call for help. Fever medicine does not fix it."
-      ]
+      "<b>Hypothermia:</b> take off damp clothes first, then cover with warm blankets. Do not rub the arms or legs.",
+      "<b>Heatstroke:</b> very hot after heat exposure, with confusion. Start rapid cooling and call for help. Fever medicine does not fix it."
      ]
     },
     {
      "heading": "Infants and older adults need closer watching",
      "keyIdea": "Infants lose and gain heat fast, and older adults mount weak fevers, so a small change matters; new confusion in an older adult can signal infection.",
      "source": "Unit 1 Vital Signs slide 7 (infants and older adults; mental-state tip); fever criteria for infants and older adults added for the NCLEX",
-     "body": "<p>Infants and older adults both regulate heat poorly, for different reasons.</p><p><b>Infants</b> have a large skin surface for their size, little fat, and immature control. Newborns cannot shiver well. They cannot move away from a draft or take off a blanket. They chill fast and overheat fast. An infant younger than 3 months with a temperature of 38.0 °C (100.4 °F) or higher needs prompt provider evaluation. It may be a serious infection. In a newborn, a <b>low</b> temperature can also be a sign of sepsis.</p><p><b>Older adults</b> often have a lower baseline. They shiver and sweat less and have less fat under the skin. They also mount a weaker fever. A serious infection may raise the temperature only a little, or not at all.</p><p>That is why your course gives this tip. The early sign of infection in an older adult may be a <b>change in mental state</b>. Watch for new confusion, falls, poor appetite, or a drop in function. Never blame new confusion on “age” or “dementia” without assessing.</p>",
+     "body": "<p>Infants and older adults both regulate heat poorly, for different reasons.</p><p><b>Infants</b> have a large skin surface for their size, little fat, and immature control. Newborns cannot shiver well, so they burn brown fat for heat. They cannot move away from a draft or take off a blanket. They chill fast and overheat fast. An infant younger than 3 months with a temperature of 38.0 °C (100.4 °F) or higher needs prompt provider evaluation. It may be a serious infection. In a newborn, a <b>low</b> temperature can also be a sign of sepsis.</p><p><b>Older adults</b> often have a lower baseline. They shiver and sweat less and have less fat under the skin. They also mount a weaker fever. A serious infection may raise the temperature only a little, or not at all.</p><p>That is why your course gives this tip. The early sign of infection in an older adult may be a <b>change in mental state</b>. Watch for new confusion, falls, poor appetite, or a drop in function. Never blame new confusion on “age” or “dementia” without assessing.</p>",
      "bullets": [
       "<b>Long-term care fever criteria (IDSA):</b> a single oral reading over 37.8 °C (100 °F), repeated oral readings over 37.2 °C (99 °F), or a rise of more than 1.1 °C (2 °F) above baseline."
      ],

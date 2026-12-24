@@ -235,10 +235,8 @@
       "a": "Wash the site now, report it, and go for evaluation now. HIV PEP works best started within hours. Another nurse can take her clients."
      },
      "bullets": [
-      [
-       "<b>Hepatitis B exposure:</b> a nurse with proven immunity needs no hepatitis B treatment. A nurse who is not immune gets HBIG and the vaccine as soon as possible, best within 24 hours.",
-       "<b>Take every HIV PEP dose for 28 days.</b> Missed doses lower protection. If nausea makes you miss doses, call employee health right away."
-      ]
+      "<b>Hepatitis B exposure:</b> a nurse with proven immunity needs no hepatitis B treatment. A nurse who is not immune gets HBIG and the vaccine as soon as possible, best within 24 hours.",
+      "<b>Take every HIV PEP dose for 28 days.</b> Missed doses lower protection. If nausea makes you miss doses, call employee health right away."
      ]
     },
     {
@@ -319,7 +317,7 @@
      "heading": "Burnout, compassion fatigue, and the impaired nurse",
      "keyIdea": "Chronic strain can deplete a nurse and harm care; self-care and employer support help, and an impaired nurse must be removed from care, then helped.",
      "source": "Textbook reading, Exemplar 51.C, p. 2892 (mental health safety, substance abuse and safety); Unit 2 slide 28; NCBON Alternative Program (added for the NCLEX)",
-     "body": "<p>Nursing means caring for others in a high-stress setting. Over time, the strain can cause physical, mental, and emotional depletion. Your course calls this <b>burnout</b> or <b>compassion fatigue</b>. Affected nurses feel less satisfied, connect less with clients, and give lower-quality care.</p><p>Self-care is a safety skill. Find your stressors, keep healthy habits, lean on support, and learn to say “no.” Employers help with safe staffing, real breaks, recognition, debriefing teams, and employee assistance programs.</p><p>An impaired nurse cannot make safe judgments. If you suspect impairment on duty, tell the charge nurse or supervisor at once so the nurse is removed from care. Report objective facts.</p>",
+     "body": "<p>Nursing means caring for others in a high-stress setting. Over time, the strain can cause physical, mental, and emotional depletion. Your course calls this <b>burnout</b> or <b>compassion fatigue</b>. Affected nurses feel less satisfied, connect less with clients, and give lower-quality care.</p><p>Self-care is a safety skill. Find your stressors, keep healthy habits, lean on support, and learn to say “no.” Employers help with safe staffing, real breaks, recognition, debriefing teams, and employee assistance programs. If a coworker seems numb or drained, ask in private how they are coping, and offer the employee assistance program.</p><p>An impaired nurse cannot make safe judgments. If you suspect impairment on duty, tell the charge nurse or supervisor at once so the nurse is removed from care. Report objective facts.</p>",
      "table": {
       "headers": [
        "",
@@ -345,7 +343,7 @@
       ]
      },
      "bullets": [
-      "<b>Possible impairment or diversion:</b> frequent breaks, many wasted doses, count errors, clients in pain on that nurse’s shift, slurred speech, or alcohol odor.",
+      "<b>Possible impairment or diversion:</b> long or frequent breaks, offering to give other nurses’ opioids, many wasted doses, count errors, clients in pain on that nurse’s shift, slurred speech, or alcohol odor.",
       "Every Board of Nursing has substance use policies on treatment, license status, and return to work. Diverting controlled drugs can bring federal involvement. Addiction is treatable; relapse can happen.",
       "<b>North Carolina practice note:</b> NCBON’s voluntary, non-public Alternative Program for Nurses in Recovery (once called the Alternative Program for chemical dependency) serves nurses with a diagnosed substance use disorder. The license is held inactive for at least 3 months. Then come treatment, random drug screens, and 3 to 5 years of monitoring, and the employer is told. Others go to the public Discipline Program."
      ],

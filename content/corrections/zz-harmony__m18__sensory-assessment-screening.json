@@ -1,0 +1,42 @@
+[
+ {
+  "lesson": "m18/sensory-assessment-screening",
+  "find": "nothing goes in the ear canal. Cotton swabs",
+  "replace": "nothing goes in the ear canal. Wash only the outer ear with a cloth. Cotton swabs",
+  "why": "Says what to do, not only what to avoid."
+ },
+ {
+  "lesson": "m18/sensory-assessment-screening",
+  "find": "check eye alignment.",
+  "replace": "check eye alignment. An eye that shifts to focus during the cover test needs referral.",
+  "why": "Gives the meaning of a positive cover test."
+ },
+ {
+  "lesson": "m18/sensory-assessment-screening",
+  "find": "before a child can read a chart.",
+  "replace": "before a child can read a chart. It needs no spoken answers.",
+  "why": "Explains when to choose it."
+ },
+ {
+  "id": "m18-sa-007",
+  "set": {
+   "hl": [
+    "prevent ophthalmia neonatorum",
+    "Wash only the outer ear with a cloth",
+    "keep sharp objects away from children"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m18-sa-009",
+  "set": {
+   "hl": [
+    "An eye that still turns in or out after about 4 months",
+    "A white pupil or a missing red reflex",
+    "An eye that shifts to focus during the cover test"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

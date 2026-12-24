@@ -114,7 +114,7 @@
      "heading": "Sodium and chloride: the water team",
      "keyIdea": "Water follows sodium, chloride follows sodium, and the serum sodium number changes whenever body water changes.",
      "source": "Fluid & Electrolytes slides 41, 46",
-     "body": "<p>Sodium (Na⁺) is the main electrolyte outside the cells. Your slides call it the <b>water regulator</b>. Remember the key phrase: <b>water follows sodium</b>. Where sodium goes, water is pulled after it.</p><p>Chloride (Cl⁻) is <b>sodium's partner</b>. Where sodium goes, chloride follows.</p><p>A serum sodium result is a <b>concentration</b>. It depends on how much water is in the body and on daily intake. Add a lot of plain water and the number drops. Lose water and the number rises, even if the client ate little salt.</p>",
+     "body": "<p>Sodium (Na⁺) is the main electrolyte outside the cells. Your slides call it the <b>water regulator</b>. Remember the key phrase: <b>water follows sodium</b>. Where sodium goes, water is pulled after it.</p><p>Chloride (Cl⁻) is <b>sodium's partner</b>. Where sodium goes, chloride follows.</p><p>A serum sodium result is a <b>concentration</b>. It depends on how much water is in the body and on daily intake. Add a lot of plain water and the number drops. Lose water and the number rises, even if the client ate little salt. A fast change can harm the brain, so report it promptly.</p>",
      "bullets": [
       "<b>Sodium's jobs:</b> controls water balance, affects serum osmolality (how concentrated the blood is) and ECF volume, and supports nerve and muscle function. It comes from the diet.",
       "<b>Chloride's jobs:</b> helps keep osmotic (water-pulling) pressure, works closely with sodium, and is needed to make stomach acid (hydrochloric acid, HCl).",
@@ -167,7 +167,7 @@
      "heading": "Calcium and bicarbonate: bones and buffer",
      "keyIdea": "Calcium builds bone and runs muscles, nerves, and clotting, while bicarbonate is the acid buffer the body makes itself.",
      "source": "Fluid & Electrolytes slides 37, 42, 44, 47, 49 (calcium's jobs and food sources added)",
-     "body": "<p><b>Calcium (Ca²⁺)</b> works with phosphate to build bones and teeth. It is also needed for muscle contraction (including the heart), nerve signals, and blood clotting. Your slides do not list these jobs; they are added background. Almost all calcium is stored in bones and teeth. The serum test measures the small amount in the blood.</p><p>Your course's normal total calcium is <b>9–11 mg/dL</b>. Many NCLEX review books use about 9.0–10.5 mg/dL. So 10.8 may be called high on a standardized test but normal in your course. On course exams, use your course numbers.</p><p><b>Bicarbonate (HCO₃⁻)</b> is found both inside and outside the cells. It is a <b>buffer</b> that regulates acid–base balance. It keeps blood pH stable, so the body does not become too acidic or too alkaline.</p>",
+     "body": "<p><b>Calcium (Ca²⁺)</b> works with phosphate to build bones and teeth. Phosphate also makes energy (ATP). It is also needed for muscle contraction (including the heart), nerve signals, and blood clotting. Your slides do not list these jobs; they are added background. Almost all calcium is stored in bones and teeth. The serum test measures the small amount in the blood.</p><p>Your course's normal total calcium is <b>9–11 mg/dL</b>. Many NCLEX review books use about 9.0–10.5 mg/dL. So 10.8 may be called high on a standardized test but normal in your course. On course exams, use your course numbers.</p><p><b>Bicarbonate (HCO₃⁻)</b> is found both inside and outside the cells. It is a <b>buffer</b> that regulates acid–base balance. It keeps blood pH stable, so the body does not become too acidic or too alkaline.</p>",
      "bullets": [
       "<b>Calcium sources (added; not on your slides):</b> dairy products, leafy green vegetables, and fortified foods. Vitamin D helps the gut absorb calcium.",
       "<b>Extra calcium:</b> overuse of calcium-based antacids adds calcium to the body.",
@@ -504,10 +504,10 @@
      "steps": [
       "Weigh at the <b>same time</b> each day, usually early morning <b>after voiding and before breakfast</b>.",
       "Use the <b>same scale</b> each time.",
-      "Use the <b>same clothing</b>, such as a gown only and no shoes. On a bed scale, remove extra linens and devices.",
+      "Use the <b>same clothing</b>, such as a gown only and no shoes. Weigh infants without clothes. On a bed scale, remove extra linens and devices.",
       "Record the weight and <b>compare it with yesterday's</b>. The trend matters more than one number.",
       "Convert: <b>1 kg (2.2 lb) = 1,000 mL (1 L) of fluid.</b> So 1 lb ≈ 0.45 kg ≈ 0.5 L (about 500 mL).",
-      "Report sudden gains or losses per the provider's or facility's limits."
+      "Report sudden gains or losses (with heart failure, 2 to 3 lb in a day or 5 lb in a week) the same day, per the provider's or facility's limits."
      ],
      "example": "A client with heart failure weighed 82.0 kg yesterday and 83.5 kg today. The scale, gown, and timing were the same. That 1.5 kg gain means about 1.5 L of retained fluid. The nurse checks for edema, listens to the lungs, and notifies the provider.",
      "check": {
@@ -538,7 +538,7 @@
       "<b>Oral intake:</b> water, juice, coffee, soup, and foods liquid at room temperature (gelatin, ice cream, popsicles). Record ice chips as half their volume.",
       "<b>Tube feedings:</b> include the water flushes given with feedings and medications.",
       "<b>IV intake:</b> the main IV plus IV piggyback medications and flushes. Count liquid medications too.",
-      "<b>Irrigation:</b> if fluid used to flush a catheter drains back out, subtract it from the drainage to find true urine output.",
+      "<b>Irrigation:</b> record fluid used to irrigate a tube, such as a nasogastric tube, as intake. If fluid used to flush a urinary catheter drains back out, subtract it from the drainage to find true urine output.",
       "<b>Output:</b> urine, liquid stool, emesis (vomit), nasogastric drainage, wound and drain output, and bleeding.",
       "<b>Infants:</b> weigh diapers to measure output. Each gram of added weight is about 1 mL."
      ],
@@ -964,7 +964,7 @@
        ],
        [
         "<b>Steroids</b> (corticosteroids)",
-        "Cause <b>sodium and water retention</b>. Watch for weight gain and swelling."
+        "Cause <b>sodium and water retention</b>. Watch for weight gain and swelling. Teach daily weights and to report a fast gain."
        ],
        [
         "<b>Electrolyte supplements</b> (K⁺)",
@@ -1115,7 +1115,7 @@
      "bullets": [
       "Know whether the fluid is a <b>crystalloid</b> (NS, LR, D5W) or a <b>colloid</b> (albumin, dextran), and why it was chosen.",
       "<b>Colloids such as dextran</b> can cause a severe allergic reaction. Watch for hives, wheezing, or throat tightness in the first minutes.",
-      "Run IV fluids on an <b>infusion pump</b> at the ordered rate. Watch older adults and clients with heart or kidney disease closely.",
+      "Run IV fluids on an <b>infusion pump</b> at the ordered rate. Watch older adults and clients with heart or kidney disease closely. Check lung sounds, daily weight, and intake against output.",
       "<b>Never give IV potassium by IV push.</b> Dilute it and infuse it slowly on a pump.",
       "Before IV potassium, <b>confirm urine output</b> of at least 0.5 mL/kg/hr, so the kidneys can remove any extra.",
       "If magnesium, potassium, and calcium are all low, expect <b>magnesium first</b>. Recheck labs as ordered."

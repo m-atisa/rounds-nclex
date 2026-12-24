@@ -384,7 +384,14 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Right person: is this person trained",
+    "Right directions: say what to do",
+    "Right circumstance: is this client stable",
+    "Right supervision and evaluation: follow up"
+   ]
   },
   {
    "id": "m39-pro-004",
@@ -585,7 +592,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Escalate through the chain of command for more staff",
+    "Reallocate RNs to unstable clients",
+    "Use differentiated practice: delegate stable",
+    "Cluster care"
+   ]
   },
   {
    "id": "m39-pro-010",
@@ -751,7 +765,13 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "The RN can hand off tasks, never judgment",
+    "The RN answers for the choice to delegate",
+    "Right circumstance: is this client stable"
+   ]
   },
   {
    "id": "m39-pro-014",
@@ -1282,7 +1302,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Qualified case manager, involved from admission",
+    "Organizational support at every level",
+    "Quality management system",
+    "Critical pathways for client care"
+   ]
   },
   {
    "id": "m39-pro-029",
@@ -1420,7 +1447,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "remove urinary catheters as soon as they are not needed",
+    "check for labs already drawn and for results",
+    "teach-back, an affordability check"
+   ]
   },
   {
    "id": "m39-pro-033",

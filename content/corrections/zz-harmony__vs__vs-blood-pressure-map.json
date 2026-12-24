@@ -1,0 +1,85 @@
+[
+ {
+  "lesson": "vs/vs-blood-pressure-map",
+  "find": "inactivity raise BP over time.",
+  "replace": "inactivity raise BP over time. Healthy changes lower it, even when high BP runs in the family.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "vs-bp-002",
+  "set": {
+   "hl": [
+    "recheck it with the right cuff",
+    "Then look for acute target-organ damage",
+    "If there is none, it is severe hypertension"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "vs-bp-004",
+  "set": {
+   "hl": [
+    "Assess the client, not just the cuff",
+    "Organ-damage cues: severe headache"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "vs-bp-008",
+  "set": {
+   "hl": [
+    "Children’s BP rises with age",
+    "low BP is the late, dangerous sign",
+    "From age 13, the adult categories",
+    "In a child, the bladder should wrap"
+   ],
+   "guide": [
+    "vs-blood-pressure-map|Infants and children: different normal numbers",
+    "vs-blood-pressure-map|Cuff size, position, and the right limb"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "vs-bp-027",
+  "set": {
+   "hl": [
+    "Check by hand when a reading does not fit",
+    "Check by hand with an irregular rhythm",
+    "Check by hand when the client is moving"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "vs-bp-034",
+  "set": {
+   "hl": [
+    "the starting target is a MAP of 65 or more",
+    "Urine drops, the client grows confused",
+    "MAP at or above 65, urine at least 0.5"
+   ],
+   "guide": [
+    "vs-blood-pressure-map|MAP: a measure of organ perfusion",
+    "vs-blood-pressure-map|Worked case: putting a full vital sign set together"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "vs-bp-042",
+  "set": {
+   "hl": [
+    "Exercise, stress, pain: raise BP",
+    "These raise the reading: talking"
+   ],
+   "guide": [
+    "vs-blood-pressure-map|What sets blood pressure, and what changes it",
+    "vs-blood-pressure-map|Taking the reading: best practice and Korotkoff review"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

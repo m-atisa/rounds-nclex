@@ -1,0 +1,68 @@
+[
+ {
+  "lesson": "m47/agencies-accreditation",
+  "find": "If you don’t know, say how you would find out.",
+  "replace": "If you don’t know a number, say so. Explain how the unit tracks it and where the results are posted.",
+  "why": "Old line matched a wrong option of m47-x1-056; the key names the tracking and where data are"
+ },
+ {
+  "lesson": "m47/agencies-accreditation",
+  "find": "OSHA requires safer devices,",
+  "replace": "OSHA requires safer devices and respirator fit testing,",
+  "why": "Item keys N95 fit testing"
+ },
+ {
+  "id": "m47-pro-029",
+  "set": {
+   "hl": [
+    "Disease control and prevention",
+    "Runs Medicare, Medicaid, CHIP",
+    "Safety of drugs, devices, food"
+   ]
+  },
+  "why": "CDC row was not highlighted"
+ },
+ {
+  "id": "m47-pro-032",
+  "set": {
+   "hl": [
+    "Help write and revise evidence-based policies",
+    "such as mock surveys and audits",
+    "Talk with surveyors at the point of care"
+   ]
+  },
+  "why": "Two answers had no highlight"
+ },
+ {
+  "id": "m47-x1-038",
+  "set": {
+   "hl": [
+    "OSHA requires safer devices and respirator",
+    "Examples are emergency eyewash stations",
+    "OSHA protects workers"
+   ]
+  },
+  "why": "Safer devices and fit testing"
+ },
+ {
+  "id": "m47-x1-056",
+  "set": {
+   "hl": [
+    "Explain how the unit tracks it",
+    "ask staff what they do and why"
+   ]
+  },
+  "why": "Line rewritten to match"
+ },
+ {
+  "id": "m47-x1-065",
+  "set": {
+   "hl": [
+    "Specialty groups include the Academy",
+    "American Assembly for Men in Nursing",
+    "mentors students preparing"
+   ]
+  },
+  "why": "Specialty line was not highlighted"
+ }
+]

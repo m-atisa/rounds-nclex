@@ -1,0 +1,73 @@
+[
+ {
+  "lesson": "m16/lifespan",
+  "find": "Higher BP, sometimes isolated systolic hypertension",
+  "replace": "Higher BP, sometimes isolated systolic hypertension (only the top number is high, so pulse pressure is wide)",
+  "why": "Explains the wide pulse pressure that questions call normal aging"
+ },
+ {
+  "id": "m16-037",
+  "set": {
+   "guide": [
+    "lifespan|What changes in the aging body?",
+    "lifespan|Checking pulse and BP in older adults"
+   ],
+   "hl": [
+    "sometimes isolated systolic hypertension",
+    "Slightly lower PaO₂ is expected",
+    "larger front-to-back diameter",
+    "Expect the pulse to take longer to settle"
+   ]
+  },
+  "why": "Wide pulse pressure line was not highlighted"
+ },
+ {
+  "id": "m16c-049",
+  "set": {
+   "hl": [
+    "sit on the bed edge a few minutes",
+    "Encourage fluids unless restricted"
+   ]
+  },
+  "why": "Fluids line was not highlighted"
+ },
+ {
+  "id": "m16-x3-026",
+  "set": {
+   "guide": [
+    "lifespan|How does pregnancy change circulation?",
+    "lifespan|What is supine hypotensive syndrome?"
+   ],
+   "hl": [
+    "the pulse may be up 10–15 bpm",
+    "She needs more dietary iron",
+    "turn her to her side first"
+   ]
+  },
+  "why": "Pulse line was not highlighted"
+ },
+ {
+  "id": "m16-x3-034",
+  "set": {
+   "hl": [
+    "Pulse 10–15 bpm above prepregnancy",
+    "Slightly lower Hct",
+    "Higher WBC and clotting factors",
+    "BP of 140/90 or higher"
+   ]
+  },
+  "why": "WBC row was not highlighted"
+ },
+ {
+  "id": "nur111-final-092",
+  "set": {
+   "hl": [
+    "Pulse 10–15 bpm above prepregnancy",
+    "BP lowest in 2nd trimester",
+    "Slightly lower Hct",
+    "Higher WBC and clotting factors"
+   ]
+  },
+  "why": "WBC row was not highlighted"
+ }
+]

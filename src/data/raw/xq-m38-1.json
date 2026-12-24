@@ -554,7 +554,16 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Never guess an answer to sound credible",
+    "Say you will check, and then follow up",
+    "be honest, consistent, and dependable"
+   ],
+   "guide": [
+    "therapeutic-communication|What makes a message clear?"
+   ]
   },
   {
    "id": "m38-x1-015",
@@ -650,7 +659,15 @@
    "difficulty": 3,
    "clientNeed": "Psychosocial Integrity",
    "priority": false,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "acknowledge the feeling and explore it",
+    "Both judge the client’s view"
+   ],
+   "guide": [
+    "therapeutic-communication|Which replies block communication?"
+   ]
   },
   {
    "id": "m38-x1-018",
@@ -680,7 +697,11 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "priority": false
+   "priority": false,
+   "hlChecked": true,
+   "hl": [
+    "Names the feeling and invites detail"
+   ]
   },
   {
    "id": "m38-x1-019",
@@ -836,7 +857,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "use commonly understood words",
+    "choose a moment when the client can listen, and keep to what matters now",
+    "adjust to the client’s behavior"
+   ]
   },
   {
    "id": "m38-x1-023",
@@ -910,7 +937,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Chart the behavior you saw, not a label",
+    "Can be affected by money or by illness",
+    "ask instead of assuming"
+   ]
   },
   {
    "id": "m38-x1-025",
@@ -947,7 +980,13 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Sit with the client quietly and stay attentive",
+    "Then offer to call someone they trust",
+    "Open questions let the client describe a concern"
+   ]
   },
   {
    "id": "m38-x1-026",
@@ -984,8 +1023,14 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "hl": [
-    "Unwarranted or false reassurance: “Don’t worry, it will be fine.” It promises what you cannot guarantee.",
-    "Open questions let the client describe a concern in their own words."
+    "Open question. Explores the concern",
+    "Names the feeling and invites detail",
+    "Clarification. Checks a vague word"
+   ],
+   "hlChecked": true,
+   "guide": [
+    "therapeutic-communication|Which replies are therapeutic?",
+    "therapeutic-communication|Which replies block communication?"
    ]
   },
   {
@@ -1731,7 +1776,13 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Always face the client when speaking",
+    "using the client’s preferred name",
+    "Speaking only to family"
+   ]
   },
   {
    "id": "m38-x1-046",
@@ -1936,13 +1987,16 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "guide": [
-    "communication-adaptations|How do I find the real barrier?"
+    "communication-adaptations|How do I find the real barrier?",
+    "communication-adaptations|What speech and thinking changes should I note?"
    ],
    "hl": [
-    "Look for any language or communication barriers.",
-    "Separate sensory access from language and thinking.",
-    "Ask what has helped before."
-   ]
+    "Look for any language or communication barriers",
+    "Ask what has helped before",
+    "Separate sensory access from language",
+    "Follow directions? Repeat words"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m38-x1-051",
@@ -1985,9 +2039,10 @@
     "communication-adaptations|How do I plan and evaluate communication care?"
    ],
    "hl": [
-    "Document the method and help needed, and name it in handoff.",
-    "Verify that yes and no and other choices are reliable."
-   ]
+    "Document the method, where the aid is kept",
+    "Set a functional goal, such as reporting"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m38-x1-052",
@@ -2060,7 +2115,13 @@
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "A planned medicine or assessment may be delayed",
+    "Know your agency’s policy for correcting",
+    "Keep the original entry and the audit trail"
+   ]
   },
   {
    "id": "m38-x1-054",
@@ -2359,7 +2420,12 @@
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Never document in advance of an event",
+    "The next nurse may skip a dose"
+   ]
   },
   {
    "id": "m38-x1-062",
@@ -2763,7 +2829,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "use objective, specific, factual descriptions",
+    "Client shouted, ‘Leave me alone",
+    "actual words in quotation marks"
+   ]
   },
   {
    "id": "m38-x1-073",

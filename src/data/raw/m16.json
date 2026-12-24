@@ -1202,7 +1202,13 @@
     "cardiac-output",
     "perfusion-emergencies"
    ],
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "In an adult with heart failure, it means too much volume",
+    "comes right after S2",
+    "Rapid filling into a full ventricle"
+   ]
   },
   {
    "id": "m16-004",
@@ -2017,6 +2023,16 @@
    "takeaway": "Stroke signs: call 911, note the last-known-well time, nothing by mouth — no aspirin or extra anticoagulant before a CT rules out bleeding.",
    "alsoTests": [
     "hemostasis"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "call 911 or a stroke alert now. Note the time last known well",
+    "No aspirin or anticoagulant before the CT",
+    "NPO until he passes"
+   ],
+   "guide": [
+    "perfusion-emergencies|What is a stroke and its signs?",
+    "perfusion-emergencies|B.E., Part 1: collapse at home"
    ]
   },
   {
@@ -2056,6 +2072,17 @@
    "takeaway": "Older adult with HTN: avoid the fistula arm, palpate first to catch a gap, ask about BP meds, bare arm at heart level.",
    "alsoTests": [
     "lifespan"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "Feel for the systolic first",
+    "An AV fistula for dialysis",
+    "Ask older adults which blood pressure medicines"
+   ],
+   "guide": [
+    "blood-pressure|How do you avoid the auscultatory gap?",
+    "blood-pressure|Which limb should you use?",
+    "blood-pressure|What else nudges the BP?"
    ]
   },
   {
@@ -2101,10 +2128,11 @@
     "perfusion-emergencies|What happens in heart failure?"
    ],
    "hl": [
-    "Left backs into the Lungs",
-    "Crackles, cough, pink frothy sputum (severe)",
-    "In an adult with heart failure, a new S3 means volume overload."
-   ]
+    "Dyspnea, orthopnea",
+    "Crackles, cough, pink frothy sputum",
+    "a new S3 means volume overload"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m16-032",
@@ -2310,6 +2338,12 @@
    "takeaway": "Target what is both abnormal and changeable: smoking, high LDL, high BP — not age, family history, or a healthy HDL.",
    "alsoTests": [
     "diagnostics"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "Focus teaching on risks that are both abnormal and changeable",
+    "Quit smoking",
+    "Lower high blood cholesterol"
    ]
   },
   {
@@ -2356,9 +2390,12 @@
     "lifespan|Checking pulse and BP in older adults"
    ],
    "hl": [
-    "Slightly lower PaO₂ is expected; a high PaCO₂ is disease",
-    "Expect the pulse to take longer to settle after exercise."
-   ]
+    "sometimes isolated systolic hypertension",
+    "Slightly lower PaO₂ is expected",
+    "larger front-to-back diameter",
+    "Expect the pulse to take longer to settle"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m16-038",
@@ -2399,6 +2436,13 @@
    "alsoTests": [
     "cardiac-output",
     "diagnostics"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "A rising troponin points to heart damage",
+    "Severe headache, new confusion",
+    "Rising creatinine, falling urine output",
+    "Acute pulmonary edema: crackles"
    ]
   },
   {
@@ -2804,6 +2848,13 @@
    "takeaway": "After heart surgery: cardiac rehab, review all supplements with the provider, keep moving to prevent clots.",
    "alsoTests": [
     "hemostasis"
+   ],
+   "hlChecked": true,
+   "hl": [
+    "offers supervised exercise, education, and counseling",
+    "always ask about supplements",
+    "You ask the client to review any herbal",
+    "If used, watch for low calcium"
    ]
   }
  ]

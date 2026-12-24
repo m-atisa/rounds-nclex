@@ -1,0 +1,94 @@
+[
+ {
+  "lesson": "m21/pressure-injuries-pathophysiology-risk",
+  "find": "It leaves a raw area that breaks down more easily.",
+  "replace": "It leaves a raw area that breaks down more easily. Smooth linens and heel and elbow protectors cut down the rubbing.",
+  "why": "Adds the action for friction."
+ },
+ {
+  "lesson": "m21/pressure-injuries-pathophysiology-risk",
+  "find": "Pain makes clients avoid moving.",
+  "replace": "Pain makes clients avoid moving, so treat the pain and then turn them.",
+  "why": "Adds the action."
+ },
+ {
+  "lesson": "m21/pressure-injuries-pathophysiology-risk",
+  "find": "The dead tissue breaks down and forms an open ulcer.",
+  "replace": "The dead tissue breaks down and forms an open ulcer. This can show up days later, even after the pressure is relieved.",
+  "why": "Explains delayed opening."
+ },
+ {
+  "id": "m21b-001",
+  "set": {
+   "hl": [
+    "A low score means high risk",
+    "starting with turning at least every 2 hours on a pressure-relief surface"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-010",
+  "set": {
+   "hl": [
+    "Examples are a doughnut cushion",
+    "poor lifting and transfer technique, wrong positioning, hard surfaces"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-011",
+  "set": {
+   "hl": [
+    "the sheet scrapes the skin like sandpaper",
+    "Smooth linens and heel and elbow protectors"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-018",
+  "set": {
+   "hl": [
+    "A client who cannot move cannot relieve pressure",
+    "a confused, sedated, or unconscious client",
+    "from paralysis, stroke, neuropathy, or aging"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-019",
+  "set": {
+   "hl": [
+    "Pain makes clients avoid moving, so treat the pain"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m21-x4-024",
+  "set": {
+   "hl": [
+    "This can show up days later, even after the pressure is relieved"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "lesson": "m21/pressure-injuries-prevention",
+  "find": "Dry means no pooled urine, stool, sweat, or drainage.",
+  "replace": "Dry means no pooled urine, stool, sweat, or drainage. Change damp linens and gowns first, then pat dry, then add a barrier.",
+  "why": "Gives the order of care for macerated skin."
+ },
+ {
+  "id": "m21-x4-022",
+  "set": {
+   "hl": [
+    "Change damp linens and gowns first, then pat dry"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

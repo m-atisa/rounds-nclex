@@ -1,0 +1,123 @@
+[
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "your course adds contact precautions.",
+  "replace": "your course adds contact precautions. Staff wear a surgical mask, and the child wears one for transport. Use a private room, or share only with another child who has flu.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "Give with food to ease nausea.",
+  "replace": "Give with food to ease nausea, and finish the 5-day course.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "Track weight and intake and output.",
+  "replace": "Track weight and intake and output. A nursing assistant may weigh diapers and record; the RN assesses breathing, judges fits, and teaches.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "The child can slide into shock, DIC, and coma within hours.",
+  "replace": "The child can slide into shock, DIC, and coma within hours. Oozing from IV sites or gums suggests DIC.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m9/childhood-infections-vpd",
+  "find": "vomiting, bloody stool.",
+  "replace": "vomiting, bloody stool. Wash hands well after diaper changes, because vaccine virus is shed in stool.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m9-ped2-005",
+  "set": {
+   "hl": [
+    "Press a clear glass on it",
+    "If the spots do not fade, treat it as an emergency",
+    "It may start blotchy or as petechiae"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-014",
+  "set": {
+   "hl": [
+    "TIG as soon as possible",
+    "ICU airway support and suction"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-024",
+  "set": {
+   "hl": [
+    "oseltamivir works best within 48 hours",
+    "In the hospital, use droplet precautions"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-026",
+  "set": {
+   "hl": [
+    "Hib, meningococcal · Droplet",
+    "Pneumococcal · Standard",
+    "Tetanus · Standard"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-027",
+  "set": {
+   "hl": [
+    "A nursing assistant may weigh diapers and record"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-031",
+  "set": {
+   "hl": [
+    "give a clear, presumptive recommendation",
+    "Then ask what worries the family",
+    "vaccines do not cause autism",
+    "agree that the choice is theirs",
+    "revisit it each visit"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-034",
+  "set": {
+   "hl": [
+    "Watch BP, heart rate, perfusion",
+    "Oozing from IV sites or gums",
+    "then spread into purpura",
+    "shock, DIC, and coma within hours"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m9-ped2-038",
+  "set": {
+   "hl": [
+    "Influenza · Droplet",
+    "Staff wear a surgical mask",
+    "Use a private room, or share only"
+   ],
+   "guide": [
+    "childhood-infections-vpd|Precautions and reporting at a glance",
+    "childhood-infections-vpd|Pediatric influenza: no aspirin, early antivirals, yearly vaccine"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

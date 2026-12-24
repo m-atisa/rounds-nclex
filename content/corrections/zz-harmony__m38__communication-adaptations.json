@@ -1,0 +1,65 @@
+[
+ {
+  "lesson": "m38/communication-adaptations",
+  "find": "Always face the client when speaking.",
+  "replace": "Always face the client when speaking, and allow extra time for an answer.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m38/communication-adaptations",
+  "find": "Document the method and help needed, and name it in handoff.",
+  "replace": "Document the method, where the aid is kept, how the client signals yes and no, and the help needed. Pass it on in handoff.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m38-u6-035",
+  "set": {
+   "hl": [
+    "Use large print, good lighting",
+    "Make sure glasses and hearing aids are in"
+   ],
+   "guide": [
+    "communication-adaptations|Which fix fits which barrier?",
+    "communication-adaptations|How do I talk with older adults?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x1-045",
+  "set": {
+   "hl": [
+    "Always face the client when speaking",
+    "using the client’s preferred name",
+    "Speaking only to family"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x1-050",
+  "set": {
+   "hl": [
+    "Look for any language or communication barriers",
+    "Ask what has helped before",
+    "Separate sensory access from language",
+    "Follow directions? Repeat words"
+   ],
+   "guide": [
+    "communication-adaptations|How do I find the real barrier?",
+    "communication-adaptations|What speech and thinking changes should I note?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m38-x1-051",
+  "set": {
+   "hl": [
+    "Document the method, where the aid is kept",
+    "Set a functional goal, such as reporting"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

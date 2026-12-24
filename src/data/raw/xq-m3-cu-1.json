@@ -32,7 +32,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Jaw, neck, left arm, or upper back",
+    "is an emergency. Stay, check vital signs and oxygen"
+   ]
   },
   {
    "id": "m3-pn-002",
@@ -101,7 +106,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "ask the client to point. Does it stay put or spread",
+    "mild, moderate, or severe, or a 0–10 rating",
+    "sharp, dull, burning, cramping, or throbbing",
+    "when it started, how long it lasts"
+   ]
   },
   {
    "id": "m3-pn-004",
@@ -142,7 +154,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "rubbing the sore spot, massage, vibration, and TENS",
+    "cold slows nerve signals and swelling",
+    "distraction, relaxation, imagery, music, and clear explanations"
+   ]
   },
   {
    "id": "m3-pn-005",
@@ -178,7 +196,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Clients describe burning, shooting, tingling",
+    "Light touch may hurt",
+    "Diabetic neuropathy, shingles"
+   ]
   },
   {
    "id": "m3-pn-006",
@@ -446,7 +470,17 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "guide": [
+    "pain-acute-chronic|Risk factors and barriers to pain relief",
+    "pain-acute-chronic|Adolescents, adults, and older adults"
+   ],
+   "hl": [
+    "Fear of addiction or side effects; stoicism",
+    "Fear the client will get addicted or too sleepy",
+    "Some fear addiction or think pain is normal with age"
+   ]
   },
   {
    "id": "m3-pn-014",
@@ -479,7 +513,12 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "name the fear, then teach that short-term opioid use",
+    "Fear of addiction or side effects; stoicism"
+   ]
   },
   {
    "id": "m3-pn-015",
@@ -1322,7 +1361,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Basic Care and Comfort"
+   "clientNeed": "Basic Care and Comfort",
+   "hlChecked": true,
+   "guide": [
+    "pain-acute-chronic|Breakthrough, central, and phantom pain",
+    "pain-acute-chronic|Pain theories and the gate at the bedside",
+    "pain-acute-chronic|Nursing process: problems, SMART goals, and reassessment"
+   ],
+   "hl": [
+    "Give the PRN before the activity",
+    "distraction, relaxation, imagery, music, and clear explanations",
+    "advocate when relief falls short"
+   ]
   },
   {
    "id": "m3-pn-039",

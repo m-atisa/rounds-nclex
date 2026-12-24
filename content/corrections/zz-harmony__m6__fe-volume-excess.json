@@ -1,0 +1,119 @@
+[
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "Follow the provider’s limits.",
+  "replace": "Follow the provider’s limits. After a diuretic, success shows as falling weight and clearing lungs.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m6/fe-volume-excess",
+  "find": "avoid canned soups, deli meats, and salty snacks.",
+  "replace": "avoid canned soups, deli meats, and salty snacks. Fresh meats, potatoes, and vegetables cooked without salt fit best.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m6-fve-003",
+  "set": {
+   "hl": [
+    "Hematocrit and hemoglobin · Hct",
+    "Serum osmolality · 285",
+    "Urine specific gravity · Below 1.010"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-005",
+  "set": {
+   "hl": [
+    "Daily weight is the best fluid measure",
+    "After a diuretic, success shows as falling weight"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-014",
+  "set": {
+   "hl": [
+    "Burns: leaky capillaries",
+    "Bowel obstruction: fluid pools",
+    "Low albumin and liver failure"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-018",
+  "set": {
+   "hl": [
+    "ntake and output and daily weight",
+    "emi-Fowler’s or high-Fowler’s position",
+    "educe fluid and sodium intake",
+    "urn and reposition at least every 2 hours"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-021",
+  "set": {
+   "hl": [
+    "Teach the client to read labels and avoid",
+    "Fresh meats, potatoes, and vegetables cooked"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-030",
+  "set": {
+   "hl": [
+    "Watch for fast, shallow breathing",
+    "Mind and skin: confusion"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-031",
+  "set": {
+   "hl": [
+    "it feels bounding",
+    "BP and CVP: up",
+    "Lungs: crackles, faster breathing",
+    "Edema and weight: feet"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-032",
+  "set": {
+   "hl": [
+    "Weigh at the same time each day",
+    "A gain of more than 2 lb (about 1 kg) in 24 hours"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-fve-036",
+  "set": {
+   "hl": [
+    "Breathing comes first, because fluid in the lungs"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "nur111-final-104",
+  "set": {
+   "hl": [
+    "Lungs: crackles, faster breathing",
+    "Edema and weight: feet"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

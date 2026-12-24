@@ -76,7 +76,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "A strain tears a muscle or tendon, as in the low back, hamstring, or rotator cuff",
+    "A rotator cuff tear limits lifting the arm"
+   ]
   },
   {
    "id": "m13-mf-003",
@@ -379,7 +384,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "24-hour activity, job demands",
+    "help needed with chores, and barriers such as stairs"
+   ]
   },
   {
    "id": "m13-mf-012",
@@ -448,7 +458,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Expose only the joint you are examining",
+    "starting with the side that does not hurt",
+    "Work head to toe and proximal to distal",
+    "Assess the client standing, sitting, and lying down"
+   ]
   },
   {
    "id": "m13-mf-014",
@@ -1097,7 +1114,18 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "ROM exercises as Nurse Aide I tasks",
+    "tells the aide what to report",
+    "stand on the weaker side, slightly behind",
+    "Stop at resistance or pain"
+   ],
+   "guide": [
+    "mobility-foundations|Safe patient handling and body mechanics",
+    "mobility-foundations|Physical exam: posture, inspection, and range of motion"
+   ]
   },
   {
    "id": "m13-mf-033",
@@ -1272,7 +1300,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "confusion, restlessness, and poor judgment raise risk",
+    "So do sedating medicines"
+   ]
   },
   {
    "id": "m13-mf-038",
@@ -1382,7 +1415,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Above that, use equipment",
+    "bed at your waist height, wheels locked"
+   ]
   },
   {
    "id": "m13-mf-041",

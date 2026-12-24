@@ -132,7 +132,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "the client looks, acts, or says they feel different",
+    "surgery, invasive procedures, and medicines that affect",
+    "such as the first walk after surgery"
+   ]
   },
   {
    "id": "vs-bt-005",
@@ -265,7 +271,16 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "hlChecked": true,
+   "hl": [
+    "multiply the °C value by 9/5 (1.8), then add 32",
+    "or higher a fever, unless the item"
+   ],
+   "guide": [
+    "vs-basics-temperature|Celsius to Fahrenheit, step by step",
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones"
+   ]
   },
   {
    "id": "vs-bt-009",
@@ -362,7 +377,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Watch for new confusion, falls",
+    "or a rise of more than 1.1 °C"
+   ]
   },
   {
    "id": "vs-bt-012",
@@ -461,7 +481,17 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Name the clients, the vital signs, and the time",
+    "Name the values to report right away",
+    "use the same site for a trend"
+   ],
+   "guide": [
+    "vs-basics-temperature|Who measures, who decides, who reports",
+    "vs-basics-temperature|Core vs surface temperature: a quick review"
+   ]
   },
   {
    "id": "vs-bt-015",
@@ -495,7 +525,16 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Reduction of Risk Potential"
+   "clientNeed": "Reduction of Risk Potential",
+   "hlChecked": true,
+   "hl": [
+    "multiply the °C value by 9/5 (1.8), then add 32",
+    "subtract 32 from the °F value first"
+   ],
+   "guide": [
+    "vs-basics-temperature|Celsius to Fahrenheit, step by step",
+    "vs-basics-temperature|Fahrenheit to Celsius, step by step"
+   ]
   },
   {
    "id": "vs-bt-016",
@@ -1044,7 +1083,11 @@
    "focus": "Assessment Findings",
    "difficulty": 2,
    "clientNeed": "Physiological Adaptation",
-   "bestAnswer": false
+   "bestAnswer": false,
+   "hlChecked": true,
+   "hl": [
+    "multiply the °C value by 9/5 (1.8), then add 32"
+   ]
   },
   {
    "id": "vs-bt-032",
@@ -1176,7 +1219,15 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Recheck the value with correct technique",
+    "take the full set, and ask how they feel",
+    "such as a PRN antipyretic for fever",
+    "Notify the provider with SBAR",
+    "Document the value, your actions"
+   ]
   },
   {
    "id": "vs-bt-036",
@@ -1379,7 +1430,18 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "often have a lower baseline",
+    "Watch for new confusion, falls",
+    "or a rise of more than 1.1 °C",
+    "use the same site for a trend"
+   ],
+   "guide": [
+    "vs-basics-temperature|Infants and older adults need closer watching",
+    "vs-basics-temperature|Core vs surface temperature: a quick review"
+   ]
   },
   {
    "id": "vs-bt-041",
@@ -1418,7 +1480,20 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Prioritization",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "An infant younger than 3 months",
+    "new confusion in an older adult can signal infection",
+    "Warm the client, monitor heart rhythm, and report",
+    "Find the cause, follow parameters, and report",
+    "Notification parameters tell you when you must call"
+   ],
+   "guide": [
+    "vs-basics-temperature|Infants and older adults need closer watching",
+    "vs-basics-temperature|Normal range, daily rhythm, and danger zones",
+    "vs-basics-temperature|“Call if” orders: notification parameters"
+   ]
   },
   {
    "id": "vs-bt-042",

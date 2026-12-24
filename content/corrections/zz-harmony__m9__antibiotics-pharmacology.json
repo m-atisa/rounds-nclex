@@ -1,0 +1,89 @@
+[
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "Kidney injury rises with high levels, long courses, and other kidney-toxic drugs.",
+  "replace": "Kidney injury rises with high levels, long courses, and other kidney-toxic drugs, such as NSAIDs. Ask the provider about a safer pain medicine.",
+  "why": "Names the common drug and the action."
+ },
+ {
+  "lesson": "m9/antibiotics-pharmacology",
+  "find": "and keep the client hydrated.",
+  "replace": "and keep the client hydrated. Report urine under 30 mL an hour.",
+  "why": "Adds the number to report."
+ },
+ {
+  "id": "m9-abx-002",
+  "set": {
+   "hl": [
+    "giving each dose over at least 60 minutes",
+    "such as NSAIDs. Ask the provider about a safer pain medicine",
+    "Monitor creatinine, BUN, urine output",
+    "Draw levels exactly when ordered"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-abx-006",
+  "set": {
+   "hl": [
+    "Check each allergy and the reaction it caused",
+    "Collect ordered cultures before the first dose",
+    "Check baseline creatinine, BUN, CBC",
+    "Ask about pregnancy and breastfeeding",
+    "Give the first dose where you can watch"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-abx-009",
+  "set": {
+   "hl": [
+    "Ask about ringing in the ears, hearing loss, dizziness",
+    "Watch creatinine, BUN, urine output",
+    "Report urine under 30 mL an hour"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-abx-016",
+  "set": {
+   "hl": [
+    "Long use can also damage nerves and vision",
+    "weekly CBC; limit aged cheese",
+    "With SSRIs or other serotonin drugs"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-abx-028",
+  "set": {
+   "hl": [
+    "Teach sun protection",
+    "Give doxycycline with a full glass of water",
+    "Space doses 2 to 3 hours from antacids"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m9-abx-038",
+  "set": {
+   "hl": [
+    "deep IM only",
+    "Both bind calcium, iron, and antacids",
+    "giving each dose over at least 60 minutes",
+    "Ceftriaxone must not be given with IV calcium"
+   ],
+   "guide": [
+    "antibiotics-pharmacology|Common traps: antibiotic look-alikes",
+    "antibiotics-pharmacology|Vancomycin: slow drip, levels, and kidneys",
+    "antibiotics-pharmacology|Cephalosporins: generations, cross-reactivity, and cefotetan"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "lesson": "m16/conduction-system",
+  "find": "chest pain, shortness of breath, or confusion.",
+  "replace": "chest pain, shortness of breath, or confusion. A new rhythm with these signs comes before any stable or chronic rhythm.",
+  "why": "Priority items need the new-plus-symptoms rule in this part"
+ },
+ {
+  "id": "m16-x1-091",
+  "set": {
+   "hl": [
+    "One P before every QRS",
+    "0.12–0.20 seconds",
+    "A wide QRS",
+    "Junctional rhythm. Narrow QRS"
+   ],
+   "guide": [
+    "conduction-system|How do you read the basic ECG?",
+    "conduction-system|What if the SA node fails?"
+   ]
+  },
+  "why": "Show the missing P wave and backup rhythm lines"
+ },
+ {
+  "id": "m16-x1-093",
+  "set": {
+   "hl": [
+    "each one lower in the path fires more slowly",
+    "Junctional rhythm. Narrow QRS",
+    "Last backup. Wide QRS"
+   ]
+  },
+  "why": "AV junction row was not highlighted"
+ },
+ {
+  "id": "m16-x1-094",
+  "set": {
+   "hl": [
+    "Go to the client first",
+    "Alarm shows chaos, client is talking",
+    "client is unresponsive with no pulse"
+   ]
+  },
+  "why": "Go-first line was not highlighted"
+ }
+]

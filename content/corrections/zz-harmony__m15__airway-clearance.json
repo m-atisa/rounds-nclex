@@ -1,0 +1,89 @@
+[
+ {
+  "lesson": "m15/airway-clearance",
+  "find": "lets trapped air out. For COPD and asthma.",
+  "replace": "lets trapped air out. For COPD and asthma, above all with activity such as climbing stairs.",
+  "why": "When to use it was missing."
+ },
+ {
+  "id": "m15d-009",
+  "set": {
+   "hl": [
+    "He has had only 240 mL to drink",
+    "Post-op atelectasis clues: low IS volumes",
+    "He has fine crackles in both bases",
+    "T 38.1 °C, RR 24",
+    "Dehydration makes mucus sticky"
+   ],
+   "guide": [
+    "airway-clearance|How do you spot poor airway clearance?",
+    "airway-clearance|Why is trapped mucus dangerous?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15d-014",
+  "set": {
+   "hl": [
+    "Encourage about 2–3 L a day",
+    "when prescribed, also helps",
+    "Fluids, humidity, walking, and coughing move it"
+   ],
+   "guide": [
+    "airway-clearance|Which breathing and coughing skills do you teach?",
+    "airway-clearance|Common traps"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15-x2-045",
+  "set": {
+   "hl": [
+    "Sit upright, in high Fowler",
+    "Breathe in slowly and deeply",
+    "Hold the breath 3–5 seconds",
+    "Cough afterward and record the best volume"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15-x2-053",
+  "set": {
+   "hl": [
+    "insert the catheter with no suction until you meet resistance",
+    "Limit it to 10–15 seconds. Adult wall pressure"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m15-x2-065",
+  "set": {
+   "hl": [
+    "Treat pain first",
+    "Sit upright, in high Fowler",
+    "Repeat about 10 times an hour",
+    "Encourage about 2–3 L a day"
+   ],
+   "guide": [
+    "airway-clearance|How do you teach incentive spirometry?",
+    "airway-clearance|Which breathing and coughing skills do you teach?"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "nur111-final-207",
+  "set": {
+   "hl": [
+    "Hyperoxygenate, for example with 100% oxygen",
+    "insert the catheter with no suction",
+    "Reoxygenate. Check SpO₂, heart rate"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

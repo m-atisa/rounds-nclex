@@ -1,0 +1,24 @@
+[
+ {
+  "id": "m10-x3-015",
+  "set": {
+   "hl": [
+    "never give aspirin to children or teens with a viral illness",
+    "Hold it and check with the provider for clients on anticoagulants or with active ulcers"
+   ]
+  },
+  "why": "Anticoagulant and ulcer lines were not highlighted"
+ },
+ {
+  "id": "m10-x3-019",
+  "set": {
+   "hl": [
+    "Takes warfarin (an anticoagulant)",
+    "Advanced chronic kidney disease",
+    "Bleeding stomach or duodenal ulcer",
+    "Heart disease, or an older dehydrated client"
+   ]
+  },
+  "why": "Anticoagulant and heart disease rows were not highlighted"
+ }
+]

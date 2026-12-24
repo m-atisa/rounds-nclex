@@ -199,9 +199,11 @@
    "difficulty": 2,
    "clientNeed": "Health Promotion and Maintenance",
    "hl": [
-    "Walking, stair climbing, dancing, and lifting weights count. Swimming and cycling build fitness but put little load on bone.",
-    "When blood calcium drops, the parathyroid glands release parathyroid hormone (PTH)"
-   ]
+    "remodeled all through life",
+    "Walking, stair climbing, dancing, and lifting weights count",
+    "When blood calcium drops"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m13-dx-007",
@@ -307,7 +309,18 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "guide": [
+    "mobility-tests-meds|Aging, pregnancy, and patterns across the lifespan",
+    "mobility-foundations|Gait, balance, and fall-risk screening"
+   ],
+   "hl": [
+    "Muscles shrink with age",
+    "Height drops as the spinal discs",
+    "The result is stiffness and less range of motion",
+    "slightly slower gait, shorter steps"
+   ]
   },
   {
    "id": "m13-dx-010",

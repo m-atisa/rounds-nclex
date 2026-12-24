@@ -341,7 +341,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "A missed visit may mean no bus",
+    "Economic stability: employment",
+    "Cannot read the instructions",
+    "Avoids an unsafe park"
+   ]
   },
   {
    "id": "m7-u6-004",
@@ -412,7 +419,15 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Illness can affect daily life",
+    "The nurse assesses coping",
+    "Ask the client who they consider family",
+    "Who can help, and what can they actually do",
+    "Support the client’s own roles"
+   ]
   },
   {
    "id": "m7-u6-006",
@@ -518,7 +533,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Ask the client to choose the behavior and say why it matters",
+    "Assess ability, safety, readiness, and access",
+    "Agree on an action, amount, frequency, and review date",
+    "Plan support and a response to likely barriers"
+   ]
   },
   {
    "id": "m7-u6-009",
@@ -596,7 +618,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Ask about every product without judgment",
+    "needs pharmacist or prescriber review",
+    "Complementary care blends with conventional care, alternative care replaces it"
+   ]
   },
   {
    "id": "m7-u6-011",
@@ -711,12 +739,16 @@
    "clientNeed": "Health Promotion and Maintenance",
    "guide": [
     "fitness-exercise|How much activity is recommended?",
-    "fitness-exercise|How do I assess and support activity?"
+    "fitness-exercise|How do I assess and support activity?",
+    "fitness-exercise|Common traps"
    ],
    "hl": [
-    "Start with short, doable bouts. Build up slowly.",
-    "Older adults (65+) follow the adult guidelines as able and add balance training to prevent falls."
-   ]
+    "Build up slowly",
+    "add balance training to prevent falls",
+    "no safe place to walk",
+    "Track endurance, recovery, function"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m7-u6-014",
@@ -886,7 +918,18 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "guide": [
+    "oral-health|What changes in pregnancy and older age?",
+    "oral-health|What should the oral assessment include?"
+   ],
+   "hl": [
+    "Use adaptive or electric brushes",
+    "With a fluid restriction",
+    "if swallowing is safe",
+    "Report it and the start date to the provider"
+   ]
   },
   {
    "id": "m7-u6-019",
@@ -1078,7 +1121,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Encourage a regular bedtime routine",
+    "Reduce nighttime disruptions and noise",
+    "Group nonurgent care together",
+    "Fewer awakenings and better alertness"
+   ]
   },
   {
    "id": "m7-u6-024",
@@ -1314,7 +1364,12 @@
    "difficulty": 2,
    "clientNeed": "Psychosocial Integrity",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Willingness does not prove ability",
+    "Support the client’s own roles"
+   ]
   },
   {
    "id": "m7-u6-030",
@@ -1419,7 +1474,13 @@
    "cjmm": "Analyze Cues",
    "focus": "Pathophysiology",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Physiological Adaptation"
+   "clientNeed": "Physiological Integrity: Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Remission: symptoms disappear",
+    "Relapse: the disease returns",
+    "Exacerbation: a sudden worsening"
+   ]
   },
   {
    "id": "m7-u6-033",
@@ -1690,7 +1751,12 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Reduction of Risk Potential",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Teach clients to keep breathing",
+    "Isometric effort can raise blood pressure sharply"
+   ]
   },
   {
    "id": "m7-u6-041",
@@ -2004,7 +2070,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "Hormone changes raise the risk of gingivitis",
+    "Routine dental care is safe during pregnancy",
+    "Teach a soft-bristled brush"
+   ]
   },
   {
    "id": "m7-u6-050",
@@ -2252,7 +2324,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Is it trouble falling asleep or staying asleep",
+    "Substances: caffeine, nicotine",
+    "Sleep quality is how rested",
+    "anxiety and pain reduce deep",
+    "awakenings and why"
+   ]
   },
   {
    "id": "m7-u6-057",
@@ -2405,7 +2485,11 @@
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Basic Care and Comfort",
    "priority": true,
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Ask about pain and sleep first"
+   ]
   }
  ]
 }

@@ -50,8 +50,10 @@ export function applyLesson(t, c) {
     if (!target) return E(`no section "${section}"`);
     const arr = field === 'rows' ? target.table?.rows : target[field];
     if (field === 'rows' && (!arr || value.length !== target.table.headers.length)) return E(`bad row for "${section}"`);
-    if (arr) arr.push(value);
-    else if (['bullets', 'steps', 'pearls', 'redFlags', 'recap', 'keyTerms', 'checks', 'mnemonics'].includes(field)) target[field] = [value];
+    // "value" may hold several bullets or steps; only a table row is an array itself.
+    const items = field === 'rows' ? [value] : [value].flat();
+    if (arr) arr.push(...items);
+    else if (['bullets', 'steps', 'pearls', 'redFlags', 'recap', 'keyTerms', 'checks', 'mnemonics'].includes(field)) target[field] = items;
     else return E(`can't append to "${field}"`);
     return [];
   }

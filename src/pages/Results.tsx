@@ -73,6 +73,7 @@ export function Results() {
   const session = useProgress((s) => s.sessions.find((x) => x.id === id));
   const startSession = useProgress((s) => s.startSession);
   const attempts = useProgress((s) => s.attempts);
+  const seen = useProgress((s) => s.seen);
   const navigate = useNavigate();
   const allRows = useMemo(() => (session ? buildRows(session) : []), [session]);
   const rows = useMemo(() => allRows.filter((r) => !r.revealed), [allRows]);
@@ -89,7 +90,7 @@ export function Results() {
       // A calculations-only set (dosage "calculations only") stays calculations-only.
       const calcOnly = rows.length > 0 && rows.every((r) => r.q.type === 'calc');
       const bank = calcOnly ? QUESTIONS.filter((q) => q.type === 'calc') : QUESTIONS;
-      return pickRetake({ records: rows, bank, status: (qid) => statusOf(attempts, qid) });
+      return pickRetake({ records: rows, bank, status: (qid) => (statusOf(attempts, qid) === 'new' && seen[qid] ? 'seen' : statusOf(attempts, qid)) });
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps -- history is read once; re-picking on every answer would reshuffle the set
     [rows],

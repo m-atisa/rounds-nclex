@@ -97,7 +97,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Health Promotion and Maintenance"
+   "clientNeed": "Health Promotion and Maintenance",
+   "hlChecked": true,
+   "hl": [
+    "may skip her own screenings",
+    "permission or a ride to get care"
+   ]
   },
   {
    "id": "m24-dd-004",
@@ -308,7 +313,14 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Use the name and pronouns the client gives you",
+    "Recognize same-sex partners as family",
+    "let clients choose their visitors",
+    "Screen in private for depression"
+   ]
   },
   {
    "id": "m24-dd-010",
@@ -417,9 +429,11 @@
     "diversity-disparities|Disability and age: depending on others"
    ],
    "hl": [
-    "It shows up as speaking to the daughter instead of the client.",
-    "It also shows up as calling new confusion"
-   ]
+    "speaking to the daughter instead of the client",
+    "skipping teaching because an older adult",
+    "just old age"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m24-dd-013",
@@ -481,7 +495,12 @@
    "focus": "Nursing Interventions",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Remove the barrier: arrange",
+    "Think of an exam table they cannot climb onto"
+   ]
   },
   {
    "id": "m24-dd-015",
@@ -521,7 +540,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Raise awareness of disparities",
+    "Increase the number of health care providers from",
+    "Increase the use of trained interpreters",
+    "cross-cultural education for all"
+   ]
   },
   {
    "id": "m24-dd-016",
@@ -931,7 +957,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Best practice care",
+    "Respond to concerns and distress",
+    "Racial equity training",
+    "Expanded Medicaid coverage"
+   ]
   },
   {
    "id": "m24-dd-028",
@@ -1102,7 +1135,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Use short, simple sentences",
+    "Ask the caregiver about usual behavior",
+    "diagnostic overshadowing"
+   ]
   },
   {
    "id": "m24-dd-033",
@@ -1400,7 +1439,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Basic Care and Comfort"
+   "clientNeed": "Physiological Integrity: Basic Care and Comfort",
+   "hlChecked": true,
+   "hl": [
+    "Assess pain with a standard scale for every client",
+    "Compare unit pain data by race",
+    "Notice your own implicit bias"
+   ]
   },
   {
    "id": "m24-dd-041",

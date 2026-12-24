@@ -1,0 +1,99 @@
+[
+ {
+  "lesson": "m15/diagnostics-abg",
+  "append": {
+   "section": "What is compensation?",
+   "field": "bullets",
+   "value": "<b>Which ABG first?</b> Acute beats chronic. A drowsy client with an abnormal pH and no compensation needs you before a client whose ABG is fully compensated."
+  },
+  "why": "Priority ABG item had only a pattern list in the guide"
+ },
+ {
+  "id": "m15-x1-075",
+  "set": {
+   "hl": [
+    "Acute beats chronic",
+    "Hypoventilation: opioids, tiring asthma client, COPD"
+   ]
+  },
+  "why": "Show the priority rule and the cause"
+ },
+ {
+  "id": "m15-010",
+  "set": {
+   "hl": [
+    "This is fully compensated respiratory acidosis, the client's baseline",
+    "The kidneys kept bicarbonate for years",
+    "have a lower target, often 88–92%"
+   ],
+   "guide": [
+    "diagnostics-abg|What is compensation?",
+    "diagnostics-abg|When can pulse oximetry fool you?"
+   ]
+  },
+  "why": "Drop the metabolic row; show the oxygen target"
+ },
+ {
+  "id": "m15c-027",
+  "set": {
+   "hl": [
+    "move in opposite directions",
+    "Hypoventilation: opioids, tiring asthma client, COPD"
+   ]
+  },
+  "why": "Show the respiratory acidosis row"
+ },
+ {
+  "id": "m15-x1-082",
+  "set": {
+   "hl": [
+    "other value normal = uncompensated",
+    "the other system shifts the opposite way"
+   ],
+   "guide": [
+    "diagnostics-abg|How do you read an ABG?",
+    "diagnostics-abg|What is compensation?"
+   ]
+  },
+  "why": "The step that defines partial and full compensation is in another part"
+ },
+ {
+  "id": "m15-x1-084",
+  "set": {
+   "hl": [
+    "When the number doesn't match the client, fix the measurement",
+    "clips on a finger, toe, or earlobe",
+    "Poor circulation (cold hands",
+    "Dark nail polish or artificial nails"
+   ]
+  },
+  "why": "Show assess-first and other-site lines"
+ },
+ {
+  "id": "nur111-final-144",
+  "set": {
+   "hl": [
+    "Hypoventilation: opioids, tiring asthma client, COPD",
+    "Under 7.35 = acidosis",
+    "hypercapnia (acid kept"
+   ],
+   "guide": [
+    "diagnostics-abg|What is compensation?",
+    "diagnostics-abg|What does an ABG measure?"
+   ]
+  },
+  "why": "Show pH and CO₂ cutoffs"
+ },
+ {
+  "id": "m15c-026",
+  "set": {
+   "hl": [
+    "Sudden, sharp pain, worse with breathing",
+    "No air moves in the collapsed lung",
+    "Low blood oxygen",
+    "expands less than the healthy side"
+   ]
+  },
+  "why": "Falling SpO₂ row was not highlighted"
+ }
+]

@@ -174,7 +174,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Press a clear glass on it",
+    "If the spots do not fade, treat it as an emergency",
+    "It may start blotchy or as petechiae"
+   ]
   },
   {
    "id": "m9-ped2-006",
@@ -485,7 +491,12 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "TIG as soon as possible",
+    "ICU airway support and suction"
+   ]
   },
   {
    "id": "m9-ped2-015",
@@ -820,7 +831,12 @@
    "cjmm": "Take Action",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "oseltamivir works best within 48 hours",
+    "In the hospital, use droplet precautions"
+   ]
   },
   {
    "id": "m9-ped2-025",
@@ -884,7 +900,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Hib, meningococcal · Droplet",
+    "Pneumococcal · Standard",
+    "Tetanus · Standard"
+   ]
   },
   {
    "id": "m9-ped2-027",
@@ -915,7 +937,11 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Management of Care"
+   "clientNeed": "Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "A nursing assistant may weigh diapers and record"
+   ]
   },
   {
    "id": "m9-ped2-028",
@@ -1051,7 +1077,15 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "give a clear, presumptive recommendation",
+    "Then ask what worries the family",
+    "vaccines do not cause autism",
+    "agree that the choice is theirs",
+    "revisit it each visit"
+   ]
   },
   {
    "id": "m9-ped2-032",
@@ -1156,7 +1190,14 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 3,
-   "clientNeed": "Physiological Adaptation"
+   "clientNeed": "Physiological Adaptation",
+   "hlChecked": true,
+   "hl": [
+    "Watch BP, heart rate, perfusion",
+    "Oozing from IV sites or gums",
+    "then spread into purpura",
+    "shock, DIC, and coma within hours"
+   ]
   },
   {
    "id": "m9-ped2-035",
@@ -1300,12 +1341,14 @@
    "clientNeed": "Safety and Infection Control",
    "guide": [
     "childhood-infections-vpd|Precautions and reporting at a glance",
-    "infection-control-hai|Droplet and contact: the fine print"
+    "childhood-infections-vpd|Pediatric influenza: no aspirin, early antivirals, yearly vaccine"
    ],
    "hl": [
-    "Droplet (course adds contact)",
-    "7 days, or 24 h after fever and symptoms end if longer"
-   ]
+    "Influenza · Droplet",
+    "Staff wear a surgical mask",
+    "Use a private room, or share only"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m9-ped2-039",

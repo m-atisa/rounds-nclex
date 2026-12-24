@@ -1,0 +1,17 @@
+[
+ {"lesson":"m44/ethical-dilemmas","find":"It means you advocate through proper channels.","replace":"It means you advocate through proper channels. Name the values in conflict, confirm the client understands the choice, and chart their stated wishes.","why":"Steps in handling a dilemma were not stated"},
+ {"lesson":"m44/ethical-dilemmas","find":"Open only the charts you need for care; log off; report breaches","replace":"Open only the charts you need for care; log off; report breaches; turn the screen away from public view","why":"Shielding the screen was not stated"},
+ {"lesson":"m44/ethical-dilemmas","find":"check interactions; respect informed choices","replace":"check interactions; respect informed choices; tell the provider and teach warning signs, such as bleeding","why":"Reporting and warning signs were not stated"},
+ {"lesson":"m44/ethical-dilemmas","find":"Your values stay out.","replace":"Your values stay out. Give balanced facts and offer emotional or spiritual support.","why":"Facts and support were not stated"},
+ {"lesson":"m44/ethical-dilemmas","find":"See the teen alone for part of every visit.","replace":"See the teen alone for part of every visit. Ask about sex, substances, and mood then. Encourage the teen to involve a trusted adult.","why":"Private screening and a trusted adult were not stated"},
+ {"lesson":"m44/ethical-dilemmas","find":"Some states treat drug use in pregnancy as a child-protection issue.","replace":"Some states treat drug use in pregnancy as a child-protection issue. Respond without judgment, offer treatment, and be honest about any reporting.","why":"The nursing response was not stated"},
+ {"id":"m44-ed-003","set":{"hl":["Name the values in conflict, confirm the client understands","call the ethics committee when conflict persists"]},"why":"Points to the added line"},
+ {"id":"m44-ed-013","set":{"hl":["do not outrank the client’s needs and wishes","go up the chain of command if needed","Ask the charge nurse or manager about an exception"]},"why":"The coworker row was not highlighted"},
+ {"id":"m44-ed-015","set":{"hl":["guard privacy, and never let results lead to unequal care","HIV is reportable to public health in every state","Standard precautions protect you","encourage the client to tell partners"]},"why":"Privacy line was not highlighted"},
+ {"id":"m44-ed-019","set":{"hl":["genetic counseling before and after testing","stay neutral on decisions about pregnancy"]},"why":"Neutral support line was not highlighted"},
+ {"id":"m44-ed-022","set":{"hl":["Often breathes without a ventilator","Eyes open, sleep-wake cycles, but no awareness"]},"why":"Breathing row was not highlighted"},
+ {"id":"m44-ed-026","set":{"hl":["A capable client may refuse or stop any treatment","Stopping a treatment and never starting it are ethically the same","The ANA supports giving enough to relieve suffering","Lowering awareness to relieve suffering"]},"why":"Refusal and opioid lines were not highlighted"},
+ {"id":"m44-ed-034","set":{"hl":["See the teen alone for part of every visit","Tell them the limits at the start"]},"why":"Limits line was not highlighted"},
+ {"id":"m44-ed-038","set":{"hl":["Respond without judgment, offer treatment, and be honest about any reporting","Promise only the privacy you can keep"]},"why":"Points to the added line"},
+ {"id":"m44-ed-035","set":{"hl":["Abuse, or a risk of suicide or of harming others, must be shared","stay, and ask directly about a plan and means"]},"why":"The earlier snippet crossed a sentence break"}
+]

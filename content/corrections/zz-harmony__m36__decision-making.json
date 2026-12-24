@@ -1,0 +1,63 @@
+[
+ {
+  "id": "m36-dm-004",
+  "set": {
+   "hl": [
+    "Physiologic needs come first",
+    "These include oxygen, fluids, nutrition, temperature, elimination, and pain",
+    "Then come love and belonging"
+   ]
+  },
+  "why": "Elimination as a first-level need was not highlighted"
+ },
+ {
+  "lesson": "m36/decision-making",
+  "find": "Fever may be mild or absent.",
+  "replace": "Fever may be mild or absent, so compare with baseline: a rise of more than 2°F (1.1°C) counts. Poor appetite or a new fall can also be a sign.",
+  "why": "Guide did not teach baseline temperature, appetite, or falls as infection signs"
+ },
+ {
+  "id": "m36-dm-023",
+  "set": {
+   "hl": [
+    "new confusion may be the first sign of infection"
+   ]
+  },
+  "why": "Points to the extended line"
+ },
+ {
+  "id": "m36-dm-035",
+  "set": {
+   "hl": [
+    "Potential can win"
+   ]
+  },
+  "why": "Unrelated lines on protocols were highlighted"
+ },
+ {
+  "id": "m36-dm-037",
+  "set": {
+   "guide": [
+    "decision-making|Common traps on priority questions"
+   ],
+   "hl": [
+    "A stable baseline is not urgent",
+    "UAP cannot assess, teach, or evaluate",
+    "CAB is for cardiac arrest"
+   ]
+  },
+  "why": "Only one of three rules was shown"
+ },
+ {
+  "id": "m36-dm-042",
+  "set": {
+   "hl": [
+    "Is anyone in immediate danger?",
+    "Which change is new, unexpected, or worsening?",
+    "Which client is unstable or just back from a procedure?",
+    "Which tasks are time-critical"
+   ]
+  },
+  "why": "Steps on new changes and procedures were not highlighted"
+ }
+]

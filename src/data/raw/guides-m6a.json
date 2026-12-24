@@ -252,7 +252,7 @@
      "source": "Fluid & Electrolytes slide 34 (nursing actions added for the NCLEX)",
      "body": "<p><b>Infants are at higher risk for fluid loss.</b> They can only show thirst by crying, and they depend on caregivers for every drink. Their skin and lung surface is large for their size, so they lose fluid fast through skin and breath. Their kidneys are immature, with limited reserve. Their fluid balance can change quickly.</p><p><b>Older adults are at higher risk for dehydration.</b> Their thirst sense is weaker. They have less muscle, so less water. Their kidneys have less reserve, because they have fewer working nephrons. They also respond less to ADH, the hormone that saves water. Dehydration can happen with no thirst at all.</p><p>Skin turgor (how fast pinched skin flattens) is not reliable in older adults. Trust intake, urine amount and color, weight, and mental status instead.</p>",
      "bullets": [
-      "Offer fluids on a schedule. Do not wait for the client to ask.",
+      "Offer fluids on a schedule. Do not wait for the client to ask. Include clients with dementia and clients whose hands cannot lift a cup.",
       "Keep fluids within reach. After a stroke, place them on the client's strong side.",
       "Offer drinks the client likes, and respect cultural choices within a safe plan.",
       "Teach infant caregivers to offer fluids often, count wet diapers, and call early. Few wet diapers with sleepiness, poor feeding, or ongoing vomiting or diarrhea means the infant is seen today.",
@@ -563,7 +563,7 @@
      "heading": "Osmosis: why does water follow sodium?",
      "keyIdea": "In osmosis, only water moves, and it moves toward the side with more dissolved particles.",
      "source": "Fluid & Electrolytes slides 20, 24",
-     "body": "<p>Osmosis is water moving across a semipermeable membrane. Only water moves. The particles stay put because they cannot cross, or cross slowly.</p><p>Your slides say water moves “from LOW concentration to HIGH concentration.” Concentration here means dissolved particles. So water leaves the dilute side and moves to the crowded side. It keeps moving until both sides match.</p><p>Sodium is the main particle that pulls water. That is why we say <b>water follows sodium</b>. Cutting sodium is how you cut retained fluid. If the ECF gets more concentrated, water leaves the cells. If the ECF gets more dilute, water enters the cells. No ATP is needed.</p>",
+     "body": "<p>Osmosis is water moving across a semipermeable membrane. Only water moves. The particles stay put because they cannot cross, or cross slowly.</p><p>Your slides say water moves “from LOW concentration to HIGH concentration.” Concentration here means dissolved particles. So water leaves the dilute side and moves to the crowded side. It keeps moving until both sides match.</p><p>Sodium is the main particle that pulls water. That is why we say <b>water follows sodium</b>. Cutting sodium is how you cut retained fluid. Main sources are table salt, canned soups, and processed foods. If the ECF gets more concentrated, water leaves the cells. If the ECF gets more dilute, water enters the cells. No ATP is needed.</p>",
      "analogy": "Put a cucumber in salty brine. Over time the brine pulls water out, and the cucumber shrinks into a pickle. The water moved toward the salt.",
      "example": "<b>At the bedside:</b> Mr. D, 40, eats a big bag of salty chips. Sodium enters his blood, so his ECF gets more concentrated. Water moves out of his cells toward the salty ECF. The rise in concentration makes him thirsty, so he drinks. The water brings his ECF back to normal.",
      "check": {
@@ -937,7 +937,7 @@
      "heading": "What makes a person thirsty?",
      "keyIdea": "Thirst is triggered by rising osmolality, dry mouth, and other dehydration signals, but it only works if the client can act.",
      "source": "Fluid & Electrolytes slides 20, 34",
-     "body": "<p>Thirst is the body's signal to drink. The thirst center sits in the brain (hypothalamus). Your slides list three triggers, below. The steps show how it works.</p><p>Thirst only helps if the client can feel it and act on it. Older adults have a weak thirst sense. Infants can only cry. Confused or weak clients may not ask. For these clients, schedule fluids and measure them. For older adults who wake at night to urinate, give more fluids earlier in the day instead of cutting the total.</p>",
+     "body": "<p>Thirst is the body's signal to drink. The thirst center sits in the brain (hypothalamus). Your slides list three triggers, below. The steps show how it works.</p><p>Thirst only helps if the client can feel it and act on it. Older adults have a weak thirst sense. Infants can only cry. Confused or weak clients may not ask. For these clients, schedule fluids and measure them. For older adults who wake at night to urinate, give more fluids earlier in the day instead of cutting the total. Have them empty the bladder at bedtime and report dark urine or dizziness.</p>",
      "bullets": [
       "Rising fluid concentration (osmolality).",
       "Dry mouth.",
@@ -1062,7 +1062,7 @@
      "heading": "Which hormones control urine?",
      "keyIdea": "Aldosterone keeps sodium and water, ANF releases them, and ADH keeps water only.",
      "source": "Fluid & Electrolytes slides 32–33",
-     "body": "<p>The kidneys control most fluid output. Three hormones tell them what to keep or release.</p><p><b>Aldosterone</b> comes from the adrenal glands when blood volume is low. It tells the kidneys to keep sodium and water. Since water follows sodium, blood volume rises. Potassium is let go in the urine. In bleeding, low blood flow to the kidneys triggers renin, then aldosterone. ADH rises too. Strong stress also raises both, so urine falls and BP rises.</p><p><b>ANF</b> comes from the heart's atria when they are stretched by too much volume. It is also called ANP. A partner hormone, BNP, comes from stretched ventricles and does the same job. It opposes aldosterone, so sodium and water leave and urine increases. <em>Natri</em> means sodium; <em>uretic</em> means urine.</p><p><b>ADH</b> comes from the pituitary gland when body fluids are concentrated. It keeps water only, so urine becomes less, darker, and higher in specific gravity. Large amounts of very dilute urine suggest ADH is missing. Report it promptly, and do not cut the client's fluids.</p>",
+     "body": "<p>The kidneys control most fluid output. Three hormones tell them what to keep or release.</p><p><b>Aldosterone</b> comes from the adrenal glands when blood volume is low. It tells the kidneys to keep sodium and water. Since water follows sodium, blood volume rises. Potassium is let go in the urine. In bleeding, low blood flow to the kidneys triggers renin, then aldosterone. ADH rises too. Fluid also moves from the tissues into the vessels. Strong stress also raises both, so urine falls and BP rises.</p><p><b>ANF</b> comes from the heart's atria when they are stretched by too much volume. It is also called ANP. A partner hormone, BNP, comes from stretched ventricles and does the same job. It opposes aldosterone, so sodium and water leave and urine increases. <em>Natri</em> means sodium; <em>uretic</em> means urine.</p><p><b>ADH</b> comes from the pituitary gland when body fluids are concentrated. It keeps water only, so urine becomes less, darker, and higher in specific gravity. Large amounts of very dilute urine suggest ADH is missing. Report it promptly, and do not cut the client's fluids.</p>",
      "table": {
       "caption": "Hormones that change urine output",
       "headers": [
@@ -1481,7 +1481,7 @@
      "heading": "How do I monitor IV fluids?",
      "keyIdea": "Check the order, get a baseline, monitor closely, and judge the fluid by the client's response.",
      "source": "Fluid & Electrolytes slides 36, 38, 52–53 (monitoring steps added for the NCLEX)",
-     "body": "<p>Use these steps each time you hang or monitor an IV fluid. Judge a fluid bolus by the client's response, especially urine output of at least 0.5 mL/kg/hr.</p><p>AP can measure and record I&amp;O and report numbers. The nurse assesses, teaches, and interprets. Count the IV fluid as intake.</p>",
+     "body": "<p>Use these steps each time you hang or monitor an IV fluid. Judge a fluid bolus by the client's response, especially urine output of at least 0.5 mL/kg/hr.</p><p>AP can measure and record I&amp;O and weights, and report numbers. The nurse assesses, teaches, and interprets. Count the IV fluid as intake.</p>",
      "steps": [
       "<b>Check the order:</b> fluid type, volume, and rate. Match the bag label to the order.",
       "<b>Know what it does:</b> crystalloid or colloid? Isotonic? Dextrose?",

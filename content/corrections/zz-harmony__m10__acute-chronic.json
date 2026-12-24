@@ -1,0 +1,4 @@
+[
+ {"id":"m10-x2-050","set":{"hl":["Rapid: minutes to hours","Neutrophils (high WBC and bands)","Classic signs: redness, heat, swelling, pain, loss of function"]},"why":"Onset within hours was not highlighted"},
+ {"id":"m10-x2-051","set":{"hl":["COPD: years of airway inflammation","such as SLE: the body attacks its own tissue","Allergies: repeated reactions"]},"why":"SLE and allergies lines were not highlighted"}
+]

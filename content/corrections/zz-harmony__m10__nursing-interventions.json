@@ -1,0 +1,6 @@
+[
+ {"id":"m10-031","set":{"hl":["Protein builds new tissue","Vitamin C builds collagen","Fluids replace losses","Protect fragile granulation tissue"]},"why":"Fluids line was not highlighted"},
+ {"id":"m10d-004","set":{"hl":["keep the client NPO","Give IV fluids, pain medicine, and antiemetics","Watch for worsening systemic signs","no heat, no laxatives, no enemas"]},"why":"Only the NPO line was highlighted"},
+ {"id":"m10-x3-031","set":{"hl":["Elevate the part above the heart","cloth barrier between the ice","15–20 minutes at a time","snug, not tight, elastic wrap","Position and rest the part"]},"why":"Rest line was not highlighted"},
+ {"id":"m10-x3-033","set":{"hl":["more omega-3s, antioxidants, and probiotics","fruits, vegetables, fish, whole grains"],"guide":["nursing-interventions|Who else helps with chronic inflammation?","nursing-interventions|How do you help prevent inflammation?"]},"why":"Fish and produce are taught in the prevention part"}
+]

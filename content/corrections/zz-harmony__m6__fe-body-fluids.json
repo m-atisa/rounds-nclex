@@ -1,0 +1,84 @@
+[
+ {
+  "lesson": "m6/fe-body-fluids",
+  "find": "Do not wait for the client to ask.",
+  "replace": "Do not wait for the client to ask. Include clients with dementia and clients whose hands cannot lift a cup.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m6q-008",
+  "set": {
+   "hl": [
+    "A balanced client shows intake about equal",
+    "Serum osmolality"
+   ],
+   "guide": [
+    "fe-body-fluids|What does the nurse monitor?",
+    "fe-assessment-diagnostics|How concentrated are the body fluids?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-025",
+  "set": {
+   "hl": [
+    "Volume · Intake and output",
+    "Concentration (osmolality) · The type",
+    "Electrolytes · Laboratory values"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-026",
+  "set": {
+   "hl": [
+    "Infants are at higher risk for fluid loss",
+    "Their skin and lung surface is large",
+    "Their kidneys are immature",
+    "Older adults are at higher risk for dehydration",
+    "Their kidneys have less reserve",
+    "Dehydration can happen with no thirst"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-027",
+  "set": {
+   "hl": [
+    "Offer fluids on a schedule",
+    "Keep fluids within reach",
+    "Trust intake, urine amount and color"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m6-x1-028",
+  "set": {
+   "hl": [
+    "Their thirst sense is weaker",
+    "Offer fluids on a schedule",
+    "Include clients with dementia"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "nur111-final-051",
+  "set": {
+   "hl": [
+    "Their skin and lung surface is large",
+    "Their kidneys are immature",
+    "Newborn · 75%"
+   ],
+   "guide": [
+    "fe-body-fluids|Why are infants and older adults at risk?",
+    "fe-body-fluids|How does body water change with age?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

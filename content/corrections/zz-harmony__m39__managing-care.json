@@ -1,0 +1,130 @@
+[
+ {
+  "lesson": "m39/managing-care",
+  "find": "contracted network, except emergencies",
+  "replace": "contracted network, except emergencies (call 911, use the nearest emergency department, sort out coverage later)",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "Bathing, feeding help, walking, toileting, linens, routine specimens;",
+  "replace": "Bathing, feeding help, walking, turning, toileting, linens, compression devices, routine specimens;",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "respects culture and religion",
+  "replace": "respects culture and religion; plans time for safe practices and sets only the limits safety needs",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "a client who tires easily can rest in between.",
+  "replace": "a client who tires easily can rest in between. Look for a recent result before repeating a test, cluster care, and time breathing treatments before therapy.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "is this person trained and skilled in the task?",
+  "replace": "is this person trained and skilled in the task? If not, the RN does it and arranges training.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "lesson": "m39/managing-care",
+  "find": "Improve outcomes.",
+  "replace": "Improve outcomes, for example by starting discharge planning at admission.",
+  "why": "Adds the rule the answer depends on"
+ },
+ {
+  "id": "m39-pro-003",
+  "set": {
+   "hl": [
+    "Right person: is this person trained",
+    "Right directions: say what to do",
+    "Right circumstance: is this client stable",
+    "Right supervision and evaluation: follow up"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-pro-009",
+  "set": {
+   "hl": [
+    "Escalate through the chain of command for more staff",
+    "Reallocate RNs to unstable clients",
+    "Use differentiated practice: delegate stable",
+    "Cluster care"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-pro-013",
+  "set": {
+   "hl": [
+    "The RN can hand off tasks, never judgment",
+    "The RN answers for the choice to delegate",
+    "Right circumstance: is this client stable"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-x1-002",
+  "set": {
+   "hl": [
+    "But a client who newly coughs with liquids",
+    "If a task needs judgment"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-x1-010",
+  "set": {
+   "hl": [
+    "Background: history, allergies, code status",
+    "Assessment: vital signs, pain, mobility",
+    "Recommendation: what to do and watch next"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-x1-014",
+  "set": {
+   "hl": [
+    "NA II tasks include some sterile",
+    "AND right for this client now",
+    "Right person: is this person trained"
+   ],
+   "guide": [
+    "managing-care|North Carolina practice note",
+    "managing-care|Delegation vs. assignment: what's the difference?"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-x1-029",
+  "set": {
+   "hl": [
+    "Eliminate redundancy",
+    "Promote consistency",
+    "Improve outcomes, for example by starting"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ },
+ {
+  "id": "m39-x1-088",
+  "set": {
+   "hl": [
+    "Protect client rights and defend vulnerable",
+    "Client-centered care based on veracity"
+   ]
+  },
+  "why": "Highlight the lines that teach each correct answer"
+ }
+]

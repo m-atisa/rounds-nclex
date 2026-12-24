@@ -266,7 +266,13 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Doses for children are based on weight in kilograms",
+    "Weigh the child in kilograms first",
+    "Pounds entered as kilograms"
+   ]
   },
   {
    "id": "m51-mb-009",
@@ -406,10 +412,10 @@
     "med-safety-basics|Liver or kidney disease: when clearance fails"
    ],
    "hl": [
-    "Rising sedation, then slow, shallow breathing",
-    "Assess sedation before each dose; naloxone if breathing is depressed",
-    "Sedatives and opioids can push a client into confusion and over-sedation."
-   ]
+    "Drowsy but wakes: hold the opioid",
+    "Sedatives and opioids can push a client"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-mb-013",
@@ -485,7 +491,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Pharmacological and Parenteral Therapies"
+   "clientNeed": "Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "The provider sets a lower daily limit",
+    "Teach the client to avoid alcohol",
+    "They should tell every provider and pharmacist"
+   ]
   },
   {
    "id": "m51-mb-015",
@@ -940,7 +952,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safety and Infection Control"
+   "clientNeed": "Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "It includes errors, adverse reactions",
+    "Harm at a correct, normal dose",
+    "Harm caused by an error",
+    "Harm that earlier action could"
+   ]
   },
   {
    "id": "m51-mb-028",
@@ -1050,14 +1069,15 @@
    "difficulty": 2,
    "clientNeed": "Pharmacological and Parenteral Therapies",
    "guide": [
-    "med-safety-admin|Lifespan and home safety",
-    "med-safety-basics|Older adults: start low, go slow"
+    "med-safety-basics|Older adults: start low, go slow",
+    "med-safety-admin|Lifespan and home safety"
    ],
    "hl": [
-    "Use one pharmacy. Keep a current list.",
-    "Many take five or more drugs from several prescribers.",
-    "A new fall, confusion, or loss of appetite may be the first sign."
-   ]
+    "Have the client bring in every bottle",
+    "A new fall, confusion, or loss of appetite",
+    "Use one pharmacy. Keep a current list"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m51-mb-031",

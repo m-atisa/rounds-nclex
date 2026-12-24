@@ -171,7 +171,14 @@
    "cjmm": "Analyze Cues",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "such as an ex-spouse, a hidden partner",
+    "The loss of a pet",
+    "A death by suicide or drug overdose",
+    "not socially recognized"
+   ]
   },
   {
    "id": "m27-lg-006",
@@ -447,7 +454,15 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Intense longing for, or preoccupation with",
+    "Cannot take part in daily activities",
+    "Feels that part of themself died",
+    "Avoids places and things that are reminders",
+    "a sense that life is meaningless"
+   ]
   },
   {
    "id": "m27-lg-014",
@@ -866,7 +881,14 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "PGD often follows sudden, violent, or deeply intimate losses",
+    "Examples are a suicide, an accident",
+    "PTSD and depression often occur with it",
+    "Risk rises with age"
+   ]
   },
   {
    "id": "m27-lg-026",
@@ -1028,7 +1050,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Loss of appetite, often with weight loss",
+    "Social withdrawal",
+    "Grief is complicated when intense emotions interfere"
+   ]
   },
   {
    "id": "m27-lg-031",
@@ -1097,7 +1125,14 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Listen without advice-giving",
+    "Screen for safety",
+    "Refer when indicated",
+    "Be present"
+   ]
   },
   {
    "id": "m27-lg-033",

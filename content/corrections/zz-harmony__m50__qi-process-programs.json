@@ -1,0 +1,60 @@
+[
+ {
+  "lesson": "m50/qi-process-programs",
+  "find": "An expensive scan when a simpler test would answer the question is also overuse.",
+  "replace": "An expensive scan when a simpler test would answer the question is also overuse. So are routine daily tests for a stable client.",
+  "why": "Adds a common overuse example."
+ },
+ {
+  "id": "m50-x1-053",
+  "set": {
+   "hl": [
+    "a service given when it will not help",
+    "So are routine daily tests for a stable client"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m50-x1-057",
+  "set": {
+   "hl": [
+    "audit happens during care, so harm can still be prevented",
+    "Daily check that each central line has a dated dressing"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m50-x1-059",
+  "set": {
+   "hl": [
+    "Nurses review nurses, or surgeons review surgeons",
+    "One discipline is intraprofessional; several is interprofessional",
+    "It includes peer review, audits, and outcomes management"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m50-x1-060",
+  "set": {
+   "hl": [
+    "compares it with benchmark standards to see whether the standards are met",
+    "If the standard is not met, QI continues"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ },
+ {
+  "id": "m50-x1-061",
+  "set": {
+   "hl": [
+    "A good one is measurable, objective",
+    "events ÷ device days × 1,000",
+    "Do the required steps exist, and are they followed"
+   ]
+  },
+  "why": "Highlight now covers each correct answer."
+ }
+]

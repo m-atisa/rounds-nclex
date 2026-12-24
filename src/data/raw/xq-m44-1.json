@@ -134,7 +134,12 @@
    "focus": "Delegation & Safety",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "If relief is late, tell the charge nurse and stay",
+    "Leaving without a handoff is abandonment"
+   ]
   },
   {
    "id": "m44-x1-005",
@@ -432,7 +437,12 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Its standards cannot be bargained away",
+    "Speaking up about unsafe shortcuts"
+   ]
   },
   {
    "id": "m44-x1-012",
@@ -499,7 +509,17 @@
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "so they never lower the quality of care",
+    "no lecturing, delays, or withheld information",
+    "arrange a safe transfer of care"
+   ],
+   "guide": [
+    "values-codes|Ethics, morals, and law: what is the difference?",
+    "values-codes|What if your values clash with an assignment?"
+   ]
   },
   {
    "id": "m44-x1-014",
@@ -729,7 +749,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "arrange a safe transfer of care",
+    "Keep giving care until another qualified nurse takes over",
+    "In an emergency, you give life-saving care no matter what"
+   ]
   },
   {
    "id": "m44-x1-021",
@@ -768,7 +794,13 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Draping, privacy, preferred name",
+    "Same pain care for an uninsured client",
+    "Giving care free of bias"
+   ]
   },
   {
    "id": "m44-x1-022",
@@ -805,7 +837,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "helps clients choose what fits their values",
+    "List alternatives",
+    "Examine consequences"
+   ]
   },
   {
    "id": "m44-x1-023",
@@ -844,7 +882,13 @@
    "cjmm": "Take Action",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Tell the charge nurse or supervisor right away",
+    "Complete an event report per policy",
+    "she is removed from care and referred for help"
+   ]
   },
   {
    "id": "m44-x1-024",
@@ -883,7 +927,16 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Reporting your own error; accurate charting",
+    "never sign what you did not see"
+   ],
+   "guide": [
+    "values-codes|What are the five AACN professional values?",
+    "values-codes|Worked case: the colleague who “just needs coffee”"
+   ]
   },
   {
    "id": "m44-x1-025",
@@ -926,9 +979,11 @@
     "values-codes|What if your values clash with an assignment?"
    ],
    "hl": [
-    "Before caring for a client whose choices bother you, ask, “What do I value here? How might it show in my care?”",
-    "It does not let you refuse a whole group of clients"
-   ]
+    "Talk strong feelings over with a mentor, and give the same care",
+    "What do I value here?",
+    "How might it show in my care?"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-x1-026",
@@ -964,7 +1019,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Values are what matters, beliefs are what a person accepts as true",
+    "Being at work every day matters most to me"
+   ]
   },
   {
    "id": "m44-x1-027",
@@ -1001,7 +1061,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Delegation & Safety",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Leaving without a handoff is abandonment",
+    "Keep giving care until another qualified nurse takes over"
+   ]
   },
   {
    "id": "m44-x1-028",
@@ -1240,8 +1305,10 @@
     "ethical-principles|Who decides? Capacity and informed consent"
    ],
    "hl": [
-    "the client may take time to decide and may withdraw at any time without penalty."
-   ]
+    "may withdraw at any time without penalty",
+    "the nurse holds the consent and calls the provider"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-x1-035",
@@ -1868,7 +1935,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Ask what the client understands and why they are refusing",
+    "Make sure the provider explains the risks of refusing",
+    "Document the client’s own words",
+    "leave the door open if they change their mind"
+   ]
   },
   {
    "id": "m44-x1-052",
@@ -1997,9 +2071,10 @@
     "ethical-principles|Truth to the client, privacy from others"
    ],
    "hl": [
-    "mandatory abuse and disease reports, a court order, or a serious threat to a specific person.",
-    "Handoff to the oncoming nurse"
-   ]
+    "mandatory abuse and disease reports",
+    "sharing needed facts with the infection prevention nurse"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-x1-055",
@@ -2063,7 +2138,16 @@
    "cjmm": "Take Action",
    "focus": "Nursing Interventions",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "guide": [
+    "ethical-principles|Advance directives, ethics committees, and decisions",
+    "ethical-principles|North Carolina practice note"
+   ],
+   "hl": [
+    "put a copy in the record, tell the provider",
+    "names an agent, who decides only when the client cannot"
+   ]
   },
   {
    "id": "m44-x1-056",
@@ -2102,7 +2186,13 @@
    "cjmm": "Prioritize Hypotheses",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Involve the ethics committee if the conflict goes on",
+    "The ethics committee helps when clients cannot state their wishes",
+    "It is also a resource for routine questions"
+   ]
   },
   {
    "id": "m44-x1-057",
@@ -2269,7 +2359,12 @@
    "focus": "Prioritization",
    "difficulty": 3,
    "clientNeed": "Safe and Effective Care Environment: Management of Care",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Staff and supplies go first to those likely to live",
+    "A client who cannot survive gets comfort care"
+   ]
   },
   {
    "id": "m44-x1-062",
@@ -2304,13 +2399,13 @@
    "clientNeed": "Psychosocial Integrity",
    "bestAnswer": true,
    "guide": [
-    "ethical-dilemmas|End-of-life choices: what is allowed?",
-    "morality|Moral distress and strategies for ethical practice"
+    "ethical-dilemmas|End-of-life choices: what is allowed?"
    ],
    "hl": [
-    "intentionally causing death is not",
-    "they must not abandon the client."
-   ]
+    "Stay, ask what is driving the request",
+    "nurses must not give an aid-in-dying drug"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-x1-063",
@@ -2440,13 +2535,13 @@
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
    "bestAnswer": true,
    "guide": [
-    "ethical-dilemmas|HIV and genetic testing: whose information?",
-    "ethical-principles|Truth to the client, privacy from others"
+    "ethical-dilemmas|HIV and genetic testing: whose information?"
    ],
    "hl": [
-    "Results are private",
-    "Standard precautions protect you."
-   ]
+    "Results are private, but HIV",
+    "Standard precautions protect you"
+   ],
+   "hlChecked": true
   },
   {
    "id": "m44-x1-067",
@@ -2479,7 +2574,12 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Already home? Call the charge nurse now",
+    "Hiding an error is the opposite"
+   ]
   },
   {
    "id": "m44-x1-068",
@@ -2675,7 +2775,11 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Coping is working when the nurse"
+   ]
   },
   {
    "id": "m44-x1-074",
@@ -2776,7 +2880,17 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "One ICU bed, two critically ill clients",
+    "A capable older adult who falls often",
+    "It is a dilemma about how to act"
+   ],
+   "guide": [
+    "morality|Is it a true moral dilemma?",
+    "morality|Worked case: the promise and the prognosis"
+   ]
   },
   {
    "id": "m44-x1-077",
@@ -2888,7 +3002,13 @@
    "cjmm": "Generate Solutions",
    "focus": "Delegation & Safety",
    "difficulty": 3,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "Human error (an accidental slip)",
+    "At-risk behavior (a drift",
+    "Reckless behavior (conscious disregard"
+   ]
   },
   {
    "id": "m44-x1-079",
@@ -2962,7 +3082,12 @@
    "cjmm": "Analyze Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "theories judge an act only by its outcome",
+    "the greatest good for the greatest number"
+   ]
   },
   {
    "id": "m44-x1-081",
@@ -2999,7 +3124,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Nursing Interventions",
    "difficulty": 2,
-   "clientNeed": "Safe and Effective Care Environment: Management of Care"
+   "clientNeed": "Safe and Effective Care Environment: Management of Care",
+   "hlChecked": true,
+   "hl": [
+    "Fidelity is keeping promises and staying faithful",
+    "Small ones count",
+    "If an emergency delays you"
+   ]
   },
   {
    "id": "m44-x1-082",
@@ -3036,7 +3167,12 @@
    "cjmm": "Recognize Cues",
    "focus": "Assessment Findings",
    "difficulty": 1,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Feelings: guilt, hope, or shame",
+    "Words: ought, should"
+   ]
   },
   {
    "id": "m44-x1-083",
@@ -3073,7 +3209,11 @@
    "cjmm": "Take Action",
    "focus": "Lifespan & Diversity",
    "difficulty": 2,
-   "clientNeed": "Psychosocial Integrity"
+   "clientNeed": "Psychosocial Integrity",
+   "hlChecked": true,
+   "hl": [
+    "Child maltreatment: NC is a universal"
+   ]
   },
   {
    "id": "m44-x1-084",

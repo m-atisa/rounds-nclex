@@ -1,0 +1,76 @@
+[
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "blood clots (VTE), and aspiration.",
+  "replace": "blood clots (VTE), and aspiration. Keep fall precautions in place, and remove urinary catheters as soon as they are not needed.",
+  "why": "Guide listed the harms but not the catheter and fall actions"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "check for labs already drawn;",
+  "replace": "check for labs already drawn and for results or images from another facility;",
+  "why": "Outside results were not mentioned"
+ },
+ {
+  "lesson": "m39/cost-effective-care",
+  "find": "social work, case management, and a lower-cost equal drug discussed with the provider",
+  "replace": "social work, case management, a community health center with sliding-scale fees, and a lower-cost equal drug discussed with the provider",
+  "why": "Sliding-scale clinics were not mentioned"
+ },
+ {
+  "id": "m39-pro-032",
+  "set": {
+   "hl": [
+    "remove urinary catheters as soon as they are not needed",
+    "check for labs already drawn and for results",
+    "teach-back, an affordability check"
+   ]
+  },
+  "why": "Catheter and teach-back lines were not highlighted"
+ },
+ {
+  "id": "m39-x1-070",
+  "set": {
+   "hl": [
+    "Every month, used or not",
+    "For selected services or prescriptions",
+    "After the deductible is met"
+   ]
+  },
+  "why": "Premium row was not highlighted"
+ },
+ {
+  "id": "m39-x1-073",
+  "set": {
+   "hl": [
+    "When a client cannot afford care, assess the barrier",
+    "a community health center with sliding-scale fees"
+   ]
+  },
+  "why": "Points to assess and refer lines"
+ },
+ {
+  "id": "m39-x1-076",
+  "set": {
+   "guide": [
+    "cost-effective-care|How do DRGs and prospective payment work?",
+    "cost-effective-care|What can the bedside nurse do?"
+   ],
+   "hl": [
+    "Examples are stage 3 or 4 pressure injuries",
+    "Turning every 2 hours, a skin check each shift",
+    "Keep fall precautions in place"
+   ]
+  },
+  "why": "Fall and catheter actions were not shown"
+ },
+ {
+  "id": "m39-x1-082",
+  "set": {
+   "hl": [
+    "results or images from another facility"
+   ]
+  },
+  "why": "Points to the outside results line"
+ }
+]

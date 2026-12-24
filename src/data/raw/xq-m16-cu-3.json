@@ -300,7 +300,13 @@
    "cjmm": "Recognize Cues",
    "focus": "Pharmacology",
    "difficulty": 3,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Many antibiotics, amiodarone",
+    "Aspirin and NSAIDs add bleeding risk",
+    "ginkgo, garlic, and ginger"
+   ]
   },
   {
    "id": "m16-ccl-010",
@@ -992,7 +998,12 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "they take weeks to show their full effect",
+    "Fibrates mainly lower triglycerides and add muscle risk with statins"
+   ]
   },
   {
    "id": "m16-ccl-030",
@@ -1099,7 +1110,14 @@
    "cjmm": "Generate Solutions",
    "focus": "Client Teaching",
    "difficulty": 1,
-   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control"
+   "clientNeed": "Safe and Effective Care Environment: Safety and Infection Control",
+   "hlChecked": true,
+   "hl": [
+    "soft toothbrush, electric razor",
+    "Acetaminophen, within the label dose",
+    "dentists and surgeons must know",
+    "Report at once: black"
+   ]
   },
   {
    "id": "m16-ccl-033",
@@ -1238,7 +1256,19 @@
    "cjmm": "Evaluate Outcomes",
    "focus": "Client Teaching",
    "difficulty": 2,
-   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies"
+   "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
+   "hlChecked": true,
+   "hl": [
+    "Apixaban is taken twice a day",
+    "Teach clients not to stop without talking to the prescriber",
+    "no routine INR",
+    "Acetaminophen, within the label dose",
+    "a sudden severe headache"
+   ],
+   "guide": [
+    "cv-clot-lipid-medications|Factor Xa inhibitors: apixaban and rivaroxaban",
+    "cv-clot-lipid-medications|Bleeding precautions for every blood thinner"
+   ]
   },
   {
    "id": "m16-ccl-037",
@@ -1420,7 +1450,12 @@
    "focus": "Pharmacology",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Statins lower LDL; teach clients",
+    "They block HMG-CoA reductase"
+   ]
   },
   {
    "id": "m16-ccl-042",
@@ -1451,7 +1486,15 @@
    "focus": "Client Teaching",
    "difficulty": 2,
    "clientNeed": "Physiological Integrity: Pharmacological and Parenteral Therapies",
-   "bestAnswer": true
+   "bestAnswer": true,
+   "hlChecked": true,
+   "hl": [
+    "Acetaminophen, within the label dose",
+    "a sudden severe headache"
+   ],
+   "guide": [
+    "cv-clot-lipid-medications|Bleeding precautions for every blood thinner"
+   ]
   }
  ]
 }
