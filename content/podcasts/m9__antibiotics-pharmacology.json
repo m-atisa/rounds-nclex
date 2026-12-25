@@ -1,0 +1,163 @@
+{
+  "lesson": "m9__antibiotics-pharmacology",
+  "title": "Every antibiotic has a signature danger",
+  "blurb": "You will be able to link each antibiotic class to its biggest danger and to the nursing check that catches it early.",
+  "segments": [
+    {
+      "chapter": "Don't trust the ending",
+      "part": 0,
+      "lines": [
+        "N: Azithromycin, clindamycin, vancomycin and gentamicin. They sound like cousins. They're four different classes, with four different ways to hurt someone.",
+        "T: And I had all of them on one flash card, because they end the same way. I'm Theo, and I'm going to need a new flash card.",
+        "N: I'm Nora, and I'd rather you learn one drug per class, and its signature danger. The ending can fool you. The danger tells you what to check.",
+        "T: Where do I start, though? There are a dozen classes, and the names all blur together.",
+        "N: With the target. There are only four. The cell wall, the machinery that builds proteins, the copying of D N A, and folate.",
+        "T: Human cells don't have a wall. So the wall drugs, like penicillins and cephalosporins, should be fairly safe for us.",
+        "N: Fairly, yes, but allergy is the big worry. Vancomycin blocks the wall too. Protein blockers include gentamicin, doxycycline, azithromycin, clindamycin and linezolid. Fluoroquinolones hit D N A, and sulfa drugs hit folate.",
+        "T: And bactericidal means it kills them. Bacteriostatic means it stops them growing, so the immune system has to finish the job."
+      ]
+    },
+    {
+      "chapter": "What happened when you took it?",
+      "part": 1,
+      "lines": [
+        "T: Say I've got a brand new antibiotic order. What do I do before I hang it?",
+        "N: Collect any ordered cultures first, because you can't get a clean one once the drug is in. In sepsis, though, don't hold the antibiotic long for a hard draw. Then check kidney function and the medicine list.",
+        "T: And allergies. If it says allergic to penicillin, I stop right there.",
+        "N: Don't stop, ask. What happened when you took it? The word allergy on a chart can mean almost anything.",
+        "T: So hives, swelling, wheezing or a low blood pressure would be real. But an upset stomach is a side effect.",
+        "N: Right, and you chart what actually happened. If you do see anaphylaxis, stop the drug, keep the I V line open, call for help, and give epinephrine in the muscle per protocol.",
+        "N: So try this. Three clients are each due for ampicillin, and all three charts say penicillin allergy. One had nausea. One had wheezing and a swollen throat. One had loose stools. Which one makes you hold the dose and call?"
+      ],
+      "ask": {
+        "q": "Three clients are due for ampicillin, and each chart says \"penicillin allergy.\" Which past reaction makes you hold the dose and call?",
+        "options": [
+          "Nausea",
+          "Wheezing and a swollen throat",
+          "Loose stools"
+        ],
+        "answer": 1,
+        "why": "Wheezing and swelling suggest a true allergy. Nausea and loose stools are side effects: document what happened and report it."
+      }
+    },
+    {
+      "chapter": "The wall breakers",
+      "part": 3,
+      "lines": [
+        "N: The one with wheezing and a swollen throat. That's a true allergic picture. Nausea and loose stools are side effects, so you document them that way and report them.",
+        "T: If a client did have hives with penicillin, and now cefazolin is ordered before surgery, is that dangerous?",
+        "N: Less than people think. Cross-reaction is about one to two percent, and cefazolin has a unique side chain. Confirm the reaction, tell the surgical team, and if the order stands, give it and monitor.",
+        "T: And cefazolin goes in within sixty minutes before the incision, so it's already in the tissue. What's the trap with the penicillins?",
+        "N: Route. The long-acting one, penicillin G benzathine, is deep intramuscular only. Never I V. It has caused cardiac arrest and death that way.",
+        "T: Okay, that one goes in capital letters. What about alcohol? I was told none with any cephalosporin.",
+        "N: It's specific drugs, like cefotetan. No alcohol during treatment and for three days after. Now the heavy hitters, carbapenems, like imipenem and meropenem. Their danger is seizures.",
+        "T: So I'd check for a seizure history, and kidney failure. What if the client takes valproic acid?",
+        "N: Hold it and call. Carbapenems sharply lower valproic acid levels, and that can set off seizures. And aztreonam covers only gram-negative germs, but it rarely cross-reacts with penicillin."
+      ]
+    },
+    {
+      "chapter": "Red face, slow drip",
+      "part": 5,
+      "lines": [
+        "T: Vancomycin next. That's for M R S A. And for C diff, but there's something about the route that I always mix up.",
+        "N: I V goes to the blood, so it treats M R S A there. By mouth it isn't absorbed. It stays in the gut, right where C diff is. So never swap routes without an order.",
+        "T: Oh, that's why. The pill is useless for a blood infection, and the drip is useless for C diff.",
+        "N: Yes. With the drip, think slow. At least sixty minutes for every dose, longer for a big one. And think kidneys, so you follow creatinine, urine output and drug levels, drawn exactly when ordered.",
+        "T: How do I know it's working? If the level's in range, that must mean it's winning.",
+        "N: No, an in-range level only tells you the dose is safe. Working looks like negative repeat blood cultures, no fever, and a falling white count.",
+        "N: So, you're twenty minutes into the infusion. The client's face and neck are red and itchy. Blood pressure is one twelve over seventy, and breathing is easy. Do you stop the infusion, page the provider while it runs, or give epinephrine? What's first?"
+      ],
+      "ask": {
+        "q": "Twenty minutes into IV vancomycin, the client's face and neck are red and itchy. BP is 112/70 and breathing is easy. What is first?",
+        "options": [
+          "Stop the infusion",
+          "Page the provider while it keeps running",
+          "Give IM epinephrine"
+        ],
+        "answer": 0,
+        "why": "This fits an infusion reaction from a fast drip, not anaphylaxis. Stop it first, then assess and call. It is usually restarted more slowly."
+      }
+    },
+    {
+      "chapter": "Ears and kidneys",
+      "part": 6,
+      "lines": [
+        "N: Stop the infusion. Always stop it before you call. Then assess, notify the provider, give an antihistamine if it's ordered, and restart more slowly. It's an infusion reaction, not a true allergy.",
+        "T: And if I'd heard wheezing, or the pressure had crashed, then I'd be thinking anaphylaxis and epinephrine.",
+        "N: Exactly. Now gentamicin. It's for serious gram-negative infections. What does it damage?",
+        "T: Ears and kidneys. And the kidney part usually gets better, but the hearing loss may not.",
+        "N: Right. So ask about ringing, dizziness and unsteady walking. Rarely it weakens the breathing muscles, especially with myasthenia gravis or after anesthesia.",
+        "T: And the levels. The peak tells me it's high enough to kill the germ. The trough, just before the next dose, tells me it's clearing.",
+        "N: Here's your client. Gentamicin and vancomycin are both due now. Creatinine went from zero point nine to one point nine in two days. The gentamicin trough is high, and urine is under thirty milliliters an hour.",
+        "N: Do you give the vancomycin and hold only the gentamicin, push oral fluids and give both, or hold both and call? What do you do first?"
+      ],
+      "ask": {
+        "q": "Gentamicin and vancomycin are both due. Creatinine rose from 0.9 to 1.9 in 2 days, the gentamicin trough is high and urine is under 30 mL/hour. What do you do first?",
+        "options": [
+          "Give the vancomycin and hold only the gentamicin",
+          "Push oral fluids and give both",
+          "Hold both and notify the provider"
+        ],
+        "answer": 2,
+        "why": "Both drugs can injure the kidneys, and these signs point to acute kidney injury. Another dose of either could add to the harm."
+      }
+    },
+    {
+      "chapter": "Tendons and rhythm",
+      "part": 7,
+      "lines": [
+        "N: Hold both and notify the provider. It's tempting to blame only the gentamicin, but vancomycin is hard on kidneys too, and its dose depends on them.",
+        "T: Got it. Okay, the floxacins. Ciprofloxacin and levofloxacin. I only remember the tendon thing.",
+        "N: That's a good one to remember. Sudden heel or calf pain means rest the leg, hold the next dose, and call. Who's at the highest risk?",
+        "T: Older than sixty, on steroids, or after a transplant. So a seventy-two-year-old on prednisone with new heel pain isn't just sore from walking.",
+        "N: Right. They can also cause numbness and tingling, confusion, seizures, a long Q T interval, and blood sugar swings. So a confused, sweaty client who also takes glipizide needs what?",
+        "T: A glucose check right now, and treatment. I wouldn't have linked that to an antibiotic.",
+        "N: And teach the timing. Take it two hours before or six hours after antacids, calcium, iron or zinc, because they bind the drug. And not with milk alone.",
+        "T: And azithromycin stretches the Q T interval too. So I'd watch for palpitations or fainting, and check potassium and magnesium.",
+        "N: Yes. And its relatives, clarithromycin and erythromycin, raise the levels of some statins and can make clients on warfarin bleed. So read the medicine list before you give those two."
+      ]
+    },
+    {
+      "chapter": "Serotonin, sun and skin",
+      "part": 9,
+      "lines": [
+        "T: Linezolid is the odd one to me. Why does an antibiotic care whether someone takes an antidepressant?",
+        "N: Because linezolid lifts serotonin. Add sertraline and you can get serotonin syndrome. Tremor, fever, sweating, agitation. So raise it with the provider and pharmacist before the first dose.",
+        "T: And limit aged cheese and cured meats, since they can spike the blood pressure. Plus a weekly blood count.",
+        "N: Nice. Doxycycline is sun protection, a full glass of water, and staying upright for thirty minutes so it doesn't injure the esophagus. Keep it away from antacids, iron and calcium pills.",
+        "T: And tetracyclines are the ones that stain teeth while they're still forming, aren't they?",
+        "N: The older ones, yes. Short courses of doxycycline are now considered fine at any age. In pregnancy, we avoid the whole group when another drug will work.",
+        "T: And sulfa, like Bactrim. Four S words. Sun, skin, stones, and serum potassium.",
+        "N: At the first rash, stop it and call, because Stevens-Johnson syndrome can follow. Fluids prevent the crystals. And skip salt substitutes, because they're full of potassium.",
+        "N: So a client on Bactrim and lisinopril has a potassium of five point nine. Do you give the next dose with extra water, hold it and recheck tomorrow, or hold it, check the heart rhythm and call now?"
+      ],
+      "ask": {
+        "q": "A client on TMP-SMX (Bactrim) and lisinopril has a potassium of 5.9 mEq/L. What do you do?",
+        "options": [
+          "Give the dose with extra water",
+          "Hold it and recheck potassium tomorrow",
+          "Hold it, check the heart rhythm and call now"
+        ],
+        "answer": 2,
+        "why": "Both drugs can raise potassium, and high potassium threatens the heart rhythm. This cannot wait until tomorrow."
+      }
+    },
+    {
+      "chapter": "Five watery stools",
+      "part": 13,
+      "lines": [
+        "N: Hold it, check the rhythm, and call now. Both of those drugs raise potassium, and the heart is what's at risk.",
+        "T: Can we finish with one client who goes through all of this?",
+        "N: He's seventy-one, with diabetes, and he takes sertraline. He had a foot infection with M R S A, and went home on linezolid after vancomycin. On day nine he phones. Five watery stools, and cramps.",
+        "T: That's C diff until proven otherwise. He needs to come in for a test, and no loperamide. If he were on the unit, contact precautions, soap and water, and bleach.",
+        "N: And he'd likely get oral fidaxomicin or oral vancomycin. Any antibiotic can cause C diff, though clindamycin is one of the worst. It can show up weeks after the last dose.",
+        "T: What if the diarrhea suddenly stops, but his belly is swollen and his pressure's low?",
+        "N: That isn't better. The bowel may have stopped moving. Call the rapid response team.",
+        "T: Okay, recap. Ask what the reaction was. Culture first, then the drug. Vancomycin is slow, over at least an hour. Gentamicin is ears and kidneys, and a high trough means hold.",
+        "T: Floxacins, tendons. Linezolid, serotonin. Sulfa, skin and potassium. And take every dose as prescribed, never save or share.",
+        "N: And the priority rule. When a drug is doing harm, stop it or hold it first, then assess, then call.",
+        "N: Open the practice questions while those dangers are fresh, and name the drug's worst habit before you read the choices."
+      ]
+    }
+  ]
+}

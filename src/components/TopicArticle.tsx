@@ -5,7 +5,10 @@ import type { Question, Topic } from '../data/types';
 import { freshFirst, isUnseen } from '../lib/fresh';
 import { questionsByPart } from '../lib/guide';
 import { createSession } from '../lib/session';
+import { listenMinutes } from '../lib/podcast';
+import { play } from '../store/player';
 import { useProgress } from '../store/progress';
+import { useEpisodeInfo } from './Player';
 import { PartCourseButton } from './CourseFiles';
 import { Icon } from './Icon';
 import { CheckCard, LessonTable, SectionContent, tidyHtml } from './LessonSection';
@@ -25,6 +28,23 @@ function usePartQuestions(moduleId: string, topicId: string) {
   return by;
 }
 
+/** Offers the podcast version once it is recorded. */
+function ListenStrip({ episodeKey }: { episodeKey: string }) {
+  const info = useEpisodeInfo(episodeKey);
+  if (!info) return null;
+  return (
+    <Link className="listen-strip" to={`/learn/${episodeKey.replace(':', '/')}/listen`} onClick={() => void play(episodeKey)}>
+      <span className="play-btn sm" aria-hidden="true">
+        <Icon name="play" />
+      </span>
+      <span>
+        <strong>Listen to this lesson</strong>
+        <span>{listenMinutes(info.dur)} min podcast with questions along the way</span>
+      </span>
+    </Link>
+  );
+}
+
 export function TopicArticle({ moduleId, topic }: { moduleId: string; topic: Topic }) {
   const mins = readingMinutes(topic);
   const sections = topic.sections ?? [];
@@ -40,6 +60,8 @@ export function TopicArticle({ moduleId, topic }: { moduleId: string; topic: Top
       </div>
       <h1>{topic.title}</h1>
       {topic.summary && <Html as="p" className="summary" html={topic.summary} />}
+
+      <ListenStrip episodeKey={`${moduleId}:${topic.id}`} />
 
       {!!topic.recap?.length && (
         <section className="key-points" aria-label="Key points">

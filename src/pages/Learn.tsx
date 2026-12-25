@@ -10,6 +10,7 @@ import { cx } from '../lib/util';
 import { useProgress } from '../store/progress';
 import { Footer } from './Home';
 import { NotFound } from './NotFound';
+import { useEpisodeInfo } from '../components/Player';
 import { NewBadge } from '../components/UnitOverview';
 
 export function ModuleCard({ m }: { m: Module; label?: string }) {
@@ -42,9 +43,14 @@ export function Learn() {
         <span className="eyebrow">Learn</span>
         <h1>Lessons</h1>
         <p>Plain-language lessons built from your course slides and study guides. Each one ends with questions you can practice.</p>
-        <Link className="text-link" to="/files">
-          Browse the original course files
-        </Link>
+        <div className="head-links">
+          <Link className="text-link" to="/listen">
+            Listen to lessons as podcasts
+          </Link>
+          <Link className="text-link" to="/files">
+            Browse the original course files
+          </Link>
+        </div>
       </header>
       {UNITS.map((u) => (
         <section className={cx('section unit-section', u.isNew && 'is-new-section')} key={u.slug} aria-label={u.title}>
@@ -201,12 +207,13 @@ export function ModulePage() {
 }
 
 /** Breadcrumbs, lesson switcher and the study-mode tabs shared by a lesson and its concept map. */
-export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'guide' | 'map' | 'files' }) {
+export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'guide' | 'listen' | 'map' | 'files' }) {
   const read = useProgress((s) => s.read);
   const i = m.topics.indexOf(topic);
   const key = topicKey(m.id, topic.id);
   const n = m.questions.filter((q) => q.topic === topic.id).length;
   const base = `/learn/${m.id}/${topic.id}`;
+  const episode = useEpisodeInfo(key);
   const suffix = tab === 'guide' ? '' : `/${tab}`;
   const tabs = useRef<HTMLElement>(null);
   // On a phone the open tab can sit past the edge: bring it into view without moving the page.
@@ -244,6 +251,11 @@ export function LessonHead({ m, topic, tab }: { m: Module; topic: Topic; tab: 'g
         <Link to={base} className={cx(tab === 'guide' && 'on')} aria-current={tab === 'guide' ? 'page' : undefined}>
           Study guide
         </Link>
+        {(episode || tab === 'listen') && (
+          <Link to={`${base}/listen`} className={cx(tab === 'listen' && 'on')} aria-current={tab === 'listen' ? 'page' : undefined}>
+            Listen
+          </Link>
+        )}
         {CONCEPT_MAPS[key] && (
           <Link to={`${base}/map`} className={cx(tab === 'map' && 'on')} aria-current={tab === 'map' ? 'page' : undefined}>
             Concept map

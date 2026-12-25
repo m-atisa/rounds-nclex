@@ -1,0 +1,198 @@
+{
+  "lesson": "m27__loss-and-grief",
+  "title": "It's silly to be this sad over a dog",
+  "blurb": "You will be able to support normal grief, respond well to each stage, and recognize when grief has become dangerous.",
+  "segments": [
+    {
+      "chapter": "Who decides what counts?",
+      "part": 0,
+      "lines": [
+        "T: A man on my unit told me he felt silly for being so sad over his dog. I had no idea what to say, so I just nodded.",
+        "N: You could say, he was part of your family for fourteen years, your grief is real. Then invite him to talk.",
+        "T: Even though it's a pet, and not a person?",
+        "N: Even so. A loss is whatever the person perceives as a loss. The client decides, Theo, not the nurse.",
+        "T: Then it's much bigger than death. A runner who loses a leg below the knee loses a way of life too.",
+        "N: Yes. Or a client with new type one diabetes who says, my life as I knew it is over. That's grief too. I'm Nora, by the way.",
+        "T: Can you sort out the words for me? Grief, bereavement, and mourning all sound the same.",
+        "N: Grief is the inner response, and it's normal and healthy, not an illness. Bereavement is the state of having lost someone through death. Mourning is how grief is shown.",
+        "T: So one family wails out loud, another sits quietly, and they could be feeling the same grief.",
+        "N: And neither is wrong. Culture and faith shape mourning, but don't assume a practice from someone's background. Ask them what they need.",
+        "T: Is grief all emotion, then, or does it show up in the body as well?",
+        "N: Both. You'll see sadness, guilt, or anger, but also poor sleep, a poor appetite, and tiredness. And some people withdraw, or even search for the person they lost."
+      ]
+    },
+    {
+      "chapter": "The losses nobody sees",
+      "part": 3,
+      "lines": [
+        "N: Losses come in three main types. An actual loss is one others can see, like a death, an amputation, or a lost job. Those usually bring support.",
+        "T: And an anticipatory loss is one you know is coming, like surgery that's booked for Friday.",
+        "N: Right. The third is a perceived loss. The person feels it deeply, but it isn't obvious to others. After a mastectomy, a client might say, I don't feel like a woman anymore.",
+        "T: So the breast is the actual loss, and her self-image is the perceived one. I'd miss that second one if I didn't ask.",
+        "N: Most people do. Now, grief can also start early. Anticipatory grief comes before the loss, often after a terminal diagnosis, and family members may seem detached.",
+        "T: Well, at least if they grieve early, they've got it done by the time the person dies.",
+        "N: No, it doesn't always lessen the grief afterward. So never tell a family they've done their grieving already. Help them stay close, share stories, and join in simple comfort care.",
+        "T: What about grief that people hide, like after an overdose?",
+        "N: That's disenfranchised grief, grief that isn't socially recognized. It may also follow a suicide, a miscarriage, or the loss of a pet. The person hides it, so nobody offers support.",
+        "T: And being alone with it makes it heavier, so the risk of complicated grief goes up.",
+        "N: Exactly. Try one. A client's ex-husband has died. Her friends say, why are you upset, you divorced him. She's stopped talking about it. What do you say?",
+        "T: Do you say, at least you'd already moved on? Do you say, you shared fifteen years with him, it makes sense that this hurts? Or do you say, I know how you feel? Pick one."
+      ],
+      "ask": {
+        "q": "A client's ex-husband has died. Friends ask why she is upset, and she has stopped talking about it. What is the best response?",
+        "options": [
+          "\"At least you had already moved on.\"",
+          "\"You shared 15 years with him. It makes sense that this hurts.\"",
+          "\"I know how you feel.\""
+        ],
+        "answer": 1,
+        "why": "This is disenfranchised grief. Naming the loss affirms her right to grieve. The other two close the conversation."
+      }
+    },
+    {
+      "chapter": "Those scans aren't mine",
+      "part": 5,
+      "lines": [
+        "N: You shared fifteen years with him, it makes sense that this hurts. That affirms her right to grieve. Then ask who she can talk to. The other two shut the door.",
+        "T: Okay. Can we do the Kübler-Ross stages? Denial, anger, bargaining, depression, acceptance. Do I go through them in order with my client?",
+        "N: Please don't. They can come in any order, overlap, repeat, or never show up. Someone can reach acceptance and be angry again on a hard day.",
+        "T: So I use them to recognize a reaction, not to predict the next one. And I'd never tell someone they're stuck, or that they skipped a stage.",
+        "N: Yes. Start with denial. For a short time it's healthy, because it cushions the shock. So you don't rip the cushion away, and you don't feed it.",
+        "T: So what's left to say? Give me an example.",
+        "N: A client learned yesterday that his lung cancer has spread to his liver. Today he says, those scans belong to someone else, I feel fine.",
+        "T: Do you tell him the scans are his, and ignoring them will delay treatment? Or say mix-ups happen, and you'll ask about repeating them?",
+        "N: Or say, this is a lot to take in, what have you been thinking about since you heard? Or tell him not to worry, his doctors are good? Which is best?"
+      ],
+      "ask": {
+        "q": "A client told yesterday that his cancer has spread says, \"Those scans belong to someone else. I feel fine.\" Which response is best?",
+        "options": [
+          "\"The scans are yours. Ignoring them will only delay your treatment.\"",
+          "\"Mix-ups do happen. I'll ask whether the scans can be repeated.\"",
+          "\"This is a lot to take in. What have you been thinking about since you heard?\"",
+          "\"Try not to worry. Your doctors will take good care of you.\""
+        ],
+        "answer": 2,
+        "why": "It accepts the feeling and invites him to talk. The others force reality, feed the denial, or give false reassurance."
+      }
+    },
+    {
+      "chapter": "Anger, deals and silence",
+      "part": 5,
+      "lines": [
+        "T: This is a lot to take in, what have you been thinking about since you heard. It doesn't argue and it doesn't agree.",
+        "N: That's the pattern for every stage. The first choice forced reality, the second fed the denial, and the last was false reassurance.",
+        "T: Now anger. If a client gets bad news and yells at me, I think I'd take it to heart.",
+        "N: Try not to. After a loss, anger is usually grief that happened to land on you. Stay calm and empathetic. You set limits only if someone's unsafe.",
+        "T: And bargaining is making deals. Like, if God lets me see my grandson born, I'll make peace with my brother.",
+        "N: Yes, and there's often guilt underneath, so listen for it. Don't promise him an outcome. You can offer a chaplain if he'd like one.",
+        "T: Then in the depression stage I'd want to cheer them up. But I have a feeling that's wrong.",
+        "N: It is. Let them cry, or be quiet. Sitting there in silence is a real intervention.",
+        "T: And acceptance is the happy ending, where everyone feels better?",
+        "N: Not quite. The client may seem calm but flat, and want fewer visitors. Honor that. The family may need more support than the client, because they could still be in denial or anger.",
+        "T: I've also heard about a sixth stage. Finding meaning, was that Kessler?",
+        "N: Yes, David Kessler added it. Think of a mother who speaks at schools about impaired driving after her son died in a crash. It doesn't erase the pain, it helps her carry it."
+      ]
+    },
+    {
+      "chapter": "Swinging back and forth",
+      "part": 7,
+      "lines": [
+        "T: So what does healthy grief look like from the outside?",
+        "N: Think of a swing. On one side, the person faces the loss and feels the pain. On the other side, they rebuild, with new roles and new skills. Healthy grief moves between the two.",
+        "T: That's the dual process model. So a widower cries at the grave each Sunday, but he also took a cooking class and pays the bills now.",
+        "N: He's doing well. Taking a break from grief isn't denial. The concern is being stuck on one side, like constant crying with no rebuilding, or constant busyness with no grieving.",
+        "T: Worden has his four tasks too. Accept that the loss is real, process the pain, and adjust to a world without the person.",
+        "N: And the fourth is finding an enduring connection while life moves forward. They can come in any order.",
+        "T: Families always seem to ask how long it takes.",
+        "N: There's no set timeline. Intense feelings usually ease within about three to six months. Adjusting often takes one to two years, or longer. And grief can come back on birthdays and anniversaries.",
+        "T: So tears on his birthday a year later are normal, not a relapse. What about telling grief from major depression?",
+        "N: Grief comes in waves tied to reminders. Self-esteem usually holds, and there are still moments of joy. Depression is low most of the day, nearly every day, with worthlessness. Either way, ask about suicide.",
+        "T: Let's test that. Three grieving clients. A widow, eight months on, works, sees friends, and cried on her husband's birthday. A daughter, three weeks on, is sleeping badly and feels lonely.",
+        "N: And a man whose partner died over a year ago. His longing is as intense as ever, and he can't work. Which of the three most needs a referral?"
+      ],
+      "ask": {
+        "q": "Which grieving client most needs a referral to a mental health professional?",
+        "options": [
+          "A man whose partner died over a year ago, with longing as intense as ever, who cannot work",
+          "A widow at 8 months who works, sees friends, and cried on her husband's birthday",
+          "A daughter at 3 weeks who is sleeping badly and feels lonely"
+        ],
+        "answer": 0,
+        "why": "Intense, unchanged grief that impairs daily life long after the loss points to prolonged grief disorder. The other two are expected grief."
+      }
+    },
+    {
+      "chapter": "When grief turns dangerous",
+      "part": 9,
+      "lines": [
+        "T: The man who can't work, more than a year on. Nothing has changed for him, and his life has stopped.",
+        "N: That's the clue. It points to prolonged grief disorder, which is intense yearning that doesn't ease and impairs daily life. The widow and the daughter are having expected grief.",
+        "T: Is there an official cutoff? I've seen both six months and a year.",
+        "N: Both exist. The I C D eleven says at least six months. The current D S M says at least twelve months for adults, and six for children and teens.",
+        "T: And complicated grief is the older, broader term, where grief gets in the way of daily life. Who's most at risk?",
+        "N: Someone whose loss was sudden or violent, whose support is weak, or who's had several losses close together. Drinking, or avoiding every reminder, raises the risk too.",
+        "T: So do I diagnose it, or put in for a sleeping pill?",
+        "N: Neither. You recognize it and refer, and a licensed provider diagnoses. First-line treatment is a grief-focused talk therapy, sixteen sessions. Sedatives don't treat grief, and they can mask it.",
+        "T: And the clients who don't have a disorder?",
+        "N: Most need your presence, not therapy. Sit down, use the person's name, ask open questions. And screen every one of them for suicidal thoughts and for alcohol or drugs.",
+        "T: I'd be scared to ask about suicide. What if I put the idea in their head?",
+        "N: Asking doesn't plant it. Say it plainly. Are you having thoughts of ending your life? If they may be suicidal, stay with them and follow your facility's safety protocol.",
+        "T: So, four clients. One yells at staff after bad news. One is silent, and won't look at his new amputation. One is giving away belongings and saving up pills. One is asking for a chaplain.",
+        "N: You can only walk into one room right now. Who do you see first?"
+      ],
+      "ask": {
+        "q": "Which grieving client should the nurse see first?",
+        "options": [
+          "A client yelling at staff after bad news",
+          "A client who is silent and will not look at his new amputation",
+          "A client asking for a chaplain",
+          "A client giving away belongings and saving up pills"
+        ],
+        "answer": 3,
+        "why": "Giving away belongings and saving pills are suicide warning signs. See this client first and ask directly."
+      }
+    },
+    {
+      "chapter": "Four months after an overdose",
+      "part": 13,
+      "lines": [
+        "N: The one giving away belongings and saving pills. Those are suicide warning signs, and so are goodbye letters, or a line like, I'll be with him soon. Go there first and ask directly.",
+        "T: The others need us too, but that one can't wait. Can we do a full case now?",
+        "N: Here's one. She's fifty-four, in with chest pain, and her heart workup is normal. Her son died of a fentanyl overdose four months ago. She sleeps three or four hours a night.",
+        "T: And how is she eating, and who is she leaning on?",
+        "N: She's lost twelve pounds. She's stopped going to church and to her book club. She has two or three glasses of wine every night to fall asleep. And she says people would judge him, and her.",
+        "T: So she's hiding how he died. That's disenfranchised grief. And at four months, intense grief is still expected, but the isolation and the wine worry me.",
+        "N: Me too. So what comes first with her?",
+        "T: Safety. I ask if she's having thoughts of ending her life. Then I ask how much she drinks, without judging.",
+        "N: She says no, and names her daughter as a reason to live. So you validate. Your son mattered, and how he died doesn't change that. Then teach that alcohol worsens both sleep and grief.",
+        "T: Then her husband takes me aside. He says, she needs to move on, it's been four months. What would you tell him?",
+        "N: Do you agree, and ask him to encourage her? Do you tell him grief has no set timeline, and ask how he's coping? Or do you say she'll be fine by six months?"
+      ],
+      "ask": {
+        "q": "Her husband says, \"She needs to move on. It's been four months.\" What is the best response?",
+        "options": [
+          "Agree, and ask him to encourage her to move on",
+          "Explain that grief has no set timeline, and ask how he is coping",
+          "Reassure him that she will be fine by 6 months"
+        ],
+        "answer": 1,
+        "why": "Intense grief at 4 months is common, and grief has no set timeline. Ask how he is doing too, and offer both of them support."
+      }
+    },
+    {
+      "chapter": "What to carry with you",
+      "part": 10,
+      "lines": [
+        "T: Tell him grief has no set timeline, and ask how he's coping. He may be hurting too.",
+        "N: Right, so offer support to both of them. Promising she'll be fine by six months is just false reassurance.",
+        "T: And for her, I'd tell the provider about the sleep and the drinking, ask for a social work consult, and share a support group for families who've lost someone to overdose.",
+        "N: Good plan. So what are you taking away from all this?",
+        "T: The client decides what counts as a loss. Hidden grief is risky, because the person is carrying it alone.",
+        "T: The stages come in any order. With denial, I don't force the truth and I don't feed the denial. With anger, I don't take it personally. With sadness, I can just sit there.",
+        "T: And normal grief slowly eases and lets life back in. If it's intense, unchanged, and stopping someone from living long after the loss, I refer.",
+        "N: Here's my priority rule. Listen first, but always screen for safety. Ask every grieving client about suicide and substance use, and if there's a warning sign, that client comes first.",
+        "T: Now try the practice questions, and look for the answer that keeps the client talking."
+      ]
+    }
+  ]
+}

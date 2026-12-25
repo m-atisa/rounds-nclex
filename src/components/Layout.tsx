@@ -9,6 +9,7 @@ import { useApplyPrefs, usePrefs } from '../store/prefs';
 import { CommandPalette, useCommand } from './CommandPalette';
 import { GuidePanel } from './GuidePanel';
 import { Icon, type IconName } from './Icon';
+import { MiniPlayer } from './Player';
 import { Toasts } from './ui';
 
 type NavItem = { to: string; label: string; icon: IconName; mobile?: string };
@@ -19,6 +20,7 @@ const SECTIONS: { title: string; items: NavItem[] }[] = [
     items: [
       { to: '/', label: 'Home', icon: 'home', mobile: 'Home' },
       { to: '/learn', label: 'Learn', icon: 'book', mobile: 'Learn' },
+      { to: '/listen', label: 'Listen', icon: 'headphones' },
       { to: '/files', label: 'Course files', icon: 'slides' },
       { to: '/practice', label: 'Practice', icon: 'pulse', mobile: 'Practice' },
       { to: '/dosage', label: 'Dosage calc', icon: 'beaker' },
@@ -203,6 +205,7 @@ export function Layout() {
           ))}
         </nav>
       )}
+      <MiniPlayer hidden={inSession} />
       <GuidePanel />
       <CommandPalette />
       <Toasts />

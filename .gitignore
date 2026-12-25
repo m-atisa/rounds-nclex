@@ -29,3 +29,6 @@ dist-ssr
 *.rounds
 /course-pack/
 .vitest
+
+# Podcast audio (published from the "podcasts" release)
+/public/audio

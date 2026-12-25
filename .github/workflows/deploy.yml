@@ -27,6 +27,18 @@ jobs:
       - run: npm run content
       - run: npm test
       - run: npm run build
+      # Podcast audio lives in the "podcasts" release, not in git. New episodes go live by re-running this workflow.
+      - name: Add podcast audio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view podcasts -R "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            mkdir -p dist/audio
+            gh release download podcasts -R "$GITHUB_REPOSITORY" -D dist/audio
+            du -sh dist/audio
+          else
+            echo "No podcasts release yet"
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

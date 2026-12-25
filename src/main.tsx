@@ -18,6 +18,7 @@ import { Vocab } from './pages/Vocab';
 import { FinalTestPage } from './pages/FinalTest';
 import { ConceptMapPage } from './pages/ConceptMap';
 import { FilePage, FilesPage, LessonFilesPage } from './pages/Files';
+import { EpisodePage, ListenPage } from './pages/Listen';
 import { NotFound } from './pages/NotFound';
 import { Crash } from './pages/Crash';
 import './styles/app.css';
@@ -36,6 +37,8 @@ const router = createHashRouter([
       { path: '/learn/:moduleId/:topicId', element: <TopicPage /> },
       { path: '/learn/:moduleId/:topicId/map', element: <ConceptMapPage /> },
       { path: '/learn/:moduleId/:topicId/files', element: <LessonFilesPage /> },
+      { path: '/learn/:moduleId/:topicId/listen', element: <EpisodePage /> },
+      { path: '/listen', element: <ListenPage /> },
       { path: '/files', element: <FilesPage /> },
       { path: '/files/:docId', element: <FilePage /> },
       { path: '/flashcards', element: <Flashcards /> },

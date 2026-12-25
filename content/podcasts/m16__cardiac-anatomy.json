@@ -1,0 +1,184 @@
+{
+  "lesson": "m16__cardiac-anatomy",
+  "title": "Which way does the blood go?",
+  "blurb": "Trace blood through the heart, predict where it backs up when one side fails, and act first when a client has chest pain or new breathlessness.",
+  "segments": [
+    {
+      "chapter": "Hands on the sternum",
+      "part": 0,
+      "lines": [
+        "N: Picture a code. A new staff member jumps in and starts pushing on the left side of the chest, near the nipple. What do you do?",
+        "T: My gut says that's fine. Isn't the heart on the left?",
+        "N: It isn't, and that mix-up matters. The heart sits in the middle of the chest, right behind the sternum. Compressions go on the lower half of the sternum, so you correct those hands right away.",
+        "T: Okay, that one would have fooled me. I'm Theo, by the way, first-year nursing student.",
+        "N: And I'm Nora, nurse educator. Today we're building a map of the heart, because once you know which way blood moves, a lot of bedside signs explain themselves.",
+        "T: So give me the layout. Sternum in front, and what else is around it?",
+        "N: Spine behind, a lung on each side. That middle space is the mediastinum. The heart in it is a hollow cone, about the size of the client's fist, and it weighs less than a pound.",
+        "T: And it's a cone, so which end is up?",
+        "N: The wide end. That's the base, up near the second rib. The pointed tip is the apex, and it aims down and to the left.",
+        "T: Oh, so that's why we feel the apical pulse on the left. We're feeling the tip.",
+        "N: Yes. Fifth intercostal space, left midclavicular line. So keep two spots apart. The apical pulse is at the apex, and compressions are on the lower half of the sternum."
+      ]
+    },
+    {
+      "chapter": "A snug sac",
+      "part": 1,
+      "lines": [
+        "T: What keeps the heart from just bouncing around in there?",
+        "N: The pericardium. It's a tough double-layered sac that anchors the heart. Push your fist into a soft, partly filled water balloon, and you've got the idea.",
+        "T: So the balloon skin touching my fist is one layer, and the outside skin is the other?",
+        "N: Right. The one touching the heart is the visceral layer, and the outer one is the parietal layer. Between them is the pericardial cavity, with a thin film of serous fluid that cushions the heart and lets the layers glide.",
+        "T: So if a question asks where pericardial fluid is, it's inside a heart chamber?",
+        "N: No, that's the trap. It's between the two layers of the sac, outside the chambers. And the sac is snug, which normally keeps the heart from overfilling.",
+        "T: But snug also means there's no room for extra fluid.",
+        "N: That's the danger. Extra fluid there is a pericardial effusion. A large one squeezes the heart from the outside, so the chambers can't fill, and less blood gets pumped out.",
+        "T: So let me try this with real clients. I have three, and I can only walk into one room first.",
+        "N: Client one has a pericardial effusion, and now has falling blood pressure, a rising heart rate, and distended neck veins. Client two has ankle swelling that hasn't changed in days, and is breathing easily.",
+        "T: And client three has coronary artery disease, has no pain, a resting heart rate of eighty-four, and wants to talk about a stress test. Take a second. Which one do you see first?"
+      ],
+      "ask": {
+        "q": "Which client do you see first?",
+        "options": [
+          "Pericardial effusion with falling BP, rising heart rate, and distended neck veins",
+          "Ankle swelling unchanged for days, breathing easily",
+          "Coronary artery disease, pain-free, heart rate 84/min, asking about a stress test"
+        ],
+        "answer": 0,
+        "why": "Fluid in the sac is squeezing the heart so it cannot fill. Falling BP, rising heart rate, and distended neck veins mean escalate now. The other two clients are stable."
+      }
+    },
+    {
+      "chapter": "Walls, rooms, and doors",
+      "part": 3,
+      "lines": [
+        "N: You go to the client with the effusion. Falling pressure, a rising rate, and distended neck veins mean the heart is being squeezed and can't fill. You escalate that now. The other two are stable.",
+        "T: So that's trouble outside the heart. What about the wall itself?",
+        "N: Three layers. From the outside in, you have epicardium, myocardium, endocardium. The epicardium is the smooth outer surface, and the coronary arteries run along it.",
+        "T: And myocardium is the muscle, so that's the one doing the squeezing.",
+        "N: It is. It's also the layer that dies in a heart attack, when a blocked coronary artery cuts off its oxygen.",
+        "T: And endocardium is the inside lining. What does it do?",
+        "N: It's so smooth that blood slides past without sticking. If an infection roughens it, clots can form there.",
+        "T: Okay, inside that lining we've got four rooms. Atria on top, ventricles on the bottom.",
+        "N: Atria receive, ventricles pump. And the left ventricle has the thickest wall, because it has to push blood to the whole body.",
+        "T: And the valves are the doors between the rooms.",
+        "N: One-way doors. When the pressure behind a valve is higher, it swings open. When the pressure flips, it snaps shut, so blood can't go backward.",
+        "T: I always lose track of which valve is where.",
+        "N: Two sit between atria and ventricles, the tricuspid on the right and the mitral on the left. When those close, you hear S one, the first heart sound.",
+        "T: And the other two sit between the ventricles and the big arteries. Pulmonic on the right, aortic on the left, and when they close, that's S two."
+      ]
+    },
+    {
+      "chapter": "Follow one drop of blood",
+      "part": 4,
+      "lines": [
+        "N: Exams love to ask for the order of blood flow. Tell it as a trip. You're a tired drop of blood, low on oxygen, coming home from the body.",
+        "T: I come in through the venae cavae, superior or inferior, and land in the right atrium.",
+        "N: Then through the tricuspid valve into the right ventricle, which pumps you through the pulmonic valve. What vessel are you in now?",
+        "T: The pulmonary vein, because I'm low on oxygen, and veins carry the low-oxygen blood.",
+        "N: It's the pulmonary artery. Arteries carry blood away from the heart, whatever the oxygen level. Think A for artery, A for away.",
+        "T: So the pulmonary artery is the odd one, an artery carrying oxygen-poor blood. In the lungs I drop off carbon dioxide and pick up oxygen.",
+        "N: And you ride the pulmonary veins back to the left atrium, now rich in oxygen. Through the mitral valve, into the left ventricle, out the aortic valve, into the aorta, and off to the body.",
+        "T: Is there a trick for the valve order?",
+        "N: Try Pulling My Aorta. Tricuspid, pulmonic, mitral, aortic.",
+        "T: Okay, I can see the whole trip. Give me something that makes me use it.",
+        "N: A client has a large clot stuck in a branch of the pulmonary artery. Which chamber is straining against it, the left atrium, the right ventricle, or the left ventricle? Trace the path, then answer."
+      ],
+      "ask": {
+        "q": "A large clot is stuck in a branch of the pulmonary artery. Which chamber is strained?",
+        "options": [
+          "Left atrium",
+          "Right ventricle",
+          "Left ventricle"
+        ],
+        "answer": 1,
+        "why": "The right ventricle pumps into the pulmonary artery, so it is the chamber pushing against the clot."
+      }
+    },
+    {
+      "chapter": "Where the traffic jams",
+      "part": 5,
+      "lines": [
+        "T: It's the right ventricle, because that's the chamber that pumps into the pulmonary artery. It's pushing against a blocked road.",
+        "N: And that's how you think about failure, too. There are two loops. The short one goes to the lungs for gas exchange. The long one goes out to the body and back.",
+        "T: And they're connected in a row, so trouble in one ends up in the other.",
+        "N: Blood backs up behind the weak side. If the left ventricle can't keep up, what's right behind it?",
+        "T: The left atrium, then the lungs. So the lungs get wet.",
+        "N: That's when you hear crackles, the client is short of breath, and the oxygen saturation is low. Now make the right ventricle weak.",
+        "T: Behind that is the body. So the veins fill up, and I'd see swollen neck veins, ankle edema, and weight gain.",
+        "N: Left goes to lungs, right goes to the body. You can work it out from the map.",
+        "T: What if someone has had left-sided failure for years, and now they've got new neck vein distention, swollen ankles, and a three kilogram weight gain?",
+        "N: Then the backup has strained the right side as well. Over years, left-sided failure can lead to right-sided failure too."
+      ]
+    },
+    {
+      "chapter": "The pump feeds itself",
+      "part": 6,
+      "lines": [
+        "T: Here's what bugs me. The heart is full of blood. How can it ever run short of oxygen?",
+        "N: The muscle is too thick to soak oxygen out of its own chambers. It needs its own supply line, the coronary arteries. And they fill mostly during diastole, when the muscle relaxes between beats.",
+        "T: So when the heart races, there's less time between beats, and less time to fill.",
+        "N: And a faster heart needs more oxygen, not less. Fever, pain, anxiety, and activity all speed it up. Add narrowed arteries, and the muscle goes hungry and hurts.",
+        "T: So a fast heart is an underfed heart. Which arteries do I need to know?",
+        "N: The left main splits into the left anterior descending and the circumflex. Those two feed much of the left ventricle, so a left main blockage is very dangerous.",
+        "T: And if only the left anterior descending is blocked?",
+        "N: The front wall of the left ventricle is damaged. The right coronary artery feeds the right ventricle and the bottom wall of the left ventricle, and in most people the S A node, the heart's pacemaker.",
+        "T: So what do I tell a client who gets chest pressure at home?",
+        "N: Stop and rest. If it doesn't ease within minutes, call nine one one, and don't drive. In the hospital, pain that doesn't ease with rest needs an E C G and a rapid report.",
+        "T: Can we try one of these on the unit?",
+        "N: Assistive personnel are bathing a seventy-one-year-old client with coronary artery disease. They tell you his heart rate went from seventy-eight to one thirty-six, and his chest feels tight.",
+        "T: So what do you tell them first? Finish the bath quickly so he can rest, give him a glass of water, stop the bath and help him rest because you're on your way, or recheck the rate in fifteen minutes?"
+      ],
+      "ask": {
+        "q": "During a bath, a client with coronary artery disease goes from 78 to 136/min and his chest feels tight. What do you tell the UAP first?",
+        "options": [
+          "\"Finish the bath quickly so he can rest.\"",
+          "\"Give him a glass of water.\"",
+          "\"Stop the bath and help him rest. I am coming now.\"",
+          "\"Recheck the heart rate in 15 minutes.\""
+        ],
+        "answer": 2,
+        "why": "Stopping the activity slows the heart and gives the coronary arteries time to fill. Then the RN assesses him right away."
+      }
+    },
+    {
+      "chapter": "Two days after a heart attack",
+      "part": 9,
+      "lines": [
+        "N: Stop the bath, help him rest, I'm coming now. Stopping the activity slows the heart and gives those arteries time to fill. Then you, the R N, assess him.",
+        "T: And finishing the bath keeps the rate up, water does nothing for the heart, and waiting fifteen minutes delays care.",
+        "N: Now put the whole map together. A fifty-nine-year-old client had a large heart attack two days ago, from a blocked left anterior descending artery. Today he's newly short of breath.",
+        "T: That artery feeds the left ventricle, so the left side is weak. What do I hear?",
+        "N: Crackles in both lung bases. His oxygen saturation is ninety-one percent, and there's no new swelling in his ankles.",
+        "T: So blood is backing up into his lungs. And no new ankle swelling argues against the right side being the problem.",
+        "N: You've matched the cues. Now you have to act.",
+        "T: What comes first? Weigh him and compare it with yesterday, sit him upright and check his oxygen and report the change, or walk him down the hall to help open his lungs?"
+      ],
+      "ask": {
+        "q": "Two days after a large heart attack, a client has new breathlessness, crackles in both bases, and SpO₂ 91%. What do you do first?",
+        "options": [
+          "Weigh him and compare it with yesterday",
+          "Sit him upright, check his oxygen, and report the change now",
+          "Walk him down the hall to help open his lungs"
+        ],
+        "answer": 1,
+        "why": "Act on breathing first. New crackles with shortness of breath mean blood is backing up from the left heart. Weight is tracked over time, and activity makes the heart work harder."
+      }
+    },
+    {
+      "chapter": "The map in your pocket",
+      "part": 7,
+      "lines": [
+        "N: Sit him upright, check his oxygen, and report the change now. Breathing comes first. Walking makes a weak heart work harder, and his weight is something you track over time.",
+        "T: And how would I know the treatment is working?",
+        "N: Listen to the lungs. Fewer crackles and a higher oxygen saturation tell you the backup is clearing. In left-sided failure, the lungs are your scoreboard.",
+        "T: Okay, let me say it back. The heart is behind the sternum, and compressions go on the lower half of it. Extra fluid in the sac squeezes the heart so it can't fill.",
+        "N: And what about the path the blood takes?",
+        "T: Body, right heart, lungs, left heart, body. The pulmonary artery carries oxygen-poor blood, because arteries go away from the heart. Left failure shows up in the lungs, right failure shows up in the body.",
+        "N: And how does the heart get its own supply?",
+        "T: The coronary arteries fill between beats, so a fast rate can starve the muscle.",
+        "N: Then here's your priority rule. When chest pain comes on with activity, stop the activity first, stay with the client, and assess.",
+        "T: Now go trace that drop of blood yourself in the practice questions, and see if you can get it all the way home."
+      ]
+    }
+  ]
+}
